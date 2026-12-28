@@ -120,3 +120,14 @@ test('save-slot summaries catch blocked storage reads and mark the slot unavaila
   assert.match(details, /unreadable: true/);
   assert.match(main, /details\?\.unreadable \? 'UNAVAILABLE'/);
 });
+
+test('startup can restore older versioned slot keys when migration copying is blocked', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const loadStart = main.indexOf('function load(): boolean');
+  const loadEnd = main.indexOf('type SaveSlotDetails', loadStart);
+  const load = main.slice(loadStart, loadEnd);
+  assert.match(load, /try \{[\s\S]*copyForwardSaveSlots/);
+  assert.match(load, /for \(const prefix of PREVIOUS_SLOT_KEY_PREFIXES\)/);
+  assert.match(load, /localStorage\.getItem\(prefix \+ id\)/);
+  assert.ok(load.indexOf('for (const prefix of PREVIOUS_SLOT_KEY_PREFIXES)') < load.indexOf('for (const key of LEGACY_SAVE_KEYS)'));
+});
