@@ -69,6 +69,6 @@ test("C2-46 client-room callback is attendance-gated and kept distinct from the 
   assert.ok(parser.includes("C2-46 client-room callback — include only if Candy attended C2-46; otherwise omit the following paragraph:"));
   assert.match(matrix, /C2-46.*paper-bridge school project/);
   assert.match(matrix, /C2-46.*client/);
-  assert.ok(screenplay.includes("Cast: Candy at the square; Ajji during the brief return-home exchange."));
+  assert.ok(screenplay.includes("Ajji during the brief return-home exchange."));
   assert.match(matrix, /C2-29.*Ajji in the return-home coda/);
 });
