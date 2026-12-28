@@ -4314,17 +4314,9 @@ I ask whether she worries that saying no to the extra images will make the clien
 
 **MEERA:** They might. I can't control that. I can make the work clear, deliver what I agreed to, and be honest about what another visit would involve.
 
-She checks the two folders on her phone. One contains the commissioned images; the other holds the personal photographs she has been taking when the weather changes. The second folder is not part of the client's delivery. She keeps it separate because she wants to be able to look at the town without wondering whether every frame can be sold or used to satisfy a brief.
+She taps the separate folder of personal photographs on her phone, then leaves it closed. Those images are not part of the client's assignment; she can decide what to do with them on their own terms. The two kinds of work do not need to become one deliverable.
 
-**MEERA:** If I turn everything I notice into work, I won't have anything left that I take just because I wanted to see it.
-
-I ask whether the monsoon photographs are easier because nobody is waiting for them.
-
-**MEERA:** Easier in one way. Harder in another. Nobody tells me what they need, so I have to decide what I want to say.
-
-She does not show me the images as though she needs approval. She says she is still learning what the personal sequence is about. Some days the rain makes the town look different; other days it only makes the same road shine. She wants to notice the difference without forcing every photograph to become meaningful.
-
-Meera closes the folder and puts the phone away.
+Meera closes the client folder and puts the phone away.
 
 **MEERA:** I should get the original set ready. That's the work I actually promised.
 
