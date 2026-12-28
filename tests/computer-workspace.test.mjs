@@ -10,7 +10,7 @@ const javascript = ts.transpileModule(source, {
 const workspace = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
 
 test('workspace catalogue exposes the existing computer tools without placeholder apps', () => {
-  assert.deepEqual(workspace.WORKSPACE_APPS.map(app => app.id), ['projects', 'freelance', 'browser', 'files', 'notes', 'notebooks', 'spreadsheets', 'harbour']);
+  assert.deepEqual(workspace.WORKSPACE_APPS.map(app => app.id), ['projects', 'freelance', 'browser', 'files', 'notes', 'notebooks', 'spreadsheets', 'email', 'harbour']);
   assert.equal(new Set(workspace.WORKSPACE_APPS.map(app => app.id)).size, workspace.WORKSPACE_APPS.length);
 });
 
