@@ -44,6 +44,7 @@ import { getRoomNavigationOptions, resolveRoomNavigation } from './world/room-na
 import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWardrobeState, WARDROBE_OUTFITS, type WardrobeState } from './world/wardrobe';
 import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior';
 import type { PetId } from './world/pets/types';
+import { createHarbourState, normaliseHarbourState, restockHarbour, buyHarbourUpgrade, setHarbourPrice, openHarbourDay, getHarbourForecast, HARBOUR_UPGRADES } from './world/harbour-days';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS, getComputerNotes, hasLegacyComputerNote, replaceComputerNotes, MAX_COMPUTER_NOTES, MAX_COMPUTER_NOTE_BODY_LENGTH, MAX_COMPUTER_NOTE_TITLE_LENGTH, type ComputerNote, getComputerUserFiles, replaceComputerUserFiles, MAX_COMPUTER_USER_FILES, MAX_COMPUTER_USER_FILE_NAME_LENGTH, MAX_COMPUTER_USER_FILE_CONTENT_LENGTH, type ComputerUserFile } from './world/computer';
 import { getFreelanceCompletionFlag, getFreelanceTask } from './world/freelance-work';
 import { BAKERY_PRODUCTS, getBakeryCustomerPresence, getBakeryProduct, getBakeryStockRemaining, recordBakeryPurchase, type BakeryProduct } from './world/bakery';
@@ -221,7 +222,7 @@ const NEIGHBOUR_HOME_LOCATIONS: { homeId: NeighbourHouseId; locationId: WorldSta
 let activePhoneTab: 'home' | 'messages' | 'private' | 'calls' | 'feed' | 'contacts' | 'calendar' | 'notifications' | 'plans' | 'camera' | 'gallery' = 'home';
 let selectedPhoneCalendarDay = '';
 let selectedPhoneTarget: { tab: 'messages' | 'private' | 'feed' | 'calendar'; id: string } | null = null;
-let activeComputerApp: 'desktop' | 'projects' | 'freelance' | 'browser' | 'files' | 'notes' = 'desktop';
+let activeComputerApp: 'desktop' | 'projects' | 'freelance' | 'browser' | 'files' | 'notes' | 'harbour' = 'desktop';
 let activeComputerNoteId: string | null = null;
 let activeComputerFileId: string | null = null;
 let activeCutscene: CutscenePlayback | null = null;
@@ -2327,9 +2328,9 @@ function restoreSave(raw: string): boolean {
 
     const restoredWorld = reconcileWorldCalendar(normalizeWorldState(candidate.world));
     const rawFlags = Array.isArray(candidate.flags)
-      ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') ? 50000 : flag.startsWith('computer-note:') ? 12000 : flag.startsWith('phone-reminder:v1:') ? 512 : 100)))]
+      ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') ? 50000 : flag.startsWith('harbour-days-state:') ? 12000 : flag.startsWith('computer-note:') ? 12000 : flag.startsWith('phone-reminder:v1:') ? 512 : 100)))]
       : [];
-    const retainedFlags = [...rawFlags.slice(0, 500), ...rawFlags.filter(flag => flag.startsWith('phone-reminder:v1:') || flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-note:'))];
+    const retainedFlags = [...rawFlags.slice(0, 500), ...rawFlags.filter(flag => flag.startsWith('phone-reminder:v1:') || flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-note:') || flag.startsWith('harbour-days-state:'))];
     const retainedActivityFlags = retainFestivalActivityFlags(
       rawFlags,
       retainPersonalActivityFlags(
@@ -3919,7 +3920,8 @@ function renderComputerDesktop(): void {
     { id: 'freelance', title: 'WORK', detail: 'Small remote paid tasks', icon: '₹' },
     { id: 'browser', title: 'BROWSER', detail: 'Offline reading and references', icon: '◎' },
     { id: 'files', title: 'FILES', detail: 'Documents and local notes', icon: '▣' },
-    { id: 'notes', title: 'NOTES', detail: 'Write and save a personal note', icon: '✎' }
+    { id: 'notes', title: 'NOTES', detail: 'Write and save a personal note', icon: '✎' },
+    { id: 'harbour', title: 'HARBOUR DAYS', detail: 'Run a little seaside business', icon: '⚓' }
   ] as const;
   for (const app of apps) {
     const button = document.createElement('button');
@@ -3953,7 +3955,7 @@ function renderComputerDesktop(): void {
   desktop.append(games);
 }
 
-function openComputerApp(appId: 'projects' | 'freelance' | 'browser' | 'files' | 'notes'): void {
+function openComputerApp(appId: 'projects' | 'freelance' | 'browser' | 'files' | 'notes' | 'harbour'): void {
   activeComputerApp = appId;
   $('#computer-desktop').hidden = true;
   $('#computer-app-view').hidden = false;
@@ -3971,6 +3973,232 @@ function renderComputerApp(): void {
   else if (activeComputerApp === 'browser') renderComputerBrowser(content);
   else if (activeComputerApp === 'files') renderComputerFiles(content);
   else if (activeComputerApp === 'notes') renderComputerNotes(content);
+  else if (activeComputerApp === 'harbour') renderComputerHarbour(content);
+}
+
+
+function renderComputerHarbour(container: HTMLElement): void {
+  const prefix = 'harbour-days-state:';
+  const stored = state.flags.find(flag => flag.startsWith(prefix));
+  let sim = stored
+    ? (() => { try { return normaliseHarbourState(JSON.parse(decodeURIComponent(stored.slice(prefix.length)))); } catch { return createHarbourState(); } })()
+    : createHarbourState();
+  const persist = (): void => {
+    state.flags = state.flags.filter(flag => !flag.startsWith(prefix));
+    state.flags.push(prefix + encodeURIComponent(JSON.stringify(sim)));
+    save(true);
+  };
+
+  const heading = document.createElement('div');
+  heading.className = 'harbour-game-heading';
+  const headingCopy = document.createElement('div');
+  const eyebrow = document.createElement('small');
+  eyebrow.textContent = 'COMPUTER GAME · MANAGEMENT SIMULATION';
+  const title = document.createElement('h2');
+  title.textContent = 'Harbour Days';
+  const description = document.createElement('p');
+  description.textContent = 'Build a little seaside café into the favourite stop along the coast.';
+  headingCopy.append(eyebrow, title, description);
+  const mark = document.createElement('span');
+  mark.className = 'harbour-game-mark';
+  mark.textContent = '⚓';
+  heading.append(headingCopy, mark);
+  container.append(heading);
+
+  const dashboard = document.createElement('div');
+  dashboard.className = 'harbour-game-dashboard';
+  container.append(dashboard);
+
+  const render = (): void => {
+    dashboard.innerHTML = '';
+    const stats = document.createElement('div');
+    stats.className = 'harbour-game-stats';
+    const values: [string, string][] = [
+      ['CASH', '₹' + sim.cash.toLocaleString('en-IN')],
+      ['REPUTATION', sim.reputation + '/100'],
+      ['SUPPLIES', String(sim.stock)],
+      ['DAY', String(sim.day)]
+    ];
+    for (const [label, value] of values) {
+      const card = document.createElement('div');
+      card.className = 'harbour-game-stat';
+      const small = document.createElement('small');
+      small.textContent = label;
+      const strong = document.createElement('strong');
+      strong.textContent = value;
+      card.append(small, strong);
+      stats.append(card);
+    }
+    dashboard.append(stats);
+
+    const forecast = getHarbourForecast(sim);
+    const forecastPanel = document.createElement('section');
+    forecastPanel.className = 'harbour-game-forecast';
+    const forecastTitle = document.createElement('strong');
+    forecastTitle.textContent = 'Next opening · demand forecast';
+    const forecastText = document.createElement('p');
+    forecastText.textContent = forecast.visitors + ' likely visitors · ' + forecast.stockNeeded
+      + ' portions recommended · ' + (forecast.stockGap > 0
+        ? forecast.stockGap + ' more portions needed'
+        : 'current stock should cover demand');
+    const forecastHint = document.createElement('small');
+    forecastHint.textContent = forecast.promotion
+      ? 'Today’s promotion is included in the estimate.'
+      : 'Forecast updates when you change price, stock, reputation or promotion.';
+    forecastPanel.append(forecastTitle, forecastText, forecastHint);
+    dashboard.append(forecastPanel);
+
+    const work = document.createElement('section');
+    work.className = 'harbour-game-panel';
+    const workTitle = document.createElement('h3');
+    workTitle.textContent = 'Today at the counter';
+    const intro = document.createElement('p');
+    intro.textContent = 'Set your menu price, prepare enough supplies and decide whether to promote the café before opening.';
+    work.append(workTitle, intro);
+
+    const priceRow = document.createElement('label');
+    priceRow.className = 'harbour-game-price';
+    const priceLabel = document.createElement('span');
+    priceLabel.textContent = 'Menu price per order';
+    const priceValue = document.createElement('strong');
+    priceValue.textContent = '₹' + sim.price;
+    const slider = document.createElement('input');
+    slider.type = 'range';
+    slider.min = '35';
+    slider.max = '100';
+    slider.step = '5';
+    slider.value = String(sim.price);
+    slider.setAttribute('aria-label', 'Menu price per order');
+    slider.addEventListener('input', () => {
+      sim = setHarbourPrice(sim, Number(slider.value));
+      priceValue.textContent = '₹' + sim.price;
+      persist();
+    });
+    priceRow.append(priceLabel, priceValue, slider);
+    work.append(priceRow);
+
+    const actions = document.createElement('div');
+    actions.className = 'harbour-game-actions';
+    const restock10 = document.createElement('button');
+    restock10.type = 'button';
+    restock10.textContent = 'RESTOCK 10 · ₹80';
+    restock10.disabled = sim.cash < 80 || sim.stock > 190;
+    restock10.addEventListener('click', () => { sim = restockHarbour(sim, 10); persist(); render(); });
+    const restock20 = document.createElement('button');
+    restock20.type = 'button';
+    restock20.textContent = 'RESTOCK 20 · ₹150';
+    restock20.disabled = sim.cash < 150 || sim.stock > 180;
+    restock20.addEventListener('click', () => { sim = restockHarbour(sim, 20); persist(); render(); });
+    const promotion = document.createElement('button');
+    promotion.type = 'button';
+    promotion.className = sim.marketing ? 'is-selected' : '';
+    promotion.textContent = sim.marketing ? 'PROMOTION ON · ₹90' : 'PROMOTE TODAY · ₹90';
+    promotion.disabled = !sim.marketing && sim.cash < 90;
+    promotion.setAttribute('aria-pressed', String(sim.marketing));
+    promotion.addEventListener('click', () => { sim = { ...sim, marketing: !sim.marketing }; persist(); render(); });
+    actions.append(restock10, restock20, promotion);
+    work.append(actions);
+
+    const open = document.createElement('button');
+    open.type = 'button';
+    open.className = 'harbour-game-open';
+    open.textContent = 'OPEN FOR THE DAY';
+    open.addEventListener('click', () => { sim = openHarbourDay(sim); persist(); render(); });
+    work.append(open);
+    dashboard.append(work);
+
+    const upgrades = document.createElement('section');
+    upgrades.className = 'harbour-game-panel';
+    const upgradesTitle = document.createElement('h3');
+    upgradesTitle.textContent = 'Improve the café';
+    const upgradesIntro = document.createElement('p');
+    upgradesIntro.textContent = 'Permanent improvements cost business funds but change future days.';
+    upgrades.append(upgradesTitle, upgradesIntro);
+    const grid = document.createElement('div');
+    grid.className = 'harbour-game-upgrades';
+    for (const item of HARBOUR_UPGRADES) {
+      const card = document.createElement('article');
+      card.className = 'harbour-game-upgrade';
+      const name = document.createElement('strong');
+      name.textContent = item.name;
+      const detail = document.createElement('p');
+      detail.textContent = item.description;
+      const buy = document.createElement('button');
+      buy.type = 'button';
+      buy.textContent = sim.upgrades.includes(item.id) ? 'OWNED' : 'UPGRADE · ₹' + item.cost;
+      buy.disabled = sim.upgrades.includes(item.id) || sim.cash < item.cost;
+      buy.addEventListener('click', () => { sim = buyHarbourUpgrade(sim, item.id); persist(); render(); });
+      card.append(name, detail, buy);
+      grid.append(card);
+    }
+    upgrades.append(grid);
+    dashboard.append(upgrades);
+
+    const report = document.createElement('section');
+    report.className = 'harbour-game-panel harbour-game-report';
+    const reportTitle = document.createElement('h3');
+    reportTitle.textContent = 'Business ledger';
+    report.append(reportTitle);
+    if (sim.lastReport) {
+      const row = sim.lastReport;
+      const summary = document.createElement('p');
+      summary.textContent = 'Day ' + row.day + ' · ' + row.note;
+      report.append(summary);
+      const ledger = document.createElement('div');
+      ledger.className = 'harbour-game-ledger';
+      const entries: [string, string | number][] = [
+        ['Visitors', row.visitors], ['Orders served', row.served], ['Revenue', '₹' + row.revenue],
+        ['Expenses', '₹' + row.expenses], ['Net result', (row.profit >= 0 ? '+' : '') + '₹' + row.profit],
+        ['Reputation', (row.reputationChange >= 0 ? '+' : '') + row.reputationChange]
+      ];
+      for (const [label, value] of entries) {
+        const line = document.createElement('div');
+        const key = document.createElement('span');
+        key.textContent = label;
+        const val = document.createElement('strong');
+        val.textContent = String(value);
+        line.append(key, val);
+        ledger.append(line);
+      }
+      report.append(ledger);
+    } else {
+      const empty = document.createElement('p');
+      empty.textContent = 'Your first opening day is waiting. Stock the counter and see how the coast responds.';
+      report.append(empty);
+    }
+    dashboard.append(report);
+
+    if (sim.reports.length > 1) {
+      const historyPanel = document.createElement('section');
+      historyPanel.className = 'harbour-game-panel harbour-game-history';
+      const historyTitle = document.createElement('h3');
+      historyTitle.textContent = 'Recent business days';
+      historyPanel.append(historyTitle);
+      const historyList = document.createElement('div');
+      historyList.className = 'harbour-game-history-list';
+      for (const item of [...sim.reports].reverse()) {
+        const row = document.createElement('div');
+        row.className = 'harbour-game-history-row';
+        const day = document.createElement('span');
+        day.textContent = 'DAY ' + item.day;
+        const served = document.createElement('span');
+        served.textContent = item.served + '/' + item.visitors + ' served';
+        const profit = document.createElement('strong');
+        profit.textContent = (item.profit >= 0 ? '+' : '') + '₹' + item.profit;
+        profit.className = item.profit >= 0 ? 'is-positive' : 'is-negative';
+        row.append(day, served, profit);
+        historyList.append(row);
+      }
+      historyPanel.append(historyList);
+      dashboard.append(historyPanel);
+    }
+
+    const note = document.createElement('small');
+    note.className = 'harbour-game-footnote';
+    note.textContent = 'This is a self-contained computer game. Its business cash and upgrades do not affect your neighbourhood wallet or story progress.';
+    dashboard.append(note);
+  };
+  render();
 }
 
 function renderComputerProjects(container: HTMLElement): void {
