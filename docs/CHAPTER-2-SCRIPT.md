@@ -5296,6 +5296,200 @@ She closes the folder. There is no deadline announcement or dramatic sense of co
 
 ---
 
+## C2-69 — The version the group kept
+
+**Provisional window:** Friday 3 July, evening.  
+**Location:** Nayak home.  
+**Cast:** Tara; Candy. Other music-group members are not physically present.  
+**Mainline role:** Complete the next step Tara chose in C2-48 and C2-37. Show her accepting a group solution without losing her own competitive spark or making Candy responsible for her confidence.
+
+Tara has come back from rehearsal with her music sheet folded into quarters. She places it on the table, smooths the crease with her palm and looks at the pencil marks along the edge.
+
+**TARA:** We changed it again.
+
+I ask whether the group kept the version they tried last time.
+
+**TARA:** Mostly. Which is annoying, because I was prepared to defend the other one.
+
+She explains that they tried the transition with the full arrangement again. The longer pause still worked when they played softly, but it made the next entrance feel late when the group picked up the energy. One of the others suggested keeping the phrase Tara liked and changing the cue before the next part.
+
+She had disliked the suggestion at first. It sounded like another small correction that would make the whole piece harder to remember. But they tried it twice. The first time, the entrance came too early. The second time, the person leading the next phrase waited for the final note to settle, and the group moved together.
+
+**TARA:** It was better. I hate that it was better.
+
+She laughs at herself, then opens the folded sheet. The original marks are still there, but a new pencil line has been added where the cue changes. The group did not erase her work or replace the section. They kept the part that carried the feeling she wanted and changed the timing around it.
+
+**CANDY:** So you didn't have to choose between the two recordings.
+
+**TARA:** No. We found a third version. That's what happens when I stop treating the first two like finalists.
+
+She says she had spent too much time listening for the exact pause she wanted. In rehearsal, the group could hear the same passage from different places. One person noticed the entrance, another felt the rhythm, and someone else could tell when the phrase stopped sounding connected. Their suggestions were not all equally useful, but together they showed her what she had missed.
+
+She is still pleased that the opening idea came from her. She is also pleased that the group improved it. The two feelings sit beside each other without needing one to cancel the other.
+
+**TARA:** I wanted them to use my version. I didn't realise I mostly wanted them to hear what I was trying to do.
+
+She taps the revised cue with her pencil. The next rehearsal will tell them whether the change holds when they play the whole piece from the beginning. She has not declared the arrangement finished, but she is no longer planning to send another set of recordings before they meet.
+
+I ask whether she is disappointed that the group changed the part she worked on.
+
+**TARA:** A little. But not enough to put it back just to prove I can.
+
+She says she likes competing. She likes being prepared and she likes noticing a mistake before anyone else does. None of that has disappeared. She is learning that being good at something does not mean having the only useful opinion in the room.
+
+Her phone lights up with a message from one of the group members. It is a short voice note saying the new cue felt easier to follow. Tara listens once, then puts the phone down.
+
+**TARA:** That's enough feedback for tonight. If I listen to it ten times, I'll start inventing problems.
+
+She folds the sheet again, more carefully this time. The revised marks remain visible along the edge.
+
+**CANDY:** Sounds like you can leave it alone for a day.
+
+**TARA:** I can try. Don't tell anyone. I have a reputation.
+
+She grins and takes the sheet towards her room. The group will play it again when they next meet. For now, Tara has accepted a shared version without pretending she never preferred her own.
+
+**Continuity:** This is a follow-up to Tara's own rehearsal process, not a neighbourhood-square decision. If C2-48 or C2-37 was missed, Tara supplies only the brief context needed to understand that the group has been testing a transition. No group member is physically present, no final performance is scheduled and no permanent music arrangement is locked.
+
+---
+
+## C2-70 — The names in the notebook
+
+**Provisional window:** Saturday 4 July, morning.  
+**Location:** Nayak home, veranda.  
+**Cast:** Kavitha; Candy. Sandeep, Rohan and Tara are not assumed present.  
+**Mainline role:** Give Kavitha a personal moment beyond family scheduling and teaching logistics. Her interest in biology is shown through a private field notebook, not a lesson or a task for Candy.
+
+Kavitha has a notebook open on the veranda table. Several leaves are pressed between sheets of paper, each one separated by a small strip of tissue. A pencil lies beside the page, and a glass of water has been pushed towards the far corner to keep it away from the paper.
+
+She looks up when I approach.
+
+**KAVITHA:** I'm sorting these before I forget which day they came from.
+
+I ask whether they are for school.
+
+**KAVITHA:** Some of them were. These are mine.
+
+She turns the notebook so I can see. Each leaf has a date and a short note beside it. Some entries describe where she found it; others mention how the edges changed after a few days of rain. The handwriting is neat but not decorative. A few pages have corrections where she has changed a plant name or added a question mark.
+
+**KAVITHA:** I used to keep these for lessons. Then I realised I was collecting them even when I had no class that needed them.
+
+She picks up one of the thinner leaves by its stem. It has dried flatter than the others, and one edge has curled slightly.
+
+**KAVITHA:** This one looked ordinary when I found it. After it dried, the veins became much easier to see.
+
+I look more closely. The lines are fine and uneven, branching from the centre towards the edge.
+
+**CANDY:** It looks different from when it was fresh.
+
+**KAVITHA:** It is different. Pressing it preserves one stage. It doesn't preserve the whole plant.
+
+She says that is one of the things she tries to explain to students. A specimen can be useful, but it is not the same as watching something grow. A leaf in a notebook cannot show the way it moved in the wind or how its colour changed after rain. The record is still valuable; it simply answers a smaller question.
+
+She turns to another page. This one has a small sketch beside the pressed leaf. The sketch is less precise than the specimen, but it includes the shape of the branch and the way the leaves were arranged.
+
+**KAVITHA:** I drew this before I pressed it. I wanted to remember where it sat on the branch.
+
+I ask whether she enjoys drawing.
+
+**KAVITHA:** I'm not very good at it. That's probably why I still do it.
+
+She says she likes the part of biology that begins before someone knows the correct name. A student notices that one leaf is rougher than another, or that a flower closes when the light changes. The question comes first; the vocabulary follows. She does not mind teaching the names, but she wants students to have something they are curious about before the lesson becomes a list.
+
+**KAVITHA:** If they remember one thing because they noticed it themselves, I don't have to keep asking them to remember it.
+
+She closes the notebook halfway, then opens it again to a page near the back. There is a gap where she has left space for another specimen.
+
+**CANDY:** Are you going to fill that one?
+
+**KAVITHA:** Maybe. I don't collect something just because there is an empty space.
+
+She says it with a small smile. The notebook is not an assignment, and she does not need to complete it. Some pages have more detail than others. A few entries remain questions because she has not found a reliable answer.
+
+She asks whether I still watch science videos. I tell her I do, especially when a small question leads to something I had not expected to learn.
+
+**KAVITHA:** That's a good way to start. Just don't let the video convince you that you understand the whole subject in ten minutes.
+
+I laugh. She says she watches short explanations too, but she likes checking what they leave out. A clear diagram can make a process easier to understand, but it can also hide how many conditions affect it in real life.
+
+She turns one page back and points to a note about the same plant seen in two different places. The leaves are similar, but the light and soil around them were not. She has not written a conclusion because she would need more observations.
+
+**KAVITHA:** I can write down what I saw. I don't have to pretend I know why it happened.
+
+The sentence is practical rather than grand. She returns the leaf to its paper sleeve and closes the notebook.
+
+A breeze moves through the veranda. The edge of the tissue lifts, and Kavitha places the notebook on top of it until the air settles.
+
+**KAVITHA:** I should put these away before the humidity decides to join the lesson.
+
+She gathers the pencil and the loose sheets. I offer to move the glass, but she has already picked it up.
+
+**KAVITHA:** I've got it. You can keep your hands free.
+
+She carries the notebook inside. The conversation has not become a biology lesson, and I have not been given anything to collect or complete. It has simply shown me something she keeps for herself: a record of details that interest her, even when nobody has asked her to teach them.
+
+**Continuity:** This is Kavitha's personal field-notebook interest, separate from C2-45's family availability conversation. If Candy has not met her, she introduces herself briefly and uses the existing met-kavitha-nayak memory; do not repeat the introduction if C2-45 was attended. No new hobby system, collection mechanic, school assignment or task is created.
+
+---
+
+## C2-71 — What the trial leaves behind
+
+**Provisional window:** Sunday 5 July, afternoon.  
+**Location:** Town square.  
+**Cast:** Candy; residents who are already known and actually present. No one is summoned to complete the group.  
+**Mainline role:** Give the shared-space story a proportionate conclusion after another week of ordinary use. The residents decide what to retain for now, but do not declare the square permanently finished or assign ongoing duties.
+
+The square has had another week to settle around the temporary arrangement. The chalk marks are lighter now. The notice has been replaced once, and the bench has shifted only when someone needed a little more room. Nothing looks newly built or permanently fixed.
+
+I arrive while a few residents are already talking near the noticeboard. If Ananya is known and present, she has the two layout sketches folded in her notebook. If Meera is known and present, she has a small set of photographs from different days, all framed around the space rather than the people using it. If Devika is known and present, she has the latest wording of the temporary note. Each has brought something useful, but none has arrived with a finished answer.
+
+If C2-28 was missed, the residents explain the current arrangement from what they can see and use. They do not assume Candy attended the Sunday review or knows which alternative was selected. If C2-66 was missed, no one claims Candy saw the first follow-through.
+
+**ANANYA, if present:** We've had enough ordinary days to see what this position does. Not enough to say it works for every situation, but enough to know what we should keep watching.
+
+**MEERA, if present:** The photographs show a few different hours. They don't tell us how everyone felt, but they help us compare the same places.
+
+**DEVIKA, if present:** And the note should stay as careful as the decision. We can say what we're keeping for now without calling it permanent.
+
+The residents begin with what has actually changed, not with what they hoped would happen. Someone used the bench while another person passed behind them. The route remained open, though a person carrying a large bag moved closer to the tree. The notice was easier to find from one approach than the other. The open patch was used differently at different times, and nobody needed to assign it a single purpose.
+
+**C2-28 outcome — use exactly one path:**
+
+- **If the bench was moved slightly:** The small shift gave more room near the turn, but the seat lost some shade at this hour. The residents can see the trade-off now. They agree to keep the position for the moment, with the understanding that it can be adjusted if the shade becomes a real problem for people using the seat.
+- **If the notice was improved:** The bench remained where it was, while the notice became easier to read from the green-path approach. The residents agree to keep the new position because it makes the temporary arrangement easier to understand without changing how people use the square.
+- **If the open patch was preserved:** The open area stayed free of furniture and permanent markings. People passed through, paused and played there at different times. The residents agree to leave it unassigned rather than filling it simply to make the layout look complete.
+- **If the residents waited for more observations:** The arrangement remained unchanged during the extra week. The residents have enough information to keep the current temporary layout for now, but they do not claim that waiting has answered every question. They agree to leave it in place and revisit it only if ordinary use reveals a specific reason.
+
+If C2-28 was missed, the residents describe the limited step they chose in their own words. Candy hears the current decision now; he does not remember the earlier discussion or claim to have influenced it.
+
+Kiran's paving report remains separate from the layout review. If his earlier scene is part of the residents' knowledge, they remember that the visible uneven edge was reported without a cause being invented. No inspection or repair is declared complete. The residents agree that a surface concern should go through the appropriate responsible channel rather than being folded into a discussion about where the bench belongs.
+
+Deepa's point about shade and children's use remains part of the conversation only if she is known and present. She says the open patch has been useful because it has not been given a fixed purpose. If Kabir's model is remembered, it is still his own small experiment and not evidence about the real square.
+
+The noticeboard cover remains a separate practical question. The rain has shown why it would be useful, but nobody has volunteered to build, buy or maintain one. Devika does not add a name to the note. Ananya does not turn the drawing into a work order. Meera does not treat a photograph as a record of consent.
+
+A brief disagreement follows about how long the temporary arrangement should remain in place. One resident would prefer to stop discussing it and leave the bench alone. Another thinks the first week after a change is not enough to understand how it behaves in different weather. They listen to each other without pretending the difference has disappeared.
+
+**ANANYA, if present:** I don't want us to keep adjusting it every time one person notices something new. But I also don't want to call it finished because we are tired of looking at it.
+
+**DEVIKA, if present:** Then the note can say we're keeping the current arrangement for now. It doesn't need to promise another meeting or a permanent rule.
+
+**MEERA, if present:** I can keep the photographs as a record of these dates. If something changes later, we can compare it. I won't use them to say everyone agreed.
+
+The residents settle on a simple description: the current temporary arrangement will remain in place for ordinary use. The one limited adjustment from the C2-28 review is retained where applicable. No new committee, maintenance rota, payment agreement or permanent layout is created. If a specific concern appears, residents can raise it through their usual conversations and the appropriate responsible person can decide what to do.
+
+Nobody asks Candy to approve the wording. If an eligible resident is present, the lead thanks him for listening and turns back to the others. If no eligible resident is present, the scene remains a Candy-only observation and no resident decision is presented as something he heard.
+
+I look around the square. The bench is still a place to sit. The path is still a way through. The open patch is still open. The notice tells people what is being tried without pretending the residents have solved every future problem.
+
+The discussion ends because people have other things to do. One person leaves towards the market lane. Another waits a moment beneath the tree before heading home. The residents do not stay behind to watch the square. They have made a modest decision and can return to their own lives.
+
+I walk towards the green path. The place has not become perfect, and it does not need to. It has become easier to describe what the residents are keeping and what they are leaving open.
+
+**Continuity and consequence:** Use exactly one C2-28 outcome. C2-71 is the resident-led conclusion to the temporary trial, not a new major player choice. If C2-28 was missed, explain the current decision without claiming Candy attended the earlier review. Only known and present residents may speak. The arrangement remains provisional; no permanent construction, professional inspection, maintenance duty, payment agreement or recurring meeting is created.
+
+---
+
 ## C2-14 — The next week begins
 
 **Provisional window:** Monday 6 July, date boundary after Sunday 5 July.  
