@@ -1,5 +1,12 @@
 
 
+## Route-count parser expanded to 60 required scenes — 28 December 2026
+
+Updated the story-only route counter and its test expectations to include C2-64–C2-83. C2-66 and C2-71 now select the same one of four outcomes as C2-28, rather than counting all mutually exclusive follow-through paragraphs. Attendance-gated callback headings and conditional full-attendance prefixes are handled by the parser.
+
+Current selected-path output: **68,385 shortest / 68,436 representative / 68,587 longest** across 60 required entries and seven major choices. Shortest is approximately 4 h 45 min at 240 WPM and remains 3,615 words below the 72,000-word lower target. Full-attendance/full-cast estimate, not measured runtime. CI/Node test execution remains pending.
+
+
 ## C2-83 Meera photo-essay pause — 28 December 2026
 
 Added a distinct personal-project beat: Meera chooses to keep the monsoon essay private and unfinished for now, not from fear of feedback but because she wants more time to notice what belongs in it. The scene preserves her authorship and does not create a publication plan, client delivery or romance milestone. C2-61 knowledge is gated and C2-14 callback is attendance-gated.
