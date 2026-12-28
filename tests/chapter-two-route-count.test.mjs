@@ -20,7 +20,8 @@ test("Chapter Two route counter covers the required route and seven major choice
     ishaSpokeAtC222: state.ishaSpokeAtC222,
     shortest: state.shortest.words,
     representative: state.representative.words,
-    longest: state.longest.words
+    longest: state.longest.words,
+    exclusions: state.shortest.exclusions
   })));
   for (const state of report.results) {
     for (const key of ["shortest", "representative", "longest"]) {
