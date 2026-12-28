@@ -1,3 +1,11 @@
+## C2-45 Kavitha personal facet — 28 December 2026
+
+Added a brief moment in which Kavitha opens a private notebook of pressed leaves and short observations she began keeping before she became a teacher. Sandeep remembers helping her keep one leaf flat on a walk home. The exchange shows a personal interest and a small shared memory without turning the scene into another lesson or making the notebook a school resource. It remains distinct from Deepa's plant-care and school-permission material.
+
+No new choice, NPC, location, schedule, flag, task or system. The addition is common player-facing prose. Exact parser delta: 273 tokens under the committed tokenizer; route figures below are arithmetic updates, not a fresh parser run.
+
+---
+
 ## Recheck of deferred companion candidates — 28 December 2026
 
 Re-read C2-V04, C2-N01, C2-N03 and C2-W05 against the current mainline and main-branch schedule. V04's Rohan/Kabir interaction has no verified shared presence window; N01 repeats the Ananya/Devika wording progression; N03 lacks a shared Kiran/Rohan path window and repeats the observation theme; W05 places Rohan and Tara at different locations in the Saturday-evening schedule and restates the different-hours square premise.
