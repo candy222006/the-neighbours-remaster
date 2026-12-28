@@ -1,3 +1,11 @@
+## C2-71 resident-presence gate — 29 December 2026
+
+Corrected the final shared-square scene so the player-facing scene matches the residents actually available. The eligible group is explicitly Ananya, Meera, Devika and Deepa, each only if already known and naturally present. Two or more present residents use the existing full discussion. Exactly one present resident reports the limited decision already reached through ordinary conversations; the disagreement and all lines/actions implying a second resident are omitted. With no eligible resident, Candy sees only the visible temporary arrangement and does not claim to know the decision.
+
+The scene ending now also distinguishes one-resident and no-resident paths. Added a regression assertion. The full-attendance parser route is unchanged because its three-resident group path remains intact; no selected-path word-count delta. Node/CI remains pending.
+
+---
+
 ## C2-62/C2-84 book-state continuity — 29 December 2026
 
 Resolved the full book-location chain rather than forcing one state across missed-scene paths. C2-62 now explicitly moves the book from the bag into the drawer after the family conversation. In C2-84, the neutral "where I left it" wording supports both states: drawer if C2-62 was attended, bag if it was missed. The book moves onto the shelf in either path. The charger remains on the bedside table. C2-14's callback now refers to moving the book onto the shelf, not specifically from the drawer.
