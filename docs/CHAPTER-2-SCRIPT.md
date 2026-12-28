@@ -2327,7 +2327,7 @@ Ajji says I can if I want, but she does not want to make it my job. Ajja says it
 
 I reach for the seat, but Ajji lifts one hand.
 
-**AJJI:** Leave it. If we move it every time someone passes, we will spend the evening moving furniture.
+**AJJI:** Wait. Let me try the passage with the tray before we move it. If we shift it every time someone passes, we'll spend the evening moving furniture.
 
 Ajja looks at the narrow space beside the doorway.
 
@@ -2335,7 +2335,7 @@ Ajja looks at the narrow space beside the doorway.
 
 **AJJI:** Yesterday nobody carried the tray through while you were sitting on it.
 
-He glances at the seat, then at the doorway. I move it towards the veranda wall, leaving enough room for Ajja to pull it closer when he wants to sit. Ajji walks through the passage with the empty tray she has been carrying. She does not have to turn sideways.
+She picks up the tray and tries to pass. Its edge catches against the seat. She stops, looks at the gap, then steps back. I move the seat towards the veranda wall, leaving enough room for Ajja to pull it closer when he wants to sit. Ajji walks through again, this time without turning sideways.
 
 **AJJI:** That works for tonight.
 
