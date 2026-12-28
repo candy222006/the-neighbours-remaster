@@ -382,3 +382,10 @@ The full-section inventory increases by 3,417 words to **53,988** across the 40 
 ## Writer-only dialogue variation consolidation — 28 December 2026
 
 C2-15, C2-16, C2-17, C2-19 and C2-29 no longer contain writer-only response menus; their material has been rewritten as one continuous, non-prompt conversation or first-person passage. The chapter still has seven major player-facing choices. The selected-path estimates in the preceding C2-62 expansion note are now superseded because the route parser previously selected one response from each variation block. Recalculate the current route against the revised script before quoting a new estimate. Twenty-three mainline variation blocks remain; optional-scene variants are not part of the normal-route target.
+
+
+## Mainline dialogue-variation consolidation complete — 28 December 2026
+
+All 28 writer-only variation blocks included in the normal-route audit have been consolidated into continuous prose/dialogue across the mainline scenes. Five remaining blocks belong only to optional/legacy scenes C2-04, C2-41 and C2-61 and remain outside the normal-route word target. No routine conversational variant is a player prompt; the chapter still has seven major choices.
+
+The additive route estimate recorded above is superseded. Recalculate the 40-unit route from the current unified screenplay, counting one branch at each major choice, excluding optional scenes and continuity/author notes, and including only the intended C2-28 segment.
