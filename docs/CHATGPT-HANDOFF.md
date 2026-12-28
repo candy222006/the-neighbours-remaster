@@ -1,3 +1,14 @@
+## Current handoff override — 28 December 2026 (maintenance audit pass 2)
+
+- **Feature freeze remains active:** no new features. Continue only maintenance and quality assurance on existing game content and systems.
+- **PR #344 merged:** [Fit existing panels to short landscape screens](https://github.com/candy222006/the-neighbours-remaster/pull/344), squash merge commit `5f9732cbe7361c7760fb66929c01463d2a781289`. Short-landscape overrides now reduce the existing home-room/map artwork, phone message/camera panels, computer desktop/app/mail/notebook minimums, while preserving internal scrolling. The late safe-area overrides are intentionally placed after modal-specific and cutscene base styles so their padding is not silently overridden by later CSS.
+- **PR #344 exact-head verification:** Verify game run [#2960](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52316049672) passed on `80293a50ef0c137c1646fd16234a98a8be741d96`: story/relationship validation, TypeScript checking and production build succeeded. No Android device/manual visual test is claimed.
+- **PR #345 merged:** [Avoid replaying first-visit shop descriptions](https://github.com/candy222006/the-neighbours-remaster/pull/345), squash merge commit `c72b78307e378fd4c2f3774b628c9e12c59e4ab5`. Ravi Stores and Old Junction tea stall now show their existing atmospheric arrival text on first visit and concise interaction prompts on revisits. Activity and map entry paths share the same copy source; no new save flags or story dialogue were added.
+- **PR #345 exact-head verification:** Verify game run [#2967](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52316695630) passed on `a9ea4336c696160e7c681e9a5c762e8c2d67007d`: story/relationship validation, TypeScript checking and production build succeeded.
+- **Additional UI integrity scan:** 47 `data-close` targets and 24 `aria-labelledby` references all resolve to declared element IDs. No missing target was found.
+- **Next:** continue maintenance-only audit for real route/action, save restoration, modal clipping and landscape defects. Keep authored story/dialogue edits within Avi's ownership; do not inspect or change held character art. No feature roadmap work until Candy explicitly lifts the freeze.
+
+
 ## Current handoff override — 28 December 2026 (maintenance-only game audit)
 
 - **User direction:** Freeze new feature implementation for now. Work only on auditing and repairing the existing game: broken or unreachable content, repetitive scenes/presentation and landscape-screen problems. This maintenance-only priority supersedes the feature-completion roadmap until Candy lifts the freeze. Do not start new gameplay, story, character, device, app, economy or progression features.
