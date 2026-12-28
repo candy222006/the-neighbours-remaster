@@ -116,3 +116,21 @@ test('computer email state is retained and not truncated by save restoration', a
   const retainedFlagsLine = main.split('\n').find(line => line.includes('const retainedFlags ='));
   assert.ok(retainedFlagsLine?.includes("flag.startsWith('computer-email-state:')"));
 });
+
+test('personal computer file folders stay bounded and default legacy files to Unfiled', () => {
+  const files = Array.from({ length: computer.MAX_COMPUTER_USER_FILES }, (_, index) => ({
+    id: 'folder-file-' + index, name: 'file-' + index + '.txt', content: 'content',
+    folder: 'Folder ' + index, updatedAt: index
+  }));
+  const flags = computer.replaceComputerUserFiles(['keep'], files);
+  assert.ok(flags.includes('keep'));
+  assert.equal(computer.getComputerUserFiles(flags).length, computer.MAX_COMPUTER_USER_FILES);
+  const tooManyFolders = Array.from({ length: computer.MAX_COMPUTER_USER_FILES }, (_, index) => ({
+    id: 'too-many-' + index, name: 'file-' + index + '.txt', content: 'content',
+    folder: 'Folder ' + index, updatedAt: index
+  })).concat([{ id: 'overflow', name: 'overflow.txt', content: 'content', folder: 'Folder 8', updatedAt: 9 }]);
+  const unchanged = computer.replaceComputerUserFiles(flags, tooManyFolders);
+  assert.deepEqual(unchanged, flags);
+  const legacy = computer.replaceComputerUserFiles([], [{ id: 'legacy', name: 'old.txt', content: 'old content', updatedAt: 1 }]);
+  assert.equal(computer.getComputerUserFiles(legacy)[0].folder, 'Unfiled');
+});
