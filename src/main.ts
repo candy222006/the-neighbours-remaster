@@ -45,6 +45,7 @@ import { beginNeighbourHomeVisit, neighbourHomeActionConsumesTime, neighbourHome
 import { describeHomeActionOutcome, getHomePlantWaterFlag, getHomeRoom, isHomePlantWateredToday, retainHomeInspectionFlags, retainHomePlantCareFlags } from './world/home-rooms';
 import { getHomeKeepsake, getLatestPhonePhoto, isSameHomeKeepsakePhoto, replaceHomeKeepsake, retainHomeKeepsakeFlags } from './world/home-keepsakes';
 import { getHomeHotspotTimeDetail } from './world/home-room-context';
+import { getOutdoorPlaceBackground, getOutdoorWeatherDetail, getOutdoorWeatherEffect } from './world/outdoor-weather';
 import { getPeriodsUntilMorning } from './world/sleep';
 import { getRoomNavigationOptions, resolveRoomNavigation } from './world/room-navigation';
 import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWardrobeState, WARDROBE_OUTFITS, type WardrobeState } from './world/wardrobe';
@@ -3356,7 +3357,8 @@ function renderDailyLife(): void {
   const heading = document.createElement('h3');
   heading.textContent = place.name;
   const description = document.createElement('p');
-  description.textContent = place.description;
+  const outdoorWeatherDetail = getOutdoorWeatherDetail(place.id, weather.condition);
+  description.textContent = place.description + (outdoorWeatherDetail ? ' ' + outdoorWeatherDetail : '');
   currentPlace.append(heading, description);
   if (place.id === 'home') {
     const exploreHome = document.createElement('button');
@@ -3592,8 +3594,9 @@ function renderDailyLife(): void {
     schedule.append(row);
   }
 
-  const currentBackground = place.backgrounds[0] ?? (place.id === 'lake' ? 'green-path' : 'morning-lane');
-  $('#scene-art').className = 'scene-art scene-' + currentBackground + ' time-' + period.toLowerCase() + ' effect-none';
+  const currentBackground = getOutdoorPlaceBackground(place.id, place.backgrounds, period);
+  const weatherEffect = getOutdoorWeatherEffect(place.id, weather.condition);
+  $('#scene-art').className = 'scene-art scene-' + currentBackground + ' time-' + period.toLowerCase() + ' ' + weatherEffect;
   $('#chapter-tag').textContent = 'DAILY LIFE · WEEK ' + state.world.week + ' · ' + day;
   $('#progress').textContent = 'AUTOSAVE ON · ' + activeSlotId.toUpperCase();
   $('#explore-button').hidden = false;
