@@ -4992,19 +4992,18 @@ Where Meera and Devika are both known and both are present, Meera asks whether t
 
 If at least one eligible resident is present, the conversation continues between those residents. Nobody is arguing for the sake of it; they are describing different parts of the same place. A clear path matters to someone carrying a bag. A shaded seat matters to someone who wants to stop. A noticeboard can make information easier to find, but it can also become intimidating if the wording sounds like a set of rules.
 
-If an eligible lead resident is present, they turn towards me. The invitation is ordinary: I am asked what I have noticed, not appointed to settle the question. If no eligible resident is present, omit all resident-present narration and dialogue and keep the scene as Candy's own observation; the same major choice is an internal statement of what he would pay attention to, not a recommendation delivered to the group.
+If an eligible lead resident is present, they turn towards me. The invitation is ordinary: I am asked what I have noticed, not appointed to settle the question.
 
-If Ananya leads, she says:
+**Author-only fallback:** If no eligible resident is present, omit all resident-present narration and dialogue and keep the scene as Candy's own observation; the same major choice is an internal statement of what he would pay attention to, not a recommendation delivered to the group.
 
-**ANANYA:** I have sketched a few ways to arrange the bench, but I want to understand how people actually use the path before I settle on anything.
+**Lead-resident dialogue — use only the first eligible resident in the established priority order:**
 
-If Meera leads, she says:
-
-**MEERA:** People keep pausing under the tree, then shifting when someone comes through with a bicycle. We should look at how the space is used, not just how it photographs.
-
-If Devika leads, she says:
-
-**DEVIKA:** Before anyone treats the noticeboard or a rota as a rule, we should be clear about what residents have actually agreed to.
+- **Ananya leads:**  
+  **ANANYA:** I have sketched a few ways to arrange the bench, but I want to understand how people actually use the path before I settle on anything.
+- **Meera leads:**  
+  **MEERA:** People keep pausing under the tree, then shifting when someone comes through with a bicycle. We should look at how the space is used, not just how it photographs.
+- **Devika leads:**  
+  **DEVIKA:** Before anyone treats the noticeboard or a rota as a rule, we should be clear about what residents have actually agreed to.
 
 I look across the square again. I can see the bench, the tree and the narrow turn near the entrance. I have not spent enough time here to know what every resident needs, but I can understand why the question has come up.
 
@@ -5053,7 +5052,12 @@ If Ananya is both known to me and present, she checks the distance between the b
 
 If at least one eligible resident is present, the trial is discussed as an ordinary arrangement rather than a performance. People have come through at different hours. Some have stopped; others have crossed without looking at the bench. A person carrying a bag used the wider side. Someone else sat beneath the tree. The observations are useful because they are ordinary, not because every person has been asked to repeat the same movement.
 
-If C2-01 was a resident-led conversation, the participants may carry forward the point Candy actually shared. If he suggested a temporary trial, the chalk marks and movable bench are visible reminders that the arrangement was never permanent. If he asked residents about practical inconvenience, the notes preserve the concerns the participants discussed in the words people used rather than rewriting them as a design brief. If he chose to hear the residents' decision, they have continued without assigning him a role.
+If C2-01 was a resident-led conversation, the participants may carry forward the point Candy actually shared.
+
+**C2-01 choice callback — include only the matching resident-led outcome:**
+- **Asked about practical inconvenience:** The notes preserve the concerns the participants discussed in the words people used rather than rewriting them as a design brief.
+- **Suggested a temporary trial:** The chalk marks and movable bench are visible reminders that the arrangement was never permanent.
+- **Chose to hear the residents' decision:** They have continued without assigning Candy a role.
 
 If C2-01 was Candy-only because no eligible resident was present, or if he missed it, no C2-01 choice was communicated to the residents. The trial and notes visible now reflect decisions the residents made independently. Candy can observe the arrangement, but neither the bench nor the notes should be described as a response to his private perspective.
 
@@ -5075,19 +5079,18 @@ Where Meera and Devika are both known to Candy and actually present, Meera offer
 
 **MEERA:** Then the caption will say when it was taken and what was still being tested.
 
-If an eligible lead resident is present, they turn towards me. The question is not whether I can decide for everyone. It is what I think the residents should pay attention to before they settle the next version. If no eligible resident is present, omit all resident-present narration, dialogue and exchanges from the discussion below. The scene remains Candy-only until its private-choice close. The scene remains my own observation of the temporary arrangement, and the major choice is private; it cannot be recorded as a recommendation heard by the residents or as a change to their next step.
+If an eligible lead resident is present, they turn towards me. The question is not whether I can decide for everyone. It is what I think the residents should pay attention to before they settle the next version.
 
-If Ananya leads, she says:
+**Author-only fallback:** If no eligible resident is present, omit all resident-present narration, dialogue and exchanges from the discussion below. The scene remains Candy-only until its private-choice close; the major choice is private and cannot be recorded as a recommendation heard by the residents or as a change to their next step.
 
-**ANANYA:** We have seen how people use it. Now we can adjust the layout around the clear path and the places where people actually pause.
+**Lead-resident dialogue — use only the first eligible resident in the established priority order:**
 
-If Meera leads, she says:
-
-**MEERA:** The photographs show where people pause and where they move through. It is easier to talk about the space when we can see how it is being used.
-
-If Devika leads, she says:
-
-**DEVIKA:** We have enough to review the arrangement. We should record what worked and leave the parts that need adjustment open.
+- **Ananya leads:**  
+  **ANANYA:** We have seen how people use it. Now we can adjust the layout around the clear path and the places where people actually pause.
+- **Meera leads:**  
+  **MEERA:** The photographs show where people pause and where they move through. It is easier to talk about the space when we can see how it is being used.
+- **Devika leads:**  
+  **DEVIKA:** We have enough to review the arrangement. We should record what worked and leave the parts that need adjustment open.
 
 When the relevant household-memory flag is set, one brief observation may recall what that resident previously contributed. These are memories of earlier conversations, not evidence that the resident is physically present now or that Candy attended an optional scene.
 
@@ -5166,7 +5169,9 @@ If no eligible resident is present, show the four choice labels as Candy's priva
    - Meera: “That is all right. I can keep an eye on how the space changes without asking you to take responsibility.”  
    - Devika: “That is entirely fine. The residents can decide without assigning you a role.”
 
-The selected response does not become a binding decision. **If an eligible resident was present**, it changes what the residents agree to examine next. **If no eligible resident was present**, omit all four resident-led outcome paragraphs below; the choice records only Candy's private view and changes no resident action.
+The selected response does not become a binding decision. If an eligible resident was present, it changes what the residents agree to examine next.
+
+**Author-only fallback:** If no eligible resident was present, omit all four resident-led outcome paragraphs below; the choice records only Candy's private view and changes no resident action.
 
 - **If Candy kept the clear path as the first priority:** If Ananya is both known to Candy and present, she returns to the chalk line and adjusts the bench just enough to preserve the wider turn. If Meera is both known to Candy and present, she offers to photograph the layout from the same entrance point after that check, so the comparison shows the space rather than anyone using it. The resident-led next step remains a temporary review of the route while the bench is occupied.
 - **If Candy kept the shaded sitting place as a priority:** The bench remains beneath the tree for the next part of the trial. If Ananya is both known to Candy and present, she marks the walking edge around it and checks the turn from the entrance. If Meera is both known to Candy and present, she points out that the shade will move during the day, so the group should not treat one comfortable hour as proof that the position works at every hour.
@@ -5177,7 +5182,7 @@ The selected response does not become a binding decision. **If an eligible resid
 
 **If no eligible resident was present:** Skip the resident discussion and outcome summary entirely. I leave the square with my own preference still private. The trial remains whatever arrangement the residents had already put in place; my observation has not changed it, and I do not know what they will examine next.
 
-If an eligible resident was present, I step away while the conversation continues. A person crosses the square without stopping. Another sits beneath the tree. The place has not become a project that needs everyone to watch it. It is still part of the neighbourhood's ordinary day. If no eligible resident was present, I leave after observing the temporary arrangement on my own. Nothing I thought or noticed has changed the residents' next step.
+If an eligible resident was present, I step away while the conversation continues. A person crosses the square without stopping. Another sits beneath the tree. The place has not become a project that needs everyone to watch it. It is still part of the neighbourhood's ordinary day.
 
 **Continuity:** C2-12 is the existing second major shared-space choice. Lead priority is Ananya, then Meera, then Devika, but only among residents Candy has already met who are actually present. Pair dialogue requires both residents to be known and present. If none are eligible, keep the entire scene Candy-only and treat his choice as a private perspective that does not change the residents' next step. Household callbacks require their actual flags and must not imply optional-scene attendance. The selected resident-led outcome is reflected later by C2-14 only when Candy was present for and heard it; do not announce a final permanent layout here. Missing optional scenes must never be described as attended.
 
