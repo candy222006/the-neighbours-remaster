@@ -3711,7 +3711,10 @@ function renderHomeExploration(): void {
     button.className = 'home-room-hotspot' + (hotspot.id === selectedHomeHotspot ? ' is-selected' : '');
     button.style.left = hotspot.x + '%';
     button.style.top = hotspot.y + '%';
-    button.textContent = hotspot.name;
+    const inspectionFlag = 'home-inspected:' + room.id + ':' + hotspot.id;
+    const inspected = hotspot.id !== 'bedroom-wardrobe' && hotspot.actions.some(action => action.id === 'inspect') && state.flags.includes(inspectionFlag);
+    button.textContent = hotspot.name + (inspected ? ' · REMEMBERED' : '');
+    button.setAttribute('aria-label', hotspot.name + (inspected ? ', remembered from a previous visit' : ''));
     button.setAttribute('aria-pressed', String(hotspot.id === selectedHomeHotspot));
     button.addEventListener('click', () => {
       selectedHomeHotspot = hotspot.id;
@@ -3743,7 +3746,9 @@ function renderHomeExploration(): void {
   }
   const selected = room.hotspots.find(hotspot => hotspot.id === selectedHomeHotspot) ?? room.hotspots[0];
   if (!selected) return;
-  $('#home-hotspot-name').textContent = selected.name;
+  const selectedInspectionFlag = 'home-inspected:' + room.id + ':' + selected.id;
+  const selectedInspected = selected.id !== 'bedroom-wardrobe' && selected.actions.some(action => action.id === 'inspect') && state.flags.includes(selectedInspectionFlag);
+  $('#home-hotspot-name').textContent = selected.name + (selectedInspected ? ' · REMEMBERED' : '');
   $('#home-hotspot-detail').textContent = selected.detail;
   for (const action of selected.actions) {
     if (action.id === 'sleep' && getPeriodsUntilMorning(state.world.periodIndex) === 0) continue;
