@@ -4333,7 +4333,7 @@ If Ananya is both known to me and present, she checks the distance between the b
 
 If at least one eligible resident is present, the trial is discussed as an ordinary arrangement rather than a performance. People have come through at different hours. Some have stopped; others have crossed without looking at the bench. A person carrying a bag used the wider side. Someone else sat beneath the tree. The observations are useful because they are ordinary, not because every person has been asked to repeat the same movement.
 
-The first conversation still shapes how the group talks about the arrangement. If Candy suggested a temporary trial, the chalk marks and movable bench are visible reminders that the arrangement was never permanent. If he asked residents about practical inconvenience, the notes preserve the concerns in the words people used rather than rewriting them as a design brief. If he chose to observe without taking a side, the residents have continued the discussion without treating his absence as a problem.
+If an eligible resident is present, the first conversation still shapes how the group talks about the arrangement. If Candy suggested a temporary trial, the chalk marks and movable bench are visible reminders that the arrangement was never permanent. If he asked residents about practical inconvenience, the notes preserve the concerns in the words people used rather than rewriting them as a design brief. If he chose to observe without taking a side, the residents have continued the discussion without treating his absence as a problem.
 
 Where Ananya and Meera are both known to Candy and actually present, Ananya measures the gap beside the bench with the edge of her sketchbook. Meera watches a cyclist pass.
 
@@ -4353,7 +4353,7 @@ Where Meera and Devika are both known to Candy and actually present, Meera offer
 
 **MEERA:** Then the caption will say when it was taken and what was still being tested.
 
-If an eligible lead resident is present, they turn towards me. The question is not whether I can decide for everyone. It is what I think the residents should pay attention to before they settle the next version. If no eligible resident is present, omit all resident descriptions, dialogue and exchanges that require someone to be physically there. The scene remains my own observation of the temporary arrangement, and the major choice is private; it cannot be recorded as a recommendation heard by the residents or as a change to their next step.
+If an eligible lead resident is present, they turn towards me. The question is not whether I can decide for everyone. It is what I think the residents should pay attention to before they settle the next version. If no eligible resident is present, omit all resident-present narration, dialogue and exchanges from the discussion below. The scene remains Candy-only until its private-choice close. The scene remains my own observation of the temporary arrangement, and the major choice is private; it cannot be recorded as a recommendation heard by the residents or as a change to their next step.
 
 If Ananya leads, she says:
 
@@ -4457,7 +4457,7 @@ The selected response does not become a binding decision. **If an eligible resid
 
 If an eligible resident was present, I step away while the conversation continues. A person crosses the square without stopping. Another sits beneath the tree. The place has not become a project that needs everyone to watch it. It is still part of the neighbourhood's ordinary day. If no eligible resident was present, I leave after observing the temporary arrangement on my own. Nothing I thought or noticed has changed the residents' next step.
 
-**Continuity:** C2-12 is the existing second major shared-space choice. Include only residents who are both met and actually present; if none are eligible, keep the scene Candy-only and treat his choice as a private perspective that does not change the residents' next step. Household callbacks require their actual flags and must not imply optional-scene attendance. The selected resident-led outcome is reflected later by C2-14 only when Candy was present for and heard it; do not announce a final permanent layout here. Missing optional scenes must never be described as attended.
+**Continuity:** C2-12 is the existing second major shared-space choice. Lead priority is Ananya, then Meera, then Devika, but only among residents Candy has already met who are actually present. Pair dialogue requires both residents to be known and present. If none are eligible, keep the entire scene Candy-only and treat his choice as a private perspective that does not change the residents' next step. Household callbacks require their actual flags and must not imply optional-scene attendance. The selected resident-led outcome is reflected later by C2-14 only when Candy was present for and heard it; do not announce a final permanent layout here. Missing optional scenes must never be described as attended.
 
 ## C2-14 — The week turns over
 
