@@ -1558,7 +1558,7 @@ Ajja pauses on his way down the hall.
 
 **AJJA:** I was listening. I just didn't always understand why you were telling me the ending before I knew the beginning.
 
-Ajji laughs from the stairs. I look at the book in the drawer. I had not remembered that habit until she mentioned it. Maybe I liked knowing it was there, something familiar I could take out when the visit was nearly over. This time I have put it away on the first night I felt like reading it. That does not make the stay permanent, and it does not mean I have to decide how long I belong here. It is only a book in a drawer, where I can find it tomorrow.
+Ajji laughs from the stairs. I remember taking the book out of the bag and putting it in the drawer beside the folded clothes. I look at it there now. I had not remembered that habit until she mentioned it. Maybe I liked knowing it was there, something familiar I could take out when the visit was nearly over. This time I have put it away on the first night I felt like reading it. That does not make the stay permanent, and it does not mean I have to decide how long I belong here. It is only a book in a drawer, where I can find it tomorrow.
 
 The laptop is still in its sleeve. I take it out and set it on the desk, more out of habit than a plan. A science video I saved earlier is paused halfway through an explanation of gravity assists. I rewind a few seconds because I missed the diagram while reading the captions. The presenter explains how a spacecraft can change its path by passing a planet, using the planet's motion rather than carrying all the fuel it would otherwise need.
 
@@ -6701,15 +6701,15 @@ There is no publication plan, client delivery or request for approval. The essay
 **Cast:** Candy; Ajja and Ajji may be heard elsewhere in the house.  
 **Mainline role:** Pay off the book memory from C2-62 with a small personal action. Candy makes room for an ordinary routine without deciding how long he will stay or turning the room into a permanent claim.
 
-The book is still in the bag.
+The book is still where I left it.
 
-I find it when I open the bag to put away a few things. It is lying where I left it, with the cover facing down and the bookmark tucked near the middle. The drawer has collected a few other things since then: a folded receipt, a spare cable and a pen I thought I had lost.
+I find it when I go to put away a few things. It is lying where I left it, with the cover facing down and the bookmark tucked near the middle. The drawer has collected a few other things since then: a folded receipt, a spare cable and a pen I thought I had lost.
 
 I take the book out and sit on the edge of the bed. The bookmark has not moved much. I read the first few lines on the page, then turn back a little because I cannot remember exactly where I stopped.
 
 The room is quiet. From somewhere downstairs I hear Ajji moving a vessel across the kitchen counter. A cupboard closes. Ajja says something I cannot make out, and she answers without raising her voice.
 
-I look at the desk. There is enough space on the shelf beside the books already there. I could put this one back in the bag and take it out whenever I want. It would be easy to leave it where it has been.
+I look at the desk. There is enough space on the shelf beside the books already there. I could put this one away again and take it out whenever I want. It would be easy to leave it where it has been.
 
 Instead, I clear a small space between two other books and set it there.
 
@@ -6719,7 +6719,7 @@ I pick it up once more and check the bookmark. I have not finished it. There is 
 
 If I attended C2-62, I remember Ajja's story about how I used to bring the book packed and only open it near the end of a visit.
 
-If I missed C2-62, omit that memory and keep only the present fact that I have kept this book in the bag for most of the stay.
+If I missed C2-62, omit that memory; the book remains in the bag. If I attended C2-62, it is in the drawer where I put it after the family conversation. The body uses neutral 'where I left it' wording so either state works. In both paths, I move it to the shelf without deciding to extend my stay.
 
 I go downstairs with the book in my hand. Ajji is at the kitchen counter, and Ajja is reading near the veranda door.
 
@@ -6751,7 +6751,7 @@ She gives him a look, then returns to the kitchen. The exchange is ordinary, and
 
 I take the book back upstairs and leave it on the shelf. My charger is still on the bedside table, where I left it. I pick it up and plug in my phone.
 
-The room has not changed in any large way. The suitcase is still in the corner. The desk is still the same desk. The book is simply no longer in the bag.
+The room has not changed in any large way. The suitcase is still in the corner. The desk is still the same desk. The book is simply no longer tucked away.
 
 I sit down for a few minutes and read another page. I stop when I reach the end of the section, place the bookmark between the pages and return the book to the shelf.
 
@@ -6874,7 +6874,7 @@ If I spent the morning at Corner Café, I remember a quiet conversation with the
 
 **C2-84 book-shelf callback — include only if Candy attended C2-84; otherwise omit this paragraph:**
 
-If I moved the book from the drawer to the shelf, I remember that I had not finished it and did not need to finish it that morning. It was a small choice to make room for something I wanted to keep reading, not a promise to stay.
+If I moved the book onto the shelf, I remember that I had not finished it and did not need to finish it that morning. It was a small choice to make room for something I wanted to keep reading, not a promise to stay.
 
 **C2-76 Sahana Pharmacy callback — include only if Candy attended C2-76; otherwise omit this paragraph:**
 
