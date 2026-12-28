@@ -86,7 +86,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Fri 26 Jun, morning | C2-47 | Green path; Meera | Truthful editorial selection; no unconsented passer-by is used. |
 | Fri 26 Jun, afternoon | C2-36 | Shared-space area; Candy | Approach the trial as an ordinary user, not an organiser. |
 | Fri 26 Jun, evening | C2-21 | Shetty home; Kiran | Distinguish an observation from a professional inspection or promise. |
-| Sat 27 Jun, morning | C2-60 | Shetty home; Isha | Isha returns to her own visual-communication coursework, distinct from the neighbourhood notice. |
+| Sat 27 Jun, morning | C2-60 | Shetty home; Isha and Deepa | Isha returns to her own visual-communication coursework; Deepa offers a non-designer, motherly first impression without taking ownership of the design. |
 | Sat 27 Jun, afternoon | C2-12 | Town square; eligible met residents | Existing trial anchor; retain four distinct participation outcomes. |
 | Sat 27 Jun, evening | C2-37 | Nayak home; Tara | A modest post-rehearsal reflection; Tara chooses when to stop revising. |
 | Sun 28 Jun, morning | C2-28 morning segment | Green path; Meera where available | Optional quiet-view route. It may be missed without blocking the afternoon segment. |
@@ -174,7 +174,7 @@ The scene windows were checked against the current resident schedule in `src/wor
 - C2-28 morning: Meera is at the green path Sunday morning. C2-41 alternate: Deepa and Kabir are at the Shetty home Sunday morning. C2-32: Ajja and Ajji are at home Sunday evening.
 - C2-04: Ajji is at home during the selected Tuesday, Wednesday or Friday evening optional window.
 
-C2-57 is a phone conversation with Lakshmi and Nandini; neither needs to be physically present in the neighbourhood. C2-59 is a Meera scene on the green path Wednesday morning. C2-60 is Isha at the Shetty home Saturday morning. C2-58 is at the Nayak home on Saturday evening, when Rohan is scheduled to be there. It does not set any of the optional multi-stage family-call flags. The Candy-only observation scenes C2-23, C2-24, C2-25, C2-29 and C2-36 do not require a named resident to be present.
+C2-57 is a phone conversation with Lakshmi and Nandini; neither needs to be physically present in the neighbourhood. C2-59 is a Meera scene on the green path Wednesday morning. C2-60 is Isha and scheduled Deepa at the Shetty home Saturday morning. C2-58 is at the Nayak home on Saturday evening, when Rohan is scheduled to be there. It does not set any of the optional multi-stage family-call flags. The Candy-only observation scenes C2-23, C2-24, C2-25, C2-29 and C2-36 do not require a named resident to be present.
 
 **Resolver caution:** schedule presence is not the same as event availability. `getCharacterArcEvent` returns the first matching event in a fixed priority chain, so the eventual integration must test every mainline scene against higher-priority personal arcs. In particular, combined-cast screenplay scenes must not assume that two independent character events can both win the same resolver slot. Move or combine events deliberately rather than suppressing an unfinished character arc.
 
@@ -223,7 +223,7 @@ C2-59 is a Wednesday-morning green-path scene about Meera responding to a client
 
 ## 14. Isha's independent coursework — C2-60
 
-C2-60 follows C2-22 but is not another notice-design scene. Isha returns to her own visual-communication coursework and tests how a page reads from a distance. If C2-22 was seen, she may carry forward the lesson about first impressions; the assignments remain separate. Isha owns the design and final submission. Kabir is not present in this Saturday-morning scene because his schedule does not place him at home in that window.
+C2-60 follows C2-22 but is not another notice-design scene. Isha returns to her own visual-communication coursework and tests how a page reads from a distance. Deepa is also scheduled at Shetty home on Saturday morning; she offers a non-designer reading of the page and a brief mother-daughter exchange, but Isha owns the design and final submission. If Candy missed C2-42, C2-60 can supply Deepa's first-meeting recovery. If C2-22 was seen, Isha may carry forward the lesson about first impressions; the assignments remain separate. Kabir is not present because his schedule does not place him at home in that window.
 
 
 ## C2-61 — Meera's independent monsoon photo essay
@@ -316,7 +316,7 @@ Current selected-branch route estimates: **39,333 shortest / 39,657 representati
 | C2-47 Meera consent | If C2-17 was seen, use its one-line consent-method callback. | Use the concise method recap; if Meera is still unknown, C2-47 supplies the first-meeting recovery. |
 | C2-58 / C2-26 Rohan | C2-58 introduces Rohan if needed; C2-26 uses only the one callback matching the selected invitation outcome. | If C2-58 was missed, C2-26 omits the invitation callback and reuses the Rohan introduction only if still needed. No second group gathering is invented. |
 | C2-48 / C2-37 Tara | C2-48 introduces Tara if needed; C2-37 uses the attended callback. | C2-37 reuses the C2-48 introduction if still needed and gives a short recap of the rehearsal decision. |
-| C2-49 / C2-60 Isha | C2-49 introduces Isha if needed; C2-60 reuses it. C2-22 callback is used only if Isha actually spoke with Candy. | C2-60 supplies the first-meeting recovery; reading a notice while Isha was absent does not create shared knowledge. |
+| C2-49 / C2-60 Isha | C2-49 introduces Isha if needed; C2-60 reuses it. C2-22 callback is used only if Isha actually spoke with Candy. | C2-60 supplies the first-meeting recovery; reading a notice while Isha was absent does not create shared knowledge. |\n| C2-42 / C2-60 Deepa | C2-42 introduces Deepa if needed; C2-60 supplies a second recovery if C2-42 was missed and Deepa is present at home. | Use the familiar greeting if she is already known; do not repeat the introduction. |
 | C2-21 / C2-44 Kiran | C2-44 introduces Kiran if needed; C2-21 uses the earlier boundary callback. | If C2-44 was missed, C2-21 uses the one-sentence surface/cause distinction and does not claim prior discussion. |
 | C2-28 morning / afternoon | Full content sweep may include both independent visits; afternoon uses the selected C2-28 outcome. | If morning was missed but afternoon is attended, use the neutral noticeboard recap. If afternoon is missed, set no C2-28 outcome or memory. |
 | C2-61 / C3-02 Meera essay | C2-61 seeds the personal monsoon essay; later callbacks may recall it. | If C2-61 is missed, C3-02 introduces Meera's current project without claiming Candy saw the June prints. |
@@ -520,3 +520,8 @@ The current route counter passed in Verify game run **#2681** on screenplay/pars
 This count includes the C2-62 family midpoint, the consolidated C2-48 rehearsal scene, and the attended-only C2-28, C2-43 and C2-47 choice callbacks. It selects one branch at each of the seven major choices, pairs the C2-28 and C2-12 outcomes, carries the C2-58 invitation outcome into C2-26, and counts C2-28 afternoon only. It excludes optional C2-41/C2-63, the complete conditional first-meeting recovery paragraphs, author/continuity notes and everyday-activity outcomes.
 
 The route estimate assumes full attendance and full cast availability at the shared-space anchors. It is a selected-path text estimate, not a typical route or measured runtime. At 240 words per minute it is approximately **3 h 51 min**. The shortest path remains **16,539 words below** the approved 72,000-word lower target. The 5–6-hour Chapter Two target remains unmet; no playtime claim is made.
+
+
+## C2-60 household continuity addition — 28 December 2026
+
+C2-60 now includes Deepa, who is scheduled at Shetty home on Saturday morning. She gives Isha a non-designer first impression of the coursework and leaves the design decision entirely with her daughter. If C2-42 was missed, C2-60 can introduce Deepa using the existing `met-deepa-shetty` memory. This replaces the unnamed classmate's preview message with an existing household relationship; no new NPC, choice, flag, deadline or academic outcome is created.
