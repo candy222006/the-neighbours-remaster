@@ -7,9 +7,9 @@
 
 ## Current Chapter Two status — 28 December 2026
 
-This status block supersedes the historical Chapter Two estimates retained later in this document. PR #283 remains open, draft and unmerged. Exact-head Verify game run #2497 passed on current head `80abe0c8419aac7cafb6a7c2de8e42fd59b0d822`. Recent story changes give Meera's freelance-scope scene (C2-59) a concrete client response; ground Candy's science interest in C2-62; connect Ananya and Candy personally in C2-46; give Candy and Rohan a shared gaming-interest conversation in C2-26; add a sibling message from Arjun in C2-14; and remove unearned neutral leads from C2-01/C2-12. When no eligible resident is present, those choices are private and do not alter resident decisions. The seven major choices remain unchanged. No new NPC, contract, deadline, task, activity system, schedule or player responsibility is created.
+This status block supersedes the historical Chapter Two estimates retained later in this document. PR #283 remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`. The latest screenplay content includes C2-62's Candy/Ajja science exchange and the consolidated C2-48 Tara rehearsal scene, which removes repeated explanation while preserving her independent decision and the later C2-37 callback. The seven major choices and all existing presence/knowledge gates remain unchanged. No new NPC, location, choice, flag, schedule, task, system or Candy responsibility was added.
 
-No current selected-path word count or playtime is claimed. Historical parser figures below are superseded and must not be quoted as current. Recalculate against the exact current screenplay using the seven declared choices, valid conditional callbacks, C2-28 afternoon segment, and player-visible narration/dialogue only. Chapter Two remains the only active chapter; do not start Chapter Three before its story gates are met.
+A fresh selected-path recount of the current master screenplay gives **55,375 shortest / 55,413 representative / 55,498 longest words** across 40 required mainline entries. It assumes full attendance and full cast availability at C2-01/C2-12, selects one branch at each of seven major choices and one valid callback per conditional state, counts C2-28 afternoon only, and excludes C2-41/C2-63, first-meeting recoveries, author/continuity notes and everyday-activity outcomes. These are selected-path text estimates, not a typical playthrough or measured runtime. The shortest path remains **16,625 words below** the 72,000-word minimum. Chapter Two remains the only active chapter; do not start Chapter Three before its story gates are met.
 
 ## 1. Targets that govern the work
 
@@ -24,7 +24,7 @@ No current selected-path word count or playtime is claimed. Historical parser fi
 | Chapter | Current source evidence | What it measures | Route status |
 |---|---|---|---|
 | One — A Place to Stay | 264 beats; 23,654 all-branch words; 5,415 shortest declared path; 12,923 longest declared path | Executable Chapter One transition graph. Positive `requiresFlag` eligibility is not fully simulated by the structural graph metric. | Best current route metric, but still not proof every selectable player route has been simulated. |
-| Two — The Shape of Ordinary Days | 39 screenplay-designated main-story units. The screenplay has continued to change after the historical parser passes recorded below; their section totals and selected-path estimates are not current. | Current selected-path word count not claimed. Re-run the parser against the exact current screenplay after the active editorial batch, with seven choices, conditional callbacks, C2-28 afternoon only, and author-facing material excluded. | The approved 72,000–86,400-word player-facing target remains unverified. Do not use historical route estimates as current progress or duration claims. |
+| Two — The Shape of Ordinary Days | 40 required screenplay mainline entries; 55,375 / 55,413 / 55,498 shortest / representative / longest selected-path estimates. | Full-attendance/full-cast selected path with seven major choices and valid callbacks; excludes optional scenes and author-facing material. | The 72,000–86,400-word player-facing target remains unmet; not measured playtime or a typical route. |
 | Three — Beyond the Residential Lane | 16 designated main-story anchors; approximately 12,495 scene-body words. | All-branch screenplay body across designated anchors. | Not a shortest route; no runtime keys/resolver. |
 | Four — What We Make Room For | 13 designated main-story anchors; approximately 5,605 scene-body words. | All-branch screenplay body across designated anchors. | Not a shortest route; no runtime keys/resolver. |
 | Five — The Work Between Us | 8 designated main-story anchors; approximately 3,710 scene-body words. | All-branch screenplay body across designated anchors. | Not a shortest route; no runtime keys/resolver. |
@@ -37,7 +37,7 @@ No current whole-campaign route total is published here. The older mixed-basis d
 
 ## 3. Chapter Two is the largest immediate content gap
 
-Chapter Two remains the active narrative priority. Its 39 designated mainline units contain multiple exclusive branches, conditional callbacks, recovery text and author-facing notes. The historic counts preserved later in this file were produced by different parser passes and are superseded by subsequent screenplay edits; none is a current player-facing route count.
+Chapter Two remains the active narrative priority. Its 40 required mainline units contain multiple exclusive branches, conditional callbacks, recovery text and author-facing notes. The current selected-path estimate is 55,375 / 55,413 / 55,498 words under full-attendance/full-cast assumptions; the shortest remains 16,625 words below the 72,000-word minimum.
 
 The approved target remains **72,000–86,400 player-facing words**. The gap cannot be stated reliably until the current screenplay is parsed again using one consistent definition of player-visible text and the seven-choice route model. Do not turn the target into a quota for padding.
 
@@ -73,7 +73,7 @@ For every chapter:
 
 ## 6. Immediate next work
 
-**Classification completed:** the Chapter Two screenplay has 39 designated mainline units, 9 integrated legacy source sections and 3 genuinely optional/alternate sections. The current runtime still exposes some of the legacy source material as optional events; this remains an implementation reconciliation item, not a reason to double-count it in the route.
+**Classification completed:** the current master screenplay has 42 C2 section headings: 40 required mainline entries and two optional screenplay sections (C2-41 and C2-63). C2-28's morning segment is an optional alternate within a required scene. Older legacy runtime events remain implementation reconciliation material and must not be double-counted beside their consolidated screenplay versions.
 
 **Next narrative target:** complete a fresh parser-based Chapter Two route calculation including C2-61. Distinguish mandatory scenes, conditional mainline anchors, miss/recovery paths, mutually exclusive choice text, stage directions and author notes. Then expand the shortest coherent route where a distinct character or campaign progression is genuinely missing.
 
@@ -239,3 +239,8 @@ C2-12 now distinguishes a resident-led C2-01 conversation from a Candy-only obse
 ## C2-12 schedule protection — 28 December 2026
 
 The optional C2-07 / `c2-kabir-bridge` Shetty-home callback shares a Saturday-afternoon availability window with the C2-12 mainline square review in week three. The mainline C2-12 period takes priority; the optional callback remains missable and must not suppress or displace the trial. Do not move the mainline scene or force a second visit without a separately verified schedule window.
+
+
+## C2-48 route and story-quality update — 28 December 2026
+
+The latest editorial pass consolidated C2-48 after finding that the rehearsal problem and Tara's decision were explained twice. The scene now uses one listener test, one clear rehearsal question and a distinct moment of Tara's competitive humour. C2-37 remains the later payoff showing what the group actually heard and tried. No additional choice, scene, schedule or system was introduced. The route recount above includes this consolidation.
