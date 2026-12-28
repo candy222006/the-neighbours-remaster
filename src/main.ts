@@ -2594,13 +2594,15 @@ function load(): boolean {
   }
 }
 
-type SaveSlotDetails = { summary: string; updated: string };
+type SaveSlotDetails = { summary: string; updated: string; unreadable?: boolean };
 function getSaveSlotDetails(id: string): SaveSlotDetails | null {
-  const raw = localStorage.getItem(slotStorageKey(id));
-  if (!raw) return null;
   try {
+    const raw = localStorage.getItem(slotStorageKey(id));
+    if (!raw) return null;
     const candidate = JSON.parse(raw) as Record<string, unknown>;
-    if (typeof candidate.beatId !== 'string' || !story[candidate.beatId]) return { summary: 'Save data could not be read.', updated: 'UNKNOWN DATE' };
+    if (typeof candidate.beatId !== 'string' || !story[candidate.beatId]) {
+      return { summary: 'Save data could not be read.', updated: 'UNKNOWN DATE', unreadable: true };
+    }
     let summary: string;
     if (candidate.mode === 'free-roam') {
       const world = reconcileWorldCalendar(normalizeWorldState(candidate.world));
@@ -2614,7 +2616,7 @@ function getSaveSlotDetails(id: string): SaveSlotDetails | null {
       : 'LEGACY SAVE';
     return { summary, updated };
   } catch {
-    return { summary: 'Save data could not be read.', updated: 'UNKNOWN DATE' };
+    return { summary: 'Save data could not be read.', updated: 'UNKNOWN DATE', unreadable: true };
   }
 }
 
@@ -2854,7 +2856,7 @@ function renderSaveSlots(): void {
     const name = document.createElement('strong');
     name.textContent = id.toUpperCase();
     const status = document.createElement('small');
-    status.textContent = current ? 'ACTIVE' : details ? 'SAVED' : 'EMPTY';
+    status.textContent = current ? 'ACTIVE' : details?.unreadable ? 'UNAVAILABLE' : details ? 'SAVED' : 'EMPTY';
     heading.append(name, status);
     const summary = document.createElement('p');
     summary.textContent = details ? details.summary : 'No story saved in this slot.';
