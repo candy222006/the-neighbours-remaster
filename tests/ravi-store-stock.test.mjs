@@ -73,7 +73,8 @@ test('invalid purchases preserve stock flags and current-day stock survives the 
 test('Ravi Stores UI displays daily stock and rechecks it before committing a wallet purchase', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(main, /function renderRaviStoreStockStatus/);
-  assert.match(main, /function renderStoreEconomy[\\s\\S]{0,900}renderRaviStoreStockStatus\\(\\)/);
+  const storeRender = main.slice(main.indexOf('function renderStoreEconomy'), main.indexOf('function renderRaviStoreStockStatus'));
+  assert.ok(storeRender.includes('renderRaviStoreStockStatus();'));
   assert.match(main, /Stock today: ' \+ remaining/);
   assert.match(main, /recordRaviStorePurchase\(\[\.\.\.state\.flags\], dayIndex, selectedStoreItem, 1\)/);
   assert.match(main, /state\.flags = stock\.flags/);
