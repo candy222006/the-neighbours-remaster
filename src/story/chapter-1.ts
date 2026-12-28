@@ -458,11 +458,11 @@ export const chapterOneStory: Story = {
   },
   "wednesday-evening-detail": {
     speaker: "Srinivasa", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-tell-meera",
-    text: "He listens while I describe the walk and the route back towards the main road. “alli belagge jana jasti irtare. Evening hottige makkalu aata adtare.” I mention the photographer. “Meera irabeku. avalu belakannee hinbaalisuttaale,” he says. He asks whether she was working or simply taking pictures for herself. I admit I am not sure. “adu olleyadu. modala dinavee ellavannuu tilkollabekilla.” He returns to his newspaper, then asks whether I found the bakery. I tell him I have not gone in yet. He gives me a brief description of the side street and adds that the bakery changes its display depending on the day. “Your grandmother knows which things are fresh. Ask her before you buy too much.” He folds the page and asks whether I want to go there together later in the week. It is not a plan yet, only an idea left on the table."
+    text: "He listens while I describe the walk and the route back towards the main road. “alli belagge jana jasti irtare. Evening hottige makkalu aata adtare.” I mention the photographer. “Meera irabeku. avalu belakannee hinbaalisuttaale,” he says. He asks whether she was working or simply taking pictures for herself. I admit I am not sure. “adu olleyadu. modala dinavee ellavannuu tilkollabekilla.” He returns to his newspaper, letting the conversation settle around the walk and the person I noticed."
   },
   "wednesday-evening-places": {
-    speaker: "Srinivasa", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-end",
-    text: "He listens while I describe the route back towards the residential edge and the green strip behind the houses. “alli belagge jana jasti irtare. Evening hottige makkalu aata adtare.” He says the green path gives people a quieter way between the houses and the main road. I tell him the traffic faded as I got closer to the flowering hedge. He asks whether I found the bakery. I tell him I have not gone in yet. He gives me a brief description of the side street and adds that the bakery changes its display depending on the day. “Your grandmother knows which things are fresh. Ask her before you buy too much.” He folds the page and asks whether I want to go there together later in the week. It is not a plan yet, only an idea left on the table."
+    speaker: "Srinivasa", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-evening-bakery",
+    text: "He listens while I describe the route back towards the residential edge and the green strip behind the houses. “alli belagge jana jasti irtare. Evening hottige makkalu aata adtare.” He says the green path gives people a quieter way between the houses and the main road. I tell him the traffic faded as I got closer to the flowering hedge. He nods, then asks whether I found anything else worth remembering on the way back."
   },
   "wednesday-evening-quiet-extra": {
     speaker: "Saraswathi", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-quiet",
@@ -695,7 +695,7 @@ export const chapterOneStory: Story = {
     background: 'veranda',
     day: 'WEDNESDAY',
     period: 'EVENING',
-    next: 'wednesday-end',
+    next: 'wednesday-evening-bakery',
     text: 'avalaa? Meera olleya hudugi. yavaglu camera hidkondee oodaadtirtaale. He says it as a passing observation, not a biography.'
   },
   'wednesday-quiet': {
@@ -705,6 +705,14 @@ export const chapterOneStory: Story = {
     period: 'EVENING',
     next: 'wednesday-end',
     text: 'chennagide. nidhanavagi uru parichaya agutte. She asks whether I want coffee.'
+  },
+  "wednesday-evening-bakery": {
+    speaker: "Srinivasa",
+    background: "veranda",
+    day: "WEDNESDAY",
+    period: "EVENING",
+    next: "wednesday-end",
+    text: "He asks whether I found the bakery. I tell him I have not gone in yet. He gives me a brief description of the side street and says the display changes depending on the day. “Your grandmother knows which things are fresh. Ask her before you buy too much.” He folds the page and asks whether I would like to go there together later in the week. It is not a plan yet, only an idea left on the table."
   },
   'wednesday-end': {
     speaker: 'Narration',
