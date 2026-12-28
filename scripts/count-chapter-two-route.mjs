@@ -92,6 +92,7 @@ function stripAuthorText(id, scene) {
   const result = [];
   let inContinuity = false;
   let inFirstMeetingRecovery = false;
+  let recoveryContentStarted = false;
   let inHouseholdMemory = false;
   for (const line of scene) {
     if (id === "12" && line.startsWith("When the relevant household-memory flag")) {
@@ -103,11 +104,21 @@ function stripAuthorText(id, scene) {
       continue;
     }
     if (inFirstMeetingRecovery) {
-      if (line.trim() === "") inFirstMeetingRecovery = false;
+      if (line.trim() === "") {
+        if (recoveryContentStarted) {
+          inFirstMeetingRecovery = false;
+          recoveryContentStarted = false;
+        }
+        continue;
+      }
+      recoveryContentStarted = true;
       continue;
     }
+    if (/^\*\*(Provisional window|Location|Cast|Mainline role|Status):/.test(line)) continue;
     if (line.includes("First-meeting recovery")) {
       inFirstMeetingRecovery = true;
+      const inlineRecovery = line.match(/^\*\*[^*]*First-meeting recovery[^*]*\*\*:\s*(.*)$/);
+      recoveryContentStarted = inlineRecovery ? Boolean(inlineRecovery[1].trim()) : !line.startsWith("**");
       continue;
     }
     if (/^\*\*(Continuity|Continuity and consequence|Safe resume and continuity rules):/.test(line)) {
@@ -118,7 +129,6 @@ function stripAuthorText(id, scene) {
       if (/^---\s*$/.test(line)) inContinuity = false;
       continue;
     }
-    if (/^\*\*(Provisional window|Location|Cast|Mainline role|Status):/.test(line)) continue;
     if (/^#{1,4}\s/.test(line)) continue;
     if (line.startsWith("**If an eligible resident led the scene:**")) {
       const text = line.replace("**If an eligible resident led the scene:**", "").trim();
