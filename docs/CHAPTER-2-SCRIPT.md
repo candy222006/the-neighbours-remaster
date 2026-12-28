@@ -3626,13 +3626,9 @@ I ask whether she ever gets the quantity exactly right.
 
 **KAVYA:** No. If I get it right every day, I'll start believing I can predict people. That's when I'll make a ridiculous amount.
 
-She says the notes help her notice patterns, but she treats them as a record of what happened, not a promise about tomorrow. A busy morning can be followed by a quiet afternoon. A customer who asks for something may change their mind. Someone who never asks may come in looking for exactly that item. The best she can do is make a sensible batch and adjust when she has more information.
-
-The first tray has cooled enough to move. Kavya checks one bun, breaks it open and looks at the centre. She is satisfied with the texture. She does not offer me a sample as though I am a judge; she is checking the bake for herself.
+The first tray has cooled enough to move. Kavya breaks one bun open, checks the centre and sets it on a small plate.
 
 **KAVYA:** This one is right. The next batch might need a little less time because the oven is holding heat.
-
-She sets the bun on a small plate and turns it once, checking the underside as well as the top. The colour is even, but she presses the edge lightly with one finger before deciding it is ready. The centre springs back. She seems satisfied, though she does not put the plate away immediately.
 
 **CANDY:** You check every batch like that?
 
@@ -3650,8 +3646,6 @@ I ask whether customers notice the difference.
 
 She puts the checked bun aside for herself and wipes the small plate. The work returns to its ordinary pace. She has made one adjustment because she saw something, not because a customer demanded a different product.
 
-She makes a note and turns back to the counter. The smaller batch is underway, but she has not built the rest of the afternoon around one customer's request. If the customer returns, there may be buns. If not, the quantity is still reasonable for the people who usually come by.
-
 The light outside changes before I reach the door. A thin grey band moves across the window, then the first heavy drops strike the awning. The sound grows quickly, turning the street into a soft blur of water and moving leaves. Kavya glances towards the entrance and shifts the tray farther from the open side of the counter. She does it without rushing; the rain is sudden, but she has seen this kind of afternoon before.
 
 **KAVYA:** There it is. The sky waited until I started the next batch.
@@ -3664,9 +3658,7 @@ The air inside changes. The warmth near the oven is still there, but the open do
 
 **KAVYA:** The rain doesn't change the recipe. The air can change how the dough behaves. I watch it, then decide whether it needs more time.
 
-She presses one fingertip lightly into the dough and watches how quickly the mark settles. She says the timer gives her a useful reminder, but it cannot tell her whether the dough is ready. On a dry afternoon, the same mixture might rise at a different pace. She has learned to look at the surface and feel the texture instead of forcing every batch to follow the same minute.
-
-**KAVYA:** If I keep changing the recipe every time the weather changes, I'll never know what actually helped. First I check what the dough is doing. Then I change one thing if I need to.
+She presses one fingertip lightly into the dough and watches how quickly the mark settles. **KAVYA:** If I keep changing the recipe every time the weather changes, I'll never know what actually helped. First I check what the dough is doing. Then I change one thing if I need to.
 
 She leaves the tray where it is and closes the oven door. The rain is loud enough that the customer outside has to lean closer when asking whether the buns are ready. Kavya tells her they need a little longer. The customer says she can wait under the awning for a few minutes, then asks whether she should come back later.
 
