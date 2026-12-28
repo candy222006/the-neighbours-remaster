@@ -23,7 +23,12 @@ test('sleep is offered in the evening and night only, ending at the next morning
 
 test('overnight advancement crosses the weekly boundary through the shared world clock', async () => {
   const sleep = await loadModule('src/world/sleep.ts');
-  const daily = await loadModule('src/world/daily-loop.ts');
+  const dailySource = await readFile(new URL('../src/world/daily-loop.ts', import.meta.url), 'utf8');
+  const standaloneDailySource = dailySource.replace("import { isKnownTownLocation } from './places';", 'const isKnownTownLocation = () => true;');
+  const dailyJavascript = ts.transpileModule(standaloneDailySource, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  const daily = await import('data:text/javascript;base64,' + Buffer.from(dailyJavascript).toString('base64'));
   const start = { ...daily.DEFAULT_WORLD_STATE, week: 1, dayIndex: 6, periodIndex: 2 };
   let next = start;
   for (let index = 0; index < sleep.getPeriodsUntilMorning(start.periodIndex); index += 1) {
