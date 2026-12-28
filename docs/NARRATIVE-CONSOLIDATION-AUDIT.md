@@ -1,3 +1,11 @@
+## C2-79 Ananya bridge callback gate — 29 December 2026
+
+C2-79's café conversation also assumed Candy knew about the children's bridge project. Added a fallback for players who missed both C2-46 and C2-77: Ananya introduces the paper-bridge school project before discussing the road extension. If either earlier scene was attended, the existing callback remains. The children remain unnamed and the conversation does not make Candy a helper.
+
+Added a regression assertion. No selected-path count change.
+
+---
+
 ## C2-77 paper-bridge knowledge gate — 29 December 2026
 
 C2-77 previously opened with Candy asking whether the paper bridge had survived, which assumed he heard the offscreen C2-46 call. Added a missed-scene alternative: Ananya explains the children's school project and Candy asks what they are testing. The attended path retains the existing callback. The children remain unnamed and Candy remains a guest, not a helper or supervisor.
