@@ -2216,6 +2216,7 @@ function renderStoreEconomy(): void {
     const item = raviStoreItems.find(candidate => candidate.id === id) ?? PHARMACY_PRODUCTS.find(candidate => candidate.id === id) ?? MARKET_PRODUCTS.find(candidate => candidate.id === id);
     return (item?.name ?? id) + ' × ' + count;
   }).join(' · ') : 'Empty';
+  renderRaviStoreStockStatus();
 }
 
 function renderRaviStoreStockStatus(): void {
@@ -2229,7 +2230,6 @@ function renderRaviStoreStockStatus(): void {
   const buyButton = $<HTMLButtonElement>('#store-buy-button');
   buyButton.textContent = remaining > 0 ? 'BUY FOR ₹' + item.price : 'SOLD OUT TODAY';
   buyButton.disabled = state.economy.wallet < item.price || remaining <= 0;
-  renderRaviStoreStockStatus();
 }
 
 function renderInventory(): void {
