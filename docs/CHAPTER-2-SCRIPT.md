@@ -167,8 +167,8 @@ The dates below are intended anchors. During implementation, availability window
 | Mon 29 Jun, afternoon | C2-66 — The first follow-through | Begin only the limited next step selected at C2-28; keep it temporary and resident-owned. |
 | Mon 29 Jun, evening | C2-80 — The reply to the report | Kiran receives acknowledgement of the paving report; only after the existing Kiran repair event. |
 | Tue 30 Jun, morning | C2-74 — The people who wait | Shankar and Basavaraj discuss public space from the perspective of people who wait and travel. |
-| Tue 30 Jun, evening | C2-69 — The version the group kept | Tara accepts a workable group arrangement without losing her own perspective. |
-| Tue 30 Jun, night | C2-57 — A call that isn't a report | Mainline family conversation with Amma and Nandini, separate from optional call stages; no visit date is promised. |
+| Tue 30 Jun, evening | C2-57 — A call that isn't a report | Mainline family conversation with Amma and Nandini, separate from optional call stages; no visit date is promised. |
+| Tue 30 Jun, night | C2-69 — The version the group kept | Tara accepts a workable group arrangement without losing her own perspective. |
 | Wed 1 Jul, morning | C2-76 — The label in small print | Sahana explains a product label patiently while protecting customers' privacy. |
 | Wed 1 Jul, evening | C2-83 — The folder she closes | Meera pauses her personal photo essay on her own terms; only after C2-61 is complete. |
 | Wed 1 Jul, night | C2-64 — The lane without lights | Brief power cut creates an ordinary shared neighbourhood moment; no emergency or new system. |
@@ -3728,12 +3728,12 @@ I say I will. Outside, the lane looks the same as it did when I entered, but I k
 
 ## C2-57 — A call that isn't a report
 
-**Provisional window:** Tuesday 30 June, night.  
+**Provisional window:** Tuesday 30 June, evening.  
 **Location:** Grandparents' home, in the sitting room or veranda.  
 **Cast:** Lakshmi (Amma) and Nandini by phone; Candy. Appa is not assumed to join the call.  
 **Mainline role:** Give the family relationship a substantial, accessible beat during the longer stay without turning the call into a daily status report. Let Amma and Nandini have their own lives and questions. This is separate from the optional multi-stage call arcs; it does not complete or replace any of those stages.
 
-The house has settled into its night-time quiet. Ajji is finishing something in the kitchen, and Ajja has taken his newspaper to the veranda. My phone lights up with Amma's name.
+The house has settled into its evening rhythm. Ajji is finishing something in the kitchen, and Ajja has taken his newspaper to the veranda. My phone lights up with Amma's name.
 
 I answer from the sitting room. Nandini is already beside her on the video call, leaning into the edge of the frame.
 
@@ -5415,13 +5415,13 @@ Isha gathers the remaining prints and places them in a folder. The page is not c
 
 She closes the folder. There is no deadline announcement or dramatic sense of completion. The work has moved forward because she made a decision, not because somebody else told her which version to choose.
 
-**Continuity and availability:** This scene follows C2-60's personal coursework. If C2-60 was missed, Isha briefly explains that she has been working on a visual composition for college; she does not assume Candy saw the three earlier prints. Candy must already have met Isha; if `met-isha` is absent, skip this home visit and omit the C2-14 callback. Saturday afternoon follows Isha's existing Saturday-morning print-test window; do not suppress that event. Isha owns the design and submission. No grade, deadline, portfolio decision, new character or academic system is created.
+**Continuity and availability:** This scene follows C2-60's personal coursework. If C2-60 was missed, Isha briefly explains that she has been working on a visual composition for college; she does not assume Candy saw the three earlier prints. Use the first-meeting recovery above only when `met-isha` is absent; do not repeat it if C2-49 or C2-60 was attended. Saturday afternoon follows Isha's existing Saturday-morning print-test window; do not suppress that event. Isha owns the design and submission. No grade, deadline, portfolio decision, new character or academic system is created.
 
 ---
 
 ## C2-69 — The version the group kept
 
-**Provisional window:** Tuesday 30 June, evening.
+**Provisional window:** Tuesday 30 June, night.
 
 **First-meeting recovery:** If Candy has not met Tara, she introduces herself before discussing rehearsal: **TARA:** I'm Tara. I live at the Nayak house. We've crossed paths, but I don't think we've properly met. Set the existing met-tara flag and first-meeting memory. Do not replay this introduction if C2-48 or C2-37 was attended.  
 **Location:** Nayak home.  
@@ -5480,7 +5480,7 @@ She folds the sheet again, more carefully this time. The revised marks remain vi
 
 She grins and takes the sheet towards her room. The group will play it again when they next meet. For now, Tara has accepted a shared version without pretending she never preferred her own.
 
-**Continuity:** This is a follow-up to Tara's own rehearsal process, not a neighbourhood-square decision. If C2-48 or C2-37 was missed, Tara supplies only the brief context needed to understand that the group has been testing a transition. Tuesday evening at Nayak home avoids Tara's existing Tuesday-evening café arc event and her Monday/Wednesday/Thursday-afternoon Chapter Two message window. No group member is physically present, no final performance is scheduled and no permanent music arrangement is locked.
+**Continuity:** This is a follow-up to Tara's own rehearsal process, not a neighbourhood-square decision. If C2-48 or C2-37 was missed, Tara supplies only the brief context needed to understand that the group has been testing a transition. Tuesday night at Nayak home follows Tara's existing Tuesday-evening café window, after she has returned home, and avoids her Monday/Wednesday/Thursday-afternoon Chapter Two message window. No group member is physically present, no final performance is scheduled and no permanent music arrangement is locked.
 
 ---
 
