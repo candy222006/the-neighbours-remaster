@@ -6185,6 +6185,8 @@ I leave with the sound of another paper fold behind me. The house is busy in its
 **Cast:** Kabir and Candy; Kiran may be nearby but does not take over the model.  
 **Mainline role:** Give Kabir a small, child-led continuation of his model-town idea. He finds a way to test the stop without making the whole road depend on one fixed answer.
 
+**First-meeting recovery:** If Candy has not met Kabir because C2-20 and optional C2-41 were both missed, Kabir introduces himself before showing the card: **KABIR:** I'm Kabir. I live here with my family. I don't think we've properly met. Set the existing `met-kabir` flag and first-meeting memory. Do not replay the introduction if either earlier scene was attended.
+
 Kabir has brought the cardboard town back to the table. The bus is beside the road, and a small rectangle of card lies near the open patch.
 
 He looks up when I arrive.
@@ -6259,7 +6261,7 @@ I look without touching. The small card is simple, and the sign is slightly croo
 
 He says it as though that is the best part. The model can change because he is still thinking about it. Nobody has asked him to finish it for the adults.
 
-**Continuity:** This is Kabir's own model-town project, not a design of the real square or a child-sized version of the residents' trial. Kiran asks questions but does not decide. If C2-20/C2-41 were missed, Kabir supplies enough context to make the current model understandable. No task, deadline or adult responsibility is created.
+**Continuity:** This is Kabir's own model-town project, not a design of the real square or a child-sized version of the residents' trial. Kiran asks questions but does not decide. If C2-20 and optional C2-41 were both missed, use the first-meeting recovery and existing `met-kabir` memory before the model conversation; otherwise do not replay the introduction. If C2-20 was missed, Kabir supplies enough context to make the current model understandable without claiming Candy saw an earlier version. No task, deadline or adult responsibility is created.
 
 ---
 
