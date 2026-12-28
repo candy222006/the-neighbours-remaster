@@ -1,0 +1,252 @@
+#!/usr/bin/env node
+/**
+ * Reproducible player-facing word-count estimate for Chapter Two.
+ * Run from the repository root: node scripts/count-chapter-two-route.mjs
+ *
+ * This editorial count models all 40 required screenplay entries as attended,
+ * assumes all three eligible residents are known/present at C2-01 and C2-12,
+ * selects one branch at each of seven major choices, and follows attended
+ * callbacks. C2-28 morning and optional C2-41/C2-63 are excluded.
+ */
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
+
+const file = resolve(process.argv[2] ?? "docs/CHAPTER-2-SCRIPT.md");
+const source = readFileSync(file, "utf8");
+const lines = source.split(/\r?\n/);
+const REQUIRED = [
+  "15","29","16","17","19","25","23","24","20","62","22","26","36","21",
+  "37","28","32","42","43","44","45","46","47","48","49","50","51","52",
+  "53","54","55","56","57","58","59","60","61","01","12","14"
+];
+const wordCount = (value) =>
+  (value.match(/[\p{L}\p{N}]+(?:['’][\p{L}\p{N}]+)?/gu) ?? []).length;
+const headings = [];
+for (let i = 0; i < lines.length; i++) {
+  const match = lines[i].match(/^## C2-(\d{2}) —/);
+  if (match) headings.push({ id: match[1], index: i });
+}
+function section(id) {
+  const matches = headings.filter((item) => item.id === id);
+  if (matches.length !== 1) throw new Error("Expected one C2-" + id + " heading; found " + matches.length + ".");
+  const start = matches[0].index;
+  let end = lines.length;
+  for (let i = start + 1; i < lines.length; i++) {
+    if (/^## /.test(lines[i])) { end = i; break; }
+  }
+  return lines.slice(start, end);
+}
+for (const id of REQUIRED) section(id);
+
+function branchGroup(scene, marker, itemPattern) {
+  const markerIndex = scene.findIndex((line) => line.includes(marker));
+  if (markerIndex < 0) throw new Error("Missing branch marker: " + marker);
+  let start = markerIndex + 1;
+  while (start < scene.length && !itemPattern.test(scene[start])) start++;
+  if (start >= scene.length) throw new Error("No branches found after: " + marker);
+  const starts = [];
+  let end = scene.length;
+  for (let i = start; i < scene.length; i++) {
+    if (itemPattern.test(scene[i])) starts.push(i);
+    if (starts.length && scene[i].trim() === "" &&
+        scene[i + 1] && !/^\s/.test(scene[i + 1]) &&
+        !itemPattern.test(scene[i + 1])) { end = i; break; }
+  }
+  if (starts.length < 2) throw new Error("Expected multiple branches after: " + marker);
+  return {
+    start: starts[0],
+    end,
+    branches: starts.map((position, index) =>
+      scene.slice(position, index + 1 < starts.length ? starts[index + 1] : end))
+  };
+}
+function branchIndex(groups, mode) {
+  const scores = groups[0].branches.map((_, index) => ({
+    index,
+    words: groups.reduce((sum, group) => sum + wordCount(group.branches[index].join("\n")), 0)
+  })).sort((a, b) => a.words - b.words);
+  if (mode === "shortest") return scores[0].index;
+  if (mode === "longest") return scores.at(-1).index;
+  return scores[Math.floor((scores.length - 1) / 2)].index;
+}
+function replaceBranch(scene, group, index) {
+  return [...scene.slice(0, group.start), ...group.branches[index], ...scene.slice(group.end)];
+}
+function apply(scene, marker, pattern, mode, forcedIndex = null) {
+  const group = branchGroup(scene, marker, pattern);
+  const index = forcedIndex ?? branchIndex([group], mode);
+  return { scene: replaceBranch(scene, group, index), index };
+}
+function paired(sceneA, markerA, patternA, sceneB, markerB, patternB, mode) {
+  const a = branchGroup(sceneA, markerA, patternA);
+  const b = branchGroup(sceneB, markerB, patternB);
+  if (a.branches.length !== b.branches.length) throw new Error("Paired branch counts differ: " + markerA + " / " + markerB);
+  const index = branchIndex([a, b], mode);
+  return {
+    a: replaceBranch(sceneA, a, index),
+    b: replaceBranch(sceneB, b, index),
+    index
+  };
+}
+function stripAuthorText(id, scene) {
+  const result = [];
+  let inContinuity = false;
+  for (const line of scene) {
+    if (/^\*\*(Continuity|Continuity and consequence|Safe resume and continuity rules):/.test(line)) {
+      inContinuity = true;
+      continue;
+    }
+    if (inContinuity) {
+      if (/^---\s*$/.test(line)) inContinuity = false;
+      continue;
+    }
+    if (/^\*\*(Provisional window|Location|Cast|Mainline role|Status):/.test(line)) continue;
+    if (/^#{1,4}\s/.test(line)) continue;
+    if (line.includes("First-meeting recovery")) continue;
+    if (/^Do not include both lines\.?$|^Do not combine the two paths\.?$|^Do not use the callback merely/.test(line)) continue;
+    if (id === "26" && line.startsWith("If Candy missed C2-58")) continue;
+    if (id === "01" && (
+      line.startsWith("The lead is selected only") ||
+      line.startsWith("If no eligible resident is present, show the three choice labels") ||
+      line.startsWith("If no eligible resident is present, omit")
+    )) continue;
+    if (id === "12" && (
+      line.startsWith("If C2-01 was Candy-only") ||
+      line.startsWith("If no eligible resident is present, show the four choice labels") ||
+      line.startsWith("If no eligible resident is present, omit") ||
+      line.startsWith("When the relevant household-memory flag") ||
+      line.startsWith("The selected response does not become a binding decision")
+    )) continue;
+    if (id === "14" && (
+      line.startsWith("If I attended the first conversation but missed the later trial") ||
+      line.startsWith("This is a single closing acknowledgement")
+    )) continue;
+    result.push(line);
+  }
+  return result;
+}
+function countRoute(mode, ishaSpokeAtC222) {
+  const scenes = Object.fromEntries(REQUIRED.map((id) => [id, section(id)]));
+  const afternoon = scenes["28"].findIndex((line) => line.includes("### Afternoon segment"));
+  if (afternoon < 0) throw new Error("C2-28 afternoon segment not found.");
+  scenes["28"] = scenes["28"].slice(afternoon);
+
+  const c28 = paired(
+    scenes["28"], "CHOICE — What should the residents try next?", /^- \*\*/,
+    scenes["28"], "Conditional outcome — use only the paragraph matching", /^- \*\*/, mode
+  );
+  scenes["28"] = c28.a;
+  const c28b = branchGroup(scenes["28"], "Conditional outcome — use only the paragraph matching", /^- \*\*/);
+  scenes["28"] = replaceBranch(scenes["28"], c28b, c28.index);
+
+  const c12 = paired(
+    scenes["12"], "MAJOR PLAYER CHOICE — C2-12", /^\d+\. \*\*/,
+    scenes["12"], "The selected response does not become a binding decision", /^- \*\*/, mode
+  );
+  scenes["12"] = c12.a;
+  const c12b = branchGroup(scenes["12"], "The selected response does not become a binding decision", /^- \*\*/);
+  scenes["12"] = replaceBranch(scenes["12"], c12b, c12.index);
+
+  const c58 = paired(
+    scenes["58"], "CHOICE — What do you suggest he changes?", /^- \*\*/,
+    scenes["26"], "C2-58 callback — display exactly one line", /^- /, mode
+  );
+  scenes["58"] = c58.a;
+  scenes["26"] = c58.b;
+
+  for (const [id, marker, pattern] of [
+    ["01", "MAJOR PLAYER CHOICE — C2-01", /^\d+\. \*\*/],
+    ["43", "CHOICE — What should the draft make clear first?", /^- \*\*/],
+    ["47", "CHOICE — What should she do with the third print?", /^- \*\*/],
+    ["60", "CHOICE — How do you look at the three versions?", /^- \*\*/]
+  ]) {
+    scenes[id] = apply(scenes[id], marker, pattern, mode).scene;
+  }
+
+  // Earlier mainline scenes are attended on this full-route estimate.
+  for (const [id, marker] of [
+    ["21", "C2-44 callback — use exactly one path"],
+    ["37", "C2-48 callback — use exactly one path"],
+    ["47", "Consent-method callback — use exactly one path"],
+    ["47", "Isha design-thinking callback — use exactly one path"]
+  ]) scenes[id] = apply(scenes[id], marker, /^- \*\*/, mode, 0).scene;
+
+  scenes["60"] = apply(
+    scenes["60"],
+    "C2-22 knowledge callback — use exactly one path",
+    /^- \*\*/,
+    mode,
+    ishaSpokeAtC222 ? 0 : 1
+  ).scene;
+
+  scenes["57"] = apply(
+    scenes["57"],
+    "PROLOGUE CONTINUITY — USE ONLY THE RECORDED MOTIVATION",
+    /^- /,
+    mode
+  ).scene;
+
+  // C2-14 remembers only the C2-12 outcome selected above.
+  const closeIndex = scenes["14"].findIndex((line) => line.startsWith("I think about the square."));
+  if (closeIndex >= 0) {
+    const line = scenes["14"][closeIndex];
+    const clauses = [
+      "If I kept the clear path as the first priority,",
+      "If I prioritised the shaded sitting place,",
+      "If I asked to compare both layouts on different days,",
+      "If I stayed out of the decision,"
+    ];
+    const starts = clauses.map((clause) => line.indexOf(clause));
+    const candyOnly = line.indexOf("If I completed C2-12 as a Candy-only");
+    if (starts.some((position) => position < 0) || candyOnly < 0) {
+      throw new Error("C2-14 reflection no longer matches the C2-12 route contract.");
+    }
+    const end = starts[c12.index + 1] ?? candyOnly;
+    scenes["14"][closeIndex] = line.slice(0, starts[0]) + line.slice(starts[c12.index], end);
+  }
+
+  const authorMarkers = [
+    "Conditional outcome — use only the paragraph matching",
+    "Consent-method callback — use exactly one path",
+    "Isha design-thinking callback — use exactly one path",
+    "C2-22 knowledge callback — use exactly one path",
+    "C2-44 callback — use exactly one path",
+    "C2-48 callback — use exactly one path",
+    "C2-58 callback — display exactly one line",
+    "PROLOGUE CONTINUITY — USE ONLY THE RECORDED MOTIVATION"
+  ];
+  let total = 0;
+  const perScene = [];
+  for (const id of REQUIRED) {
+    const cleaned = stripAuthorText(id, scenes[id]).filter((line) =>
+      !authorMarkers.some((marker) => line.includes(marker)) &&
+      !line.startsWith("If Candy's opening motivation flag is present")
+    );
+    const words = wordCount(cleaned.join("\n"));
+    total += words;
+    perScene.push({ id: "C2-" + id, words });
+  }
+  return { words: total, perScene, selected: { c228: c28.index, c212: c12.index, c258: c58.index } };
+}
+const results = [];
+for (const ishaSpokeAtC222 of [false, true]) {
+  results.push({
+    ishaSpokeAtC222,
+    shortest: countRoute("shortest", ishaSpokeAtC222),
+    representative: countRoute("representative", ishaSpokeAtC222),
+    longest: countRoute("longest", ishaSpokeAtC222)
+  });
+}
+console.log(JSON.stringify({
+  file,
+  requiredEntries: REQUIRED.length,
+  majorChoiceCount: 7,
+  assumptions: [
+    "All 40 required screenplay entries attended; C2-28 afternoon only.",
+    "All three eligible residents are known/present at C2-01 and C2-12.",
+    "One branch selected at each of seven major choices; C2-28/C2-12 outcomes and C2-58/C2-26 callback are paired.",
+    "Earlier mainline callbacks use their attended-scene path; C2-22/Isha presence is reported both ways.",
+    "Author/continuity notes, first-meeting recovery alternatives, optional C2-41/C2-63, and missed-scene paths are excluded."
+  ],
+  results
+}, null, 2));
