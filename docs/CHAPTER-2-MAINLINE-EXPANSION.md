@@ -1539,3 +1539,12 @@ C2-07 / `c2-kabir-bridge` is not Kabir's first meeting; it is a later optional w
 ## C2-60 household progression — 28 December 2026
 
 Deepa is scheduled at Shetty home on Saturday morning with Isha. C2-60 now includes a brief mother-daughter exchange in which Deepa gives a non-designer first impression of Isha's independent coursework and leaves the final decision to Isha. The unnamed classmate preview message was replaced by this existing household relationship. C2-60 also supplies Deepa's first-meeting recovery if C2-42 was missed, using the existing `met-deepa-shetty` memory. No new NPC, choice, flag, deadline or academic outcome was added.
+
+
+## Chapter Two continuity and local-voice pass — 28 December 2026
+
+- Corrected the C2-46 scene-index label and C2-51 continuity note: C2-46 is Ananya's client-room follow-up and personal exchange with Candy, not a shared-square drawing or resident-trial scene. The chronological progression is C2-51 to C2-46.
+- Grounded Deepa's established school-administrator role in C2-42. The student drawings originate in a teacher-led classroom exercise and reach her through the school office; she checks permission before any use outside class. The drawings remain prompts for questions, not a public survey or vote.
+- Added a light, situational Kannada-English code-switching pass across the fourteen-day chapter in line with the current voice guide. Phrases are character-specific and conversational, not a fixed quota or repeated catchphrase.
+- C2-60 now includes a brief message between Isha and Tara about their separate creative work. It shows their existing friendship without making them collaborators, adding a shared project or introducing romance. Isha retains ownership of her coursework.
+- The seven major choices and existing route/presence/knowledge gates remain unchanged. No new NPC, location, schedule, task, system, persistent route flag or Candy responsibility was added.
