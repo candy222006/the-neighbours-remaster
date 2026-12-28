@@ -885,27 +885,19 @@ The first person shakes their head and lifts the bag again. They say they are on
 
 I notice how little has to happen for the edge of the square to become useful. The bench is still available, but it is not the answer to every pause. The tree gives someone a place to stand out of the way; the low wall gives another person somewhere to lean. The path remains open because neither person has to occupy its centre.
 
-I had been thinking of the bench as the obvious place to pause. The people beneath the tree make me reconsider that. A little shade, a view of the road or a moment to wait for someone can be enough. A person does not always need a seat.
-
 I stand near the tree and look towards the entrance. The bench is visible, but the path feels narrower because the tree and the seat line up. I move a little to the side. The route opens. From that position, the shaded strip is still available without making the walking line feel like a place where people have to queue.
 
 The person who stopped beneath the tree has already moved on. The square has not been rearranged, but I have noticed a use that would be easy to miss if I only looked at the furniture.
 
 I think about how a drawing might show a bench, a path and a tree as separate objects. It might not show the person who stops for twenty seconds, or the person who waits for someone without wanting to sit. Those moments are not dramatic enough to become a formal activity, but they are still part of how a public place works.
 
-I remain beneath the tree for another minute. The shade moves slowly across the paving. The open edge is useful without another seat being placed there: someone can wait for a call, adjust a bag or lean against the low wall without standing in the walking line.
-
 I take my phone out, then realise I have not been waiting for a message. It is only the habit of checking something whenever I stop moving. The screen is quiet. I put it away and let the minute continue without giving it another purpose.
-
-A few people pass along the path. One looks towards the bench, another crosses near the wall, and someone slows at the entrance to let a cyclist through. None of them seems to be deciding what the square should become. They are using what is already there, making small adjustments and carrying on with their day.
 
 I have been treating the visit as if I should be able to say what I did whenever I get home. I noticed the shade, watched two people pause and changed my own position to see the route differently. None of that needs to become a report. I can remember it without turning it into something I have to explain.
 
 The thought is small, but it lets me stay where I am for a little longer. I do not need to sit on the bench to justify being here, and I do not need to leave just because I have finished looking. The shade is enough for this moment. When I am ready, I can walk home.
 
 I consider whether the bench could move slightly. It might make the tree-side space feel less crowded, but it could also change how much shade reaches the seat. I do not know which trade-off would matter more at another hour. The square is too small to accommodate every use perfectly, but that does not mean every open patch needs a fixed purpose.
-
-A person approaches the bench, looks at it, then chooses the low wall instead. The bench is not the only place to stop, and the low wall is not always the best one. The square offers a few possibilities, each with its own limits.
 
 I leave without deciding what should be moved. The residents may later choose to keep the edge clear, adjust the bench or leave the arrangement as it is. A quiet evening has given me another way to look at the space, not a final recommendation.
 
