@@ -1914,3 +1914,7 @@ The two recurring tea-stall locals are now identified in Chapter One as **Shanka
 ## Tea-stall route continuity — 29 December 2026
 
 The first tea-stall scene no longer says Candy leaves before the follow-up conversation occurs. He takes his first sip while Shankar and Basavaraj continue their exchange, then finishes the tea and heads towards Ananya's garden at the end of the follow-up beat. A regression test guards the order and destination.
+
+## Tuesday shop-to-tea route verification — 29 December 2026
+
+A route regression now checks the full Tuesday chain: Ravi Stores → Candy's reply → Shopkeeper directions → shop follow-up → tea-stall choice → Shankar/Basavaraj exchange when tea is ordered → Ananya's garden. Declining tea still joins Ananya directly. The test also checks the speaker-specific response beats and both route destinations.
