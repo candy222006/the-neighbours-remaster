@@ -1,3 +1,9 @@
+## C2-84 Ajji dialogue attendance gate — 29 December 2026
+
+The book's physical location already varied correctly in C2-84: drawer if C2-62 was attended, bag if missed. Ajji's next line still referred unconditionally to the drawer. It now uses the drawer remark only on the attended-C2-62 path; if C2-62 was missed, she uses a location-neutral line. Added a regression assertion. The full-attendance dialogue is unchanged after the parser strips the attendance prefix, so no selected-path word-count delta.
+
+---
+
 ## C2-71 single-resident outcome clarification — 29 December 2026
 
 Refined the one-resident variation: the matching C2-28 outcome is reported by the present neighbour as a decision already reached through ordinary resident conversations, not staged as a live group exchange. The variation explicitly omits the disagreement, passerby exchange and both lines from the resident who preferred the original bench position. The player-facing observation sentence is now neutral enough to work whether one or several eligible residents are present.
