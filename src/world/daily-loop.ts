@@ -180,6 +180,13 @@ export function normalizeWorldState(value: unknown): WorldState {
   };
 }
 
+/** Reconcile legacy saved week/day data without discarding whichever date component is later. */
+export function reconcileWorldCalendar(state: WorldState): WorldState {
+  if (!state.started) return state;
+  const dayIndex = Math.max(state.dayIndex, (state.week - 1) * WORLD_DAYS.length);
+  return { ...state, dayIndex, week: Math.floor(dayIndex / WORLD_DAYS.length) + 1 };
+}
+
 export function currentWorldDay(state: WorldState): WorldDay {
   return WORLD_DAYS[state.dayIndex % WORLD_DAYS.length];
 }
