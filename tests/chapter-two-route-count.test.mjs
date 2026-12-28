@@ -27,7 +27,7 @@ test("Chapter Two route counter covers the required route and seven major choice
   for (const state of report.results) {
     for (const key of ["shortest", "representative", "longest"]) {
       assert.equal(state[key].perScene.length, 60);
-      assert.ok(state[key].words > 40000);
+      assert.ok(state[key].words > 65000);
     }
     const requiredIds = state.shortest.perScene.map((scene) => scene.id);
     assert.ok(requiredIds.includes("C2-01"));
@@ -60,6 +60,9 @@ test("C2-46 client-room callback is attendance-gated and kept distinct from the 
   const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
   assert.ok(screenplay.includes("**C2-46 client-room callback — include only if Candy attended C2-46; otherwise omit the following paragraph:**"));
   assert.ok(screenplay.includes("If I visited Ananya for the client-room follow-up"));
+  assert.ok(parser.includes('branchGroup(scenes["66"]'));
+  assert.ok(parser.includes('branchGroup(scenes["71"]'));
+  assert.ok(parser.includes("fullAttendancePrefixes"));
   assert.ok(parser.includes("**C2-46 client-room callback — include only if Candy attended C2-46; otherwise omit the following paragraph:**"));
   assert.match(matrix, /C2-46.*paper-bridge school project/);
   assert.match(matrix, /C2-46.*client-room/);
