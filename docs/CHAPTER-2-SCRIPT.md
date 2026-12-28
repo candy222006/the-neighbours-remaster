@@ -1399,18 +1399,6 @@ I continue towards the lane. The square is still being used: someone crosses nea
 
 The rain has changed the path for an hour. I can leave it at that.
 
-I stop beneath the edge of the awning before turning towards the lane. A thin line of water has gathered along the paving seam. It runs for a short distance, then breaks into separate drops where the surface becomes uneven. I watch it long enough to see that it is moving, but not long enough to know where it began or where it will end.
-
-A person comes out of the nearby doorway carrying a small cloth bag. They look towards the wet patch, then wait while a cyclist passes. When the path is clear, they take the wider side without stepping into the water. They do not look towards me or ask whether I know something about the surface. Their choice is ordinary and self-contained.
-
-I realise I had almost turned the passer-by's earlier question into a conversation about the condition of the path. They only wanted to know which side looked drier. I could answer that much from where I stood. Anything beyond it would have been a guess.
-
-The rain has made the route less comfortable, but it has also made the difference visible. On a dry afternoon, I might have walked straight through without noticing the shallow groove. Today I have to choose where to place my feet. That is an experience, not an assessment.
-
-I take one last look at the paving. The water is thinner now. If I come back later, it may have disappeared. If it rains again, the same place may look different. I don't know whether anyone needs to change anything. I don't need to decide that from a single walk.
-
-I turn towards the lane and continue home. The weather has given the afternoon a different shape, then carried on without waiting for me to understand it.
-
 **Continuity and consequence:** This is a Candy-only observation. Do not insert Ajja, Meera or another named resident into the scene; their schedules do not establish a conversation here. Candy may remember the temporary route difference, but the scene cannot set a drainage fault, safety assessment, repair or bench-move decision. Any later technical follow-up must come from an appropriate source.
 
 
@@ -2491,7 +2479,6 @@ She is not talking about a design drawing. She has noticed the light changing ac
 
 She points to the two pots. One would tolerate more sun than the other, but neither is suited to being left in a place where people might knock it over. She says a plant can make a corner pleasant, but it can also narrow a route if it is placed without thinking about how people pass.
 
-She takes the school folder back and opens it to a page with a few notes. One is about children having room to make choices. Another is about adults asking questions before deciding what a space is for. She does not show Candy the whole folder; it is her work, and she has not finished it. She has also kept a few drawings the students made during a classroom exercise. Their teacher had asked them to sketch a place where they like to wait; Deepa saw the pages when they came through the school office. One child drew the tree much larger than the bench; another left the open patch blank and wrote that it was where games could change. Deepa says the drawings are not a survey and cannot speak for every child. They have simply reminded her to ask what people use the space for before deciding what should be added.
 
 **CANDY:** Do you think the square needs a garden?
 
