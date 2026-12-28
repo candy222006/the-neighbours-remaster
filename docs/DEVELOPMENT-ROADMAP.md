@@ -6,7 +6,9 @@ PR #296, [Add invitation-gated family video-call scenes and call presentation](h
 
 PR #297, [Add a phone home screen and app launcher](https://github.com/candy222006/the-neighbours-remaster/pull/297), is merged to `main` as `90ff33bf86ce01ad82b3915b8aaa1ff55489cb83`. Exact-head Verify run #52208405087 passed all 588 automated tests, story/relationship validation, TypeScript checking and production build. The phone now opens to a responsive home screen with a launcher for all ten existing apps, a persistent HOME tab and day/period display sourced from the shared world clock. Opening from the top bar or bedroom hotspot starts at HOME; app tiles and tabs route to existing views without introducing duplicate state. No manual gameplay or Android-device test is claimed.
 
-PR #298, [Add state-derived indicators to phone app launcher](https://github.com/candy222006/the-neighbours-remaster/pull/298), implements the next technical phone slice on `mira/phase4-phone-app-indicators`: per-app counts for unread group messages, private/family messages, unseen neighbourhood posts, due calendar reminders and the combined Alerts inbox. The existing top-level phone badge now shares the same derived count helper; no duplicate state or save-schema changes are introduced. Exact-head CI is pending; no manual gameplay or Android-device test is claimed. New authored social/call content remains Avi-owned.
+PR #298, [Add state-derived indicators to phone app launcher](https://github.com/candy222006/the-neighbours-remaster/pull/298), is merged to `main` as `a1354e1d94bfd05cef7c01ccfb4bf8c829a608da`. Exact-head Verify run #52209674207 passed all automated tests, story/relationship validation, TypeScript checking and production build. Messages, Private, Neighbourhood, Calendar and Alerts now show state-derived unread/due counts; the top-level PHONE badge uses the same helper. Counts are recalculated from existing state, with no duplicate persisted counters or save-schema changes. No manual gameplay or Android-device test is claimed. New authored social/call content remains Avi-owned.
+
+Next technical phone slice: strengthen cross-app continuity by tracing the existing message, calendar-event, contact and notification routes end-to-end, then fix the smallest demonstrable broken or inconsistent route with regression coverage. Do not add new authored social/call content or utility apps as part of this slice; those remain subject to Avi's narrative ownership and meaningful-interaction requirements.
 
 ## Phase 4 — complete immediate-family call coverage merged (28 December 2026)
 
@@ -349,6 +351,7 @@ Merged PR #101 (`672f4c811c88f580d72bff6b0453dfe3e5114b49`) adds contextual Kann
 - [x] Contacts unlocked through encounters.
 - [x] Calendar with in-game dates, authored events, weather and NPC schedule information.
 - [x] Notification centre with unread message/feed indicators and routes into relevant apps.
+- [x] State-derived unread/due badges on the phone launcher for Messages, Private, Neighbourhood, Calendar and Alerts, sharing the same source counts as the global PHONE badge (PR #298; no duplicate persisted state).
 - [x] Camera view that captures the current authored scene context as an in-game photo-memory record.
 - [x] Gallery that restores saved in-game photo moments across sessions.
 - [x] Family message threads and persistent private conversation history (daily Amma/Akka check-ins, saved reply choices, read state and earlier-message archive are integrated in the Private Messages view).
