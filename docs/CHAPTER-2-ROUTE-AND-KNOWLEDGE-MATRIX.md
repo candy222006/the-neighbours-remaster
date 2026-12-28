@@ -477,3 +477,10 @@ The shortest path remains **16,841 words below** the 72,000-word lower target. N
 ## C2-48 rehearsal-scene consolidation — 28 December 2026
 
 C2-48 has been consolidated after a line-by-line read found that the same rehearsal problem and the same decision were being explained twice. The scene now moves once through Tara's two recordings, a brief listener test with Candy, her recognition that she was treating feedback as a competition, and her decision to bring both versions to rehearsal with one specific question. This keeps her authorship and independent decision intact while giving her a little more of the quick-witted, competitive personality established in the character bible. C2-37 remains the later report of what the group actually heard and tried. No new choice, flag, character, location, schedule, rehearsal outcome or Candy obligation is added. The earlier 396-word C2-48 expansion note above is historical and is superseded by this consolidation.
+
+
+## Current selected-path route recount — 28 December 2026 (after C2-48 consolidation)
+
+The current route-counter rules were freshly applied to the master screenplay after the C2-48 duplicate-beat consolidation. The result is **55,375 shortest / 55,413 representative / 55,498 longest player-facing words** across the 40 required screenplay entries. The calculation selects one branch at each of the seven major choices, pairs the C2-28 and C2-12 outcomes, carries only the matching C2-58 callback, uses one attended callback per conditional state, counts C2-28 afternoon only, and excludes C2-41/C2-63, first-meeting recoveries, author/continuity notes and everyday-activity outcomes.
+
+This is a **full-attendance/full-cast selected-path estimate**, not a mandatory or typical route and not measured runtime. It assumes all 40 required scenes are attended and all three eligible shared-space residents are known and present at C2-01/C2-12. At 240 words per minute the estimate is approximately 3 h 51 min. The shortest path remains **16,625 words below** the approved 72,000-word lower target. The 5–6-hour target remains unmet; no playtime claim is made.
