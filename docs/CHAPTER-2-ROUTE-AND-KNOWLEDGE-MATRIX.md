@@ -59,7 +59,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Tue 16 Jun, evening | C2-56 | Ravi Stores; Ravi | Ravi recognises Candy through the grandparents' long-standing connection. |
 | Wed 17 Jun, morning | C2-17 | Green path; Meera | First-meeting recovery or established photography conversation; consent and context. |
 | Wed 17 Jun, afternoon | C2-52 | Corner Café; Nikhil | First unhurried café visit; the café has its own rhythm. |
-| Wed 17 Jun, evening | C2-61 | Meera's home; Meera | Independent monsoon photo-essay seed, separate from the shared-square record and freelance work. |
+| Wed 17 Jun, evening | C2-61 | Meera's home; Meera | Independent monsoon photo-essay seed, only if Meera has already been introduced; skip the home visit if she is still unknown. |
 | Thu 18 Jun, morning | C2-51 | Morning market; Ananya | Ananya tests samples against a room's actual use. |
 | Thu 18 Jun, afternoon | C2-49 | Isha's design work | Introduce the page/proof before the later notice test. |
 | Thu 18 Jun, evening | C2-43 | Devika's home; Devika | Plain-language agreement limits; no rota or assumed consent. |
@@ -77,7 +77,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Tue 23 Jun, morning | C2-46 | Ananya's home; Ananya | Follow through on the client's room-use problem; a brief personal exchange lets Candy reflect on his own unsettled room without turning it into a design task. |
 | Tue 23 Jun, afternoon | C2-23 | Rain-affected route; Candy | Weather observation only; no repair diagnosis or emergency. |
 | Tue 23 Jun, evening | C2-53 | Devika's home; Devika | Protect work quality and personal time. |
-| Wed 24 Jun, morning | C2-59 | Green path; Meera | Meera separates the added visit/edit request from the agreed set; the client confirms the original delivery, while extra images remain unbooked. Separate from the neighbourhood photo record. |
+| Wed 24 Jun, morning | C2-59 | Green path; Meera | If needed, first-meeting recovery in a public setting; then Meera separates the added visit/edit request from the agreed set. The client confirms the original delivery, while extra images remain unbooked. |
 | Wed 24 Jun, afternoon | C2-24 | Corner / after-school space | Show shared everyday use without forcing a named resident into the scene. |
 | Wed 24 Jun, evening | C2-20 | Shetty home; Kabir, Kiran | Kabir tests his own model; Kiran asks questions but does not take over. |
 | Wed 24 Jun, night | C2-62 | Grandparents' home; Candy, Ajja and Ajji | Quiet family midpoint; Candy's own science/computer interests appear alongside the grandparents' independent routines, without creating a task or attendance obligation. |
@@ -218,9 +218,9 @@ C2-57 is a one-time mainline call with Lakshmi and Nandini on Sunday 21 June eve
 C2-58 (Saturday 20 June evening) introduces Rohan's choice about whether and how to send a future group-game invitation. It records one mutually exclusive narrative memory: `r2-invite-one-game`, `r2-invite-delegate`, `r2-invite-open-time` or `r2-invite-unsent`. C2-26 (Thursday 25 June evening) is now a continuous, menu-free scene: Candy and Rohan share a short game, then talk about enjoying company without managing every pause. It uses only the matching callback if C2-58 was seen; if missed, C2-26 stands alone. Neither scene creates a fixed weekly event, attendance obligation or permanent hosting role.
 
 
-## 13. Meera's independent freelance-work decision — C2-59
+## 13. Meera's independent freelance-work decision and recovery — C2-59
 
-C2-59 is a Wednesday-morning green-path scene about Meera responding to a client who has requested extra angles beyond the agreed freelance scope. She explains that the added work requires another visit, separate editing and a realistic estimate; the client confirms the original delivery while leaving the extra images undecided and unbooked. It is separate from the shared-space photo record and its consent rules. Candy may listen or offer a reaction, but Meera owns the professional decision. No new client identity, fee, deadline or contract is fixed. It is one week after C2-17, not a simultaneous event: C2-17 establishes the consent method on 17 June; C2-59 covers Meera's separate freelance-work boundary on 24 June.
+C2-59 is a Wednesday-morning green-path scene about Meera responding to a client who has requested extra angles beyond the agreed freelance scope. It also supplies the next public first-meeting recovery if Candy missed C2-17 and still has not met Meera; it uses the existing `met-meera` flag and first-meeting memory, with no new route flag. Meera explains that the added work requires another visit, separate editing and a realistic estimate; the client confirms the original delivery while leaving the extra images undecided and unbooked. It is separate from the shared-space photo record and its consent rules. Candy may listen or offer a reaction, but Meera owns the professional decision. No new client identity, fee, deadline or contract is fixed. If C2-17 was missed and C2-59 is also missed, C2-47 retains the next public recovery; C2-28 morning remains a later optional fallback.
 
 
 ## 14. Isha's independent coursework — C2-60
@@ -230,7 +230,7 @@ C2-60 follows C2-22 but is not another notice-design scene. Isha returns to her 
 
 ## C2-61 — Meera's independent monsoon photo essay
 
-C2-61 occurs Wednesday 17 June evening at Meera's home, within her established Monday/Wednesday/Friday home availability. It follows C2-17's Wednesday-morning introduction but is not a prerequisite for C3-02: if Candy misses C2-61, C3-02 introduces the developing project without claiming he saw the June contact sheets. If seen, C3-02 may recall the working note and Candy's observation. C2-61 is distinct from the shared-square photo record and C2-59 freelance negotiation. During runtime integration, reconcile this mainline screenplay anchor with the older optional C2-05 Meera event in the same evening-home availability; do not schedule duplicate Meera scenes in one period.
+C2-61 occurs Wednesday 17 June evening at Meera's home, within her established Monday/Wednesday/Friday home availability, and is available only after Candy has met her. If C2-17 was missed and Meera remains unknown, skip the home visit; C2-59 is the next public first-meeting recovery. If C2-59 is also missed, C2-47 retains another recovery, with the optional C2-28 morning as a later fallback. If Candy has met Meera but misses C2-61, C3-02 introduces the developing project without claiming he saw the June contact sheets. If seen, C3-02 may recall the working note and Candy's observation. C2-61 is distinct from the shared-square photo record and C2-59 freelance negotiation. During runtime integration, reconcile this mainline screenplay anchor with the older optional C2-05 Meera event in the same evening-home availability; do not schedule duplicate Meera scenes in one period.
 
 
 ## Ananya client-room continuity bridge — C2-51 to C3-03 — 28 December 2026
@@ -317,7 +317,7 @@ Current selected-branch route estimates: **39,333 shortest / 39,657 representati
 | C2-42 Deepa | If the optional Deepa first meeting was completed, use the already-known greeting; otherwise C2-42 supplies the introduction and sets the existing `met-deepa-shetty` memory. | The mainline scene remains understandable without the optional meeting; no prior conversation is invented. |
 | C2-44 Kiran | If Kiran is not yet known, C2-44 supplies the introduction and sets the existing `met-kiran-shetty` memory. | C2-20 can still introduce Kiran if C2-44 was missed; C2-21 uses its neutral surface/cause explanation. |
 | C2-45 Kavitha and Sandeep | Introduce only whichever Nayak parent Candy has not met; the scene is the first mainline contact with them. | No prior parent conversation is assumed from C2-58, where other household members are not present. |
-| C2-17 / C2-28 Meera introduction | Play the already-known greeting once; C2-28 does not repeat the introduction. | C2-17 supplies the first-meeting recovery; if C2-17 was missed, C2-28 reuses it once. |
+| C2-17 / C2-59 / C2-47 / C2-28 Meera introduction | C2-17 supplies the first recovery; C2-59 is the next public recovery if C2-17 was missed. C2-47 and the optional C2-28 morning retain later recovery opportunities. Play the already-known greeting only once. | If Meera is still unknown, skip the C2-61 home visit. Do not imply Candy entered her home before meeting her. |
 | C2-47 Meera consent | If C2-17 was seen, use its one-line consent-method callback. | Use the concise method recap; if Meera is still unknown, C2-47 supplies the first-meeting recovery. |
 | C2-58 / C2-26 Rohan | C2-58 introduces Rohan if needed; C2-26 uses only the one callback matching the selected invitation outcome. | If C2-58 was missed, C2-26 omits the invitation callback and reuses the Rohan introduction only if still needed. No second group gathering is invented. |
 | C2-48 / C2-37 Tara | C2-48 introduces Tara if needed; C2-37 uses the attended callback. | C2-37 reuses the C2-48 introduction if still needed and gives a short recap of the rehearsal decision. |
