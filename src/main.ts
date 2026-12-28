@@ -833,8 +833,9 @@ function createPhoneReminderEditor(existing?: PhoneReminder): HTMLFormElement {
   const date = document.createElement('input');
   date.type = 'date';
   date.required = true;
-  date.min = phoneReminderDateInputValue(getCurrentGameDate());
-  date.max = phoneReminderDateInputValue(phoneReminderDate(getObjectiveDayIndex() + 90));
+  const currentDayIndex = getObjectiveDayIndex();
+  date.min = phoneReminderDateInputValue(phoneReminderDate(existing ? Math.min(existing.dayIndex, currentDayIndex) : currentDayIndex));
+  date.max = phoneReminderDateInputValue(phoneReminderDate(currentDayIndex + 90));
   date.value = phoneReminderDateInputValue(phoneReminderDate(existing?.dayIndex ?? getObjectiveDayIndex()));
   dateLabel.append(date);
   const periodLabel = document.createElement('label');
@@ -872,8 +873,8 @@ function createPhoneReminderEditor(existing?: PhoneReminder): HTMLFormElement {
   form.addEventListener('submit', event => {
     event.preventDefault();
     const dayIndex = phoneReminderDayIndex(date.value);
-    if (dayIndex === null || dayIndex < getObjectiveDayIndex() || dayIndex > getObjectiveDayIndex() + 90) {
-      toast('Choose a date from today through the next 90 in-game days.');
+    if (dayIndex === null || (!existing && dayIndex < getObjectiveDayIndex()) || dayIndex > getObjectiveDayIndex() + 90) {
+      toast('Choose a valid date through the next 90 in-game days.');
       return;
     }
     const nextFlags = existing
