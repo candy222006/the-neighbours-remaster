@@ -254,3 +254,12 @@ export function getFestivalActivityEvent(festival: TownFestival, year = WORLD_ST
     ]
   };
 }
+
+
+/** Keep festival choice and year-specific completion records beyond the generic save cap. */
+export function retainFestivalActivityFlags(flags: string[], retainedFlags: string[]): string[] {
+  return [...new Set([
+    ...retainedFlags,
+    ...flags.filter(flag => flag.startsWith('festival-'))
+  ])];
+}

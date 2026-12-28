@@ -208,3 +208,16 @@ export function applyPersonalActivityCompletionFlags(
   if (!flags.includes(choice.flag)) flags.push(choice.flag);
   if (event.completeFlag && !flags.includes(event.completeFlag)) flags.push(event.completeFlag);
 }
+
+
+/** Keep known personal-activity choice and completion outcomes beyond the generic save cap. */
+export function retainPersonalActivityFlags(flags: string[], retainedFlags: string[]): string[] {
+  const outcomeFlags = new Set(Object.values(activities).flatMap(event => [
+    ...event.choices.map(choice => choice.flag),
+    ...(event.completeFlag ? [event.completeFlag] : [])
+  ]));
+  return [...new Set([
+    ...retainedFlags,
+    ...flags.filter(flag => outcomeFlags.has(flag))
+  ])];
+}

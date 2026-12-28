@@ -275,3 +275,16 @@ export function performDailyActivity(state: WorldState, activityId: string, flag
 export function travelToPlace(state: WorldState, locationId: LocationId): WorldState {
   return { ...state, locationId };
 }
+
+
+/** Keep flags that control daily activity and resident-schedule availability beyond the generic save cap. */
+export function retainDailyActivityFlags(flags: string[], retainedFlags: string[]): string[] {
+  const availabilityFlags = new Set([
+    ...WORLD_ACTIVITIES.flatMap(activity => [activity.requiresFlag, activity.blockedByFlag]),
+    ...WEEKLY_SCHEDULE.flatMap(person => [person.requiresFlag, person.blockedByFlag])
+  ].filter((flag): flag is string => typeof flag === 'string' && flag.length > 0));
+  return [...new Set([
+    ...retainedFlags,
+    ...flags.filter(flag => availabilityFlags.has(flag))
+  ])];
+}

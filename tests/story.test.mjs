@@ -2128,3 +2128,22 @@ test('bakery customer presence and window seating vary deterministically with th
   assert.equal(night.seatingAvailable, false);
   assert.equal(bakery.getBakeryCustomerPresence('MORNING', -1).seatingAvailable, false);
 });
+
+
+test('festival choice and year-specific completion outcomes survive the general save cap', async () => {
+  const source = await readFile(new URL('../src/world/calendar.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  const calendar = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  const festival = calendar.TOWN_FESTIVALS.find(item => item.id === 'rajyotsava');
+  const event = calendar.getFestivalActivityEvent(festival, 2026);
+  const flags = [
+    ...Array.from({ length: 500 }, (_, index) => 'older:' + index),
+    event.choices[0].flag,
+    event.completeFlag
+  ];
+  const retained = calendar.retainFestivalActivityFlags(flags, flags.slice(0, 500));
+  assert.ok(retained.includes(event.choices[0].flag));
+  assert.ok(retained.includes(event.completeFlag));
+});

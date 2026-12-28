@@ -131,3 +131,28 @@ test('world calendar reconciliation preserves the later saved week or day index 
   const unstarted = { ...olderDayWithLaterWeek, started: false };
   assert.deepEqual(daily.reconcileWorldCalendar(unstarted), unstarted);
 });
+
+
+test('daily activity and resident-schedule availability flags survive the general save cap', () => {
+  const flags = [
+    ...Array.from({ length: 500 }, (_, index) => 'older:' + index),
+    'visited-bakery',
+    'met-ananya'
+  ];
+  const retained = daily.retainDailyActivityFlags(flags, flags.slice(0, 500));
+  assert.ok(retained.includes('visited-bakery'));
+  assert.ok(retained.includes('met-ananya'));
+});
+
+test('personal activity choice and completion outcomes survive the general save cap', () => {
+  const event = personal.getPersonalActivityEvent('ananya-lane-cleanup');
+  assert.ok(event?.completeFlag);
+  const flags = [
+    ...Array.from({ length: 500 }, (_, index) => 'older:' + index),
+    event.choices[0].flag,
+    event.completeFlag
+  ];
+  const retained = personal.retainPersonalActivityFlags(flags, flags.slice(0, 500));
+  assert.ok(retained.includes(event.choices[0].flag));
+  assert.ok(retained.includes(event.completeFlag));
+});

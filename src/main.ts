@@ -32,8 +32,8 @@ import { MITRA_GARMENTS_CATALOGUE, PREMIUM_BOUTIQUE_CATALOGUE, purchaseClothingO
 import { BARBER_SERVICES, purchaseBarberService } from './world/barber-shop';
 import { BOAT_TRIPS, purchaseBoatTrip } from './world/boating';
 import { getTownPresence } from './story/routines';
-import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople, currentWorldDay, currentWorldPeriod, isPublicPlaceOpen, normalizeWorldState, peopleAt, performDailyActivity, reconcileWorldCalendar, travelToPlace, WORLD_DAYS } from './world/daily-loop';
-import { applyPersonalActivityCompletionFlags, getPersonalActivityEvent } from './world/personal-activities';
+import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople, currentWorldDay, currentWorldPeriod, isPublicPlaceOpen, normalizeWorldState, peopleAt, performDailyActivity, reconcileWorldCalendar, retainDailyActivityFlags, travelToPlace, WORLD_DAYS } from './world/daily-loop';
+import { applyPersonalActivityCompletionFlags, getPersonalActivityEvent, retainPersonalActivityFlags } from './world/personal-activities';
 import { getObjectiveStatus, retainObjectiveFlags, transitionObjective } from './world/objectives';
 import { OBJECTIVES } from './world/objective-content';
 import { townLocations } from './world/places';
@@ -53,7 +53,7 @@ import { CAFE_PRODUCTS, CAFE_SEATS, getCafeCustomerPresence, getCafeProduct, get
 import type { HomeHotspot, HomeRoom } from './world/home-rooms';
 import type { PersonalActivityEvent } from './world/personal-activities';
 import type { WorldState, VisiblePerson } from './world/daily-loop';
-import { formatWorldDate, formatWorldMonth, getFestivalActivityEvent, getFestivalsForDate, getUpcomingFestivals, getWeatherForDate, getWorldDate, WORLD_START_DATE } from './world/calendar';
+import { formatWorldDate, formatWorldMonth, getFestivalActivityEvent, getFestivalsForDate, getUpcomingFestivals, getWeatherForDate, getWorldDate, retainFestivalActivityFlags, WORLD_START_DATE } from './world/calendar';
 import type { EconomyState } from './story/types';
 
 const story: Record<string, Beat> = chapterOneStory;
@@ -2317,8 +2317,15 @@ function restoreSave(raw: string): boolean {
       ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') ? 50000 : flag.startsWith('computer-note:') ? 12000 : flag.startsWith('phone-reminder:v1:') ? 512 : 100)))]
       : [];
     const retainedFlags = [...rawFlags.slice(0, 500), ...rawFlags.filter(flag => flag.startsWith('phone-reminder:v1:') || flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-note:'))];
+    const retainedActivityFlags = retainFestivalActivityFlags(
+      rawFlags,
+      retainPersonalActivityFlags(
+        rawFlags,
+        retainDailyActivityFlags(rawFlags, retainObjectiveFlags(rawFlags, retainedFlags, OBJECTIVES))
+      )
+    );
     const restoredFlags = migrateAnanyaChapterFlags(
-      retainHomeInspectionFlags(rawFlags, retainNeighbourHomeCriticalFlags(rawFlags, retainObjectiveFlags(rawFlags, retainedFlags, OBJECTIVES), restoredWorld.dayIndex)),
+      retainHomeInspectionFlags(rawFlags, retainNeighbourHomeCriticalFlags(rawFlags, retainedActivityFlags, restoredWorld.dayIndex)),
       relationshipFor('ananya')
     );
     state = {

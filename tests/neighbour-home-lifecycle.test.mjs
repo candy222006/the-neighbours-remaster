@@ -45,7 +45,10 @@ test('save restoration retains valid home state and current-day action limits be
   assert.match(restore, /const rawFlags = Array\.isArray\(candidate\.flags\)/);
   assert.match(restore, /flag\.startsWith\('computer-notes:v1:'\) \|\| flag\.startsWith\('computer-files:v1:'\) \? 50000/);
   assert.match(restore, /const retainedFlags = \[\.\.\.rawFlags\.slice\(0, 500\), \.\.\.rawFlags\.filter\(flag => flag\.startsWith\('phone-reminder:v1:'\) \|\| flag\.startsWith\('computer-notes:v1:'\) \|\| flag\.startsWith\('computer-files:v1:'\) \|\| flag\.startsWith\('computer-note:'\)\)\]/);
-  assert.match(restore, /retainNeighbourHomeCriticalFlags\(rawFlags, retainObjectiveFlags\(rawFlags, retainedFlags, OBJECTIVES\), restoredWorld\.dayIndex\)/);
+  assert.match(restore, /const retainedActivityFlags = retainFestivalActivityFlags\(/);
+  assert.match(restore, /retainPersonalActivityFlags\(\s*rawFlags/);
+  assert.match(restore, /retainDailyActivityFlags\(rawFlags, retainObjectiveFlags\(rawFlags, retainedFlags, OBJECTIVES\)\)/);
+  assert.match(restore, /retainNeighbourHomeCriticalFlags\(rawFlags, retainedActivityFlags, restoredWorld\.dayIndex\)/);
   assert.match(restore, /invited: state\.flags\.includes\('home-invited:'/);
 });
 
