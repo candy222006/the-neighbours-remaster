@@ -5221,6 +5221,81 @@ I leave by the green path. Behind me, the bench, notice and open patch remain pa
 
 ---
 
+## C2-68 — The version she sent
+
+**Provisional window:** Wednesday 1 July, afternoon.  
+**Location:** Shetty home.  
+**Cast:** Isha; Candy. Deepa is not assumed to be present.  
+**Mainline role:** Pay off Isha's independent coursework from C2-60 with a decision she makes herself. This is not another notice-design exercise, and Candy is not asked to approve or edit the work.
+
+Isha has the same three prints on the table, but they are no longer spread out in a row. One is in a clear sleeve, another is folded beneath a notebook, and the third has a small pencil mark near the edge.
+
+She notices me looking.
+
+**ISHA:** I sent one.
+
+I ask whether she means the assignment.
+
+**ISHA:** Not the final submission. I sent the revised version to the classmate I mentioned. I wanted to know what they saw before I explained it.
+
+She opens the image on her phone. The roofline is still there, but the rain marks have more space between them. The gap she was testing is visible now, and the heading no longer presses against the edge.
+
+**ISHA:** They said it looked like the rain had stopped for a second. Then they asked whether I meant it to start again.
+
+She smiles at the question.
+
+**ISHA:** That's close enough. I didn't need them to guess the exact idea. I wanted them to notice the pause.
+
+The classmate also thought the bottom of the page was too empty. Isha says she considered filling it with a few more marks, then decided not to. The empty space is doing something; adding detail just because it is available would make the page busier without making the idea clearer.
+
+**CANDY:** So you're keeping it?
+
+**ISHA:** I'm keeping this version. I might still change the spacing before I submit it, but I'm not going back to the first one just because it looks more balanced.
+
+She puts the phone beside the prints. The decision sounds small, but she has spent several days comparing versions and asking what each one actually communicates. She is not trying to make the page perfect. She is trying to make it behave the way she intended.
+
+I ask whether she wants to show me the other version.
+
+**ISHA:** You can look. But don't pick one for me.
+
+She slides the folded print across the table. It has the same roofline, but the marks are arranged in a neat row. It is easier to understand at first glance, though the pause has almost disappeared.
+
+**CANDY:** This one feels more finished.
+
+**ISHA:** It does. That's why I liked it first.
+
+She puts the two prints beside each other. The cleaner version has a stronger shape, but the revised one leaves a little uncertainty. She says she used to think that uncertainty meant the design was unfinished. Now she is less sure. Sometimes a page needs a quiet part that does not explain itself immediately.
+
+Her phone lights up again. The classmate has sent a second message, asking whether the marks are meant to be raindrops or commas. Isha reads it, then laughs.
+
+**ISHA:** Good. They are still looking at it.
+
+She does not answer immediately. She wants to decide whether the ambiguity is useful or merely confusing. The question is hers to settle; the classmate's response is information, not a vote.
+
+**CANDY:** Are you going to explain it?
+
+**ISHA:** Not yet. If I explain it now, I won't know whether the page can hold the idea on its own.
+
+She writes the question in the margin of her notebook: *Does the pause read before the explanation?* Under it, she adds a second line: *If not, is that a problem?*
+
+I ask whether the assignment is due soon.
+
+**ISHA:** Not tomorrow. I have time to look at it again. I don't want to keep changing it just because I can.
+
+She puts the clearer version into the sleeve and leaves the revised one on the table. The choice is not a declaration that one is objectively better. It is the version she wants to continue with.
+
+A message arrives from Tara. It is a photograph of a music notebook with a line crossed out and rewritten. Tara says she has finally stopped changing the same section. Isha replies that she has also stopped, at least until tomorrow. Neither asks the other to judge the work. They exchange a couple of teasing messages and put their phones away.
+
+Isha gathers the remaining prints and places them in a folder. The page is not connected to the neighbourhood notice, and she has not decided whether to use it in a portfolio. She has simply chosen the version she wants to keep working on.
+
+**ISHA:** I think I know what I'm sending now. I'll look at it once more when I have fresh eyes.
+
+She closes the folder. There is no deadline announcement or dramatic sense of completion. The work has moved forward because she made a decision, not because somebody else told her which version to choose.
+
+**Continuity:** This scene follows C2-60's personal coursework. If C2-60 was missed, Isha briefly explains that she has been working on a visual composition for college; she does not assume Candy saw the three earlier prints. Isha owns the design and submission. No grade, deadline, portfolio decision, new character or academic system is created.
+
+---
+
 ## C2-14 — The next week begins
 
 **Provisional window:** Monday 6 July, date boundary after Sunday 5 July.  
