@@ -29,7 +29,7 @@ import { getPublicPlaceVisitCount, hasPublicPlaceReturnCallback, markPublicPlace
 import { getPublicPlaceCrowdSummary } from './world/public-place-crowds';
 import { migrateAnanyaChapterFlags } from './story/arcs/ananya';
 import type { CharacterArcEvent } from './story/arcs/types';
-import { createEconomyState, normalizeEconomyState, purchaseStoreItem, recordExpense, recordIncome, raviStoreItems } from './story/economy';
+import { createEconomyState, normalizeEconomyState, purchaseMarketBasket, purchaseStoreItem, recordExpense, recordIncome, raviStoreItems } from './story/economy';
 import { getRaviStoreStockRemaining, recordRaviStorePurchase, retainRaviStoreStockFlags } from './world/ravi-store-stock';
 import { getTeaStallStockRemaining, recordTeaStallPurchase, retainTeaStallStockFlags } from './world/tea-stall-stock';
 import { MITRA_GARMENTS_CATALOGUE, PREMIUM_BOUTIQUE_CATALOGUE, purchaseClothingOutfit, purchaseBoutiqueOutfit } from './world/clothing-store';
@@ -204,7 +204,7 @@ app.innerHTML = `
     <div class="modal boathouse-modal" id="boathouse-modal" hidden><section class="boathouse-interior" role="dialog" aria-modal="true" aria-labelledby="boathouse-title"><header class="boathouse-header"><div><span class="map-eyebrow">LAKESIDE BOATHOUSE · ROWBOAT LANDING</span><h2 id="boathouse-title">A slower way across the water</h2><p>A few wooden rowboats rest against the landing. Beyond them, reeds move in the breeze and the low green ridge sits quietly across the lake.</p></div><button type="button" data-close="boathouse-modal" aria-label="Leave the boathouse">×</button></header><div class="boathouse-scene"><div class="boathouse-water" aria-hidden="true"><span></span><span></span><span></span></div><div class="boathouse-note"><strong>Choose a rowboat outing from your daily activities.</strong><p>Each trip uses one in-game period and charges the fare shown. The landing operates in the morning and afternoon.</p></div></div><div class="boathouse-fares"><span>QUIET OUTINGS · NO RUSH</span><div><strong>Shoreline loop</strong><span>₹80</span></div><div><strong>Reed-bed birdwatching drift</strong><span>₹100</span></div><div><strong>Longer lake circuit</strong><span>₹140</span></div></div><footer class="boathouse-footer"><span>KEEP TO THE SHELTERED WATER · LEAVE THE BIRDS UNDISTURBED</span><button type="button" data-close="boathouse-modal">BACK TO THE DAY</button></footer></section></div>
     <div class="modal mall-modal" id="mall-modal" hidden><section class="mall-interior" role="dialog" aria-modal="true" aria-labelledby="mall-title"><header class="mall-header"><div><span class="map-eyebrow">GREENWAY MALL · TOWN CENTRE</span><h2 id="mall-title">A small change of scenery</h2><p>A compact two-level centre, open from morning through evening, with a bright atrium, a modest cinema and a small arcade. Individual activities keep their own schedules, so the matinee and workshops do not run late.</p></div><button type="button" data-close="mall-modal" aria-label="Leave Greenway Mall">×</button></header><div class="mall-attractions"><article><span class="mall-attraction-label">LEVEL 1 · CINEMA</span><h3>Greenway Screens</h3><p>A small, comfortable cinema with a simple matinee schedule.</p><strong>₹150 · MORNING / AFTERNOON</strong></article><article><span class="mall-attraction-label">LEVEL 2 · ARCADE</span><h3>Game Corner</h3><p>A handful of arcade machines for a quick, light-hearted break.</p><strong>₹80 · AFTERNOON / EVENING</strong></article><article><span class="mall-attraction-label">LEVEL 1 · BOOKS & PAPER</span><h3>Paper Lantern Bookshop</h3><p>Paperback fiction, travel writing, notebooks and a quiet chair by the window.</p><strong>FREE · MORNING TO EVENING</strong></article><article><span class="mall-attraction-label">LEVEL 2 · PHOTO BOOTH</span><h3>Little Moments</h3><p>Choose a backdrop and take home a small printed photo strip.</p><strong>₹60 · MORNING TO EVENING</strong></article><article><span class="mall-attraction-label">LEVEL 2 · ACTIVITY STUDIO</span><h3>Make &amp; Mend</h3><p>Beginner-friendly craft sessions with simple materials and a keepsake to take home.</p><strong>₹120 · MORNING / AFTERNOON</strong></article><article><span class="mall-attraction-label">LEVEL 2 · MINI BOWLING</span><h3>Pinwheel Lanes</h3><p>A short, relaxed bowling game in a compact two-lane corner.</p><strong>₹100 · AFTERNOON / EVENING</strong></article><article><span class="mall-attraction-label">ROOFTOP · OPEN AIR</span><h3>Sky Garden</h3><p>A small planted terrace with shaded seats and a view over the low rooftops.</p><strong>FREE · AFTERNOON / EVENING</strong></article></div><div class="mall-atrium-note"><strong>The atrium is open to everyone.</strong><p>Browse the window displays for free, or choose a cinema or arcade activity from the daily activities panel. Each activity uses one in-game period.</p></div><footer class="mall-footer"><span>COMPACT TOWN CENTRE · MORNING TO EVENING</span><button type="button" data-close="mall-modal">BACK TO THE DAY</button></footer></section></div>
     <div class="modal pharmacy-modal" id="pharmacy-modal" hidden><section class="pharmacy-interior" role="dialog" aria-modal="true" aria-labelledby="pharmacy-title"><header class="pharmacy-header"><div><span class="map-eyebrow">SAHANA PHARMACY · EVERYDAY ESSENTIALS</span><h2 id="pharmacy-title">A tidy little neighbourhood pharmacy</h2><p>Labels face forward on the shelves. Sahana is sorting a delivery behind the counter and looks up as you come in.</p></div><button type="button" data-close="pharmacy-modal" aria-label="Leave the pharmacy">×</button></header><div class="pharmacy-layout"><div class="pharmacy-shelves"><span class="pharmacy-shelf-label">PRODUCTS & EVERYDAY SUPPLIES</span><div id="pharmacy-menu" class="pharmacy-menu"></div></div><aside class="pharmacy-counter"><div class="pharmacist-profile"><div class="pharmacist-avatar">S</div><div><strong>Sahana</strong><span>Pharmacist · helpful with product information</span></div></div><small class="business-staff-status" id="pharmacy-staff-status"></small><p id="pharmacy-detail-text">You can browse the shelves or ask Sahana a general question about the products here.</p><div id="pharmacy-questions" class="pharmacy-questions"><button type="button" data-pharmacy-question="first-aid">Where are the first-aid supplies?</button><button type="button" data-pharmacy-question="sunscreen">How should I compare sunscreen labels?</button><button type="button" data-pharmacy-question="thermometer">Do you have a household thermometer?</button></div></aside></div><div class="pharmacy-wallet"><span>YOUR WALLET</span><strong id="pharmacy-wallet">₹500</strong><span id="pharmacy-bag-note">Purchased essentials are added to your bag.</span></div><footer class="store-footer"><span>GENERAL PRODUCT INFORMATION · FOLLOW LABEL DIRECTIONS</span><button type="button" data-close="pharmacy-modal">BACK TO TOWN MAP</button></footer></section></div>
-    <div class="modal market-modal" id="market-modal" hidden><section class="market-interior" role="dialog" aria-modal="true" aria-labelledby="market-title"><header class="market-header"><div><span class="map-eyebrow">MORNING MARKET · OPEN-AIR STALLS</span><h2 id="market-title">The market is already awake</h2><p>Canvas awnings move in the breeze. Crates are stacked beside the stalls, and the air smells of wet leaves and fresh produce.</p></div><button type="button" data-close="market-modal" aria-label="Leave the market">×</button></header><section class="market-ambient-social" id="market-ambient-social" hidden aria-label="A conversation nearby" aria-live="polite"><span class="map-eyebrow">A CONVERSATION NEARBY</span><p id="market-ambient-social-text"></p><button type="button" id="market-ambient-social-join" hidden>JOIN THE CONVERSATION</button></section><nav class="market-stall-tabs" id="market-stall-tabs" aria-label="Market stalls"></nav><div class="market-layout"><aside class="market-vendor-card"><div class="market-vendor-avatar" id="market-vendor-avatar">R</div><strong id="market-vendor-name">Ramesh</strong><span id="market-vendor-role">Produce seller</span><small class="business-staff-status" id="market-vendor-status"></small><p id="market-vendor-greeting"></p><button type="button" id="market-ask-vendor">ASK WHAT’S FRESH TODAY</button><p class="market-vendor-answer" id="market-vendor-answer"></p></aside><section class="market-products-area"><span class="map-eyebrow">ON THE STALL TODAY</span><div id="market-products" class="market-products"></div></section></div><div class="market-wallet"><span>YOUR WALLET</span><strong id="market-wallet">₹500</strong><span>Purchases are added to your bag.</span></div><footer class="store-footer"><span>LOCAL PRODUCE · MORNING DELIVERIES</span><button type="button" data-close="market-modal">BACK TO TOWN MAP</button></footer></section></div>
+    <div class="modal market-modal" id="market-modal" hidden><section class="market-interior" role="dialog" aria-modal="true" aria-labelledby="market-title"><header class="market-header"><div><span class="map-eyebrow">MORNING MARKET · OPEN-AIR STALLS</span><h2 id="market-title">The market is already awake</h2><p>Canvas awnings move in the breeze. Crates are stacked beside the stalls, and the air smells of wet leaves and fresh produce.</p></div><button type="button" data-close="market-modal" aria-label="Leave the market">×</button></header><section class="market-ambient-social" id="market-ambient-social" hidden aria-label="A conversation nearby" aria-live="polite"><span class="map-eyebrow">A CONVERSATION NEARBY</span><p id="market-ambient-social-text"></p><button type="button" id="market-ambient-social-join" hidden>JOIN THE CONVERSATION</button></section><nav class="market-stall-tabs" id="market-stall-tabs" aria-label="Market stalls"></nav><div class="market-layout"><aside class="market-vendor-card"><div class="market-vendor-avatar" id="market-vendor-avatar">R</div><strong id="market-vendor-name">Ramesh</strong><span id="market-vendor-role">Produce seller</span><small class="business-staff-status" id="market-vendor-status"></small><p id="market-vendor-greeting"></p><button type="button" id="market-ask-vendor">ASK WHAT’S FRESH TODAY</button><p class="market-vendor-answer" id="market-vendor-answer"></p></aside><section class="market-products-area"><span class="map-eyebrow">ON THE STALL TODAY</span><div id="market-products" class="market-products"></div></section></div><section class="market-basket" aria-label="Shopping basket"><div><span class="map-eyebrow">YOUR MARKET BASKET</span><strong id="market-basket-summary">0 items · ₹0</strong><small id="market-basket-note">Choose items from either stall, then check out once.</small></div><div class="market-basket-actions"><button type="button" id="market-basket-clear">CLEAR</button><button type="button" id="market-basket-checkout" disabled>CHECK OUT</button></div></section><div class="market-wallet"><span>YOUR WALLET</span><strong id="market-wallet">₹500</strong><span>Checkout adds every item to your bag.</span></div><footer class="store-footer"><span>LOCAL PRODUCE · MORNING DELIVERIES</span><button type="button" data-close="market-modal">BACK TO TOWN MAP</button></footer></section></div>
     <div class="modal cafe-modal" id="cafe-modal" hidden><section class="cafe-interior" role="dialog" aria-modal="true" aria-labelledby="cafe-title"><header class="cafe-header"><div><span class="map-eyebrow">THE CORNER CAFÉ · COFFEE & LIGHT FOOD</span><h2 id="cafe-title">A quiet table by the window</h2><p id="cafe-header-description">The front windows are open. Cups clink softly near the counter, and the afternoon light settles across the tables.</p></div><button type="button" data-close="cafe-modal" aria-label="Leave the cafe">×</button></header><div class="cafe-layout"><section class="cafe-menu-area"><span class="map-eyebrow">SHORT MENU · MADE TO ORDER</span><section id="cafe-customer-panel" class="cafe-customer-panel" aria-live="polite"><strong id="cafe-customer-label">A QUIET MORNING</strong><p id="cafe-customer-description"></p></section><div id="cafe-menu" class="cafe-menu"></div></section><aside class="cafe-counter"><div class="cafe-owner"><div class="cafe-owner-avatar">N</div><div><strong>Nikhil</strong><span>Café owner · knows the quieter corners</span></div></div><small class="business-staff-status" id="cafe-staff-status"></small><button type="button" id="cafe-talk-button">ASK NIKHIL ABOUT THE CAFÉ</button><div class="cafe-detail"><span class="map-eyebrow">YOUR ORDER & TABLE</span><p id="cafe-detail-text">Choose something from the menu, then settle into one of the tables.</p><button type="button" id="cafe-collect-button" hidden>COLLECT YOUR ORDER</button></div><div class="cafe-seating"><span class="map-eyebrow">CHOOSE A SEAT</span><div id="cafe-seat-options"></div></div></aside></div><div class="cafe-wallet"><span>YOUR WALLET</span><strong id="cafe-wallet">₹500</strong><span>Orders are served here.</span></div><footer class="store-footer"><span>A QUIET PLACE TO PAUSE</span><button type="button" data-close="cafe-modal">BACK TO TOWN MAP</button></footer></section></div>
     <div class="modal inventory-modal" id="inventory-modal" hidden><div class="modal-card inventory-card" role="dialog" aria-modal="true" aria-labelledby="inventory-title"><header><div><span class="map-eyebrow">PERSONAL BELONGINGS</span><h2 id="inventory-title">My bag</h2></div><button data-close="inventory-modal" aria-label="Close inventory">×</button></header><section class="inventory-balance"><span>WALLET BALANCE</span><strong id="inventory-wallet">₹500</strong></section><section class="inventory-section"><h3>WHAT I'M CARRYING</h3><div id="inventory-items" class="inventory-items"><p class="inventory-empty">Your bag is empty. Nothing wrong with travelling light.</p></div></section><section class="inventory-section"><h3>RECENT TRANSACTIONS</h3><div id="inventory-transactions" class="inventory-transactions"><p class="inventory-empty">No purchases or income recorded yet.</p></div></section><footer class="inventory-footer"><span>YOUR BELONGINGS ARE SAVED WITH YOUR STORY</span><button type="button" data-close="inventory-modal">CLOSE BAG</button></footer></div></div>
     <div class="modal phone-modal" id="phone-modal" hidden><div class="modal-card phone-card" role="dialog" aria-modal="true" aria-labelledby="phone-title"><header><div><span class="map-eyebrow">PERSONAL DEVICE · LANE NETWORK</span><h2 id="phone-title">Phone</h2></div><button data-close="phone-modal" aria-label="Close phone">×</button></header><nav class="phone-app-tabs" id="phone-app-tabs" aria-label="Phone apps"></nav><div class="phone-app-content"><section class="phone-app-view" id="phone-home-view" hidden><div id="phone-home-content" class="phone-home-content"></div></section><section class="phone-app-view" id="phone-messages-view"><div class="phone-thread"><div class="phone-thread-heading"><div class="group-avatar">L</div><div><strong>Lane Residents</strong><span>Neighbourhood group</span></div><span class="group-status">GROUP</span></div><div class="phone-messages" id="phone-messages" aria-live="polite"><p class="phone-empty">No messages yet. The neighbourhood is quiet for now.</p></div><form id="phone-message-composer" class="phone-message-composer"><label for="phone-message-draft">Write to Lane Residents</label><textarea id="phone-message-draft" rows="3" maxlength="300" placeholder="Write a message to the group…" aria-describedby="phone-message-composer-note"></textarea><div class="phone-message-composer-actions"><small id="phone-message-count">0 / 300</small><button id="phone-message-send" type="submit" disabled>SEND MESSAGE</button></div><p id="phone-message-composer-note" class="phone-message-composer-note">Your message is saved with this game slot. Neighbours reply only when a story message arrives; sending a note does not create an automatic reply.</p></form></div></section><section class="phone-app-view" id="phone-private-view" hidden><div id="phone-private-threads" class="phone-private-threads"></div></section><section class="phone-app-view" id="phone-calls-view" hidden><div id="phone-calls-content" class="phone-calls-content"></div></section><section class="phone-app-view" id="phone-feed-view" hidden><div id="phone-feed-posts" class="phone-feed-posts"></div></section><section class="phone-app-view" id="phone-contacts-view" hidden><div id="phone-contact-list" class="phone-contact-directory"></div><p class="phone-privacy-note">Your family is always here. Neighbours appear after you have exchanged a few words; private numbers are shared only when the story establishes an exchange.</p></section><section class="phone-app-view" id="phone-calendar-view" hidden><div id="phone-calendar-content" class="phone-calendar-content"></div></section><section class="phone-app-view" id="phone-notifications-view" hidden><div id="phone-notifications-content" class="phone-notifications-content"></div></section><section class="phone-app-view" id="phone-plans-view" hidden><div id="phone-plans-content" class="phone-plans-content"></div></section><section class="phone-app-view" id="phone-camera-view" hidden><div id="phone-camera-content" class="phone-camera-content"></div></section><section class="phone-app-view" id="phone-gallery-view" hidden><div id="phone-gallery-content" class="phone-gallery-content"></div></section><section class="phone-app-view" id="phone-shared-view" hidden><div id="phone-shared-content" class="phone-shared-content"></div></section></div><footer class="phone-footer"><span id="phone-footer-note">GROUP MESSAGES APPEAR AS YOUR STORY UNFOLDS</span><button type="button" data-close="phone-modal">CLOSE PHONE</button></footer></div></div>
@@ -278,6 +278,7 @@ let editingComputerMailId = '';
 let newComputerMailSeed: { to: string; subject: string; body: string } | null = null;
 let activeCutscene: CutscenePlayback | null = null;
 let activeMarketStall = 'produce';
+let marketBasket: Record<string, number> = {};
 let marketVendorAnswer = '';
 let selectedCafeSeat = 'window';
 let stopPortraitBlink: (() => void) | null = null;
@@ -1882,34 +1883,79 @@ function renderMarket(): void {
     const stock = document.createElement('p');
     stock.className = 'market-stock' + (remaining === 0 ? ' is-sold-out' : '');
     stock.textContent = remaining === 0 ? 'Sold out for today' : remaining + ' available today';
-    const buy = document.createElement('button');
-    buy.type = 'button';
-    buy.textContent = 'ADD TO BAG · ₹' + product.price;
-    buy.disabled = state.economy.wallet < product.price || remaining === 0;
-    buy.addEventListener('click', () => {
-      const stockPurchase = recordMarketPurchase(product, state.world.dayIndex, state.flags);
-      if (!stockPurchase.ok) {
-        toast(stockPurchase.reason === 'sold-out' ? 'That stall has sold out of this item today.' : 'That item is unavailable.');
-        renderMarket();
-        return;
-      }
-      const purchase = recordExpense(state.economy, product.price, product.name + ' at the morning market', { itemId: product.id });
-      if (!purchase.ok) {
-        toast(purchase.reason === 'insufficient-funds' ? 'Not enough cash for that.' : 'That item is unavailable.');
-        renderMarket();
-        return;
-      }
-      state.economy = purchase.state;
-      state.flags = stockPurchase.flags;
-      state.history.push('Morning market — Bought ' + product.name + ' for ₹' + product.price + '.');
-      recordJournalEntry('activity', 'Market purchase · ' + product.name, 'Added ' + product.name + ' to your bag for ₹' + product.price + '.');
-      save(true);
+    const quantity = marketBasket[product.id] ?? 0;
+    const controls = document.createElement('div');
+    controls.className = 'market-quantity-controls';
+    const decrease = document.createElement('button');
+    decrease.type = 'button';
+    decrease.textContent = '−';
+    decrease.setAttribute('aria-label', 'Remove one ' + product.name + ' from basket');
+    decrease.disabled = quantity === 0;
+    decrease.addEventListener('click', () => {
+      if ((marketBasket[product.id] ?? 0) <= 1) delete marketBasket[product.id];
+      else marketBasket[product.id] -= 1;
       renderMarket();
-      toast(product.name + ' added to your bag.');
     });
-    card.append(name, description, stock, buy);
+    const count = document.createElement('span');
+    count.textContent = 'IN BASKET · ' + quantity;
+    const increase = document.createElement('button');
+    increase.type = 'button';
+    increase.textContent = '+';
+    increase.setAttribute('aria-label', 'Add one ' + product.name + ' to basket');
+    increase.disabled = quantity >= remaining;
+    increase.addEventListener('click', () => {
+      if ((marketBasket[product.id] ?? 0) >= remaining) return;
+      marketBasket[product.id] = (marketBasket[product.id] ?? 0) + 1;
+      renderMarket();
+    });
+    controls.append(decrease, count, increase);
+    card.append(name, description, stock, controls);
     products.append(card);
   }
+
+  const basketLines = MARKET_PRODUCTS
+    .filter(product => (marketBasket[product.id] ?? 0) > 0)
+    .map(product => ({ itemId: product.id, quantity: marketBasket[product.id] }));
+  const itemCount = basketLines.reduce((sum, line) => sum + line.quantity, 0);
+  const total = basketLines.reduce((sum, line) => {
+    const product = MARKET_PRODUCTS.find(item => item.id === line.itemId);
+    return sum + (product?.price ?? 0) * line.quantity;
+  }, 0);
+  $('#market-basket-summary').textContent = itemCount + (itemCount === 1 ? ' item' : ' items') + ' · ₹' + total.toLocaleString('en-IN');
+  const basketNote = $('#market-basket-note');
+  basketNote.textContent = total > state.economy.wallet
+    ? 'Your basket is above your current wallet balance. Remove an item to continue.'
+    : 'Choose items from either stall, then check out once.';
+  const checkout = $('#market-basket-checkout') as HTMLButtonElement;
+  checkout.disabled = itemCount === 0 || total > state.economy.wallet;
+  checkout.onclick = () => {
+    const result = purchaseMarketBasket(state.economy, state.flags, state.world.dayIndex, basketLines);
+    if (!result.ok) {
+      const message = result.reason === 'insufficient-funds'
+        ? 'Not enough cash for this basket.'
+        : result.reason === 'sold-out'
+          ? 'One of those items has sold out today. Review your basket.'
+          : 'That basket could not be checked out. Please review it.';
+      toast(message);
+      renderMarket();
+      return;
+    }
+    const purchased = basketLines.map(line => {
+      const product = MARKET_PRODUCTS.find(item => item.id === line.itemId)!;
+      return line.quantity + ' × ' + product.name;
+    });
+    state.economy = result.state;
+    state.flags = result.flags;
+    state.history.push('Morning market — Checked out ' + result.itemCount + ' items for ₹' + result.total + '.');
+    recordJournalEntry('activity', 'Market basket · ' + result.itemCount + ' items', 'Added ' + purchased.join(', ') + ' to your bag for ₹' + result.total + '.');
+    marketBasket = {};
+    save(true);
+    renderMarket();
+    toast('Market basket checked out · ₹' + result.total + '.');
+  };
+  const clearBasket = $('#market-basket-clear') as HTMLButtonElement;
+  clearBasket.disabled = itemCount === 0;
+  clearBasket.onclick = () => { marketBasket = {}; renderMarket(); };
 }
 function recordPublicPlaceVisitNow(placeId: PublicPlaceId): number {
   const result = recordPublicPlaceVisit(placeId, state.world.dayIndex, state.world.periodIndex, state.flags);
