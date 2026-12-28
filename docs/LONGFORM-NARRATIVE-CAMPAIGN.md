@@ -586,3 +586,8 @@ This batch deepens Candy's own life and his personal connections without adding 
 ## Chapter Two protagonist, sibling and presence-gating batch — 28 December 2026
 
 C2-46 now gives Ananya and Candy a brief personal exchange about Candy's own room and his preference to use it before deciding how to arrange it. C2-26 adds a reciprocal conversation between Candy and Rohan about gaming habits, without turning it into a shared schedule. C2-14 brings Arjun into the close through a short sibling text exchange about Candy stopping a familiar mobile game. The shared-space anchors C2-01 and C2-12 now use only residents Candy has met who are actually present; no neutral lead is inserted, and Candy-only choices do not change resident outcomes. The seven major choices remain unchanged. The current route estimate is unclaimed until an independent parser and route read are completed.
+
+
+## Chapter Two rainy-route character refinement — 28 December 2026
+
+C2-23 now gives Candy a more natural, self-directed encounter after rain. He answers a passer-by honestly about the visible route, notices how the weather changes the square's use, and decides not to turn the moment into a photograph or report. This adds atmosphere and a small personal choice without inventing a named resident, technical diagnosis, safety assessment, repair or new system.
