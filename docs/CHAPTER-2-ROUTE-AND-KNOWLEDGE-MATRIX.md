@@ -74,7 +74,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Mon 22 Jun, morning | C2-42 | Shetty home; Deepa | Shade, plants and children's use; no maintenance duty. |
 | Mon 22 Jun, afternoon | C2-25 | Noticeboard; Candy | Written update carries Devika's revised wording and the availability note; absence is not consent. |
 | Mon 22 Jun, evening | C2-44 | Shetty home; Kiran | Distinguish observation, report and professional inspection. |
-| Tue 23 Jun, morning | C2-46 | Ananya's home; Ananya | Compare design trade-offs without treating either drawing as final. |
+| Tue 23 Jun, morning | C2-46 | Ananya's home; Ananya | Follow through on the client's room-use problem with a reversible furniture adjustment; keep this separate from the square. |
 | Tue 23 Jun, afternoon | C2-23 | Rain-affected route; Candy | Weather observation only; no repair diagnosis or emergency. |
 | Tue 23 Jun, evening | C2-53 | Devika's home; Devika | Protect work quality and personal time. |
 | Wed 24 Jun, morning | C2-59 | Green path; Meera | Meera decides whether to renegotiate or decline a changed freelance scope, separate from the neighbourhood photo record. |
@@ -232,7 +232,7 @@ C2-61 occurs Wednesday 17 June evening at Meera's home, within her established M
 
 ## Ananya client-room continuity bridge — C2-51 to C3-03 — 28 December 2026
 
-C2-51 and C3-03 are now explicitly the same client-room project. C2-51 remains the initial market conversation about the client's request for a quieter room and Ananya's decision to observe its actual use before choosing samples or a layout. C3-03 now explains that the brief became more specific after she observed the room during a busier period and heard from another household member. If Candy saw C2-51, the sample-card conversation is a shared memory; if missed, C3-03 introduces the brief without claiming prior discussion. C3-11 and C3-17 continue the same project through the client's decision and practical handoff. This client-room progression remains separate from the shared-square drawings in C2-19/C2-46.
+C2-51 and C3-03 are now explicitly the same client-room project. C2-51 remains the initial market conversation about the client's request for a quieter room and Ananya's decision to observe its actual use before choosing samples or a layout. C3-03 now explains that the brief became more specific after she observed the room during a busier period and heard from another household member. If Candy saw C2-51, the sample-card conversation is a shared memory; if missed, C3-03 introduces the brief without claiming prior discussion. C3-11 and C3-17 continue the same project through the client's decision and practical handoff. This client-room progression remains separate from the shared-square drawings in C2-19; C2-46 is the next step in the client-room project.
 
 
 ## Chapter Two fresh section-count note — 28 December 2026
