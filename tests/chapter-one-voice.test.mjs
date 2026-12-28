@@ -405,18 +405,20 @@ test('low-stakes neighbour replies stay visible while advancing with one CONTINU
   }
 });
 
-test('duplicate-destination dialogue prompts are narrated instead of shown as low-stakes menus', () => {
+test('duplicate-destination dialogue prompts become speaker-attributed continuous replies', () => {
   const cases = [
-    ['tuesday-shop', 'tuesday-shop-chat', /nanage angadi ashtu nenapilla/i],
-    ['wednesday-meera-hello', 'wednesday-meera-work', /I tell her I’m staying with Srinivasa and Saraswathi/i],
-    ['thursday-devika-hello', 'thursday-devika-intro', /I tell her it looked important/i],
-    ['thursday-devika-intro', 'thursday-devika-chat', /Howdu, avara maneyallee iddiini/i],
-    ['friday-call-appa', 'saturday-morning', /pass on his regards and try to enjoy the time instead of rushing/i]
+    ['tuesday-shop', 'tuesday-shop-chat', 'tuesday-shop-chat', /nanage angadi ashtu nenapilla/i],
+    ['wednesday-meera-hello', 'wednesday-meera-response', 'wednesday-meera-response', /I tell her I’m staying with Srinivasa and Saraswathi/i],
+    ['thursday-devika-hello', 'thursday-devika-response', 'thursday-devika-response', /I tell her it looked important/i],
+    ['thursday-devika-intro', 'thursday-devika-intro-response', 'thursday-devika-intro-response', /Howdu, avara maneyallee iddiini/i],
+    ['friday-call-appa', 'friday-call-appa-response', 'friday-call-appa-response', /pass on his regards and try to enjoy the time instead of rushing/i]
   ];
-  for (const [id, next, response] of cases) {
+  for (const [id, nextId, responseId, response] of cases) {
     const beat = chapterOneStory[id];
-    assert.equal(beat.next, next, id + ' should continue to its existing destination');
+    const reply = chapterOneStory[responseId];
+    assert.equal(beat.next, nextId, id + ' should continue through the authored reply beat');
     assert.equal(beat.choices, undefined, id + ' should not ask the player to choose between replies with identical outcomes');
-    assert.match(beat.text, response, id + ' must retain the spoken response in the visible scene');
+    assert.equal(reply.speaker, 'Candy', responseId + ' must attribute the response to Candy');
+    assert.match(reply.text, response, responseId + ' must retain the spoken response in the visible scene');
   }
 });
