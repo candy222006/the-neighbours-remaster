@@ -4333,7 +4333,9 @@ If Ananya is both known to me and present, she checks the distance between the b
 
 If at least one eligible resident is present, the trial is discussed as an ordinary arrangement rather than a performance. People have come through at different hours. Some have stopped; others have crossed without looking at the bench. A person carrying a bag used the wider side. Someone else sat beneath the tree. The observations are useful because they are ordinary, not because every person has been asked to repeat the same movement.
 
-If an eligible resident is present, the first conversation still shapes how the group talks about the arrangement. If Candy suggested a temporary trial, the chalk marks and movable bench are visible reminders that the arrangement was never permanent. If he asked residents about practical inconvenience, the notes preserve the concerns in the words people used rather than rewriting them as a design brief. If he chose to observe without taking a side, the residents have continued the discussion without treating his absence as a problem.
+If C2-01 was a resident-led conversation, the participants may carry forward the point Candy actually shared. If he suggested a temporary trial, the chalk marks and movable bench are visible reminders that the arrangement was never permanent. If he asked residents about practical inconvenience, the notes preserve the concerns the participants discussed in the words people used rather than rewriting them as a design brief. If he chose to hear the residents' decision, they have continued without assigning him a role.
+
+If C2-01 was Candy-only because no eligible resident was present, or if he missed it, no C2-01 choice was communicated to the residents. The trial and notes visible now reflect decisions the residents made independently. Candy can observe the arrangement, but neither the bench nor the notes should be described as a response to his private perspective.
 
 Where Ananya and Meera are both known to Candy and actually present, Ananya measures the gap beside the bench with the edge of her sketchbook. Meera watches a cyclist pass.
 
