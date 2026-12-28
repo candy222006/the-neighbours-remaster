@@ -1,5 +1,17 @@
 
 
+## C2-68–C2-71 — third-week character and trial closure — 28 December 2026
+
+Added four scenes that move distinct arcs forward rather than extending the same conversations:
+
+- **C2-68 — Isha:** a follow-up to her personal college composition. She tests the revised page with a classmate and chooses the version she wants to continue; Candy does not edit or approve it.
+- **C2-69 — Tara:** a follow-up to the next music-group rehearsal. The group keeps a shared transition that retains Tara's original idea while incorporating another member's useful change. Her competitive spark remains; she learns to share authorship.
+- **C2-70 — Kavitha:** a personal field notebook of pressed leaves and observations, distinct from C2-45's family scheduling and her professional teaching. It reveals an interest she keeps for herself without creating a new system or task.
+- **C2-71 — Shared-space close:** residents review the limited C2-28 outcome after another week. The review is presence/acquaintance-gated; if Candy has no eligible resident to hear, he does not learn the decision. The arrangement remains provisional and no new major choice, committee or duty is created.
+
+C2-14 has attendance-gated callbacks for these scenes. The three-week campaign now closes after Sunday 5 July. Exact parser and CI are still pending; no selected-path total is claimed.
+
+
 ## C2-67 — Lake Lights Evening and C2-57 schedule move — 28 December 2026
 
 Added **C2-67 — A lake full of small lights** to Sunday 21 June evening, using the established Lake Lights Evening already defined in the calendar. Candy visits with Ajja and Ajji; known neighbours may appear only when naturally present. The scene keeps the lamps away from the water and the walking path clear, and gives the lake a public gathering atmosphere distinct from C2-55's ordinary walk. No new festival, task, flag or system is created.
