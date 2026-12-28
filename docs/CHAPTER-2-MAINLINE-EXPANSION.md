@@ -1,5 +1,18 @@
 
 
+## Exact 60-entry route recount — 28 December 2026
+
+The Chapter Two route counter was expanded from 40 to **60 required entries**. It now includes all twenty new third-week scenes, strips the new attendance-gated callback headings and full-attendance condition prefixes, and matches the C2-66/C2-71 follow-through outcomes to the same C2-28 choice selected earlier.
+
+Exact route-counter output against the current screenplay snapshot:
+- Shortest **68,385** words
+- Representative **68,436** words
+- Longest **68,587** words
+
+At 240 WPM, the shortest is approximately **4 h 45 min**, leaving **3,615 words** to reach the approved 72,000-word lower bound. The 5–6-hour target is not yet met. No padding will be added simply to satisfy the number; the remaining expansion must come from genuine character, family, neighbourhood or shared-space progression. This is a full-attendance/full-cast selected-path estimate, not a measured playthrough. CI/Node tests have not been run on this head.
+
+
+
 ## C2-83 — The folder she closes — 28 December 2026
 
 Added a personal Meera scene on Thursday 2 July evening. She reviews the monsoon photo essay, keeps the wider frame she prefers and chooses not to publish yet because she wants more time to understand the sequence. The title remains provisional and Meera-owned. If C2-61 was missed, she introduces the essay as new. This is not a romance milestone, client delivery or request for Candy to edit the work. C2-14 callback is attendance-gated.
