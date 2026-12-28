@@ -94,19 +94,27 @@ function compareWindow(
  * Conflicting duplicate entries for a resident are excluded rather than
  * inventing a location or choosing one of two incompatible activities.
  */
-export function recordResidentActivityWindow(
+export type ResidentActivitySource = {
+  id: string;
+  name: string;
+  role: string;
+  locationId: LocationId;
+  activity: string;
+  status: 'around' | 'busy' | 'away';
+};
+
+/** Record one already-resolved schedule window, excluding conflicting resident entries. */
+export function recordResidentActivityEntries(
   state: ResidentActivityState,
-  day: WorldDay,
+  scheduled: readonly ResidentActivitySource[],
   period: WorldPeriod,
-  flags: string[],
   dayIndex: number
 ): ResidentActivityState {
   const normalized = normalizeResidentActivityState(state);
   if (!Number.isSafeInteger(dayIndex) || dayIndex < 0) return normalized;
-  const scheduled = allScheduledPeople(day, period, flags, dayIndex)
-    .filter(person => person.status === 'around' || person.status === 'busy');
-  const byResident = new Map<string, typeof scheduled>();
-  for (const person of scheduled) {
+  const eligible = scheduled.filter(person => person.status === 'around' || person.status === 'busy');
+  const byResident = new Map<string, ResidentActivitySource[]>();
+  for (const person of eligible) {
     const entries = byResident.get(person.id) ?? [];
     entries.push(person);
     byResident.set(person.id, entries);
@@ -140,6 +148,22 @@ export function recordResidentActivityWindow(
     left.residentId.localeCompare(right.residentId)
   );
   return { version: 1, records: records.slice(-MAX_RESIDENT_ACTIVITY_RECORDS) };
+}
+
+/** Materialise a complete schedule window independently of Candy's current location. */
+export function recordResidentActivityWindow(
+  state: ResidentActivityState,
+  day: WorldDay,
+  period: WorldPeriod,
+  flags: string[],
+  dayIndex: number
+): ResidentActivityState {
+  return recordResidentActivityEntries(
+    state,
+    allScheduledPeople(day, period, flags, dayIndex),
+    period,
+    dayIndex
+  );
 }
 
 /** Return the latest earlier scheduled activity when the resident is encountered. */
