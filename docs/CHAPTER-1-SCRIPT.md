@@ -1818,3 +1818,15 @@ The current Chapter One runtime remains `src/story/chapter-1.ts`; this screenpla
 - Regression tests were updated for Romanised Kannada, missed-scene dialogue and the continue-only beats. The last recorded CI run before these corrections failed four tests; the corrections have not yet received a new exact-head CI run. Do not claim verification until a fresh run passes.
 
 This pass does not claim to have completed the full Chapter One continuity, pacing, choice-accessibility or runtime reconciliation audit. Those remain open release gates.
+
+
+## Exact-head verification correction — 29 December 2026
+
+The earlier status note above is superseded by the completed GitHub Actions run. Verify game run [#52381852989](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52381852989) completed successfully on the Chapter One code/test head `5f13ac40fdde3e756390554cfd1d9b40d900c211`. The job completed all of the following successfully:
+
+- Story and relationship validation.
+- Full automated test command.
+- TypeScript checking.
+- Vite production build.
+
+The exact-head result confirms that the Romanised Kannada assertions, missed-encounter expectations, continue-only beat safeguards and existing regression suite pass together on that code commit. It does **not** close the broader editorial release gates: full chronology/knowledge audit, route accessibility, choice-cadence review, prose repetition and runtime-to-screenplay reconciliation remain in progress. No manual playthrough or measured playtime is claimed. PR #371 remains open, draft and unmerged while the complete Chapter One audit continues.
