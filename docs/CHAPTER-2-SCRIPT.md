@@ -5546,9 +5546,9 @@ A brief disagreement follows about how long the temporary arrangement should rem
 
 The resident who wants to stop adjusting it says that people need to be able to use the square without wondering whether the bench will move again tomorrow. The other says that a little more time does not mean the residents have to keep changing things; it only means they should not call the first result permanent.
 
-Ananya listens before answering. She says she does not want the group to become so cautious that nothing can ever be settled, but she also does not want to confuse tiredness with evidence. Devika says the wording can make the distinction clear: the current arrangement is being kept for ordinary use, but it is not a permanent rule. Meera says her photographs can help them remember what the space looked like on different days, but she will not present them as votes or proof that everyone agreed.
 
-If Deepa is known and present, she adds that the open patch has been useful precisely because nobody has given it a fixed purpose. Children can use it, but they are not expected to occupy it every afternoon. If Kiran is known and present, he reminds them that the paving report is separate and should not be treated as resolved just because the bench trial is ending. Neither point changes the selected layout; they help keep the boundaries clear.
+
+
 
 **ANANYA, if present:** I don't want us to keep adjusting it every time one person notices something new. But I also don't want to call it finished because we are tired of looking at it.
 
@@ -5568,7 +5568,7 @@ Ananya agrees. She does not want the wording to become a list of hypothetical pr
 
 The resident who preferred the original position says they can live with the temporary version while it remains easy to change.
 
-The agreement is not enthusiastic or unanimous in every detail. It is a practical decision that leaves room for people to disagree without reopening the whole discussion every time they meet.
+
 
 If at least one eligible resident is present, the residents settle on a simple description: the current temporary arrangement will remain in place for ordinary use. The one limited adjustment from the C2-28 review is retained where applicable. No new committee, maintenance rota, payment agreement or permanent layout is created. If a specific concern appears, residents can raise it through their usual conversations and the appropriate responsible person can decide what to do.
 
@@ -5625,7 +5625,7 @@ I say Amma mentioned something similar. Appa says she is right, though he does n
 
 He asks whether I have been spending time with Ajja and Ajji. I say yes, but not every hour. Sometimes Ajja reads outside while Ajji finishes something in the kitchen. Sometimes I sit nearby and do my own thing. Nobody seems to need the whole house to be doing the same activity.
 
-**APPA:** Good. They like having you there. They don't need you to entertain them.
+**APPA:** Sari. They like having you there. They don't need you to entertain them.
 
 He says his own week has been busy. A client meeting moved, one of the delivery schedules changed, and he spent more time than expected sorting out a problem that had looked simple on paper. He does not explain every detail. I can hear him turning a page or moving something on a desk while he talks.
 
@@ -5702,7 +5702,7 @@ I call her. She answers with a grin already on her face.
 
 **CANDY:** How bad was it?
 
-**NANDINI:** The lesson was good. The quiz was fine. The person who wrote the explanation after the quiz needs to learn how to use a full stop.
+**NANDINI:** Ayyo, the lesson was good. The quiz was fine. The person who wrote the explanation after the quiz needs to learn how to use a full stop.
 
 She says the sample was more interesting than she expected. The instructor explained the topic clearly, and the examples were useful. She liked being able to pause and return to the lesson, but the next part required a longer uninterrupted block than she had expected.
 
@@ -5990,7 +5990,7 @@ I say he probably still does.
 
 She finishes the last piece and switches off the stove. The breakfast is ready, and she carries the plate to the table. She asks me to bring the chutney, then changes her mind and carries it herself.
 
-**AJJI:** Sit down. You're making the kitchen crowded.
+**AJJI:** Ayyo, sit down. You're making the kitchen crowded.
 
 I sit. She places the plate between us and takes the chair opposite. The first piece is still slightly uneven. She gives it to herself and leaves the better-shaped one for me.
 
@@ -6446,7 +6446,7 @@ When I leave, the envelope is gone with Meera, the book with Devika and the note
 
 Sandeep has a laptop open at the dining table and a small notebook beside it. A route sheet is visible on the screen, with several delivery windows marked in different colours. He is speaking quietly on the phone when I arrive.
 
-**SANDEEP:** No, don't try to make up the time. Tell me where you are and how long the delay looks.
+**SANDEEP:** Swalpa wait. Don't try to make up the time. Tell me where you are and how long the delay looks.
 
 He listens, then asks whether the driver has a safe place to stop. The answer seems to settle something for him.
 
@@ -6743,9 +6743,9 @@ The room has not changed in any large way. The suitcase is still in the corner. 
 
 I sit down for a few minutes and read another page. I stop when I reach the end of the section, place the bookmark between the pages and return the book to the shelf.
 
-The next page is not urgent. I can read it later, or leave the book alone for a few days and come back when I feel like it. I have spent a long time treating unfinished things as if they were evidence that I have failed to do something. This book does not need that kind of attention. It can wait without becoming a problem.
+The next page can wait. I leave the bookmark where it is; I do not need to finish the book to make room for it.
 
-I look at the shelf once more. The book is not hidden, but it is not being displayed for anyone either. It is simply where I can reach it. The room has stayed mostly the same during the visit: the desk, the fan, the suitcase and the drawer that catches if I pull it too quickly. The book is the one thing I have moved because I wanted to, not because somebody asked me to make space.
+The shelf looks a little untidy now, but I can reach the book without emptying the drawer. It is the one thing I moved because I wanted to.
 
 Downstairs, Ajja turns a page of his newspaper. Ajji is speaking to someone near the kitchen, her voice carrying through the hallway and then fading. The house has not stopped for my small decision. I like that. I can be part of the day without needing the day to revolve around me.
 
