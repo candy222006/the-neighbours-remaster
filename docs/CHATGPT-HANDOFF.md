@@ -1,3 +1,14 @@
+# Latest execution checkpoint — 28 December 2026 (C2-68–C2-71 third-week follow-through)
+
+- Added C2-68 (Isha's independent college composition follow-up), C2-69 (Tara's next rehearsal result), C2-70 (Kavitha's private biology field notebook) and C2-71 (resident-led final review of the temporary square arrangement).
+- C2-68/69/70 advance distinct character arcs; C2-71 gives the shared-space story a modest provisional conclusion. Candy is not made editor, judge, organiser or caretaker. No new major choice, system, task or recurring duty.
+- C2-71 uses the C2-28 outcome and requires an eligible known/present resident for the player to hear the resident decision. Without one, it is Candy-only. C2-14 callbacks are attendance-gated.
+- Screenplay commit: `ab4a558ee9918569e5c55c1f77370e08eb8e47eb`; continuity-gate/closing callback commit: `f433f396ecd3337abcb6f8effdfe9503c83e88fb`.
+- C2-57 moved to Tuesday 30 June evening to make room for C2-67 Lake Lights Evening. Campaign close remains Monday 6 July after Sunday 5 July.
+- Exact-head parser/CI remain pending; no new selected-path total claimed. Continue Chapter Two only.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (C2-67 Lake Lights Evening)
 
 - Added C2-67, **“A lake full of small lights”** (Sunday 21 June evening), using the existing Lake Lights Evening. Candy visits with Ajja and Ajji; neighbours appear only if known and naturally present. Lamps stay away from the water and the path remains clear. It is distinct from C2-55's ordinary lake walk.
