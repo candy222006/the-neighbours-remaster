@@ -1632,3 +1632,5 @@ C2-53 is the first expansion in this phase. A short personal-reading beat has be
 - **C2-26:** Added Rohan's brief exploration of a slower solo game he already owns. The beat shows his independent taste and comfort with optional discovery, distinct from the shared group-game rounds and hosting thread.
 
 Both additions are player-facing mainline prose and are intended to count on the selected path. Their exact parser contribution is pending; do not estimate it from raw word counts.
+
+- **C2-48:** Added a short personal music beat after Tara frames her rehearsal question. It shows why she enjoys playing with the group and gives the scene a positive note distinct from C2-37's later report of what the group actually tested. The transition mechanics and next-rehearsal ownership remain unchanged.
