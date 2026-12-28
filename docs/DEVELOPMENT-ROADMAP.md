@@ -421,10 +421,10 @@ Merged PR #101 (`672f4c811c88f580d72bff6b0453dfe3e5114b49`) adds contextual Kann
 - [x] Local files with story-unlocked documents plus up to eight player-created private documents with previews and create/edit/rename/delete (PR #303).
 - [x] Games entry point reuses the current gaming activity flow.
 - [x] Private Notes app with up to eight titled notes, create/edit/delete, previews, Unicode-safe save persistence and legacy single-note migration (PR #301).
-- [ ] Advanced folder organization and a more connected personal-project workspace.
-- [ ] Email/messaging and more substantial computer-based activities.
-- [ ] Media player and additional game activities where they support the life-simulation experience.
-- [ ] Share relevant fictional content between computer and phone where it makes narrative sense.
+- [x] Advanced folder organization and a connected personal-project workspace: WORKSPACE task search/routing and persistent pins (PRs #311–#312), personal file folders and two-way phone/computer handoffs (PR #315).
+- [x] Offline email with drafts, replies, mailbox management and workspace search (PR #314); substantial computer activities include Harbour Days management simulation (PR #310), Last Stand survival arena (PR #316) and the Learning Centre (PR #319).
+- [~] Additional game activities are implemented through Last Stand (PR #316). A media player remains deferred while audio is paused and no approved media assets are available; do not create a hollow player.
+- [x] Share relevant player-created content between computer and phone through local document/note handoffs (PR #315); authored fictional NPC communication remains Avi-owned.
 
 **Acceptance:** device activity can be entered and exited, state persists, content evolves over time, and important messages/events/files can be revisited.
 
