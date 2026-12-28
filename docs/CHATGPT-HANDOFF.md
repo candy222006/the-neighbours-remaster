@@ -1,3 +1,16 @@
+## Friday/Saturday and opening-family dialogue pass — 29 December 2026
+
+- Corrected five Friday beats: the reading and garden activities now use narration for Candy's actions; the three Friday decision responses remain direct character dialogue.
+- Corrected 12 Saturday beats: the accepted RSVP remains direct Ajja dialogue; reconsideration, supplies, stay-home activities, return-home conversation and the three task-specific scenes use narration where actions or multiple speakers are present.
+- Corrected 13 opening/family beats: Nandini's prologue question and several direct replies remain character-led; multi-speaker motivation, neighbourhood, dinner and grandparents' house-memory scenes now use narration.
+- Added regression coverage in `tests/chapter-one-voice.test.mjs`.
+- Friday/Saturday source commit: `06a5073bb3453db4944904527da4bfaf52fc067d`.
+- Saturday test commit: `8a3f64ccb526deb61e21e5e4ed93008e5b881f74`.
+- Opening/family source commit: `5788ae112d0c1946117b2afd276b8ae0ff7ffc8c`.
+- Opening/family test commit: `32867a9ff5fa5f2f5d9b69fa786091475697db12`.
+- Script reference commits: `34993878904dbf0ebb0334e6f6af5d10adb996d6`, `0b4eebf8cb6d702f053b475e6f0d7a6656875496`.
+- Exact-head CI remains pending. No tests/build are claimed as passing.
+
 ## Thursday dialogue-presentation pass — 29 December 2026
 
 - Corrected 13 Thursday beats across the market errands and first Devika encounter.
