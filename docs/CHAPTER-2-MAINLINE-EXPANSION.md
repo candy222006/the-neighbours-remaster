@@ -1686,3 +1686,8 @@ The square observation remains Candy-only; Ajji appears in the return-home coda 
 ## C2-16 editorial pass — 28 December 2026
 
 Basavaraj's Tuesday-morning scene was consolidated to avoid repeatedly explaining that route choice depends on the passenger's actual needs. Both customer examples remain because they show different constraints; Candy's own directions exercise and the optional receipt sketch remain the scene's personal progression. No route gate or destination dependency was added. Exact-head verification and route recount are pending.
+
+
+## C2-20 editorial consolidation — 28 December 2026
+
+C2-20 was tightened by removing repeated demonstrations of the same bus-turn problem and repeated explanations of the open patch. The scene still has a clear child-led progression: test the bend, consider the pedestrian, protect both uses, distinguish a deliberately blank space from an unfinished road, and leave a possible building unattached. Kiran remains a question-asking adult, not a co-designer. No route or runtime contract changed. Exact-head verification and route recount are pending.
