@@ -6443,7 +6443,7 @@ I have spent time with people who are not asking me to help with anything. Their
 
 When I leave, the envelope is gone with Meera, the book with Devika and the notebook with Ananya. Each has taken her own unfinished thought home.
 
-**Continuity:** This is a casual social encounter, not a scheduled meeting or group project. Each named neighbour appears only if already known and naturally present; omit unavailable residents. Meera's envelope remains private. No romance milestone, new invitation, recurring gathering or shared obligation is created.
+**Continuity:** This is a casual social encounter, not a scheduled meeting or group project. Each named neighbour appears only if already known and naturally present; omit unavailable residents. If Candy missed both C2-46 and C2-77, replace the question about another engineering project with: **CANDY:** What have they been building? **ANANYA:** A paper bridge for a school project. They've got it standing with a toy car on top, and now they want to see if it can carry two. Do not call it another project or assume he saw the earlier bridge. If he attended either earlier scene, retain the existing question and follow-up. Meera's envelope remains private. No romance milestone, new invitation, recurring gathering or shared obligation is created.
 
 ---
 
