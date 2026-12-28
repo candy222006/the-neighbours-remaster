@@ -2587,7 +2587,7 @@ function renderTownLife(): void {
     container.append(card);
   }
 }
-function recordAmbientSocialMemoriesForCurrentWindow(): void {
+function recordAmbientSocialMemoriesForCurrentWindow(persist = true): void {
   if (state.mode !== 'free-roam') return;
   const day = currentWorldDay(state.world);
   const period = currentWorldPeriod(state.world);
@@ -2606,7 +2606,7 @@ function recordAmbientSocialMemoriesForCurrentWindow(): void {
       knownBy: [...event.participantIds]
     }) || changed;
   }
-  if (changed) save(true);
+  if (changed && persist) save(true);
 }
 
 function renderDailyLife(): void {
@@ -3158,6 +3158,8 @@ function renderNeighbourHomeExploration(): void {
 function advanceWorldTimeWithinNeighbourHomeVisit(): void {
   state.world = advanceWorldTime(state.world);
   activeNeighbourVisit = synchronizeNeighbourHomeVisitDay(activeNeighbourVisit, state.world.dayIndex);
+  // Materialise the new window even when the player stays inside a device or shop UI.
+  recordAmbientSocialMemoriesForCurrentWindow(false);
 }
 
 function performNeighbourHomeAction(action: NeighbourHomeAction): void {
