@@ -2987,82 +2987,54 @@ Isha has a sheet of paper on the table with three blocks of text and a few lines
 
 **ISHA:** I know what I want the page to say. I don't know what someone will read first.
 
-She explains that she likes the moment when a page becomes easier to understand after moving one small thing. A heading can be technically clear but still hard to notice. A picture can make a page look finished while hiding the one detail someone needs.
-
-She has been looking at the noticeboard near the square. It has several old sheets pinned at different heights. Some are easy to read up close, but not from the path. Others have large headings and tiny details. She has not been asked to redesign it. She is thinking about how she would approach the problem if the residents wanted help.
+She has been looking at the noticeboard near the square. Some sheets are easy to read up close but not from the path; others have large headings and tiny details. She has not been asked to redesign it. She is thinking about how she would approach the problem if the residents wanted help.
 
 **CANDY:** Would you make a new notice?
 
 **ISHA:** Not until I know what it needs to say. I don't want to make a beautiful page for information nobody has agreed on.
-
-She says the first question is not colour or type size. It is what a person needs to understand after looking at the notice for a few seconds. If the trial is temporary, that fact should be visible. If the route must remain clear, the notice should explain which route. If residents have not agreed on a contact method, the page should not invent one.
 
 She draws three boxes:
 - What is being tried.
 - What people should know while using it.
 - What has not yet been decided.
 
-She says the third box may be the most difficult. Designers are often asked to make a page look complete. But if the information is unfinished, making it look complete can create a false impression.
+The third box is the difficult one. She draws a thin line beneath it, then erases the line. It makes the unfinished information look like a footnote.
 
-Isha draws a thin line beneath the third box, then erases it. The line made the section look like a footnote, as though the undecided information mattered less than the other two parts.
+**ISHA:** I keep putting the uncertain bit at the bottom because I don't know how to make it look important without making it look like a warning.
 
-**ISHA:** I keep doing that. I put the uncertain bit at the bottom because I don't know how to make it look important without making it look like a warning.
+She tries placing the boxes side by side. The layout looks balanced, but it also makes all three pieces of information seem equally settled. After studying it, she writes a small heading above the third box: *Still being decided*. The first two boxes explain the current situation; the third shows where certainty ends.
 
-She tries a second arrangement. The three boxes sit side by side, each with the same amount of space. That looks balanced, but the page now suggests that all three pieces of information are equally settled. She turns the paper around and studies it from the other side of the table.
+**ISHA:** If I make the page look complete, people might think the decision is complete too.
 
-I ask whether the design has to show the difference between something people need to do and something they still need to decide.
-
-**ISHA:** Yes. Otherwise the page makes the decision for them. It tells them the unfinished part is less important, or that the first two things are already permanent.
-
-She writes a small heading above the third box: *Still being decided*. It is plain, but it changes the way the page reads. The first two boxes explain the current situation; the third tells the reader where certainty ends.
-
-She says she has been learning that visual hierarchy is not decoration. It can give one piece of information more authority than another, even when the words do not. A large heading can make a temporary suggestion sound official. A tiny note can make an important limitation look optional.
+She says visual hierarchy is not decoration. A large heading can make a temporary suggestion sound official, while a tiny note can make an important limitation look optional.
 
 **CANDY:** So the page can accidentally sound more certain than the person who wrote it.
 
 **ISHA:** Exactly. And then everyone blames the words, even though the layout helped create the misunderstanding.
 
-She takes a photograph of the rough page for her own reference, then puts the phone down. She is not sending it to anyone. The exercise is still about learning how the page behaves, not offering the residents a finished design.
+She takes a photograph of the rough page for her own reference, then puts the phone down. She is not sending it to anyone. The exercise is about learning how the page behaves, not offering the residents a finished design.
 
-I ask which version she likes.
+I ask which version she prefers.
 
-**ISHA:** The one with the three boxes is easier to scan. But I like the version where the undecided part has its own heading. I need to see whether I can keep both without making the page crowded.
+**ISHA:** The boxes are easier to scan, but I like giving the undecided part its own heading. I need to see whether both can work without making the page crowded.
 
-She places the two drafts beside each other. The difference is small, but it gives her a clearer question to take back to the assignment: can the reader see what is happening, what is expected and what is not yet known without confusing one for another?
+She places the drafts beside each other. The difference gives her a clearer test: can someone understand what is happening, what people need to know and what remains open without confusing one for another?
 
-She says she does not want to use the neighbourhood notice as an excuse to make a portfolio piece. The square belongs to the people who use it. If the residents later ask her to help, she can show them a draft and listen to what they need. Until then, the exercise remains hers.
-
-Isha stacks the sheets and slides them beneath her notebook. She has not solved the page. She has found a more useful problem to work on, and that is enough for this afternoon.
+She does not want to turn the neighbourhood notice into a portfolio piece. The square belongs to the people who use it. If the residents ask for help later, she can show them a draft and listen to what they need. Until then, the exercise remains hers.
 
 **ISHA:** I can make a blank space look intentional. I can't make an undecided answer true.
 
-She asks Candy to look at the three boxes and tell her which one he notices first. The answer changes depending on where the sheet is placed. When the heading is at the top, the first box is obvious. When the page is held at an angle, the second box draws attention. The third is easy to miss because it contains less text.
+She puts the page on the wall at eye level and steps back towards the doorway. From the table, the boxes looked balanced. From here, the heading is easy to see but the third box nearly disappears.
 
-I ask what she would want a passer-by to notice first. Isha says the temporary status and the walking route need to be clear before anything decorative. If the contact method is still undecided, the page should show that honestly rather than filling the space with a guess.
+**ISHA:** If someone is walking past, they won't read it the way I do while I'm sitting here.
 
-**CANDY:** Someone who missed the discussion should be able to understand what is being tried and what hasn't been decided.
+She asks me to look again without telling me what she changed. I can see the heading, but the undecided section is still easy to miss. Isha moves it higher and shortens the first heading. The page becomes less symmetrical, but its reading order is clearer.
 
-**ISHA:** That's probably the best test. A notice shouldn't require someone to have been in the room.
+She writes a reminder at the bottom: *Test with someone who has not seen the draft.*
 
-She moves the boxes around. The page becomes less symmetrical, but the order makes more sense. She has not added colour or illustrations. She wants the structure to work before she makes it attractive.
+**ISHA:** I'd rather hear that it's confusing while it's still easy to change than after someone has printed twenty copies.
 
-**ISHA:** I like making things look good. I just don't want the good-looking part to hide the useful part.
-
-She says she may offer to help with the trial notice if the residents want her to. She will not assume the job belongs to her because she has an interest in design. The content must come from the people making the decision; she can help them present it clearly.
-
-I ask whether she enjoys this kind of work. She says she likes making information easier to approach, but she worries about mistakes. That is why she prefers testing a page with someone who has not seen the draft. She may keep this sheet as practice even if the residents never ask her to make the notice.
-
-She places the sheet on the wall at eye level, then steps back towards the doorway. From the table, the three boxes look balanced. From the doorway, the heading is easy to see but the third box is almost invisible.
-
-**ISHA:** If someone is walking past, they won't read the page the way I do while I'm sitting here.
-
-She asks me to look at the page again without telling me what she changed.
-
-I tell her the heading is easy to see, but the third box is still hard to notice from the doorway. Isha moves it higher and shortens the first heading. The page becomes less symmetrical, but the important information is easier to find.
-
-She writes a small reminder at the bottom of the page: *Test with someone who has not seen the draft.* She says she would rather hear that a page is confusing while it is still easy to change than after someone has printed twenty copies.
-
-She puts the sheet into her folder. It is not a public notice and has not been approved by anyone. It is a way of thinking through a problem before the actual content is ready.
+She slides the sheet into her folder. It is not a public notice and has not been approved by anyone. She has found a useful way to test information before making it attractive, and she may keep practising even if the residents never ask her to help.
 
 **Continuity:** This scene does not create a design assignment or grant Isha authority over the trial. C2-22 remains the later, separate test of the actual notice using Devika's agreed wording. Isha's personal design interest is established without forcing a career decision.
 
