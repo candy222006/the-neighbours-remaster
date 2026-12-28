@@ -1,15 +1,16 @@
 # Latest execution checkpoint — 29 December 2026 (C2-71 resident-presence gate)
 
-- C2-71 now defines eligible participants as Ananya, Meera, Devika and Deepa, only when already known and naturally present.
+- C2-71 defines eligible participants as Ananya, Meera, Devika and Deepa, only when already known and naturally present.
 - Two or more eligible residents retain the existing group discussion. Exactly one resident reports the already-reached temporary decision; all disagreement, passerby-group exchanges and actions implying a second resident are omitted. With no eligible resident, Candy observes only the visible state and does not claim to know the decision.
-- The closing lines now handle single-resident and no-resident paths without inventing a group departure or knowledge.
-- Added regression assertion in `tests/chapter-two-route-count.test.mjs`.
-- Screenplay commit: `d214be6440a42aabf97813c7b984931f47efde4d`; test commit pending in the next checkpoint.
-- Full-attendance route words are unchanged. The current arithmetic estimate remains **72,046 / 72,097 / 72,248**, derived from the exact 61-entry baseline and subsequent tokenizer deltas; not a fresh parser run, Node/CI result or measured playthrough.
-- Corrected the screenplay's old 40-entry word-count headings so they are explicitly historical and superseded by the 61-entry recount.
+- The closing lines handle single-resident and no-resident paths without inventing a group departure or knowledge. Attendance instructions are author-only and excluded from counted player-facing prose.
+- Added a regression assertion in `tests/chapter-two-route-count.test.mjs`.
+- Latest screenplay commit: `515d58014cc768eed50ef08a3d74a36900a94283`; latest test commit: `2fbc7403dcf860fd447e6f482661162872d42065`.
+- Full-attendance player-facing tokenizer delta: **−7 words**. Updated arithmetic selected-path estimate: **72,039 / 72,090 / 72,241**, derived from the exact 61-entry baseline and subsequent tokenizer deltas; not a fresh parser run, Node/CI result or measured playthrough.
+- The screenplay's old 40-entry word-count notes are now explicitly historical and superseded by the 61-entry recount.
 - Chapter Two only; no Chapter Three, systems review, merge/rebase or APK work.
 
 ---
+
 
 # Latest execution checkpoint — 29 December 2026 (C2-62/C2-84 book-state chain)
 
