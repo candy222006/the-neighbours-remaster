@@ -41,7 +41,7 @@ import { getObjectiveStatus, getScheduledObjectivesForDay, retainObjectiveFlags,
 import { OBJECTIVES } from './world/objective-content';
 import { townLocations } from './world/places';
 import { getNeighbourHome, getNeighbourRoom, type NeighbourHouseId, type NeighbourHomeAction } from './world/neighbour-homes';
-import { beginNeighbourHomeVisit, neighbourHomeActionConsumesTime, synchronizeNeighbourHomeVisitDay, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, getNeighbourHomeVisitSnapshot, restoreNeighbourHomeVisitSnapshot, getNextNeighbourHomeVisitNumber, normalizeNeighbourHomeVisitNumbers, retainNeighbourHomeCriticalFlags, type NeighbourHomeVisit, type NeighbourHomeVisitNumbers } from './world/neighbour-home-visits';
+import { beginNeighbourHomeVisit, neighbourHomeActionConsumesTime, neighbourHomeActionRequiresResident, getMissingNeighbourHomeActionResidents, synchronizeNeighbourHomeVisitDay, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, getNeighbourHomeVisitSnapshot, restoreNeighbourHomeVisitSnapshot, getNextNeighbourHomeVisitNumber, normalizeNeighbourHomeVisitNumbers, retainNeighbourHomeCriticalFlags, type NeighbourHomeVisit, type NeighbourHomeVisitNumbers } from './world/neighbour-home-visits';
 import { describeHomeActionOutcome, getHomeRoom, retainHomeInspectionFlags } from './world/home-rooms';
 import { getPeriodsUntilMorning } from './world/sleep';
 import { getRoomNavigationOptions, resolveRoomNavigation } from './world/room-navigation';
@@ -3771,6 +3771,7 @@ function renderNeighbourHomeExploration(): void {
   const period = currentWorldPeriod(state.world);
   const homeLocationId = NEIGHBOUR_HOME_LOCATIONS.find(item => item.homeId === home.id)?.locationId;
   const residentsHere = homeLocationId ? peopleAt(day, period, homeLocationId, state.flags, state.world.dayIndex) : [];
+  const availableResidents = homeLocation ? availableNeighbourHomeResidents(homeLocation) : [];
   const homePresence = $('#neighbour-home-presence');
   homePresence.replaceChildren();
   const presenceLabel = document.createElement('span');
@@ -3856,8 +3857,16 @@ function renderNeighbourHomeExploration(): void {
     button.type = 'button';
     const actionFlag = ['neighbour-home-action', state.world.dayIndex, home.id, room.id, selected.id, action].join(':');
     const alreadyDone = state.flags.includes(actionFlag);
-    button.textContent = action.toUpperCase() + (alreadyDone ? ' · DONE TODAY' : '');
-    button.disabled = alreadyDone;
+    const availableResidentIds = availableResidents.map(resident => resident.id);
+    const missingResidents = getMissingNeighbourHomeActionResidents(selected, action, availableResidentIds);
+    const unavailableReason = neighbourHomeActionRequiresResident(action) && availableResidents.length === 0
+      ? 'No household member is free right now.'
+      : missingResidents.length > 0
+        ? 'A required household member is not available right now.'
+        : '';
+    button.textContent = action.toUpperCase() + (alreadyDone ? ' · DONE TODAY' : unavailableReason ? ' · UNAVAILABLE' : '');
+    button.disabled = alreadyDone || Boolean(unavailableReason);
+    if (unavailableReason) button.title = unavailableReason;
     button.addEventListener('click', () => performNeighbourHomeAction(action));
     actions.append(button);
   }
