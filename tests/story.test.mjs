@@ -1562,6 +1562,13 @@ test('Saturday contribution choices create distinct relationship consequences wi
   assert.ok(!available.some(candidate => candidate.requiresFlag?.startsWith('saturday-contribution-')));
 });
 
+test('Ananya’s rota correction clearly replaces the mistaken Tuesday entry with Wednesday', () => {
+  assert.match(story['saturday-team-devika'].text, /I can do Monday and Wednesday/i);
+  assert.match(story['saturday-team-rota'].text, /line beside her name/i);
+  assert.match(story['saturday-team-rota'].text, /Tuesday.*Wednesday is better/i);
+  assert.match(story['saturday-team-rota'].text, /Devika changes the day and circles it/i);
+});
+
 test('Saturday watering rota remains a provisional shared draft', () => {
   assert.match(story['saturday-team-rota'].text, /send it to the residents’ group as a draft/i);
   assert.match(story['saturday-team-rota'].text, /swap a day.*before Monday/i);
