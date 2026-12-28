@@ -3766,7 +3766,7 @@ function renderHomeExploration(): void {
   const selectedKeepsake = getHomeKeepsake(state.flags, selected.id);
   $('#home-hotspot-name').textContent = selected.name + (selectedInspected ? ' · REMEMBERED' : '') + (selectedWateredToday ? ' · WATERED TODAY' : '') + (selectedKeepsake ? ' · KEEPSAKE DISPLAYED' : '');
   const timeDetail = getHomeHotspotTimeDetail(selected.id, period);
-  const keepsakeDetail = selectedKeepsake ? ' The frame now displays a photo of ' + selectedKeepsake.title + '. ' + selectedKeepsake.caption : '';
+  const keepsakeDetail = selectedKeepsake ? ' A photo of ' + selectedKeepsake.title + ' now sits on the cabinet beside the family photograph. ' + selectedKeepsake.caption : '';
   $('#home-hotspot-detail').textContent = selected.detail + (timeDetail ? ' ' + timeDetail : '') + keepsakeDetail + (selectedWateredToday ? ' You have already watered it today.' : '');
   if (selectedKeepsake) {
     const card = document.createElement('article');
@@ -4057,12 +4057,12 @@ function performHomeAction(actionId: HomeHotspot['actions'][number]['id'], hotsp
     const current = getHomeKeepsake(state.flags, hotspot.id);
     if (current && isSameHomeKeepsakePhoto(current, photo)) { toast('This photo is already on display.'); return; }
     state.flags = replaceHomeKeepsake(state.flags, hotspot.id, photo);
-    const response = 'You place a photo of ' + photo.title + ' in the family frame. ' + photo.caption;
+    const response = 'You place a photo of ' + photo.title + ' on the cabinet beside the family photograph. ' + photo.caption;
     state.history.push(currentWorldDay(state.world) + ' · ' + currentWorldPeriod(state.world) + ' — ' + response);
     recordJournalEntry('personal', 'Keepsake displayed · ' + photo.title, response, 'home-keepsake:' + hotspot.id + ':' + photo.id);
     save(true);
     renderHomeExploration();
-    toast('Photo displayed in the family frame.');
+    toast('Photo placed beside the family photograph.');
     return;
   }
   if (actionId === 'inspect' && hotspot.id === 'bedroom-wardrobe') {
