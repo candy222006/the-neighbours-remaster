@@ -4111,16 +4111,6 @@ Nandini asks whether Ajja and Ajji are nearby. I say they are in the house. Amma
 
 The call has lasted longer than the usual check-in, but it has not become a list of things I have done. Amma and Nandini have shared their own week, too.
 
-Before hanging up, Nandini leans closer to the camera.
-
-**NANDINI:** Don't become so local that you forget us.
-
-**CANDY:** I was planning to forget the Wi-Fi password first.
-
-She laughs. Amma tells us both to stop and says goodnight.
-
-I put the phone down. Ajji asks whether that was Amma. I say yes and pass on her message. Ajji answers that she will call back when she has a quiet minute. She does not stop what she is doing to make a performance of the call.
-
 Before Amma ends the call, she asks whether I have been sleeping in the same room every night or moving between the spare room and the old room. I tell her I have mostly stayed in the room I was given. She asks whether the cupboard door still sticks.
 
 I say it does, but only if I pull it from the wrong side.
