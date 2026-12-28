@@ -1,3 +1,12 @@
+# Latest execution checkpoint — 28 December 2026 (C2-14 Nandini callback)
+
+- Changed the unconditional Nandini course reference to a neutral statement about her own decisions. Added a C2-57-attendance-gated callback: she was comparing the course with her available time and had not enrolled; no later decision is assumed.
+- Screenplay head: `05402268e2ba12a6983f89e06f25e3a1479452bc`; screenplay blob: `a781abda9d60659bac971974dd29d7165244b7d0`.
+- Net **66-token** common-prose delta under the committed parser tokenizer. Arithmetic route estimate: **50,052 / 50,113 / 50,240**; shortest is 21,948 below 72,000. Not a fresh parser run or measured runtime.
+- Continue Chapter Two only; no merge/rebase, Chapter Three or Mira systems review.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (C2-14 Meera callback)
 
 - Added a C2-61-attendance-gated closing callback in C2-14 for Meera's provisional title *Between showers*. It remains her work; no publication or promise is implied. If C2-61 was missed, the callback is omitted.
