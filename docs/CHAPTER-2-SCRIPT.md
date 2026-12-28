@@ -2056,7 +2056,7 @@ The residents' observation is still one observation. Tara's rehearsal decision i
 
 The morning begins on the green path. The trees are still holding the cooler air from the night, and the square is quiet beyond them. If Meera is present, she is checking the light near the trees, but she has not lifted her camera. She asks whether I want to walk towards the square.
 
-If this is Candy's first proper meeting with Meera because the earlier introduction was missed, reuse the first-meeting dialogue from C2-17 exactly once before the quiet-view conversation. Set the meeting flag. Do not add a second introduction or imply that Candy has already seen her photographs. If Meera is already known, skip the introduction and begin with the photographs. If she is unavailable, Candy makes the walk alone.
+If this is Candy's first proper meeting with Meera because the earlier introduction was missed, reuse the first-meeting dialogue from C2-17 exactly once before the quiet-view conversation. Set the existing `met-meera` flag and first-meeting memory. Do not add a second introduction or imply that Candy has already seen her photographs. If Meera is already known, skip the introduction and begin with the photographs. If she is unavailable, Candy makes the walk alone.
 
 The first visit is quiet. The bench is mostly in shade, and the path is clear. From the entrance, the noticeboard is easy to see. The route looks comfortable.
 
@@ -2752,7 +2752,7 @@ She returns the folder to the table and reaches for her water. The call has not 
 **Cast:** Meera; Candy.  
 **Mainline role:** Advance Meera's editorial decision before the trial. A photograph can document the layout without claiming consent, approval or a complete account of the people who use the square.
 
-**First-meeting recovery:** If Candy has not met Meera before this scene, she introduces herself naturally before discussing the photographs: **MEERA:** I'm Meera. I take photographs for work, mostly freelance. I have been recording the temporary layout here, but I don't think we've properly met. Set the meeting flag and continue without replaying the Chapter One introduction.
+**First-meeting recovery:** If Candy has not met Meera before this scene, she introduces herself naturally before discussing the photographs: **MEERA:** I'm Meera. I take photographs for work, mostly freelance. I have been recording the temporary layout here, but I don't think we've properly met. Set the existing `met-meera` flag and first-meeting memory; continue without replaying the Chapter One introduction.
 
 Meera has a small folder with three prints and a few contact sheets. She is not photographing the path at this moment. She has already taken the images she wanted of the empty layout and is deciding which ones are useful enough to keep in the working selection.
 
