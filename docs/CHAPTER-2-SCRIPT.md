@@ -2118,7 +2118,7 @@ Tara is sitting near the edge of the square with her bag beside her. She has com
 
 **TARA:** I saw the bench was in a different place when I came through earlier. Is that part of the trial?
 
-I explain that the residents are trying a temporary arrangement. The first day has not produced a final answer. One person passed comfortably when the bench was empty, but another had to slow down when it was occupied.
+I explain that the residents are trying a temporary arrangement. The first day has not produced a final answer. The path looked clear while the bench was empty; once someone sat down, a person carrying a bag had to slow and wait for the seated person to move their bag.
 
 Tara looks towards the path.
 
@@ -2182,7 +2182,7 @@ Tara says the first run was useful, even though it was not perfect. One moment s
 
 **TARA:** Not from one moment. I'd want to know whether it happened again, and whether it changed at another hour. A first rehearsal wouldn't make me rewrite the whole arrangement.
 
-She says the residents can keep the current version for one more full run and listen for the same problem in context. If the same thing happens again, they can compare the two observations. If it does not, they will still have learned something about how the space is used.
+She says her group can keep the current version for one more full rehearsal and listen for the same problem in context. If it happens again, they can compare the two attempts. If it does not, they will still have learned something about the arrangement.
 
 Tara takes her phone from her bag, checks that the rehearsal note is still saved, then puts it away without replaying the recording. The group has already heard both versions together and kept the one they can work with for now. She will bring that version to the next rehearsal, listen for the transition in context and make another change only if the group finds a specific problem. She does not need another round of private edits before they have played it together again.
 
