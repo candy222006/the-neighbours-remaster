@@ -94,11 +94,11 @@ test('all time advances while a neighbour visit is active keep its snapshot on t
 
 
 test('successful home interactions save the updated active visit after any time advance', () => {
-  const saveStart = main.indexOf('function save(quiet = false): void');
+  const saveStart = main.indexOf('function save(quiet = false): boolean');
   const saveEnd = main.indexOf('\nfunction restoreSave', saveStart);
   const save = main.slice(saveStart, saveEnd);
   assert.match(save, /state\.activeNeighbourVisit = getNeighbourHomeVisitSnapshot\(activeNeighbourVisit\)/);
-  assert.ok(save.indexOf('state.activeNeighbourVisit = getNeighbourHomeVisitSnapshot(activeNeighbourVisit)') < save.indexOf('localStorage.setItem(slotStorageKey(activeSlotId)'));
+  assert.ok(save.indexOf('state.activeNeighbourVisit = getNeighbourHomeVisitSnapshot(activeNeighbourVisit)') < save.indexOf('writeSaveSlot('));
 
   const actionStart = main.indexOf('function performNeighbourHomeAction(action: NeighbourHomeAction): void');
   const actionEnd = main.indexOf('\nfunction renderWardrobe()', actionStart);
