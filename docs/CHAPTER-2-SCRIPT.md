@@ -2588,6 +2588,22 @@ I ask whether she will take the class outside.
 
 She checks the examples again and removes one that would take too long to explain. The class has limited time, and she wants room for students to ask questions rather than rush through every point. She does not know which example will interest them most. She has prepared enough to let the discussion move without deciding every answer in advance.
 
+Sandeep leans over the page when he comes back from putting his phone down. He studies the two leaf drawings with the concentration he gave the route message.
+
+**SANDEEP:** The narrow one looks as if it would be easier to pack.
+
+Kavitha looks at him.
+
+**KAVITHA:** They are leaves, not parcels.
+
+**SANDEEP:** I know. I was trying to contribute.
+
+She turns the page towards him and asks what he would need to know before deciding where a plant could grow. He says how much water it gets and whether the place is exposed to the sun. She adds soil and the surrounding plants. He points out that the student's example has made her change the lesson, which seems like a good result for one question.
+
+**KAVITHA:** That's the part I like. They notice something outside the textbook, and I have to make room for it.
+
+Sandeep says he can understand that. A route plan is useful until the road changes; then the person looking at the road has to tell him what the plan missed. Kavitha says the comparison is not perfect, but she lets him have it. He smiles and returns to his tea.
+
 Sandeep's phone lights again. He reads the message, types a short reply and puts it face down. He says his work has been like that all week: a quiet hour can become busy without warning, and a free evening can disappear if something needs his attention. He does not want to say yes to a meeting and then cancel at the last minute.
 
 **SANDEEP:** I'd rather say I can't make it than tell someone I'll come and leave them waiting.
