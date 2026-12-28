@@ -1625,35 +1625,25 @@ I look at the page from the doorway again. The route line is the part that disap
 
 **ISHA:** That gives me two real edits. I can make the route line clearer. I can't invent the person who receives comments.
 
-She thickens the route line, moves the word *temporary* closer to the heading and leaves the review date blank until the residents confirm it. She removes the empty contact box and replaces it with a short sentence saying that the residents are still deciding how to receive comments. The notice now explains what is known without pretending the remaining questions have been settled.
+She thickens the route line, moves *temporary* closer to the heading and removes the empty contact box. In its place, she writes that residents are still deciding how comments can be received. The review date remains marked as awaiting confirmation. She also replaces the broad maintenance sentence with the narrower request to keep the walking route clear; Devika's note stays beside the draft so nobody mistakes a report for a repair promise.
 
-Isha revises the layout. She makes the route diagram larger, keeps the word *temporary* beside the heading, and leaves the review date visibly marked as awaiting confirmation. She removes a decorative border that was taking attention away from the information.
+Isha removes a decorative border and prints the revised page in two sizes. She places the larger version on the wall near the doorway and asks me to read it from the distance of someone passing by. The heading and temporary status are clear, but the route line disappears where it crosses the bench. She thickens that section and moves its label to the side.
 
-She also replaces the broad maintenance sentence with the narrower request to keep the walking route clear. Devika's note stays beside the draft: a report is not a repair promise, and a temporary arrangement is not a permanent duty. The contact line remains blank until the residents decide whether there is a real channel to name.
+The smaller version takes less space, but the route and status are harder to distinguish. The larger version is easier to read, while the sentence about the undecided comment process still needs to be noticed.
 
-Isha prints the revised page in two sizes. The first is the size she would normally use for a noticeboard. The second is smaller, because she wants to see whether the page can remain readable without taking over the board.
+**ISHA:** That's the part people will want when something goes wrong. I can make the sentence visible. I still can't invent a contact route.
 
-She places the larger version on the wall near the doorway and steps back. The heading is easy to read. The diagram is clearer, but the line showing the route still disappears where it crosses the bench. She thickens that section and moves the label to the side.
-
-Then she asks me to stand farther away and read the notice as if I were passing the board on my way somewhere else. I can read the heading and the temporary status. I can see the bench. I cannot read the smaller sentence about the contact method.
-
-**ISHA:** That's the part people will want when something goes wrong.
-
-She tries a second layout with the contact sentence moved higher. It becomes easier to read, but the diagram is pushed lower. She does not immediately decide which version is better.
-
-**ISHA:** I can make the contact line larger. But if there isn't a real contact route, making the blank space bigger doesn't solve anything.
-
-I look at the sentence about the contact method. It is better than a blank box because it tells someone the question has not been forgotten.
+I look at the wording. It is better than an empty box because it tells someone the question has not been forgotten.
 
 **CANDY:** I'd say plainly that the residents are still deciding. A blank space looks like an error.
 
 **ISHA:** Then that's what I'll keep. No name, no phone number, no imaginary group chat.
 
-She pins both print sizes side by side for a moment and compares them from the doorway. The larger version is easier to read, but it takes more space. The smaller version fits neatly, but the route line and the temporary status become less obvious.
+She pins both sizes side by side and compares them from the doorway. The larger version takes more room, but its route line and temporary status remain legible. The smaller one fits neatly but loses those details at a glance.
 
 **ISHA:** The page doesn't have to look elegant from here. It has to make sense to the person who sees it for five seconds.
 
-She chooses the larger version for the trial notice. The smaller version can remain in her folder as a reference. The decision is based on the reading distance, not on which page looks more finished on the table.
+She chooses the larger version for the trial notice and keeps the smaller one in her folder as a reference. The decision is based on reading distance, not on which page looks more finished on the table.
 
 I ask whether she is happy with it now.
 
