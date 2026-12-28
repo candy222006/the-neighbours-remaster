@@ -1,5 +1,10 @@
 
 
+## C2-72–C2-75 family and local-life scenes — 28 December 2026
+
+Added a one-time father-son call in C2-72, a follow-up to Nandini's independent course evaluation in C2-73, a tea-stall conversation introducing the established Shankar in C2-74, and a quiet shared breakfast with Ajji in C2-75. These scenes widen family and town texture without creating new duties, tasks, systems or forced relationship milestones. C2-14 callbacks are attendance-gated.
+
+
 ## C2-68–C2-71 third-week follow-through — 28 December 2026
 
 Added four distinct third-week beats. C2-68 advances Isha's independent college composition from C2-60 without making Candy her editor. C2-69 completes Tara's rehearsal progression by showing her group keep a shared transition that incorporates another member's useful change. C2-70 reveals Kavitha's private field notebook and interest in biology beyond teaching, distinct from C2-45's family scheduling. C2-71 gives the shared-space trial a modest resident-led conclusion after another week, retaining the current provisional arrangement without creating a permanent decision, committee or duty.
