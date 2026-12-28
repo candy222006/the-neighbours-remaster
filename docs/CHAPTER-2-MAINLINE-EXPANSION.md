@@ -1757,3 +1757,22 @@ C2-19 was consolidated after a full read. The earlier version explained several 
 ## C2-61 — Meera's personal photo essay consolidation — 28 December 2026
 
 The second expansion audit found C2-61's personal project progression already distinct from the shared-square record and freelance work. A later close read identified repeated sequence reshuffling and repeated assurances that the project had no client, deadline or public obligation. Removed 866 characters while preserving the actual progression: the town-after-rain subject, the different kinds of waiting in two prints, the loose sequence, a photograph deliberately kept aside, the non-chronological/no-causation boundary, Candy's observation that a gap can be intentional, and Meera's decision to keep looking without promising a finished product. Meera retains authorship; Candy does not choose the images, title or sequence. No new route or responsibility.
+
+
+## Exact selected-path recount and companion-candidate audit — 28 December 2026
+
+The repository's committed `scripts/count-chapter-two-route.mjs` was executed against the exact current master screenplay at branch head `454957d21cb41a22c33c985a9c54394478bad4a6`. The parser blob was `1a0c98f28079fd69c97838475079480ca1067690`; the screenplay blob was `7de9b46a4c8c487ea4b6e72009f8a28559fedfb3`.
+
+- **49,239 shortest / 49,300 representative / 49,427 longest** player-facing words across 40 required screenplay entries and seven major choices.
+- The shortest path is **22,761 words below** the 72,000-word lower target (about 3 h 25 min at 240 WPM). This is a selected-path screenplay estimate under full-attendance/full-cast assumptions, not measured runtime or proof of runtime integration.
+- The parser selects matched branches and callbacks for C2-01/C2-12, C2-28/C2-14, C2-43/C2-22, C2-47/C2-14 and C2-58/C2-26; it selects one branch at C2-60. It assumes Ananya is the lead at C2-01/C2-12, all 40 required scenes are attended, and the C2-22 Isha-present route is used. It excludes 15 first-meeting recovery blocks / 865 words, one C2-12 household-memory catalogue / 40 words, the C2-22 Candy-only fallback / 340 words, optional C2-04/C2-13/C2-41/C2-63, C2-28 morning, and author/continuity text.
+- The older arithmetic estimates are superseded. No GitHub Actions run is associated with the screenplay head for push or pull_request; no CI/build/test claim is made for this recount.
+
+A companion-material audit found no candidate safe to promote as a new mandatory encounter without repeating existing beats or inventing a schedule/route dependency:
+
+- **C2-M01–M05:** retain the recorded dispositions. M01 lacks a valid five-resident window and overlaps C2-28/C2-14; M02/M03 repeat C2-29/C2-28; M04 repeats C2-22/Devika's wording; M05 adds an ungrounded exception procedure.
+- **C2-W01–W05 (eighth-pass):** W01 repeats the rain/route and professional-boundary material in C2-23/C2-21; W02 repeats the bench adjustment and close in C2-28/C2-14; W03 repeats Deepa/Ajji planting material in C2-42/C2-04; W04 repeats Devika's agreement/work-boundary material in C2-43/C2-53; W05 has no established shared Rohan/Tara window and restates the different-hours square premise.
+- **C2-N01–N05 (ninth-pass):** N01 duplicates the notice wording arc; N02 is already selectively represented by the C2-49/C2-47 design connection; N03 has no confirmed Kiran/Rohan shared window; N04 duplicates the optional C2-41 Deepa/Kabir model conversation; N05 duplicates C2-32's household disagreement.
+- **C2-V01–V05 (seventh-pass):** V01 repeats the square-use progression; V02 repeats Isha's notice/design progression; V03 repeats the observation/commitment boundary; V04 overlaps Kabir's model and Rohan's existing arc; V05 repeats the C2-12/C2-14 closing reflection.
+
+The full reread of C2-15, C2-17, C2-37 and C2-53 also found their existing character progression distinct and sufficient for their current purpose; no prose was added. This closes the current companion-candidate audit, not the duration target. Continue searching for genuinely new character decisions, relationships or consequences rather than promoting duplicate material or padding scenes.
