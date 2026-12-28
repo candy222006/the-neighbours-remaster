@@ -4407,6 +4407,18 @@ I ask whether she will show the next version to her classmate.
 
 She gathers the prints, but leaves the scrap sheet beside the laptop. The noticeboard design and the coursework are separate. The first needed to be understood by people arriving late; this one is meant to hold a feeling without explaining it away.
 
+Isha says the difference is harder to describe than she expected. When she designs something practical, she starts by asking what the person needs to find and how quickly they need to find it. The answer gives her a place to begin. With this assignment, she has to decide how much to reveal and how much to leave for someone looking at it.
+
+**ISHA:** If I explain the whole thing, then the page doesn't get to do anything. But if I hide too much, it just looks like I forgot to finish it.
+
+She turns the scrap sheet around again and points to the gap between the marks. She likes that the viewer can notice the pause without being told exactly what it represents. The heading can guide the eye, but it should not force one interpretation before the image has had a chance to work.
+
+I tell her that the page seems to be asking someone to look twice rather than understand everything immediately.
+
+She considers that, then writes the phrase in the margin. She says it is closer to what she wants than the description she had been using. It does not tell her how to finish the page, but it gives her a reason not to fill every empty space.
+
+**ISHA:** I can test whether it makes someone look again. I don't have to explain what they should see.
+
 **ISHA:** I like doing the practical stuff. I just don't want every page I make to become a notice for somebody else.
 
 She says it lightly, without complaint. The neighbourhood notice was useful work, and she is glad she could help. This assignment belongs to her in a different way. It does not need to solve a problem for the whole street or make everyone agree on what they are seeing.
