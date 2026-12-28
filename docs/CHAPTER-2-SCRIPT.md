@@ -3207,62 +3207,55 @@ She heads towards the lane with the groceries and the envelope held separately. 
 
 The café is cooler than the lane outside. The ceiling fan turns slowly above the tables, and the smell of coffee sits beneath the sharper scent of something toasted. A spoon taps once against a glass near the counter.
 
-Nikhil is clearing the table by the window. A book is still open beside an almost-empty glass. He lifts the glass, checks the table and leaves the book where it is.
+Nikhil is clearing a small table by the window. A book lies open beside an almost-empty glass. He lifts the glass, checks the table and leaves the book where it is.
 
-**NIKHIL:** She'll be back in a minute. Went out to take a call.
+**NIKHIL:** She's just stepped out to take a call. Asked me to keep an eye on the book for a minute.
 
-He says it because I am looking at the empty chair, not because he expects me to wait. There are other tables free: one near the counter, one against the side wall and a smaller one where the fan reaches only if it turns in the right direction.
+He says it because I am looking at the empty chair, not because he expects me to wait. There are other tables free: one near the counter, one against the side wall and a smaller one where the fan reaches only when it turns in the right direction.
 
-I ask whether the window table is reserved.
+A customer comes in behind me and looks at the window table. Nikhil explains that the person who was sitting there will probably be back shortly. He does not tell the customer to wait. The man glances at the side-wall table and says that one will do.
 
-**NIKHIL:** Not exactly. She asked me to keep an eye on her book while she took the call. That's all.
+Nikhil clears a few crumbs, brings over a glass of water and returns to the counter. The customer unfolds a newspaper. Nobody has had to decide who deserves the better seat.
 
-A customer comes in behind me and looks at the same table. Nikhil tells him the seat may be free shortly, but there is no need to wait. The customer glances at the side-wall table and says that one will do.
+I take the smaller table near the counter. It is not the most comfortable place in the room, but it gives me a view of the entrance and leaves the quieter tables free. Nikhil brings the menu and lets me read it without standing over me.
 
-Nikhil clears a few crumbs from the side table and brings over a glass of water. He does not make a performance of accommodating anyone. The customer sits down and opens a folded newspaper.
-
-I ask whether this happens often.
-
-**NIKHIL:** People step out. Someone comes in. Usually it works itself out.
-
-He says the window table is popular because people can watch the road without sitting in the middle of the room. Some customers like it because the light is good. Others prefer the side wall because they can talk without feeling as though the whole café can hear them.
-
-He does not keep a list of who gets which table. He remembers a few preferences, but he does not promise a seat that is still occupied.
-
-**NIKHIL:** If someone asks me to hold a table for two minutes, I can do that. If they disappear for half an hour, it becomes a different question.
-
-The customer at the side wall asks whether the newspaper is today's. Nikhil says it is, then points out that the first few pages are missing because someone took them to read near the counter. The customer laughs and says the sports page is what he wanted anyway.
-
-The woman with the book returns. She thanks Nikhil and slides into the window seat. She does not complain that another customer has taken the side table. The two people have found different places without needing a rule about who deserves the better one.
-
-Nikhil turns back to me.
+The woman returns while I am still deciding. She thanks him, slides into the window seat and checks the page where she left off. The customer at the side wall has already opened his newspaper. The two people have found different places without needing a rule about who should move.
 
 **NIKHIL:** What can I get you?
 
-The window table is occupied when I arrive. A woman has a book open beside her glass, and Nikhil tells me it should be free soon. I take the side-wall table while I wait. The fan reaches it unevenly, but the room is quieter there. Nikhil brings the menu and leaves me time to decide.
+I order a drink and ask whether the window table is always the most popular.
 
-A customer near the counter asks for less sugar in the next tea. Someone else wants to know whether the bakery delivery has arrived. Nikhil answers both while wiping a clean section of the counter. When the woman by the window closes her book, she puts the glass on the tray and leaves a small note beside it, thanking him for watching the page. He picks it up after she has gone and places it near the register. It is not a special favour. She asked, he agreed, and she came back.
+**NIKHIL:** Depends on the hour. In the morning people want to be near the door so they can leave quickly. In the afternoon they like the light. In the evening, families sometimes push two tables together and then spend five minutes deciding who sits where.
 
-Nikhil asks whether I would like to move to the window table now that it is free. I do. I order a drink and sit down, leaving enough room for the next person to pass without moving the chair.
+He says he remembers a few preferences, but he does not keep a fixed list. Some people like the window because they can watch the lane. Others choose the side wall because they would rather not feel as though the whole room can hear them. A table can be someone's favourite without becoming theirs.
+
+A customer near the counter asks whether the bakery delivery has arrived. Nikhil says it has not, but he expects it later. The customer asks him to keep one item aside if it comes. Nikhil says he can try, but he will not promise to hold it indefinitely. The customer laughs and says that is fair.
 
 **CANDY:** Do you remember what everyone orders?
 
-**NIKHIL:** Some people make it easy. They order the same thing every time. Others change their mind when they see the menu. I remember what helps, not every detail.
+**NIKHIL:** Some people make it easy. Same thing, same time, same table. Others change their mind when they see the menu. I remember what helps, not every detail.
 
-He says he has regular customers who come at different hours. The morning crowd is in a hurry. In the afternoon, people stay longer if the weather is hot. In the evening, families sometimes come together and move the chairs before they sit down. He knows the patterns, but he does not assume that a person wants the same thing every day.
+He says the difficult part is not that people want different things. That is normal. It becomes difficult when someone expects him to know what they want without asking, or assumes that a small favour will remain available all afternoon.
 
-I ask whether he ever gets tired of people asking for small things.
+He gives the counter a quick wipe, then checks the water jug. It is nearly empty. He fills it and places it back where customers can reach it. The work is small and continuous: clearing a glass, answering a question, noticing when a table needs another chair. He does not describe any of it as special.
 
-**NIKHIL:** Sometimes. But most of it is just part of running a place. I get tired when people expect me to know what they want without asking.
+I ask whether he ever gets tired of the requests.
 
-He says he would rather someone tell him that the fan is too strong or that the tea is too sweet. He can do something with that. He cannot do much with a person who sits quietly and gets annoyed without saying why.
+**NIKHIL:** Of course. Usually when three people ask for three different things at once. But that's the job. I get more tired when someone is unhappy and refuses to tell me why.
 
-He is not asking me to give feedback. He is explaining why he asks people what they need instead of guessing. The woman with the book has gone, the newspaper customer has left, and someone else has taken the side-wall table. The café has not changed, but the people using it have moved through their afternoon.
+He says he would rather hear that the fan is too strong or the tea is too sweet. Those are things he can understand. He cannot do much with a person who sits quietly, says everything is fine and then leaves annoyed.
 
-I finish my drink. Nikhil asks whether I want another or whether I am heading out. Either answer is ordinary. I say I am leaving. He nods, clears the table and returns to the counter without trying to persuade me to stay.
+The woman by the window closes her book. She puts the glass on the tray and thanks Nikhil again for keeping her place. He nods, takes the tray and clears the table after she leaves. The newspaper customer is still reading. Someone else comes in and chooses the window seat without asking whether it is the best one.
 
-As I step outside, the heat feels stronger than it did when I came in. I look back through the window. Someone else has taken the table I used first. I still do not know the names of the people who sat there. I know Nikhil's name, and I know which table I might choose next time. That is enough for one afternoon.
+I finish my drink. Nikhil asks whether I want another or whether I am heading out. There is no pressure in the question; he is checking whether to leave the table as it is or clear it.
 
+**CANDY:** I'm heading out.
+
+**NIKHIL:** All right. Come by when you feel like it.
+
+He collects the glass and returns to the counter. I have not become a regular in one afternoon. I know his name, the café's quieter table and the fact that the window seat is not promised to anyone. That is enough to make the place feel less unfamiliar the next time I pass it.
+
+As I step outside, the heat feels stronger than it did when I came in. Through the window, the customer with the newspaper has moved to the table near the counter. Someone else is sitting where he was. The café keeps changing hands in small ways, without making a ceremony of any of them.
 
 **Continuity and consequence:** This is a first unhurried café visit, not a new friendship milestone or a café-management task. Do not create a permanent reservation, table ownership or customer roster. Nikhil remains busy during the evening closing period; this scene uses his established all-days afternoon availability.
 
