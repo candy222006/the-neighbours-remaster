@@ -883,3 +883,8 @@ Added a short, child-led moment in which a younger child asks to join an existin
 ## Route-count checkpoint — 28 December 2026
 
 The exact-head Verify #2614 passed on `c425391b46972dc06173694b22ca9ebc481ee516`. Parser totals are 54,793 shortest / 54,831 representative / 54,916 longest player-facing words under full-attendance/full-cast selected-path assumptions. This is a route estimate, not runtime evidence. The lower target remains 72,000 words, leaving 17,207 words on the shortest path. Further additions should deepen distinct existing character/family arcs rather than repeat established beats or introduce new obligations.
+
+
+## C2-54 Kavya craft expansion — 28 December 2026
+
+C2-54 now distinguishes Kavya's judgement as a baker from the already-established batch-size and customer-promise decisions. She checks the centre and underside of a bake, notices how the oven's retained heat changes the finish, and recalls keeping a tray for household use rather than selling a result she did not consider right. The point is craft judgement, not perfection or a new menu item. No new product, customer identity, business system, schedule, player task or Candy responsibility is introduced. Exact-head verification is pending on screenplay commit `dc3ba7732e9d9946c4c355a708eff513c6243d88` (Verify #2619).
