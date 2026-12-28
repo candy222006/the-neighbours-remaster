@@ -1,3 +1,14 @@
+## Wednesday dialogue-presentation pass — 29 December 2026
+
+- Corrected 18 Wednesday beats around Meera's first encounter and the evening family conversation.
+- Candy's introduction response is now direct dialogue rather than a first-person action sentence attributed to him.
+- Meera's character-led beats now contain only spoken dialogue; action-heavy photo discussions and multi-speaker family exchanges use narration.
+- Preserved the existing three first-encounter approaches, familiarity/chemistry/respect outcomes, missed-encounter recovery and all onward destinations.
+- Source commit: `168e0ba431cb22818fd33e93ca254c1b57431a49`.
+- Regression commit: `5659d93742d9a977045ff640a1538e002f5c928b`.
+- Script-reference commit: `d0521c6e833dba5ad7743f729e156eca16e50da1`.
+- Exact-head CI remains pending. No test/build success is claimed.
+
 ## Tuesday dialogue-presentation pass — 29 December 2026
 
 - Corrected eight Tuesday scenes where a named character's portrait/name was paired with third-person action narration or multiple speakers.
