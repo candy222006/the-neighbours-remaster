@@ -1716,3 +1716,8 @@ C2-49 was tightened to establish Isha's prototype thinking without duplicating C
 ## C2-44 — Kiran's professional boundary consolidation — 28 December 2026
 
 C2-44 was compared with its later payoff in C2-21. The original scene repeatedly explained that an observation is not an inspection, that a photograph cannot establish a cause, and that a neighbour must not become an informal inspector. The revision removes those repeated formulations while keeping the distinct actions and progression: Kiran's site-plan example, the water-direction arrow, the client's repeated request for reassurance, his deletion of an unsupported “probably” answer, the precise reply he sends, and Candy's own boundary about not having observed anything confidently at the square. C2-21 remains the later applied example involving the paving concern. No new route or responsibility was introduced.
+
+
+## C2-19 — Ananya's two-view drawing and lived-use test — 28 December 2026
+
+C2-19 was consolidated after a full read. The earlier version explained several times that a drawing cannot settle a real-use question and that the trial should not be staged. The revised scene retains the actual progression: Ananya's lived-in family table and shifting weekend plan; the two approach views and their different first impressions; her stated preference and shade trade-off; a distinct client-room analogy; the tracing-paper movement test; the two practical questions; and her instruction not to ask residents to repeat movements for the drawing. Her recommendation remains clearly hers, the residents retain the decision, and Candy is not made its courier or defender. The absent/unknown Ananya fallback remains intact. No new route or responsibility was added.
