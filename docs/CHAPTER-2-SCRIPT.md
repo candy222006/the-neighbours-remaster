@@ -2336,15 +2336,13 @@ He says people often want a quick answer because they are worried about the cost
 
 **KIRAN:** Experience helps me know what questions to ask. It doesn't make the missing information appear.
 
-He explains the difference between noticing a concern, making a preliminary observation and carrying out a professional inspection. They are not three names for the same action. A person can notice a loose surface or a damp patch and report it. Someone with the right responsibility and qualifications can decide what needs to be inspected. Only after that can anyone make a reliable statement about repair.
+He distinguishes three things that are often blurred together: noticing a concern, making a preliminary observation and carrying out a professional inspection. A neighbour can record the location and what was actually seen, then report it without testing the surface or disturbing it. The responsible person decides what qualified inspection is needed before anyone makes a reliable statement about repair.
 
-He has seen people turn a friendly comment into a promise. Someone asks whether he can look at a problem. He says he might be able to tell them what kind of issue it resembles. Later, the person tells another neighbour that Kiran has agreed to fix it.
+He has seen a friendly comment turn into a promise. Someone asks whether he can look at a problem; he offers to say what it resembles, and later hears that he has supposedly agreed to fix it.
 
 **KIRAN:** I don't blame them for wanting a clear answer. I do have to correct the sentence before it becomes a promise I never made.
 
-He puts the ruler down and looks at the drawing again. He likes his work, especially the part where a problem becomes understandable after the right measurements and questions. He does not enjoy being treated as if his job is to know the answer before he has seen the site.
-
-Kiran explains that a person can safely note the location, describe what they actually observed and avoid making the condition worse. They should not keep stepping on a loose surface or remove material to see what is underneath. If he is passing through as a neighbour, he may notice something, but that is not a professional inspection or a repair commitment.
+He puts the ruler down and looks at the drawing again. He likes the part of his work where measurements and questions make a problem understandable. He does not enjoy being expected to know the answer before he has seen the site.
 
 **CANDY:** So the useful thing is to report what happened, not guess at the cause.
 
