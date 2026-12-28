@@ -107,3 +107,56 @@ test('definition validation catches duplicate ids and invalid time windows', () 
   assert.ok(errors.some(error => error.includes('expires before')));
   assert.deepEqual(objectives.validateObjectiveDefinitions([invitation]), []);
 });
+
+
+test('objective lifecycle flags survive the general save flag-count cap and JSON save/load', () => {
+  const initial = ['met-ananya'];
+  const accepted = objectives.transitionObjective(invitation, { flags: initial, dayIndex: 7 }, 'accept');
+  assert.equal(accepted.ok, true);
+  const noisyFlags = [...initial, ...Array.from({ length: 499 }, (_, index) => 'older-flag:' + index), ...accepted.flags.filter(flag => flag.startsWith('objective:'))];
+  const retained = objectives.retainObjectiveFlags(noisyFlags, noisyFlags.slice(0, 500), [invitation]);
+  assert.ok(retained.includes('objective:ananya-garden-tea:accepted'));
+  const saved = JSON.parse(JSON.stringify({ flags: retained }));
+  assert.equal(objectives.getObjectiveStatus(invitation, { flags: saved.flags, dayIndex: 7 }), 'active');
+
+  const completed = objectives.transitionObjective(invitation, { flags: saved.flags, dayIndex: 7 }, 'complete');
+  const afterCompletion = objectives.retainObjectiveFlags(completed.flags, []);
+  const restoredCompletion = JSON.parse(JSON.stringify({ flags: afterCompletion }));
+  assert.equal(objectives.getObjectiveStatus(invitation, { flags: restoredCompletion.flags, dayIndex: 7 }), 'completed');
+});
+
+test('objective retention keeps only valid explicit lifecycle flags and removes duplicates', () => {
+  const flags = [
+    'objective:ananya-garden-tea:accepted',
+    'objective:ananya-garden-tea:accepted',
+    'objective:ananya-garden-tea:declined',
+    'objective:bad id:accepted',
+    'objective:unknown:maybe',
+    'ordinary-world-flag'
+  ];
+  const retained = objectives.retainObjectiveFlags(flags, ['older-retained'], [invitation]);
+  assert.deepEqual(retained, [
+    'older-retained',
+    'objective:ananya-garden-tea:accepted',
+    'objective:ananya-garden-tea:declined'
+  ]);
+});
+
+
+test('objective prerequisites and completion flags survive with their objective definition', () => {
+  const definition = {
+    ...invitation,
+    completeWhen: { anyFlags: ['ananya-garden-tea-finished'] }
+  };
+  const flags = [
+    'met-ananya',
+    'objective:ananya-garden-tea:accepted',
+    ...Array.from({ length: 500 }, (_, index) => 'later-flag:' + index),
+    'ananya-garden-tea-finished'
+  ];
+  const retained = objectives.retainObjectiveFlags(flags, flags.slice(0, 500), [definition]);
+  assert.ok(retained.includes('met-ananya'));
+  assert.ok(retained.includes('objective:ananya-garden-tea:accepted'));
+  assert.ok(retained.includes('ananya-garden-tea-finished'));
+  assert.equal(objectives.getObjectiveStatus(definition, { flags: retained, dayIndex: 7 }), 'completed');
+});
