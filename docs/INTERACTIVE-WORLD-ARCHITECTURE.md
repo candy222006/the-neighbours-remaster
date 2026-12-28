@@ -123,7 +123,7 @@ Each destination needs a distinctive activity loop, staff/regulars and at least 
 The phone should have a home screen and a consistent app shell. Apps open as in-world screens and return to the home screen without losing state.
 
 First functional app set:
-1. Messages — private neighbour threads and group conversations, replies and persistent read state are implemented; family-specific threads remain outstanding.
+1. Messages — private neighbour threads and group conversations, plus family Amma/Akka check-in threads with saved replies, read state and an earlier-message archive, are implemented.
 2. Neighbourhood feed — authored posts and persistent reactions are implemented; richer comments/time-based updates remain outstanding.
 3. Contacts — discovered people and contact actions are implemented.
 4. Gallery — saved in-game photo memories are implemented.
