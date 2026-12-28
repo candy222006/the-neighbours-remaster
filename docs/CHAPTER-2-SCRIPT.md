@@ -3265,66 +3265,56 @@ As I step outside, the heat feels stronger than it did when I came in. Through t
 
 **Provisional window:** Tuesday 23 June, evening.  
 **Location:** Devika's home.  
-**Cast:** Devika; Candy. A client remains an unnamed voice/message and is not introduced as a recurring NPC.  
-**Mainline role:** Show Devika's professional life outside the shared-space agreement. She can be responsive without being available at every hour, and Candy's answer does not decide how she manages her work.
+**Cast:** Devika; Candy. A client remains an unnamed message and is not introduced as a recurring NPC.  
+**Mainline role:** Show Devika's professional life outside the shared-space agreement, while giving her a private evening that is not entirely organised around work. Candy is a visitor, not her adviser or assistant.
 
-Devika is at the dining table with a laptop open and a notebook beside it. A glass of water sits near the edge of the table. She has finished one document and is reading a second, moving between the screen and a printed page.
+Devika is at the dining table with a laptop open and a notebook beside it. A glass of water sits near the edge. She is reading a printed page with a pencil resting across the margin, comparing it with something on the screen.
 
 She looks up when I arrive.
 
 **DEVIKA:** I'm almost done. Unless this page has decided to become longer while I wasn't looking.
 
-She saves the document and closes one tab. Another remains open with a few lines highlighted. She says she is checking a client's draft before sending it back tomorrow. It is not urgent, but she wants to leave a clear note rather than send a vague response.
+She saves the document and closes one tab. Another remains open with a few lines highlighted. She says she is checking a client's draft before sending it back tomorrow. The question is small, but the answer depends on a paragraph she has not finished reviewing.
 
-Her phone vibrates. She glances at the message, then turns the screen towards herself again.
+Her phone vibrates. She glances at the message and turns the screen towards herself again.
 
-**DEVIKA:** That will be the same question in a different sentence.
+**DEVIKA:** That's the same question in a different sentence.
 
-I ask what it is.
+I ask what the client wants.
 
-She says a client has sent a message asking whether a small change to a document is acceptable. The question is not difficult, but the answer depends on a paragraph she has not finished reviewing. The client has also written that it should only take a minute.
+She explains that the client has asked whether a change to one line is acceptable. The message ends with *should only take a minute*. Devika gives a quiet laugh, not an angry one.
 
-**DEVIKA:** It may take a minute to type. It might take twenty minutes to understand what the minute is attached to.
+**DEVIKA:** It might take a minute to type. It might take twenty minutes to understand what the minute is attached to.
 
-She does not sound irritated with the person. She says people often ask for a quick answer because they do not know what information is needed. The problem begins when she replies before checking the context, then has to correct herself later.
+She says the request is reasonable. The client is trying to finish their own work and remembered the question late. But she has already said she will review the whole draft tomorrow. If she answers this line now without reading the surrounding section, she may give an answer that sounds more certain than it is.
 
-She turns the phone face down and returns to the printed page.
+**CANDY:** Then don't answer it tonight.
 
-**CANDY:** You could just answer tomorrow.
+**DEVIKA:** I don't need to answer it tonight. I should probably let them know I've seen it, though.
 
-**DEVIKA:** I could. I could also send a short message saying when I'll look at it. Those are different things.
+She opens the message again. There is a second line: *Sorry, just thought I'd ask while I remembered.*
 
-She says she has already told the client when she expects to review the draft. She does not want to ignore the message, but she also does not want to create the impression that every evening is an extension of the workday.
+Devika reads it twice, then sets the phone beside the notebook.
 
-She opens the message again and reads it once more. The client has added a second line: *Sorry, just thought I'd ask while I remembered.*
+**DEVIKA:** I've done that to people. Sent something because I was afraid I'd forget, then realised it was late. Now I try to say whether I need an answer or whether I'm just leaving a note.
 
-Devika smiles slightly.
+She types a short reply: she has seen the question, will check it with the full paragraph tomorrow, and will get back to the client after that. She reads it once before sending. No apology, no long explanation, no promise to look at it before bed.
 
-**DEVIKA:** That part is familiar. People remember something at the exact moment you are trying to stop working.
+The phone goes face down.
 
-She says she does it herself sometimes. She has sent a message late in the evening because she did not want to forget a thought, then learned that the person receiving it might feel obliged to respond. She now tries to distinguish between writing something down for herself and expecting someone else to answer it immediately.
+**DEVIKA:** That's better. They know it hasn't disappeared, and I haven't pretended to review something I haven't reviewed.
 
-Devika reads the message again. It does not mention a deadline or a decision that must be made tonight. The question depends on the paragraph around it, so she does not want to answer only the simple part and let it sound complete.
+She closes the laptop. The document will still be there in the morning. For a moment she looks as though she might reopen it, then reaches for the glass instead.
 
-**CANDY:** You can let them know you saw it without answering the whole question tonight.
+**CANDY:** Do you always find it difficult to stop?
 
-Devika nods. She writes a short acknowledgment, says she will review the paragraph with the rest of the draft tomorrow, and sends it. She does not ask me to judge the client's request. The decision is about how she protects the quality of her own answer and the time she has already set aside.
+**DEVIKA:** Not always. Just when something is nearly finished. That's when I start convincing myself that another ten minutes will make the whole thing disappear.
 
-After a moment, she explains that the hardest part of professional boundaries is not saying no to a dramatic request. It is resisting the small exceptions that slowly become the normal arrangement.
+She says she likes her work. She likes reading something carefully and finding the one sentence that makes the rest of a document clearer. But she has learned that being reliable does not mean being available every minute. A rushed answer can create more work for both people.
 
-**DEVIKA:** One late message is not a problem. A hundred little exceptions can become a schedule you never agreed to.
+She does not turn this into a lecture. She puts the pencil in the notebook, closes it and asks whether I have eaten. I say I have. She offers tea, and I accept.
 
-She says she likes her work. She likes being useful when a document is confusing or a person needs to understand what they are agreeing to. But if she answers everything immediately, she has less time to read carefully. The client receives a faster answer, not necessarily a better one.
-
-I ask whether people understand when she explains it.
-
-**DEVIKA:** Most do. Some need to hear it twice. That's all right. A boundary is not a punishment.
-
-She closes the laptop, but leaves the notebook open. There is one line on the page for tomorrow's work. She writes the client's name in the margin, then underlines the time she plans to review the document.
-
-The room feels quieter once the screen goes dark. Devika asks whether I have eaten. I say I have. She offers tea, and I accept.
-
-While the water heats, she steps out onto the balcony to move a small pot away from the edge where the rain has been reaching it. There are a few plants arranged along the wall, not in matching containers. One has a new leaf folded tightly at the centre.
+While the water heats, she steps out onto the balcony. A small pot has been pushed close to the edge, where rain has been reaching it. She moves it back and turns it so the newer leaves face the light.
 
 **DEVIKA:** This one has been pretending to die for a month. Now it has decided to continue.
 
@@ -3332,20 +3322,23 @@ I ask whether she knows what it is called.
 
 **DEVIKA:** I did. I have a note somewhere. The plant seems to be doing perfectly well without my remembering its name.
 
-She checks the soil and turns the pot a little. She says she used to choose plants because they looked attractive at the nursery, then discover that the balcony gave them too much sun or too much rain. Now she asks what conditions they need before bringing one home. It has made the collection less impressive and much easier to keep alive.
+She checks the soil with one finger. The balcony has a handful of plants in mismatched containers. Some were bought because she liked how they looked; others were given to her. She says she used to bring home anything that caught her eye, then wonder why it struggled in the conditions she had. Now she asks what a plant needs before deciding where it belongs.
 
-**CANDY:** So you learned from experience.
+**CANDY:** More research before acquisition?
 
-**DEVIKA:** Mostly from the plants that refused to cooperate.
+**DEVIKA:** Don't make it sound like a procurement department.
 
-She gives the pot a little more room and comes back inside. The tea is ready. She does not connect the balcony to the client's document or turn the conversation into another lesson. She simply enjoys having something growing outside the room where she works. She does not turn the evening into a work discussion again.
+She smiles and moves the pot a little farther from the rain. One leaf has a small tear near its edge. She notices it, but does not remove it.
 
-Before I leave, her phone lights up once more. She glances at it, sees no new message and leaves it where it is.
+**DEVIKA:** I used to cut every damaged leaf off. Now I wait a bit. Sometimes the plant sorts itself out.
+
+The water finishes heating. We take the tea inside. Devika leaves her phone where it is and sits down without opening the laptop again. The conversation moves to the weather and the plants; the client is not mentioned again.
+
+Before I leave, her phone lights up once. She glances at it. It is only a reminder she set for the next morning.
 
 **DEVIKA:** Tomorrow is soon enough.
 
-She returns to the notebook, not to the client's message. The work is still there, but it can wait until the time she chose for it.
-
+She puts the phone aside and returns to her tea. The work is still there, but the evening belongs to something else now.
 
 **Continuity:** This is a personal work-boundary scene, separate from Devika's shared-space wording in C2-43. Do not make Candy responsible for managing her client, create a new client character, imply a legal emergency or grant Devika authority over the neighbourhood agreement. Devika independently decides to acknowledge the message and review the document tomorrow; Candy's conversational response changes tone only and creates no hidden player choice or professional obligation.
 
