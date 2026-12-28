@@ -3884,6 +3884,7 @@ function openComputer(): void {
 
 function renderComputerDesktop(): void {
   activeComputerApp = 'desktop';
+  activeComputerNoteId = null;
   $('#computer-app-view').hidden = true;
   $('#computer-desktop').hidden = false;
   $('#computer-back-button').hidden = true;
@@ -4110,7 +4111,9 @@ function renderComputerNotes(container: HTMLElement): void {
     if (!title) { toast('Give this note a title first.'); titleInput.focus(); return; }
     if (!body) { toast('Write something before saving.'); editor.focus(); return; }
     const now = Date.now();
-    const id = existing?.id ?? 'note-' + now.toString(36);
+    let id = existing?.id ?? 'note-' + now.toString(36);
+    let suffix = 1;
+    while (!existing && notes.some(note => note.id === id)) id = 'note-' + now.toString(36) + '-' + suffix++;
     const updated: ComputerNote = { id, title, body, updatedAt: now };
     const next = existing
       ? notes.map(note => note.id === existing.id ? updated : note)
