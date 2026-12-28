@@ -2623,3 +2623,11 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - First-meeting recovery and the Wednesday-evening Shetty-home window are unchanged. No new choice, cast, location, schedule, flag, task, system or route gate.
 - Screenplay commit: `c11b8cf808545701e26257431eff68db23a05776`. Exact-head CI/parser verification pending; previous route estimates remain withdrawn.
 - Continue Chapter Two only. No Chapter Three, Mira-owned systems review, merge, rebase or APK work.
+
+
+## Latest screenplay checkpoint — 28 December 2026 (C2-26)
+
+- Removed one duplicated transition in C2-26: the statement that Candy and Rohan do not turn the evening into another group-night plan was repeated immediately after the same point had already been made.
+- Preserved the slower solo-game exploration, Candy's reflection on leaving a habitual mobile game, Rohan's independent enjoyment and the low-pressure future invitation. No route, choice, cast, schedule, flag, task or system changed.
+- Screenplay commit: `d7f0c857e5f351110a61bfd0b9b5f9d4460324e8`. Exact-head CI/parser verification pending.
+- Continue Chapter Two only; no Chapter Three, Mira systems review, merge, rebase or APK work.
