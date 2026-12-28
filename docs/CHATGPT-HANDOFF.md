@@ -1,3 +1,13 @@
+# Latest execution checkpoint — 28 December 2026 (Shetty and Nayak household progression audit)
+
+- Re-read C2-42, C2-44, C2-45, C2-20, C2-21, C2-25 and C2-60 as connected adult/household arcs.
+- Kiran's C2-44 boundary pays off in C2-21; his C2-20 support for Kabir remains a separate parenting role. Deepa's school permission/conditional plant-care boundaries in C2-42 remain distinct from her non-designer feedback to Isha in C2-60. Kavitha and Sandeep's availability note in C2-45 is the same note later seen in C2-25, without implying approval/opposition or a rota.
+- No new dialogue was warranted. Updated expansion plan and narrative audit; no screenplay or runtime changes.
+- PR #283 remains open/draft/unmerged; latest branch head before this documentation batch was `429c8c334d339d1f3ae4ab388083dc097ce51edc`. No PR comments; no exact-head workflow run. No tests/build or measured runtime claimed.
+- Continue Chapter Two character-progression and chronology audit only; no Chapter Three, Mira systems review, merge/rebase or APK work.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (mainline chronology and schedule audit)
 
 - Compared all 40 required Chapter Two screenplay entries against `src/world/daily-loop.ts` on current main `c9f2d021b12c2bac2d4a476654a45d1b0b026df0` (blob `3c2251f3ca820b4c228ce4b013359fd44861afed`). Named-resident story windows align with the authored day/period/location schedule; the shared-square Saturday-afternoon anchors align with the eligible residents' presence.
