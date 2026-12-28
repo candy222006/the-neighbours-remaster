@@ -10,14 +10,20 @@ test('every shared time advance records off-screen social activity in the new wo
   assert.ok(recorderStart >= 0 && recorderEnd > recorderStart);
   assert.match(recorder, /if \(changed && persist\) save\(true\)/);
 
+  const finalizerStart = main.indexOf('function finalizeWorldTimeAdvance(): void');
+  const finalizerEnd = main.indexOf('\nfunction advanceWorldTimeWithinNeighbourHomeVisit()', finalizerStart);
+  const finalizer = main.slice(finalizerStart, finalizerEnd);
+  assert.ok(finalizerStart >= 0 && finalizerEnd > finalizerStart);
+  const visitSync = finalizer.indexOf('synchronizeNeighbourHomeVisitDay(activeNeighbourVisit, state.world.dayIndex)');
+  const socialRecord = finalizer.indexOf('recordAmbientSocialMemoriesForCurrentWindow(false)');
+  assert.ok(visitSync >= 0 && socialRecord > visitSync,
+    'active-visit synchronization must precede off-screen social recording');
+
   const advanceStart = main.indexOf('function advanceWorldTimeWithinNeighbourHomeVisit(): void');
   const advanceEnd = main.indexOf('\nfunction performNeighbourHomeAction', advanceStart);
   const advance = main.slice(advanceStart, advanceEnd);
-  const clockAdvance = advance.indexOf('state.world = advanceWorldTime(state.world)');
-  const visitSync = advance.indexOf('synchronizeNeighbourHomeVisitDay(activeNeighbourVisit, state.world.dayIndex)');
-  const socialRecord = advance.indexOf('recordAmbientSocialMemoriesForCurrentWindow(false)');
-  assert.ok(clockAdvance >= 0 && visitSync > clockAdvance && socialRecord > visitSync,
-    'advance, active-visit synchronization and off-screen social recording must happen in that order');
+  assert.match(advance, /state\.world = advanceWorldTime\(state\.world\)/);
+  assert.match(advance, /finalizeWorldTimeAdvance\(\)/);
 
   for (const functionName of ['renderComputerProjects', 'renderFreelanceWork', 'renderComputerArticle']) {
     const start = main.indexOf('function ' + functionName + '(');
