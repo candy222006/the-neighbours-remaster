@@ -649,3 +649,12 @@ test('Saturday evening family scenes retain their clock metadata and Sunday hand
   assert.equal(chapterOneStory['saturday-evening-neighbours'].next, 'sunday-morning');
   assert.ok(chapterOneStory['saturday-evening-home-reflection'].choices.length > 0);
 });
+
+test('Thursday market directions are given once before Candy buys the mustard seeds', () => {
+  const shopping = chapterOneStory['thursday-shopping'].text;
+  const followup = chapterOneStory['thursday-market-chat'].text;
+  assert.match(shopping, /points out the next shop/i);
+  assert.match(followup, /follow the directions he gave me/i);
+  assert.doesNotMatch(followup, /points out the shop where I can find mustard seeds/i);
+  assert.equal(chapterOneStory['thursday-market-chat'].next, 'thursday-encounter');
+});
