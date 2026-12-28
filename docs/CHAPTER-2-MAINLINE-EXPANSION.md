@@ -1,3 +1,15 @@
+## C2-45 Kavitha's private field notebook — 28 December 2026
+
+Added a short, concrete personal beat after Kavitha adjusts the next day's biology lesson. She keeps a small notebook of pressed leaves and brief observations that predates her teaching career. Sandeep remembers helping her keep one leaf flat on the way home; their exchange gives the marriage a small shared memory without turning the scene romantic or changing its family boundaries. Kavitha explains that the notebook is personal, not a school register or a collection she must complete.
+
+This adds a facet beyond her classroom role while remaining distinct from Deepa's plant care and school-administration boundaries. It does not create a new hobby system, task, schedule, NPC, route flag or player choice.
+
+- Screenplay commit: `8b949bc6225523cf6f52b737f7841797668f93ef`.
+- The inserted common prose adds **273 tokens** under the committed parser's exact Unicode word-token pattern. The previous exact parser baseline was 49,239 / 49,300 / 49,427; arithmetic update is **49,512 / 49,573 / 49,700** shortest/representative/longest. This is a common-prose delta, not a fresh parser execution or measured runtime. Shortest remains **22,488 words** below the 72,000-word floor.
+- Exact-head CI and full parser execution remain pending.
+
+---
+
 ## Recheck of remaining companion candidates — 28 December 2026
 
 Re-opened four previously deferred companion scenes against the current master screenplay and the latest main-branch schedule:
