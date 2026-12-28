@@ -1,3 +1,13 @@
+# Latest execution checkpoint — 28 December 2026 (C2-14 closing audit)
+
+- Refreshed PR #283: open, draft, unmerged; branch `avi/chapter-two-mainline-expansion-1`; live head before this checkpoint was `c12404a43966962f48c1319b03132ce9ecdc6afb`; base SHA `912dd4f2667a7a6112468115667c1c9915576d23`. Main was observed at `2d2a2bc2700d62041da6393455eeccf5aa521b9d`; the branch is 526 commits ahead and 0 behind main. PR metadata still reports `mergeable: false`. Do not merge or rebase during the active story pass.
+- C2-14 closing reflection received a light editorial consolidation. Removed a repeated date-transition statement, combined two overlapping reflections about unresolved matters and ordinary conversations, and gave the house/morning beat a cleaner lead-in to Arjun's existing message. Preserved every existing choice callback, knowledge/attendance condition, the single close acknowledgement and the no-relationship-award boundary.
+- Screenplay commit: `bc876a44043adaa83b9dd68a76e79417b40f3eb5`. Narrative audit and expansion plan were updated in subsequent documentation commits. Exact-head verification and route recount are pending; do not reuse the previous 51,823 / 51,884 / 52,011 count as current.
+- The next narrative pass is an expansion audit, not a padding pass. Candidate order and duplication safeguards are recorded in `docs/CHAPTER-2-MAINLINE-EXPANSION.md`. Compare C2-48 against C2-37 first; if it duplicates the rehearsal transition already written, move to C2-53. Then deepen Meera, Ananya, Rohan, family and household arcs only where new action or relationship progression is genuinely missing.
+- Continue Chapter Two only. No Chapter Three, gameplay systems, Mira review/coordination unless she communicates first, merge/rebase or APK packaging.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (C2-45 repeated lesson beat removed)
 
 - Live PR #283 remains **open, draft and unmerged**. The live branch before this editorial correction was `ec54b50b293b0c2df2fb83aa3bfce90b2f18f5d8`; latest `main` observed was `7b2cb480edafb9b82431925b237b6232f1d4891d`. Verify the post-edit branch head and its workflow before claiming exact-head verification.
