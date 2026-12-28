@@ -715,7 +715,7 @@ The latest content additions are C2-19 (Ananya's home/family rhythm), C2-26 (coo
 
 - **C2-53:** corrected the four non-menu dialogue variations so each converges on Devika's independent decision to acknowledge the message and review the actual question tomorrow. Candy's response changes tone only; no hidden choice or outcome flag is implied.
 - **C2-42:** reviewed and left unchanged. Deepa's school-folder perspective, her distinction between private plant care and public-space maintenance, and her refusal to promise daily care already provide a distinct personal consequence. More material would repeat the shade/plant discussion.
-- **C2-59:** reviewed and left unchanged for now. Meera's professional decision is explicit, the original delivery remains intact, extra work requires a separate scope and realistic timeline, and she returns to a personal photograph unrelated to the shared-space record or C2-61's monsoon essay. Additional expansion would currently repeat the same boundary rather than add a new consequence.
+- **C2-59:** the scene's professional decision remains Meera's and the original delivery remains intact. This pass adds the client's brief confirmation that the original set should proceed as agreed; the additional angles remain undecided and unbooked. This gives the boundary a concrete outcome without fixing a new client identity, fee, deadline or contract, and without changing the scene's separation from the shared-space record or C2-61's monsoon essay.
 
 
 ## Latest Chapter Two selected-path parser and expansion review — 28 December 2026
@@ -788,3 +788,8 @@ This remains a **differential recount**, not an independent fresh parser run or 
 ## Chapter Two route-count status — 28 December 2026
 
 The previous 50,931 / 51,008 / 51,024 differential estimate is **withdrawn**. The latest editorial cleanup removed repeated passages from the Meera and Rohan scenes, so the earlier additive calculation is no longer reliable. No replacement route-length number is claimed here. The next count must be produced by an independent parser against the current unified screenplay, selecting one branch at each of the seven major choices, excluding optional/alternate entries and author/continuity notes, and counting only the intended C2-28 afternoon segment. The Chapter Two draft remains in progress; its approved target is 72,000–86,400 player-facing words. Do not use raw document size or optional scenes to claim the target has been met.
+
+
+## C2-59 client-response addition and route-status correction — 28 December 2026
+
+C2-59 now includes the client's bounded reply: the original delivery proceeds on the agreed terms, while the additional angles remain undecided and no second visit or new commission is booked. This is a concrete consequence of Meera's independent scope decision, not a new contract, fee, deadline, player choice or relationship gate. The route matrix and long-form campaign summary have been updated to match. The campaign route inventory now explicitly treats earlier Chapter Two parser totals as historical; no current selected-path word count or playtime is claimed pending a fresh parser pass against the current screenplay.
