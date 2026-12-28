@@ -1855,7 +1855,10 @@ The three remaining low-stakes response beats no longer use a hidden automatic-c
 
 The temporary `autoChoice` implementation has been removed completely. The three low-stakes Saturday neighbour exchanges are now authored as first-person narrated scenes containing Candy's chosen response, then advance via the existing CONTINUE button. The player no longer loses the response line behind a generic button. Route graph tests now use only player-visible options, simulate positive and negative story flags, apply entry flags, and follow the renderer's next-beat fallback only when no eligible choice is available.
 
-Latest code/test head: `064c8e54ee59917a1bcaa670d8a7022459bd294b`. The earlier Verify run #52381852989 passed on `5f13ac40fdde3e756390554cfd1d9b40d900c211`; no fresh Actions run has been observed for the later visible-response and flag-aware route changes. Latest-head verification remains pending.
+Latest code/test head: `6dc6b1d9b16663cfb3dfef4baeef51dc62940a78`. The earlier Verify run #52381852989 passed on `5f13ac40fdde3e756390554cfd1d9b40d900c211`; no fresh Actions run has been observed for the later visible-response and flag-aware route changes. Latest-head verification remains pending.
 
 
 A final small consistency pass aligned several recurring forms with the guide's familiar spoken spellings (`neevu`, `chennagittu`, `hagidre`, `hogu`, `ideya`, `ade`). Character dialect remains intact; this is not a formal transliteration scheme.
+
+
+The final consistency pass brings the conservative Romanised spelling and English-loanword corrections to 109 word-level replacements. Latest code/test head is `6dc6b1d9b16663cfb3dfef4baeef51dc62940a78`; the branch's latest head `4a49b5afeb6c02cc225f8ad2188d471308d90a25` adds only the screenplay/handoff documentation after that code/test change. No fresh Actions run is available for the latest code/test head.
