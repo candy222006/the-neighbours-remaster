@@ -1,3 +1,13 @@
+## Chapter-order schedule and callback audit — 29 December 2026
+
+Checked all 63 screenplay headings against their provisional date windows. All 61 required entries are present in the route counter. No required scenes collide in the same date/period. The only shared window is intentional: optional C2-41 is an alternative to C2-28's Sunday-morning green-path segment; C2-28's morning and afternoon segments remain separate.
+
+Confirmed that all twenty-one new third-week entries C2-64–C2-84 have attendance-gated closing callbacks in C2-14. C2-71's callback additionally requires that Candy heard an eligible resident-led review. The seven major choice groups and the matched C2-28/C2-66/C2-71 outcome remain unchanged.
+
+The late first-meeting recovery audit added four blocks in C2-21, C2-79, C2-80 and C2-81, in addition to C2-78's recovery from the previous pass. These five blocks are author-only and excluded by the route parser. The aggregate recovery-exclusion total has not been re-run on the current head and should not be quoted.
+
+---
+
 ## Late Chapter Two missed-acquaintance recovery audit — 29 December 2026
 
 Extended the recovery audit to the third-week scenes and found four further gaps:
