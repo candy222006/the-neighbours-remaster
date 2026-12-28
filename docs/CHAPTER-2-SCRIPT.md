@@ -3031,7 +3031,7 @@ She puts the unconsented image in the private sleeve and the two empty-space ima
 **Provisional window:** Friday 19 June, evening.  
 **Location:** Nayak home.  
 **Cast:** Tara; Candy. Rohan is not assumed to be present.  
-**Mainline role:** Introduce Tara's rehearsal arc before the later group run. She is learning to ask for useful feedback without making herself responsible for every version.
+**Mainline role:** Introduce Tara's rehearsal arc before the later group run. She is learning to ask for useful feedback without making herself responsible for every version, while keeping her own competitive spark and sense of humour.
 
 **First-meeting recovery:** If Candy has not met Tara before this scene, use a brief natural introduction before the trial conversation: **TARA:** I'm Tara. I live at the Nayak house. We've crossed paths, but I don't think we've properly met. Set `met-tara` and the first-meeting memory. Do not imply that Candy attended an earlier rehearsal.
 
@@ -3041,7 +3041,7 @@ The difference is small. One version holds the transition for a moment longer. T
 
 **TARA:** I have listened to these so many times that I can't tell whether either one sounds normal anymore.
 
-She explains that the group has been trying to make the transition smoother. Everyone agrees that it needs a little more space, but they have different ideas about where the pause should sit. Tara has recorded several versions at home. She has not sent them to the group because she is worried they will spend the next rehearsal discussing a detail that might disappear once everyone plays together.
+She explains that the group has been trying to make the transition smoother. Everyone agrees it needs a little more space, but they have different ideas about where the pause should sit. Tara has recorded several versions at home. She has not sent them to the group because she is worried they will spend the next rehearsal discussing a detail that might disappear once everyone plays together.
 
 **CANDY:** Why not send both?
 
@@ -3057,77 +3057,53 @@ Tara looks at the waveform and nods.
 
 **TARA:** That's what I keep missing when I listen alone. I hear the pause as a gap that needs fixing. In rehearsal, someone else might hear it as the moment they need to come in.
 
-**TARA:** The pause isn't empty. Someone has to know what to do with it.
+She turns the phone so the screen faces away from me.
 
-She taps the rhythm once, then lets it stop naturally. The group may hear the breath before an entrance, the weight of the previous phrase or the way one part waits for another. A phone recording cannot tell her how those pieces will fit together.
+**TARA:** All right. Listen without looking. Tell me when you think the next part should begin.
 
-**CANDY:** You can hear the space. You can't hear what the others will do with it until they're there.
+She plays the longer version. I tap the table a little too early, then stop when the next phrase arrives.
 
-**TARA:** That's why I want to bring both. Not because I can't choose, but because the question changes when everyone is playing.
+Tara grins.
 
-She says she wants to bring unfinished material without making the group feel that they are judging a finished performance. The question should be small enough for everyone to test together.
+**TARA:** Confident. Incorrect, but confident.
 
-She scrolls back to the start of the excerpt. The recordings are short enough to compare without replaying the entire piece. She has not written down which one she prefers. Instead, she adds a small note beside the question: *listen to the next phrase, not only the pause.*
+**CANDY:** I was testing whether you would notice.
 
-**TARA:** I don't want to make the group perfect. I just want the transition to stop distracting everyone from the part they're trying to play.
+**TARA:** Of course. Very generous of you.
 
-**CANDY:** That sounds like something you can test together.
+She plays the shorter version. This time I wait longer than I need to. Tara laughs, not unkindly, and taps the beat where the next part actually enters.
 
-She smiles, relieved that the question has become smaller.
+**TARA:** That's the annoying bit. The recording makes you listen for the pause. In the room, somebody has to make the entrance.
 
-**TARA:** Yes. One thing at a time.
+She says the group has already tried the transition in two different ways. In one rehearsal, the pause felt too long because the next part was waiting for a cue that never quite arrived. In another, everyone entered so quickly that the previous phrase seemed to disappear before it had finished. Nobody was being difficult. They were listening for different things.
 
-**CANDY:** Maybe bring both versions to rehearsal and ask one specific question. Not which whole version they prefer—whether the pause carries the transition without slowing the next phrase.
-
-Tara nods. She writes that question in the folder. She will let the group hear the excerpts in sequence and decide what works when the instruments are together. She does not send a preview or ask for an immediate answer.
-
-**TARA:** I want the group to have a shared version, not one everyone accepts because I've worked on it for too long. I want to be able to say, "This part isn't working for me," and still let someone else have a better idea.
-
-She closes the message draft without sending it. Both recordings stay in the folder, with the question she has written beside them. She will let the group hear them in sequence at rehearsal and decide what works when the instruments are together.
-
-She puts the phone down. The recording remains unfinished, but the next step is clear.
-
-
-
-Tara opens the recordings again, but this time she does not press play immediately. She tells me that the group has already tried the transition in two different ways. In one rehearsal, the pause felt too long because the next part was waiting for a cue that never quite arrived. In another, everyone entered so quickly that the previous phrase seemed to disappear before it had finished.
-
-**TARA:** Nobody was being difficult. We were listening for different things.
-
-One person wanted the transition to feel settled before the next phrase began. Another was worried that waiting too long would make the whole piece lose its direction. Tara had tried to solve both concerns by changing the length of the pause herself. Each new version made one part feel better and another part feel less certain.
-
-She says the difficulty was not that the group disagreed. It was that she had brought them a finished-sounding recording and then asked them to comment on a detail that depended on everyone else's timing. They were trying to be helpful, but their suggestions kept arriving as separate preferences.
+Tara had tried to solve both concerns by changing the length of the pause herself. Each new version made one part feel better and another part feel less certain. She had been collecting preferences instead of finding out what the group was actually trying to hear.
 
 **CANDY:** So they were answering what they liked, not what the transition needed.
 
-**TARA:** Exactly. And I was collecting opinions instead of finding out what we were actually trying to hear.
+**TARA:** Exactly. And I was treating every suggestion like a competition I had to win.
 
-She explains that she has started separating a musical problem from the solution she happens to be testing. The problem is that the entrance sometimes feels disconnected from the phrase before it. A longer pause is one possible response, but it is not automatically the right one. The group might need a clearer cue, a different balance between parts or simply another attempt with everyone listening for the same thing.
+She says that is the part she wants to change. She still likes the longer version. She has spent more time adjusting it, and she would probably be pleased if the group chose it. But she does not want the others to accept it just because she has arrived with the most polished recording.
 
-She taps the desk lightly, marking the end of the phrase and the place where the next part begins. Then she stops. The rhythm is not a performance; it is a way of locating the question.
+**TARA:** I want to be right. I also want the piece to work. Those aren't always the same thing.
 
-**TARA:** If I send them a recording and say, "Which one is better?", they'll choose the one they like. If I ask, "Can you hear the next entrance clearly?", we can test something together.
+She taps the rhythm once, marking the end of the phrase and the place where the next part begins. The group might need a clearer cue, a different balance between parts or simply another attempt with everyone listening for the same thing. A longer pause is one possible response, not automatically the right one.
 
-I ask whether she is worried that the group will still disagree.
+**CANDY:** You can bring them the problem without bringing them a solution they have to approve.
 
-**TARA:** They probably will. That's fine. I don't want everybody to agree just because I made the recording.
+Tara considers that, then writes a short question in the folder: *Can you hear the next entrance clearly?* Beneath it she adds: *Try both in the full arrangement before choosing.*
 
-She says she has sometimes treated a disagreement as evidence that she has failed to prepare enough. If someone suggests a change, she goes home and makes another version, hoping the next rehearsal will be easier. But that can turn collaboration into a private race to arrive with an answer before anyone else has had a chance to contribute.
+**TARA:** That's better than asking which one they like. At least then we're listening for the same thing.
 
-She looks at the two recordings again. One is not a failed version and the other is not a finished one. They are two ways of making the same question audible.
+She says she wants to be able to bring an idea she cares about and still let someone else have a better one. If the group finds a stronger transition, she wants that to be because they have heard what it does, not because she has spent the most time defending it.
 
-**TARA:** I can bring the problem to the group without bringing them a solution they have to approve.
+I ask whether she will be disappointed if they choose the shorter pause.
 
-The thought seems to settle her. She writes a second line beneath the question in her folder: *Try it together before choosing a version.* She does not add a list of instructions or decide who should lead the rehearsal. She only wants the group to hear the transition with the same point of attention.
+**TARA:** Maybe for five minutes. Then I'll get over myself.
 
-I ask whether she will be disappointed if the group chooses the shorter pause.
+She smiles at her own answer. The recordings remain in the folder. She does not send a preview or ask for an immediate response. At the next rehearsal, she will let the group hear both excerpts in sequence and test the transition with the instruments together.
 
-**TARA:** Maybe for five minutes. I like the longer one. But liking it isn't the same as it working.
-
-She smiles at the honesty of that answer. She says she wants to be able to bring an idea she cares about and still let it change. If the group finds a better way, the work will be better. If they keep the longer pause, she wants that to be because they have heard what it does, not because she has spent the most time defending it.
-
-She closes the folder and puts the phone beside it. The recordings remain exactly as they were. Nothing has been sent, and the group has not chosen a version. The next rehearsal will be the first time they can test the transition with the people who have to make it together.
-
-For a moment, she listens to the quiet room as though it might contain the missing entrance. Then she laughs at herself.
+For a moment, she listens to the quiet room as though it might contain the missing entrance. Then she laughs.
 
 **TARA:** I'm doing it again. Trying to rehearse everyone else's part in my head.
 
@@ -3135,12 +3111,11 @@ For a moment, she listens to the quiet room as though it might contain the missi
 
 **TARA:** That's progress, apparently.
 
-She puts the phone away. The unfinished versions no longer look like evidence that she has failed to decide. They are simply material she can bring to the people whose timing matters.
+She puts the phone away. The unfinished versions no longer look like evidence that she has failed to decide. They are material she can bring to the people whose timing matters.
 
-**Continuity:** This is a first mainline rehearsal-process scene. Tara independently decides to bring both versions to rehearsal; Candy's conversational response does not create a hidden choice or friendship flag. It does not establish that the group has chosen a final arrangement. C2-37 remains the later post-trial follow-up where Tara reflects on the group's actual response. No other group member is physically present.
+**Continuity:** This is Tara's first mainline rehearsal-process scene. She independently decides to bring both versions to rehearsal; Candy's conversational response does not create a hidden choice or friendship flag. It does not establish that the group has chosen a final arrangement. C2-37 remains the later post-trial follow-up where Tara reflects on the group's actual response. No other group member is physically present.
 
 ---
-
 ## C2-49 — The page before the notice
 
 **Provisional window:** Thursday 18 June, afternoon.  
