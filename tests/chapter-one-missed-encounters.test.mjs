@@ -133,7 +133,8 @@ test('Devika’s first meeting keeps the same familiarity total after the duplic
   assert.equal(callOut.changes.trust, 1);
   assert.equal(quiet.changes.familiarity, 2);
   assert.equal(quiet.changes.respect, 1);
-  assert.match(chapterOneStory['thursday-devika-intro'].text, /Howdu, avara maneyallee iddiini/i);
+  assert.match(chapterOneStory['thursday-devika-intro'].text, /I’ve seen you around this week/i);
+  assert.match(chapterOneStory['thursday-devika-intro-response'].text, /Howdu, avara maneyallee iddiini/i);
 });
 
 
