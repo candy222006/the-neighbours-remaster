@@ -5562,6 +5562,12 @@ A passerby stops near the noticeboard and asks whether the bench is staying in i
 
 Nobody treats the question as a new objection. It is simply someone using the information that has been left for them. Ananya says that is what the note is for: a person should be able to understand what is happening without needing to find one of the residents. Meera says she will not photograph the passerby or turn the exchange into evidence that the wording works for everyone. It is one ordinary question, answered once.
 
+The resident who preferred the earlier bench position asks whether the note should mention that the bench can be moved back. Devika says the note should not try to predict every possible change. It only needs to describe what is in place now and make clear that it is temporary. If a specific problem appears, the residents can discuss it then.
+
+Ananya agrees. She does not want the wording to become a list of hypothetical problems that makes the square sound harder to use than it is. The arrangement can remain simple while the residents stay honest about what they have not decided. Meera says that is a better record than a photograph with a long explanation attached.
+
+The resident who preferred the original position says they can live with the temporary version while it remains easy to change.
+
 The resident who preferred the original position says they can live with the temporary version while it remains easy to change.
 
 The agreement is not enthusiastic or unanimous in every detail. It is a practical decision that leaves room for people to disagree without reopening the whole discussion every time they meet.
