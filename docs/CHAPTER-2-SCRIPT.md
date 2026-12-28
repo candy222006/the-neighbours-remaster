@@ -6947,7 +6947,7 @@ This is a single closing acknowledgement, not a branching decision or an additio
 
 ## Current 61-entry route-count checkpoint — 29 December 2026
 
-The 40-entry estimates in the historical notes above predate the third-week expansion and are not current. The exact 61-entry route-counter output recorded against screenplay head `d38108ab1b8ad4c1c0282e66f0d10a00f8abf7d8` was **72,319 shortest / 72,370 representative / 72,521 longest**. Subsequent common-prose edits produced a net **−283 words**, and the C2-62/C2-84 book-state correction added **10 player-facing words**, giving the current arithmetic estimate **72,046 / 72,097 / 72,248**. This is not a fresh parser run on the current head or a measured playthrough; Node/CI remains pending.
+The 40-entry estimates in the historical notes above predate the third-week expansion and are not current. **No current selected-path word count or runtime is verified.** Source inspection found over-escaped digit and whitespace expressions in the route counter's attendance/missed-scene filters. The expressions have been corrected and a regression test added, but the corrected parser and Node test suite have not been executed on this exact head. All previously reported 61-entry totals and the five-hour completion claim are withdrawn pending that run. Do not infer completion of the 72,000-word floor from the earlier arithmetic estimates.
 
 ## Historical 40-entry Chapter Two route-count baseline — 28 December 2026 (superseded by the 61-entry recount)
 
