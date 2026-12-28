@@ -219,10 +219,13 @@ test("C2-64 power-cut atmosphere remains ordinary and grounded", () => {
 });
 
 
-test("Chapter Two metadata matches its three-week screenplay chronology", () => {
+test("Chapter Two metadata and closing reflection match its three-week chronology", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const opening = screenplay.slice(0, screenplay.indexOf("## Chapter-level choice map"));
+  const closing = screenplay.slice(screenplay.indexOf("## C2-14 —"));
   assert.ok(opening.includes("Monday 15 June–Monday 6 July 2026 (three weeks)."));
-  assert.ok(opening.includes("The chapter is a three-week slice"));
-  assert.ok(!opening.includes("two-week slice"));
+  assert.ok(opening.includes("The chapter is a three-week slice, not a promise of three weeks"));
+  assert.ok(!opening.includes("two-week"));
+  assert.ok(closing.includes("I spent three weeks nearby"));
+  assert.ok(!closing.includes("I spent two weeks nearby"));
 });
