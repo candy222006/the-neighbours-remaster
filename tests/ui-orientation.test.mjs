@@ -24,3 +24,14 @@ test('short landscape phone viewports receive a compact, readable scene layout',
   assert.ok(styles.includes('max-height:43vh;overflow-y:auto'));
   assert.ok(styles.includes('#dialogue{min-height:0;font-size:clamp('));
 });
+
+
+test('short landscape layouts keep controls clear of horizontal display cutouts', () => {
+  const landscape = styles.match(/@media screen and \\(orientation:landscape\\) and \\(max-height:560px\\)\\{([\\s\\S]*?)\\n\\}/)?.[1] ?? '';
+  assert.match(landscape, /\\.topbar\\{[^}]*safe-area-inset-left[^}]*safe-area-inset-right/);
+  assert.match(landscape, /\\.chapter-tag\\{[^}]*safe-area-inset-left/);
+  assert.match(landscape, /\\.dialogue-wrap\\{[^}]*safe-area-inset-right[^}]*safe-area-inset-left/);
+  assert.match(landscape, /\\.bottom-bar\\{[^}]*safe-area-inset-left[^}]*safe-area-inset-right/);
+  assert.match(landscape, /\\.modal\\{[^}]*safe-area-inset-top[^}]*safe-area-inset-right[^}]*safe-area-inset-bottom[^}]*safe-area-inset-left/);
+  assert.match(landscape, /\\.cutscene-overlay\\{[^}]*safe-area-inset-top[^}]*safe-area-inset-right[^}]*safe-area-inset-bottom[^}]*safe-area-inset-left/);
+});
