@@ -1,3 +1,11 @@
+## C2-77 missed-scene context recovery — 29 December 2026
+
+Added an explicit C2-46-missed variation to Ananya's paper-bridge scene. If Candy attended C2-46, the familiar "has the bridge survived?" question remains. If he missed it, Ananya introduces the children's school project and Candy asks what they are testing; the earlier offscreen call is not assumed. Added a regression assertion for the alternate exchange.
+
+The variation is author-only continuity guidance; selected-path word totals do not change. No new scene, child identity, task or schedule.
+
+---
+
 ## C2-84 book-location continuity correction — 29 December 2026
 
 Corrected the final book payoff to match C2-62's established state. At the midpoint the book remains in Candy's bag; C2-84 now finds it there and moves it to the shelf. The charger remains on the bedside table as established in C2-62. The missed-C2-62 fallback now also describes the bag-to-shelf action. No new offscreen move into the drawer is assumed.
