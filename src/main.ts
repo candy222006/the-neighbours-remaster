@@ -3784,11 +3784,11 @@ function renderHomeExploration(): void {
   for (const action of selected.actions) {
     if (action.id === 'sleep' && getPeriodsUntilMorning(state.world.periodIndex) === 0) continue;
     const actionFlag = 'home-action:' + state.world.week + ':' + state.world.dayIndex + ':' + state.world.periodIndex + ':' + room.id + ':' + selected.id;
-    const alreadyDisplayed = action.id === 'display-photo' && !!selectedKeepsake && !!getLatestPhonePhoto(state.flags) && isSameHomeKeepsakePhoto(selectedKeepsake, getLatestPhonePhoto(state.flags)!);
+    const latestPhoto = action.id === 'display-photo' ? getLatestPhonePhoto(state.flags) : null;
+    const alreadyDisplayed = action.id === 'display-photo' && !!selectedKeepsake && !!latestPhoto && isSameHomeKeepsakePhoto(selectedKeepsake, latestPhoto);
     const alreadyDone = action.id === 'water'
       ? isHomePlantWateredToday(state.flags, selected.id, state.world.dayIndex)
       : action.id === 'display-photo' ? alreadyDisplayed : action.id !== 'inspect' && state.flags.includes(actionFlag);
-    const latestPhoto = action.id === 'display-photo' ? getLatestPhonePhoto(state.flags) : null;
     const button = document.createElement('button');
     button.type = 'button';
     button.textContent = action.id === 'display-photo'
