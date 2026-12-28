@@ -2984,20 +2984,11 @@ We move towards the fruit stalls. Ajji pauses at a display of guavas. She presse
 
 She asks whether I want anything. The question is casual. She is not testing whether I remember a childhood favourite.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
-
-- **Pick something familiar that you remember eating here.**  
-  Ajji asks whether it is still your favourite or simply the first thing you remembered. If you say you still like it, she adds a small amount to the bag. If you admit you are curious whether it tastes the same, she says the only way to find out is to try it without expecting it to be exactly as you remember.
-- **Choose something you have not tried before.**  
-  She looks at the display and asks the vendor which variety is easiest to eat today. She does not turn the choice into a challenge. You can try it at home if you like; there is no requirement to finish it.
-- **Say you do not need anything.**  
-  Ajji nods and continues choosing what she came for. She does not insist that a market visit needs a special purchase for you.
-- **Ask her what she would choose.**  
-  She picks a fruit she likes when it is in season, then explains that she does not buy it every week. Some things are enjoyable partly because they do not appear on the table every day.
+Ajji asks whether I want anything from the market. I say I can carry the bag, but she tells me to walk beside her instead of trying to take everything. At the first stall she chooses something familiar, then pauses at another display and asks the vendor which variety is easiest to eat today. She does not turn the choice into a challenge. If I want to try it, we can bring a small amount home; if not, she has already found what she came for.
 
 At the next stall, Ajji notices that the price of a familiar item has changed. She asks Ramesh whether the quality is different or whether the price has simply gone up. He says the supply has been uneven. She considers it, buys a smaller quantity and says she will see how it lasts.
 
-I ask whether she minds having to adjust what she buys.
+**CANDY:** Does it bother you having to change what you buy?
 
 **AJJI:** Why would I mind? The market changes. I change what I bring home. That's ordinary.
 
@@ -3013,13 +3004,14 @@ She remembers that I used to walk a little ahead, then turn around to check whet
 
 She does not make the line sentimental. She is watching the road while she says it, checking for a scooter before crossing.
 
-When we reach the house, she puts the bag on the kitchen counter and begins sorting what needs to be washed first. She does not ask me to unpack everything. If I offer, she gives me one small thing to put away. If I do not, she continues at her own pace.
+When we reach the house, she puts the bag on the kitchen counter and begins sorting what needs to be washed first. She does not ask me to unpack everything. I put one small thing away when she points to the shelf, then leave her to continue at her own pace.
 
 She takes the folded list from her purse and checks it. One item is still missing. She looks at the kitchen shelf, considers what is already there and crosses it off.
 
 **AJJI:** We can manage without it today.
 
 The list goes back into the purse. The visit has not changed her routine or made me responsible for it. I have simply seen how much of her ordinary knowledge lives in small decisions she makes without announcing them. I also know two names now that I used to pass without noticing: Ramesh, who remembers the produce by the batch, and Leela, who knows how much Ajji will actually use.
+
 
 **Continuity and consequence:** Ajji's market familiarity is shown through existing recurring vendors Ramesh and Leela, without inventing a new business or permanent shopping schedule. Candy's purchase choice may be recalled in a later meal scene only if that item is actually used. Do not create a chore, household-duty flag or new recurring market event from this encounter. The scene is a shared outing, not a test of whether Candy remembers childhood details.
 
@@ -3078,24 +3070,19 @@ She gives an example from the current project. The client had asked for a smalle
 
 She looks at the sample cards again. The colour still matters, but it is no longer the first decision.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+Ananya places the two sample cards beside a photograph of the wooden cabinet on her phone. One makes the wood look warmer; the other makes it appear darker. She says the client should see both beside the actual furniture before choosing. A room used for reading in the morning and conversation in the evening may need more than one kind of comfort, so she has written herself a reminder to look at the room at both times rather than relying only on the client's description.
 
-- **Ask how the family actually uses the room at different times.**  
-  Ananya says that is the question she plans to ask first. A room used for reading in the morning and conversation in the evening may need more than one kind of comfort. She writes a reminder to observe the room during the evening visit rather than relying only on the client's description.
-- **Ask which sample works with the existing furniture.**  
-  She holds both cards beside a photograph of the wooden cabinet on her phone. One sample makes the wood look warmer; the other makes it appear darker. She says the client should see both beside the actual furniture before choosing.
-- **Suggest choosing the one that makes the room look larger.**  
-  Ananya says that might be useful if the room feels crowded, but a colour cannot create physical space. She will compare the sample with the furniture layout instead of promising that a finish will solve a route problem.
-- **Ask whether the client should decide without seeing the samples in the room.**  
-  She laughs softly. **ANANYA:** They should absolutely see them in the room. I don't want them choosing from a phone picture and wondering why it looks different at home.
+**CANDY:** Would you choose the one that makes the room look larger?
 
-She places the cards back in the envelope, keeping the two options separate. She has not chosen one for the client. The next visit will give her more information about the room's actual use.
+**ANANYA:** Only if the room actually feels crowded. A colour can't create physical space. I need to compare the sample with the furniture and the way people move through it.
+
+She places the cards back in the envelope, keeping the two options separate. She has not chosen one for the client. The next visit will give her more information about the room's actual use. She says she has learned not to rush to show a solution just because she can draw one. A quick sketch can make a client feel that the problem has been understood before it has.
+
+**ANANYA:** I'd rather ask one more question than spend a week making a beautiful version of the wrong thing.
 
 I ask whether she ever gets impatient when a client cannot explain what is wrong.
 
 **ANANYA:** Sometimes I get impatient with the process. Not with the person. They are telling me something in the words they have. I have to work out what question will help.
-
-She says she has learned not to rush to show a solution just because she can draw one. A quick sketch can make a client feel that the problem has been understood before it has. She would rather ask one more question than spend a week making a beautiful version of the wrong thing.
 
 She checks the time and looks at the shopping bag.
 
@@ -3108,6 +3095,7 @@ Before leaving, she asks whether I have started noticing how people arrange the 
 **ANANYA:** That's a good place to start. Just don't assume you know the answer because you've noticed one thing.
 
 She leaves with the samples and groceries. The client will decide what belongs in the room. Ananya's work is to make sure the choice responds to how the room is actually lived in.
+
 
 **Continuity:** This is a separate professional-life scene from C2-19's square-layout drawings and C2-46's resident trial comparison. It does not create a new client NPC, a new business, a design contract for Candy or a friendship/romance shortcut. Ananya's client work remains hers.
 
@@ -3154,26 +3142,17 @@ Nikhil turns back to me.
 
 **NIKHIL:** What can I get you?
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+The window table is occupied when I arrive. A woman has a book open beside her glass, and Nikhil tells me it should be free soon. I take the side-wall table while I wait. The fan reaches it unevenly, but the room is quieter there. Nikhil brings the menu and leaves me time to decide.
 
-- **Choose the window table if it becomes free.**  
-  Nikhil says the light is better there, but it is not the quietest place. He asks the woman whether she is finished with the table. She says she is leaving after one more sip, and he tells me I can take it once she has gone. I order something to drink and wait without hovering over her.
-- **Choose the side-wall table.**  
-  Nikhil says it is a good place if I want to sit for a while. The fan reaches it unevenly, but the room is quieter there. He brings the menu and leaves me time to decide.
-- **Sit near the counter.**  
-  Nikhil says that is where people usually sit when they are only stopping briefly. I can hear the small exchanges between the counter and the kitchen, and I do not have to choose a table that I might want to leave soon.
-- **Take something away and continue walking.**  
-  He asks whether I want it covered for the road. He does not try to persuade me to stay just because there are empty chairs.
+A customer near the counter asks for less sugar in the next tea. Someone else wants to know whether the bakery delivery has arrived. Nikhil answers both while wiping a clean section of the counter. When the woman by the window closes her book, she puts the glass on the tray and leaves a small note beside it, thanking him for watching the page. He picks it up after she has gone and places it near the register. It is not a special favour. She asked, he agreed, and she came back.
 
-If I stay, Nikhil brings the order and returns to his work. He does not keep checking whether I am comfortable. A person near the counter asks for less sugar in the next tea. Someone else wants to know whether the bakery delivery has arrived. Nikhil answers both while wiping a clean section of the counter.
+Nikhil asks whether I would like to move to the window table now that it is free. I do. I order a drink and sit down, leaving enough room for the next person to pass without moving the chair.
 
-I ask whether he remembers what everyone orders.
+**CANDY:** Do you remember what everyone orders?
 
 **NIKHIL:** Some people make it easy. They order the same thing every time. Others change their mind when they see the menu. I remember what helps, not every detail.
 
 He says he has regular customers who come at different hours. The morning crowd is in a hurry. In the afternoon, people stay longer if the weather is hot. In the evening, families sometimes come together and move the chairs before they sit down. He knows the patterns, but he does not assume that a person wants the same thing every day.
-
-The woman by the window closes her book. She puts the glass on the tray and leaves a small note beside it, thanking Nikhil for watching the page. He picks it up after she has gone and places it near the register. It is not a special favour. She asked, he agreed, and she came back.
 
 I ask whether he ever gets tired of people asking for small things.
 
@@ -3181,17 +3160,12 @@ I ask whether he ever gets tired of people asking for small things.
 
 He says he would rather someone tell him that the fan is too strong or that the tea is too sweet. He can do something with that. He cannot do much with a person who sits quietly and gets annoyed without saying why.
 
-He is not asking me to give feedback. He is explaining why he asks people what they need instead of guessing.
+He is not asking me to give feedback. He is explaining why he asks people what they need instead of guessing. The woman with the book has gone, the newspaper customer has left, and someone else has taken the side-wall table. The café has not changed, but the people using it have moved through their afternoon.
 
-The customer with the newspaper folds it and leaves. Nikhil clears the side table. The window seat is empty again. The café has not changed, but the people using it have moved through their afternoon.
+I finish my drink. Nikhil asks whether I want another or whether I am heading out. Either answer is ordinary. I say I am leaving. He nods, clears the table and returns to the counter without trying to persuade me to stay.
 
-I finish my drink. Nikhil asks whether I want another or whether I am heading out. Either answer is ordinary.
+As I step outside, the heat feels stronger than it did when I came in. I look back through the window. Someone else has taken the table I used first. I still do not know the names of the people who sat there. I know Nikhil's name, and I know which table I might choose next time. That is enough for one afternoon.
 
-If I order another, he brings it without turning the visit into a commitment to stay. If I leave, he says to take care and returns to the counter. If I took something away, he asks whether the lid is secure before handing it over.
-
-As I step outside, the heat feels stronger than it did when I came in. I look back through the window. The woman with the book is gone, the newspaper customer has left, and someone else has taken the side-wall table.
-
-I still do not know the names of the people who sat there. I know Nikhil's name, and I know which table I might choose next time. That is enough for one afternoon.
 
 **Continuity and consequence:** This is a first unhurried café visit, not a new friendship milestone or a café-management task. Do not create a permanent reservation, table ownership or customer roster. Nikhil remains busy during the evening closing period; this scene uses his established all-days afternoon availability.
 
@@ -3240,21 +3214,11 @@ Devika smiles slightly.
 
 She says she does it herself sometimes. She has sent a message late in the evening because she did not want to forget a thought, then learned that the person receiving it might feel obliged to respond. She now tries to distinguish between writing something down for herself and expecting someone else to answer it immediately.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+Devika reads the message again. It does not mention a deadline or a decision that must be made tonight. The question depends on the paragraph around it, so she does not want to answer only the simple part and let it sound complete.
 
-- **Suggest she acknowledge the message and give a clear time for the answer.**  
-  **CANDY:** You can let them know you saw it without answering the actual question tonight.  
-  Devika nods. She says that is probably the cleanest wording: acknowledge the message, then review the paragraph with the rest of the draft tomorrow.
+**CANDY:** You can let them know you saw it without answering the whole question tonight.
 
-- **Ask whether the question is urgent enough to interrupt her evening.**  
-  Devika checks the message again. It does not mention a deadline or a decision that must be made tonight. She says she can still let the client know she has seen it, without treating the question as urgent.
-
-- **Suggest answering the simple part now and leaving the rest.**  
-  She says that can work when the simple part is genuinely separate. Here, the answer depends on the surrounding paragraph. She will acknowledge the message, but she will not send a partial answer that could sound complete.
-
-- **Say nothing and let her decide.**  
-  Devika thanks me for not turning the message into another task. After a moment, she decides on her own to send a short acknowledgment and leave the actual review until morning.
-She does not ask me to judge the client's request. The choice is about how she protects the quality of her own answer and the time she has already set aside.
+Devika nods. She writes a short acknowledgment, says she will review the paragraph with the rest of the draft tomorrow, and sends it. She does not ask me to judge the client's request. The decision is about how she protects the quality of her own answer and the time she has already set aside.
 
 After a moment, she explains that the hardest part of professional boundaries is not saying no to a dramatic request. It is resisting the small exceptions that slowly become the normal arrangement.
 
@@ -3268,13 +3232,14 @@ I ask whether people understand when she explains it.
 
 She closes the laptop, but leaves the notebook open. There is one line on the page for tomorrow's work. She writes the client's name in the margin, then underlines the time she plans to review the document.
 
-The room feels quieter once the screen goes dark. Devika asks whether I have eaten. If I have, she offers tea; if not, she says there is food in the kitchen. She does not turn the evening into a work discussion again.
+The room feels quieter once the screen goes dark. Devika asks whether I have eaten. I say I have. She offers tea, and I accept. She does not turn the evening into a work discussion again.
 
 Before I leave, her phone lights up once more. She glances at it, sees no new message and leaves it where it is.
 
 **DEVIKA:** Tomorrow is soon enough.
 
 She returns to the notebook, not to the client's message. The work is still there, but it can wait until the time she chose for it.
+
 
 **Continuity:** This is a personal work-boundary scene, separate from Devika's shared-space wording in C2-43. Do not make Candy responsible for managing her client, create a new client character, imply a legal emergency or grant Devika authority over the neighbourhood agreement. Devika independently decides to acknowledge the message and review the document tomorrow; Candy's conversational response changes tone only and creates no hidden player choice or professional obligation.
 
@@ -3315,18 +3280,9 @@ A customer comes in and asks whether the coconut biscuits are fresh. Kavya says 
 
 She asks what I would choose if I were buying something for the walk home.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+Kavya looks at the notes on her pad and points to the coconut biscuits. They came out later than the buns, so they are the freshest item on the counter. I ask whether there will be more tomorrow. She says probably, but she will decide after checking what is left at closing. She packs a small packet without insisting that I buy a full batch of anything.
 
-- **Choose one of the remaining buns.**  
-  Kavya says the batch is still fresh. She packs one and tells me which filling is inside. If I ask whether there will be more tomorrow, she says probably, but she will decide after checking what is left at closing.
-- **Ask what was made most recently.**  
-  She points to the coconut biscuits. They came out later than the buns, so they are the freshest item on the counter. She explains that freshness matters more than which tray looks fullest.
-- **Try something you have not bought before.**  
-  She recommends a small piece of a different bake. She does not insist that I buy a full packet before I know whether I like it.
-- **Say you are only looking.**  
-  Kavya nods and returns to her pad. She does not turn browsing into a failed sale.
-
-Kavya looks at the notes on her pad again. She has decided to make a smaller second batch, not the full morning quantity. The people who asked for more may return, and the afternoon has enough time left for a short bake. A smaller batch gives her room to meet that demand without preparing more than she can sell fresh.
+She has decided to make a smaller second batch, not the full morning quantity. The people who asked for more may return, and the afternoon has enough time left for a short bake. A smaller batch gives her room to meet that demand without preparing more than she can sell fresh.
 
 **KAVYA:** A smaller batch gives me room to be wrong without throwing away half the work.
 
@@ -3344,9 +3300,8 @@ She looks through the front window at the lane.
 
 She writes the smaller quantity on the pad and puts the tray away from the front display so she can clear the counter. The decision is hers; my purchase has not determined it.
 
-Before I leave, she asks whether the buns are for me or for the house. If I say they are for the house, she wraps them separately so they do not get crushed. If I say they are for me, she hands over the small paper bag and reminds me that the filling is still warm.
+Before I leave, she asks whether the biscuits are for me or for the house. I say they are for the house, and she wraps them so they do not get crushed. The next customer arrives before I reach the door. Kavya turns to them with the same practical attention she gave me. The bakery continues without needing me to stay.
 
-The next customer arrives before I reach the door. Kavya turns to them with the same practical attention she gave me. The bakery continues without needing me to stay.
 
 **Continuity:** This scene uses Kavya's established all-days morning/afternoon bakery schedule. It does not create a stock-management system, a player job, a recurring purchase obligation or a new named customer. Kavya's decision to make a smaller batch belongs to her; Candy's purchase choice is a light local-familiarity callback only.
 
@@ -3411,33 +3366,13 @@ He says the same is true in the other direction. The woman may have her own reas
 
 He adjusts the handkerchief in his pocket and looks back towards the water. He is not waiting for anyone else to arrive. The path has its own small movement: a person turns back, a cyclist slows, someone pauses to tie a shoe and then continues. Ajja watches for a moment, then stands when he is ready.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+The woman asks whether I used to come here with Ajja. I say I remember the water and the walk more clearly than the people. She says that is fair; the path looks different when you are small. She started coming regularly after her work hours changed. Some weeks she comes often; other weeks she misses several days. She does not treat it as a strict routine.
 
-- **Say you remember the lake from earlier visits.**  
-  The woman asks whether I used to come with Ajja. I say I remember the water and the walk more clearly than the people. She says that is fair; the path looks different when you are small.
-- **Say you are still getting used to the town.**  
-  She nods and says the lake is a good place to start, though it can be busy later in the day. Ajja says I do not need to learn every route at once.
-- **Ask how long she has been walking here.**  
-  She says she started coming regularly after her work hours changed. Some weeks she comes often; other weeks she misses several days. She does not treat it as a strict routine.
-- **Smile and let Ajja continue the conversation.**  
-  Ajja and the woman exchange another brief remark about the path. I can listen without needing to introduce myself or make the conversation longer.
+Ajja and the woman exchange a few ordinary remarks about the path. I listen without needing to introduce myself or make the conversation longer. When she stands, she continues along the path. Ajja waits until she has moved away before getting up. He does not follow her or call after her.
 
-After a few minutes, the woman stands and continues along the path. Ajja waits until she has moved away before getting up. He does not follow her or call after her.
+We reach the point where the path curves back towards the road. Ajja asks whether I want to continue to the far end or turn back. We walk a little farther, then stop near the railing. A bird moves across the water and disappears behind the reeds. Ajja does not try to identify it. He says he used to know more of the local birds, but he has forgotten a few names.
 
-We walk a little farther, then reach a point where the path curves back towards the road. Ajja asks whether I want to continue to the far end or turn back.
-
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
-
-- **Continue to the far end.**  
-  The walk takes a little longer. Ajja points out a place where the water catches the light between the trees, then turns back without making the extra distance feel like an achievement.
-- **Turn back now.**  
-  He nods and changes direction. He says there is no point walking farther just to say we did.
-- **Stop for a minute and watch the lake.**  
-  Ajja stands beside the railing. A bird moves across the water and disappears behind the reeds. He does not try to identify it. He says he used to know more of the local birds, but he has forgotten a few names.
-- **Ask whether he wants to sit longer.**  
-  He says he is comfortable for a few minutes. We sit without needing to fill the time with conversation.
-
-On the way home, Ajja asks whether I liked the walk. I say it was quieter than I expected.
+We stand for a few minutes, then turn back without making the extra distance feel like an achievement. On the way home, Ajja asks whether I liked the walk. I say it was quieter than I expected.
 
 **AJJA:** It depends on the hour. Some days there are more people. Some days you hardly see anyone.
 
@@ -3449,7 +3384,12 @@ I ask whether he ever gets bored of the same route.
 
 He says the lake is not a place he has to show me. It is simply somewhere he goes. If I want to come again, I can. If I prefer another part of town, that is fine too.
 
+He says there are two or three people he sometimes meets at the lake. If they arrive at the same time, they might walk together or sit for a while. If one of them changes the hour, the others do not wait around. Nobody has promised to keep the same schedule for the group.
+
+**AJJA:** It is enough to know someone is familiar. Not every familiar face has to become a plan.
+
 When we reach the gate, he checks the time and says he will read the newspaper before lunch. The walk has not changed his day or made me responsible for keeping him company. I have seen a small part of his routine, and he has let me join it without turning it into a special occasion.
+
 
 **Continuity:** This scene uses Ajja's established Monday/Wednesday/Friday afternoon lake-walk routine, with Sunday when the week allows. The other walkers are incidental and do not become new named NPCs. The scene must not create a daily walking obligation, a repair task or a promise that Candy will accompany Ajja again.
 
@@ -3512,35 +3452,26 @@ He says he remembers my grandparents because they have been coming to the store 
 
 The sentence is casual. He turns to straighten a stack of packets, leaving me room to decide whether to continue the conversation.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+I admit that I remember the jars and the fan more clearly than the store itself. Ravi laughs and says the fan has been there longer than most of the shelves. He tells me which counter used to stand near the entrance, then asks whether I want to look around.
 
-- **Admit that you only remember the store vaguely.**  
-  **CANDY:** I remember the jars and the fan. Not much else.  
-  Ravi laughs and says the fan has been there longer than most of the shelves. He tells me which counter used to stand near the entrance, then asks whether I want to look around.
-- **Ask what Ajja and Ajji usually buy.**  
-  Ravi says he will not list their shopping for me, but he can tell me that they usually buy only what they need for the next few days. Ajji prefers checking produce herself at the market; the store is for the things that keep. He says that is how many households shop.
-- **Ask whether the neighbourhood has changed.**  
-  Ravi says some families have moved, some children have grown up and some shops have changed hands. The lane is still familiar, but the people using it are not frozen in the same year. He says he notices the changes most when an old customer brings a younger family member.
-- **Choose something small to buy.**  
-  Ravi asks what I feel like having. He points out a few familiar packets and one newer snack. He does not insist that I buy anything just to make the visit worthwhile.
+I ask what Ajja and Ajji usually buy. Ravi says he will not list their shopping for me, but he can tell me they usually buy only what they need for the next few days. Ajji prefers checking produce herself at the market; the store is for the things that keep. He says that is how many households shop.
 
-If I choose to buy something, he places it in a small paper bag and tells me the price. If I leave without buying, he simply says to come by whenever I need something. He does not turn the invitation into an expectation.
+I ask whether the neighbourhood has changed. Ravi says some families have moved, some children have grown up and some shops have changed hands. The lane is still familiar, but the people using it are not frozen in the same year. He notices the changes most when an old customer brings a younger family member.
 
-I ask whether he ever gets tired of people asking him where things are.
+**RAVI:** The shop stays in one place. The people don't.
 
-**RAVI:** Only when I move something and forget to tell myself.
+He says a shopkeeper has to remember both the shelves and the people who use them. He does not need to know everyone's business. He needs to know enough to make the next visit easier.
 
-He smiles and says a shopkeeper has to remember both the shelves and the people who use them. He does not need to know everyone's business. He needs to know enough to make the next visit easier.
+A familiar customer comes in and greets him. Ravi asks whether the item the customer bought the previous week was useful. The customer says yes and asks for another. Ravi reaches for the shelf. I step aside so they can finish. The store continues around me, not because I have become part of it, but because it was already running before I arrived.
 
-A familiar customer comes in and greets him. Ravi answers by asking whether the customer found the item he had bought the previous week useful. The customer says yes and asks for another. Ravi reaches for the shelf.
+I look at the counter and recognise one of the old jars. It is still there, though the labels have changed. Ravi notices where I am looking and says the jar has survived three rearrangements. He does not know whether it will stay there forever. It is useful, so he keeps it.
 
-I step aside so they can finish. The store continues around me, not because I have become part of it, but because it was already running before I arrived.
-
-When I leave, Ravi calls after me.
+I leave without buying anything. Ravi simply says to come by whenever I need something.
 
 **RAVI:** Tell your Ajji I said hello. And tell your Ajja the fan still works.
 
 I say I will. Outside, the lane looks the same as it did when I entered, but I know one more person who belongs to its ordinary rhythm.
+
 
 **Continuity:** Ravi is the established Ravi Stores owner already referenced by the provision-store activity. Do not invent a new shop, new business system or a close childhood friendship. Ravi's recognition comes from his long familiarity with the grandparents, not from Candy remembering every visit. No errand or household shopping duty is created.
 
@@ -3598,25 +3529,7 @@ Amma laughs and asks Nandini to let him answer in his own way. She says the poin
 
 **AMMA:** If you have a good day, tell us. If you have an ordinary day, that's also a day. You don't need to make it sound interesting for us.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
-
-- **Tell them about one person or place that has started to feel familiar.**  
-  Candy can describe the tea stall, the market, the square or a resident he has spoken with. He does not need to claim a friendship or say he knows the neighbourhood well.  
-  Amma listens and asks one practical question about the place. Nandini wants to know what the person was like, not just what happened. They are interested without turning the story into a list of achievements.
-
-- **Admit that some days still feel unfamiliar.**  
-  **CANDY:** I know the roads, but I don't always know what people are doing or whether I'm interrupting.  
-  Amma says that is normal when a short visit becomes a longer stay. She reminds him that he can ask, observe or leave people to their plans. Nandini says she still feels that way when she visits a place where everyone else already knows the routine. Neither treats the uncertainty as a problem that needs fixing.
-
-- **Ask what has been happening at home.**  
-  The conversation turns towards them. Amma mentions an ordinary piece of work she has been putting off and says she finally made time for it. Nandini talks about a few ideas she has been collecting for her course, though she has not decided which ones are worth developing. She is not asking Candy to solve the project. She is still at the stage where she is deciding what interests her.
-
-- **Keep it light and let Nandini tease you.**  
-  **CANDY:** I have been promoted from visitor to temporary resident. I expect the title to come with benefits.  
-  **NANDINI:** You get the same benefits as before. You still have to listen when Ajji tells you to eat.  
-  Amma says that part of the arrangement is non-negotiable. The teasing stays familiar and easy; nobody uses it to dismiss the fact that the stay is longer.
-
-Nandini asks what the house feels like now that I am staying longer. I look towards the veranda. The doorway is open, and I can hear the newspaper move when Ajja turns a page.
+I look towards the veranda. The doorway is open, and I can hear the newspaper move when Ajja turns a page.
 
 **CANDY:** It is mostly the same. I think I notice more of it now.
 
@@ -3694,9 +3607,9 @@ She smiles as she says it. She has not made a new routine or promised to meet th
 
 I realise I have been listening more than speaking. Nobody seems to mind. The call is not an interview, and the silence between replies is not a problem to fill.
 
-Nandini asks whether Candy has found a place he would take them if they came to visit. If he has described the market, the café or the lake, she asks which one he would choose first. If he has not named a place, she says they can decide when they are there. She does not assume a date or ask him to organise the visit.
+Nandini asks whether I have found a place I would take them if they came to visit. I say I might choose the market or the lake, depending on the day. She says they can decide when they are there. She does not assume a date or ask me to organise the visit.
 
-Amma says they may come down later in the year if work and Nandini's plans allow. It is a possibility, not a promise. She does not ask Candy to reserve a weekend or make arrangements with the grandparents.
+Amma says they may come down later in the year if work and Nandini's plans allow. It is a possibility, not a promise. She does not ask me to reserve a weekend or make arrangements with the grandparents.
 
 **AMMA:** We'll see when it works. No need to plan the whole thing tonight.
 
@@ -3715,6 +3628,7 @@ She laughs. Amma tells us both to stop and says goodnight.
 I put the phone down. Ajji asks whether that was Amma. I say yes and pass on her message. Ajji answers that she will call back when she has a quiet minute. She does not stop what she is doing to make a performance of the call.
 
 The house returns to its ordinary evening. The conversation has not changed the plan for the stay. It has made the distance between two homes feel a little less like a separation and a little more like two parts of the same week.
+
 
 **Continuity:** This is a one-time mainline family conversation, separate from the optional multi-stage calls. It does not set any optional call-stage flags, promise a family visit date, or assume Appa joined. Amma and Nandini retain their own independent plans. The later Chapter Four visit remains subject to its established schedule and is not guaranteed by this conversation.
 
@@ -3939,28 +3853,15 @@ She explains that the extra images are not simply a matter of pressing the shutt
 
 She is not angry. She likes the client and the original assignment. She is deciding how to answer without making the conversation unnecessarily difficult.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+Meera reads the client's message again. The request is for a different set of angles, not minor corrections to the photographs she has already agreed to deliver. She would need to return to the location and plan the light again. It is new work, not a small adjustment.
 
-- **Ask whether she actually wants to do the extra work.**  
-  Meera looks at the message again. She says she might enjoy the additional photographs, but not on the requested timeline. She wants to keep the assignment if the client can agree to a separate delivery date and fee. The decision becomes less about pleasing the client and more about whether the work is worth taking on.
-
-- **Ask what the extra images would involve.**  
-  She explains that the client wants a different set of angles, not minor corrections to the existing photographs. She would need to return to the location and plan the light again. Saying that clearly helps her see why the request is a new piece of work rather than a small adjustment.
-
-- **Suggest she explain the original agreement and offer a revised scope.**  
-  Meera nods. She says she can reply with what was included, what the new request would add, and the earliest realistic delivery date. If the client wants the extra work, they can decide whether the revised arrangement suits them.
-
-- **Tell her she can decline if the new terms do not work.**  
-  She smiles. **MEERA:** I can. I don't need to make it sound like a dramatic refusal, either.  
-  She decides to keep the original delivery as agreed and say that she cannot take on the additional images at that deadline. She will not apologise for work she never accepted.
-
-Meera puts the phone down and opens her notebook. She writes two short lines: what was included in the original assignment, and what the new request would require. She does not draft a long explanation or ask Candy to approve the wording.
+She opens her notebook and writes two short lines: what was included in the original assignment, and what the new request would require. She does not draft a long explanation or ask me to approve the wording.
 
 **MEERA:** I used to think being easy to work with meant saying yes quickly. It mostly means being clear before either person gets annoyed.
 
-Meera reads her two notes again. She decides not to accept the additional work on the requested deadline. She will confirm the original delivery and explain that any extra images would need a separate scope and a realistic timeline. It is not a dramatic refusal or a judgement of the client; she is protecting the work she has already agreed to complete.
+She decides to keep the original delivery as agreed and explain that she cannot take on the additional images at the requested deadline. If the client still wants them, they can discuss a separate scope, fee and realistic timeline. It is not a dramatic refusal or a judgement of the client; she is protecting the work she has already promised to complete.
 
-She writes the reply in her own words, checks that it does not sound apologetic for a request she never accepted, and sends it when she is comfortable. Before closing the message, she checks the original delivery date once more. That part has not changed. The extra request is separate, and she has not allowed it to make the work she already promised feel uncertain.
+Meera writes the reply in her own words, checks that it does not sound apologetic for a request she never accepted, and sends it when she is comfortable. Before closing the message, she checks the original delivery date once more. That part has not changed. The extra request is separate, and she has not allowed it to make the work she already promised feel uncertain.
 
 **MEERA:** I don't want to make a boundary sound like a punishment. I'm still happy to do the work we agreed on.
 
@@ -3979,6 +3880,7 @@ She lifts the camera and checks the green path again. A person walks past the fa
 She shows me the screen. The image is simple: the wall, the leaves and a patch of sunlight that will move before the afternoon. She does not ask whether it is good. She puts the camera away when she is ready.
 
 The client may reply later. The original work remains on schedule, and the extra request has a clear answer. Meera has not solved anyone else's problem; she has decided what work she is willing to accept.
+
 
 **Continuity:** This is Meera's independent freelance-work decision, separate from the neighbourhood photo record. No client identity, fee, deadline or future contract is fixed beyond the terms she is considering. Candy's response is informal conversation, not professional advice or approval. The shared-space photographs remain governed by their separate consent and editorial rules.
 
