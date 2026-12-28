@@ -4094,7 +4094,7 @@ function renderHomeExploration(): void {
   $('#home-room-layout').classList.remove('is-neighbour-home');
   $('#home-room-title').textContent = room.title;
   $('#home-room-subtitle').textContent = room.subtitle;
-  $('#home-room-description').textContent = getHomeRoomDescription(room.id, state.flags);
+  $('#home-room-description').textContent = getHomeRoomDescription(room.id, state.flags, state.economy.inventory);
   const homeStory = $('#neighbour-home-story');
   homeStory.innerHTML = '';
   const day = currentWorldDay(state.world);
