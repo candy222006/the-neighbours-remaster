@@ -4036,7 +4036,7 @@ function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true):
   if (isFamilyCall) {
     const isVideoCall = event.title.startsWith('A video call with ');
     const contactName = event.title.replace(/^A (?:video )?call with /, '');
-    $('#family-call-avatar').textContent = contactName === 'Amma' ? 'A' : contactName === 'Appa' ? 'R' : contactName === 'Akka' ? 'N' : 'A';
+    $('#family-call-avatar').textContent = contactName === 'Amma' ? 'A' : contactName === 'Appa' ? 'R' : contactName === 'Akka' ? 'N' : 'AR';
     $('#family-call-mode').textContent = isVideoCall ? 'ILLUSTRATED VIDEO CALL' : 'VOICE CALL';
     $('#family-call-contact').textContent = contactName;
     $('#family-call-status').textContent = isVideoCall ? 'INVITATION-BASED STORY SCENE' : 'FAMILY CONVERSATION';
@@ -4059,6 +4059,7 @@ function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true):
           state.history.push('Candy — ' + event.title);
           state.history.push('You chose: ' + choice.label);
           state.history.push(choice.response);
+          if (event.completeFlag && !state.flags.includes(event.completeFlag)) state.flags.push(event.completeFlag);
           recordJournalEntry('personal', event.title, choice.response);
           save(true);
           $('#personal-activity-modal').hidden = true;
