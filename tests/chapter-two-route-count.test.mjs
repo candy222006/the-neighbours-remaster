@@ -94,14 +94,17 @@ test("late Chapter Two first-meeting recovery handles missed prior encounters", 
 });
 
 
-test("C2-84 book payoff follows the established C2-62 bag state", () => {
+test("C2-84 book payoff follows either C2-62 attendance state", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const midpoint = screenplay.slice(screenplay.indexOf("## C2-62 —"), screenplay.indexOf("## C2-64 —"));
-  const closing = screenplay.slice(screenplay.indexOf("## C2-84 —"));
+  const closing = screenplay.slice(screenplay.indexOf("## C2-84 —"), screenplay.indexOf("## C2-14 —"));
+  const dateBoundary = screenplay.slice(screenplay.indexOf("## C2-14 —"));
   assert.ok(midpoint.includes("the book is still inside the bag."));
-  assert.ok(closing.includes("The book is still in the bag."));
-  assert.ok(closing.includes("moving the book from the bag to the shelf."));
-  assert.ok(!closing.includes("book from the drawer to the shelf"));
+  assert.ok(midpoint.includes("taking the book out of the bag and putting it in the drawer"));
+  assert.ok(closing.includes("The book is still where I left it."));
+  assert.ok(closing.includes("If I missed C2-62, omit that memory; the book remains in the bag."));
+  assert.ok(closing.includes("If I attended C2-62, it is in the drawer where I put it"));
+  assert.ok(dateBoundary.includes("If I moved the book onto the shelf"));
 });
 
 
