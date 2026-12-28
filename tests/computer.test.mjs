@@ -93,5 +93,7 @@ test('Harbour Days state payload is retained and not truncated by save restorati
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.ok(main.includes("flag.startsWith('harbour-days-state:')"));
   assert.ok(main.includes("flag.startsWith('computer-workspace-pin:')"));
-  assert.match(main, /flag\.startsWith\('harbour-days-state:'\)\)\];/);
+  const retainedFlagsLine = main.split('\n').find(line => line.includes('const retainedFlags ='));
+  assert.ok(retainedFlagsLine?.includes("flag.startsWith('harbour-days-state:')"));
+  assert.ok(retainedFlagsLine?.includes("flag.startsWith('computer-workspace-pin:')"));
 });
