@@ -11,6 +11,7 @@ import { chapterOneStory } from './story/chapter-1';
 import { characterPresentations } from './story/presentation';
 import { sceneInteractions } from './story/interactions';
 import { applyPortraitMotion, startNaturalBlink } from './animation/portrait-motion';
+import { clearCharacterStage, getCharacterStageActor, renderCharacterStage } from './animation/character-stage';
 import type { Beat, CharacterKey, RelationshipStats, SceneInteraction } from './story/types';
 import { applyChoiceEffects, getAvailableChoices } from './story/progression';
 import { getCharacterArcEvent } from './story/arcs';
@@ -7210,8 +7211,11 @@ function ensureCutsceneOverlay(): HTMLElement {
   skip.className = 'cutscene-skip';
   skip.textContent = 'SKIP  →';
   skip.addEventListener('click', () => activeCutscene?.skip());
+  const stage = document.createElement('div');
+  stage.className = 'cutscene-character-stage';
+  stage.setAttribute('aria-hidden', 'true');
   frame.append(kicker, caption, skip);
-  overlay.append(frame);
+  overlay.append(stage, frame);
   document.body.append(overlay);
   return overlay;
 }
@@ -7251,7 +7255,8 @@ function startAnanyaFirstMeetingCutscene(): void {
   const overlay = ensureCutsceneOverlay();
   const caption = overlay.querySelector<HTMLElement>('#cutscene-caption');
   const kicker = overlay.querySelector<HTMLElement>('#cutscene-kicker');
-  if (!caption || !kicker) return;
+  const stage = overlay.querySelector<HTMLElement>('.cutscene-character-stage');
+  if (!caption || !kicker || !stage) return;
   kicker.textContent = 'FIRST MEETING · ANANYA';
   overlay.hidden = false;
   const playback = playCutscene(ANANYA_FIRST_MEETING_CUTSCENE, {
@@ -7259,29 +7264,23 @@ function startAnanyaFirstMeetingCutscene(): void {
       if (cutsceneState.background) {
         $('#scene-art').className = 'scene-art scene-' + cutsceneState.background + ' time-morning effect-' + (cutsceneState.ambient || 'none') + ' cutscene-scene';
       }
-      const actor = cutsceneState.characters.ananya;
-      if (actor) {
-        const character = $('#character');
-        character.hidden = !actor.visible;
-        character.dataset.expression = actor.expression;
-        character.dataset.pose = actor.pose;
-        character.style.left = actor.x + '%';
-        character.style.bottom = actor.y + '%';
-        character.classList.add('cutscene-character');
-      }
+      renderCharacterStage(stage, cutsceneState.characters, portraitAssets);
       const captionText = cutsceneState.captions[cutsceneState.captions.length - 1] ?? '';
       caption.textContent = captionText;
       overlay.classList.toggle('has-caption', captionText.length > 0);
     },
     animate: step => new Promise(resolve => {
-      const character = $('#character');
-      character.style.transition = 'left ' + step.durationMs + 'ms cubic-bezier(.2,.75,.25,1), bottom ' + step.durationMs + 'ms ease-out';
-      character.style.left = step.x + '%';
-      character.style.bottom = step.y + '%';
+      const actor = getCharacterStageActor(stage, step.id);
+      if (!actor) { resolve(); return; }
+      actor.style.transition = 'left ' + step.durationMs + 'ms cubic-bezier(.2,.75,.25,1), bottom ' + step.durationMs + 'ms ease-out';
+      actor.style.left = Math.max(0, Math.min(100, step.x)) + '%';
+      actor.style.bottom = Math.max(0, Math.min(100, step.y)) + '%';
       window.setTimeout(resolve, step.durationMs);
     }),
     cancelAnimations: () => {
-      $('#character').style.transition = 'none';
+      for (const actor of Array.from(stage.children)) {
+        if (actor instanceof HTMLElement) actor.style.transition = 'none';
+      }
     }
   }, EMPTY_CUTSCENE_STATE);
   activeCutscene = playback;
@@ -7292,11 +7291,7 @@ function startAnanyaFirstMeetingCutscene(): void {
     overlay.hidden = true;
     overlay.classList.remove('has-caption');
     kicker.textContent = 'THE NEIGHBOURS · ARRIVAL';
-    const character = $('#character');
-    character.style.transition = '';
-    character.style.left = '';
-    character.style.bottom = '';
-    character.classList.remove('cutscene-character');
+    clearCharacterStage(stage);
     activeCutscene = null;
     save(true);
     render();
