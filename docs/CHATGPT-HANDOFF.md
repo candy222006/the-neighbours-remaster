@@ -2,28 +2,29 @@
 
 ## Current authority and scope
 - Repository source of truth: `candy222006/the-neighbours-remaster`.
-- Active PR #283, “Deepen Chapter Two's family and resident arcs”, remains open, draft and unmerged. Branch: `avi/chapter-two-mainline-expansion-1`. Current PR head: `2613568878fee1423bdeb38d210dd7c2fa5c325e`; PR base: `912dd4f2667a7a6112468115667c1c9915576d23`.
-- Current `main`: `289ab40092fba8d3f38b214fc862fd8dac44b25c`. The story branch is **305 commits ahead and 105 behind** current main. Do not merge or rebase during the story pass; reconcile divergence only after the story is complete.
+- Active PR #283, “Deepen Chapter Two's family and resident arcs”, remains open, draft and unmerged. Branch: `avi/chapter-two-mainline-expansion-1`. Current PR head: `c328129606c8107e19359eab80d655c4e48cad80`; PR base: `912dd4f2667a7a6112468115667c1c9915576d23`.
+- Current `main`: `109fae64f8f66c5608d372a6107c6eb883d05ff1`. The story branch is **337 commits ahead and 112 behind** current main. Do not merge or rebase during the story pass; reconcile divergence only after the story is complete.
 - Chapter Two is the only active story chapter. Do not start Chapter Three, systems work or Mira's feature review. Do not coordinate with Mira unless she communicates first.
 - Candy does not want interim builds or playtests; he will play when the game is complete and the APK is being compiled.
 
 ## Latest screenplay and verification
-- Latest screenplay content commit: `cf0cb0686b7bf47ad81b339102c049935749d42d`.
-- Latest route-counter/parser commit: `2f4a831ea95f8ed1fd7352cd915cd1b4f8c7523e`.
-- Verify game run **#2710** passed on the latest screenplay content commit: story/relationship validation passed, **693/693 tests passed**, TypeScript check passed and Vite production build passed.
-- The latest selected-path counter reports **56,094 shortest / 56,149 representative / 56,233 longest player-facing words**, across 40 required mainline entries and seven major choices. It assumes full attendance and full cast availability at C2-01/C2-12, selects one branch at each major choice and matching callbacks, counts C2-28 afternoon only, and excludes C2-41/C2-63, complete first-meeting recovery paragraphs, author/continuity notes and everyday-activity outcomes.
-- These are full-attendance/full-cast screenplay estimates, not a typical route or measured runtime. At 240 WPM the shortest estimate is about **3 h 54 min** and remains **15,906 words below** the approved 72,000-word lower target. Do not claim the 5–6-hour target is met.
-- The raw screenplay file contains **84,081 words across 42 C2 section headings**, including all branches, optional material and author-facing text; this is not a route count.
-- Verify game run #2711 passed on a later documentation-only head (`6c867647a4a2ad3483ce24de9f51c79d7911d9ae`). Later documentation-only commits are queued/in progress; do not claim the current PR head is green until its exact-head run completes.
+- Latest route-bearing screenplay content commit: `f22b0f4801fcdc076d244d3cfc3dc22f0516e134`.
+- Latest route-counter/parser commit: `afae04ec6628a2a9818f6b5742580b5190558a5e`.
+- Verify game run **#2747** passed on the story/parser state: story/relationship validation passed, **703/703 tests passed**, TypeScript check passed and Vite production build passed. Later commits in the current branch are documentation-only; exact-current-head CI remains pending until its latest run completes.
+- Corrected selected-path output: **55,917 shortest / 55,971 representative / 56,078 longest player-facing words**, across 40 required mainline entries and seven major choices.
+- The counter jointly matches C2-01/C2-12, C2-12/C2-14, C2-28/C2-14, C2-43/C2-22, C2-47/C2-14 and C2-58/C2-26 choice/callback paths; C2-60 is independent. It assumes all three eligible residents are known/present at C2-01/C2-12, so Ananya leads both, and includes one C2-57 prologue-motivation callback when its flag exists.
+- It excludes optional C2-04/C2-13/C2-41/C2-63, C2-28 morning, the C2-12 author-facing household-memory catalogue, first-meeting recovery alternatives, author/continuity notes and non-player-facing branch labels. The representative figure is the lower median-length branch per matched choice group, not a typical route.
+- At 240 WPM, the shortest estimate is about **3 h 53 min** and remains **16,083 words below** the approved 72,000-word lower target. The 5–6-hour Chapter Two target is not met. This is a screenplay estimate, not a measured runtime.
+- The raw screenplay file contains **82,478 words across 42 top-level C2 sections**, including all branches, optional material and author-facing text; this is not a route count. Earlier 39-entry/28-variation and 56,094-word estimates are superseded and must not be quoted as current.
 
 ## Narrative changes in the latest pass
-- C2-46's scene-index label and C2-51 continuity note now correctly identify C2-46 as Ananya's client-room follow-up and personal exchange with Candy, not a shared-square drawing or resident-trial scene.
-- C2-42 now reflects Deepa's established school-administrator role. Student drawings originate in a teacher-led classroom exercise and reach her through the school office; she checks permission before external use. The drawings are not a public survey or vote.
+- C2-46's scene-index label and C2-51 continuity note correctly identify C2-46 as Ananya's client-room follow-up and personal exchange with Candy, not a shared-square drawing or resident-trial scene.
+- C2-42 reflects Deepa's established school-administrator role. Student drawings originate in a teacher-led classroom exercise and reach her through the school office; Deepa checks permission before external use.
 - Added light, situational Kannada-English code-switching across the fourteen-day chapter, following the current voice guide without fixed catchphrases.
-- C2-60 now shows Isha and Tara's existing friendship through a brief message about their separate creative work. They do not become collaborators and remain friendship-only.
+- C2-60 shows Isha and Tara's existing friendship through a brief message about their separate creative work. They do not become collaborators and remain friendship-only.
 - C2-48 was consolidated to remove repeated rehearsal explanation. Tara tests both recordings with Candy as an outside listener, recognises her competitive reflex, and decides to bring both versions to rehearsal with one precise question. C2-37 remains the later report of the group's actual response.
 - C2-43's selected wording emphasis carries into C2-22. C2-28's selected Sunday-review outcome and C2-47's selected third-print/consent outcome receive attended-only callbacks in C2-14.
-- C2-20, C2-42, C2-44 and C2-45 provide conditional first-meeting recovery for Kabir/Kiran, Deepa, Kiran, and unfamiliar Nayak parents. Existing acquaintance records are reused; no new route flags were introduced.
+- C2-20, C2-42, C2-44 and C2-45 provide conditional first-meeting recovery for Kabir/Kiran, Deepa, Kiran and unfamiliar Nayak parents. Existing acquaintance records are reused; no new Nayak-parent route flags were introduced.
 - C2-07 / `c2-kabir-bridge` is a later optional callback from week three onward, not Kabir's first meeting. If the earlier Saturday-afternoon first meeting is missed, required C2-20 supplies the introduction. C2-07 must not suppress C2-12's Saturday 27 June afternoon review.
 - C2-62 remains the family midpoint science exchange between Candy and Ajja. The seven major choices and existing presence/knowledge gates remain unchanged.
 
