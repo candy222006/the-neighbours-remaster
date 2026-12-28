@@ -32,6 +32,9 @@ test("Chapter Two route counter covers the required route and seven major choice
     const requiredIds = state.shortest.perScene.map((scene) => scene.id);
     assert.ok(requiredIds.includes("C2-01"));
     assert.ok(requiredIds.includes("C2-12"));
+    for (const addedId of ["C2-64","C2-65","C2-66","C2-67","C2-68","C2-69","C2-70","C2-71","C2-72","C2-73","C2-74","C2-75","C2-76","C2-77","C2-78","C2-79","C2-80","C2-81","C2-82","C2-83","C2-84"]) {
+      assert.ok(requiredIds.includes(addedId), addedId + " must be included in the required route");
+    }
     for (const optionalId of ["C2-04", "C2-13", "C2-41", "C2-63"]) {
       assert.ok(!requiredIds.includes(optionalId), optionalId + " must remain outside the required route");
     }
