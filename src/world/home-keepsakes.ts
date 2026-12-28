@@ -78,10 +78,15 @@ export function replaceHomeKeepsake(flags: readonly string[], hotspotId: string,
 /** Keep validated keepsakes outside the general 500-flag window; each frame retains only its latest photo. */
 export function retainHomeKeepsakeFlags(flags: readonly string[], retainedFlags: readonly string[]): string[] {
   const latestByHotspot = new Map<HomeKeepsake['hotspotId'], string>();
+  const displayedPhotoFlags = new Set<string>();
   for (const flag of flags) {
     const keepsake = parseKeepsakeFlag(flag);
-    if (keepsake) latestByHotspot.set(keepsake.hotspotId, flag);
+    if (!keepsake) continue;
+    latestByHotspot.set(keepsake.hotspotId, flag);
+    const sourcePhotoFlag = flags.find(candidate => candidate.startsWith('phone-photo:' + keepsake.id + ':'));
+    const sourcePhoto = sourcePhotoFlag ? parsePhotoFlag(sourcePhotoFlag) : null;
+    if (sourcePhoto && isSameHomeKeepsakePhoto(keepsake, sourcePhoto)) displayedPhotoFlags.add(sourcePhotoFlag!);
   }
   const nonKeepsakeFlags = retainedFlags.filter(flag => !flag.startsWith('home-keepsake:v1:'));
-  return [...new Set([...nonKeepsakeFlags, ...latestByHotspot.values()])];
+  return [...new Set([...nonKeepsakeFlags, ...displayedPhotoFlags, ...latestByHotspot.values()])];
 }
