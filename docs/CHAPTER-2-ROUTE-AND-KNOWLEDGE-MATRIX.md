@@ -450,3 +450,8 @@ C2-14 may recall the C2-12 outcome only when Candy actually attended the residen
 ## C2-37 Tara collaborative-authorship expansion — 28 December 2026
 
 C2-37 now gives Tara a further personal reflection on hearing her arrangement played by the group. Other players' timing and phrasing reveal possibilities that were not present in her solo recording; she keeps ownership of the arrangement while treating the first version as something the group can respond to, not a finished answer. The scene remains in its existing Saturday-evening slot and creates no new choice, schedule, group-member identity, flag or player responsibility. The route matrix's seven-choice structure and callback contract are unchanged.
+
+
+## C2-24 child-led play expansion — 28 December 2026
+
+C2-24 now includes a small interaction in which another child wants to join the existing game but prefers a walking pace. The children argue over whether that still counts as a race, try a slower version, and retain some disagreement about scoring. The moment shows children negotiating their own play without turning them into adult spokespeople for the square. No child is named, no persistent relationship or opinion is recorded, and no layout decision is attributed to them. The scene's mainline window, Candy-only perspective and continuity constraints remain unchanged.
