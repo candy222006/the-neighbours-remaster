@@ -1,3 +1,11 @@
+## Current selected-route estimate after late-scene polish — 29 December 2026
+
+The 61-entry route structure and seven major choices are unchanged. C2-71 and C2-84 received common-prose edits only; no branch group, callback selection, route gate or required entry changed. The previous exact parser baseline was 72,319 / 72,370 / 72,521. Applying the committed parser tokenizer to the net **−283-word** prose delta gives an arithmetic estimate of **72,036 shortest / 72,087 representative / 72,238 longest**.
+
+This remains a full-attendance/full-cast estimate, not measured runtime. It is not a fresh exact-head parser execution; CI/Node verification remains pending. The shortest estimate is 36 words above the 72,000-word floor, so further trimming should be accompanied by a genuinely useful story addition only if one is warranted—not by padding.
+
+---
+
 
 
 ## Exact selected-route recount — 28 December 2026
