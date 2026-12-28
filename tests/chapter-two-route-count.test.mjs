@@ -25,11 +25,19 @@ test("Chapter Two route counter covers the required route and seven major choice
       assert.equal(state[key].perScene.length, 40);
       assert.ok(state[key].words > 40000);
     }
-    for (const [key, count] of [["c201", 3], ["c212", 4], ["c228", 4], ["c243", 4], ["c247", 4], ["c258", 4], ["c260", 4]]) {
-      assert.ok(Number.isInteger(state.shortest.selected[key]), key + " must have a selected branch index");
-      assert.ok(state.shortest.selected[key] >= 0 && state.shortest.selected[key] < count, key + " branch index is out of range");
+    const requiredIds = state.shortest.perScene.map((scene) => scene.id);
+    assert.ok(requiredIds.includes("C2-01"));
+    assert.ok(requiredIds.includes("C2-12"));
+    for (const optionalId of ["C2-04", "C2-13", "C2-41", "C2-63"]) {
+      assert.ok(!requiredIds.includes(optionalId), optionalId + " must remain outside the required route");
     }
-    assert.equal(state.shortest.selected.leadResident, "Ananya");
+    for (const route of ["shortest", "representative", "longest"]) {
+      for (const [key, count] of [["c201", 3], ["c212", 4], ["c228", 4], ["c243", 4], ["c247", 4], ["c258", 4], ["c260", 4]]) {
+        assert.ok(Number.isInteger(state[route].selected[key]), key + " must have a selected branch index");
+        assert.ok(state[route].selected[key] >= 0 && state[route].selected[key] < count, key + " branch index is out of range");
+      }
+      assert.equal(state[route].selected.leadResident, "Ananya");
+    }
     assert.ok(state.longest.words >= state.representative.words);
     assert.ok(state.representative.words >= state.shortest.words);
   }
