@@ -370,6 +370,7 @@ function countRoute(mode) {
 
   const authorMarkers = [
     "Conditional outcome — use only the paragraph matching",
+    "C2-28 outcome — use exactly one path:",
     "Consent-method callback — use exactly one path",
     "Isha design-thinking callback — use exactly one path",
     "C2-22 knowledge callback — use exactly one path",
