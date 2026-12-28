@@ -24,6 +24,7 @@ import { createPhoneReminder, deletePhoneReminder, getDuePhoneReminders, getPhon
 import { getDailySocialExchange } from './world/social-dialogue';
 import { canJoinAmbientConversation, resolveAmbientSocialConversation, resolveAmbientSocialConversationsForWindow } from './world/ambient-social';
 import { emptySocialMemoryState, normalizeSocialMemoryState, rememberSocialConversation, type SocialMemoryState } from './world/social-memory';
+import { emptyResidentActivityState, getLatestResidentActivity, normalizeResidentActivityState, recordResidentActivityWindow, type ResidentActivityState } from './world/resident-activity-ledger';
 import { copyForwardSaveSlots, writeSaveSlot } from './world/save-slots';
 import { getPublicPlaceVisitCount, hasPublicPlaceReturnCallback, markPublicPlaceReturnCallback, recordPublicPlaceVisit, type PublicPlaceId } from './world/public-place-visits';
 import { getPublicPlaceCrowdSummary } from './world/public-place-crowds';
@@ -108,7 +109,7 @@ type JournalEntry = {
   body: string;
 };
 type SaveData = {
-  version: 11;
+  version: 12;
   mode: 'story' | 'free-roam';
   readBeats: string[];
   savedAt: number;
@@ -122,6 +123,7 @@ type SaveData = {
   relationships: RelationshipBook;
   memories: MemoryBook;
   socialMemories: SocialMemoryState;
+  residentActivities: ResidentActivityState;
   flags: string[];
   activeNeighbourVisit?: string | null;
   neighbourHomeVisitNumbers: NeighbourHomeVisitNumbers;
@@ -129,8 +131,8 @@ type SaveData = {
 
 const SLOT_COUNT = 5;
 const ACTIVE_SLOT_KEY = 'neighbours-remaster-active-slot';
-const SLOT_KEY_PREFIX = 'neighbours-remaster-slot-v11-';
-const PREVIOUS_SLOT_KEY_PREFIXES = ['neighbours-remaster-slot-v10-', 'neighbours-remaster-slot-v9-', 'neighbours-remaster-slot-v8-'];
+const SLOT_KEY_PREFIX = 'neighbours-remaster-slot-v12-';
+const PREVIOUS_SLOT_KEY_PREFIXES = ['neighbours-remaster-slot-v11-', 'neighbours-remaster-slot-v10-', 'neighbours-remaster-slot-v9-', 'neighbours-remaster-slot-v8-'];
 const LEGACY_SAVE_KEYS = [
   'neighbours-remaster-save-v7',
   'neighbours-remaster-save-v6',
@@ -172,8 +174,8 @@ const emptyStats = (): RelationshipStats => ({ familiarity: 0, trust: 0, chemist
 const emptyRelationships = (): RelationshipBook => ({ ananya: emptyStats(), meera: emptyStats(), devika: emptyStats(), 'isha-shetty': emptyStats(), 'kabir-shetty': emptyStats(), 'kiran-shetty': emptyStats(), 'deepa-shetty': emptyStats(), 'rohan-nayak': emptyStats(), 'tara-nayak': emptyStats(), 'sandeep-nayak': emptyStats(), 'kavitha-nayak': emptyStats(), lakshmi: emptyStats(), raghav: emptyStats(), nandini: emptyStats(), arjun: emptyStats(), ajja: emptyStats(), ajji: emptyStats() });
 const emptyMemories = (): MemoryBook => ({ ananya: [], meera: [], devika: [], 'isha-shetty': [], 'kabir-shetty': [], 'kiran-shetty': [], 'deepa-shetty': [], 'rohan-nayak': [], 'tara-nayak': [], 'sandeep-nayak': [], 'kavitha-nayak': [], lakshmi: [], raghav: [], nandini: [], arjun: [], ajja: [], ajji: [] });
 const freshState = (): SaveData => ({
-  version: 11, mode: 'story', world: { ...DEFAULT_WORLD_STATE }, beatId: 'prologue', history: [], economy: createEconomyState(), wardrobe: createWardrobeState(), readMessages: [], readBeats: [], savedAt: Date.now(), journal: [],
-  relationships: emptyRelationships(), memories: emptyMemories(), socialMemories: emptySocialMemoryState(), flags: [], neighbourHomeVisitNumbers: normalizeNeighbourHomeVisitNumbers(null)
+  version: 12, mode: 'story', world: { ...DEFAULT_WORLD_STATE }, beatId: 'prologue', history: [], economy: createEconomyState(), wardrobe: createWardrobeState(), readMessages: [], readBeats: [], savedAt: Date.now(), journal: [],
+  relationships: emptyRelationships(), memories: emptyMemories(), socialMemories: emptySocialMemoryState(), residentActivities: emptyResidentActivityState(), flags: [], neighbourHomeVisitNumbers: normalizeNeighbourHomeVisitNumbers(null)
 });
 
 const app = document.querySelector<HTMLDivElement>('#app');
@@ -2664,7 +2666,7 @@ function startDialogueText(text: string, beatId: string): void {
 
 function save(quiet = false): boolean {
   try {
-    state.version = 11;
+    state.version = 12;
     state.savedAt = Date.now();
     state.activeNeighbourVisit = getNeighbourHomeVisitSnapshot(activeNeighbourVisit);
     const stored = writeSaveSlot(
@@ -2735,7 +2737,7 @@ function restoreSave(raw: string): boolean {
     const restoredFlagsWithTeaStallStock = retainTeaStallStockFlags(rawFlags, restoredFlagsWithRaviStoreStock, restoredWorld.dayIndex);
     const restoredFlagsWithPlayerMessages = retainPlayerPhoneMessageFlags(rawFlags, restoredFlagsWithTeaStallStock);
     state = {
-      version: 11,
+      version: 12,
       mode: candidate.mode === 'free-roam' ? 'free-roam' : 'story',
       world: restoredWorld,
       beatId: candidate.beatId,
@@ -2776,6 +2778,7 @@ function restoreSave(raw: string): boolean {
         ajji: relationshipFor('ajji')
       },
       socialMemories: normalizeSocialMemoryState(candidate.socialMemories),
+      residentActivities: normalizeResidentActivityState(candidate.residentActivities),
       memories: {
         ananya: memoriesFor('ananya'),
         meera: memoriesFor('meera'),
