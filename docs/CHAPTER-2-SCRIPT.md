@@ -1450,29 +1450,19 @@ Kiran says he can ask questions, but Kabir is the person building the model. He 
 
 Kabir considers that. He uses a ruler to check the narrowest point, then compares it with the width of the paper bus. He does not announce a measurement. He just looks at the two and decides to shift the bend a little.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+I ask Kabir which part of the model he most wants to keep. He points to the open patch beside the road.
 
-- **Ask Kabir which part of the model he most wants to keep.**  
-  Kabir points to the open patch. He wants the bus to turn without taking away the place where he can add something later.  
-  **CANDY:** Then maybe the road has to fit around that, not take it over.  
-  **KABIR:** Yes. I don't want everything to become road.  
-  He keeps the tree where it is and works on the bend instead.
+**KABIR:** The bus has to turn, but I don't want the whole place to become road.
 
-- **Ask Kiran what he notices about the route.**  
-  Kiran says the turn is the tight point. He can identify what he sees, but the best arrangement depends on what Kabir wants the model to do. He suggests testing one change at a time so Kabir can tell what helped.  
-  Kabir moves the road strip slightly and tries the bus again. It catches less, though it still needs a careful turn.
+Kiran looks at the bend without touching it. He says the turn is the tight point, but the best arrangement depends on what Kabir wants the model to do. He suggests changing one piece at a time so Kabir can tell what helped.
 
-- **Suggest widening the road and moving the tree.**  
-  Kabir tests it. The bus turns more easily, but the open patch almost disappears and the model looks less like the town he imagined.  
-  **KABIR:** It works for the bus, but I don't like the whole thing now.  
-  He restores the tree and tries a smaller change. The suggestion was possible, but it was not the choice he wanted.
+Kabir moves the road strip slightly and tries the bus again. It catches less, though it still needs a careful turn. He widens the road once, moving the tree back to make room. The bus passes more easily, but the open patch almost disappears.
 
-- **Leave them to work it out.**  
-  Kiran returns to his note. Kabir keeps testing the turn, changing one piece at a time. He moves the road, pushes the bus through, then shifts the tree back when he sees that the open patch is too small. Nobody treats his quiet concentration as a problem to solve.
+**KABIR:** It works for the bus, but I don't like the whole thing now.
 
-Kabir moves the tree by a small amount and redraws the bend. The bus passes through. The open patch is smaller than before, but it is still there.
+He restores the tree and tries a smaller change. Nobody tells him that the wider road was the correct answer. The model belongs to him, and the problem is not only whether the bus can turn.
 
-He then folds a small paper figure from a scrap. It is not very detailed: a body, a head and two narrow legs. He places it beside the road and pushes the bus along the bend again. The bus passes, but the figure has to move closer to the edge.
+Kabir folds a small paper figure from a scrap. It is not very detailed: a body, a head and two narrow legs. He places it beside the road and pushes the bus along the bend again. The bus passes, but the figure has to move closer to the edge.
 
 **KABIR:** The bus can turn now. But the person has to stand here.
 
@@ -1482,51 +1472,26 @@ Kabir moves the figure to the open patch, then tries the route again. He realise
 
 He changes the bend slightly. The bus still passes, and the figure can move beside it. The model is not a scale drawing of a real road, but Kabir has found a way to test two uses without letting one erase the other.
 
-
-
 **KABIR:** It works now. I might change it again later.
 
 Kiran looks at the route without touching it.
 
 **KIRAN:** That's a useful version. Not a final answer. A version you can test.
 
-I ask whether he would make the same choice in a real place.
+I ask Kabir to explain the route without pointing at the model. He gets stuck once, then describes where the road turns and why the open patch matters. He decides to add one small label, not a label for every building. The road name is enough for someone else to understand what he is testing.
 
-**KIRAN:** A model can show a question. A real path has people, weather and surfaces that cardboard can't copy. I wouldn't treat one as proof of the other. But it can help you notice what you need to ask.
+**CANDY:** I can see where the bus is going now. The turn makes more sense.
 
-He says that a drawing or model is useful when it helps people explain what they are trying to do. It becomes misleading when someone forgets what has been left out. Kabir's model has one bus, one tree and a few buildings. A real town has people arriving from different directions, carrying different things, at different times. The model cannot represent all of that, and it does not have to.
+Kabir smiles, but he does not treat that as a reason to stop. He says he may look at it again tomorrow. I tell him he does not have to defend every version; if he thinks of something better, he can change it.
 
-Kiran checks the time and returns to his work. Before he leaves the room, he tells Kabir that the route is clear enough for someone else to understand what he is testing. He does not call it finished or offer to redraw it.
+He puts the spare pieces in a small pile but leaves the model where it is. He asks whether I think the town needs a bigger bus stop. I say I have not seen enough of his model—or the real stop—to know. He says he has not decided where the bus should stop either. It can wait.
 
-When Kiran has gone, Kabir looks at the bus again. He picks it up and holds it above the road, checking the turn from a slightly different angle.
+Kiran says a model can show a question. A real path has people, weather and surfaces that cardboard cannot copy. He would not treat one as proof of the other, but it can help someone notice what they need to ask. The model has one bus, one tree and a few buildings. A real town has people arriving from different directions, carrying different things, at different times. The model cannot represent all of that, and it does not have to.
 
-**KABIR:** Do you think it's good?
+Kiran checks the time and returns to his work. Before he leaves, he tells Kabir the route is clear enough for someone else to understand what he is testing. He does not call it finished or offer to redraw it.
 
-The question is not really about the cardboard. He wants to know whether the idea makes sense before he changes it again.
+When Kiran has gone, Kabir holds the bus above the road and checks the turn from a slightly different angle. The model remains his. Kiran has not become its co-owner, and Candy has not been asked to settle the design. Kabir has found a visible next version without being pushed to call it final.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
-
-- **Tell him the route is easier to understand now.**  
-  **CANDY:** I can see where the bus is going now. The turn makes more sense.  
-  Kabir smiles and puts the bus beside the road. He decides to keep this version for the moment.
-
-- **Ask him to explain the route without pointing at the model.**  
-  He tries. He gets stuck once, then explains where the road turns and why the open patch matters.  
-  **KABIR:** I should add one small label. Not too many.  
-  He finds a scrap of paper and writes the name of the road in careful letters.
-
-- **Say the model belongs to him, so he can change it when he wants.**  
-  **CANDY:** You don't have to defend every version. You can change it if you think of something better.  
-  Kabir nods. He seems relieved that he does not have to keep the current arrangement just because it finally works.
-
-- **Suggest leaving it overnight before changing anything else.**  
-  **CANDY:** Maybe look at it again tomorrow before you move anything.  
-  **KABIR:** I might notice something.  
-  He puts the spare pieces in a small pile but leaves the model where it is.
-
-He asks whether I think the town needs a bigger bus stop. I say I have not seen enough of his model to know. He says he has not decided where the bus should stop either. It can wait.
-
-The model remains Kabir's. Kiran has not become its co-owner, and Candy has not been asked to settle the design. The scene gives Kabir a visible step in his own project while preserving the difference between a child's model and a real shared space.
 
 **Continuity and consequence:** Preserve the selected response as a light callback to Kabir's model-building, not as a score or adult approval. Kabir's choices remain his. Kiran can offer questions during this scheduled Wednesday-evening visit, but do not make him the model's designer or use this scene to claim that a cardboard layout validates a real-world path.
 
@@ -1898,25 +1863,14 @@ I look at the temporary mark beside the bench. It is only a reference. It does n
 
 The trial is meant to show what happens when people use the space. It is not a performance, and nobody is waiting for me to arrive with a report.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
-
-- **Notice how the route feels when the bench is occupied.**  
-  I keep the question in mind without planning to count people or monitor the square. If I happen to pass through while someone is sitting there, I can notice whether the route remains comfortable.
-
-- **Notice the shade at a different hour.**  
-  The bench may feel useful at one time and exposed at another. I do not need to measure the shade or photograph it; I can simply remember that a seat has more than one kind of use.
-
-- **Leave the question open.**  
-  The trial may reveal something the residents have not thought to ask. I do not need to decide in advance which result would count as success.
-
-- **Decide not to make the trial your responsibility.**  
-  The residents can observe the place while I go about my own day. I can use the square without turning every visit into an inspection.
-
 I walk towards the green path and look back once. The square is still a place where someone can sit, wait, cross or pause. Tomorrow may change how the residents understand it, but it does not have to become a special event.
 
-I do not promise myself that I will attend the trial for a certain amount of time. I do not volunteer to record anything. If I pass through, I will use the place as I normally would. If I do not, the residents can still learn from the people who are there.
+If I happen to pass while the bench is occupied, I may notice whether the route still feels comfortable. If I come through at a different hour, I may notice how the shade has moved. I do not need to count people, photograph the space or turn the day into an inspection. The residents can observe what they need to observe while I go about my own day.
+
+I leave the question open. The trial may reveal something nobody thought to ask in advance. I do not need to decide which result would count as success, and I do not need to promise that I will attend for a certain amount of time. If I am there, I will use the square as I normally would. If I am not, the people who are there can still tell the residents what they experienced.
 
 Tomorrow is not a launch, a performance or a vote. It is an ordinary day on which the residents will pay attention to a place they already use.
+
 
 **Continuity and consequence:** This is a Candy-only preparation beat. It must not set attendance, observation or volunteer flags. The selected intention is a light callback, not a task tracker. The Saturday trial proceeds whether Candy attends or not.
 
@@ -1963,22 +1917,15 @@ Kiran reads it once. He does not look annoyed, but he takes a moment before repl
 
 He says he can help make the report clear. He cannot agree to a repair from a photograph, and he does not want the sender to tell other residents that the paving has been inspected.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+Kiran reads the photograph again before sending anything. He writes the location, the visible condition and the time it was noticed. He leaves the cause blank. The paving stone is uneven near the edge of the square; the image shows its position, but it does not tell him why it has shifted or whether the surface beneath it needs repair.
 
-- **Keep it factual: location, visible condition and time noticed.**  
-  **CANDY:** Say where it is and what the photograph shows. Leave the cause blank.  
-  Kiran writes: *Paving stone uneven near the edge of the square; noticed this afternoon. Cause not assessed.* He attaches the photograph and leaves the status as a reported concern.
+**CANDY:** Should the report ask someone to inspect it?
 
-- **Ask for the responsible person to arrange an inspection.**  
-  Kiran agrees that the report needs to reach someone who can decide what assessment is appropriate. He adds that the request should not name him as the person who has accepted the work. The sender can ask for an inspection without assigning it to a neighbour.
+**KIRAN:** It can ask for an assessment. It shouldn't say that I have accepted the work.
 
-- **Suggest a temporary warning for the exact spot.**  
-  Kiran says that may be appropriate if the person responsible for the area agrees. The warning should identify the specific paving stone, not make the whole path sound unsafe. He does not put up a barrier or claim that the route has been closed.
+He adds a short request for the person responsible for the area to decide what inspection is appropriate. If a temporary warning is needed, that person can arrange it for the exact spot. Kiran does not put up a barrier or claim that the whole path is unsafe. He does not mark the paving as repaired or inspected.
 
-- **Leave the photograph as a private note until the report has a clear destination.**  
-  Kiran says the image can stay in the working message while the sender checks who should receive it. He does not mark it inspected or repaired. A concern can be recorded without pretending the next step has already happened.
-
-He sends the factual description with the photograph. The reply is short: he can clarify what the image shows, but he has not agreed to inspect or repair the paving. The person responsible for the square needs to decide who should assess it.
+The reply is short. The sender can clarify what the photograph shows, but has not agreed to inspect or repair the paving. The next step belongs to whoever is responsible for the square.
 
 I ask whether he is worried that the sender will take the reply personally.
 
@@ -1990,7 +1937,10 @@ He puts the phone face down and returns to the rolled drawing. His workday has f
 
 **KIRAN:** Sometimes. But I don't want to become the person everyone waits for before they can report something. They can notice it, tell the right person and carry on with their day.
 
+He says the same rule applies to himself. He can explain what he sees because he has experience with building work, but that does not make him the inspector for every shared place in town. If he takes responsibility for a task, he wants to know what it includes and who has agreed to it. A vague promise can make other people wait for something that was never arranged.
+
 He does not ask me to check the square again or keep track of the report. The concern has a clear description and a next step, but it has not become a repair, a safety certificate or a maintenance rota.
+
 
 **Continuity and consequence:** This is the later, specific application of C2-44's general boundary. If C2-44 was missed, Kiran supplies only the short context needed to understand this report. No inspection, repair, safety certification or volunteer duty is created. Devika's wording note, if present, remains a written contribution; she is not physically in the scene.
 
@@ -2043,19 +1993,13 @@ The group listened to both versions in context. One player preferred the longer 
 
 She is not asking me to judge the music. She is trying to decide when another revision is useful and when she is simply repeating the same question.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+Tara says the first run was useful, even though it was not perfect. One moment stood out: when the bench was occupied, the walking route narrowed enough that someone had to adjust their path. She does not call the whole trial a success or failure. One moment can show where the next observation should happen without proving that the entire arrangement is wrong.
 
-- **Share the specific moment when the occupied bench narrowed the route.**  
-  Tara says that is more useful than calling the whole trial a success or failure. One moment can show where the next observation should happen without claiming the entire arrangement is wrong.
+**CANDY:** Would you move the bench back straight away?
 
-- **Say the residents should move the bench back immediately.**  
-  Tara asks whether one moment is enough to settle it. She does not insist on an answer. She says a first rehearsal would not normally make her rewrite the whole arrangement; she would check whether the same problem appeared again.
+**TARA:** Not from one moment. I'd want to know whether it happened again, and whether it changed at another hour. A first rehearsal wouldn't make me rewrite the whole arrangement.
 
-- **Say the first attempt was useful even though it was imperfect.**  
-  Tara agrees. A first version can reveal what needs another try. She says it is easier to improve something once everyone has experienced it than to keep guessing from the page.
-
-- **Say you would rather not judge it.**  
-  Tara accepts that. The residents can continue observing without Candy having to take a side. She says sometimes the most useful thing a person can do is not pretend to know more than they do.
+She says the residents can keep the current version for one more full run and listen for the same problem in context. If the same thing happens again, they can compare the two observations. If it does not, they will still have learned something about how the space is used.
 
 Tara takes her phone from her bag. She has a short recording from rehearsal, only a few seconds long. She plays it quietly enough that it does not take over the square.
 
@@ -2063,26 +2007,22 @@ Tara takes her phone from her bag. She has a short recording from rehearsal, onl
 
 She says the group has a version everyone understands now. It is not perfect, but they have stopped treating every private recording as a new candidate. The question is whether the transition gives everyone enough room when they play it together.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+I ask whether she still likes the transition.
 
-- **Keep the current shared version for one more full run.**  
-  Tara agrees. They can listen for the same transition in context before changing it again. She will write down what the group notices rather than changing the recording after every run.
-- **Ask the group to compare the two versions once, then choose one to practise.**  
-  Tara says that could work if they agree to make the comparison during rehearsal and not turn it into another week of messages. She will bring both excerpts and let the group hear them in sequence.
-- **Ask whether she still likes the transition.**  
-  She listens once more. **TARA:** I like the idea. I'm still learning whether the timing works for everybody. Those aren't quite the same question.
-- **Say it may be time to stop for today.**  
-  She smiles. **TARA:** You sound like someone who has heard me play the same eight seconds too many times. She closes the recording and says she will leave it until the next group session.
+Tara listens once more.
 
-She adjusts the strap on her bag and stands.
+**TARA:** I like the idea. I'm still learning whether the timing works for everybody. Those aren't quite the same question.
+
+She says she will bring the current version to the next group rehearsal and let everyone hear it in sequence. If there is a real problem, they can compare it with the earlier version once, then choose what to practise. She does not want another week of messages where every person suggests a different change before they have heard the piece together.
 
 **TARA:** We kept our rehearsal version for now. We'll hear it again with everyone next time. No point changing it five times before we know what the group needs.
 
-She says goodnight and heads home. The residents have one real observation to compare with the drawings. Tara has her own unfinished work to return to. Neither has to turn a first attempt into a final answer tonight.
+She adjusts the strap on her bag and stands. The residents have one real observation to compare with the drawings. Tara has her own unfinished work to return to. Neither has to turn a first attempt into a final answer tonight.
 
 I look once more at the square. The bench is not exactly where it started. The route is still open. The chalk mark is fading. Tomorrow, people may move the bench again for reasons that have nothing to do with the trial. That will not automatically mean the arrangement has failed.
 
 Tara's recording is saved. The residents' observation is still one observation. Both can be useful without becoming a verdict.
+
 
 **Continuity and consequence:** Tara's rehearsal decision belongs to her and her group. The scene must not make her responsible for the square or imply that her music-group members attended the trial. The selected response can be recalled in a later rehearsal conversation, but no permanent rehearsal version or neighbourhood decision is locked by Candy's advice.
 
@@ -2355,17 +2295,6 @@ She has seen children move away when someone needs to pass with a bag. They do n
 
 She does not speak for every child. Some want to sit; some want to run; some only pass through with an older family member. A single plant or bench cannot solve all those needs.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
-
-- **Ask whether she has a plant that could tolerate the changing light.**  
-  She names a hardy option, then explains that the residents should decide where it would go and who can realistically care for it. She may offer a small cutting if the place and responsibility are clear, but she does not promise daily watering or ongoing maintenance.
-- **Ask what Kabir and the other children do when they are there.**  
-  She describes how they use the open patch to invent games, and how a clear path matters when someone is carrying a bag or walking slowly. She says the adults should not assign the children a fixed purpose for the space.
-- **Say the square probably needs fewer things rather than more.**  
-  Deepa agrees that a useful empty area is still a design decision. She says an open patch can be valuable even when nobody has put an object in it.
-- **Ask whether the bench should be moved to follow the shade.**  
-  Deepa says she would not move it based only on one hour of sunlight. The residents need to notice who uses the bench and when. A shaded seat is useful, but not if it makes the route difficult for someone else.
-
 She takes the school folder back and opens it to a page with a few notes. One is about children having room to make choices. Another is about adults asking questions before deciding what a space is for. She does not show Candy the whole folder; it is her work, and she has not finished it.
 
 **CANDY:** Do you think the square needs a garden?
@@ -2376,7 +2305,7 @@ She says she enjoys looking after plants at home because she can see when they n
 
 **DEEPA:** I can give something. I can't promise to be there every day to look after it.
 
-She asks whether Candy has noticed the shade himself. He can say he has seen people stand beneath the tree, that he has not paid attention, or that he thought the bench was the obvious place to sit. Deepa listens without correcting him. She says the point is not to collect one perfect opinion. It is to remember that people use the same place differently.
+She asks whether I have noticed the shade myself. I say I have seen people stand beneath the tree, but I have not paid attention to how long they stay. Deepa listens without correcting me. She says the point is not to collect one perfect opinion. It is to remember that people use the same place differently.
 
 She returns to the school folder, but pauses when she sees a page with children's drawings. She has been asking students to draw a place they use often and mark where they like to wait, where they feel crowded and where they can move freely. The drawings are not being used as a formal survey. She wanted to see what children notice before an adult explains what the space is supposed to be.
 
@@ -2388,21 +2317,18 @@ She says one child drew the bench but left the seat empty. When Deepa asked why,
 
 **DEEPA:** If I tell the child what the bench is for, I might miss what they were trying to show me.
 
-Candy asks whether she would take the drawings to the residents.
+I ask whether she would take the drawings to the residents. Deepa says only if the school and the children are comfortable with that. They are not public plans. She can talk about what she learned without showing anyone's work. A child's drawing can reveal a question adults have not thought to ask, but it cannot represent every child or decide the whole layout.
 
-**DEEPA:** Only if the school and the children are comfortable with that. They are not public plans. I can talk about what I learned without showing anyone's work.
+She says the open patch may be useful precisely because it does not have a fixed purpose. The residents should be careful not to fill every empty space with an object just because they want the square to look finished.
 
-She explains that a child's drawing can reveal a question adults have not thought to ask. It cannot represent every child, and it should not be used to decide the whole layout. She wants the residents to remember that the open patch may be useful precisely because it does not have a fixed purpose.
-
-Candy asks whether she will come to the trial.
-
-**DEEPA:** If I can. I have my own schedule, and I don't want to promise that I will stay the whole afternoon. I can use the square when I am there. That is different from being responsible for watching it.
-
-She says the same is true of the plants. She can offer a cutting if she has one to spare. She can explain what kind of light it needs. She cannot promise to visit every day, and she does not want anyone to interpret her interest in plants as agreement to maintain the public space.
+I ask whether she has a plant that could tolerate the changing light. She names a hardy option, then explains that the residents should decide where it would go and who can realistically care for it. She may offer a small cutting if the place and responsibility are clear, but she does not promise daily watering or ongoing maintenance.
 
 **DEEPA:** I can contribute something without becoming the person who has to keep it alive.
 
+She says she will come to the trial if her schedule allows, but she does not want to promise that she will stay the whole afternoon. She can use the square when she is there. That is different from being responsible for watching it.
+
 The school folder stays on the table. Deepa has work to finish, and she returns to it. The two pots remain on the veranda, where she can care for them herself.
+
 
 **Continuity and consequence:** Deepa's perspective is part of the mainline route. It does not create a gardening rota, assign her maintenance of the square or guarantee that a plant will be donated. Any later reference to a cutting requires a separate explicit offer and acceptance. Kabir's model and the children's use of the square remain distinct from adult layout decisions.
 
