@@ -1971,3 +1971,8 @@ The Thursday shopping and first Devika encounter have been revised so named-char
 ## Runtime editorial correction — Friday and Saturday dialogue attribution (29 December 2026)
 
 Friday's reading and garden beats and Saturday's gathering/home-route exchanges now distinguish spoken dialogue from Candy's first-person actions. Named character panels remain for direct replies; scenes with several speakers, physical actions and Candy's responses use narration. The Saturday task selector and all three contribution routes remain unchanged, as do the opt-in gathering and reconsideration routes.
+
+
+## Runtime editorial correction — prologue and grandparents dialogue attribution (29 December 2026)
+
+The prologue motivation prompt now displays only Nandini's spoken question. The multi-speaker motivation response, neighbourhood conversation, dinner exchanges and grandparents' house-memory scenes use first-person narration where appropriate. Direct Ajja/Ajji replies remain character-led. The motivation flags, memory callbacks and route destinations are unchanged.
