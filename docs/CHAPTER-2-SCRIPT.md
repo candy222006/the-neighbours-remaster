@@ -2754,9 +2754,21 @@ Her phone rings. She checks the name and says she needs to take the call. Before
 
 **ANANYA:** The room belongs to them. I only get to visit it for a while.
 
-She answers the call and turns slightly towards the window. I leave her to it. The photographs remain on the table, showing a room that is not finished or transformed. It is simply becoming easier for the people who use it.
+She answers, turning slightly towards the window. I hear only the other person's quick voice and the occasional pause while Ananya listens.
 
-When the call ends, Ananya checks the time and puts the phone beside the photographs. She does not reopen the client's message. For a moment, neither of us says anything. The light has shifted across the table, and the corner of the top photograph is beginning to curl.
+**ANANYA:** No, don't add more tape yet. Leave the bridge where it is. I'll look at it when I get home.
+
+She listens again, then laughs.
+
+**ANANYA:** Yesterday it was a waterfall. Today it's structural engineering. All right. Keep the pieces on the tray so nothing gets lost.
+
+She ends the call and gives me a small, apologetic smile.
+
+**ANANYA:** One of the children has decided the school model needs another revision. Apparently the bridge has developed opinions.
+
+The photographs remain on the table, showing a room that is not finished or transformed. It is simply becoming easier for the people who use it.
+
+Ananya checks the time and puts the phone beside the photographs. She does not reopen the client's message. For a moment, neither of us says anything. The light has shifted across the table, and the corner of the top photograph is beginning to curl.
 
 **ANANYA:** You went quiet. Have I made you think about your own room?
 
