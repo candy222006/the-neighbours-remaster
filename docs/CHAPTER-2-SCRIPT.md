@@ -2221,41 +2221,29 @@ He gives me a look that suggests this is an old argument. I ask whether they alw
 
 Ajja laughs and leaves the radio playing. The disagreement is not resolved by one of them winning. The seat is where it works tonight. Tomorrow they may move it again.
 
-Ajja asks whether the house feels different now that I am staying longer.
+Ajja settles back into his chair and turns the radio up by one small notch. A presenter introduces an old song. Ajja recognises it before the first notes have finished.
 
-I say I am still getting used to the ordinary parts of it. When I visited as a child, there was always a plan: a meal, a place to go, someone to see. Now there are hours in between.
+**AJJA:** This one used to come on when we were travelling.
 
-Ajja asks whether I remember the old visits clearly. I say I remember the outings better than the time spent at home. He says that makes sense. When I was younger, he used to plan the walk around what I might enjoy seeing. He remembers stopping at places that seemed ordinary to him because I wanted to know what was there.
+Ajji pauses in the doorway.
 
-**AJJA:** You used to ask what was around the next turn. Now you know some of the turns already.
+**AJJI:** You say that about every song.
 
-Ajji says he is making it sound as if he took me on a grand tour every time. Some days they only went to the shop and came back. Ajja says those were the days when I asked the most questions because there was nothing else to distract me.
+**AJJA:** Not every song. Only the good ones.
 
-She remembers that I used to fall asleep in the car after a long outing. She does not describe it as a special memory; she says it was convenient because the house was quiet for a little while.
+She says he remembers the tune because he likes the singer, not because it was playing on any particular journey. Ajja insists he heard it on a bus once, years ago, when the rain had made the road slow and everyone was waiting to reach the next town. He cannot remember which year. He remembers the bus window fogging and the conductor asking people to move their bags away from the aisle.
 
-**AJJI:** We liked having you here. We also liked when you slept.
+I ask whether they were travelling together.
 
-Ajja laughs. He says the longer stay is different because he can see what the days are like when nobody is trying to show me something. He likes that I can sit on the veranda without needing a destination. He does not want to turn that into a new expectation.
+Ajji says they were, but that he has made the journey sound much more interesting than it was. They had gone to visit relatives and spent most of the ride discussing whether they had packed enough food. Ajja says that was an important discussion. Ajji replies that he had packed enough for twice as many people as were travelling.
 
-**AJJA:** You can come for a walk because you want to. You can also stay home because you want to. I don't need to keep you entertained.
+He hums a few notes when the melody returns. He is not quite in tune. Ajji looks at him, then at me.
 
-Ajji says she has no intention of changing her cooking schedule to make every evening a family gathering. She likes having company, but she also likes finishing the kitchen and sitting down when she is ready. If Candy wants to help, he can. If he wants to eat and leave, that is fine too.
+**AJJI:** The radio is better.
 
-The conversation is not about whether the longer stay has made Candy a better grandson. It is about the fact that they have more ordinary time together than they used to, and they are learning how to let that time be ordinary.
+Ajja stops humming and laughs. He says she has never appreciated a live performance. She tells him that she appreciates one when it is in tune.
 
-**AJJA:** That's the part you didn't get to see before.
-
-He says the house has its own routines, but I do not have to adopt all of them. I can join him for a walk, stay in my room, or sit on the veranda without needing a reason. He does not want the longer stay to become a schedule of things I am expected to do.
-
-I ask whether he had imagined I would spend more time with him.
-
-**AJJA:** I hoped we would. I didn't imagine we had to fill every hour.
-
-Ajji hears him from the doorway.
-
-**AJJI:** Good. Because I am not cooking for a tour group every day.
-
-Ajja laughs. I do too. She leaves the tray and returns inside.
+The song continues beneath their conversation. Nobody tries to turn the memory into a story with a lesson at the end. They disagree about the details, remember different parts and let the rest remain uncertain. Ajji returns to her chair with the tray. Ajja leaves the radio where it is.
 
 The radio continues at a low volume. Ajji finishes her work and sits for a few minutes. The three of us share the veranda without needing to keep a conversation going.
 
