@@ -98,7 +98,7 @@ test('grandparents home offers everyday conversations only for residents schedul
 test('grandparents home renders schedule-gated social actions and refreshes after the time cost', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   const homeStart = main.indexOf('function renderHomeExploration(): void');
-  const homeEnd = main.indexOf('\\nfunction renderNeighbourHomeExploration()', homeStart);
+  const homeEnd = main.indexOf('\nfunction renderNeighbourHomeExploration()', homeStart);
   assert.ok(homeStart >= 0 && homeEnd > homeStart);
   const home = main.slice(homeStart, homeEnd);
   assert.match(home, /const residentsHere = peopleAt\(day, period, 'home', state\.flags, state\.world\.dayIndex\)/);
@@ -108,7 +108,7 @@ test('grandparents home renders schedule-gated social actions and refreshes afte
   assert.match(home, /homeStory\.hidden = homeStory\.childElementCount === 0/);
 
   const socialStart = main.indexOf('function spendTimeWithPerson(person: VisiblePerson): void');
-  const socialEnd = main.indexOf('\\nfunction showDailyLife()', socialStart);
+  const socialEnd = main.indexOf('\nfunction showDailyLife()', socialStart);
   assert.ok(socialStart >= 0 && socialEnd > socialStart);
   const interaction = main.slice(socialStart, socialEnd);
   assert.match(interaction, /daily-social:/);
