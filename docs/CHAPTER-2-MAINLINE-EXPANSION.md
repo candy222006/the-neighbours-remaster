@@ -1,3 +1,11 @@
+## C2-79 Nikhil first-meeting dialogue — 29 December 2026
+
+Made the C2-79 missed-C2-52 recovery executable as authored dialogue: Nikhil introduces himself as the café owner and asks whether Candy would like the window table. The familiar "Same table?" greeting remains exclusive to the route where Candy attended C2-52. No persistent route flag is created. Added a regression assertion for the exact introduction line; test execution remains pending.
+
+No selected-path count change; the recovery is author-only.
+
+---
+
 ## Chapter-order schedule and callback audit — 29 December 2026
 
 Checked all 63 screenplay headings against their provisional date windows. All 61 required entries are present in the route counter. No required scenes collide in the same date/period. The only shared window is intentional: optional C2-41 is an alternative to C2-28's Sunday-morning green-path segment; C2-28's morning and afternoon segments remain separate.
