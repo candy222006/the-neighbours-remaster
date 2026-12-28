@@ -5977,6 +5977,22 @@ If I saw Kavitha's field notebook, I remember the pressed leaves and the questio
 
 If I heard the residents' final review, I remember that they kept the current temporary arrangement for ordinary use, with the limited C2-28 adjustment retained where applicable. It was not a permanent decision or a new duty.
 
+**C2-72 Appa call callback — include only if Candy attended C2-72; otherwise omit this paragraph:**
+
+If Appa called while I was staying with Ajja and Ajji, I remember that he was glad I had time to settle in. He missed me, but he did not ask me to shorten the visit or make a plan before I was ready.
+
+**C2-73 Nandini course callback — include only if Candy attended C2-73; otherwise omit this paragraph:**
+
+If Nandini told me about the sample lesson, I remember that she had not enrolled. She planned to compare one more course and decide when she knew what would fit her actual week.
+
+**C2-74 Shankar tea-stall callback — include only if Candy attended C2-74; otherwise omit this paragraph:**
+
+If I spoke with Shankar and Basavaraj at Old Junction, I remember their different views of the people who use the town's public spaces. Shankar noticed the people who wait; Basavaraj thought about the journey each person needed to make.
+
+**C2-75 Ajji breakfast callback — include only if Candy attended C2-75; otherwise omit this paragraph:**
+
+If I shared breakfast with Ajji, I remember the first uneven piece she made for the pan and the better-shaped one she left for me. She did not need help; she was happy to have me sit with her.
+
 **C2-64 power-cut callback — include only if Candy attended C2-64; otherwise omit this paragraph:**
 
 If I sat on the veranda during the brief power cut, I remember the small lights appearing across the lane and the conversations that carried between the houses. Kabir's shadow bus crossed a wall, someone put a book aside, and the evening carried on without turning the outage into an event. When the power returned, everyone went back to their own plans.
