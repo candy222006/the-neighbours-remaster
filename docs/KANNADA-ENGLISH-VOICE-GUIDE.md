@@ -1,5 +1,11 @@
 # Kannada-English Dialogue Voice Guide
 
+## Player-facing script requirement (mandatory)
+- Write every Kannada word and sentence in Roman letters, never Kannada Unicode script. Example: `Howdu, heli hogu.`
+- Use readable, familiar phonetic spelling rather than academic transliteration. Prefer common forms such as `Howdu`, `Gottu`, `Ayyo`, `Sari`, `Tumba`, `maga`, `Ajji` and `Ajja`.
+- Keep Kannada-English code-switching natural, but do not place Kannada script beside an English translation.
+- This applies to dialogue, choice labels, UI text, journal text and any player-visible story content. Internal notes may use Kannada script only when strictly necessary for linguistic reference.
+
 English remains the primary reading language, but Kannada-English code-switching is a regular part of how this neighbourhood speaks.
 
 ## Core rules
