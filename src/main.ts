@@ -220,6 +220,7 @@ const NEIGHBOUR_HOME_LOCATIONS: { homeId: NeighbourHouseId; locationId: WorldSta
 ];
 let activePhoneTab: 'home' | 'messages' | 'private' | 'calls' | 'feed' | 'contacts' | 'calendar' | 'notifications' | 'plans' | 'camera' | 'gallery' = 'home';
 let selectedPhoneCalendarDay = '';
+let selectedPhoneTarget: { tab: 'messages' | 'private' | 'feed' | 'calendar'; id: string } | null = null;
 let activeComputerApp: 'desktop' | 'projects' | 'freelance' | 'browser' | 'files' | 'notes' = 'desktop';
 let activeCutscene: CutscenePlayback | null = null;
 let activeMarketStall = 'produce';
@@ -450,6 +451,7 @@ function renderPhone(): void {
       for (const message of available) {
         const bubble = document.createElement('article');
         bubble.className = 'phone-message';
+        bubble.dataset.phoneTarget = message.id;
         const meta = document.createElement('div');
         meta.className = 'phone-message-meta';
         const sender = document.createElement('strong');
@@ -493,6 +495,16 @@ function renderPhone(): void {
     footer.textContent = 'GALLERY · MOMENTS YOU HAVE SAVED';
     renderPhoneGallery();
   }
+  if (selectedPhoneTarget?.tab === activePhoneTab) {
+    const target = [...document.querySelectorAll<HTMLElement>('[data-phone-target]')]
+      .find(element => element.dataset.phoneTarget === selectedPhoneTarget?.id);
+    if (target) {
+      target.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      target.tabIndex = -1;
+      target.focus({ preventScroll: true });
+    }
+  }
+  selectedPhoneTarget = null;
   updatePhoneBadge();
 }
 
@@ -626,6 +638,7 @@ function renderPhoneCalls(): void {
 function appendFamilyCheckIn(parent: HTMLElement, message: FamilyCheckIn): void {
   const entry = document.createElement('section');
   entry.className = 'phone-family-checkin';
+  entry.dataset.phoneTarget = message.id;
   const meta = document.createElement('small');
   meta.className = 'phone-family-checkin-meta';
   meta.textContent = 'WEEK ' + message.week + ' · ' + message.weekday;
@@ -677,6 +690,7 @@ function renderFamilyPhoneThreads(container: HTMLElement): void {
     const conversation = messages.filter(message => message.character === character);
     const card = document.createElement('article');
     card.className = 'phone-private-thread phone-family-thread';
+    card.dataset.phoneTarget = 'family-' + character;
     const heading = document.createElement('header');
     const name = document.createElement('strong');
     name.textContent = character === 'lakshmi' ? 'Lakshmi · Amma' : 'Nandini · Akka';
@@ -728,6 +742,7 @@ function renderPrivatePhoneThreads(): void {
   for (const thread of available) {
     const card = document.createElement('article');
     card.className = 'phone-private-thread';
+    card.dataset.phoneTarget = thread.id;
     const heading = document.createElement('header');
     const name = document.createElement('strong');
     name.textContent = thread.name;
@@ -816,6 +831,7 @@ function renderNeighbourhoodFeed(): void {
   for (const post of available) {
     const card = document.createElement('article');
     card.className = 'phone-feed-post';
+    card.dataset.phoneTarget = post.id;
     const heading = document.createElement('header');
     const author = document.createElement('strong');
     author.textContent = post.author;
@@ -1052,6 +1068,7 @@ function renderPhoneReminderList(container: HTMLElement): void {
   for (const reminder of reminders) {
     const card = document.createElement('article');
     card.className = 'phone-reminder-card' + (reminder.completed ? ' is-complete' : '');
+    card.dataset.phoneTarget = reminder.id;
     const title = document.createElement('strong');
     title.textContent = reminder.title;
     const meta = document.createElement('small');
@@ -1131,6 +1148,7 @@ function renderPhoneCalendar(): void {
     for (const reminder of selectedReminders) {
       const entry = document.createElement('article');
       entry.className = 'phone-calendar-entry';
+      entry.dataset.phoneTarget = reminder.id;
       const name = document.createElement('strong');
       name.textContent = reminder.title;
       const detail = document.createElement('p');
@@ -1175,29 +1193,29 @@ function renderPhoneCalendar(): void {
 function renderPhoneNotifications(): void {
   const container = $('#phone-notifications-content');
   container.innerHTML = '';
-  const notifications: { title: string; detail: string; tab: 'messages' | 'private' | 'feed' | 'calendar' }[] = [];
+  const notifications: { title: string; detail: string; tab: 'messages' | 'private' | 'feed' | 'calendar'; targetId: string; dayIndex?: number }[] = [];
   for (const message of unlockedPhoneMessages()) {
     if (!state.readMessages.includes(message.id)) {
-      notifications.push({ title: 'Lane Residents · ' + message.sender, detail: message.body, tab: 'messages' });
+      notifications.push({ title: 'Lane Residents · ' + message.sender, detail: message.body, tab: 'messages', targetId: message.id });
     }
   }
   for (const thread of phoneThreads) {
     if (state.flags.includes(thread.requiresFlag) && !state.flags.includes('phone-thread-read:' + thread.id)) {
-      notifications.push({ title: 'Private message · ' + thread.name, detail: thread.prompt, tab: 'private' });
+      notifications.push({ title: 'Private message · ' + thread.name, detail: thread.prompt, tab: 'private', targetId: thread.id });
     }
   }
   for (const message of getFamilyCheckIns(getObjectiveDayIndex())) {
     if (!state.readMessages.includes(message.id)) {
-      notifications.push({ title: 'Family · ' + message.name + ' · ' + message.weekday, detail: message.prompt, tab: 'private' });
+      notifications.push({ title: 'Family · ' + message.name + ' · ' + message.weekday, detail: message.prompt, tab: 'private', targetId: message.id });
     }
   }
   for (const post of neighbourhoodPosts) {
     if (state.flags.includes(post.requiresFlag) && !state.flags.includes('phone-feed-seen:' + post.id)) {
-      notifications.push({ title: 'New neighbourhood post · ' + post.author, detail: post.body, tab: 'feed' });
+      notifications.push({ title: 'New neighbourhood post · ' + post.author, detail: post.body, tab: 'feed', targetId: post.id });
     }
   }
   for (const reminder of getDuePhoneReminders(state.flags, getObjectiveDayIndex(), currentPhoneReminderPeriod())) {
-    notifications.push({ title: 'Reminder · ' + reminder.title, detail: formatWorldDate(phoneReminderDate(reminder.dayIndex)) + ' · ' + reminder.period, tab: 'calendar' });
+    notifications.push({ title: 'Reminder · ' + reminder.title, detail: formatWorldDate(phoneReminderDate(reminder.dayIndex)) + ' · ' + reminder.period, tab: 'calendar', targetId: reminder.id, dayIndex: reminder.dayIndex });
   }
   const heading = document.createElement('h3');
   heading.textContent = 'Notifications';
@@ -1221,6 +1239,10 @@ function renderPhoneNotifications(): void {
     open.textContent = 'OPEN';
     open.addEventListener('click', () => {
       activePhoneTab = notification.tab;
+      selectedPhoneTarget = { tab: notification.tab, id: notification.targetId };
+      if (notification.tab === 'calendar' && notification.dayIndex !== undefined) {
+        selectedPhoneCalendarDay = WORLD_DAYS[notification.dayIndex % WORLD_DAYS.length];
+      }
       renderPhone();
     });
     card.append(title, detail, open);
@@ -1358,6 +1380,7 @@ function renderPhoneContacts(): void {
       open.textContent = 'OPEN PRIVATE CHAT';
       open.addEventListener('click', () => {
         activePhoneTab = 'private';
+        selectedPhoneTarget = { tab: 'private', id: contact.family ? 'family-' + contact.id : contact.id };
         renderPhone();
       });
       card.append(name, role, open);
