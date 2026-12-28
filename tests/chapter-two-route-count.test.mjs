@@ -169,3 +169,12 @@ test("route counter uses real whitespace and scene-number escapes in attendance 
   assert.ok(!counter.includes(String.raw`\\d`));
   assert.ok(!counter.includes(String.raw`\\s`));
 });
+
+
+test("Kavitha's field notebook preserves a correction rather than pretending certainty", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene = screenplay.slice(screenplay.indexOf("## C2-70 —"), screenplay.indexOf("## C2-71 —"));
+  assert.ok(scene.includes("A tidy page can still be wrong."));
+  assert.ok(scene.includes("Sometimes the best thing to collect is a note."));
+  assert.ok(scene.includes("she sketches it and leaves it where it is"));
+});
