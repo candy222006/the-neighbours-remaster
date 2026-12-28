@@ -1,3 +1,14 @@
+# Latest execution checkpoint — 29 December 2026 (C2-62/C2-84 book-state chain)
+
+- C2-62 now explicitly moves the book from Candy's bag into the drawer after the family conversation.
+- C2-84 uses neutral "where I left it" wording: drawer if C2-62 was attended, bag if missed. The book moves onto the shelf in either path; the charger remains on the bedside table.
+- C2-14's C2-84 callback now says the book moved onto the shelf, without assuming a drawer origin.
+- Added a regression test for both attendance states.
+- Screenplay commit: `2b22318f78c68aa5e85d60656733cdf9697cb805`; test commit: `7325e7628c57e8addfce36d59ceea64d42989c57`.
+- Player-facing tokenizer delta: **+10 words**. Current selected-path arithmetic estimate: **72,046 / 72,097 / 72,248**, derived from the prior exact parser baseline and subsequent common-prose deltas. Not a fresh parser run, Node/CI result or measured playthrough.
+
+---
+
 # Latest execution checkpoint — 29 December 2026 (C2-14 closing chronology)
 
 - Clarified C2-14's window as later Monday 6 July morning, after C2-84. The date-boundary scene can now correctly include its attendance-gated C2-84 callback.
