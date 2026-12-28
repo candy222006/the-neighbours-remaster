@@ -48,6 +48,7 @@ import { createHarbourState, normaliseHarbourState, restockHarbour, buyHarbourUp
 import { createBattleState, stepBattle, reloadBattleWeapon, battleAliveCount, getBattleRadar, type BattleState, type BattleInput } from './world/last-stand';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS, getComputerNotes, hasLegacyComputerNote, replaceComputerNotes, MAX_COMPUTER_NOTES, MAX_COMPUTER_NOTE_BODY_LENGTH, MAX_COMPUTER_NOTE_TITLE_LENGTH, type ComputerNote, getComputerUserFiles, replaceComputerUserFiles, MAX_COMPUTER_USER_FILES, MAX_COMPUTER_USER_FILE_NAME_LENGTH, MAX_COMPUTER_USER_FILE_CONTENT_LENGTH, type ComputerUserFile, retainComputerTaskFlags } from './world/computer';
 import { COMPUTER_WEBSITES, getComputerWebsite, getComputerWebPage, searchComputerWeb, retainComputerWebReadFlags } from './world/computer-web';
+import { LEARNING_COURSES, evaluateLearningQuiz, getLearningCourse, getLearningCourseProgress, getLearningLesson, retainLearningProgressFlags } from './world/learning';
 import { getFreelanceCompletionFlag, getFreelanceTask, retainFreelanceCompletionFlags } from './world/freelance-work';
 import { WORKSPACE_APPS, getWorkspacePinnedAppIds, getWorkspaceTaskSearchItems, searchWorkspaceItems, toggleWorkspacePin, type WorkspaceSearchItem } from './world/computer-workspace';
 import { addComputerHandoff, getComputerHandoffs, removeComputerHandoff } from './world/computer-handoffs';
@@ -235,6 +236,7 @@ let battleState: BattleState = createBattleState();
 let battleStop: (() => void) | null = null;
 let battleCompletionRecorded = false;
 let activeComputerTaskId: string | null = null;
+let activeComputerLearningTargetId = '';
 let activeComputerNoteId: string | null = null;
 let activeComputerFileId: string | null = null;
 let activeComputerNotebookId = '';
@@ -2419,7 +2421,7 @@ function restoreSave(raw: string): boolean {
     const rawFlags = Array.isArray(candidate.flags)
       ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-notebooks:v1:') || flag.startsWith('computer-spreadsheets-state:') || flag.startsWith('computer-email-state:') || flag.startsWith('computer-device-handoffs:v1:') ? 50000 : flag.startsWith('harbour-days-state:') ? 12000 : flag.startsWith('computer-note:') ? 12000 : flag.startsWith('phone-reminder:v1:') ? 512 : 100)))]
       : [];
-    const retainedFlags = retainComputerWebReadFlags(rawFlags, [...rawFlags.slice(0, 500), ...rawFlags.filter(flag => flag.startsWith('phone-reminder:v1:') || flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-notebooks:v1:') || flag.startsWith('computer-spreadsheets-state:') || flag.startsWith('computer-email-state:') || flag.startsWith('computer-device-handoffs:v1:') || flag.startsWith('computer-note:') || flag.startsWith('harbour-days-state:') || flag.startsWith('computer-workspace-pin:'))]);
+    const retainedFlags = retainLearningProgressFlags(rawFlags, retainComputerWebReadFlags(rawFlags, [...rawFlags.slice(0, 500), ...rawFlags.filter(flag => flag.startsWith('phone-reminder:v1:') || flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-notebooks:v1:') || flag.startsWith('computer-spreadsheets-state:') || flag.startsWith('computer-email-state:') || flag.startsWith('computer-device-handoffs:v1:') || flag.startsWith('computer-note:') || flag.startsWith('harbour-days-state:') || flag.startsWith('computer-workspace-pin:'))]));
     const retainedActivityFlags = retainFestivalActivityFlags(
       rawFlags,
       retainPersonalActivityFlags(
@@ -4113,7 +4115,8 @@ function renderComputerDesktop(): void {
     { id: 'spreadsheets', title: 'SPREADSHEETS', detail: 'Tables, plans and calculations', icon: '▦' },
     { id: 'email', title: 'EMAIL', detail: getComputerEmails(state.flags).filter(email => email.folder === 'inbox' && email.unread).length + ' unread · local mailbox', icon: '✉' },
     { id: 'harbour', title: 'HARBOUR DAYS', detail: 'Run a little seaside business', icon: '⚓' },
-    { id: 'arcade', title: 'ARCADE', detail: 'Last Stand · offline survival arena', icon: '⚔' }
+    { id: 'arcade', title: 'ARCADE', detail: 'Last Stand · offline survival arena', icon: '⚔' },
+    { id: 'learning', title: 'LEARNING', detail: 'Offline courses and practical skills', icon: '⌑' }
   ] as const;
   for (const app of apps) {
     const button = document.createElement('button');
@@ -4147,8 +4150,9 @@ function renderComputerDesktop(): void {
   desktop.append(games);
 }
 
-function openComputerApp(appId: 'workspace' | 'projects' | 'freelance' | 'browser' | 'files' | 'notes' | 'notebooks' | 'spreadsheets' | 'email' | 'harbour' | 'arcade', targetId?: string): void {
+function openComputerApp(appId: 'workspace' | 'projects' | 'freelance' | 'browser' | 'files' | 'notes' | 'notebooks' | 'spreadsheets' | 'email' | 'harbour' | 'arcade' | 'learning', targetId?: string): void {
   activeComputerTaskId = appId === 'projects' ? targetId ?? null : null;
+  activeComputerLearningTargetId = appId === 'learning' ? targetId ?? '' : '';
   activeComputerNotebookId = appId === 'notebooks' ? targetId ?? '' : '';
   activeSpreadsheetId = appId === 'spreadsheets' ? targetId ?? '' : '';
   if (appId === 'email') {
@@ -4191,6 +4195,7 @@ function renderComputerApp(): void {
   else if (activeComputerApp === 'email') renderComputerEmail(content);
   else if (activeComputerApp === 'harbour') renderComputerHarbour(content);
   else if (activeComputerApp === 'arcade') renderComputerArcade(content);
+  else if (activeComputerApp === 'learning') renderComputerLearning(content, activeComputerLearningTargetId);
 }
 
 
@@ -4239,7 +4244,11 @@ function renderComputerWorkspace(container: HTMLElement): void {
       .map(item => ({ id: 'spreadsheet:' + item.id, title: item.title, detail: Object.keys(item.cells).length + ' filled cells', appId: 'spreadsheets' as const, keywords: 'spreadsheet workbook table calculation ' + Object.values(item.cells).join(' ') })),
     ...getComputerEmails(state.flags)
       .filter(item => item.folder !== 'trash')
-      .map(item => ({ id: 'email:' + item.id, title: item.subject || '(no subject)', detail: (item.direction === 'incoming' ? item.from : 'To: ' + item.to) + ' · ' + item.folder, appId: 'email' as const, keywords: 'email mailbox message ' + item.from + ' ' + item.to + ' ' + item.body }))
+      .map(item => ({ id: 'email:' + item.id, title: item.subject || '(no subject)', detail: (item.direction === 'incoming' ? item.from : 'To: ' + item.to) + ' · ' + item.folder, appId: 'email' as const, keywords: 'email mailbox message ' + item.from + ' ' + item.to + ' ' + item.body })),
+    ...LEARNING_COURSES.flatMap(course => [
+      { id: 'learning-course:' + course.id, title: course.title, detail: course.category + ' · ' + course.description, appId: 'learning' as const, keywords: 'learning course ' + course.category + ' ' + course.description },
+      ...course.lessons.map(lesson => ({ id: 'learning-lesson:' + lesson.id, title: lesson.title, detail: course.title + ' · ' + lesson.duration, appId: 'learning' as const, keywords: 'learning lesson quiz ' + lesson.content.join(' ') }))
+    ])
   ];
 
   const showResults = (query: string): void => {
@@ -4278,6 +4287,8 @@ function renderComputerWorkspace(container: HTMLElement): void {
         else if (item.id.startsWith('notebook:')) openComputerApp('notebooks', item.id.slice('notebook:'.length));
         else if (item.id.startsWith('spreadsheet:')) openComputerApp('spreadsheets', item.id.slice('spreadsheet:'.length));
         else if (item.id.startsWith('email:')) openComputerApp('email', item.id.slice('email:'.length));
+        else if (item.id.startsWith('learning-course:')) openComputerApp('learning', 'course:' + item.id.slice('learning-course:'.length));
+        else if (item.id.startsWith('learning-lesson:')) openComputerApp('learning', 'lesson:' + item.id.slice('learning-lesson:'.length));
         else openComputerApp(item.appId);
       });
       card.append(copy, open);
@@ -4651,6 +4662,199 @@ function renderFreelanceWork(container: HTMLElement): void {
   container.append(card);
 }
 
+
+
+function renderComputerLearning(container: HTMLElement, targetId = ''): void {
+  const heading = document.createElement('h3');
+  heading.textContent = 'Learning centre';
+  const intro = document.createElement('p');
+  intro.textContent = 'Short offline courses with lessons and quick quizzes. Browse and read at your own pace; completing a lesson uses this part of the day.';
+  container.append(heading, intro);
+  if (targetId.startsWith('lesson:')) {
+    renderComputerLearningLesson(container, targetId.slice('lesson:'.length));
+    return;
+  }
+  if (targetId.startsWith('course:')) {
+    renderComputerLearningCourse(container, targetId.slice('course:'.length));
+    return;
+  }
+  const completedIds = LEARNING_COURSES.flatMap(course => course.lessons.filter(lesson => state.flags.includes('learning-lesson-complete:' + lesson.id)).map(lesson => lesson.id));
+  for (const course of LEARNING_COURSES) {
+    const progress = getLearningCourseProgress(course.id, completedIds);
+    if (!progress) continue;
+    const card = document.createElement('article');
+    card.className = 'computer-content-card learning-course-card';
+    const title = document.createElement('strong');
+    title.textContent = course.title;
+    const category = document.createElement('small');
+    category.textContent = course.category + ' · ' + course.level;
+    const detail = document.createElement('p');
+    detail.textContent = course.description;
+    const progressText = document.createElement('small');
+    progressText.className = 'learning-progress-label';
+    progressText.textContent = progress.finished ? 'COURSE COMPLETE' : progress.completed + ' OF ' + progress.total + ' LESSONS COMPLETE';
+    const track = document.createElement('div');
+    track.className = 'learning-progress-track';
+    track.setAttribute('role', 'progressbar');
+    track.setAttribute('aria-label', course.title + ' progress');
+    track.setAttribute('aria-valuemin', '0');
+    track.setAttribute('aria-valuemax', String(progress.total));
+    track.setAttribute('aria-valuenow', String(progress.completed));
+    const fill = document.createElement('span');
+    fill.style.width = progress.percentage + '%';
+    track.append(fill);
+    const open = document.createElement('button');
+    open.type = 'button';
+    open.textContent = progress.finished ? 'REVIEW COURSE' : 'OPEN COURSE';
+    open.addEventListener('click', () => renderComputerLearningCourse(container, course.id));
+    card.append(title, category, detail, progressText, track, open);
+    container.append(card);
+  }
+}
+
+function renderComputerLearningCourse(container: HTMLElement, courseId: string): void {
+  const course = getLearningCourse(courseId);
+  if (!course) { renderComputerLearning(container); return; }
+  container.innerHTML = '';
+  const back = document.createElement('button');
+  back.type = 'button';
+  back.textContent = '← ALL COURSES';
+  back.addEventListener('click', () => renderComputerLearning(container));
+  const heading = document.createElement('h3');
+  heading.textContent = course.title;
+  const intro = document.createElement('p');
+  intro.textContent = course.description + ' Complete the short quiz at the end of each lesson to record your progress.';
+  container.append(back, heading, intro);
+  for (const lesson of course.lessons) {
+    const done = state.flags.includes('learning-lesson-complete:' + lesson.id);
+    const card = document.createElement('article');
+    card.className = 'computer-content-card learning-lesson-card';
+    const title = document.createElement('strong');
+    title.textContent = lesson.title;
+    const detail = document.createElement('small');
+    detail.textContent = lesson.duration + ' · ' + (done ? 'COMPLETED' : 'LESSON & QUIZ');
+    const open = document.createElement('button');
+    open.type = 'button';
+    open.textContent = done ? 'REVIEW LESSON' : 'START LESSON';
+    open.addEventListener('click', () => renderComputerLearningLesson(container, lesson.id));
+    card.append(title, detail, open);
+    container.append(card);
+  }
+}
+
+function renderComputerLearningLesson(container: HTMLElement, lessonId: string): void {
+  const found = getLearningLesson(lessonId);
+  if (!found) { renderComputerLearning(container); return; }
+  const { course, lesson } = found;
+  const completedFlag = 'learning-lesson-complete:' + lesson.id;
+  const completed = state.flags.includes(completedFlag);
+  container.innerHTML = '';
+  const back = document.createElement('button');
+  back.type = 'button';
+  back.textContent = '← BACK TO COURSE';
+  back.addEventListener('click', () => renderComputerLearningCourse(container, course.id));
+  const heading = document.createElement('h3');
+  heading.textContent = lesson.title;
+  const duration = document.createElement('small');
+  duration.className = 'learning-lesson-duration';
+  duration.textContent = lesson.duration + ' · ' + course.category;
+  container.append(back, heading, duration);
+  for (const paragraph of lesson.content) {
+    const text = document.createElement('p');
+    text.className = 'learning-lesson-copy';
+    text.textContent = paragraph;
+    container.append(text);
+  }
+  const quizHeading = document.createElement('h4');
+  quizHeading.textContent = 'QUICK KNOWLEDGE CHECK';
+  const form = document.createElement('form');
+  form.className = 'learning-quiz';
+  const feedback = document.createElement('div');
+  feedback.className = 'learning-quiz-feedback';
+  feedback.setAttribute('aria-live', 'polite');
+  for (const [index, question] of lesson.questions.entries()) {
+    const fieldset = document.createElement('fieldset');
+    const legend = document.createElement('legend');
+    legend.textContent = (index + 1) + '. ' + question.prompt;
+    fieldset.append(legend);
+    for (const [optionIndex, option] of question.options.entries()) {
+      const label = document.createElement('label');
+      const input = document.createElement('input');
+      input.type = 'radio';
+      input.name = 'learning-' + lesson.id + '-' + question.id;
+      input.value = String(optionIndex);
+      input.disabled = completed;
+      label.append(input, document.createTextNode(option));
+      fieldset.append(label);
+    }
+    form.append(fieldset);
+  }
+  const submit = document.createElement('button');
+  submit.type = 'submit';
+  submit.textContent = completed ? 'LESSON ALREADY COMPLETED' : 'CHECK ANSWERS';
+  submit.disabled = completed;
+  form.append(submit);
+  if (completed) {
+    const status = document.createElement('p');
+    status.className = 'learning-complete-note';
+    status.textContent = 'This lesson is saved as complete. You can revisit the material any time.';
+    feedback.append(status);
+  }
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    if (state.flags.includes(completedFlag)) return;
+    const answers: number[] = [];
+    for (const question of lesson.questions) {
+      const selected = form.querySelector<HTMLInputElement>('input[name="learning-' + lesson.id + '-' + question.id + '"]:checked');
+      if (!selected) { toast('Answer every question before checking.'); return; }
+      answers.push(Number(selected.value));
+    }
+    const result = evaluateLearningQuiz(lesson.id, answers);
+    if (!result) return;
+    feedback.innerHTML = '';
+    for (const item of result.feedback) {
+      const note = document.createElement('p');
+      note.className = item.correct ? 'learning-answer-correct' : 'learning-answer-review';
+      note.textContent = (item.correct ? '✓ Correct. ' : 'Review this one. ') + item.explanation;
+      feedback.append(note);
+    }
+    const score = document.createElement('strong');
+    score.className = 'learning-quiz-score';
+    score.textContent = result.correct + ' / ' + result.total + ' CORRECT';
+    feedback.prepend(score);
+    if (!result.passed) {
+      const retry = document.createElement('p');
+      retry.textContent = 'You need all answers correct to complete the lesson. Review the notes and try again.';
+      feedback.append(retry);
+      return;
+    }
+    submit.disabled = true;
+    submit.textContent = 'QUIZ PASSED';
+    const finish = document.createElement('button');
+    finish.type = 'button';
+    finish.className = 'learning-finish-button';
+    finish.textContent = 'COMPLETE LESSON · USES THIS PART OF THE DAY';
+    finish.addEventListener('click', () => {
+      if (state.flags.includes(completedFlag)) return;
+      state.flags.push(completedFlag);
+      state.history.push('Computer — Learning: completed “' + lesson.title + '”.');
+      recordJournalEntry('personal', 'Learning · ' + lesson.title, lesson.content.join(' '));
+      const nextCompleted = course.lessons.every(item => item.id === lesson.id || state.flags.includes('learning-lesson-complete:' + item.id));
+      if (nextCompleted && !state.flags.includes('learning-course-complete:' + course.id)) {
+        state.flags.push('learning-course-complete:' + course.id);
+        state.history.push('Computer — Learning: completed the ' + course.title + ' course.');
+      }
+      state.world = advanceWorldTime(state.world);
+      save(true);
+      $('#computer-status').textContent = 'LEARNING · ' + currentWorldDay(state.world) + ' · ' + currentWorldPeriod(state.world);
+      renderComputerLearningCourse(container, course.id);
+      if (nextCompleted) toast('Course completed. Well done!');
+      else toast('Lesson saved. Nice work!');
+    });
+    feedback.append(finish);
+  });
+  container.append(quizHeading, form, feedback);
+}
 
 function renderComputerNotes(container: HTMLElement): void {
   let notes = getComputerNotes(state.flags);
