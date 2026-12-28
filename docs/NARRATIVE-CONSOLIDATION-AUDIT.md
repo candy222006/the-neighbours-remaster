@@ -1,3 +1,9 @@
+## Current Chapter Two verification checkpoint — 28 December 2026
+
+The current screenplay/parser head `d1cfb1e454dc57a50cce4d3661ccc465fe656336` passed Verify game **#2902**: story/relationship validation, **725/725 tests**, TypeScript checking and Vite production build all passed. The selected-path parser reports **54,076 shortest / 54,137 representative / 54,264 longest** player-facing words across 40 required entries and seven major choices, under full-attendance/full-cast assumptions. It excludes 15 first-meeting recovery blocks / 866 author-only words, one household-memory catalogue / 40 author-only words, the Candy-only C2-22 presence fallback, C2-28 morning, C2-41/C2-63 and author/continuity material. The shortest route is 17,924 words below the 72,000-word lower target; this is a script estimate, not a timed playthrough.
+
+The latest narrative batch corrected C2-22's noticeboard access and added an Isha-unknown/absent Candy-only fallback; corrected C2-37's trial recap and kept Tara's rehearsal choice within her own group; clarified the C2-32 seat test; removed the duplicated C2-50 market question and reconciled Leela's brief working exchange with the schedule; and consolidated C2-15/C2-16 repeated observation/route advice. The route matrix and longform campaign status have been refreshed. Subsequent commits after `d1cfb1e` are documentation-only; verify the exact current branch head before claiming its latest workflow has passed.
+
 ## C2-15 / C2-16 observation and route-advice consolidation — 28 December 2026
 
 C2-15's malformed speaker label was corrected to Candy narration, the second retelling of the same bench-and-cyclist observation was shortened, and the repeated question about whether Ajja would move the bench alone was reframed as what he would tell someone asking him to decide. The childhood lake-walk memory and Ajja's own limited perspective remain.
