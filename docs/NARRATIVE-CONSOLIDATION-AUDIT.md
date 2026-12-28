@@ -314,7 +314,9 @@ The mainline candidate `C7-M01` should be reconciled with C7-18, not added as an
 
 ### Chapter One
 
-Chapter One currently has 260 runtime beats. A source-derived flag-aware scan using the same traversal rules as the route test finds 23,412 all-branch player-visible words, a 5,978-word shortest route and an 12,036-word longest route. All 260 beats are reachable, with no missing destinations or backward calendar transitions. These are static source counts, not a test run or playtime measurement; exact-head CI remains pending. Chapter One is an introduction week, not an eight-hour route.
+Chapter One currently has **267 runtime scene keys**. The latest source-only scan found no unresolved `next` destinations, no Kannada Unicode, no known disallowed Romanised/loanword spellings and no generic `Regular 1`/`Regular 2` speaker labels. Five duplicate-destination reply menus have been consolidated into continuous speaker-attributed exchanges; four new Candy-speaker reply beats and one Shopkeeper-speaker directions beat preserve the original dialogue and route destinations. The two tea-stall regulars are now named and differentiated as Shankar (retired bus conductor) and Basavaraj (auto-rickshaw driver). The Tuesday shop-to-tea route has a regression covering the full chain and both tea-order/decline paths.
+
+The older figures of 23,412 all-branch words, 5,978 shortest-route words and 12,036 longest-route words predate the latest story edits and are not current. A fresh flag-aware route/word recount is pending. The 89-beat shortest-route read-through was completed before the latest speaker-attribution and tea-stall continuity changes; a final re-read and a representative attended-route read-through remain due. Exact-head CI has not run on the latest code/test head, so no current test, typecheck or production-build pass is claimed. Chapter One is an introduction week, not an eight-hour route.
 
 ### Chapter Two
 
