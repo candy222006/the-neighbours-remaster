@@ -2365,3 +2365,11 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - Verify #2914 passed on the previous branch head `a51f8c7fb1f686d0daf6f8e7f5dd8ca414ddaa3a`: story/relationship validation, 729/729 tests, TypeScript and Vite production build passed. It does not verify the newer C2-59 edit.
 - The previous exact screenplay parser output, before this trim, was 54,052 shortest / 54,113 representative / 54,240 longest. Treat those figures as superseded for the current screenplay; recount after exact-head verification.
 - PR #283 remains open, draft and unmerged. Continue Chapter Two only; no Chapter Three, system review, Mira coordination, merge or rebase.
+
+
+## Current execution checkpoint — 28 December 2026 (C2-21)
+
+- Exact-head Verify #2920 passed on screenplay commit `62b74c28529d604ec05ab63861013c5c363b5eab`: story/relationship validation, 732/732 tests, TypeScript and Vite production build passed.
+- Route parser at that exact head: 53,709 shortest / 53,770 representative / 53,897 longest. These counts are now the baseline before the subsequent C2-21 279-character repetition trim; recount on the latest head before reporting current totals.
+- Latest screenplay edit: `be728f3714f10808c30553c4fe3c6a87a5fd7ac3`, removing repeated photo-evidence summary and duplicate phone-down transition from C2-21. Exact-head verification pending.
+- PR #283 remains open, draft and unmerged. Chapter Two only; no Chapter Three, systems work, Mira coordination, merge or rebase.
