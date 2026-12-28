@@ -61,3 +61,10 @@ These are working directions drawn from the established character bible and curr
 - **Basavaraj:** An auto-rickshaw driver. His speech is quicker and more practical, shaped by passengers, traffic, weather and the rhythm of shifts. Let Kannada-English mixing feel casual and situational rather than ornamental.
 
 Keep their voices distinct from one another and from the tea-stall owner. They are recurring background locals, not interchangeable comic sidekicks.
+
+
+## Dialogue attribution and presentation
+
+- A scene whose speaker is a named character is rendered with that character's portrait and name. Its text must therefore be dialogue that the named character could actually say; do not put third-person action narration (for example, “She checks the phone” or “He points down the road”) inside that character's speaking panel.
+- When a beat contains Candy's actions, several speakers, or action narration between lines, use `speaker: 'Narration'` and keep Candy's perspective first-person. Attribute spoken lines through quotation marks and clear context.
+- Keep a named speaker when the beat is genuinely that character speaking. Do not remove character presence merely to satisfy a mechanical rule; split a mixed exchange into separate authored beats when that improves pacing and preserves a visible character moment.
