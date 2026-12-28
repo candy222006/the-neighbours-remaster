@@ -131,7 +131,7 @@ const emptyStats = (): RelationshipStats => ({ familiarity: 0, trust: 0, chemist
 const emptyRelationships = (): RelationshipBook => ({ ananya: emptyStats(), meera: emptyStats(), devika: emptyStats(), 'isha-shetty': emptyStats(), 'kabir-shetty': emptyStats(), 'kiran-shetty': emptyStats(), 'deepa-shetty': emptyStats(), 'rohan-nayak': emptyStats(), 'tara-nayak': emptyStats(), 'sandeep-nayak': emptyStats(), 'kavitha-nayak': emptyStats(), lakshmi: emptyStats(), raghav: emptyStats(), nandini: emptyStats(), arjun: emptyStats(), ajja: emptyStats(), ajji: emptyStats() });
 const emptyMemories = (): MemoryBook => ({ ananya: [], meera: [], devika: [], 'isha-shetty': [], 'kabir-shetty': [], 'kiran-shetty': [], 'deepa-shetty': [], 'rohan-nayak': [], 'tara-nayak': [], 'sandeep-nayak': [], 'kavitha-nayak': [], lakshmi: [], raghav: [], nandini: [], arjun: [], ajja: [], ajji: [] });
 const freshState = (): SaveData => ({
-  version: 11, mode: 'story', world: { ...DEFAULT_WORLD_STATE }, beatId: 'arrival', history: [], economy: createEconomyState(), wardrobe: createWardrobeState(), readMessages: [], readBeats: [], savedAt: Date.now(), journal: [],
+  version: 11, mode: 'story', world: { ...DEFAULT_WORLD_STATE }, beatId: 'prologue', history: [], economy: createEconomyState(), wardrobe: createWardrobeState(), readMessages: [], readBeats: [], savedAt: Date.now(), journal: [],
   relationships: emptyRelationships(), memories: emptyMemories(), socialMemories: emptySocialMemoryState(), flags: [], neighbourHomeVisitNumbers: normalizeNeighbourHomeVisitNumbers(null)
 });
 
