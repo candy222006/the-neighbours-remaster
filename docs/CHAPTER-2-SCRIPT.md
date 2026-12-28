@@ -6591,7 +6591,9 @@ The cover does not match the others. It sits slightly forward because its spine 
 
 I pick it up once more and check the bookmark. I have not finished it. There is no reason I need to finish it today.
 
-If I attended C2-62, I remember Ajja's story about how I used to bring the book packed and only open it near the end of a visit. If I missed C2-62, the memory is not assumed; I simply know that I have kept this book in the drawer for most of the stay.
+If I attended C2-62, I remember Ajja's story about how I used to bring the book packed and only open it near the end of a visit.
+
+If I missed C2-62, omit that memory and keep only the present fact that I have kept this book in the drawer for most of the stay.
 
 I go downstairs with the book in my hand. Ajji is at the kitchen counter, and Ajja is reading near the veranda door.
 
@@ -6731,6 +6733,10 @@ If I shared breakfast with Ajji, I remember the first uneven piece she made for 
 **C2-79 Corner Café callback — include only if Candy attended C2-79; otherwise omit this paragraph:**
 
 If I spent the morning at Corner Café, I remember a quiet conversation with the neighbours who happened to be there. They spoke about their own unfinished plans, not the square, and left when it was time for them to go.
+
+**C2-84 book-shelf callback — include only if Candy attended C2-84; otherwise omit this paragraph:**
+
+If I moved the book from the drawer to the shelf, I remember that I had not finished it and did not need to finish it that morning. It was a small choice to make room for something I wanted to keep reading, not a promise to stay.
 
 **C2-76 Sahana Pharmacy callback — include only if Candy attended C2-76; otherwise omit this paragraph:**
 
