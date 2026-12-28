@@ -102,6 +102,7 @@ function stripAuthorText(id, scene) {
     }
     if (/^\*\*(Provisional window|Location|Cast|Mainline role|Status):/.test(line)) continue;
     if (/^#{1,4}\s/.test(line)) continue;
+    if (line.startsWith("**If an eligible resident led the scene:**") || line.startsWith("**If an eligible resident was present:**") || line.startsWith("**CHAPTER-CLOSE ACKNOWLEDGEMENT — C2-14**")) continue;
     if (line.includes("First-meeting recovery") || line.startsWith("**Already-known variation:**")) continue;
     if (/^Do not include both lines\.?$|^Do not combine the two paths\.?$|^Do not use the callback merely/.test(line)) continue;
     if (id === "26" && line.startsWith("If Candy missed C2-58")) continue;
