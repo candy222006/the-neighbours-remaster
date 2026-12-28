@@ -178,3 +178,13 @@ test("Kavitha's field notebook preserves a correction rather than pretending cer
   assert.ok(scene.includes("Sometimes the best thing to collect is a note."));
   assert.ok(scene.includes("she sketches it and leaves it where it is"));
 });
+
+
+test("C2-14 screenplay ends before author-only route-count history", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const closing = screenplay.slice(screenplay.indexOf("## C2-14 —"));
+  assert.ok(closing.includes("**Continuity:** C2-14 is a date-boundary transition"));
+  assert.ok(!closing.includes("## Current 61-entry route-count checkpoint"));
+  assert.ok(!closing.includes("## Historical 40-entry Chapter Two route-count baseline"));
+  assert.ok(!closing.includes("## Historical pre-third-week expansion status"));
+});
