@@ -854,3 +854,7 @@ A second full-scene read found resident-specific dialogue and actions that remai
 
 The final dialogue scan found two resident lines immediately following individually gated observations but lacking their own explicit gate. Both are now conditioned on the speaker being known to Candy and actually present. Every named C2-01/C2-12 line and action in the current screenplay is covered by the resident-by-resident rule; pair exchanges require both participants. No story outcome or choice changed.
 
+## C2-14 witnessed-outcome memory correction — 28 December 2026
+
+C2-14's square reflection now keeps each remembered next step inside the outcome Candy actually witnessed. A clear-path choice recalls the residents' intention to examine the route with the bench occupied, not an already completed improvement. The shaded-seat and compare-both outcomes are described as temporary review directions. A private C2-12 observation cannot be mistaken for a resident decision, and missing C2-12 gives Candy no knowledge of the residents' next step. This corrects a possible knowledge leak without changing any choice or resident outcome.
+
