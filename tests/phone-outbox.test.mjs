@@ -38,15 +38,17 @@ test('player messages keep stable IDs and chronological ordering', async () => {
 test('the saved outbox is capped and survives the general save-flag retention cap', async () => {
   const outbox = await loadModule('../src/world/phone-outbox.ts');
   let flags = [];
-  for (let i = 0; i < 40; i += 1) {
+  for (let i = 0; i < 101; i += 1) {
     const next = outbox.createPlayerPhoneMessage(flags, 'Message ' + i, i, 'MORNING');
     assert.ok(next);
     flags = next.flags;
   }
-  assert.equal(outbox.getPlayerPhoneMessages(flags).length, 40);
-  assert.equal(outbox.createPlayerPhoneMessage(flags, 'The outbox is full', 41, 'MORNING'), null);
+  const messages = outbox.getPlayerPhoneMessages(flags);
+  assert.equal(messages.length, 100);
+  assert.equal(messages[0].id, 'player-message-2');
+  assert.equal(messages.at(-1).id, 'player-message-101');
   const retained = outbox.retainPlayerPhoneMessageFlags(flags, ['older-story-flag']);
-  assert.equal(outbox.getPlayerPhoneMessages(retained).length, 40);
+  assert.equal(outbox.getPlayerPhoneMessages(retained).length, 100);
   assert.ok(retained.includes('older-story-flag'));
   assert.ok(retained.every(flag => flag === 'older-story-flag' || flag.startsWith('phone-player-message:v1:')));
 });
