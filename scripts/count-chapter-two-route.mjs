@@ -109,7 +109,7 @@ function stripAuthorText(id, scene, exclusions) {
       continue;
     }
     if (/^\*\*C2-\d{2} .*callback — include only if Candy attended C2-\d{2}.*:\*\*$/.test(line)) continue;
-    if (/^\*\*(Continuity|Continuity and consequence|Safe resume and continuity rules):/.test(line)) {
+    if (/^\*\*Continuity[^:]*:|^\*\*Safe resume and continuity rules:/.test(line)) {
       inContinuity = true;
       continue;
     }
