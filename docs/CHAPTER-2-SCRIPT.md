@@ -4329,7 +4329,7 @@ Meera looks at the space, then at me.
 
 **MEERA:** That's annoyingly useful.
 
-She leaves the gap. The sequence now has a pause between the shelter and the shutters. It is not a missing photograph. It lets the viewer move from waiting to the day beginning again without pretending the two happened at the same time.
+She leaves the gap. It is not a missing photograph; it lets the viewer move from waiting to the day beginning again without pretending the two happened at the same time.
 
 She says this is the difficult part of working without a brief. A client can tell her what the pictures need to communicate, even when the brief changes halfway through. With this project, she has to find the question herself. She likes that freedom, but it also means she cannot tell whether a sequence is finished just because it contains the right number of images.
 
@@ -4353,6 +4353,7 @@ She closes the folder. Her personal project has a direction, but it remains hers
 
 **Continuity:** This scene seeds Meera's independent monsoon photo essay. It is distinct from C2-17/C2-47's shared-square documentation and C2-59's freelance-scope decision. Candy's observation may inform Meera's private working note, but he does not choose the images, title or sequence. If Candy misses this scene, C3-02 must introduce the project from Meera's current state without implying that he saw these June prints.
 
+---
 ## C2-63 — The space between the prints
 
 **Status:** Optional screenplay-only personal-arc continuation; not part of the normal-route word target.  
