@@ -44,7 +44,7 @@ import { getRoomNavigationOptions, resolveRoomNavigation } from './world/room-na
 import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWardrobeState, WARDROBE_OUTFITS, type WardrobeState } from './world/wardrobe';
 import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior';
 import type { PetId } from './world/pets/types';
-import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS } from './world/computer';
+import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS, getComputerNotes, hasLegacyComputerNote, replaceComputerNotes, MAX_COMPUTER_NOTES, MAX_COMPUTER_NOTE_BODY_LENGTH, MAX_COMPUTER_NOTE_TITLE_LENGTH, type ComputerNote } from './world/computer';
 import { getFreelanceCompletionFlag, getFreelanceTask } from './world/freelance-work';
 import { BAKERY_PRODUCTS, getBakeryCustomerPresence, getBakeryProduct, getBakeryStockRemaining, recordBakeryPurchase, type BakeryProduct } from './world/bakery';
 import { PHARMACY_PRODUCTS, getPharmacyStockRemaining, recordPharmacyPurchase } from './world/pharmacy';
@@ -222,6 +222,7 @@ let activePhoneTab: 'home' | 'messages' | 'private' | 'calls' | 'feed' | 'contac
 let selectedPhoneCalendarDay = '';
 let selectedPhoneTarget: { tab: 'messages' | 'private' | 'feed' | 'calendar'; id: string } | null = null;
 let activeComputerApp: 'desktop' | 'projects' | 'freelance' | 'browser' | 'files' | 'notes' = 'desktop';
+let activeComputerNoteId: string | null = null;
 let activeCutscene: CutscenePlayback | null = null;
 let activeMarketStall = 'produce';
 let marketVendorAnswer = '';
@@ -2312,9 +2313,9 @@ function restoreSave(raw: string): boolean {
 
     const restoredWorld = reconcileWorldCalendar(normalizeWorldState(candidate.world));
     const rawFlags = Array.isArray(candidate.flags)
-      ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, flag.startsWith('phone-reminder:v1:') ? 512 : 100)))]
+      ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, flag.startsWith('computer-notes:v1:') ? 50000 : flag.startsWith('computer-note:') ? 12000 : flag.startsWith('phone-reminder:v1:') ? 512 : 100)))]
       : [];
-    const retainedFlags = [...rawFlags.slice(0, 500), ...rawFlags.filter(flag => flag.startsWith('phone-reminder:v1:'))];
+    const retainedFlags = [...rawFlags.slice(0, 500), ...rawFlags.filter(flag => flag.startsWith('phone-reminder:v1:') || flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-note:'))];
     const restoredFlags = migrateAnanyaChapterFlags(
       retainHomeInspectionFlags(rawFlags, retainNeighbourHomeCriticalFlags(rawFlags, retainedFlags, restoredWorld.dayIndex)),
       relationshipFor('ananya')
@@ -4024,40 +4025,130 @@ function renderFreelanceWork(container: HTMLElement): void {
 
 
 function renderComputerNotes(container: HTMLElement): void {
+  let notes = getComputerNotes(state.flags);
+  if (hasLegacyComputerNote(state.flags)) {
+    state.flags = replaceComputerNotes(state.flags, notes);
+    save(true);
+    notes = getComputerNotes(state.flags);
+  }
   const heading = document.createElement('h3');
   heading.textContent = 'Personal notes';
   const intro = document.createElement('p');
-  intro.textContent = 'A private note stored on this computer. Keep a reminder, a thought from the day or something you do not want to forget.';
-  const saved = state.flags.find(flag => flag.startsWith('computer-note:'));
+  intro.textContent = 'A private notebook on this computer. Keep separate notes for ideas, reminders and things worth remembering.';
+  container.append(heading, intro);
+
+  if (activeComputerNoteId === null) {
+    const create = document.createElement('button');
+    create.type = 'button';
+    create.textContent = 'NEW NOTE';
+    create.disabled = notes.length >= MAX_COMPUTER_NOTES;
+    create.addEventListener('click', () => {
+      activeComputerNoteId = 'new';
+      renderComputerApp();
+    });
+    container.append(create);
+    const limit = document.createElement('small');
+    limit.className = 'computer-notes-status';
+    limit.textContent = notes.length + ' OF ' + MAX_COMPUTER_NOTES + ' NOTES';
+    container.append(limit);
+    if (!notes.length) {
+      const empty = document.createElement('p');
+      empty.className = 'phone-empty';
+      empty.textContent = 'No notes yet. Create one when you have something to keep.';
+      container.append(empty);
+    }
+    for (const note of notes) {
+      const card = document.createElement('article');
+      card.className = 'computer-content-card';
+      const title = document.createElement('strong');
+      title.textContent = note.title;
+      const preview = document.createElement('p');
+      preview.textContent = note.body.slice(0, 180) + (note.body.length > 180 ? '…' : '');
+      const edit = document.createElement('button');
+      edit.type = 'button';
+      edit.textContent = 'OPEN NOTE';
+      edit.addEventListener('click', () => {
+        activeComputerNoteId = note.id;
+        renderComputerApp();
+      });
+      card.append(title, preview, edit);
+      container.append(card);
+    }
+    return;
+  }
+
+  const isNew = activeComputerNoteId === 'new';
+  const existing = isNew ? undefined : notes.find(note => note.id === activeComputerNoteId);
+  if (!isNew && !existing) {
+    activeComputerNoteId = null;
+    renderComputerNotes(container);
+    return;
+  }
+  const titleInput = document.createElement('input');
+  titleInput.type = 'text';
+  titleInput.className = 'computer-notes-title';
+  titleInput.maxLength = MAX_COMPUTER_NOTE_TITLE_LENGTH;
+  titleInput.placeholder = 'Note title';
+  titleInput.value = existing?.title ?? '';
   const editor = document.createElement('textarea');
   editor.className = 'computer-notes-editor';
-  editor.maxLength = 1000;
+  editor.maxLength = MAX_COMPUTER_NOTE_BODY_LENGTH;
   editor.rows = 9;
   editor.placeholder = 'Write something down…';
-  if (saved) {
-    try { editor.value = decodeURIComponent(saved.slice('computer-note:'.length)); }
-    catch { editor.value = ''; }
-  }
+  editor.value = existing?.body ?? '';
   const status = document.createElement('small');
   status.className = 'computer-notes-status';
-  status.textContent = saved ? 'LAST NOTE SAVED ON THIS DEVICE' : 'NO SAVED NOTE YET';
+  status.textContent = existing ? 'PRIVATE NOTE · SAVED ON THIS DEVICE' : 'NEW PRIVATE NOTE';
+  const actions = document.createElement('div');
+  actions.className = 'computer-notes-actions';
   const saveButton = document.createElement('button');
   saveButton.type = 'button';
   saveButton.textContent = 'SAVE NOTE';
   saveButton.addEventListener('click', () => {
-    const note = editor.value.trim();
-    if (!note) { toast('Write a note before saving.'); return; }
-    state.flags = state.flags.filter(flag => !flag.startsWith('computer-note:'));
-    state.flags.push('computer-note:' + encodeURIComponent(note));
-    state.history.push('Computer — Saved a personal note.');
-    recordJournalEntry('personal', 'Saved a computer note', note.slice(0, 220));
+    const title = titleInput.value.trim();
+    const body = editor.value.trim();
+    if (!title) { toast('Give this note a title first.'); titleInput.focus(); return; }
+    if (!body) { toast('Write something before saving.'); editor.focus(); return; }
+    const now = Date.now();
+    const id = existing?.id ?? 'note-' + now.toString(36);
+    const updated: ComputerNote = { id, title, body, updatedAt: now };
+    const next = existing
+      ? notes.map(note => note.id === existing.id ? updated : note)
+      : [...notes, updated];
+    if (!existing && next.length > MAX_COMPUTER_NOTES) { toast('This notebook is full.'); return; }
+    state.flags = replaceComputerNotes(state.flags, next);
+    state.history.push(existing ? 'Computer — Updated a private note.' : 'Computer — Created a private note.');
+    recordJournalEntry('personal', existing ? 'Updated a computer note' : 'Created a computer note', 'A private note was saved on the computer.');
     save(true);
-    status.textContent = 'SAVED JUST NOW';
+    activeComputerNoteId = null;
+    renderComputerApp();
     toast('Note saved on the computer.');
   });
-  container.append(heading, intro, editor, status, saveButton);
+  const cancelButton = document.createElement('button');
+  cancelButton.type = 'button';
+  cancelButton.textContent = 'BACK TO NOTES';
+  cancelButton.addEventListener('click', () => {
+    activeComputerNoteId = null;
+    renderComputerApp();
+  });
+  actions.append(saveButton, cancelButton);
+  if (existing) {
+    const deleteButton = document.createElement('button');
+    deleteButton.type = 'button';
+    deleteButton.textContent = 'DELETE NOTE';
+    deleteButton.addEventListener('click', () => {
+      state.flags = replaceComputerNotes(state.flags, notes.filter(note => note.id !== existing.id));
+      state.history.push('Computer — Deleted a private note.');
+      recordJournalEntry('personal', 'Deleted a computer note', 'A private note was removed from the computer.');
+      save(true);
+      activeComputerNoteId = null;
+      renderComputerApp();
+      toast('Note deleted.');
+    });
+    actions.append(deleteButton);
+  }
+  container.append(titleInput, editor, status, actions);
 }
-
 function renderComputerBrowser(container: HTMLElement): void {
   const heading = document.createElement('h3');
   heading.textContent = 'Offline reading';

@@ -94,3 +94,88 @@ export const COMPUTER_FILES: ComputerFile[] = [
     requiresFlag: 'met-meera'
   }
 ];
+
+
+export type ComputerNote = {
+  id: string;
+  title: string;
+  body: string;
+  updatedAt: number;
+};
+
+export const MAX_COMPUTER_NOTES = 8;
+export const MAX_COMPUTER_NOTE_TITLE_LENGTH = 60;
+export const MAX_COMPUTER_NOTE_BODY_LENGTH = 1000;
+const COMPUTER_NOTES_FLAG = 'computer-notes:v1:';
+const LEGACY_COMPUTER_NOTE_FLAG = 'computer-note:';
+
+function normalizeComputerNotes(value: unknown): ComputerNote[] {
+  if (!Array.isArray(value)) return [];
+  const seen = new Set<string>();
+  const notes: ComputerNote[] = [];
+  for (const item of value) {
+    if (!item || typeof item !== 'object') continue;
+    const note = item as Record<string, unknown>;
+    if (typeof note.id !== 'string' || !note.id.trim() || seen.has(note.id)) continue;
+    if (typeof note.title !== 'string' || typeof note.body !== 'string') continue;
+    const title = note.title.trim().slice(0, MAX_COMPUTER_NOTE_TITLE_LENGTH);
+    const body = note.body.slice(0, MAX_COMPUTER_NOTE_BODY_LENGTH);
+    if (!title || !body.trim()) continue;
+    seen.add(note.id);
+    notes.push({
+      id: note.id.slice(0, 80),
+      title,
+      body,
+      updatedAt: typeof note.updatedAt === 'number' && Number.isFinite(note.updatedAt) ? note.updatedAt : 0
+    });
+    if (notes.length >= MAX_COMPUTER_NOTES) break;
+  }
+  return notes;
+}
+
+function encodeComputerNotes(notes: ComputerNote[]): string {
+  const bytes = new TextEncoder().encode(JSON.stringify(notes));
+  let binary = '';
+  for (let offset = 0; offset < bytes.length; offset += 0x8000) {
+    binary += String.fromCharCode(...bytes.subarray(offset, offset + 0x8000));
+  }
+  return btoa(binary);
+}
+
+function decodeComputerNotes(encoded: string): unknown {
+  const binary = atob(encoded);
+  const bytes = Uint8Array.from(binary, character => character.charCodeAt(0));
+  return JSON.parse(new TextDecoder().decode(bytes)) as unknown;
+}
+
+/** Read the current notes collection, migrating the former single-note flag in memory. */
+export function getComputerNotes(flags: string[]): ComputerNote[] {
+  const saved = flags.find(flag => flag.startsWith(COMPUTER_NOTES_FLAG));
+  if (saved) {
+    try {
+      return normalizeComputerNotes(decodeComputerNotes(saved.slice(COMPUTER_NOTES_FLAG.length)));
+    } catch {
+      // A malformed new-format value should not hide a recoverable legacy note.
+    }
+  }
+  const legacy = flags.find(flag => flag.startsWith(LEGACY_COMPUTER_NOTE_FLAG));
+  if (!legacy) return [];
+  try {
+    const body = decodeURIComponent(legacy.slice(LEGACY_COMPUTER_NOTE_FLAG.length)).slice(0, MAX_COMPUTER_NOTE_BODY_LENGTH);
+    return body.trim() ? [{ id: 'legacy-note', title: 'Personal note', body, updatedAt: 0 }] : [];
+  } catch {
+    return [];
+  }
+}
+
+/** Replace the save-backed notes payload while leaving unrelated world flags untouched. */
+export function replaceComputerNotes(flags: string[], notes: ComputerNote[]): string[] {
+  const next = flags.filter(flag => !flag.startsWith(COMPUTER_NOTES_FLAG) && !flag.startsWith(LEGACY_COMPUTER_NOTE_FLAG));
+  const normalized = normalizeComputerNotes(notes);
+  if (normalized.length) next.push(COMPUTER_NOTES_FLAG + encodeComputerNotes(normalized));
+  return next;
+}
+
+export function hasLegacyComputerNote(flags: string[]): boolean {
+  return flags.some(flag => flag.startsWith(LEGACY_COMPUTER_NOTE_FLAG));
+}

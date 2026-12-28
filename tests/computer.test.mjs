@@ -28,3 +28,39 @@ test('every computer task has a unique persistent completion flag', () => {
   assert.equal(new Set(flags).size, flags.length);
   assert.ok(flags.every(flag => flag.startsWith('computer-task-')));
 });
+
+
+test('computer notes preserve multiple titled entries, Unicode and long text in one save flag', () => {
+  const notes = [
+    { id: 'note-one', title: 'Monsoon walk', body: 'ಬೆಳಕು 🌧️ '.repeat(80), updatedAt: 123 },
+    { id: 'note-two', title: 'Project ideas', body: 'A longer thought. '.repeat(45), updatedAt: 456 }
+  ];
+  const flags = computer.replaceComputerNotes(['unrelated-flag'], notes);
+  assert.equal(flags.filter(flag => flag.startsWith('computer-notes:v1:')).length, 1);
+  assert.deepEqual(computer.getComputerNotes(flags), notes);
+  assert.ok(flags.includes('unrelated-flag'));
+});
+
+test('computer notes migrate the former single-note save and remove its legacy flag on write', () => {
+  const legacy = 'computer-note:' + encodeURIComponent('A private note with ಕನ್ನಡ and 🌿'.repeat(8));
+  const notes = computer.getComputerNotes([legacy]);
+  assert.equal(notes.length, 1);
+  assert.equal(notes[0].id, 'legacy-note');
+  assert.equal(notes[0].body, 'A private note with ಕನ್ನಡ and 🌿'.repeat(8));
+  const saved = computer.replaceComputerNotes([legacy, 'keep-me'], notes);
+  assert.ok(!saved.some(flag => flag.startsWith('computer-note:')));
+  assert.equal(computer.getComputerNotes(saved)[0].body, notes[0].body);
+  assert.ok(saved.includes('keep-me'));
+});
+
+test('computer notes enforce collection and field limits while rejecting malformed payloads', () => {
+  const notes = Array.from({ length: 10 }, (_, index) => ({
+    id: 'note-' + index, title: ' Note ' + index + ' ', body: 'x'.repeat(1200), updatedAt: index
+  }));
+  const flags = computer.replaceComputerNotes([], notes);
+  const restored = computer.getComputerNotes(flags);
+  assert.equal(restored.length, computer.MAX_COMPUTER_NOTES);
+  assert.equal(restored[0].title, 'Note 0');
+  assert.equal(restored[0].body.length, computer.MAX_COMPUTER_NOTE_BODY_LENGTH);
+  assert.deepEqual(computer.getComputerNotes(['computer-notes:v1:not-valid-base64']), []);
+});
