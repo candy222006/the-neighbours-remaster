@@ -199,3 +199,8 @@ The current branch adds personal continuity in C2-46 (Ananya and Candy discuss h
 ## C2-23 narrative refinement — 28 December 2026
 
 C2-23 has been revised for a more natural Candy-only post-rain encounter. Repeated diagnostic caveats are reduced; the passer-by's practical question, Candy's limited answer, the changing weather and his decision not to photograph the moment now carry the scene. No new route flag or player-facing choice is added. No current route-length figure is claimed; a fresh independent parser remains required after the editorial batch.
+
+
+## C2-12 attendance continuity correction — 28 December 2026
+
+The C2-12 resident-presence rule now covers opening descriptions, pair exchanges and all resident-led discussion, not just lead selection. Named residents must be both known to Candy and actually present; household-memory callbacks do not place them physically in the scene. A no-eligible-resident path remains Candy-only and cannot alter resident actions. No route count is changed or claimed by this continuity correction.
