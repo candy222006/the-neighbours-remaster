@@ -256,3 +256,14 @@ test("C2-76 introduces the scheduled pharmacist by name", () => {
   const scene = screenplay.slice(screenplay.indexOf("## C2-76 —"), screenplay.indexOf("## C2-77 —"));
   assert.ok(scene.includes("**SAHANA:** Good morning. I'm Sahana. Looking for something?"));
 });
+
+
+test("C2-79 does not force a partial or unacquainted neighbour gathering", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene = screenplay.slice(screenplay.indexOf("## C2-79 —"), screenplay.indexOf("## C2-80 —"));
+  assert.ok(scene.includes("Use the full neighbour exchange from Ananya's arrival through the three departures only if all three women are already known and naturally present"));
+  assert.ok(scene.includes("If any one is unknown or unavailable, omit the named-neighbour exchange rather than forcing a partial group."));
+  assert.ok(scene.includes("The morning has been pleasant. Nothing has been arranged, and nothing needs to be."));
+  assert.ok(scene.includes("When I leave, I carry no new obligation with me."));
+  assert.ok(!scene.includes("When I leave, the envelope is gone with Meera"));
+});
