@@ -1396,6 +1396,14 @@ A school bag is moved from the bench to the low wall. Someone sits for a minute,
 
 A child near the wall glances at the bench and asks another child whether it is going to move. The other shrugs. I realise I do not know the answer either. The trial is temporary, and the residents have not decided on a permanent arrangement. I cannot promise that the bench will stay where it is. I cannot promise that the open patch will remain exactly as it looks now.
 
+The children have begun a new game. One uses the low wall as a starting line and says the tree is the finish. Another points out that anyone running straight across would cut through the space where people are walking. They stop to argue about whether the game should go around the bench or behind it.
+
+The first child says the route is too long if they go behind the bench. The second says it is not a race if somebody has to stop whenever a person passes. They try a different arrangement: the tree stays the finish, but the route bends around the open patch. The child who wanted the shorter route tests it once, then changes the starting point so the others have enough room to turn.
+
+Nobody announces that they have solved the square. They have adjusted their game to the people already using it. A moment later, one child decides the game needs a new rule and the others immediately disagree. Their voices rise, then settle when somebody suggests that the next round can use the other side of the wall.
+
+I watch them change the rules without asking an adult to decide which version is correct. The game belongs to them, but it still has to fit around everyone else. They are not thinking about the temporary trial or the residents' drawings. They are simply trying to play without getting in one another's way.
+
 That uncertainty feels different when I am standing here watching people use the space. On paper, the choices are a pair of drawings. Here, each choice is also somebody's pause, somebody's route home, a game that stops and starts, a person carrying something awkwardly.
 
 The square is shared by people whose needs change from one minute to the next. A child may want room to turn. Someone carrying groceries may need a wider passage. A person sitting on the bench may want shade without feeling in the way. Someone passing through may not want to stop at all.
