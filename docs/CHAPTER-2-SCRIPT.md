@@ -1534,6 +1534,26 @@ Ajja folds the newspaper and leaves the last page for tomorrow. He does not need
 
 I return to my room. The bag is still open on the chair. I take the book out and put it in the drawer. The rest can stay where it is.
 
+Ajji's voice comes from the stairwell before I sit down again.
+
+**AJJI:** You used to bring a book every time you came here.
+
+I look towards the doorway.
+
+**CANDY:** I don't remember finishing any of them.
+
+**AJJI:** You didn't. You would keep it in your bag until the last evening, then suddenly read half of it.
+
+Ajja pauses on his way down the hall.
+
+**AJJA:** And you used to tell me the ending afterwards, whether I had asked or not.
+
+**CANDY:** I thought you weren't listening.
+
+**AJJA:** I was listening. I just didn't always understand why you were telling me the ending before I knew the beginning.
+
+Ajji laughs from the stairs. I look at the book in the drawer. I had not remembered that habit until she mentioned it. Maybe I liked knowing it was there, something familiar I could take out when the visit was nearly over. This time I have put it away on the first night I felt like reading it. That does not make the stay permanent, and it does not mean I have to decide how long I belong here. It is only a book in a drawer, where I can find it tomorrow.
+
 The laptop is still in its sleeve. I take it out and set it on the desk, more out of habit than a plan. A science video I saved earlier is paused halfway through an explanation of gravity assists. I rewind a few seconds because I missed the diagram while reading the captions. The presenter explains how a spacecraft can change its path by passing a planet, using the planet's motion rather than carrying all the fuel it would otherwise need.
 
 I watch the diagram again. Then I let the video continue. One section leads into another, and for a while I stop noticing the quiet outside my door. I am not looking anything up for the square or trying to turn the evening into something useful. I just want to understand how the manoeuvre works.
