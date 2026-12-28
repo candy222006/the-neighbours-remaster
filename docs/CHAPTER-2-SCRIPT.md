@@ -871,6 +871,10 @@ I consider whether the bench could move slightly. It might make the tree-side sp
 
 I leave without deciding what should be moved. The residents may later choose to keep the edge clear, adjust the bench or leave the arrangement as it is. A quiet evening has given me another way to look at the space, not a final recommendation.
 
+At home, I leave my phone on the desk and open my laptop. I had meant to check one thing, then a video about how phone cameras handle low light catches my attention. The explanation moves from sensor size to exposure and image processing. I pause once to look up a term, then find another video that goes further into it.
+
+I do not notice how much time has passed until the room has grown darker and I hear Ajji moving around in the kitchen. I close the laptop with the last tab still open. I have not made anything or finished a task. I was curious, and that was enough for the evening.
+
 **Continuity and consequence:** This is a Candy-only observation. It must not create a new seat, a designated waiting area or a new NPC encounter. The selected perspective may be recalled in later scenes, but it does not determine the residents' final arrangement.
 
 ---
