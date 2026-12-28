@@ -24,10 +24,15 @@ test('video call requires an explicit invitation in the latest authored check-in
   const messages = [
     message('lakshmi', 3, 'How is the house feeling now?'),
     message('lakshmi', 4, 'If you have a little time later, call me.'),
-    message('nandini', 4, 'I was going to call, but Amma got there first.')
+    message('nandini', 4, 'You do not have to wait until Friday to call, you know.')
   ];
   assert.equal(videoCalls.getVideoCallInvitation(messages, 'lakshmi').dayIndex, 4);
   assert.equal(videoCalls.getVideoCallInvitation(messages, 'nandini').dayIndex, 4);
+});
+
+test('a vague mention of someone planning to call is not an invitation', () => {
+  const messages = [message('nandini', 4, 'I was going to call, but Amma got there first.')];
+  assert.equal(videoCalls.getVideoCallInvitation(messages, 'nandini'), null);
 });
 
 test('a newer non-invitation closes the previous invitation window', () => {
