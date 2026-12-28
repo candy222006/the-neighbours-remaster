@@ -109,13 +109,18 @@ test('phone launcher indicators reuse the existing unread and due-reminder sourc
 
 test('phone notifications and contacts navigate to their exact saved item', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  assert.match(main, /selectedPhoneTarget: \\{ tab: 'messages' \\| 'private' \\| 'feed' \\| 'calendar'; id: string \\} \\| null/);
-  for (const target of ['message.id', 'thread.id', 'post.id', 'reminder.id']) assert.ok(main.includes('targetId: ' + target));
-  assert.match(main, /selectedPhoneTarget = \\{ tab: notification.tab, id: notification.targetId \\}/);
-  assert.match(main, /element\\.dataset\\.phoneTarget === selectedPhoneTarget\\?\\.id/);
-  assert.match(main, /target\\.scrollIntoView\\(\\{ block: 'center', behavior: 'smooth' \\}\\)/);
-  assert.match(main, /selectedPhoneTarget = \\{ tab: 'private', id: contact\\.family \\? 'family-' \\+ contact\\.id : contact\\.id \\}/);
-  assert.match(main, /entry\\.dataset\\.phoneTarget = message\\.id/);
-  assert.match(main, /card\\.dataset\\.phoneTarget = post\\.id/);
-  assert.match(main, /card\\.dataset\\.phoneTarget = reminder\\.id/);
+  for (const expected of [
+    "selectedPhoneTarget: { tab: 'messages' | 'private' | 'feed' | 'calendar'; id: string } | null",
+    'targetId: message.id',
+    'targetId: thread.id',
+    'targetId: post.id',
+    'targetId: reminder.id, dayIndex: reminder.dayIndex',
+    'selectedPhoneTarget = { tab: notification.tab, id: notification.targetId }',
+    'element.dataset.phoneTarget === selectedPhoneTarget?.id',
+    "target.scrollIntoView({ block: 'center', behavior: 'smooth' })",
+    "selectedPhoneTarget = { tab: 'private', id: contact.family ? 'family-' + contact.id : contact.id }",
+    'entry.dataset.phoneTarget = message.id',
+    'card.dataset.phoneTarget = post.id',
+    'card.dataset.phoneTarget = reminder.id'
+  ]) assert.ok(main.includes(expected), 'phone navigation includes ' + expected);
 });
