@@ -66,7 +66,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Fri 19 Jun, morning | C2-19 | Ananya's home; Ananya | Two viable layout options and a clear professional recommendation, alongside the household's flexible plans around her husband's changing work travel. |
 | Fri 19 Jun, afternoon | C2-55 | Lake path; Ajja | Candy joins an established walk without creating an obligation. |
 | Fri 19 Jun, evening | C2-48 | Nayak home; Tara | Tara tests how an outside listener hears the transition, keeps her competitive spark, and decides to take one precise question to rehearsal. |
-| Sat 20 Jun, afternoon | C2-01 | Town square; eligible met residents | Existing shared-space opening anchor. |
+| Sat 20 Jun, morning | C2-65 | Morning market; Candy, vendors and visitors; Isha/Tara only if both known and present | Established Monsoon Welcome Market; distinct from the ordinary Tuesday market visit. |\n| Sat 20 Jun, afternoon | C2-01 | Town square; eligible met residents | Existing shared-space opening anchor. |
 | Sat 20 Jun, evening | C2-58 | Nayak home; Rohan | Earlier choice about a future group invitation; C2-26 later shows a more relaxed game with Candy. |
 | Sun 21 Jun, morning | C2-45 | Nayak home; Kavitha and Sandeep | Family availability and a written note; they check whether either can collect Tara after rehearsal without promising before checking work or her preference. |
 | Sun 21 Jun, afternoon | C2-54 | Kavya's Bakery; Kavya | Small-batch craft decision through a monsoon shower; she reads the dough and customer wait without promising an exact time. |
@@ -93,7 +93,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Sun 28 Jun, morning (alternate) | C2-41 | Shetty home; Deepa and Kabir | Optional household alternative to C2-28 morning; not an extra mandatory stop. |
 | Sun 28 Jun, afternoon | C2-28 afternoon segment | Square; Candy | Independent busy-view observation; can run even if the morning was missed. |
 | Sun 28 Jun, evening | C2-32 | Grandparents' veranda; Ajja and Ajji | Ordinary household close; preserve both grandparents' independent routines. |
-| Mon 29 Jun, evening | C2-64 | Grandparents' veranda and lane; Candy, Ajja, Ajji; known neighbours only when naturally present | Brief neighbourhood power cut creates an ordinary shared moment across verandas. No emergency, new duty or recurring event. |\n| After Sun 5 Jul | C2-14 | First-person date-boundary transition | Close the three-week slice using only recorded knowledge, including the C2-64 outage memory only if Candy attended it. |
+| Mon 29 Jun, afternoon | C2-66 | Town square; Candy; eligible known residents only if present | First ordinary follow-through to the selected C2-28 next step; use one matching outcome and preserve its provisional status. |\n| Mon 29 Jun, evening | C2-64 | Grandparents' veranda and lane; Candy, Ajja, Ajji; known neighbours only when naturally present | Brief neighbourhood power cut creates an ordinary shared moment across verandas. No emergency, new duty or recurring event. |\n| After Sun 5 Jul | C2-14 | First-person date-boundary transition | Close the three-week slice using only recorded knowledge, including the C2-64 outage memory only if Candy attended it. |
 
 **C2-04 optional window:** prefer Wednesday 17 June evening at the grandparents' home. Tuesday 16 June evening is already assigned to C2-56 and Friday 19 June evening to C2-48; those windows should not be displaced. Keep the plant-sharing scene optional; do not count it as a mandatory main-story scene.
 
@@ -547,3 +547,14 @@ The same batch removed 3,810 characters of repetition from C2-29, C2-25, C2-46 a
 ## Latest selected-path recount — 28 December 2026
 
 Verify game **#2962 passed** on commit `ebf2bee28fee0b5dbecc5db9e26ce1da5d23ede6`, including screenplay head `e9b188236c4b956740addaaf0622f4608d27cd54`: **736/736 tests**, story/relationship validation, TypeScript and Vite build passed. Current parser result: **51,823 shortest / 51,884 representative / 52,011 longest** across 40 required entries and seven major choices. Exclusions: 15 first-meeting recovery blocks / 866 words, one household-memory catalogue / 40 words, C2-22 presence fallback / 340 words, optional C2-41/C2-63 and author/continuity text. Isha-spoke-at-C2-22 path. Full-attendance/full-cast selected-path estimate, not measured runtime; at 240 WPM shortest is about 3 h 36 min and remains 20,177 words below the 72,000-word lower target.
+
+
+## Third-week expansion — 28 December 2026
+
+The campaign window now runs Monday 15 June–Sunday 5 July 2026, with C2-14 closing on Monday 6 July. This extension is intended to give the shared-space trial a real aftermath rather than ending immediately after the Sunday review.
+
+- **C2-65 — The market under the awnings:** Saturday 20 June morning at the established Monsoon Welcome Market. This is a festival scene, not a new event or system. It is distinct from C2-50's ordinary Tuesday market visit. Ramesh is familiar only if Candy attended C2-50; Isha/Tara appear together only if both are already known and naturally present. Their exchange remains friendship-only. C2-14 recalls the market only if Candy attended C2-65.
+- **C2-66 — The first follow-through:** Monday 29 June afternoon at the square. Select exactly one outcome from C2-28: small reversible bench move, notice visibility improvement, open patch deliberately left unassigned, or no change while waiting. If C2-28 was missed, show only the current visible state without claiming Candy knows the earlier choice. The scene is the first ordinary use of that limited step, not a second major choice or a permanent decision. Residents appear only when already known and present. C2-14 recalls the visit only if Candy attended C2-66.
+- **C2-64 — The lane without lights:** Monday 29 June evening at the grandparents' veranda and lane. A brief power cut provides a one-off ensemble glimpse. It is not an emergency or recurring event. The C2-20 model callback is gated by actual attendance.
+
+Do not let C2-65's festival replace the existing festival activity, and do not convert C2-66 into a daily monitoring obligation. The remaining third-week scenes must deepen consequences and character lives without adding filler or duplicating prior beats.
