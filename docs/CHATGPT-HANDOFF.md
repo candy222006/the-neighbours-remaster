@@ -1,3 +1,15 @@
+# Latest execution checkpoint — 28 December 2026 (60-entry route recount)
+
+- Route counter expanded from 40 to **60 required Chapter Two scenes**, including C2-64–C2-83. Test expectation updated to 60 entries and >65,000 shortest-path words; parser checks now assert C2-66/C2-71 matched outcomes and full-attendance conditional-prefix handling.
+- C2-66 and C2-71 each select the same C2-28 outcome branch as the original Sunday review; the route counter no longer counts all four alternatives in those follow-through scenes.
+- Exact route-counter output against current screenplay snapshot: **68,385 shortest / 68,436 representative / 68,587 longest**. Shortest ≈4 h 45 min at 240 WPM, still **3,615 words below** the 72,000-word lower target. Full-attendance/full-cast selected-path estimate, not measured playtime.
+- Exclusions: 18 first-meeting recovery blocks / 1,037 words; one household-memory catalogue / 40 words; C2-22 Candy-only fallback / 340 words; optional C2-04/C2-13/C2-41/C2-63 and C2-28 morning.
+- This exact script logic was evaluated against the exact screenplay snapshot; no GitHub CI or Node test run is claimed. CI/parser-test verification remains pending.
+- Story date boundary is Monday 6 July. Runtime date-boundary integration remains Mira-owned for the later integration phase; no Mira-owned runtime files were changed.
+- Continue Chapter Two only. Remaining gap must be closed through meaningful story progression, not repetitive filler. No merge/rebase, Chapter Three or Mira systems review.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (C2-83 Meera photo-essay pause)
 
 - Added C2-83, **“The folder she closes”** (Thursday 2 July evening). Meera keeps the monsoon photo essay private and unfinished for now; the title remains provisional and hers. Candy is not an editor or client, and this is not a romance milestone.
