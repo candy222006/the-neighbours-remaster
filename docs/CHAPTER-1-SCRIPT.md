@@ -404,10 +404,12 @@ She gives him a look. He steps aside to let me through the gate.
 
 A small, familiar argument begins and ends without either of them trying to win. I am not being welcomed like a stranger, but they are not pretending I know every part of their current life either.
 
-**[CALLBACK — use only the matching P01 motivation memory]**
-- **If `stay_motivation = grandparents`:** Saraswathi says there is no need to plan every evening with them; sitting together while the house carries on is enough.
-- **If `stay_motivation = neighbourhood`:** Srinivasa says he will point out the main road and the nearest shop, but the rest of the neighbourhood can introduce itself in its own time.
-- **If `stay_motivation = rhythm`:** Saraswathi says the house has its own pace and Candy does not need to learn it all on the first day.
+**[FUTURE CALLBACK SKETCH — NOT IMPLEMENTED IN THE CURRENT RUNTIME]**
+- **If `stay-motivation-grandparents` is later used:** Saraswathi could say there is no need to plan every evening with them; sitting together while the house carries on is enough.
+- **If `stay-motivation-neighbourhood` is later used:** Srinivasa could say he will point out the main road and the nearest shop, but the rest of the neighbourhood can introduce itself in its own time.
+- **If `stay-motivation-rhythm` is later used:** Saraswathi could say the house has its own pace and Candy does not need to learn it all on the first day.
+
+These lines are retained as future callback material only. The current runtime records one motivation flag and pays off the choice in the immediate prologue branch; no later scene currently reads these flags.
 
 **SARASWATHI:** ಬಾ, ಮೊದಲು ಒಳಗೆ ಬಾ. ದಾರಿಯಲ್ಲಿ ನಿಂತುಕೊಂಡೇ ಮಾತಾಡಬೇಡ. (Come inside first. Don't stand talking in the lane.)
 
@@ -1454,7 +1456,7 @@ Candy: *A week ago, these houses were just houses. Now I know a few names, a few
 
 Keep callbacks to one or two per playthrough. Do not turn dinner into a checklist of everything the player did.
 
-[CALLBACK — show exactly one short line from the P01 motivation; this is not a menu or an additional choice. Draft Kannada; final proofreading deferred.]
+[FUTURE CALLBACK PROPOSAL — NOT CURRENT RUNTIME: show at most one short line from the selected P01 motivation only if a later scene has a natural place for it. This is not a new menu or additional choice. Do not assume the callback appears in the current build.]
 - If stay_motivation = grandparents: **Saraswathi:** "ಈ ಸಲ ನಮ್ಮ ಜೊತೆ ಸಾಮಾನ್ಯ ದಿನಗಳನ್ನೂ ಕಳೆಯೋಕೆ ಆಯ್ತು. ಅದೇ ಚೆನ್ನಾಗಿದೆ." (This time we got to share the ordinary days too. That's what is nice.)
 - If stay_motivation = neighbourhood: **Srinivasa:** "You know more than the road now. You know where the shops are, and when the lane gets busy."
 - If stay_motivation = rhythm: **Saraswathi:** "You didn't have to decide what every day was for before it began."
