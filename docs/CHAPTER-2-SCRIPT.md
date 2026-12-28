@@ -1155,6 +1155,7 @@ She checks that the lens cap is back in her pocket, then lowers the camera. She 
 
 She closes the notebook. The square is still being used by people who have their own reasons for being there. Meera has not asked them to become part of her project, and I have not been asked to decide what the photograph should prove.
 
+As she puts the camera away, Meera mentions that she has another set of photographs at home, taken around town after the rain. They are personal work, not part of the square record or a client delivery. She plans to sort through them later that evening and says I can stop by if I am around; she is still deciding what the pictures are trying to say. I tell her I might. She leaves it as an open invitation, not an appointment I have to keep.
 
 **Continuity:** Meera's consent decision remains hers. The second image stays private unless a later explicit consent scene changes that status. This scene establishes the photographic method and ethical boundary only; C2-47 owns the later editorial selection and caption decision. No photograph implies resident approval, and no private conversation becomes public knowledge.
 
