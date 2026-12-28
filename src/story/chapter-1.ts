@@ -720,7 +720,7 @@ export const chapterOneStory: Story = {
     day: 'WEDNESDAY',
     period: 'NIGHT',
     next: 'wednesday-homecoming',
-    text: 'By the third evening, I have a few more landmarks in my head. The quiet path, the small square and the turns between them are beginning to feel less like directions and more like places.'
+    text: 'By the third evening, I have a few more landmarks in my head. The green strip, the junction and the turns between the houses are beginning to feel less like directions and more like places.'
   },
   'thursday-morning': {
     speaker: 'Saraswathi',
