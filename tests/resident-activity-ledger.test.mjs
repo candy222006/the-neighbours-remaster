@@ -134,3 +134,25 @@ test('conflicting multi-location resident entries are excluded while unambiguous
   assert.equal(state.records[0].status, 'busy');
   assert.equal(state.records[0].activity, 'Restocking shelves');
 });
+
+test('a resident schedule update refreshes the current window instead of keeping stale activity', async () => {
+  const ledger = await loadModuleGraph('src/world/resident-activity-ledger.ts');
+  const initial = [{
+    id: 'ananya', name: 'Ananya Rao', role: 'Interior designer',
+    locationId: 'square', activity: 'Coordinating community work', status: 'around'
+  }];
+  const changed = [{
+    id: 'ananya', name: 'Ananya Rao', role: 'Interior designer',
+    locationId: 'lane', activity: 'Organising the lane clean-up', status: 'around'
+  }];
+  let state = ledger.recordResidentActivityEntries(ledger.emptyResidentActivityState(), initial, 'MORNING', 12);
+  state = ledger.recordResidentActivityEntries(state, changed, 'MORNING', 12);
+  assert.equal(state.records.length, 1);
+  assert.equal(state.records[0].locationId, 'lane');
+  assert.equal(state.records[0].activity, 'Organising the lane clean-up');
+  state = ledger.recordResidentActivityEntries(state, [
+    ...changed,
+    { ...changed[0], locationId: 'square', activity: 'At the square' }
+  ], 'MORNING', 12);
+  assert.equal(state.records.length, 0);
+});
