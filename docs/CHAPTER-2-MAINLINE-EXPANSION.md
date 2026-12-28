@@ -1590,3 +1590,35 @@ The subsequent C2-63 no-slot correction is on screenplay commit `1f8bad82388f56c
 - Verify game **#2962 passed** on commit `ebf2bee28fee0b5dbecc5db9e26ce1da5d23ede6`, including screenplay head `e9b188236c4b956740addaaf0622f4608d27cd54`: **736/736 tests**, story/relationship validation, TypeScript and Vite build passed.
 - Route parser: **51,823 / 51,884 / 52,011** shortest/representative/longest across 40 required entries and seven major choices. Excludes 15 first-meeting recovery blocks / 866 words, one household-memory catalogue / 40 words, C2-22 presence fallback / 340 words, optional C2-41/C2-63 and author/continuity material. Selected-path estimate, not measured playtime. Shortest remains 20,177 words below the 72,000-word lower target.
 - Eleven-scene repetition consolidation: **12,117 characters**. Chapter Three remains untouched.
+
+
+## Next mainline expansion phase — after C2-14 closing audit — 28 December 2026
+
+The C2-14 close has now received a repetition/continuity pass. The next task is not to inflate every scene uniformly. The current verified selected-path baseline before the C2-14 trim was 51,823 / 51,884 / 52,011 words; the 72,000-word shortest-path floor remains unmet. Recount after the new edit before treating any number as current.
+
+### Expansion principles
+
+- Add only player-facing material that changes a relationship, reveals a new facet of an established character, advances an existing independent arc, or gives a meaningful lived experience of the town.
+- Prefer new action and interaction over additional narrator summaries. Do not repeat the shared-square debate, the same professional-boundary explanation, or the same "not a finished decision" caveat.
+- Keep the existing 40 required screenplay entries, seven major choices, scene windows, acquaintance/presence gates and callback rules intact unless a continuity audit proves a correction is necessary.
+- Do not add NPCs, locations, schedule periods, tasks, chores, systems, new romance routes or new major choices to solve the length gap. Optional C2-41/C2-63 remain excluded from the shortest-route target.
+- For each expanded scene, make the new material survive the shortest selected path. Do not count mutually exclusive alternatives twice or rely on optional attendance to reach the target.
+- Keep route branches comparably substantial where possible; a long preferred branch must not conceal a much shorter valid branch.
+- Keep all adult-romance content within already established adult routes and their approved chronology. Chapter Two's current Deepa/Kavitha scenes remain non-romantic; no intimacy is to be inserted into household/family scenes.
+
+### Candidate expansion order
+
+1. **C2-48 / C2-37 — Tara's rehearsal arc:** add a distinct practical rehearsal problem and a clearer emotional progression from private perfectionism to asking the group one useful question. Do not repeat the existing two-recording discussion or decide the group's final arrangement for them.
+2. **C2-53 — Devika outside work:** deepen her personal evening and dry humour through a new, concrete interaction that is not another legal-boundary explanation. Keep Candy a guest, not a confidant-by-default, adviser or caretaker.
+3. **C2-59 / C2-61 — Meera's three separate work modes:** clarify the difference between commissioned work, shared-space documentation and her personal photo essay through distinct actions, not another consent lecture or repeated client-scope explanation. Preserve her ownership of the photographs and the right to leave the essay unfinished.
+4. **C2-51 / C2-46 — Ananya's design progression:** add a concrete client-use test or consequence that moves beyond the already established chair/route/lamp diagnosis. Keep her family responsibilities and professional boundaries present without turning Candy into a client or assistant.
+5. **C2-26 / C2-58 — Rohan's friendship:** enrich the shared activity with a specific reciprocal moment and show his independent interests without creating a recurring game-night obligation or a new group event.
+6. **C2-55 / C2-62 / C2-32 — Ajja, Ajji and family life:** add ordinary, character-specific moments that show their lives continuing independently; avoid turning Ajja into a source of polished maxims or repeating the existing travel-memory and gravity exchanges.
+7. **C2-42 / C2-45 / C2-60 — Shetty and Nayak household depth:** use Deepa's school-administrator perspective, Kavitha's teaching and Sandeep's work only where a fresh, concrete detail advances their own lives. Keep Isha and Tara friendship-only and Kabir age-appropriate.
+8. **C2-16 / C2-52 / C2-54 / C2-56 — town texture:** add distinct lived encounters only where a scene currently needs a missing interaction; do not add more generic customer exchanges or repeat shopkeeper hospitality.
+
+This is an editorial sequence, not a word quota per scene. Each candidate must pass a duplication check against the full master screenplay before prose is added. Recount the shortest route after each coherent batch. If the shortest path remains below target, continue only where a real character/story gap remains; never pad to a number.
+
+### Immediate next scene
+
+Begin with C2-48's Tara arc only after comparing it line by line with C2-37 and the existing C2-48 rehearsal consolidation. If the new material would repeat the group's transition test or her decision to stop revising alone, skip C2-48 and move to C2-53 instead. No Chapter Three or systems work begins during this phase.
