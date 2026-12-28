@@ -4864,16 +4864,161 @@ If an eligible resident was present, I step away while the conversation continue
 
 **Continuity:** C2-12 is the existing second major shared-space choice. Lead priority is Ananya, then Meera, then Devika, but only among residents Candy has already met who are actually present. Pair dialogue requires both residents to be known and present. If none are eligible, keep the entire scene Candy-only and treat his choice as a private perspective that does not change the residents' next step. Household callbacks require their actual flags and must not imply optional-scene attendance. The selected resident-led outcome is reflected later by C2-14 only when Candy was present for and heard it; do not announce a final permanent layout here. Missing optional scenes must never be described as attended.
 
-## C2-14 — The week turns over
+## C2-64 — The lane without lights
 
-**Provisional window:** Monday 29 June, date boundary after Sunday 28 June.  
+**Provisional window:** Monday 29 June, evening.  
+**Location:** Grandparents' veranda and the lane between the principal homes.  
+**Cast:** Candy, Ajja and Ajji; neighbours appear only if Candy has already met them and they are naturally present outside their homes.  
+**Mainline role:** Give the neighbourhood an ordinary shared moment outside the square discussion. A brief power cut changes the evening rhythm without becoming an emergency, a quest or a new system. The scene is about people being near one another without needing a meeting or a reason to organise anything.
+
+The fan stops first.
+
+I notice because the room becomes quiet in a way it usually isn't. The refrigerator gives a short click, the light above the dining table goes out, and the house settles into the damp evening air.
+
+Ajji looks towards the ceiling.
+
+**AJJI:** Ayyo. Just when I was about to serve.
+
+Ajja reaches for the small rechargeable lamp on the shelf. He checks its switch, then places it on the table where the light can reach the kitchen entrance.
+
+**AJJA:** At least this one was charged.
+
+**AJJI:** Because I reminded you yesterday.
+
+**AJJA:** I was going to say that.
+
+She gives him a look that makes the answer unnecessary.
+
+I check my phone. There is no signal problem and no message explaining the cut. The lane outside is still visible through the open windows, but the usual electric lights have disappeared. A scooter passes slowly at the far end. Someone calls out to ask whether the power has gone in the next house too.
+
+**VOICE FROM THE LANE:** Current gone?
+
+**AJJA:** Looks like it.
+
+A reply comes from farther down the road. The outage seems to cover more than one house, but nobody sounds worried. It is an inconvenience, not an emergency.
+
+Ajja opens the veranda door wider. The air outside is warmer than the room had been, though a faint breeze moves through the trees. I carry the lamp to the veranda and set it on the low table. The light makes a small circle around the chairs and leaves the garden beyond it in shadow.
+
+Across the lane, the Shetty house has a rechargeable lantern on its veranda. If I have met Deepa and she is outside, she is checking that the light reaches the steps rather than shining into the road. Kiran is nearby, making sure the extension lead from their backup lamp is not stretched across the walking space. Kabir stands behind the light, turning his hands into shapes on the wall.
+
+**KABIR:** Look. This one is a bus.
+
+The shadow has a long front and a square roof. It moves across the wall, stops, then moves again.
+
+**DEEPA:** A bus that keeps changing direction.
+
+**KABIR:** It's looking for the stop.
+
+If Candy attended C2-20, the model-town question is familiar. Kabir says he has moved the waiting figure away from the turning space, but he is not sure whether the stop should be beside the road or closer to the building. If Candy missed C2-20, Kabir only says he is still deciding where the people in his model should wait. Do not imply Candy has seen the earlier model.
+
+Kiran looks at the shadow and then at the cardboard town visible through the open doorway.
+
+**KIRAN:** You can change it again tomorrow. It doesn't have to be solved tonight.
+
+**KABIR:** I know.
+
+He moves the shadow bus across the wall once more. It disappears when Deepa shifts the lamp to make room for someone passing along the veranda.
+
+At the Nayak house, another lamp comes on near the front window. If Candy has met Kavitha and she is outside, she is holding a small torch while Sandeep brings a second rechargeable light from inside. Rohan points his phone towards the veranda ceiling, and Tara tells him he is wasting battery on a place that already has a lamp.
+
+**TARA:** You're going to have two percent left before the power comes back.
+
+**ROHAN:** I'm providing atmosphere.
+
+**KAVITHA:** Provide it without blinding everyone.
+
+Rohan lowers the phone. Sandeep laughs and sets the second lamp on the ledge. The family settles into the temporary arrangement without making a production of it.
+
+The darkness makes ordinary sounds travel farther. A gate clicks shut. Someone moves a chair. A pressure pump starts somewhere beyond the lane, then stops. The houses are still separate, each with its own evening, but for a few minutes the verandas are visible to one another.
+
+If Candy has met Meera and she is naturally outside, she appears at the edge of her veranda with a small battery light. Her camera bag stays inside.
+
+**MEERA:** I thought about taking a picture. Then I realised I'd spend the whole evening trying to make the darkness look interesting.
+
+**CANDY:** Isn't that your job?
+
+**MEERA:** Only when I choose it. Sometimes I want to sit down and let the evening be an evening.
+
+She looks towards the trees, where the last of the daylight has not quite disappeared.
+
+**MEERA:** Also, every window would turn into a bright rectangle. It would look like a photograph about power cuts, not the people who are actually here.
+
+She does not take out her camera. The light stays on the veranda table, and the conversation moves on.
+
+If Candy has met Ananya and she is outside, a warm light is visible from her front room. She steps to the veranda after making sure the children stay away from the wet edge of the steps. One of them is holding a paper shape against the wall; she asks them to keep it away from the lamp.
+
+**ANANYA:** We were in the middle of something important.
+
+**CANDY:** What was it?
+
+**ANANYA:** Apparently, a bridge that can survive a flood. The electricity has interrupted the engineering department.
+
+She glances back into the house. The children continue arguing about where the paper supports should go. Ananya does not ask Candy to help or explain the project. She simply smiles at the noise and returns to the veranda.
+
+If Candy has met Devika and she is outside, a small reading light is visible on her balcony. She has brought a book out rather than trying to read by the phone.
+
+**DEVIKA:** I was at the interesting part.
+
+**CANDY:** Bad timing.
+
+**DEVIKA:** Excellent timing, actually. The book was beginning to take itself too seriously.
+
+She closes it with one finger marking the page. The joke is dry enough that she does not need to smile for it to land.
+
+The conversations are short. Nobody gathers everyone into one group or asks what should be done about the outage. People check that the steps are visible, make room for one another and return to whatever they were doing. A few greetings cross the lane. Someone offers to bring another lamp if a house needs one; the offer is accepted with a thanks, not turned into a rota.
+
+Ajji brings a steel tumbler of water to the veranda and places it beside me.
+
+**AJJI:** Don't sit here and forget to drink.
+
+**CANDY:** I won't.
+
+**AJJI:** You say that as if I haven't met you.
+
+Ajja shifts his chair a little so the lamp lights both seats. He watches the lane for a moment.
+
+**AJJA:** When I was young, people used to come outside during a power cut. Not every time. Only if the weather was decent.
+
+**CANDY:** And you all talked until it came back?
+
+**AJJA:** Sometimes. Sometimes everyone complained and went inside again.
+
+He takes a sip of water.
+
+**AJJA:** We had fewer things to check on a phone. That doesn't mean every conversation was better.
+
+I laugh. His phone is on the table beside the lamp, unused. The lane carries on around us, with the same small sounds and pauses that had been there before the lights went out.
+
+A little later, the electricity returns. The fan starts with a low mechanical hum. The lights come back in the houses one by one, not all at once. The verandas become ordinary again. Kabir's bus shadow disappears. Rohan's phone screen goes dark. Meera picks up her lamp and takes it inside. Devika opens her book at the marked page. Ananya calls the children back from the doorway.
+
+Ajji lifts the empty tumbler.
+
+**AJJI:** Good. Now I can serve dinner properly.
+
+**AJJA:** The lamp did a good job.
+
+**AJJI:** The lamp didn't cook anything.
+
+She goes inside. Ajja follows after folding the newspaper he had brought out. I remain on the veranda for another moment, listening to the fan and the distant sound of a scooter turning into the next lane.
+
+The power cut has not changed anyone's plans. Nobody has become closer because the lights went out, and nobody has been given a new responsibility. I have simply seen a few minutes of the neighbourhood that usually happen behind lit windows: a family finishing a game, someone choosing not to work, someone trying to read, someone waiting for dinner.
+
+When I go inside, the lamp is still on the table. Ajji tells me to switch it off before I forget. I do.
+
+**Continuity and consequence:** This is a one-off atmospheric scene, not a recurring power-outage event or new simulation system. Residents appear only when already known to Candy and naturally present. The C2-20 callback is conditional on actual attendance; the scene must not grant that memory otherwise. No repair, emergency, new relationship flag, household duty, group event or player task is created.
+
+---
+
+## C2-14 — The next week begins
+
+**Provisional window:** Monday 6 July, date boundary after Sunday 5 July.  
 **Location:** Candy's room and the grandparents' home.  
 **Cast:** Candy; no NPC event is required.  
-**Mainline role:** Close the two-week slice without manufacturing a finale. The date changes, but the neighbourhood continues. Candy carries forward what he actually experienced and leaves the decisions he did not witness with the people who made them.
+**Mainline role:** Close the three-week slice without manufacturing a finale. The date changes, but the neighbourhood continues. Candy carries forward what he actually experienced and leaves the decisions he did not witness with the people who made them.
 
-Monday, 29 June.
+Monday, 6 July.
 
-The date has moved on. The last two weeks were made of small things: doors opening, plans changing, people disagreeing and then carrying on with their day. Some conversations lasted only a few minutes; others stayed with me after I had gone home. A few things remain unsettled, but the town has not stopped because of that.
+The date has moved on. The last three weeks were made of small things: doors opening, plans changing, people disagreeing and then carrying on with their day. Some conversations lasted only a few minutes; others stayed with me after I had gone home. A few things remain unsettled, but the town has not stopped because of that.
 
 I think about the square. If I completed C2-12 with at least one eligible resident present and heard the resident-led discussion, I remember the next step that followed my choice. If I kept the clear path as the first priority, I remember that the residents chose to examine the route with the bench occupied; I do not assume the layout was already changed or proven easier. If I prioritised the shaded sitting place, I remember that the residents kept the shaded seat as part of the temporary trial while leaving the route open for further observation. If I asked to compare both layouts on different days, I remember that the residents kept the alternatives open and chose ordinary use over treating one afternoon as a final answer. If I stayed out of the decision, I remember that the residents kept the arrangement temporary and made their next step without relying on my preference. If I completed C2-12 as a Candy-only observation because no eligible resident was present, I remember only my own private preference and the temporary arrangement I saw; I do not claim the residents heard me or changed their next step. If I missed C2-12, I do not claim to know which next step the residents chose.
 
