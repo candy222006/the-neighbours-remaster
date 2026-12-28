@@ -813,3 +813,8 @@ C2-26 now includes a short exchange about Candy having stopped a mobile game he 
 ## C2-01/C2-12 presence-gated lead correction — 28 December 2026
 
 The screenplay's earlier neutral-Ananya fallback conflicted with the chapter's attendance rule. Both shared-space anchors now choose a lead only from residents Candy has already met who are actually present. If no eligible resident is present, the scene remains Candy-only; the existing major choice records Candy's private perspective and does not imply he communicated it or changed the residents' next step. Resident dialogue, paired exchanges and post-choice outcomes are omitted on that path. C2-14 now distinguishes a completed Candy-only C2-12 observation from a resident-led discussion, so it cannot claim Candy heard a decision he did not witness. The seven major choice moments remain unchanged.
+
+
+## C2-14 Arjun sibling-message addition — 28 December 2026
+
+The date-boundary close now includes a short text exchange with Arjun about Candy having stopped a familiar mobile game. Arjun teases him, then gives a simple, non-prescriptive response: Candy does not need to replace the old habit immediately. This brings Candy's older brother into the chapter naturally, supports their established easygoing relationship, and ties the gaming thread back to C2-26 without making Arjun physically present, promising a family visit, or creating a new activity, schedule or obligation. The exchange does not consume another daily period or change the date-boundary structure.
