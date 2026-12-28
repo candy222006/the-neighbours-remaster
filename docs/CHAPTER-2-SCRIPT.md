@@ -4382,6 +4382,8 @@ He says it more to himself than to me. Then he puts the phone away and asks whet
 **Cast:** Meera; Candy.  
 **Mainline role:** Show Meera's independent freelance work through a concrete scope decision. The scene focuses on what the client commissioned, what the new request would require, and how Meera protects the quality of the original delivery.
 
+**First-meeting recovery:** If Candy has not met Meera before this visit, she introduces herself naturally before showing the client message: **MEERA:** I'm Meera. I take photographs for work, mostly freelance. I think I've seen you around the green path, but we haven't properly met. You're staying with your grandparents, right? Set the existing `met-meera` flag and first-meeting memory; do not replay this introduction if Candy already knows her.
+
 Meera is standing near the low wall with her camera bag open beside her. Her phone vibrates. She reads the message, then checks the date on the original assignment in her notebook.
 
 **MEERA:** I thought this job was finished.
