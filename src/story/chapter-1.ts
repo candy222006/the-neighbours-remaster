@@ -356,16 +356,16 @@ export const chapterOneStory: Story = {
     ]
   },
   "tuesday-breakfast-help": {
-    speaker: "Saraswathi", background: "living-room", day: "TUESDAY", period: "MORNING", next: "tuesday-lane",
-    text: "ayyo, ninu sahaya maadtiya? sari, ee dabbige svalpa tindi haaku. I’m sending a small parcel to your aunt later, so the kitchen is already in a state. She asks whether I slept comfortably, then remembers the fan made a noise last night and insists she will ask someone to look at it. I tell her it was fine. 'neevu banda mele manege matte svalpa gaddala bandide,' she says, sounding pleased rather than inconvenienced. She wraps the parcel in newspaper and tells me not to forget the shopping list."
+    speaker: "Narration", background: "living-room", day: "TUESDAY", period: "MORNING", next: "tuesday-lane",
+    text: "'Ayyo, ninu sahaya maadtiya? Sari, ee dabbige svalpa tindi haaku.' I put a few snacks into the tin while Ajji wraps the parcel she is sending to my aunt. She asks whether I slept comfortably. When I say I did, she mentions that the fan made a noise last night and says she will ask someone to look at it. 'neevu banda mele manege matte svalpa gaddala bandide,' she says, sounding pleased rather than inconvenienced. She folds the parcel in newspaper, then hands me the shopping list and reminds me not to forget it."
   },
   "tuesday-breakfast-chat": {
-    speaker: "Saraswathi", background: "living-room", day: "TUESDAY", period: "MORNING", next: "tuesday-lane",
-    text: "She places dosa and chutney on the table and sits for a moment instead of immediately returning to the kitchen. 'ivattu horage hodare angadiyinda kottambari kuda tandubidu. But don't buy too much; the bunches are enormous this week.' I ask whether she needs anything else. She thinks, names two things, forgets one, then remembers it just as I stand up. 'ayyo, sakkare! See, this is why I write lists.' She slides the paper towards me with a small smile."
+    speaker: "Narration", background: "living-room", day: "TUESDAY", period: "MORNING", next: "tuesday-lane",
+    text: "Ajji puts dosa and chutney on the table, then sits for a moment instead of returning straight to the kitchen. 'ivattu horage hodare angadiyinda kottambari kuda tandubidu. But don't buy too much; the bunches are enormous this week.' I ask whether she needs anything else. She names two things, forgets one, then remembers it just as I stand up. 'Ayyo, sakkare! See, this is why I write lists.' She slides the paper towards me with a small smile."
   },
   "tuesday-shop-followup": {
-    speaker: "Shopkeeper", background: "shop", day: "TUESDAY", period: "MORNING", next: "tuesday-tea",
-    text: "He gathers the things from the shelf without asking me to repeat the list. “nimma ajji yavaglu idee brand tagootaare. Last time she said the packet was smaller. I told her everything is getting smaller except the price.” He weighs the coriander, shakes off the loose leaves and adds a little extra. I ask whether he has been here long. “nanna tande shurumaadiddu. I was shorter than that counter when I first started helping.” He taps the wooden edge as if it were an old friend. He remembers when the shop sold fewer packaged goods and more things weighed out by hand. The shelves have changed, but the old wooden counter has not. “People come in for one thing and remember three more while they are standing here. That is why I keep a pencil behind the register.” He writes Ajji’s usual items on a small slip, folds it and puts it beside the till. “Next time, bring this. I will still ask what you forgot.”"
+    speaker: "Narration", background: "shop", day: "TUESDAY", period: "MORNING", next: "tuesday-tea",
+    text: "He gathers the things from the shelf without asking me to repeat the list. 'nimma ajji yavaglu idee brand tagootaare. Last time she said the packet was smaller. I told her everything is getting smaller except the price.' He weighs the coriander, shakes off the loose leaves and adds a little extra. I ask whether he has been here long. 'nanna tande shurumaadiddu. I was shorter than that counter when I first started helping.' He taps the wooden edge as if it were an old friend. The shop used to sell fewer packaged goods and more things weighed out by hand. The shelves have changed, but the old wooden counter has not. 'People come in for one thing and remember three more while they are standing here. That is why I keep a pencil behind the register.' He writes Ajji’s usual items on a small slip, folds it and puts it beside the till. 'Next time, bring this. I will still ask what you forgot.'"
   },
   "tuesday-regulars-chat": {
     speaker: "Narration", background: "tea-stall", day: "TUESDAY", period: "MORNING", next: "tuesday-ananya",
@@ -373,7 +373,7 @@ export const chapterOneStory: Story = {
   },
   "tuesday-ananya-open": {
     speaker: "Ananya", background: "ananya-garden", day: "TUESDAY", period: "MORNING",
-    text: "'Candy, right? I’m Ananya. I think I saw you when you were much shorter and very serious about the biscuit tin.' She shifts a parcel of potting mix against her hip. 'I’m trying to finish this before I have to leave for school pickup. The garden has chosen today to demand attention.' She says it with the weary affection of someone negotiating with a familiar, slightly unreasonable housemate.",
+    text: "'Candy, right? I’m Ananya. I think I saw you when you were much shorter and very serious about the biscuit tin. I’m trying to finish this before I have to leave for school pickup. The garden has chosen today to demand attention.'"
     choices: [
       { label: 'Ask what she is trying to grow.', next: 'tuesday-ananya-garden-chat' },
       { label: 'Ask whether interior design keeps her this busy.', next: 'tuesday-ananya-work-chat' },
@@ -382,7 +382,7 @@ export const chapterOneStory: Story = {
   },
   "tuesday-ananya-brief": {
     speaker: "Ananya", background: "ananya-garden", day: "TUESDAY", period: "MORNING",
-    text: "'Candy, okay. Nice to meet you properly.' She gives a quick nod, keeping one hand on the parcel so it does not slide. 'I’m in the middle of a small garden emergency, so forgive me if I’m not very sociable today. ee gidagalige timing sense illa.' A leaf has caught on her sleeve; she notices it and brushes it away.",
+    text: "'Candy, okay. Nice to meet you properly. I’m in the middle of a small garden emergency, so forgive me if I’m not very sociable today. ee gidagalige timing sense illa.'"
     choices: [
       { label: 'Ask what happened to the plants.', next: 'tuesday-ananya-garden-chat' },
       { label: 'Ask whether she works from home often.', next: 'tuesday-ananya-work-chat' },
@@ -391,7 +391,7 @@ export const chapterOneStory: Story = {
   },
   "tuesday-ananya-task": {
     speaker: "Ananya", background: "ananya-garden", day: "TUESDAY", period: "MORNING",
-    text: "She sets the parcel down and checks the soil near a row of pots. 'idakke neeru haakidre saaku anta anistu, but apparently I nearly drowned it.' Her phone lights up on the veranda table. She glances at the message, smiles to herself and turns it face down again. 'I can add you to the lane WhatsApp group if you want. Mostly water-supply notices and parcels delivered to the wrong house. Useful, occasionally noisy.' She leaves the phone in her hand and waits for my answer. 'Anyway, welcome back to the lane. If you need directions, ask Ajja. If you need the actual current version, ask someone under forty.' She laughs, then returns to the plants.",
+    text: "'idakke neeru haakidre saaku anta anistu, but apparently I nearly drowned it. I can add you to the lane WhatsApp group if you want. Mostly water-supply notices and parcels delivered to the wrong house. Useful, occasionally noisy. Anyway, welcome back to the lane. If you need directions, ask Ajja. If you need the actual current version, ask someone under forty.'"
     choices: [
       { label: 'Sure, add me.', next: 'tuesday-ananya-group-joined', effects: [{ flag: 'joined-lane-group' }] },
       { label: 'Maybe later. I’ll ask if I need it.', next: 'tuesday-end' }
@@ -502,12 +502,12 @@ export const chapterOneStory: Story = {
     text: 'nanage angadi ashtu nenapilla. adare biscuit matra khandita nenapirutte.'
   },
   'tuesday-shopkeeper-directions': {
-    speaker: 'Shopkeeper',
+    speaker: "Narration",
     day: 'TUESDAY',
     period: 'MORNING',
     background: 'shop',
     next: 'tuesday-shop-followup',
-    text: 'The shopkeeper laughs and points down the junction. “chaha angadi allee ide. ketli saddu keelisutte.”'
+    text: "He laughs and points down the junction. 'chaha angadi allee ide. ketli saddu keelisutte.' I follow the direction with my eyes; the kettle's hiss is already audible from the corner."
   },
   'tuesday-tea': {
     speaker: 'Tea-stall owner',
@@ -543,12 +543,12 @@ export const chapterOneStory: Story = {
     ]
   },
   'tuesday-ananya-bye': {
-    speaker: 'Ananya',
+    speaker: "Ananya",
     day: 'TUESDAY',
     period: 'MORNING',
     background: 'ananya-garden',
     next: 'tuesday-ananya-task',
-    text: 'chennagide. aramagi hondikollu. Take your time, okay? iga svalpa kelasa ide, matte sigona. She shifts the parcel in her arms and gives me a friendly smile. No long introduction, no awkward attempt to keep me there.'
+    text: "chennagide. aramagi hondikollu. Take your time, okay? iga svalpa kelasa ide, matte sigona."
   },
   'tuesday-end': {
     speaker: 'Narration',
