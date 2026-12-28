@@ -1,3 +1,15 @@
+# Latest execution checkpoint — 29 December 2026 (late Chapter Two acquaintance recovery)
+
+- Added first-meeting recovery to C2-21 and C2-80 for Kiran, using existing `met-kiran-shetty` and first-meeting memory. C2-21 recovers him if C2-44/C2-20 were missed; C2-80 recovers him if C2-21 was missed as well.
+- Added C2-81 recovery for Sandeep if C2-45 was missed, using the existing resident acquaintance record; no new persistent route flag.
+- Corrected C2-79's Nikhil greeting: the familiar "Same table?" exchange now requires C2-52 attendance; otherwise Nikhil introduces himself as the café owner without a persistent route flag.
+- C2-78 Kabir recovery was added in the previous checkpoint if C2-20 and optional C2-41 were both missed, using existing `met-kabir`.
+- Screenplay commit: `38bc72d533af22a4f632da1d63937e0528a8912c`; test commit: `ebaf796e957a4892c49876c954c2a2b9de0d6f3c`. Added regression assertions in `tests/chapter-two-route-count.test.mjs`.
+- Four new recovery blocks add **232 author-only words**; total first-meeting exclusions are now **23 blocks / 1,331 words**. Selected-path arithmetic estimate remains **72,036 / 72,087 / 72,238**. No fresh parser run, Node test-runner invocation, CI result or measured playthrough is claimed.
+- Continue Chapter Two continuity/progression audit only. No Chapter Three, Mira systems review, merge/rebase or APK work.
+
+---
+
 # Latest execution checkpoint — 29 December 2026 (C2-78 Kabir recovery)
 
 - Added first-meeting recovery to C2-78 if Candy missed both C2-20 and optional C2-41. Kabir introduces himself before showing the movable bus-stop card and sets the existing `met-kabir` flag/first-meeting memory. If either earlier scene was attended, omit the introduction.
