@@ -25,6 +25,19 @@ const activities: Record<string, PersonalActivityEvent> = {
       { label: 'Help organise the supplies and water for everyone.', response: 'You sort the gloves, bags and drinking water so people can take what they need without interrupting the work. A neighbour brings an extra crate from home, and the small group settles into an easy rhythm.', flag: 'ananya-lane-cleanup-supplies' }
     ]
   },
+  'private-time': {
+    id: 'private-time',
+    title: 'Private Time',
+    category: 'personal',
+    text: 'You have a little time to yourself. There is no schedule to keep and nothing you need to prove; this is simply an optional private routine.',
+    choices: [
+      {
+        label: 'Spend a little private time.',
+        response: 'You take a little time for yourself, without turning it into an obligation.',
+        flag: 'private-time-routine-session'
+      }
+    ]
+  },
   'computer-time': {
     id: 'computer-time',
     title: 'A little time at the computer',

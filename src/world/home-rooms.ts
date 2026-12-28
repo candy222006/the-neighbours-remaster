@@ -1,4 +1,4 @@
-export type HomeActionId = 'inspect' | 'computer' | 'phone' | 'rest' | 'cook' | 'listen' | 'sit';
+export type HomeActionId = 'inspect' | 'computer' | 'phone' | 'rest' | 'cook' | 'listen' | 'sit' | 'private-time';
 
 export type HomeRoomAction = {
   id: HomeActionId;
@@ -68,7 +68,7 @@ export const HOME_ROOMS: HomeRoom[] = [
     description: 'Your room is quiet and familiar. The desk is near the window, the bed is still unmade, and a few things have been left exactly where you put them.',
     hotspots: [
       { id: 'bedroom-desk', name: 'The desk and computer', detail: 'The computer is ready to wake. Your desk has enough room for a personal project, a little browsing or sorting through files.', x: 68, y: 58, actions: [{ id: 'computer', label: 'SIT AT THE COMPUTER' }] },
-      { id: 'bedroom-bed', name: 'The bed', detail: 'The sheets are slightly rumpled. You could lie down and let the next part of the day arrive without rushing it.', x: 28, y: 69, actions: [{ id: 'rest', label: 'REST UNTIL THE NEXT PERIOD' }] },
+      { id: 'bedroom-bed', name: 'The bed', detail: 'The sheets are slightly rumpled. You could lie down and let the next part of the day arrive without rushing it. Your bedroom is also a private place to spend a little time on your own, whenever you choose.', x: 28, y: 69, actions: [{ id: 'rest', label: 'REST UNTIL THE NEXT PERIOD' }, { id: 'private-time', label: 'PRIVATE TIME' }] },
       { id: 'bedroom-phone', name: 'Your phone', detail: 'Your phone is within reach. There may be messages waiting, or you can check the contacts you have collected so far.', x: 47, y: 49, actions: [{ id: 'phone', label: 'PICK UP YOUR PHONE' }] },
       { id: 'bedroom-wardrobe', name: 'The wardrobe', detail: 'Your clothes are arranged well enough. A familiar shirt hangs near the front, ready for the next time you head out.', x: 82, y: 34, actions: [{ id: 'inspect', label: 'OPEN THE WARDROBE' }] }
     ]

@@ -34,6 +34,7 @@ import { BOAT_TRIPS, purchaseBoatTrip } from './world/boating';
 import { getTownPresence } from './story/routines';
 import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople, currentWorldDay, currentWorldPeriod, isPublicPlaceOpen, normalizeWorldState, peopleAt, performDailyActivity, reconcileWorldCalendar, retainDailyActivityFlags, travelToPlace, WORLD_DAYS } from './world/daily-loop';
 import { applyPersonalActivityCompletionFlags, getPersonalActivityEvent, retainPersonalActivityFlags } from './world/personal-activities';
+import { getPrivateTimeSummary, recordPrivateTimeSession, retainPrivateTimeState } from './world/private-time';
 import { getObjectiveStatus, getScheduledObjectivesForDay, retainObjectiveFlags, transitionObjective } from './world/objectives';
 import { OBJECTIVES } from './world/objective-content';
 import { townLocations } from './world/places';
@@ -2419,15 +2420,15 @@ function restoreSave(raw: string): boolean {
 
     const restoredWorld = reconcileWorldCalendar(normalizeWorldState(candidate.world));
     const rawFlags = Array.isArray(candidate.flags)
-      ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-notebooks:v1:') || flag.startsWith('computer-spreadsheets-state:') || flag.startsWith('computer-email-state:') || flag.startsWith('computer-device-handoffs:v1:') ? 50000 : flag.startsWith('harbour-days-state:') ? 12000 : flag.startsWith('computer-note:') ? 12000 : flag.startsWith('phone-reminder:v1:') ? 512 : 100)))]
+      ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-notebooks:v1:') || flag.startsWith('computer-spreadsheets-state:') || flag.startsWith('computer-email-state:') || flag.startsWith('computer-device-handoffs:v1:') ? 50000 : flag.startsWith('harbour-days-state:') ? 12000 : flag.startsWith('computer-note:') ? 12000 : flag.startsWith('phone-reminder:v1:') ? 512 : flag.startsWith('private-time-state:v1:') ? 4096 : 100)))]
       : [];
     const retainedFlags = retainLearningProgressFlags(rawFlags, retainComputerWebReadFlags(rawFlags, [...rawFlags.slice(0, 500), ...rawFlags.filter(flag => flag.startsWith('phone-reminder:v1:') || flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-notebooks:v1:') || flag.startsWith('computer-spreadsheets-state:') || flag.startsWith('computer-email-state:') || flag.startsWith('computer-device-handoffs:v1:') || flag.startsWith('computer-note:') || flag.startsWith('harbour-days-state:') || flag.startsWith('computer-workspace-pin:'))]));
     const retainedActivityFlags = retainFestivalActivityFlags(
       rawFlags,
-      retainPersonalActivityFlags(
+      retainPrivateTimeState(rawFlags, retainPersonalActivityFlags(
         rawFlags,
         retainDailyActivityFlags(rawFlags, retainObjectiveFlags(rawFlags, retainedFlags, OBJECTIVES))
-      )
+      ))
     );
     const restoredFlags = retainFreelanceCompletionFlags(rawFlags, retainComputerTaskFlags(rawFlags, migrateAnanyaChapterFlags(retainHomeInspectionFlags(rawFlags, retainNeighbourHomeCriticalFlags(rawFlags, retainedActivityFlags, restoredWorld.dayIndex)), relationshipFor('ananya'))), restoredWorld.dayIndex);
     state = {
@@ -3967,6 +3968,13 @@ function performHomeAction(actionId: HomeHotspot['actions'][number]['id'], hotsp
   if (actionId === 'phone') {
     $('#home-exploration-modal').hidden = true;
     openPhone();
+    return;
+  }
+
+  if (actionId === 'private-time' && room.id === 'bedroom') {
+    $('#home-exploration-modal').hidden = true;
+    const event = getPersonalActivityEvent('private-time');
+    if (event) openPersonalActivity(event);
     return;
   }
 
@@ -5997,7 +6005,26 @@ function renderComputerFile(container: HTMLElement, file: typeof COMPUTER_FILES[
 function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true): void {
   $('#personal-activity-title').textContent = event.title;
   const isFamilyCall = event.id === 'family-call';
-  $('#personal-activity-context').textContent = isFamilyCall ? 'PHONE · FAMILY CALL' : 'CANDY · PERSONAL TIME';
+  const isPrivateTime = event.id === 'private-time';
+  const privateSummary = isPrivateTime
+    ? getPrivateTimeSummary(state.flags, state.world.dayIndex * 4 + state.world.periodIndex)
+    : null;
+  const privateLastSession = privateSummary?.lastSessionPeriod;
+  const displayedLastSession = privateLastSession === null || privateLastSession === undefined ? null : Math.max(0, privateLastSession - 1);
+  const privateLastSessionLabel = displayedLastSession === null
+    ? 'Never'
+    : 'Week ' + (Math.floor(displayedLastSession / 28) + 1) + ' · ' + WORLD_DAYS[Math.floor(displayedLastSession / 4) % 7] + ' · ' + ['MORNING', 'AFTERNOON', 'EVENING', 'NIGHT'][displayedLastSession % 4];
+  const activityText = isPrivateTime && privateSummary
+    ? 'PRIVATE ROUTINE SUMMARY\nLast session: ' + privateLastSessionLabel
+      + '\nTotal sessions: ' + privateSummary.totalSessions
+      + '\nSessions in the last 7 days: ' + privateSummary.sessionsLast7Days
+      + '\nSessions in the last 30 days: ' + privateSummary.sessionsLast30Days
+      + '\nRoutine familiarity: Level ' + privateSummary.level
+      + '\nReadiness estimate: ' + privateSummary.readinessPercent + '% · ' + privateSummary.readinessLabel
+      + '\n\nThis is a fictional in-game estimate, not a real-world health measure.\n\n'
+      + event.text
+    : event.text;
+  $('#personal-activity-context').textContent = isFamilyCall ? 'PHONE · FAMILY CALL' : isPrivateTime ? 'CANDY · PRIVATE ROUTINE' : 'CANDY · PERSONAL TIME';
   const callPresentation = $('#family-call-presentation');
   callPresentation.hidden = !isFamilyCall;
   if (isFamilyCall) {
@@ -6011,7 +6038,7 @@ function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true):
       ? 'A visual story presentation using authored conversation choices. No live camera feed or microphone connection.'
       : 'A story-led phone conversation using authored choices. No live audio connection.';
   }
-  $('#personal-activity-text').textContent = event.text;
+  $('#personal-activity-text').textContent = activityText;
   const choices = $('#personal-activity-choices');
   choices.innerHTML = '';
   for (const choice of event.choices) {
@@ -6041,11 +6068,15 @@ function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true):
       continueButton.className = 'choice-button';
       continueButton.textContent = 'CONTINUE';
       continueButton.addEventListener('click', () => {
-        state.history.push('Candy — ' + event.title + ': ' + event.text);
-        state.history.push('You chose: ' + choice.label);
-        state.history.push(choice.response);
-        applyPersonalActivityCompletionFlags(state.flags, event, choice);
-        recordJournalEntry(event.category ?? (event.completeFlag ? 'festival' : 'personal'), event.title, choice.response, event.category === 'festival' || (!event.category && event.completeFlag) ? 'festival:' + event.completeFlag : undefined);
+        if (event.id === 'private-time') {
+          recordPrivateTimeSession(state.flags, state.world.dayIndex * 4 + state.world.periodIndex + 1);
+        } else {
+          state.history.push('Candy — ' + event.title + ': ' + event.text);
+          state.history.push('You chose: ' + choice.label);
+          state.history.push(choice.response);
+          applyPersonalActivityCompletionFlags(state.flags, event, choice);
+          recordJournalEntry(event.category ?? (event.completeFlag ? 'festival' : 'personal'), event.title, choice.response, event.category === 'festival' || (!event.category && event.completeFlag) ? 'festival:' + event.completeFlag : undefined);
+        }
         if (state.mode === 'free-roam' && advanceTime) advanceWorldTimeWithinNeighbourHomeVisit();
         $('#personal-activity-modal').hidden = true;
         save(true);
