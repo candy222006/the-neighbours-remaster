@@ -176,3 +176,27 @@ test('recent plant care is visible in the matching veranda and garden descriptio
   assert.equal(rooms.getHomeRoomDescription('veranda', ['home-plant-watered:v1:20:tulsi-plant']), rooms.getHomeRoom('veranda').description);
   assert.equal(rooms.getHomeRoomDescription('garden', ['home-plant-watered:v1:20:unknown-plant']), rooms.getHomeRoom('garden').description);
 });
+
+
+test('the grandparents kitchen reflects groceries currently held in the active inventory', async () => {
+  const base = rooms.getHomeRoomDescription('kitchen', [], {});
+  const stocked = rooms.getHomeRoomDescription('kitchen', [], {
+    eggs: 2,
+    bread: 1,
+    'market-curry-leaves': 3,
+    'market-tomatoes': 1
+  });
+  assert.equal(base, rooms.getHomeRoom('kitchen').description);
+  assert.match(stocked, /groceries you have brought home are on hand: eggs, bread, tomatoes, curry leaves/);
+  assert.equal(rooms.getHomeRoomDescription('living-room', [], { eggs: 2 }), rooms.getHomeRoom('living-room').description);
+  assert.equal(rooms.getHomeRoomDescription('kitchen', [], { eggs: 0, bread: -1, rava: Number.NaN }), rooms.getHomeRoom('kitchen').description);
+  assert.match(await readFile(new URL('../src/main.ts', import.meta.url), 'utf8'), /getHomeRoomDescription\\(room\\.id, state\\.flags, state\\.economy\\.inventory\\)/);
+});
+
+test('pantry feedback updates after ingredients are consumed and stays save-slot scoped', () => {
+  const beforeCooking = rooms.getHomeRoomDescription('kitchen', [], { eggs: 1, bread: 1, rava: 1 });
+  const afterCooking = rooms.getHomeRoomDescription('kitchen', [], { rava: 1 });
+  assert.match(beforeCooking, /eggs, bread, semolina/);
+  assert.doesNotMatch(afterCooking, /eggs|bread/);
+  assert.match(afterCooking, /semolina/);
+});
