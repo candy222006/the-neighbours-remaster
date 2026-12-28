@@ -4426,10 +4426,12 @@ We walk a little way along the path before going our separate ways. She leaves t
 
 **Provisional window:** Saturday 27 June, morning.  
 **Location:** Shetty home.  
-**Cast:** Isha; Candy. Isha is scheduled at home on Saturday morning.  
+**Cast:** Isha; Candy; Deepa if present. Isha and Deepa are both scheduled at Shetty home on Saturday morning.  
 **Mainline role:** Give Isha a personal creative beat beyond the neighbourhood notice. She is a visual-communication student with her own coursework and preferences. Candy may offer an observation, but he does not become her editor or decide the final design.
 
 **First-meeting recovery:** If Candy has not met Isha before this scene, reuse the short introduction from C2-49 exactly once before discussing the coursework, set `met-isha` and the first-meeting memory, and do not imply that she knows him from the noticeboard scene.
+
+**Deepa first-meeting recovery:** If Candy has not met Deepa because C2-42 was missed, she introduces herself briefly as Isha and Kabir's mother before joining the conversation. Set the existing `met-deepa-shetty` flag and first-meeting memory. If Candy already knows her, use a familiar greeting and do not replay the introduction.
 
 Isha has spread three printed designs across the dining table. Her laptop is open beside them, but the screen has gone dark. A ruler, a pencil and a small stack of scrap paper sit near her elbow. She has placed a glass of water on the far corner, well away from the prints.
 
@@ -4455,11 +4457,31 @@ She taps the second design. The dark shape is meant to be the roofline. The smal
 
 Do not use the callback merely because Candy visited the noticeboard; Isha must have been present and spoken with him.
 
-A message appears on her phone. A classmate has seen a small preview and asks whether the dark shape is a roof or a divider. Isha reads it, then turns the phone towards me.
+A quiet movement comes from the veranda. Deepa comes in with a small tray and pauses when she sees the prints. She has finished watering the pots for now and is carrying a glass back towards the kitchen.
 
-**ISHA:** That's fair. I know what it is because I made it. They only know what's on the page.
+**DEEPA:** Is this the college work you were telling me about?
 
-She does not sound offended. She is more interested in the gap between what she intended and what another person saw. She says the preview was compressed on a phone, so she cannot tell whether the confusion comes from the design or the size. She makes a note to check the printed page from farther away before changing anything.
+**ISHA:** The assignment. I'm still deciding what it is.
+
+Deepa looks at the three versions without asking for the explanation first.
+
+**DEEPA:** Do you want me to look, or are you still arranging them?
+
+**ISHA:** Look. But don't ask what it's meant to be yet.
+
+Deepa studies the second print, then the third. She points to the broad dark shape.
+
+**DEEPA:** I read that as a roof. The little marks underneath look like rain, but they are close together. I don't know whether that's the feeling you wanted.
+
+Isha does not defend the design. She turns the print a few degrees and looks at the space between the marks.
+
+**ISHA:** That's useful. I know what it is because I made it. You only know what's on the page.
+
+Deepa sets the tray down away from the paper.
+
+**DEEPA:** Then I won't ask you to explain it. I can tell you what I see. You decide whether it helps.
+
+Isha nods. She says the preview she sent to a classmate raised a similar question, but she wants to check the actual print before changing anything. The confusion might come from the design, the small preview or the distance. She makes a note to look at the page from farther away rather than changing the marks immediately.
 
 I ask whether she wants me to choose the best version.
 
@@ -4481,6 +4503,14 @@ She turns the prints so I can see them without leaning over the table.
 - **Tell her you would rather not pretend to be the judge.**  
   Isha nods. **ISHA:** Fair. I don't need somebody to pick the prettiest one.  
   She explains the idea in her own words, then notices that the third version has the most room for the pause she wants to show. She keeps the decision to herself.
+
+Deepa looks at the third version once more.
+
+**DEEPA:** I like that one because I can see the pause. But I don't know what you are trying to say, and I don't need to. That's your part.
+
+**ISHA:** I wanted to know whether the page could hold that feeling before I explained it.
+
+Deepa gives the prints back to her. She does not choose one or ask when the assignment is due. She takes the tray into the kitchen, leaving Isha with the decision.
 
 Isha puts the three prints side by side again. The broad shape in the second version still catches her eye, but now she sees that it divides the page too sharply. The rain marks look like decoration beneath it instead of part of the same movement.
 
