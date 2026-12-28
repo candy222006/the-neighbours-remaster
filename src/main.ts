@@ -3629,6 +3629,7 @@ function renderHomeExploration(): void {
   const residentsHere = peopleAt(day, period, 'home', state.flags, state.world.dayIndex);
   const storyEvent = getCharacterArcEvent(day, period, 'home', state.flags, state.relationships, state.world.week);
   const storyResidentAvailable = storyEvent && residentsHere.some(person => person.id === storyEvent.character && person.status === 'around');
+  const storyResidentId = storyResidentAvailable && storyEvent ? storyEvent.character : null;
   if (storyEvent && storyResidentAvailable) {
     const storyButton = document.createElement('button');
     storyButton.type = 'button';
@@ -3642,7 +3643,7 @@ function renderHomeExploration(): void {
   const availableGrandparents = residentsHere.filter(person =>
     (person.id === 'ajja' || person.id === 'ajji') &&
     person.status === 'around' &&
-    person.id !== storyEvent?.character
+    person.id !== storyResidentId
   );
   for (const person of availableGrandparents) {
     const flag = 'daily-social:' + state.world.week + ':' + state.world.dayIndex + ':' + state.world.periodIndex + ':' + person.id;
