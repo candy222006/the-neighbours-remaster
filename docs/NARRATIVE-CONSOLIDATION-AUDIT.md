@@ -1,5 +1,10 @@
 
 
+## C2-79 Corner Café social encounter — 28 December 2026
+
+Added a low-pressure public-place interaction among the adult neighbours. It gives them a moment outside their professional roles and the shared-space project, while preserving individual schedules and boundaries. Attendance is gated; no new relationship milestone, invitation, recurring gathering or project is created.
+
+
 ## C2-76–C2-80 — Sahana, Ananya, Kabir and Kiran follow-through — 28 December 2026
 
 Added Sahana's first mainline pharmacy conversation, a family follow-up to Ananya's paper-bridge call, Kabir's movable bus-stop card and Kiran's limited acknowledgement of the paving report. These are distinct from the earlier scenes: no medical quest or purchase, no child-care duty, no adult takeover of Kabir's model, and no invented inspection/repair. All closing callbacks require attendance. C2-80 was moved to Saturday afternoon to avoid a period collision with C2-78.
