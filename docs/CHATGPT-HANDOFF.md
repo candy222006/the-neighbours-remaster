@@ -2662,3 +2662,10 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - C2-44 was tightened by 2,931 characters after a full read against C2-21. The revision preserves Kiran's site-plan example, water-direction mark, client request, deletion of the unsupported “probably” reply, scoped response, and Candy's no-monitoring boundary. It does not change the later C2-21 payoff or add any route/system responsibility.
 - Screenplay commit: `92860070dc27d39b1168a8ef9e2b02b7bc62cf46`. Exact-head CI and route parser execution are pending; do not publish a new selected-path count.
 - Continue Chapter Two only. No Chapter Three, Mira systems review, merge/rebase or APK work.
+
+
+# Latest execution checkpoint — 28 December 2026 (C2-19 consolidation)
+
+- C2-19 was tightened by 3,995 characters. Preserved Ananya's domestic context, both approach views, her explicit recommendation and trade-off, tracing-paper test, practical questions and no-staged-use boundary. The resident decision and absent/unknown Ananya fallback remain unchanged.
+- Screenplay commit: `ced1d97adad0f1e6c4b8e1f4d898d508cb6a5766`. Exact-head parser and CI verification pending; no new route count is claimed.
+- Chapter Two only. PR #283 remains draft/open/unmerged; no merge or rebase, no Chapter Three, no Mira systems review.
