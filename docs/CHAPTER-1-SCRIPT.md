@@ -1910,3 +1910,7 @@ The Meera greeting, both Devika introduction exchanges and the Friday Appa call 
 ## Tea-stall regulars voice pass — 29 December 2026
 
 The two recurring tea-stall locals are now identified in Chapter One as **Shankar**, a retired bus conductor, and **Basavaraj**, an auto-rickshaw driver. Their exchanges are presented as Candy's first-person observation, with Shankar's route/notice-board memory and Basavaraj's passenger/traffic perspective kept distinct. The generic `Regular 1` speaker labels have been removed. A voice regression test guards both names and their work-grounded distinction.
+
+## Tea-stall route continuity — 29 December 2026
+
+The first tea-stall scene no longer says Candy leaves before the follow-up conversation occurs. He takes his first sip while Shankar and Basavaraj continue their exchange, then finishes the tea and heads towards Ananya's garden at the end of the follow-up beat. A regression test guards the order and destination.
