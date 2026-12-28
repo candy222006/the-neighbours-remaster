@@ -1,3 +1,11 @@
+## C2-70 Kavitha character progression — 29 December 2026
+
+Expanded Kavitha's field-notebook scene by 256 player-facing words. The added exchange shows her retaining a corrected label, recording uncertainty and choosing to sketch a scarce plant rather than remove it. The beat gives her an individual practice and a small imperfection; it does not turn her hobby into a player task or classroom lesson. Added a regression assertion.
+
+Corrected exact-head route counter output: **72,110 / 72,161 / 72,312** shortest/representative/longest, executed in isolated V8. This is a full-attendance/full-cast editorial count, not measured runtime. Node tests/CI remain pending.
+
+---
+
 ## Route-count tooling integrity — 29 December 2026
 
 Found over-escaped digit/whitespace patterns in the selected-path counter's attendance/missed-scene filters. Corrected the regex source and added a regression assertion. Until the corrected parser and Node suite run on the exact head, prior current totals are not treated as verified and the five-hour minimum is not claimed.
