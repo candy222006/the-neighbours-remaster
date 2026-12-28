@@ -4884,68 +4884,19 @@ Chapter Two is not ready to call playable until:
 
 
 
-## Chapter Two attended-mainline branch audit — 28 December 2026
+## Chapter Two route-count contract — 28 December 2026
 
-The current screenplay has **39 designated mainline scene units**. A route-content parser now counts one branch at each of the seven major choices (C2-01, C2-12, C2-28, C2-43, C2-47, C2-58 and C2-60), one applicable callback path per state, and both C2-28 morning and afternoon segments. It removes author metadata, continuity/safe-resume notes, first-meeting recovery alternatives for the already-introduced path, and blocks explicitly labelled `FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT`. It also excludes the genuinely optional C2-04, C2-13 and C2-41 sections and does not double-count the nine legacy source sections already integrated into mainline scenes.
+The current Chapter Two screenplay has **40 required mainline entries** and two optional top-level sections (C2-41 and C2-63). C2-04 and C2-13 are optional legacy sections outside the required route; C2-28 morning is an optional alternate segment. The seven major player choices remain C2-01, C2-12, C2-28, C2-43, C2-47, C2-58 and C2-60.
 
-The resulting **full-cast, all-mainline-attendance content sweep** is 38,576 shortest / 38,760 representative / 38,832 longest section words (approximately 2 h 41 min / 2 h 42 min / 2 h 42 min at 240 wpm). This assumes the player attends all 39 designated mainline scenes and that the full authored cast is available for C2-01/C2-12. It is not a mandatory or typical route, a verified playtime or proof that all characters will be present in a runtime scene. A player can miss scenes and still reach the chapter close; runtime presence gates can make an actual path shorter. The 5–6-hour Chapter Two content target remains unmet.
+The route counter assumes full attendance across all 40 required entries and all three eligible residents already known and present at C2-01/C2-12. Under the established priority rule, Ananya leads both scenes; only her lead-specific dialogue is counted, while all eligible individual/pair resident exchanges remain available. The C2-01 choice is paired with its matching C2-12 carry-forward. C2-12's choice, local outcome and C2-14 reflection are jointly matched. C2-28's choice, local outcome and C2-14 callback are jointly matched. C2-43 is paired with its C2-22 wording callback; C2-47 with its C2-14 outcome callback; and C2-58 with its C2-26 invitation callback. C2-60 is the seventh independent choice.
 
-The missed-scene and callback contracts are now explicit: C2-17 introduces Meera if earlier introductions were missed; C2-28 reuses that introduction and keeps its morning/afternoon visits independent; C2-47 has a final Meera first-meeting recovery and selects one C2-17 consent recap plus one C2-49/Isha callback; C2-58 introduces Rohan if needed and C2-26 reuses that introduction while displaying only the matching invitation callback; C2-48 introduces Tara if needed and C2-37 reuses it while selecting one C2-48 recap; C2-49 introduces Isha if needed and C2-60 reuses it, with its C2-22 callback only when Isha actually spoke with Candy. C2-21 uses one C2-44 callback. C2-14 now distinguishes not completing C2-12 from missing the entire shared-space thread.
+C2-57 includes exactly one recorded prologue-motivation dialogue callback when that flag exists. C2-12's household-memory callback catalogue is author-facing planning text, not player-facing dialogue, and is excluded. Conditional labels, author metadata, continuity/safe-resume notes, first-meeting recovery alternatives and missed-scene paths are excluded from the route count. Optional C2-04/C2-13/C2-41/C2-63 and the C2-28 morning segment are excluded. The representative estimate uses the lower median-length branch within each matched choice group; it is not a typical-playthrough estimate.
 
-This remains a content-first script. The FLOWING DIALOGUE VARIATIONS are still writer-only alternatives awaiting the later dialogue-consolidation pass; they are never player menus. No runtime files were changed by this editorial pass.
-
-
-## Latest Chapter Two count and expansion update — 28 December 2026
-
-After the latest mainline expansions, the corrected full-attendance parser returns **40,045 shortest / 40,229 representative / 40,301 longest words** across the 39 designated mainline scene units (about **2 h 47 min / 2 h 48 min / 2 h 48 min** at 240 wpm). This continues to assume every designated scene is attended, both C2-28 periods are visited, one branch is selected at each of seven major choices, the full authored cast is available at C2-01/C2-12, and one valid conditional path is used. It is not a mandatory or typical route.
-
-New continuous story material deepens C2-19 (Ananya's lived-in family home), C2-26 (Rohan and Candy's cooperative game), C2-45 (Kavitha and Sandeep's work/family rhythms), C2-48 (Tara's musical reasoning), C2-51 (Ananya's sample/light evaluation), C2-57 (the family call), C2-59 (Meera's professional boundary), C2-60 (Isha's design test) and C2-61 (Meera's first photo-essay sequence). No new major choices were added. The 5–6-hour target remains unmet.
-
-
-## Latest selected-path parser — 28 December 2026
-
-A fresh parser now selects one response from each of the 28 `FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT` blocks, one branch at each of the seven major choices (C2-01, C2-12, C2-28, C2-43, C2-47, C2-58, C2-60), and one valid attended callback per conditional block. It includes all 39 designated mainline units, counts C2-28 afternoon only (morning is an optional alternate), and excludes author/continuity notes, first-meeting recovery alternatives, everyday-activity outcomes, optional C2-04/C2-13/C2-41 and integrated legacy source sections.
-
-The resulting full scheduled-mainline selected-path estimate is **40,710 shortest / 41,016 representative / 41,252 longest words** (about **2 h 50 min / 2 h 51 min / 2 h 52 min** at 240 wpm). It assumes all 39 mainline scenes are attended and the full authored cast is present for C2-01/C2-12; it is not a guaranteed or typical route, and actual play can be shorter. This supersedes the earlier 40,045 estimate, which excluded all flowing-dialogue variants and counted C2-28 morning. It also supersedes the older 39,273/39,641/39,996 baseline, which predates the latest story expansions.
-
-The 5–6-hour normal-playthrough target remains unmet by at least **31,290–45,148 words** relative to this full scheduled-mainline path; a route that misses scenes requires more content still. Do not count daily activities/free-roam or relabel optional material to close the gap.
-
-
-## Latest Chapter Two expansion batch — 28 December 2026 (C2-62)
-
-Five existing mainline scenes were deepened with 1,635 words of unbranched narrative: C2-43 (Devika's practical boundary between a clear route and a no-stopping rule), C2-47 (Meera's caption and editorial limits), C2-58 (Rohan's memory of a previous game night), C2-60 (Isha's independent use of feedback) and C2-55 (Ajja's familiar but independent lake-walk acquaintances). No new choice menus were added.
-
-C2-62, **“The house after the last light,”** adds a 1,648-word player-route family scene on Wednesday 24 June night, after C2-20. It gives Candy, Ajja and Ajji a quiet midpoint about being welcome without being expected to report on the day, entertain the household or take on duties. It does not require any optional neighbour encounter and creates no new schedule or task.
-
-The scene map now contains **42 rows: 40 required normal-route entries plus two optional/alternate rows** (C2-28 morning and C2-41 alternate). C2-61 is a required screenplay scene even though its current runtime counterpart is optional. The full-section inventory rises from 50,571 to **53,988 words** across the counted screenplay material; this is not a player-route length. The prior selected-path parser baseline predates the scene additions and is not a current route estimate. The seven major player choices remain unchanged.
-
-
-## Chapter Two dialogue-variation consolidation — 28 December 2026
-
-The writer-only variation blocks in C2-15, C2-16, C2-17, C2-19 and C2-29 have been replaced with continuous dialogue or first-person narration. These passages now present one coherent, neutral Candy response rather than asking the player to select among routine conversational approaches. The five blocks are no longer player-path branches. The seven major player-facing choices remain unchanged.
-
-The additive selected-path estimate of 43,993 / 44,299 / 44,535 recorded in the preceding expansion note predates this consolidation and is now **superseded**. The new unbranched passages have different lengths from the former selected responses, so a fresh route parser is required before publishing a current shortest / representative / longest estimate. Twenty-three of the previously counted mainline writer-only variation blocks remain to be consolidated; optional-scene variants are tracked separately.
-
-
-## Chapter Two mainline dialogue consolidation complete — 28 December 2026
-
-All **28 writer-only variation blocks counted on the normal mainline route** have been rewritten as continuous dialogue or first-person narration. The five remaining variation blocks are confined to optional/legacy scenes C2-04, C2-41 and C2-61. None of the 28 mainline blocks has become a player prompt. Chapter Two remains at seven major player-facing choices.
-
-The earlier additive selected-path estimate of 43,993 / 44,299 / 44,535 is superseded. The previous parser selected one response from each of the 28 variation blocks; those blocks no longer exist on the mainline, and their unified replacements have different lengths. A fresh route calculation must now sum the 40 required route entries, retain one branch at each of the seven major choices, exclude the three optional/alternate entries and author/continuity notes, and confirm the single intended C2-28 segment. Do not quote the stale estimate as current.
-
-
-## Chapter Two differential selected-path recount — 28 December 2026
-
-After adding C2-62 and 1,635 words of unbranched scene deepening, the 28 mainline writer-only variation blocks were replaced by continuous dialogue. Using the previous selected-path parser's seven-choice and callback rules, the route was recalculated differentially: the new unified text was compared with the old route's shortest, representative and longest selected responses. This yielded **45,416 shortest / 45,493 representative / 45,509 longest words** at that stage; it is superseded by the latest 5,515-word mainline expansion below.
-
-This is a differential recount from the prior 40,710 / 41,016 / 41,252 baseline, not an independent fresh parser run. It assumes all 40 mainline units are attended, the full authored cast is available at C2-01/C2-12, one branch is selected at each of the seven major choices, one valid callback path is used, and only the C2-28 afternoon segment is counted. It excludes optional C2-04/C2-13/C2-41, author/continuity notes and legacy recovery alternatives. It is not a mandatory or typical route, and it does not establish actual playtime.
-
-The approved Chapter Two target remains **72,000–86,400 player-facing words**. At that stage the differential shortest estimate was about **26,584 words below the 72,000-word minimum**; the updated gap is recorded below. Do not close the gap by promoting optional scenes, counting free-roam activities as authored story, or repeating the shared-square explanation. Continue with distinct resident/family progression and then run an independent parser plus an end-to-end editorial route read.
-
+The first-meeting/callback contracts remain: C2-17 introduces Meera if earlier introductions were missed; C2-28 reuses that introduction; C2-47 supplies the final Meera recovery and one C2-17 consent recap plus one C2-49/Isha callback. C2-58 introduces Rohan if needed and C2-26 reuses that introduction with only the matching invitation callback. C2-48 introduces Tara if needed and C2-37 reuses it with one recap. C2-49 introduces Isha if needed and C2-60 reuses it; the C2-22 callback appears only if Isha actually spoke with Candy. C2-21 uses one C2-44 callback. C2-07 is a later optional Kabir callback, not his first meeting; if the earlier first meeting was missed, required C2-20 supplies the introduction. C2-14 distinguishes missing the later C2-12 trial from missing the entire shared-space thread.
 
 ## Runtime-anchor screenplay expansions
 
-These three scenes already exist as mainline runtime anchors. The following screenplay versions expand their authored emotional and conversational beats without adding new mechanics, choices or attendance requirements. Lead dialogue is conditional on established acquaintance flags; it must never imply Candy has met a character whose flag is absent.
+These three scenes already exist as mainline runtime anchors. The screenplay versions expand their authored emotional and conversational beats without adding new mechanics, choices or attendance requirements. Lead dialogue is conditional on established acquaintance flags; it must never imply Candy has met a character whose flag is absent.
 
 ## C2-01 — The first conversation about the square
 
@@ -5262,25 +5213,13 @@ This is a single closing acknowledgement, not a branching decision or an additio
 **Continuity:** C2-14 is a date-boundary transition that occurs once the world moves beyond Sunday 28 June 2026. It does not consume another daily period. The shared-space reflection must follow the flags actually recorded. Personal callbacks for Meera, Devika and Ananya appear only when the relevant acquaintance and arc flags are present. Do not claim Candy attended an optional scene or witnessed an outcome that was not recorded.
 
 
-## Chapter Two route-count status — 28 December 2026
+## Current Chapter Two route-count status — 28 December 2026
 
-The earlier 50,931 / 51,008 / 51,024 differential estimate is **withdrawn** and superseded by the reproducible route-counter result below. On exact screenplay branch head `2c493f835ebc3cd6bc829388764f8adf0496cf26`, Verify game #2602 passed and the parser reported **54,171 shortest / 54,209 representative / 54,294 longest words** for the full-attendance/full-cast route sweep. The parser selects one branch at each of the seven major choices, covers the 40 required mainline entries and paired callbacks, excludes optional C2-41/C2-63, author/continuity notes, first-meeting recovery alternatives and the C2-28 morning segment, and includes the known-Isha state at C2-22. These are selected-path estimates under the parser's full-attendance assumptions, not typical-playthrough totals or measured playtime. The approved target remains 72,000–86,400 player-facing words; the shortest counted path is 17,829 words below its lower bound. Do not use raw document size or optional scenes to claim the target has been met.
+Verify game run **#2747** passed on current PR head `3c13d5e974f66567f7f393e4e3b7c198f228644d`: story/relationship validation passed, **703/703 tests passed**, TypeScript check passed and Vite production build passed. Latest screenplay content commit: `f22b0f4801fcdc076d244d3cfc3dc22f0516e134`. Latest route-counter commit: `afae04ec6628a2a9818f6b5742580b5190558a5e`.
 
+The corrected route counter reports **55,917 shortest / 55,971 representative / 56,078 longest player-facing words** across 40 required mainline entries and seven major choices. This is a full-attendance/full-cast selected-path estimate under the contract above, not a typical route or measured runtime. At 240 WPM, the shortest estimate is about **3 h 53 min** and remains **16,083 words below** the approved 72,000-word lower target. The 5–6-hour target remains unmet.
 
-## Chapter Two protagonist, sibling and presence-gating batch — 28 December 2026
+The raw screenplay file contains **84,064 words across 42 top-level C2 sections**, including all branches, optional sections and author-facing text; this is not a route count. The previous **56,094 / 56,149 / 56,233** estimate is withdrawn because it did not correctly pair all callbacks and excluded author-only material. Earlier 39-entry and 28-variation counts are historical and superseded. Do not quote them as current or claim actual playtime.
 
-C2-46 now connects Ananya's client-room work to a brief personal exchange about Candy's own room: he has not settled where his laptop belongs and chooses to use the room before deciding how to arrange it. C2-26 gives Candy and Rohan a reciprocal conversation about gaming habits after Candy stopped a long-running mobile game; they do not promise a new shared routine. C2-14 now includes a short teasing text exchange with Arjun, bringing Candy's older brother into the chapter without a visit or extra time advance.
+Recent narrative/continuity work includes the C2-46 Ananya client-room correction, Deepa's school-administrator role in C2-42, situational Kannada-English code-switching across the fourteen-day chapter, and Isha/Tara's brief friendship exchange in C2-60. C2-48 remains consolidated; C2-62 remains the Candy/Ajja family midpoint. The seven major choices and existing presence/knowledge gates remain unchanged. Chapter Two remains the only active chapter; Chapter Three is untouched.
 
-C2-01 and C2-12 now select a lead only from residents Candy has already met who are actually present. The former neutral-Ananya fallback is removed. If no eligible resident is present, the scene is Candy-only, the major choice is private, and no resident dialogue or outcome is invented. C2-14 distinguishes that private observation from a resident-led decision. The seven major player choices remain unchanged. No new NPC, location, system, task, schedule, relationship gate or player responsibility is introduced.
-
-The current branch head and exact-head verification state are recorded in PR #283. No current selected-path word count or playtime is claimed; historical route estimates remain superseded pending a fresh independent parser and editorial route read.
-
-
-## Verified Chapter Two route count — 28 December 2026
-
-Exact-head Verify game #2602 passed on screenplay commit `2c493f835ebc3cd6bc829388764f8adf0496cf26`. The route-counter test reported shortest **54,171**, representative **54,209**, and longest **54,294** player-facing words for the parser's full-attendance/full-cast assumptions. The test also passed the 40-entry/seven-choice coverage assertion. These totals are estimates for selected full-attendance paths, not a typical playthrough or measured runtime. Against the 72,000-word lower target, the shortest route is 17,829 words short. Chapter Two remains in progress; further work should deepen existing arcs without padding, adding scene slots, or changing the seven-choice structure.
-
-
-## Latest verified Chapter Two route count — 28 December 2026
-
-Exact-head Verify game #2614 passed on branch head `c425391b46972dc06173694b22ca9ebc481ee516`, including both `Validate story and relationships` and `Type-check and build`. The route-counter test reported **54,793 shortest / 54,831 representative / 54,916 longest** player-facing words for its full-attendance/full-cast selected paths, with the known-Isha state at C2-22. It covers 40 required mainline entries and seven major choices, pairs the documented callbacks, and excludes optional C2-41/C2-63, author/continuity notes, first-meeting recovery alternatives and the C2-28 morning segment. These are parser estimates under the stated assumptions, not typical-playthrough totals or measured runtime. The shortest path remains **17,207 words below** the 72,000-word lower target. This result supersedes the earlier #2602 count of 54,171 / 54,209 / 54,294. Chapter Two remains in progress; no runtime claim is made.
