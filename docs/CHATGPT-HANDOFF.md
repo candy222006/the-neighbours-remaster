@@ -1,3 +1,12 @@
+# Latest execution checkpoint — 28 December 2026 (C2-46 closing callback)
+
+- Verify #2876 passed on screenplay commit `bb57a0e7189fce5e5a2a035df42561a78443e4e4`; Verify #2877 passed on the following documentation head. The run on the latest callback edit is pending.
+- Added a conditional C2-46 callback to C2-14: only a player who attended Ananya's client-room follow-up remembers the client's chair adjustment, the improved route and the remaining lighting question. It does not claim the room project is finished.
+- Updated the route matrix to reflect the attended-only callback. No choice, flag, schedule, cast, location, task or system was added.
+- Latest screenplay commit: `fbad56b92168bf553d9b59b7e920f2f0f28b0c40`. The preceding exact-head route estimate was 54,267 / 54,328 / 54,455; refresh it after verification rather than reusing it as the new count.
+- Continue Chapter Two only. Do not start Chapter Three, review systems, coordinate with Mira unless she communicates first, or merge/rebase PR #283.
+
+
 # Latest execution handoff — 28 December 2026 (C2-46 Ananya editorial pass)
 
 - PR #283 remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`.
