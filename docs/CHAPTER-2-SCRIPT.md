@@ -1722,7 +1722,7 @@ A draft notice is pinned to the existing board at eye level. It has a large head
 - Keep the marked walking route clear.
 - No permanent arrangement has been decided.
 
-A short wording note from Devika is clipped beneath the draft. Isha says Devika sent it earlier so the wording can be checked while the layout is still easy to change. It contains two versions of one sentence.
+A short wording note from Devika is clipped beneath the draft. It says the wording was sent for checking while the layout is still easy to change, and contains two versions of one sentence.
 
 *Residents will keep the square clear and make sure the shared area is maintained.*
 
@@ -1734,7 +1734,7 @@ A short wording note from Devika is clipped beneath the draft. Isha says Devika 
 - **If Candy asked to keep the document short:** The note is shorter, but the sentence saying that no resident is expected to carry out repairs remains. Devika has removed repetition without removing the boundary.
 - **If Candy asked about a task-based arrangement:** A small note says that task-based help could be discussed only if residents later choose to organise voluntary help. It is not part of the current trial and does not assign anyone a task.
 
-If Candy missed C2-43, do not imply that he discussed the wording with Devika. The note remains understandable on its own and gives Isha the same accurate information to design around.
+If Candy missed C2-43, do not imply that he discussed the wording with Devika. The note remains understandable on its own and gives the page enough context to stand without that conversation.
 
 **Isha-present route — use only if Candy has met Isha and she is actually present at the noticeboard:**
 
