@@ -121,3 +121,11 @@ test("C2-79 does not assume Candy saw Ananya's earlier paper-bridge scenes", () 
   assert.ok(scene.includes("**CANDY:** What have they been building?"));
   assert.ok(scene.includes("**ANANYA:** A paper bridge for a school project."));
 });
+
+
+test("C2-14 date boundary follows the final Monday-morning scene", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const closing = screenplay.slice(screenplay.indexOf("## C2-14 —"));
+  assert.ok(closing.includes("Monday 6 July, later morning, after C2-84"));
+  assert.ok(closing.includes("C2-84 book-shelf callback"));
+});
