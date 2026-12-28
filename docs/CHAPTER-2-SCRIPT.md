@@ -5145,6 +5145,12 @@ The other things I learned are smaller and less tidy. Ajja has a walk he enjoys 
 
 If Meera's privacy or consent choices were part of my time here, her photographs have left me paying attention to the people behind an image, not only the frame. Asking before including someone matters as much as choosing what to show.
 
+**C2-47 outcome callback — use exactly one path if Candy attended C2-47; otherwise omit this block:**
+- **If Candy kept the print private and used the empty-space photographs:** I remember the third print going into its own sleeve while the two empty-space views stayed in the working folder. Meera did not have to use the most striking image to make the sequence honest.
+- **If Candy suggested cropping the person out:** I remember Meera testing the crop and deciding that it removed the part of the path that made the photograph useful. The original stayed private; the empty-space views carried the record.
+- **If Candy suggested asking for permission only if they naturally met again:** I remember that Meera left the possibility open without searching for the person or making publication depend on a yes. The image remained private unless a natural opportunity arose.
+- **If Candy suggested holding the whole sequence unpublished:** I remember that Meera was willing to wait, but she did not let one uncertain photograph make the two appropriate images unusable. A smaller, honest selection remained possible.
+
 If Devika's boundary or agreement work was part of my time here, I remember the difference between explaining a rule and deciding it for someone else. A shared arrangement only works when the people living with it have a say.
 
 If Ananya's design work was part of my time here, her sketches have made me look at the square as a place people actually move through and use, not just a shape that looks good on paper.
