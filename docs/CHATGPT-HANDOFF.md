@@ -2647,3 +2647,10 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - Reduced repeated explanations of how Ajja relates to familiar walkers and why the walk does not depend on company. No new character, location, schedule, task, flag, obligation, choice or system.
 - Screenplay commit: `f0c597fa846ccf3a764d72890cc503f273200325`. Exact-head CI/parser verification pending.
 - Continue Chapter Two only; do not start Chapter Three, review Mira-owned systems, merge/rebase or compile APK.
+
+
+## Latest screenplay checkpoint — 28 December 2026 (C2-49)
+
+- Tightened Isha's prototype scene so it sets up C2-22 rather than repeating the later notice-design exercise. Preserved the three information blocks, *Still being decided* heading, visual-hierarchy insight, Isha's ownership boundary, Candy's unprimed-reader feedback and doorway test.
+- No new design assignment, public-notice authority, choice, cast, location, schedule, flag, task or system. Screenplay commit: `f12a7079247802b1e381e0c6127363a7013bdb08`. Exact-head CI/parser verification pending.
+- Continue Chapter Two only; do not start Chapter Three, review Mira-owned systems, merge/rebase or compile APK.
