@@ -2019,48 +2019,6 @@ I look once more at the square. The bench is not exactly where it started. The r
 Tara's recording is saved. The residents' observation is still one observation. Both can be useful without becoming a verdict.
 
 
-Tara takes the folded music sheet from her bag and smooths one corner against her knee. There are pencil marks above two bars and a small question mark beside the transition. She has not written a final instruction because she wants to hear what happens when the group plays it together again.
-
-**CANDY:** Do you usually keep changing things after rehearsal?
-
-**TARA:** I used to. I'd get home and remember one part that sounded wrong, then I'd try to fix it before anyone else had even heard the recording.
-
-She says the habit came from wanting to be prepared. If she arrived with a polished version, she thought the group would spend less time correcting her. But the more she practised alone, the more attached she became to the version in her head. When someone suggested a different timing, she heard it as a problem with the work rather than information about how the group was playing.
-
-**TARA:** I wasn't trying to control it. I just didn't want to waste everybody's time.
-
-She looks down at the pencil marks. The group has its own strengths and limits. One member can hold a steady rhythm through a complicated transition; another hears changes in the melody before anyone else. Tara has learned that the arrangement improves when those differences are allowed to matter. It also means she cannot prepare every answer in advance.
-
-I ask whether she told them that she had been changing the transition alone.
-
-**TARA:** Not exactly. I said I had two versions. That's easier than saying I was overthinking one part for three days.
-
-She smiles at herself. At rehearsal, the others did not make a big deal of it. They listened, tried the alternatives and explained what each one did to the full piece. Nobody told her that her first idea was bad. They helped her hear where it worked and where it crowded the next part.
-
-She folds the sheet along its old crease, then opens it again.
-
-**TARA:** I think I need to bring them a question next time, not five finished answers.
-
-The question is simple: should the transition give the next player more room, or should it carry the phrase forward? She wants the group to try both in the same run-through. If they hear a clear difference, they can decide together. If the difference disappears once everyone is playing, she can stop spending time on it.
-
-I ask whether she worries that asking for feedback will make the piece less hers.
-
-**TARA:** No. It would be less mine if I stopped listening and only wanted them to play what I imagined. I'm still responsible for my part. They're responsible for theirs. The arrangement is what we make when those parts meet.
-
-She puts the sheet away. The answer is not a new rehearsal schedule or a promise that the group will agree. It is a better way to use the next rehearsal: test one question in context, listen to what each person notices, then decide whether anything actually needs to change.
-
-A bicycle passes at the far edge of the square. Tara waits for it to clear before standing, then adjusts the bag strap on her shoulder.
-
-**TARA:** I should go. If I'm late, Amma will assume rehearsal ran over again.
-
-She says it lightly. She has not asked me to walk her home, and I do not turn the moment into a promise to meet at the next rehearsal. She is going back to her own evening with a question she can take to the group.
-
-Before leaving, she glances at the bench and the faint chalk line.
-
-**TARA:** It's strange. The first version can be useful even when you change it. You don't have to pretend it was perfect to be glad you tried it.
-
-She heads towards the lane. The sheet of music is folded inside her bag, not discarded. The group will hear the transition again when they are together. Until then, Tara has given herself permission to stop rehearsing the same uncertainty alone.
-
 **Continuity and consequence:** Tara's rehearsal decision belongs to her and her group. The scene must not make her responsible for the square or imply that her music-group members attended the trial. The selected response can be recalled in a later rehearsal conversation, but no permanent rehearsal version or neighbourhood decision is locked by Candy's advice.
 
 ---
