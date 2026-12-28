@@ -503,6 +503,22 @@ test('Friday and Saturday mixed exchanges use narration while direct replies ret
   assert.match(chapterOneStory['saturday-home-tools'].text, /I ask whether he is going to supervise/i);
 });
 
+test('Prologue and grandparents scenes distinguish spoken lines from multi-speaker narration', () => {
+  assert.equal(chapterOneStory['prologue-motivation'].speaker, 'Nandini');
+  assert.equal(chapterOneStory['prologue-motivation-grandparents'].speaker, 'Narration');
+  assert.equal(chapterOneStory['town-changes'].speaker, 'Narration');
+  assert.equal(chapterOneStory['dinner-full'].speaker, 'Narration');
+  assert.equal(chapterOneStory['dinner-more'].speaker, 'Narration');
+  for (const id of ['arrival-grandfather-memory', 'arrival-grandfather-house', 'arrival-grandmother-memory', 'arrival-grandmother-routine']) {
+    assert.equal(chapterOneStory[id].speaker, 'Narration', id + ' contains multiple speakers or narrated action');
+  }
+  for (const id of ['road-reply', 'coffee-first', 'arrival-grandfather-family', 'arrival-grandmother-help']) {
+    assert.notEqual(chapterOneStory[id].speaker, 'Narration', id + ' should remain direct character dialogue');
+  }
+  assert.match(chapterOneStory['prologue-motivation-grandparents'].text, /I say I want to be there for the ordinary parts/i);
+  assert.match(chapterOneStory['arrival-grandmother-help'].text, /I will give you at least one day/i);
+});
+
 test('tea-stall regulars are named and differentiated by their everyday work', () => {
   const first = chapterOneStory['tuesday-regulars'];
   const followup = chapterOneStory['tuesday-regulars-chat'];
