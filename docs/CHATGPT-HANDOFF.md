@@ -2654,3 +2654,11 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - Tightened Isha's prototype scene so it sets up C2-22 rather than repeating the later notice-design exercise. Preserved the three information blocks, *Still being decided* heading, visual-hierarchy insight, Isha's ownership boundary, Candy's unprimed-reader feedback and doorway test.
 - No new design assignment, public-notice authority, choice, cast, location, schedule, flag, task or system. Screenplay commit: `f12a7079247802b1e381e0c6127363a7013bdb08`. Exact-head CI/parser verification pending.
 - Continue Chapter Two only; do not start Chapter Three, review Mira-owned systems, merge/rebase or compile APK.
+
+
+# Latest execution checkpoint — 28 December 2026 (C2-44 consolidation)
+
+- PR #283 remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`. No PR comments. Do not merge or rebase during the active Chapter Two story pass.
+- C2-44 was tightened by 2,931 characters after a full read against C2-21. The revision preserves Kiran's site-plan example, water-direction mark, client request, deletion of the unsupported “probably” reply, scoped response, and Candy's no-monitoring boundary. It does not change the later C2-21 payoff or add any route/system responsibility.
+- Screenplay commit: `92860070dc27d39b1168a8ef9e2b02b7bc62cf46`. Exact-head CI and route parser execution are pending; do not publish a new selected-path count.
+- Continue Chapter Two only. No Chapter Three, Mira systems review, merge/rebase or APK work.
