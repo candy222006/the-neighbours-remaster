@@ -1400,6 +1400,11 @@ function renderPharmacy(): void {
     const stock = document.createElement('p');
     stock.className = 'pharmacy-stock' + (remaining === 0 ? ' is-sold-out' : '');
     stock.textContent = remaining === 0 ? 'Out of stock today' : remaining + ' available today';
+    const ask = document.createElement('button');
+    ask.type = 'button';
+    ask.className = 'pharmacy-ask-button';
+    ask.textContent = 'ASK SAHANA';
+    ask.addEventListener('click', () => askSahanaAboutProduct(product.id));
     const buy = document.createElement('button');
     buy.type = 'button';
     buy.textContent = 'ADD TO BAG · ₹' + product.price;
@@ -1425,7 +1430,7 @@ function renderPharmacy(): void {
       renderPharmacy();
       toast(product.name + ' added to your bag.');
     });
-    card.append(category, name, detail, stock, buy);
+    card.append(category, name, detail, stock, ask, buy);
     menu.append(card);
   }
 }
@@ -1458,6 +1463,46 @@ function answerPharmacyQuestion(question: string): void {
   if (!state.flags.includes(flag)) {
     state.flags.push(flag);
     recordJournalEntry('people', 'A question for Sahana', detail);
+  }
+  if (returnLine) {
+    state.history.push('Sahana Pharmacy — ' + returnLine);
+    recordJournalEntry('people', 'A familiar word with Sahana', returnLine);
+  }
+  save(true);
+}
+
+function askSahanaAboutProduct(productId: string): void {
+  const product = PHARMACY_PRODUCTS.find(item => item.id === productId);
+  if (!product) return;
+  const returnLines: Record<string, string[]> = {
+    'bandage-strips': [
+      'Sahana recognises the box. “Back for the bandage strips? I’ve kept the different sizes together on this shelf.”',
+      '“Those little first-aid boxes are still here. The size details are printed clearly on the front.”'
+    ],
+    'antiseptic-wipes': [
+      '“Good to check the wipes again,” Sahana says. “The intended use is printed on each packet.”',
+      'Sahana turns the packets so the labels face you. “Have a look at the use instructions before picking one.”'
+    ],
+    'hand-sanitizer': [
+      '“The pocket sanitizers are still beside the personal-care shelf,” Sahana says. “The precautions are on the back label.”',
+      '“Looking for another small bottle? I’ve kept these together by the counter.”'
+    ],
+    sunscreen: [
+      '“The sun-care shelf is where you left it,” Sahana says. “The protection details and expiry are on the label.”',
+      'Sahana smiles. “Still comparing the sunscreens? Take your time with the label.”'
+    ],
+    'digital-thermometer': [
+      '“The digital thermometers are still on the lower shelf,” Sahana says. “The instruction leaflet is inside each box.”',
+      '“The thermometer boxes are together near the end of the shelf. Each model has its own instructions.”'
+    ]
+  };
+  const returnLine = takePublicPlaceReturnCallback('pharmacy', 'pharmacy-product-' + product.id, returnLines[product.id] ?? []);
+  const detail = (returnLine ? returnLine + ' ' : '') + 'Sahana says: ' + product.counterNote;
+  $('#pharmacy-detail-text').textContent = detail;
+  const flag = 'pharmacy-product-question:' + product.id;
+  if (!state.flags.includes(flag)) {
+    state.flags.push(flag);
+    recordJournalEntry('people', 'A product question for Sahana', 'Asked about ' + product.name + '. ' + product.counterNote);
   }
   if (returnLine) {
     state.history.push('Sahana Pharmacy — ' + returnLine);
