@@ -365,25 +365,25 @@ test('Friday closing narration stays true across the mutually exclusive morning 
 });
 
 
-test('Sunday Saturday-contribution callbacks describe the work Candy actually helped with', () => {
+test('Saturday support choices keep their own memories without individual Sunday callback prompts', () => {
   const toolsChoice = chapterOneStory['saturday-team-choice'].choices.find(choice => choice.next === 'saturday-team-tools');
   assert.ok(toolsChoice?.effects?.some(effect => effect.flag === 'saturday-contribution-tools'));
   assert.match(chapterOneStory['saturday-team-tools'].text, /spare cloth from her tote and wraps it around her camera bag/i);
-  assert.match(chapterOneStory['sunday-tools-meera'].text, /return the spare cloth/i);
-  assert.match(chapterOneStory['sunday-tools-meera'].text, /seedling tray was heavier/i);
-  assert.doesNotMatch(chapterOneStory['sunday-tools-meera'].text, /tools were heavier/i);
 
   const devikaChoice = chapterOneStory['saturday-task-choice'].choices.find(choice => choice.next === 'saturday-devika');
   assert.ok(devikaChoice?.effects?.some(effect => effect.flag === 'saturday-contribution-devika'));
-  assert.match(chapterOneStory['sunday-callback-devika'].text, /two houses might still have been assigned the same plants/i);
-  assert.doesNotMatch(chapterOneStory['sunday-callback-devika'].text, /tools would probably still be scattered/i);
 
   const listeningChoice = chapterOneStory['saturday-team-choice'].choices.find(choice => choice.next === 'saturday-team-listen');
   assert.ok(listeningChoice?.effects?.some(effect => effect.flag === 'saturday-contribution-listened'));
   assert.match(chapterOneStory['saturday-team-listen'].text, /lets the neighbour finish/i);
-  assert.match(chapterOneStory['sunday-listened-ananya'].text, /let somebody else take the lead/i);
-});
 
+  const sundayChoices = chapterOneStory['sunday-evening'].choices;
+  assert.ok(!sundayChoices.some(choice =>
+    ['saturday-contribution-tools', 'saturday-contribution-devika', 'saturday-contribution-listened'].includes(choice.requiresFlag)
+  ), 'individual contribution callbacks are deferred rather than exposed as separate veranda prompts');
+  assert.match(chapterOneStory['sunday-community-callback'].text, /shared corner looked different by the time everyone finished on Saturday/i);
+  assert.doesNotMatch(chapterOneStory['sunday-community-callback'].text, /spare cloth|two houses might still have been assigned the same plants|let somebody else take the lead/i);
+});
 
 test('Sunday Meera visit choice matches the studio scene and Friday notebook stays route-neutral', () => {
   const meeraChoice = chapterOneStory['sunday-neighbour-walk'].choices.find(choice => choice.next === 'sunday-meera-personal');
