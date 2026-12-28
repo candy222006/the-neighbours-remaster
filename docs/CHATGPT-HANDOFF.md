@@ -2971,3 +2971,10 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - Assumptions: one branch at each of seven major choices; matched C2-01/C2-12, C2-28/C2-14, C2-43/C2-22, C2-47/C2-14 and C2-58/C2-26 callbacks; one C2-60 branch; Ananya is lead at C2-01/C2-12; Isha-present C2-22; all 40 required entries attended. Exclusions: 15 first-meeting recovery blocks / 865 words, one C2-12 household-memory catalogue / 40 words, C2-22 Candy-only fallback / 340 words, optional C2-04/C2-13/C2-41/C2-63, C2-28 morning and author/continuity text.
 - Audited the companion candidate sets C2-M01–M05, C2-W01–W05, C2-N01–N05 and C2-V01–V05 against the current screenplay and schedule. None is promoted: each duplicates existing material, lacks a confirmed shared window, or introduces an unapproved process. C2-15, C2-17, C2-37 and C2-53 were reread; no extra prose was justified.
 - **Next:** continue the Chapter Two-only search for a genuinely distinct character decision, relationship shift or consequence that can be placed in a valid window. Do not pad, start Chapter Three, review Mira's systems, merge/rebase, or package an APK. No CI/build/test claim is made for the current screenplay head.
+
+
+## Final route-count assertion check — 28 December 2026
+
+- Re-evaluated the exact committed route-counter logic against the current screenplay snapshot: **61 required entries; 72,319 shortest / 72,370 representative / 72,521 longest**.
+- Ran both committed test assertion bodies in an in-memory harness using the exact parser, screenplay, matrix and test-file contents. Both assertion groups passed.
+- This was **not** a Node test-runner invocation and does not replace GitHub CI. No workflow runs exist for the latest head; do not report Node/CI as passed.
