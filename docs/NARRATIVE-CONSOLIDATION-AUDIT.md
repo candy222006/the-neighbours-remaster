@@ -1,3 +1,14 @@
+## C2-71 resident-presence continuity — 29 December 2026
+
+The final trial review previously treated "at least one eligible resident" as permission to stage a multi-resident discussion, disagreement and departure. That was inconsistent when only one eligible neighbour was available. C2-71 now defines the eligible set (Ananya, Meera, Devika, Deepa) and distinguishes:
+- two or more present: retain the group review and disagreement;
+- exactly one present: that resident reports the already-reached limited decision; omit all second-person exchanges and group actions;
+- none present: Candy-only observation, with no claim about the residents' decision.
+
+The final reflection and exit beat are now attendance-safe too. Added a static regression test. Full-attendance route words are unchanged; no parser or Node/CI run claimed.
+
+---
+
 ## C2-62/C2-84 book-state continuity — 29 December 2026
 
 Made the book's physical progression explicit. C2-62 moves it from the bag to the drawer after the family conversation. C2-84 now uses neutral retrieval wording and a conditional continuity note: drawer if C2-62 was attended, bag if missed; both paths move the book to the shelf. The charger stays on the bedside table. C2-14's callback no longer assumes a drawer origin.
