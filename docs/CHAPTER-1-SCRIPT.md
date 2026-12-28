@@ -1976,3 +1976,8 @@ Friday's reading and garden beats and Saturday's gathering/home-route exchanges 
 ## Runtime editorial correction — prologue and grandparents dialogue attribution (29 December 2026)
 
 The prologue motivation prompt now displays only Nandini's spoken question. The multi-speaker motivation response, neighbourhood conversation, dinner exchanges and grandparents' house-memory scenes use first-person narration where appropriate. Direct Ajja/Ajji replies remain character-led. The motivation flags, memory callbacks and route destinations are unchanged.
+
+
+## Runtime editorial correction — Sunday family and optional neighbour scenes (29 December 2026)
+
+Sunday's family outing, home activities, relationship callbacks, optional neighbour visits, family call and personal-topic follow-ups now use first-person narration when Candy's actions or multiple speakers are part of the beat. Short direct replies remain character-led. The optional Ananya, Meera and Devika visits and all their existing choices and callback destinations are preserved.
