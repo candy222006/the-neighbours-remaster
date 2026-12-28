@@ -1,3 +1,9 @@
+## C2-14 date-boundary sequence — 29 December 2026
+
+C2-84 is Monday 6 July morning. C2-14 follows later that morning as the date-boundary close, so its C2-84 callback is chronologically valid.
+
+---
+
 ## C2-79 Ananya paper-bridge knowledge gate — 29 December 2026
 
 If Candy attended C2-46 or C2-77, retain the existing callback to the children's bridge project. If he missed both, Ananya introduces the school project before mentioning the road extension. No earlier knowledge is assumed; no player task is created.
