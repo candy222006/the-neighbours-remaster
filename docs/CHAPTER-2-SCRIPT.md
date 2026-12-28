@@ -3401,7 +3401,7 @@ He says it as an invitation, not a plan he expects me to accept. I fall into ste
 
 The road is still quiet. A scooter passes near the junction, and someone is sweeping the front of a shop. Ajja walks at a steady pace, not especially fast. He does not keep checking whether I am behind him.
 
-When we reach the lake path, the water is pale under the afternoon light. A few people are already walking. One man is standing near the railing with a paper cup. Two women pass in the opposite direction, talking about something that happened at a school. A cyclist slows near the bend and rings the bell once before passing.
+When we reach the lake path, the water is pale under the afternoon light. A few people are already walking. One man stands near the railing with a paper cup. Two women pass in the opposite direction, talking about something that happened at a school. A cyclist slows near the bend and rings the bell once before passing.
 
 Ajja nods to one of the walkers. The man nods back but does not stop. They seem to know each other well enough to recognise one another without needing to turn every meeting into a conversation.
 
@@ -3429,13 +3429,19 @@ The woman recognises Ajja and asks whether he has been walking less. He says he 
 
 They exchange a few ordinary remarks. She asks whether his grandson is visiting. Ajja says I am staying with them for a longer stretch this time. She looks at me and says I have grown since the last time she saw me. I do not know whether she remembers me or is simply being polite.
 
-Ajja does not fill in the silence. He lets me answer.
+**WOMAN:** Did you used to come here with him?
 
-When she has gone, I ask Ajja whether they know each other well. He says they have spoken here for years, but he would not call it a close friendship. They know when the other person usually comes, which side of the path they prefer and whether they have been away for a few days. Sometimes they walk together for part of the route. Sometimes they only exchange a greeting.
+I say I remember the water and the walk more clearly than the people. She says that is fair; the path looks different when you are small. She started coming regularly after her work hours changed. Some weeks she comes often; other weeks she misses several days. She does not treat it as a strict routine.
 
-**AJJA:** It is enough to know someone is familiar. Not every familiar face has to become a plan.
+Ajja lets the conversation settle without trying to keep it going. The woman checks her phone, puts it away and stands. She says she might see him later in the week. Ajja says perhaps, and wishes her a good afternoon. She continues along the path without either of them making a promise to meet.
+
+When she has gone, I ask Ajja whether they know each other well.
+
+**AJJA:** We've spoken here for years. I know when she usually comes and which side of the path she likes. I wouldn't call it a close friendship.
 
 He says there are two or three people he sometimes meets at the lake. If they arrive at the same time, they might walk together or sit for a while. If one of them changes the hour, the others do not wait around. Nobody has promised to keep the same schedule for the group.
+
+**AJJA:** It is enough to know someone is familiar. Not every familiar face has to become a plan.
 
 I ask whether he would miss the conversations if they stopped meeting.
 
@@ -3444,10 +3450,6 @@ I ask whether he would miss the conversations if they stopped meeting.
 He says the same is true in the other direction. The woman may have her own reasons for coming, and he does not need to know them all. They can share a bench or a few minutes of conversation without becoming responsible for one another's routine.
 
 He adjusts the handkerchief in his pocket and looks back towards the water. He is not waiting for anyone else to arrive. The path has its own small movement: a person turns back, a cyclist slows, someone pauses to tie a shoe and then continues. Ajja watches for a moment, then stands when he is ready.
-
-The woman asks whether I used to come here with Ajja. I say I remember the water and the walk more clearly than the people. She says that is fair; the path looks different when you are small. She started coming regularly after her work hours changed. Some weeks she comes often; other weeks she misses several days. She does not treat it as a strict routine.
-
-Ajja and the woman exchange a few ordinary remarks about the path. I listen without needing to introduce myself or make the conversation longer. When she stands, she continues along the path. Ajja waits until she has moved away before getting up. He does not follow her or call after her.
 
 We reach the point where the path curves back towards the road. Ajja asks whether I want to continue to the far end or turn back. We walk a little farther, then stop near the railing. A bird moves across the water and disappears behind the reeds. Ajja does not try to identify it. He says he used to know more of the local birds, but he has forgotten a few names.
 
@@ -3463,12 +3465,7 @@ I ask whether he ever gets bored of the same route.
 
 He says the lake is not a place he has to show me. It is simply somewhere he goes. If I want to come again, I can. If I prefer another part of town, that is fine too.
 
-He says there are two or three people he sometimes meets at the lake. If they arrive at the same time, they might walk together or sit for a while. If one of them changes the hour, the others do not wait around. Nobody has promised to keep the same schedule for the group.
-
-**AJJA:** It is enough to know someone is familiar. Not every familiar face has to become a plan.
-
-When we reach the gate, he checks the time and says he will read the newspaper before lunch. The walk has not changed his day or made me responsible for keeping him company. I have seen a small part of his routine, and he has let me join it without turning it into a special occasion.
-
+When we reach the gate, he checks the time and says he will read the newspaper before dinner. The walk has not changed his day or made me responsible for keeping him company. I have seen a small part of his routine, and he has let me join it without turning it into a special occasion.
 
 **Continuity:** This scene uses Ajja's established Monday/Wednesday/Friday afternoon lake-walk routine, with Sunday when the week allows. The other walkers are incidental and do not become new named NPCs. The scene must not create a daily walking obligation, a repair task or a promise that Candy will accompany Ajja again.
 
