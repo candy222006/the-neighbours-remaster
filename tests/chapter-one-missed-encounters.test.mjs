@@ -615,3 +615,18 @@ test('quiet Saturday garden memory does not promise an unimplemented Sunday tour
   assert.match(memory, /checks them when she goes out to hang the washing/i);
   assert.doesNotMatch(memory, /show me the corner in the morning|tomorrow morning/i);
 });
+
+test('Tuesday shop, tea-stall and Ananya introductions form one continuous route', () => {
+  assert.equal(chapterOneStory['tuesday-shop'].next, 'tuesday-shop-chat');
+  assert.equal(chapterOneStory['tuesday-shop-chat'].next, 'tuesday-shopkeeper-directions');
+  assert.equal(chapterOneStory['tuesday-shopkeeper-directions'].next, 'tuesday-shop-followup');
+  assert.equal(chapterOneStory['tuesday-shop-followup'].next, 'tuesday-tea');
+
+  const [orderTea, declineTea] = chapterOneStory['tuesday-tea'].choices;
+  assert.equal(orderTea.next, 'tuesday-regulars');
+  assert.equal(declineTea.next, 'tuesday-ananya');
+  assert.equal(chapterOneStory['tuesday-regulars'].next, 'tuesday-regulars-chat');
+  assert.equal(chapterOneStory['tuesday-regulars-chat'].next, 'tuesday-ananya');
+  assert.match(chapterOneStory['tuesday-regulars'].text, /Shankar/);
+  assert.match(chapterOneStory['tuesday-regulars-chat'].text, /Basavaraj/);
+});
