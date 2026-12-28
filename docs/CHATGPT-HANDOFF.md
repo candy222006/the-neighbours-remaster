@@ -1,3 +1,11 @@
+# Latest execution checkpoint — 29 December 2026 (C2-79 Ananya callback gate)
+
+- C2-79 now handles players who missed both C2-46 and C2-77: Ananya introduces the children's paper-bridge school project before mentioning the road extension. The familiar callback is retained if either earlier scene was attended.
+- Added a regression assertion for the missed-both path. No selected-path word-count change.
+- Screenplay commit: `6d3d805f64df853b05d3f44a67088904d63bd50f`; test commit: `c4749beb5aaf7ce5a819dbb5006cebf241cfb227`. Node/CI execution remains pending.
+
+---
+
 # Latest execution checkpoint — 29 December 2026 (C2-77 missed-scene recovery)
 
 - C2-77 now has an explicit C2-46-missed variation: Ananya introduces the children's paper-bridge school project and Candy asks what they are testing. The familiar "has the bridge survived?" question is retained only if Candy attended C2-46.
