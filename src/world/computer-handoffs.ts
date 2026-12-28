@@ -37,6 +37,7 @@ export function getComputerHandoffs(flags: readonly string[]): ComputerHandoff[]
   catch { return []; }
 }
 export function saveComputerHandoffs(flags: readonly string[], handoffs: ComputerHandoff[]): string[] | null {
+  if (!Array.isArray(handoffs) || handoffs.length > MAX_HANDOFFS || handoffs.some(item => !item || typeof item.title !== 'string' || item.title.trim().length > MAX_HANDOFF_TITLE || typeof item.body !== 'string' || item.body.length > MAX_HANDOFF_BODY)) return null;
   const clean = normalise(handoffs);
   if (clean.length !== handoffs.length) return null;
   const payload = PREFIX + encodeURIComponent(JSON.stringify(clean));
