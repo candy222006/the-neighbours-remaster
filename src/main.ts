@@ -875,6 +875,8 @@ function appendPlayerPhoneComposer(parent: HTMLElement, recipientId: string, rec
   const label = document.createElement('label');
   label.textContent = 'Write to ' + recipientName;
   const draft = document.createElement('textarea');
+  draft.id = 'phone-private-message-' + recipientId;
+  label.htmlFor = draft.id;
   draft.rows = 2;
   draft.maxLength = PLAYER_PHONE_MESSAGE_MAX_LENGTH;
   draft.placeholder = 'Write a private message…';
@@ -888,8 +890,10 @@ function appendPlayerPhoneComposer(parent: HTMLElement, recipientId: string, rec
   send.disabled = true;
   actions.append(count, send);
   const note = document.createElement('p');
+  note.id = 'phone-private-message-note-' + recipientId;
   note.className = 'phone-message-composer-note';
   note.textContent = 'Saved with this game slot. This note does not create an automatic reply or story effect.';
+  draft.setAttribute('aria-describedby', note.id);
   const update = (): void => {
     count.textContent = draft.value.length + ' / ' + PLAYER_PHONE_MESSAGE_MAX_LENGTH;
     send.disabled = !draft.value.trim() || draft.value.length > PLAYER_PHONE_MESSAGE_MAX_LENGTH;
