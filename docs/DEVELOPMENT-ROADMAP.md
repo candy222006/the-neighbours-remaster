@@ -388,6 +388,10 @@ Merged PR #101 (`672f4c811c88f580d72bff6b0453dfe3e5114b49`) adds contextual Kann
 
 **Acceptance:** device activity can be entered and exited, state persists, content evolves over time, and important messages/events/files can be revisited.
 
+## Phase 5 — objective lifecycle save retention (28 December 2026)
+
+PR #304, [Preserve objective lifecycle state through save restoration](https://github.com/candy222006/the-neighbours-remaster/pull/304), merged to `main` as `53696fcccaa7e5734bf33be1d18e17eafc18eb01`. Exact-head Verify run #52213515493 passed all 600 automated tests, story/relationship validation, TypeScript checking and production build. Explicit accepted/declined/completed/missed objective flags, plus the associated prerequisite, blocker and completion flags declared by objective definitions, now survive save restoration beyond the general 500-flag cap. My Plans continues to derive status from restored flags. No save-version bump or new objective content was added. No manual gameplay or Android-device test is claimed.
+
 ## Phase 5 — Activity, invitation and objective tracking
 
 **Goal:** unify the existing daily, personal and festival activity systems into a natural way to remember commitments and longer-running goals, without turning the game into a generic RPG checklist.
@@ -412,7 +416,7 @@ Merged PR #101 (`672f4c811c88f580d72bff6b0453dfe3e5114b49`) adds contextual Kann
 - [x] Keep the journal as a record of what happened and My Plans as a view of open commitments.
 - [~] The first invitation supports acceptance, decline, undecided, completion and missed outcomes; broader expiry/edge-case coverage and callbacks still need testing.
 - [x] Add tests for the first invitation's definition, gating, lifecycle and UI integration.
-- [ ] Add save/load and migration coverage for objective states as the model grows; current first slice reuses existing persisted flags.
+- [x] Preserve objective lifecycle flags and their declared prerequisite/blocker/completion flags through save restoration beyond the general 500-flag cap, without a save-version bump (PR #304); add broader migration coverage as new objective types are introduced.
 - [ ] Add more authored examples demonstrating message/invitation → plan → visit/interaction → consequence → later callback.
 
 **Design rules**
@@ -423,6 +427,8 @@ Merged PR #101 (`672f4c811c88f580d72bff6b0453dfe3e5114b49`) adds contextual Kann
 5. Prefer authored, character-specific consequences over generic rewards and repetitive fetch tasks.
 
 **Acceptance:** a player can receive an optional invitation, understand when and where it matters, accept/decline or miss it, complete the associated interaction and later see a believable consequence. Existing daily/personal/festival activities continue to work and no parallel duplicate state is introduced.
+
+**Next technical slice:** audit the remaining daily, personal and festival activity entry points and outcome flags before adding objectives. Reuse existing definitions where possible; keep optional activities distinct from commitments and reserve new authored invitation/callback content for Avi.
 
 ## Phase 6 — Living-world simulation and continuity
 
