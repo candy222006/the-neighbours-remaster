@@ -29,7 +29,7 @@ export function getPrivateTimeState(flags: readonly string[]): PrivateTimeState 
     const candidate = parsed as Record<string, unknown>;
     const periods = Array.isArray(candidate.sessionPeriods)
       ? [...new Set(candidate.sessionPeriods.filter((value): value is number =>
-          Number.isSafeInteger(value) && value >= 0
+          typeof value === 'number' && Number.isSafeInteger(value) && value >= 0
         ))].sort((a, b) => a - b).slice(-MAX_RETAINED_SESSIONS)
       : [];
     const totalSessions = Number.isSafeInteger(candidate.totalSessions) && (candidate.totalSessions as number) >= periods.length
