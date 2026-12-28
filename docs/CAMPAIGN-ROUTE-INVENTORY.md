@@ -2,12 +2,15 @@
 
 PR #283 remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`. The screenplay contains **61 required Chapter Two entries**, including C2-64–C2-84, plus optional C2-41/C2-63; C2-28 morning remains an optional alternate. The route counter selects one branch at each of seven major choices and matches C2-66/C2-71 to the same C2-28 outcome.
 
-The previous exact parser output was **72,319 shortest / 72,370 representative / 72,521 longest**. Late-scene common-prose edits reduced the committed tokenizer count by **283 words**, giving the current arithmetic estimate **72,036 / 72,087 / 72,238**. At 240 WPM, the shortest estimate is approximately **5 h 0 min**. This is a full-attendance/full-cast selected-path estimate, not measured playtime or a fresh parser execution.
+The previous exact parser output was **72,319 shortest / 72,370 representative / 72,521 longest**. Late-scene common-prose edits reduced the committed tokenizer count by **283 words**; the C2-62/C2-84 physical-state correction adds **10 player-facing words**. Current arithmetic estimate: **72,046 / 72,097 / 72,248**. At 240 WPM, the shortest estimate is approximately **5 h 0 min**. This is a full-attendance/full-cast selected-path estimate, not measured playtime or a fresh parser execution.
 
-The route counter excludes First-meeting recovery exclusions are not freshly recounted on this head; do not quote the historical aggregate., one C2-12 household-memory catalogue / 40 words, the C2-22 Candy-only presence fallback / 340 words, optional C2-04/C2-13/C2-41/C2-63 and C2-28 morning. The route-count assertion bodies were previously checked in an in-memory harness; the Node test runner and GitHub CI have not been run on this latest head. No timed playthrough is claimed.
+The route counter excludes author-only recovery blocks (aggregate count not freshly recalculated on this head), one C2-12 household-memory catalogue / 40 words, the C2-22 Candy-only presence fallback / 340 words, optional C2-04/C2-13/C2-41/C2-63 and C2-28 morning. The Node test runner and GitHub CI have not been run on this latest head. No timed playthrough is claimed.
 
 The screenplay date boundary is Monday 6 July. Runtime date-boundary integration remains Mira-owned for the later systems-integration phase; no Mira-owned runtime files were changed. The rest of the campaign still needs comparable selected-path measurement before claiming the whole-game eight-hour target.
 
+Book continuity: C2-62 explicitly moves the book from bag to drawer; C2-84 retrieves it from the drawer if C2-62 was attended or from the bag if missed, then places it on the shelf. C2-14's callback is origin-neutral. A regression test covers both states; execution remains pending.
+
+---
 
 ## Historical exact-head Chapter Two route verification — 28 December 2026 (C2-45 trim; superseded)
 
