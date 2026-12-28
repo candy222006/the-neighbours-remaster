@@ -1440,6 +1440,18 @@ function renderPhoneCalendar(): void {
         ? 'COMPLETED'
         : plan.timing ?? 'ACCEPTED PLAN';
       entry.append(name, detail, status);
+      if (plan.locationId) {
+        const locationButton = document.createElement('button');
+        locationButton.type = 'button';
+        locationButton.textContent = 'VIEW LOCATION ON MAP';
+        locationButton.addEventListener('click', () => {
+          selectedMapLocation = plan.locationId!;
+          renderTownMap();
+          $('#phone-modal').hidden = true;
+          $('#town-map-modal').hidden = false;
+        });
+        entry.append(locationButton);
+      }
       plansSection.append(entry);
     }
     container.append(plansSection);

@@ -4,6 +4,7 @@ import { readFile } from 'node:fs/promises';
 import ts from 'typescript';
 
 const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+const objectiveContent = await readFile(new URL('../src/world/objective-content.ts', import.meta.url), 'utf8');
 const daily = await readFile(new URL('../src/world/daily-loop.ts', import.meta.url), 'utf8');
 
 test('the phone exposes a My Plans view backed by the shared objective engine', () => {
@@ -123,4 +124,13 @@ test('save restoration preserves objective lifecycle flags and My Plans derives 
 
 test('calendar scheduled plans use the shared day-and-status resolver', () => {
   assert.match(main, /getScheduledObjectivesForDay\(OBJECTIVES, dayIndex, \{ flags: state\.flags, dayIndex: currentDayIndex \}\)/);
+});
+
+
+test('scheduled phone calendar commitments can open their canonical destination on the town map', () => {
+  assert.match(objectiveContent, /locationId: 'lane'/);
+  assert.match(main, /if \(plan\.locationId\)/);
+  assert.match(main, /selectedMapLocation = plan\.locationId!/);
+  assert.match(main, /renderTownMap\(\);[\s\S]*?\$\('#phone-modal'\)\.hidden = true;[\s\S]*?\$\('#town-map-modal'\)\.hidden = false;/);
+  assert.match(main, /locationButton\.textContent = 'VIEW LOCATION ON MAP'/);
 });
