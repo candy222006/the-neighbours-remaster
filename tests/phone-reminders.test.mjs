@@ -80,7 +80,7 @@ test('calendar, notification centre and reminder controls are wired to persisted
   assert.match(main, /Reminder · /);
   assert.match(main, /flag\.slice\(0, flag\.startsWith\('phone-reminder:v1:'\) \? 512 : 100\)/, 'save restoration must not truncate reminder records');
   const dailyStart = main.indexOf('function renderDailyLife(): void');
-  const dailyEnd = main.indexOf('\\nfunction ', dailyStart + 10);
+  const dailyEnd = main.indexOf('\nfunction ', dailyStart + 10);
   assert.match(main.slice(dailyStart, dailyEnd), /updatePhoneBadge\(\)/, 'due reminder badges refresh after world-time changes');
   assert.match(css, /phone-reminder-card/);
   assert.match(css, /phone-reminder-form/);
