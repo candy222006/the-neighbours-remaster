@@ -80,6 +80,15 @@ export const WORLD_ACTIVITIES: DailyActivity[] = [
   { id: 'tea-break', label: 'Have tea at the old junction', description: 'A steel tumbler arrives warm. The regulars are halfway through a discussion that began before you got there.', locationId: 'tea', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
   { id: 'green-walk', label: 'Walk beneath the trees', description: 'The green path follows a narrow water channel. The shade changes as the breeze moves through the branches.', locationId: 'green-path', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
   { id: 'square-visit', label: 'Spend time at the town square', description: 'A few people occupy the benches. The noticeboard carries fresh paper among older, sun-faded announcements.', locationId: 'square', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
+  { id: 'visit-mall', label: 'Find Greenway Mall', description: 'You have heard about a small indoor shopping centre in town and set aside time to find the entrance.', locationId: 'home', periods: ['MORNING', 'AFTERNOON', 'EVENING'], blockedByFlag: 'visited-mall' },
+  { id: 'mall-matinee', label: 'Catch a matinee screening · ₹150', description: 'Settle into the small cinema for a screening and a comfortable break from the afternoon heat.', locationId: 'mall', periods: ['MORNING', 'AFTERNOON'], requiresFlag: 'visited-mall' },
+  { id: 'mall-arcade-session', label: 'Spend time at the arcade · ₹80', description: 'Try a few rounds on the small arcade floor. The machines are cheerful, the games are quick and there is no pressure to stay.', locationId: 'mall', periods: ['AFTERNOON', 'EVENING'], requiresFlag: 'visited-mall' },
+  { id: 'mall-atrium-browse', label: 'Browse the mall atrium', description: 'Take an unhurried look around the open atrium and its window displays before heading back out.', locationId: 'mall', periods: ['MORNING', 'AFTERNOON', 'EVENING'], requiresFlag: 'visited-mall' },
+  { id: 'mall-bookshop-browse', label: 'Browse the little bookshop', description: 'Look through the shelves of paperbacks, travel writing and local-interest books. The quiet corner has a chair by the window.', locationId: 'mall', periods: ['MORNING', 'AFTERNOON'], requiresFlag: 'visited-mall' },
+  { id: 'mall-rooftop-garden', label: 'Take a breather in the rooftop garden', description: 'Step into the open-air garden above the atrium. Potted plants soften the edges of town, and the breeze makes it a pleasant place to pause.', locationId: 'mall', periods: ['AFTERNOON', 'EVENING'], requiresFlag: 'visited-mall' },
+  { id: 'mall-photo-booth', label: 'Take a photo-booth strip · ₹60', description: 'Pick a simple backdrop and keep a little printed strip from the afternoon.', locationId: 'mall', periods: ['MORNING', 'AFTERNOON', 'EVENING'], requiresFlag: 'visited-mall' },
+  { id: 'mall-craft-workshop', label: 'Join a small craft workshop · ₹120', description: 'Try a beginner-friendly hands-on craft session and make a small keepsake to take home.', locationId: 'mall', periods: ['MORNING', 'AFTERNOON'], requiresFlag: 'visited-mall' },
+  { id: 'mall-mini-bowling', label: 'Play a few frames of mini bowling · ₹100', description: 'A compact lane offers a few relaxed frames without turning the outing into a whole-day event.', locationId: 'mall', periods: ['AFTERNOON', 'EVENING'], requiresFlag: 'visited-mall' },
   { id: 'lake-walk', label: 'Walk beside the lake', description: 'The water shifts between green and grey beneath the trees. A few walkers follow the path around the bank.', locationId: 'lake', periods: ['MORNING', 'EVENING'] },
   { id: 'visit-boathouse', label: 'Find the lakeside boathouse', description: 'You have noticed a few rowboats near the reeds and set aside time to find the small landing.', locationId: 'home', periods: ['MORNING', 'AFTERNOON'], blockedByFlag: 'visited-boathouse' },
   { id: 'boat-shoreline-loop', label: 'Row a quiet shoreline loop · ₹80', description: 'Follow the sheltered edge of the lake at an easy pace, with reeds and tree reflections close by.', locationId: 'boathouse', periods: ['MORNING', 'AFTERNOON'], requiresFlag: 'visited-boathouse' },
@@ -214,6 +223,7 @@ const PUBLIC_PLACE_ACTIVITY_IDS: Partial<Record<LocationId, string>> = {
   boutique: 'visit-boutique',
   'barber-shop': 'visit-barber-shop',
   boathouse: 'visit-boathouse',
+  mall: 'visit-mall',
   market: 'visit-market',
   cafe: 'visit-cafe'
 };
