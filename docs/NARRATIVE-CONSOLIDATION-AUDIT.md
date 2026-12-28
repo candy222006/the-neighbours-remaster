@@ -1305,3 +1305,8 @@ The C2-29 square observation remains Candy-only. Its return-home coda now includ
 - Preserved the distinct story progression: Kabir tests the bus with the tree and bend, introduces a paper pedestrian, protects room for both movement and walking, distinguishes a deliberately blank patch from an unfinished road, and leaves a possible new building unattached.
 - Kiran continues to ask questions without taking over; Kabir retains full ownership. First-meeting recovery for Kabir/Kiran and the Wednesday-evening window remain unchanged.
 - No choice, cast, location, schedule, flag, task, system, route gate or real-world safety conclusion was added. Exact-head tests and route recount pending.
+
+
+## C2-26 transition repetition trim — 28 December 2026
+
+Removed the immediately repeated statement that Candy and Rohan do not turn the evening into another group-night plan. The preceding sentence already carries that beat. The solo-game exploration, Candy's reflection on leaving a habitual mobile game, the invitation boundary and the optional future play remain unchanged. No route, choice, cast, schedule, flag, task or system changed. Exact-head verification and route recount pending.
