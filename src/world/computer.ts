@@ -135,7 +135,7 @@ function normalizeComputerNotes(value: unknown): ComputerNote[] {
   return notes;
 }
 
-function encodeComputerNotes(notes: ComputerNote[]): string {
+function encodeComputerNotes<T>(notes: T[]): string {
   const bytes = new TextEncoder().encode(JSON.stringify(notes));
   let binary = '';
   for (let offset = 0; offset < bytes.length; offset += 0x8000) {
