@@ -1,5 +1,15 @@
 ## C2-71 resident-presence gate — 29 December 2026
 
+Corrected the final shared-square scene so the player-facing version matches the residents actually available. The eligible group is explicitly Ananya, Meera, Devika and Deepa, each only if already known and naturally present. Two or more present residents use the existing full discussion. Exactly one present resident reports the limited decision already reached through ordinary conversations; the disagreement and all lines/actions implying a second resident are omitted. With no eligible resident, Candy sees only the visible temporary arrangement and does not claim to know the decision.
+
+The ending now distinguishes one-resident and no-resident paths. Attendance instructions were moved into the author-only continuity note rather than left in player-facing prose. Added a regression assertion that checks the three attendance states and keeps the instructions out of the counted scene text.
+
+The full-attendance player-facing tokenizer delta is **−7 words**. Updated arithmetic selected-path estimate: **72,039 / 72,090 / 72,241**. This applies the delta to the previous arithmetic estimate; it is not a fresh parser run, Node/CI result or measured playthrough.
+
+---
+
+## C2-71 resident-presence gate — 29 December 2026
+
 Corrected the final shared-square scene so the player-facing scene matches the residents actually available. The eligible group is explicitly Ananya, Meera, Devika and Deepa, each only if already known and naturally present. Two or more present residents use the existing full discussion. Exactly one present resident reports the limited decision already reached through ordinary conversations; the disagreement and all lines/actions implying a second resident are omitted. With no eligible resident, Candy sees only the visible temporary arrangement and does not claim to know the decision.
 
 The scene ending now also distinguishes one-resident and no-resident paths. Added a regression assertion. The full-attendance parser route is unchanged because its three-resident group path remains intact; no selected-path word-count delta. Node/CI remains pending.
