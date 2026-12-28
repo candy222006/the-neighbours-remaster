@@ -135,3 +135,23 @@ test('opening one phone alert changes only that item read or seen state', async 
   assert.ok(main.includes("target.closest('details:not([open])')"), 'older family alerts expand their archive before focusing the message');
   assert.ok(main.includes('if (messagesToMarkRead.length) save(true)'), 'read state is persisted only when a visible message is marked read');
 });
+
+
+test('phone contacts include every immediate family member and reuse existing call actions', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const contactsStart = main.indexOf('const phoneContacts:');
+  const contactsEnd = main.indexOf('const phoneThreads:', contactsStart);
+  assert.ok(contactsStart >= 0 && contactsEnd > contactsStart, 'phone contacts have a dedicated directory');
+  const directory = main.slice(contactsStart, contactsEnd);
+  for (const [id, character] of [['lakshmi', 'lakshmi'], ['raghav', 'raghav'], ['nandini', 'nandini'], ['arjun', 'arjun']]) {
+    assert.match(directory, new RegExp("id: '" + id + "'.*callCharacter: '" + character + "'"));
+  }
+  assert.match(directory, /privateChat: true/);
+  const rendererStart = main.indexOf('function renderPhoneContacts(): void');
+  const rendererEnd = main.indexOf('type PendingCafeOrder', rendererStart);
+  const renderer = main.slice(rendererStart, rendererEnd);
+  assert.match(renderer, /if \(contact\.privateChat !== false\)/);
+  assert.match(renderer, /if \(contact\.callCharacter\)/);
+  assert.match(renderer, /openFamilyCall\(contact\.callCharacter!\)/);
+  assert.match(renderer, /CALL ' \+ \(contact\.callCharacter/);
+});
