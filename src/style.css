@@ -1585,3 +1585,20 @@
 .tidebound-overlay button{min-height:38px;border:1px solid #526b50;background:#526b50;color:#fffdf2;font-size:10px;font-weight:900;letter-spacing:.08em}
 .last-stand-new[data-arcade-back]{background:#344d46}
 @media(max-width:620px){.computer-arcade-grid,.tidebound-stage-grid{grid-template-columns:1fr}.tidebound-game-hud{font-size:9px}.tidebound-game-shell{padding:6px}.tidebound-touch-controls{gap:18px}}
+
+
+/* Cross-stall market basket and quantity controls. */
+.market-product>.market-quantity-controls{display:grid;grid-template-columns:34px minmax(0,1fr) 34px;align-items:center;gap:6px;margin-top:2px}
+.market-product>.market-quantity-controls button{min-height:32px;border:1px solid #6f5a36;background:#64502f;color:#fff0d5;font-size:18px;font-weight:700}
+.market-product>.market-quantity-controls button:disabled{opacity:.35;cursor:not-allowed}
+.market-product>.market-quantity-controls span{color:#5e4e36;font-size:8px;font-weight:900;letter-spacing:.05em;text-align:center}
+.market-basket{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:14px;padding:13px 15px;border:1px solid #d9c08a66;background:linear-gradient(110deg,#e6d5ad,#c6b184);color:#493c2b}
+.market-basket>div:first-child{display:grid;gap:4px}
+.market-basket .map-eyebrow{color:#705d40}
+.market-basket strong{font:18px Georgia,serif}
+.market-basket small{color:#705d40;font-size:10px;line-height:1.4}
+.market-basket-actions{display:flex;gap:7px;flex-shrink:0}
+.market-basket-actions button{min-height:38px;padding:8px 12px;border:1px solid #6f5a36;background:transparent;color:#493c2b;font-size:9px;font-weight:900;letter-spacing:.08em}
+.market-basket-actions #market-basket-checkout{background:#64502f;color:#fff0d5}
+.market-basket-actions button:disabled{opacity:.4;cursor:not-allowed}
+@media(max-width:480px){.market-basket{align-items:flex-start;flex-direction:column}.market-basket-actions{width:100%}.market-basket-actions button{flex:1}}
