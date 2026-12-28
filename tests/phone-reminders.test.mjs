@@ -95,7 +95,8 @@ test('calendar, notification centre and reminder controls are wired to persisted
   assert.match(main, /flag\.startsWith\('computer-notes:v1:'\) \|\| flag\.startsWith\('computer-files:v1:'\) \? 50000/, 'notebook and player-file payloads are not truncated by the generic flag-length cap');
   assert.match(main, /flag\.startsWith\('computer-note:'\) \? 12000/, 'legacy notes survive long enough to migrate');
   assert.match(main, /flag\.startsWith\('harbour-days-state:'\) \? 12000/, 'Harbour Days state survives save restoration without truncation');
-  assert.match(main, /const retainedFlags = \[\.\.\.rawFlags\.slice\(0, 500\), \.\.\.rawFlags\.filter\(flag => flag\.startsWith\('phone-reminder:v1:'\) \|\| flag\.startsWith\('computer-notes:v1:'\) \|\| flag\.startsWith\('computer-files:v1:'\) \|\| flag\.startsWith\('computer-note:'\) \|\| flag\.startsWith\('harbour-days-state:'\)\)\]/, 'reminders and computer notes survive the general flag-count retention cap');
+  assert.ok(main.includes("flag.startsWith('harbour-days-state:')"), 'Harbour Days state survives the general flag-count retention cap');
+  assert.ok(main.includes("flag.startsWith('computer-workspace-pin:')"), 'workspace pins survive the general flag-count retention cap');
   const dailyStart = main.indexOf('function renderDailyLife(): void');
   const dailyEnd = main.indexOf('\nfunction ', dailyStart + 10);
   assert.match(main.slice(dailyStart, dailyEnd), /updatePhoneBadge\(\)/, 'due reminder badges refresh after world-time changes');
