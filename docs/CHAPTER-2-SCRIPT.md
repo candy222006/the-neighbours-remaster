@@ -4304,19 +4304,15 @@ She reads it once more, then locks the screen.
 
 **MEERA:** The original work is. The extra work isn't. That's a useful difference.
 
-She does not sound triumphant, only relieved that the two requests are no longer being treated as one promise. She says she will finish the agreed set before deciding whether there is room for another visit. No date is offered, and no additional work has been booked.
+She does not sound triumphant, only relieved that the two requests are no longer being treated as one promise.
 
-Meera opens the original selection once more. She moves through the images slowly, not because she doubts the set but because she wants to remember what each frame is doing. One gives the client the overall view. Another shows a detail that would be easy to overlook. The last makes the sequence feel complete without repeating the first photograph.
+Meera opens the original selection once more. She moves through the images slowly, noticing what each frame contributes: the overall view, a detail that could be overlooked, and a final image that completes the sequence without repeating the first.
 
 **MEERA:** The extra request made me look at the original set as if it was missing something. It isn't. It's just not every possible photograph of the place.
-
-She says this is a difficult part of freelance work. Once a client sees the first images, they may discover another angle they would like. That can be a good conversation, and sometimes it leads to more work. But she has to distinguish a genuine new brief from an assumption that the original assignment was unfinished.
 
 I ask whether she worries that saying no to the extra images will make the client choose someone else next time.
 
 **MEERA:** They might. I can't control that. I can make the work clear, deliver what I agreed to, and be honest about what another visit would involve.
-
-She says she used to think being flexible meant absorbing every change quietly. Now she understands that flexibility can mean finding a different way to meet a new request without pretending it costs nothing. A second visit has a travel cost, a time cost and a different light to work with. Editing the new frames into the old set is also work, not an automatic extra.
 
 She checks the two folders on her phone. One contains the commissioned images; the other holds the personal photographs she has been taking when the weather changes. The second folder is not part of the client's delivery. She keeps it separate because she wants to be able to look at the town without wondering whether every frame can be sold or used to satisfy a brief.
 
@@ -4328,7 +4324,7 @@ I ask whether the monsoon photographs are easier because nobody is waiting for t
 
 She does not show me the images as though she needs approval. She says she is still learning what the personal sequence is about. Some days the rain makes the town look different; other days it only makes the same road shine. She wants to notice the difference without forcing every photograph to become meaningful.
 
-The client reply remains on the screen, accepted but not expanded into another commitment. Meera closes the folder and puts the phone away. The work she promised is still the work she will deliver. The rest can wait until she knows whether she wants to take it on.
+Meera closes the folder and puts the phone away.
 
 **MEERA:** I should get the original set ready. That's the work I actually promised.
 
