@@ -4242,9 +4242,9 @@ If Candy has met Meera, she is watching how people move between the tree and the
 
 If Candy has met Devika, she has the slim folder she has been carrying for the residents' notes. She points out that two new sheets have been pinned above an older announcement. Before anyone treats the noticeboard or a rota as a rule, she wants the group to be clear about what residents have actually agreed to.
 
-The lead is selected by established acquaintance in this order: Ananya, then Meera, then Devika. If no lead flag is present, Ananya opens the conversation as the neutral lead; no prior familiarity is implied. The other residents appear in shared dialogue only when the corresponding acquaintance flags are present.
+The lead is selected only from residents who are both already known to Candy and actually present in the square, in this priority order: Ananya, then Meera, then Devika. Other residents may contribute only when their own acquaintance and current-presence conditions are met. Never insert Ananya as a neutral fallback when she has not been met or is not present. If no eligible resident is present, keep this as a Candy-only observation; the major choice becomes an internal reflection on what he thinks matters, and it must not set a resident agreement or imply that he told anyone his view.
 
-Where Ananya and Meera are both known to Candy, Ananya tilts the sketchbook towards Meera.
+Where Ananya and Meera are both known to Candy and both are present, Ananya tilts the sketchbook towards Meera.
 
 **ANANYA:** If I move the bench closer to the tree, the path opens up.
 
@@ -4256,13 +4256,13 @@ Ananya shifts the pencil line.
 
 **ANANYA:** That's why I brought the sketch instead of a final plan.
 
-Where Ananya and Devika are both known, Devika taps the blank space beneath the noticeboard sketch.
+Where Ananya and Devika are both known and both are present, Devika taps the blank space beneath the noticeboard sketch.
 
 **DEVIKA:** A place for notices is useful. A list of instructions is something else.
 
 **ANANYA:** Then the board needs room for information, not rules nobody agreed to.
 
-Where Meera and Devika are both known, Meera asks whether the photographs could help residents compare the layouts.
+Where Meera and Devika are both known and both are present, Meera asks whether the photographs could help residents compare the layouts.
 
 **DEVIKA:** They can show how the space is used. They cannot show that everyone has agreed.
 
@@ -4270,7 +4270,7 @@ Where Meera and Devika are both known, Meera asks whether the photographs could 
 
 The conversation continues between them. Nobody is arguing for the sake of it; they are describing different parts of the same place. A clear path matters to someone carrying a bag. A shaded seat matters to someone who wants to stop. A noticeboard can make information easier to find, but it can also become intimidating if the wording sounds like a set of rules.
 
-The lead resident turns towards me. The invitation is ordinary: I am asked what I have noticed, not appointed to settle the question.
+If an eligible lead resident is present, they turn towards me. The invitation is ordinary: I am asked what I have noticed, not appointed to settle the question. If no eligible resident is present, omit all resident dialogue and keep the scene as Candy's own observation; the same major choice is an internal statement of what he would pay attention to, not a recommendation delivered to the group.
 
 If Ananya leads, she says:
 
@@ -4314,14 +4314,14 @@ The conversation does not end with a vote. The residents agree that the next use
 
 A child retrieves the paper cup from the wall. The cyclist moves on. The newspaper remains folded on the bench. The square returns to its ordinary movement, with the question still open.
 
-**Continuity:** Lead priority is met-Ananya, then met-Meera, then met-Devika; otherwise Ananya is the neutral lead without a claimed prior relationship. Pair dialogue is included only for pairs Candy has met. The three responses are the existing major player choice, not three separate scenes. No permanent layout decision or Candy responsibility is created.
+**Continuity:** Lead priority is the first resident who is both met and actually present: Ananya, then Meera, then Devika. Pair dialogue requires both residents to be met and present. There is no neutral Ananya fallback. If no eligible resident is present, C2-01 is Candy-only and the existing major choice records his private perspective without setting a resident agreement or claiming he communicated it. The three responses remain the existing major player choice, not three separate scenes. No permanent layout decision or Candy responsibility is created.
 
 ## C2-12 — The trial, seen in ordinary use
 
 **Provisional window:** Saturday 27 June, afternoon.  
 **Location:** Shared square.  
-**Cast:** Candy; the established lead resident; other residents only where their acquaintance flags permit.  
-**Mainline role:** Review the temporary arrangement after ordinary use. The player makes one meaningful recommendation, but the residents retain the final decision and the ability to revise the layout.
+**Cast:** Candy; residents who are already known to him and actually present; no resident is forced into the scene to fill a lead role.  
+**Mainline role:** Review the temporary arrangement after ordinary use. When an eligible resident is present, Candy may offer one meaningful recommendation, but the residents retain the final decision and the ability to revise the layout. If no eligible resident is present, this is a Candy-only observation and his major choice records a private perspective without changing the residents' next step.
 
 The chalk marks are still visible from the first conversation. The bench has been moved just enough to test the walking line, and nobody has fixed anything permanently. The square looks familiar, but I notice the small differences now: the gap beside the bench, the open patch near the tree and the noticeboard cover that has not yet been settled.
 
@@ -4349,7 +4349,7 @@ Where Meera and Devika are both known, Meera offers to make a second set of phot
 
 **MEERA:** Then the caption will say when it was taken and what was still being tested.
 
-The lead resident turns towards me. The question is not whether I can decide for everyone. It is what I think the residents should pay attention to before they settle the next version.
+If an eligible lead resident is present, they turn towards me. The question is not whether I can decide for everyone. It is what I think the residents should pay attention to before they settle the next version. If no eligible resident is present, omit the lead dialogue and all exchanges that require a resident to be physically there. I can still observe the temporary arrangement and make the same choice privately, but the choice cannot be recorded as a recommendation heard by the residents or as a change to their next step.
 
 If Ananya leads, she says:
 
@@ -4451,7 +4451,7 @@ Nobody declares the square finished. The residents have chosen a useful next ste
 
 I step away while the conversation continues. A person crosses the square without stopping. Another sits beneath the tree. The place has not become a project that needs everyone to watch it. It is still part of the neighbourhood's ordinary day.
 
-**Continuity:** C2-12 is the existing second major shared-space choice. The selected outcome is reflected later by C2-14; do not announce a final permanent layout here. Include only household callbacks whose flags are present. Missing optional scenes must never be described as attended.
+**Continuity:** C2-12 is the existing second major shared-space choice. Include only residents who are both met and actually present; if none are eligible, keep the scene Candy-only and treat his choice as a private perspective that does not change the residents' next step. Household callbacks require their actual flags and must not imply optional-scene attendance. The selected resident-led outcome is reflected later by C2-14 only when Candy was present for and heard it; do not announce a final permanent layout here. Missing optional scenes must never be described as attended.
 
 ## C2-14 — The week turns over
 
