@@ -6010,16 +6010,18 @@ function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true):
     ? getPrivateTimeSummary(state.flags, state.world.dayIndex * 4 + state.world.periodIndex)
     : null;
   const privateLastSession = privateSummary?.lastSessionPeriod;
-  const privateLastSessionLabel = privateLastSession === null || privateLastSession === undefined
+  const displayedLastSession = privateLastSession === null || privateLastSession === undefined ? null : Math.max(0, privateLastSession - 1);
+  const privateLastSessionLabel = displayedLastSession === null
     ? 'Never'
-    : 'Week ' + (Math.floor(privateLastSession / 28) + 1) + ' · ' + WORLD_DAYS[Math.floor(privateLastSession / 4) % 7] + ' · ' + ['MORNING', 'AFTERNOON', 'EVENING', 'NIGHT'][privateLastSession % 4];
+    : 'Week ' + (Math.floor(displayedLastSession / 28) + 1) + ' · ' + WORLD_DAYS[Math.floor(displayedLastSession / 4) % 7] + ' · ' + ['MORNING', 'AFTERNOON', 'EVENING', 'NIGHT'][displayedLastSession % 4];
   const activityText = isPrivateTime && privateSummary
-    ? 'PRIVATE ROUTINE SUMMARY\\nLast session: ' + privateLastSessionLabel
-      + '\\nSessions in the last 7 days: ' + privateSummary.sessionsLast7Days
-      + '\\nSessions in the last 30 days: ' + privateSummary.sessionsLast30Days
-      + '\\nRoutine familiarity: Level ' + privateSummary.level
-      + '\\nReadiness estimate: ' + privateSummary.readinessPercent + '% · ' + privateSummary.readinessLabel
-      + '\\n\\nThis is a fictional in-game estimate, not a real-world health measure.\\n\\n'
+    ? 'PRIVATE ROUTINE SUMMARY\nLast session: ' + privateLastSessionLabel
+      + '\nTotal sessions: ' + privateSummary.totalSessions
+      + '\nSessions in the last 7 days: ' + privateSummary.sessionsLast7Days
+      + '\nSessions in the last 30 days: ' + privateSummary.sessionsLast30Days
+      + '\nRoutine familiarity: Level ' + privateSummary.level
+      + '\nReadiness estimate: ' + privateSummary.readinessPercent + '% · ' + privateSummary.readinessLabel
+      + '\n\nThis is a fictional in-game estimate, not a real-world health measure.\n\n'
       + event.text
     : event.text;
   $('#personal-activity-context').textContent = isFamilyCall ? 'PHONE · FAMILY CALL' : isPrivateTime ? 'CANDY · PRIVATE ROUTINE' : 'CANDY · PERSONAL TIME';
