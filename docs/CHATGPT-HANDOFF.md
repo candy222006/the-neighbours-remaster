@@ -2456,3 +2456,12 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - Current repetition removed across six scenes: C2-29 (1,047), C2-25 (1,240), C2-46 (729), C2-52 (794), C2-23/C2-24 (2,340) = **6,150 characters**.
 - No choice, cast, location, schedule, flag, task, route gate or system changed. Latest screenplay commit: `f1cdd8d9e06c22479b97ede677f4b300f5afef85`. Exact-head CI and route recount pending; prior 52,859 / 52,920 / 53,047 parser count predates these screenplay-only trims and must be refreshed.
 - PR #283 remains open, draft and unmerged. Continue Chapter Two only; no Chapter Three, systems work, Mira coordination, merge, rebase or APK work.
+
+
+## Current execution checkpoint — 28 December 2026 (C2-26)
+
+- Tightened C2-26 by **994 characters**, removing repeated statements about Rohan not managing another group night and compressing the overlapping game-library/routine discussion. Preserved C2-58 route callbacks, two shared game moments, Rohan's relaxed learning style, his independent solo-game interest, Candy's "routine more than the game" reflection and the low-pressure invitation.
+- Repetition removed across seven scenes now totals **7,144 characters**: C2-29 (1,047), C2-25 (1,240), C2-46 (729), C2-52 (794), C2-23/C2-24 (2,340), C2-26 (994).
+- No new event, choice, relationship milestone, schedule, flag, task, route gate or system. Latest screenplay commit: `4816d6abf2121f82cec4d2015d71a338ef35da53`. Exact-head CI and route recount pending; latest verified count 52,859 / 52,920 / 53,047 predates the current screenplay trims.
+- Current Chapter Two screenplay headings: C2-15, C2-29, C2-16, C2-17, C2-19, C2-25, C2-23, C2-24, C2-20, C2-62, C2-22, C2-26, C2-36, C2-21, C2-37, C2-28, C2-32, C2-42, C2-43, C2-44, C2-45, C2-46, C2-47, C2-48, C2-49, C2-50, C2-51, C2-52, C2-53, C2-54, C2-55, C2-56, C2-57, C2-41, C2-58, C2-59, C2-60, C2-61, C2-63, C2-01, C2-12, C2-14.
+- Continue Chapter Two only. No Chapter Three, systems work, Mira coordination, merge, rebase or APK work.
