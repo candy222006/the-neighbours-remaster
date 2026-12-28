@@ -1690,9 +1690,19 @@ He looks at the moving diagram for a moment.
 
 **AJJA:** Then it must be important.
 
-I tell him it is about how spacecraft use a planet's movement to change direction. He nods as though that is enough information for tonight.
+I tell him it is about how spacecraft use a planet's movement to change direction. He nods, then looks back at the diagram.
 
-**AJJA:** All right. Don't let me interrupt the planet.
+**AJJA:** So the planet pulls it towards itself?
+
+I say yes, but the spacecraft does not simply fall into it. It passes at a distance, and the planet's gravity bends its path. Because the planet is moving too, the spacecraft can leave with a different speed and direction compared with where it started.
+
+Ajja studies the coloured line on the screen. He asks whether the spacecraft has to aim at the planet exactly. I explain that the path has to be planned very carefully; getting the distance and angle wrong would change the result. The diagram makes it look like a neat curve, but the actual calculation is much more complicated.
+
+**AJJA:** It borrows the movement without taking the planet anywhere.
+
+I laugh and say that is one way to put it. The planet barely notices, while the spacecraft gets a different route. He repeats the phrase under his breath, as if testing whether it makes sense, then looks at the time.
+
+**AJJA:** All right. Don't let me interrupt the planet. I'll ask you tomorrow if I remember what I wanted to ask.
 
 He continues down the hall. I watch until the next natural break, then save the video and close the laptop. The time is later than I expected. I put the phone face down and leave the next section for another night.
 
