@@ -1277,3 +1277,11 @@ The verified #2962 baseline was 51,823 / 51,884 / 52,011 shortest/representative
 - C2-29: Added a short return-home beat in which Candy follows a technology question on his laptop and loses track of time. This makes his established computer/technology interests visible in his own daily life rather than only through dialogue about them.
 - Neither addition creates a new NPC, choice, flag, schedule, activity system or Candy responsibility. Both are player-facing common prose.
 - Exact parser-token deltas: C2-46 +81 words; C2-29 +114 words. Combined with the prior +758-word arithmetic update, the estimated route is 52,776 / 52,837 / 52,964. This arithmetic estimate is not a fresh parser run or measured playtime. Exact-head CI is pending on screenplay commit `d586f45d9fe455ea6e0788818d88575a8818100a`.
+
+
+## C2-46 continuity and callback-gate audit — 28 December 2026
+
+- Rechecked the complete C2-46 scene against its timeline entry, character-arc note and C2-14 close. C2-46 is Ananya's client-room follow-through from C2-51, not a shared-square design scene. The same scene includes a brief offscreen call about one child's school model and then the personal exchange about Candy's own room.
+- The C2-14 client-room memory is now explicitly marked as an attendance-gated callback: display only when Candy attended C2-46; omit it on missed-scene routes. This aligns the screenplay with the route matrix and prevents the close from implying knowledge Candy did not acquire.
+- No new named NPC, route flag, choice, schedule, location, system, professional obligation or romance milestone is created. The callback uses the existing scene-attendance state; no new state is required.
+- The route-count script's author-marker list was updated so the author-only gate is excluded from player-facing word totals while the callback prose remains countable on the full-attendance route. A fresh parser execution is still required before publishing any updated route count.
