@@ -803,3 +803,8 @@ The close of C2-62 now briefly shows Candy returning to his room, watching a sav
 ## C2-46 personal-rapport addition — 28 December 2026
 
 After the client-room discussion has reached its natural pause, Ananya asks whether Candy has been thinking about his own room. He mentions that he moves his laptop between the desk and bed and has not settled where everything belongs. Ananya does not offer a design service or prescribe a layout; she suggests he use the room through ordinary evenings before deciding. Their exchange lets her professional insight surface as a personal, lightly teasing conversation, and gives Candy a moment of his own beyond observing the neighbours' projects. It creates no new task, system, client work, relationship gate or required follow-up. The route matrix now records this distinction.
+
+
+## C2-26 Candy/Rohan shared gaming beat — 28 December 2026
+
+C2-26 now includes a short exchange about Candy having stopped a mobile game he had played for years, recognising that he missed the familiar routine more than the game itself. Rohan relates this to his own tendency to browse a game library without committing to a session. They compare preferences without turning the conversation into a recommendation list or an obligation to play together. This gives their friendship a more reciprocal personal connection and reflects Candy's established gaming history without naming a commercial title or adding a game system, new flag, schedule or required future visit. The route matrix now records the shared-interest beat.
