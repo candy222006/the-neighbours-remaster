@@ -2,27 +2,32 @@
 
 ## Current authority and scope
 - Repository source of truth: `candy222006/the-neighbours-remaster`.
-- Active PR #283, “Deepen Chapter Two's family and resident arcs”, remains open, draft and unmerged. Branch: `avi/chapter-two-mainline-expansion-1`. Verify live PR head/base and main divergence before further work; do not merge or rebase during the story pass.
+- Active PR #283, “Deepen Chapter Two's family and resident arcs”, remains open, draft and unmerged. Branch: `avi/chapter-two-mainline-expansion-1`. Current PR head: `3b5130642532d797fe16cecf885ca1b91c541379`; base: `912dd4f2667a7a6112468115667c1c9915576d23`.
+- Current `main`: `71a1afe6b9c41988bb7ac49e19528ae7b5311e52`. The story branch is **369 commits ahead and 118 behind**. Do not merge or rebase during the story pass; reconcile divergence only after the story is complete.
 - Chapter Two is the only active story chapter. Do not start Chapter Three, systems work or Mira's feature review. Do not coordinate with Mira unless she communicates first.
 - Candy does not want interim builds or playtests; he will play when the game is complete and the APK is being compiled.
 
 ## Latest screenplay and verification
-- Latest route-bearing screenplay commit: `99a1d53d9c0a5ca4f29e680a2778719db9584cf1`.
-- Latest documentation audit update: `9a60de1262f648c23d4660d0c6dce6f9b61a7395`.
-- Verify game run **#2792** is running on the route-bearing screenplay commit; exact latest-head verification has not yet completed. Previous run #2776 passed on the earlier screenplay state, and runs #2780–#2784 passed on successive earlier content checkpoints.
-- The last verified selected-path count, **55,757 shortest / 55,811 representative / 55,918 longest**, belongs to the older run #2770 checkpoint and is now stale. Do not quote it as the current route count. Re-publish shortest/representative/longest only from the current parser output after run #2792 completes.
-- Route-count method remains 40 required entries, seven major choices, full attendance/full cast, matched choice/callback branches, C2-28 afternoon only, and exclusions for optional scenes, first-meeting recovery alternatives, author/continuity notes and the C2-12 household-memory catalogue. Representative is the lower median-length branch per matched choice group, not a typical route.
-- The approved Chapter Two target remains **72,000–86,400 player-facing words at 240 WPM**. Current latest route total is pending. Do not infer runtime from raw screenplay size; no timed story-only playthrough has been completed.
+- Latest route-bearing screenplay commit: `b40ef022132485af84f9d2ae258ce4d4c973d1b1`.
+- Latest handoff/status documentation commit: `3b5130642532d797fe16cecf885ca1b91c541379`.
+- Verify game run **#2808** passed on the route-bearing screenplay commit: story/relationship validation passed, **707/707 tests passed**, TypeScript check passed and Vite production build passed. Later documentation-only updates are on the current PR head; exact-current-head CI is still pending.
+- Corrected selected-path output: **56,951 shortest / 57,012 representative / 57,139 longest player-facing words**, across 40 required mainline entries and seven major choices. The parser excludes **15 first-meeting recovery blocks / 866 author-only words** and **one household-memory catalogue / 40 author-only words**.
+- The counter jointly matches C2-01/C2-12, C2-12/C2-14, C2-28/C2-14, C2-43/C2-22, C2-47/C2-14 and C2-58/C2-26 choice/callback paths; C2-60 is independent. It assumes all three eligible residents are known/present at C2-01/C2-12, so Ananya leads both. It counts one C2-57 prologue-motivation callback when that flag exists.
+- Excludes optional C2-04/C2-13/C2-41/C2-63, C2-28 morning, the C2-12 author-facing household-memory catalogue, complete first-meeting recovery alternatives, author/continuity notes and non-player-facing branch labels. Representative is the lower median-length branch per matched choice group, not a typical route.
+- At 240 WPM, the shortest estimate is about **3 h 57 min**, still **15,049 words below** the approved 72,000-word lower target. The 5–6-hour target is not met. This is a screenplay estimate, not measured playtime; no timed story-only playthrough has been completed.
+- Raw screenplay inventory: **84,181 words across 42 top-level C2 sections**, including all branches, optional material and author-facing text; it is not a route count.
 
 ## Narrative changes in the latest pass
-- C2-01 now has a fuller resident-led follow-through after the existing choice, with Ananya, Meera and Devika protecting distinct practical concerns. Every named action and line is gated by acquaintance and actual presence; the sketchbook reference was corrected.
-- C2-12's four existing outcomes now carry more specific resident-owned next steps. The added Devika wording follow-up is also met-and-present gated. No new choice or permanent layout decision.
-- C2-19 now briefly shows Ananya balancing her children's household plans with her husband's shifting work-travel return time. Candy is not asked to organise anything.
-- C2-45 now includes Tara's request about a lift after her next rehearsal; Kavitha and Sandeep check their availability and leave the final preference open to Tara, without making a fixed promise.
+- C2-01's resident-led follow-through now gives Ananya, Meera and Devika distinct practical observations after the existing choice. Every named action and line is gated by acquaintance and actual presence.
+- C2-12's four existing outcomes now carry specific resident-owned next steps. The additional Devika wording note is also presence-gated. No extra choice or permanent layout decision.
+- C2-17 establishes Meera's consent method and now gives Candy a casual invitation to see her separate personal monsoon photo essay at home later that evening.
+- Meera first-meeting recovery chain: C2-17, then C2-59, then C2-47, with optional C2-28 morning as a later fallback. C2-61's home visit is skipped if Meera is still unknown; when C2-17 is attended, the visit follows her invitation. C2-59 uses the existing `met-meera` flag and first-meeting memory.
+- C2-19 briefly shows Ananya balancing family plans with her husband's shifting work-travel return time; Candy is not asked to organise anything.
+- C2-45 adds Tara's request about a lift after her next rehearsal. Kavitha and Sandeep check availability and leave the final preference open to Tara.
 - C2-51 was consolidated to remove a repeated second round of client questions and sample-colour explanation.
-- C2-54 now includes a monsoon interruption that lets Kavya respond to the dough and customer timing through observation rather than a fixed timer or promise.
-- Earlier changes retained: C2-46 client-room continuity; Deepa's school-administrator perspective in C2-42; situational Kannada-English code-switching; Isha and Tara's existing friendship in C2-60; C2-48 rehearsal consolidation and C2-37 payoff; attended-only callbacks and first-meeting recovery.
-- The seven major choices, existing route/knowledge gates, resident ownership and the C2-14 close remain unchanged. No new named NPC, location, flag, schedule, job, chore, system or Candy responsibility was introduced.
+- C2-54 adds a monsoon interruption at Kavya's bakery, showing her adjust dough timing through observation and communicate honestly with a customer.
+- Earlier changes retained: C2-46 client-room continuity; Deepa's school-administrator perspective in C2-42; situational Kannada-English code-switching; Isha and Tara's existing friendship in C2-60; C2-48 rehearsal consolidation and C2-37 payoff; C2-62 family midpoint; attended-only callbacks and other first-meeting recovery.
+- The seven major choices, existing route/knowledge gates, resident ownership and C2-14 close remain unchanged. No new named NPC, location, choice, flag, schedule, job, chore, system or Candy responsibility was introduced.
 
 ## Next action
 Continue the full Chapter Two screenplay audit in chronological order, checking knowledge prerequisites, first meetings, schedules, callbacks and distinct character progression. Expand only genuine gaps; do not pad repeated themes. Preserve resident ownership of decisions and the seven major choices. Chapter Three remains untouched until Chapter Two's story gates are met.
