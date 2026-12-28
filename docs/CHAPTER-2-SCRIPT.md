@@ -1474,115 +1474,97 @@ When Kiran has gone, Kabir holds the bus above the road and checks the turn from
 **Cast:** Candy, Srinivasa (Ajja), Saraswathi (Ajji).  
 **Mainline role:** Give the longer stay a quiet family midpoint. Candy is not expected to report on the day, entertain the grandparents or become useful in the household. The scene shows that their routines continue with or without him, and that being welcome does not require constant participation.
 
-The house is quieter than it was when I left. The kitchen light is still on, but the rest of the rooms have settled into their night-time shapes. I put my keys on the small shelf and go in for water.
+The house has settled by the time I come in. The kitchen light is still on. I put my keys on the small shelf and go in for water.
 
-Ajji is wiping the counter. She has already covered the food for tomorrow and moved the washed vessels to the rack. She looks up when I enter.
+Ajji is wiping the counter. The vessels are on the rack, and tomorrow's food is covered. She looks up.
 
 **AJJI:** You're back. Did you eat something there?
 
-I say I did. She asks whether I want a little more water or whether I am only filling the bottle. It is an ordinary question, not an attempt to make me sit down for another meal.
+I say I did. She checks that I am filling the bottle rather than looking for another meal, then moves aside so I can reach the tap. A steel plate is drying near the window. She turns it once, decides it can stay and switches off the smaller light.
 
-I fill the bottle and move aside so she can reach the sink. The kitchen smells faintly of soap and the last tempering from dinner. A steel plate is drying near the window. Ajji checks it, decides it can stay there and turns off the smaller light.
+**AJJI:** Keep the bottle away from the edge. Somebody will knock it down.
 
-**AJJI:** Don't leave the bottle on the edge. It will fall when somebody reaches for the switch.
+I move it towards the centre. She nods, satisfied, and carries the cloth to the sink. It is the sort of correction that belongs to a house where people have stopped treating every small thing as a conversation.
 
-I move it towards the centre of the counter. She nods and leaves it there. The correction is so familiar that neither of us treats it as a conversation.
-
-Ajja is on the veranda with the newspaper folded beside him. The main light is off; the smaller one near the doorway is enough to see the page. He has taken his glasses off and is rubbing one lens with the corner of his handkerchief.
+Ajja is on the veranda with the newspaper folded beside him. His glasses are off. He is cleaning one lens with the corner of his handkerchief.
 
 **AJJA:** You went to the Shetty house?
 
-I say yes. I had gone to see Kabir's model. Ajja asks whether the bridge is still giving him trouble. I tell him Kabir has moved it again and is trying to make room for the tree.
+I tell him I went to see Kabir's model. The bridge has moved again, and Kabir is trying to make room for the tree.
 
-Ajja smiles. He says that sounds like a reasonable problem for a child to have: deciding whether the road should move around the tree or the tree should move around the road. He does not ask me to explain the whole model. He has heard enough to understand what Kabir is working on.
+Ajja smiles.
 
 **AJJA:** He'll change it again tomorrow. That's how he finds out what works.
 
-I say he seemed pleased with the new version. Ajja says that is good, then returns to the newspaper. He does not turn the conversation into a lesson about patience or persistence. The model belongs to Kabir, and the next change will be Kabir's decision.
+He does not ask me to describe every part. He has understood enough, and the model belongs to Kabir. Ajja puts his glasses back on and returns to the page.
 
-I sit on the other chair. The veranda is cooler now. Somewhere down the lane, a gate closes. A scooter passes and fades towards the main road.
+I sit in the other chair. The veranda is cooler now. A gate closes somewhere down the lane; a scooter passes and fades towards the main road.
 
-Ajja asks whether I am getting used to the house. I say I think so, though I still sometimes look for things in the places I remember from earlier visits.
+Ajja asks whether I am getting used to the house. I say mostly, though I still look for things in the places I remember from earlier visits.
 
-**AJJA:** We have moved things around. Your grandmother says it is because the house is easier to use now. I say she moves things because she gets tired of seeing them in the same place.
+**AJJA:** We have moved a few things. Your grandmother says it makes the house easier to use. I say she gets bored of seeing the same arrangement.
 
-From the kitchen, Ajji says she can hear him.
+From the kitchen, Ajji answers without looking up.
 
 **AJJI:** You can find your newspaper because I leave it where you put it. That is not the same thing.
 
-Ajja looks towards the doorway.
+Ajja glances towards the doorway.
 
-**AJJA:** See? The house has its own arguments. You don't have to join all of them.
+**AJJA:** The house has its own arguments. You don't have to join all of them.
 
-I laugh. Ajji comes out with a small bowl and places it on the table. There are a few pieces of fruit left from the afternoon. She says they should be eaten before she cuts more tomorrow.
+I laugh. Ajji comes out with a small bowl of fruit and puts it on the table. There are only a few pieces left from the afternoon. I take one. Ajja takes another, then asks whether she has kept some for herself.
 
-I take one. Ajja takes another, then asks whether she has kept some aside for herself. She says she has. He asks again because he knows she sometimes gives away the last piece and says she was not hungry.
+**AJJI:** I have. You don't have to inspect the bowl.
 
-**AJJI:** I kept some. You don't have to check every time.
+She sits for a moment. The kitchen is finished for the night; she has chosen to rest rather than being summoned by us.
 
-She sits for a moment, but not because we have asked her to stay. She has finished what she needed to do in the kitchen and has decided to rest before going upstairs.
-
-I look towards the doorway to the room where my bag is still open. Some clothes are in the drawer now. The charger is on the bedside table, but the book is still inside the bag. I have not unpacked everything.
+I look towards the room where my bag is still open. Some clothes are in the drawer now. The charger is on the bedside table, but the book is still inside the bag.
 
 **CANDY:** Did you expect me to settle in faster?
 
-Ajji looks at me, then at Ajja. She asks what I mean.
+Ajji asks what I mean. I tell them that they cleared the drawer and made space for me. I know they wanted me to stay, but I sometimes wait for somebody to tell me what we are doing next. I do not want them to feel they have to rearrange every evening because I am here.
 
-I say that they cleared the drawer and made space for me. I know they wanted me to stay, but I do not want the house to become a place where everyone has to change their routine because I am here.
-
-Ajja puts the newspaper down.
+Ajja folds the newspaper.
 
 **AJJA:** We asked you to come because we wanted you here. Not because we needed you to fill a space.
 
-He says the house has been running for years. Ajji knows where everything belongs, he knows when he wants to read, and they both know how the day usually moves. If I join them for a meal or a walk, they enjoy it. If I go out or stay in my room, the day continues. Neither version is a problem.
+He says the house has been running for years. Ajji knows what she wants to finish before dinner; he knows when he wants to read or go out. If I join them, they enjoy it. If I stay upstairs, they carry on. Neither choice needs an explanation.
 
-**AJJA:** A guest visit makes people plan. A longer stay gives everyone a chance to stop planning so much.
+**AJJA:** A short visit makes everyone plan. A longer stay gives us time to stop planning so much.
 
-Ajji says that is why she cleared the drawer. It is useful to have a place for my things. It does not mean I have to unpack every item or use the room in a particular way.
+Ajji says the drawer is there because it is useful to have somewhere for my things. It is not an instruction to unpack everything.
 
-**AJJI:** You can leave the book in the bag if you want. It will still be there tomorrow.
+**AJJI:** Leave the book in the bag if you like. It will still be there tomorrow.
 
-She says the same about the rest of the house. I can sit in the veranda, use the living room or stay upstairs. I do not have to appear in every room just because they are there. If they want to talk, they will call me. If I want company, I can come down.
+I tell them I thought a longer stay might make me feel less like a visitor. Instead, I sometimes feel as though I am waiting for the house to tell me where I belong.
 
-I say I had thought a longer stay might make me feel less like a visitor, but sometimes I still wait for someone to tell me what we are doing next.
+Ajja looks at me for a moment before answering.
 
-Ajja says that may take a little time. He still has days when he expects somebody to tell him where he needs to be, then remembers that he has not made any plans. He likes having a routine, but he also likes an afternoon when nothing is waiting for him.
+**AJJA:** You can have your own day while we have ours. That is part of living in the same house.
 
-**AJJA:** You don't have to become part of every routine. You can have your own day while we have ours.
-
-Ajji says the same thing in a different way. She likes having me at the table, but she does not want to cook a special meal every evening. She would rather make what they usually eat and let me join them. If I want something different, I can say so. She does not want to spend the whole stay guessing what I might prefer.
+Ajji says she likes having me at the table, but she does not want to cook a special meal every evening or guess what I might want. She would rather make the food they usually eat and let me join them. If I want something different, I can say so.
 
 **AJJI:** If you want to help, you can. If you don't, sit and eat. I am not keeping a score.
 
-The line makes me smile. I tell her I was not expecting a score.
+I smile. I tell her I was not expecting one.
 
 **AJJI:** Good. I would lose the paper before the week was over.
 
-Ajja laughs. He says she would remember every item without writing it down, then deny that she had been keeping track. Ajji tells him that he has been using the same joke for years. He says it remains accurate.
+Ajja laughs. He says she would remember every item without writing it down and deny that she had been keeping track. Ajji tells him he has used that joke for years. He says it remains accurate.
 
-For a while, we sit without talking. Ajja folds the newspaper and places it beside him. Ajji looks towards the kitchen to make sure the light is off. The house is not waiting for me to fill the silence. It is simply quiet.
+The conversation drifts. Ajja asks whether the walk with him would still interest me if I did not feel obliged to go. I say yes, when I feel like it. He nods.
 
-I ask whether they ever get tired of having someone around for several weeks.
+**AJJA:** Then come when you want. If you don't, I'll still go. A routine should be pleasant, not something another person has to maintain for you.
 
-Ajji answers first. She says there are moments when the house feels busier, but that is not the same as being tired of me. She likes hearing the front door open and knowing I have returned. She also likes being able to finish what she is doing without stopping every time I enter the room.
+Ajji gathers the empty bowl. She asks whether I have enough water for the night. I lift the bottle. She nods and goes upstairs.
 
-Ajja says he enjoys the company, but he does not want me to think he has been waiting all day for me to come home. He has his walks, the newspaper, the neighbours he meets and the things he does around the house. He would rather I find my own rhythm than spend the whole stay following his.
+Ajja folds the newspaper and leaves the last page for tomorrow. He does not need to finish it tonight. When he gets up, he takes his glasses with him and tells me goodnight without asking what I plan to do next.
 
-**AJJA:** If you come with me, we'll walk. If you don't, I'll still go. That's how a routine stays pleasant.
+I return to my room. The bag is still open on the chair. I take the book out and put it in the drawer. The rest can stay where it is.
 
-I think about the lake walk and the people he knows there. He has a life that does not depend on my being present. The same is true of Ajji, who has her market visits, plants and small decisions in the kitchen. Their invitation has made room for me without turning their lives into a schedule built around me.
-
-Ajji stands and takes the empty bowl. She says she is going upstairs. Before she leaves, she asks whether I have enough water for the night. I lift the bottle to show her. She nods and turns off the veranda light.
-
-Ajja gathers the newspaper and his glasses. He says he will read the last page tomorrow. He does not need to finish it tonight.
-
-I return to my room. The bag is still open on the chair. I take the book out and place it in the drawer, then leave the rest where it is. The drawer is useful now, even if I have not decided where everything belongs.
-
-The house has not asked me to report on the day or prove that I am settling in. It has let me come home, get water, sit for a while and go back upstairs when I am ready. That feels less like being a guest and more like being allowed to have an ordinary evening.
+It is a small change, but it is mine. Nobody has asked me to unpack everything, join every routine or prove that I am settling in. I can come home, get water, sit with them for a while and go upstairs when I am ready. The house has made room for me without making itself revolve around me.
 
 **Continuity:** This is a mainline family scene after the Shetty-home visit. It does not require Candy to have completed any optional neighbour arc. Ajja and Ajji retain their own routines and do not become dependent on Candy's attendance. The scene creates no household chore, recurring duty, new schedule or relationship-stat gate.
-
----
 
 ## C2-22 — A notice for someone arriving late
 
