@@ -151,6 +151,23 @@ function stripAuthorText(id, scene, exclusions) {
       continue;
     }
     if (line.startsWith("**Author-only fallback:**")) continue;
+    if (/^(If (?:Candy|I) missed|If C2-\\d{2} was missed|If (?:he|I) missed|If both were missed|If either girl is not known|If no eligible resident is present)/i.test(line)) continue;
+    const fullAttendancePrefixes = [
+      /^If Candy has met .*?,\\s*/,
+      /^If I have already met .*?,\\s*/,
+      /^If I met .*?,\\s*/,
+      /^If Candy attended C2-\\d{2}(?: or C2-\\d{2})?,\\s*/,
+      /^If I attended C2-\\d{2},\\s*/,
+      /^If (?:Ananya|Meera|Devika|Deepa) is known(?: to Candy)? and (?:naturally )?present,\\s*/,
+      /^If at least one eligible resident is present,\\s*/,
+      /^If an eligible resident is present,\\s*/
+    ];
+    const attendancePrefix = fullAttendancePrefixes.find((pattern) => pattern.test(line));
+    if (attendancePrefix) {
+      const playerText = line.replace(attendancePrefix, "").trim();
+      if (playerText) result.push(playerText);
+      continue;
+    }
     if (line.startsWith("**CHAPTER-CLOSE ACKNOWLEDGEMENT — C2-14**")) continue;
     if (line.startsWith("**Already-known variation:**")) continue;
     if (line.startsWith("- **Ananya leads:**") || line.startsWith("- **Meera leads:**") || line.startsWith("- **Devika leads:**")) continue;
@@ -263,6 +280,7 @@ function countRoute(mode) {
     ...branchGroup(
       scenes["28"],
       "Conditional outcome — use only the paragraph matching",
+    "C2-28 outcome — use exactly one path:",
       /^- \*\*/
     ),
     stripLabels: true
@@ -275,10 +293,20 @@ function countRoute(mode) {
     ),
     stripLabels: true
   };
-  const c228Index = branchIndex([c28Choice, c28Outcome, c28Close], mode);
+  const c266Outcome = {
+    ...branchGroup(scenes["66"], "C2-28 outcome — use exactly one path:", /^- \*\*/),
+    stripLabels: true
+  };
+  const c271Outcome = {
+    ...branchGroup(scenes["71"], "C2-28 outcome — use exactly one path:", /^- \*\*/),
+    stripLabels: true
+  };
+  const c228Index = branchIndex([c28Choice, c28Outcome, c28Close, c266Outcome, c271Outcome], mode);
   scenes["28"] = replaceBranch(scenes["28"], c28Outcome, c228Index);
   scenes["28"] = replaceBranch(scenes["28"], c28Choice, c228Index);
   scenes["14"] = replaceBranch(scenes["14"], c28Close, c228Index);
+  scenes["66"] = replaceBranch(scenes["66"], c266Outcome, c228Index);
+  scenes["71"] = replaceBranch(scenes["71"], c271Outcome, c228Index);
 
   // C2-43's wording choice is paired with its later C2-22 notice callback.
   const c43Choice = branchGroup(scenes["43"], "CHOICE — What should the draft make clear first?", /^- \*\*/);
@@ -406,7 +434,7 @@ console.log(JSON.stringify({
   majorChoiceCount: 7,
   excludedOptionalSections: ["C2-04", "C2-13", "C2-41", "C2-63", "C2-28 morning"],
   assumptions: [
-    "All 40 required screenplay entries attended; C2-28 afternoon only.",
+    "All 60 required screenplay entries attended; C2-28 afternoon only. Full-attendance character appearances are included where residents are known and present.",
     "All three eligible residents are known/present at C2-01 and C2-12, so Ananya is the lead in both scenes under the priority rule.",
     "One branch selected at each of seven major choices; C2-01/C2-12, C2-28/C2-14, C2-43/C2-22, C2-47/C2-14 and C2-58/C2-26 callbacks are jointly optimised and matched.",
     "Representative uses the lower median-length branch within each matched choice group; it is not a typical-playthrough estimate.",
