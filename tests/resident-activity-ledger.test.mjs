@@ -120,3 +120,17 @@ test('recent routine context is shown only when a resident is actually around at
   assert.match(cards, /EARLIER TODAY|YESTERDAY/);
   assert.match(main, /recordResidentActivityWindow\(\s*state\.residentActivities/);
 });
+
+test('conflicting multi-location resident entries are excluded while unambiguous routines are recorded', async () => {
+  const ledger = await loadModuleGraph('src/world/resident-activity-ledger.ts');
+  const scheduled = [
+    { id: 'ambiguous-resident', name: 'Resident A', role: 'Neighbour', locationId: 'home', activity: 'Reading', status: 'around' },
+    { id: 'ambiguous-resident', name: 'Resident A', role: 'Neighbour', locationId: 'market', activity: 'Shopping', status: 'around' },
+    { id: 'busy-resident', name: 'Resident B', role: 'Shopkeeper', locationId: 'provision', activity: 'Restocking shelves', status: 'busy' },
+    { id: 'away-resident', name: 'Resident C', role: 'Neighbour', locationId: 'lane', activity: 'Away', status: 'away' }
+  ];
+  const state = ledger.recordResidentActivityEntries(ledger.emptyResidentActivityState(), scheduled, 'MORNING', 5);
+  assert.deepEqual(state.records.map(record => record.residentId), ['busy-resident']);
+  assert.equal(state.records[0].status, 'busy');
+  assert.equal(state.records[0].activity, 'Restocking shelves');
+});
