@@ -5699,7 +5699,7 @@ He asks whether I have been doing anything for myself. I tell him I have been wa
 
 **APPA:** You don't have to replace the old one immediately.
 
-I say Arjun made the same point, though he said it in a more irritating way.
+I say Arjun told me to enjoy the slower pace while I have it, though he said it in a more irritating way.
 
 **APPA:** That's his talent. He finds a sensible thing and makes it difficult to accept.
 
