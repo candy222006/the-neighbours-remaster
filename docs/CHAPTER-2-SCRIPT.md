@@ -6769,7 +6769,7 @@ I think about how often I have treated a visit as something that has to be kept 
 
 The distinction is small, but it feels honest. I can be comfortable here without making a decision about the future. The house does not ask me to define what the next month will look like. For now, the book has a place, and I have a morning.
 
-**Continuity:** This is a personal follow-through to C2-62's family midpoint. If Candy attended C2-62, the childhood book memory may be recalled; if not, omit the memory callback and retain only the present act of moving the book from the drawer to the shelf. The scene does not imply Candy has decided to extend his stay, and creates no new household responsibility or permanent move-in decision.
+**Continuity:** This is a personal follow-through to C2-62's family midpoint. If Candy attended C2-62, the childhood book memory may be recalled; if not, omit the memory callback and retain only the present act of moving the book from the bag to the shelf. The scene does not imply Candy has decided to extend his stay, and creates no new household responsibility or permanent move-in decision.
 
 ---
 
