@@ -656,3 +656,8 @@ Deepa is scheduled at Shetty home on Saturday morning, alongside Isha. C2-60 now
 ## Deepa's school-administrator grounding — 28 December 2026
 
 C2-42 now distinguishes Deepa's role from that of the classroom teacher. The student drawings originate in a teacher-led exercise and come through the school office; Deepa checks the permission sheet before any use outside the class. The parent notice can proceed without the image while permission is confirmed. The drawings remain a prompt for a better question, not a public consultation or a vote on the square.
+
+
+## Chapter Two local voice and friendship texture — 28 December 2026
+
+The screenplay now uses light, situational Kannada-English code-switching across the fourteen-day chapter, following the established voice guide without turning phrases into a quota or catchphrase list. C2-60 also gives Isha and Tara a short, ordinary message exchange about their separate creative work. It reinforces their established friendship while keeping their projects independent and their current-build relationship strictly friendship-only.
