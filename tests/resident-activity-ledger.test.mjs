@@ -96,6 +96,7 @@ test('resident activity save normalization rejects malformed records, deduplicat
   assert.equal(normalized.records.some(record => record.id === 'bad-location'), false);
   assert.equal(normalized.records.some(record => record.id === 'bad-status'), false);
   assert.equal(ledger.normalizeResidentActivityState({ version: 2, records }).records.length, 0);
+  assert.deepEqual(ledger.normalizeResidentActivityState(undefined), ledger.emptyResidentActivityState());
 });
 
 test('save version twelve restores resident activity history and migrates version eleven slots', async () => {
