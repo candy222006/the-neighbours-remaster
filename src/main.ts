@@ -2224,11 +2224,12 @@ function renderRaviStoreStockStatus(): void {
   if (!item) return;
   const remaining = getRaviStoreStockRemaining(state.flags, state.world.dayIndex, item.id);
   const detail = $('#store-detail-text').textContent ?? '';
-  const baseDetail = detail.replace(/\\n\\nStock today: \\d+ remaining\\. Restocks each morning\\.$/, '');
-  $('#store-detail-text').textContent = baseDetail + '\\n\\nStock today: ' + remaining + ' remaining. Restocks each morning.';
+  const baseDetail = detail.replace(/\n\nStock today: \d+ remaining\. Restocks each morning\.$/, '');
+  $('#store-detail-text').textContent = baseDetail + '\n\nStock today: ' + remaining + ' remaining. Restocks each morning.';
   const buyButton = $<HTMLButtonElement>('#store-buy-button');
   buyButton.textContent = remaining > 0 ? 'BUY FOR ₹' + item.price : 'SOLD OUT TODAY';
   buyButton.disabled = state.economy.wallet < item.price || remaining <= 0;
+  renderRaviStoreStockStatus();
 }
 
 function renderInventory(): void {
