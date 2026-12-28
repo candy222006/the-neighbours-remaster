@@ -837,3 +837,7 @@ A follow-through audit found that C2-12's lead rule was correct but some opening
 ## C2-12 lead-priority clarification — 28 December 2026
 
 The scene now states its lead priority explicitly (Ananya, then Meera, then Devika) while retaining the met-and-present eligibility rule. The no-eligible-resident path omits resident-present narration as well as dialogue; it cannot inherit a group discussion or outcome.
+
+## C2-01 full-scene presence correction — 28 December 2026
+
+The C2-01 audit found that its lead rule was correct but some opening descriptions still implied that known residents were physically present. The scene now gates each individual description and all group dialogue on actual presence as well as acquaintance. A no-eligible-resident route omits resident-present narration and remains Candy-only.
