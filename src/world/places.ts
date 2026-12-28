@@ -48,3 +48,14 @@ export function getEnterableTownLocations(): TownLocation[] {
 export function isKnownTownLocation(locationId: string): locationId is LocationId {
   return townLocations.some(location => location.id === locationId);
 }
+
+
+/** Return a location description that reflects durable, player-visible neighbourhood changes. */
+export function getTownLocationDescription(locationId: LocationId, flags: readonly string[] = []): string {
+  const location = getTownLocation(locationId);
+  if (!location) return '';
+  if (locationId === 'lane' && flags.includes('ananya-lane-cleanup-complete')) {
+    return location.description + ' After the neighbours’ Saturday clean-up, the shared path looks noticeably tidier: loose branches have been gathered and the edges near the drains are clearer.';
+  }
+  return location.description;
+}
