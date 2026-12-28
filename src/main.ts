@@ -5486,6 +5486,7 @@ function renderComputerUserFileEditor(container: HTMLElement, files: ComputerUse
       : [...files, updated];
     if (!existing && next.length > MAX_COMPUTER_USER_FILES) { toast('This folder is full.'); return; }
     state.flags = replaceComputerUserFiles(state.flags, next);
+    activeComputerFolder = folder;
     state.history.push(existing ? 'Computer — Updated a personal file.' : 'Computer — Created a personal file.');
     recordJournalEntry('personal', existing ? 'Updated a computer file' : 'Created a computer file', 'A private document was saved on the computer.');
     save(true);
@@ -5507,6 +5508,7 @@ function renderComputerUserFileEditor(container: HTMLElement, files: ComputerUse
     deleteButton.textContent = 'DELETE FILE';
     deleteButton.addEventListener('click', () => {
       state.flags = replaceComputerUserFiles(state.flags, files.filter(file => file.id !== existing.id));
+      activeComputerFolder = 'All files';
       state.history.push('Computer — Deleted a personal file.');
       recordJournalEntry('personal', 'Deleted a computer file', 'A private document was removed from the computer.');
       save(true);
