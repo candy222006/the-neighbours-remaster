@@ -647,3 +647,8 @@ PR #307, [Prevent daily place navigation into closed businesses](https://github.
 - [ ] Add outcome-matrix tests for every major arc, including low, mixed and high relationship states, and verify that each state reaches a complete authored ending.
 
 Design acceptance: a normal single playthrough should expose the complete substantial story. Different choices should create different relationship histories and scene texture, not force the player to replay the game to meet its characters.
+
+
+## Chapter One choice-cadence consolidation — 29 December 2026
+
+The Chapter One runtime now follows the updated screenplay's high-priority menu direction. The Saturday task selector contains only its three actual task choices; four non-task follow-ups have been removed from that menu and preserved for later ordinary interactions or the People journal. The Sunday veranda callback hub has six earned, one-shot callbacks (three general neighbour callbacks, one attended-community callback and two grandparents' memory callbacks), rather than seventeen separate prompts. Twelve detailed Sunday callbacks and the four Saturday follow-up scenes are preserved in `docs/CHAPTER-1-DEFERRED-CALLBACK-RESERVE.md`. The exact-head CI for these changes is pending; this is a branch implementation checkpoint, not a verified release claim.
