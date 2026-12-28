@@ -32,9 +32,9 @@ test('every day of Week One includes natural Kannada in authored dialogue', () =
 });
 
 
-test('every authored Week One scene is reachable from arrival and every route closes on Sunday', () => {
+test('every authored Week One scene is reachable from the prologue and every route closes on Sunday', () => {
   const reachable = new Set();
-  const pending = ['arrival'];
+  const pending = ['prologue'];
   while (pending.length) {
     const id = pending.pop();
     if (reachable.has(id)) continue;
@@ -67,7 +67,7 @@ test('every authored Week One scene is reachable from arrival and every route cl
     visiting.delete(id);
     completed.add(id);
   }
-  verifyRoute('arrival');
+  verifyRoute('prologue');
   const terminals = Object.entries(chapterOneStory)
     .filter(([, beat]) => !beat.next && !(beat.choices ?? []).length)
     .map(([id]) => id);
