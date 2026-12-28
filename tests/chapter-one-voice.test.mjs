@@ -492,6 +492,17 @@ test('Thursday market and Devika scenes separate spoken dialogue from Candy POV 
   assert.match(chapterOneStory['thursday-shopping'].text, /I accept the next size/i);
 });
 
+test('Friday and Saturday mixed exchanges use narration while direct replies retain their speakers', () => {
+  for (const id of ['friday-reading', 'friday-garden', 'saturday-arrival-undecided', 'saturday-arrival-reconsidered', 'saturday-supplies', 'saturday-home-kitchen', 'saturday-home-tools', 'saturday-home-later', 'saturday-home-return-work', 'saturday-home-return-people', 'saturday-ananya', 'saturday-meera', 'saturday-devika']) {
+    assert.equal(chapterOneStory[id].speaker, 'Narration', id + ' contains Candy POV action or multiple speakers');
+  }
+  for (const id of ['friday-prepare', 'friday-undecided', 'friday-decline', 'saturday-arrival-accepted']) {
+    assert.notEqual(chapterOneStory[id].speaker, 'Narration', id + ' should remain a direct character reply');
+  }
+  assert.match(chapterOneStory['saturday-home-kitchen'].text, /My first attempt slips loose/i);
+  assert.match(chapterOneStory['saturday-home-tools'].text, /I ask whether he is going to supervise/i);
+});
+
 test('tea-stall regulars are named and differentiated by their everyday work', () => {
   const first = chapterOneStory['tuesday-regulars'];
   const followup = chapterOneStory['tuesday-regulars-chat'];
