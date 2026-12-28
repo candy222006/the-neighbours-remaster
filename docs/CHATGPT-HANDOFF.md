@@ -1,3 +1,15 @@
+# Latest execution handoff — 28 December 2026 (C2-45 Nayak scene pass)
+
+- **PR #283** remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`. Latest screenplay head: `30a97290f12775ac4fde173c0bc35e4a924b1fad`.
+- **Verify game #2859** passed on `c012f62b5b2711d58cbc5ac1551b5c0923746435`; **712/712 tests passed**, story/relationship validation passed, TypeScript checking and Vite production build succeeded.
+- **Verify game #2861** passed on documentation head `48afa569927b5cc494a0f2702b983477b6e85077`; it independently reports the same **712/712** passing test suite and successful type-check/build.
+- Exact route parser output from #2861: **55,165 shortest / 55,226 representative / 55,353 longest** player-facing words across 40 required entries and seven major choices. This count includes the C2-21 edit but predates the C2-45 trim in `30a9729`. It is a full-attendance/full-cast selected-path estimate, not measured runtime.
+- C2-45 was shortened by 1,430 characters: removed a repeated second explanation of Kavitha's teaching approach and retained a concise moment between Kavitha and Sandeep showing their different perspectives. The delivery decision, Tara pickup uncertainty, lesson example, availability boundary and note source for C2-25 remain.
+- **Verify game #2863** is running on exact screenplay head `30a97290f12775ac4fde173c0bc35e4a924b1fad`. Refresh the route count from that run and do not claim pass until complete.
+- Chapter Two only. Keep all seven major choices, continuity/presence gates, cast and scene windows unchanged. Do not start Chapter Three, review systems, coordinate with Mira unless she communicates first, or merge/rebase.
+
+---
+
 # Latest execution handoff — 28 December 2026 (Kiran C2-21 editorial pass)
 
 - **PR #283** remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`. Latest screenplay commit: `c012f62b5b2711d58cbc5ac1551b5c0923746435`.
