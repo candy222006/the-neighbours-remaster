@@ -6303,6 +6303,22 @@ If I spoke with Shankar and Basavaraj at Old Junction, I remember their differen
 
 If I shared breakfast with Ajji, I remember the first uneven piece she made for the pan and the better-shaped one she left for me. She did not need help; she was happy to have me sit with her.
 
+**C2-76 Sahana Pharmacy callback — include only if Candy attended C2-76; otherwise omit this paragraph:**
+
+If I stopped at Sahana Pharmacy, I remember how she took time to explain a label without making a simple visit feel complicated. I left without buying anything, and she did not make that a problem.
+
+**C2-77 Ananya family callback — include only if Candy attended C2-77; otherwise omit this paragraph:**
+
+If I saw the paper bridge at Ananya's home, I remember that the children kept changing it and she let them work out what happened. She was not trying to turn their afternoon into a lesson.
+
+**C2-78 Kabir model callback — include only if Candy attended C2-78; otherwise omit this paragraph:**
+
+If Kabir showed me the separate card for his bus stop, I remember that he could move it without changing the whole road. He had found another way to test his own idea, and he had not decided it was finished.
+
+**C2-80 paving-report callback — include only if Candy attended C2-80; otherwise omit this paragraph:**
+
+If Kiran showed me the reply to the paving report, I remember that it had been acknowledged but not assessed. The next step belonged to the responsible people, not to Kiran or me.
+
 **C2-64 power-cut callback — include only if Candy attended C2-64; otherwise omit this paragraph:**
 
 If I sat on the veranda during the brief power cut, I remember the small lights appearing across the lane and the conversations that carried between the houses. Kabir's shadow bus crossed a wall, someone put a book aside, and the evening carried on without turning the outage into an event. When the power returned, everyone went back to their own plans.
