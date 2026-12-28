@@ -2157,4 +2157,9 @@ test('daily place selector cannot travel into a closed business', async () => {
   assert.match(placeSelector, /button\.disabled = openNow === false/);
   assert.match(placeSelector, /isPublicPlaceOpen\(place\.id, currentWorldPeriod\(state\.world\)\) === false/);
   assert.match(placeSelector, /toast\('That place is closed right now\.'\)/);
+  const teaMapStart = main.indexOf("if (selectedMapLocation === 'tea')");
+  const teaMapEnd = main.indexOf('function renderTeaStallRegulars', teaMapStart);
+  const mapRoutes = main.slice(teaMapStart, teaMapEnd);
+  assert.match(mapRoutes, /isPublicPlaceOpen\('tea', currentWorldPeriod\(state\.world\)\)/);
+  assert.match(mapRoutes, /isPublicPlaceOpen\('provision', currentWorldPeriod\(state\.world\)\)/);
 });
