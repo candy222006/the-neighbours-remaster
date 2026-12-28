@@ -169,7 +169,7 @@ For story content, "complete" additionally means the central route is coherent, 
 - [ ] Develop ordinary activities and personal routines with proportionate time/cost/consequence.
 - [ ] Build a modest, coherent income/work/economy loop only when it fits Candy's established comfortable background and the town's design; do not force poverty or grind.
 - [ ] Deepen sleep/rest and day transitions.
-- [ ] Expand phone: family threads, call experiences/history, editable reminders and useful player-created calendar entries.
+- [~] Expand phone: family threads, the Calls app/history and editable personal reminders are implemented; broader authored voice/video-call experiences and richer social features remain.
 - [ ] Expand computer: multiple notebooks, file management, email/messaging and meaningful personal projects.
 - [ ] Add examples where an invitation or message leads to a plan, an encounter, a consequence and a later callback.
 - [ ] Preserve freedom: not every available action becomes a tracked chore or objective.
