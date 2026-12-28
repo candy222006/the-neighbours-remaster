@@ -4,7 +4,7 @@
 **Current source:** `src/story/chapter-1.ts`  
 **Purpose:** Expand the playable story itself—not inflate the beat count or count mutually exclusive branches as if one player sees all of them.
 
-## Latest reproducible source audit — 28 December 2026 (prologue integration)
+## Historical source audit — 28 December 2026 (before callback/menu consolidation)
 
 The new-game entry now begins with a short Monday-morning family-home prologue before the existing town-arrival beat. One player-facing choice records why Candy is looking forward to the longer stay: unhurried time with Ajja and Ajji, seeing the neighbourhood as it is now, or experiencing a different everyday rhythm. The three branches converge before the existing arrival scene and cutscene. Existing saves already at `arrival` are not reset or replayed through the prologue.
 
@@ -16,15 +16,21 @@ The selected motivation is stored as exactly one of:
 Chapter Two's C2-57 family-call screenplay uses only the recorded flag for one short callback. Legacy saves without the flag omit it. This is a memory lens, not a personality diagnosis, relationship score or route gate.
 
 The reproducible Chapter One graph audit on the prologue-integrated code reports:
-- **274 story beats**, all reachable from `prologue` through declared transitions.
-- **24,752 all-branch words**, counting beat text, choice labels and choice responses.
-- **5,993 words on the shortest declared path** and **13,576 on the longest declared path**.
-- **998,253,555,790,454,218,327,377,752,358,912,000 declared graph paths**.
+- **274 story beats**, all reachable from `prologue` through declared transitions in that earlier source snapshot.
+- **24,752 all-branch words**, **5,993 shortest-path words**, **13,576 longest-path words** and the recorded graph-path count were produced by the earlier metric implementation. These values are historical and must not be quoted as current after the 29 December callback consolidation.
 
-**Metric limitation:** the route test respects one-shot `requiresNotFlag` callbacks but does not fully simulate positive `requiresFlag` eligibility. The longest path and graph-path count are therefore theoretical structural bounds, not guaranteed player routes. These figures exclude exploration copy, travel, free-roam activities and time spent considering choices. No actual playtime or Android-device test is claimed.
+The earlier route test did not fully simulate positive requiresFlag eligibility. Its route figures were theoretical structural bounds, not verified player routes. Exact-head Verify run **#52192737392** passed on code head `0ede61bcd3765211e8fc9204d847f54a345e789b`; that run predates the current callback/menu changes.
 
-Exact-head Verify run **#52192737392** passed on code head `0ede61bcd3765211e8fc9204d847f54a345e789b`: 552 tests passed, story/relationship validation passed, TypeScript checking passed and the production build passed. A later documentation-only route-matrix update is awaiting its own exact-head Verify on the current PR head.
 
+## Current source audit — 29 December 2026 (callback/menu consolidation)
+
+- **259 story beats** are present in the current Chapter One source after removing sixteen deferred callback nodes and adding one general Saturday-community callback.
+- A static source scan found no missing declared next or choice destinations, no Kannada Unicode characters and no temporary autoChoice metadata. The story tests assert required speaker/text/background fields, full flag-valid reachability, gate setters and route termination; these tests have not yet run on the latest PR head.
+- The Saturday task selector has **three actual tasks**. The Sunday veranda hub has **six earned one-shot callbacks** plus its three independent closing responses.
+- Four non-task Saturday follow-ups and twelve detailed Sunday callbacks are preserved in docs/CHAPTER-1-DEFERRED-CALLBACK-RESERVE.md for later ordinary interactions or the People journal.
+- The route-metrics test now simulates positive and negative story flags, entry flags, choice effects and the renderer's next-beat fallback. **Fresh route-word counts and route counts are pending** because no Actions run is available for the latest PR head. Do not reuse the 28 December metrics as current.
+- The previous 109 conservative Romanised Kannada/English-loanword replacements remain in the runtime; the current source scan finds zero Kannada-script characters.
+- PR #371 remains open/draft/unmerged. The latest head has no pull_request or push Actions run; the earlier successful run predates these changes. No Android-device playthrough or measured playtime is claimed.
 
 ## Chapter-length target
 
@@ -166,7 +172,7 @@ The route figures count only the executable story graph and the stated text fiel
 
 This 26 December 2026 measurement (258 beats / 23,302 all-branch words / 5,486 shortest / 10,283 longest) was superseded by the 27 December 2026 audit at the top of this tracker. The 142-beat snapshot and approximate 12,144-word screenplay estimate are also historical. The current route test is the source for future comparisons unless its counting definition changes.
 
-At 150 words per minute, the current longest measured route is about 72 minutes of reading and the shortest about 36 minutes, before pauses or exploration. This is not a measured playtime. A real playthrough still needs to be timed, and Chapter One remains a first-week opening rather than the whole game.
+The earlier 72-minute longest-route and 36-minute shortest-route reading estimates belong to the pre-consolidation graph and are no longer current. A fresh flag-valid route-metric run and a real Android playthrough are still required; Chapter One remains a first-week opening rather than the whole game.
 
 
 ## Choice-cadence consolidation — 29 December 2026
