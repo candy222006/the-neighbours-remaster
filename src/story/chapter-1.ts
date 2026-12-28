@@ -1971,12 +1971,12 @@ export const chapterOneStory: Story = {
   },
 
   'sunday-ananya-personal': {
-    speaker: 'Ananya',
+    speaker: "Narration",
     background: 'ananya-garden',
     effect: 'breeze',
     day: 'SUNDAY',
     period: 'AFTERNOON',
-    text: `Ananya is sitting on the low garden wall while one of her children tries to persuade a paper bridge to stay upright. A half-finished cup of tea rests beside her. She looks up as I approach and gives me an easy smile. “Hello. How is your first week going? Settling in at Srinivasa uncle’s place?” I tell her it is beginning to feel familiar. “Good. We are having a structural disagreement here,” she says, nodding towards the paper bridge. “The engineer wants the bridge to be taller. The person paying for the materials wants it to remain on the table.” The child looks up and asks whether I know anything about bridges. I say only enough to be dangerous. Ananya laughs and moves the glue away from the edge. “That is usually how these projects begin.” When the child goes inside for another sheet of paper, she leans back and lets the quiet return. “I like Sundays when nobody has to be anywhere at a particular time. It does not happen often, so I try not to fill it with plans.”`,
+    text: "I find Ananya sitting on the low garden wall while one of her children tries to persuade a paper bridge to stay upright. A half-finished cup of tea rests beside her. She looks up as I approach and gives me an easy smile. 'Hello. How is your first week going? Settling in at Srinivasa uncle’s place?' I tell her it is beginning to feel familiar. 'Good. We are having a structural disagreement here,' she says, nodding towards the paper bridge. 'The engineer wants the bridge to be taller. The person paying for the materials wants it to remain on the table.' The child looks up and asks whether I know anything about bridges. I say only enough to be dangerous. Ananya laughs and moves the glue away from the edge. 'That is usually how these projects begin.' When the child goes inside for another sheet of paper, she leans back and lets the quiet return. 'I like Sundays when nobody has to be anywhere at a particular time. It does not happen often, so I try not to fill it with plans.'"
     choices: [
       { label: 'Ask whether she gets to keep any of the finished school projects.', next: 'sunday-evening', effects: [{ character: 'ananya', changes: { familiarity: 1 }, memory: 'Candy shared an unhurried Sunday moment with Ananya and her family.' }] },
       { label: 'Tell her you should let her enjoy the rest of the afternoon.', next: 'sunday-evening', effects: [{ character: 'ananya', changes: { respect: 1 }, memory: 'Candy let Ananya enjoy a quiet family afternoon without extending the visit.' }] },
@@ -1991,11 +1991,11 @@ export const chapterOneStory: Story = {
   },
 
   'sunday-meera-personal': {
-    speaker: 'Meera',
+    speaker: "Narration",
     background: 'meera-studio',
     day: 'SUNDAY',
     period: 'AFTERNOON',
-    text: `Meera is sorting a small stack of prints on a table near the window. The camera is on the shelf, not in her hands. She looks up and smiles when I stop by. “You have caught me on a day when the camera is staying on the shelf. I promised myself I would not edit today,” she says, moving one photograph from the finished pile to the maybe pile. “This is not editing. This is negotiating with paper.” She shows me a few pictures from the lane: a wet umbrella left outside a gate, a pair of sandals turned towards the sun, the shadow of the rain tree crossing an empty bench. None of them looks like a tourist photograph. They look like things that would disappear if nobody paid attention. “I want to make a small series that belongs to the people who live here. Not an advertisement. Just a record of what an ordinary week looks like.” She asks which picture I would keep. I take my time before answering.`,
+    text: "I find Meera sorting a small stack of prints on a table near the window. Her camera is on the shelf, not in her hands. She looks up and smiles when I stop by. 'You have caught me on a day when the camera is staying on the shelf. I promised myself I would not edit today.' She moves one photograph from the finished pile to the maybe pile. 'This is not editing. This is negotiating with paper.' She shows me a few pictures from the lane: a wet umbrella left outside a gate, a pair of sandals turned towards the sun, the shadow of the rain tree crossing an empty bench. None of them looks like a tourist photograph. They look like things that would disappear if nobody paid attention. 'I want to make a small series that belongs to the people who live here. Not an advertisement. Just a record of what an ordinary week looks like.' She asks which picture I would keep. I take my time before answering."
     choices: [
       { label: 'Choose the photograph that feels most like the neighbourhood.', next: 'sunday-evening', effects: [{ character: 'meera', changes: { familiarity: 1, trust: 1 }, memory: 'Candy helped Meera choose a photograph for her personal neighbourhood series.' }] },
       { label: 'Tell her you like the pictures but leave the final choice to her.', next: 'sunday-evening', effects: [{ character: 'meera', changes: { respect: 1 }, memory: 'Candy appreciated Meera’s work without taking ownership of her creative decision.' }] },
@@ -2010,11 +2010,11 @@ export const chapterOneStory: Story = {
   },
 
   'sunday-devika-personal': {
-    speaker: 'Devika',
+    speaker: "Narration",
     background: 'tea-stall',
     day: 'SUNDAY',
     period: 'AFTERNOON',
-    text: `Devika has a book open beside a glass of water. She notices me, gives a small nod and marks her page with a receipt. “Ivattu kelasa maatu beda,” she says before I can ask. “I am reading something that has absolutely nothing to do with agreements.” The tea-stall owner sets down a fresh cup and asks whether she wants the usual. She nods. “This is my attempt at having a routine that does not involve a deadline.” She tells me she likes coming here when the stall is quiet because nobody expects her to solve anything. We talk about the book for a little while, then about how difficult it can be to keep a day free once other people know you are available. She does not offer a life lesson. She simply turns the page when she is ready.`,
+    text: "I find Devika with a book open beside a glass of water. She notices me, gives a small nod and marks her page with a receipt. 'Ivattu kelasa maatu beda,' she says before I can ask. 'I am reading something that has absolutely nothing to do with agreements.' The tea-stall owner sets down a fresh cup and asks whether she wants the usual. She nods. 'This is my attempt at having a routine that does not involve a deadline.' She tells me she likes coming here when the stall is quiet because nobody expects her to solve anything. We talk about the book for a little while, then about how difficult it can be to keep a day free once other people know you are available. She does not offer a life lesson. She simply turns the page when she is ready."
     choices: [
       { label: 'Ask what she is reading, then let her return to it.', next: 'sunday-evening', effects: [{ character: 'devika', changes: { familiarity: 1 }, memory: 'Candy shared a quiet Sunday tea break with Devika outside their usual practical conversations.' }] },
       { label: 'Wish her a peaceful afternoon and leave her to read.', next: 'sunday-evening', effects: [{ character: 'devika', changes: { respect: 1 }, memory: 'Candy respected Devika’s quiet time and did not turn it into another appointment.' }] },
@@ -2038,38 +2038,38 @@ export const chapterOneStory: Story = {
   },
 
   'sunday-family-call-nandini': {
-    speaker: 'Nandini',
+    speaker: "Narration",
     background: 'living-room',
     day: 'SUNDAY',
     period: 'AFTERNOON',
-    text: `“Show me the garden. Amma says you have been going outside.” I turn the phone towards the window, then towards the veranda. Nandini asks whether the old corner bench is still there and whether Ajja has finally replaced the noisy ceiling fan. He answers from behind me that the fan is working perfectly. “That means it is still noisy,” she says. She tells me she has been busy and has not had time to do the thing she planned for the weekend. I ask what it was. “Nothing interesting. I was going to sleep properly and then I remembered I have responsibilities.” She grins. “You should enjoy the slower pace while you have it.”`,
+    text: "'Show me the garden. Amma says you have been going outside.' I turn the phone towards the window, then towards the veranda. Nandini asks whether the old corner bench is still there and whether Ajja has finally replaced the noisy ceiling fan. He answers from behind me that the fan is working perfectly. 'That means it is still noisy,' she says. She tells me she has been busy and has not had time to do the thing she planned for the weekend. I ask what it was. 'Nothing interesting. I was going to sleep properly and then I remembered I have responsibilities.' She grins. 'You should enjoy the slower pace while you have it.'"
     next: 'sunday-family-call-arjun'
   },
 
   'sunday-family-call-arjun': {
-    speaker: 'Arjun',
+    speaker: "Narration",
     background: 'living-room',
     day: 'SUNDAY',
     period: 'AFTERNOON',
-    text: `Arjun takes the phone from Nandini and asks whether Ajja has finally admitted that the tea stall is the town's most important landmark. Ajja protests that it is simply convenient. “Convenient enough to spend half your mornings there?” Arjun asks. “Not half.” “We'll need a spreadsheet.” I laugh. He asks whether I have been doing anything besides eating and walking. I tell him I have been getting used to the house and the lane, noticing small things and figuring out what I would like to explore next. He says that sounds like a decent start, though Ajja will probably provide a full itinerary whether I ask or not.`,
+    text: "Arjun takes the phone from Nandini and asks whether Ajja has finally admitted that the tea stall is the town's most important landmark. Ajja protests that it is simply convenient. 'Convenient enough to spend half your mornings there?' Arjun asks. 'Not half.' 'We'll need a spreadsheet.' I laugh. Arjun asks whether I have been doing anything besides eating and walking. I tell him I have been getting used to the house and the lane, noticing small things and figuring out what I would like to explore next. He says that sounds like a decent start, though Ajja will probably provide a full itinerary whether I ask or not."
     next: 'sunday-family-call-amma'
   },
 
   'sunday-family-call-amma': {
-    speaker: 'Lakshmi',
+    speaker: "Narration",
     background: 'living-room',
     day: 'SUNDAY',
     period: 'AFTERNOON',
-    text: `Amma waits until the others stop teasing before asking how I am actually feeling. Not whether the room is comfortable or whether the food is good. Whether I am settling in. I tell her it is strange at first, but the days are starting to feel less unfamiliar. She nods. “That is what I hoped. You do not have to become busy just because you are somewhere new.” She asks whether I have been sleeping properly. I give her an answer that is honest enough to avoid a lecture and incomplete enough to invite one. She notices, but lets it go for now. “Call me if you need anything. Not only when something is wrong.”`,
+    text: "Amma waits until the others stop teasing before asking how I am actually feeling. Not whether the room is comfortable or whether the food is good. Whether I am settling in. I tell her it is strange at first, but the days are starting to feel less unfamiliar. She nods. 'That is what I hoped. You do not have to become busy just because you are somewhere new.' She asks whether I have been sleeping properly. I give her an answer that is honest enough to avoid a lecture and incomplete enough to invite one. She notices, but lets it go for now. 'Call me if you need anything. Not only when something is wrong.'"
     next: 'sunday-family-call-appa'
   },
 
   'sunday-family-call-appa': {
-    speaker: 'Raghav',
+    speaker: "Narration",
     background: 'living-room',
     day: 'SUNDAY',
     period: 'AFTERNOON',
-    text: `Appa takes the phone after Amma reminds him that he has not asked a single question. He asks how Ajja and Ajji are managing, whether the house needs anything and whether the road outside is still being repaired. I tell him the house seems fine and Ajja has enough opinions to supervise an entire road crew. He smiles. “That sounds like him.” He asks what I want to do next week. I say I have not decided. “Good. Decide after you have had a chance to see what is there.” He hands the phone back to Amma, then calls out a reminder to give his regards to everyone.`,
+    text: "Appa takes the phone after Amma reminds him that he has not asked a single question. He asks how Ajja and Ajji are managing, whether the house needs anything and whether the road outside is still being repaired. I tell him the house seems fine and Ajja has enough opinions to supervise an entire road crew. He smiles. 'That sounds like him.' He asks what I want to do next week. I say I have not decided. 'Good. Decide after you have had a chance to see what is there.' He hands the phone back to Amma, then calls out a reminder to give his regards to everyone."
     next: 'sunday-family-call-close'
   },
 
