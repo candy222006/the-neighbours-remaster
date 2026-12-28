@@ -1,3 +1,13 @@
+# Latest execution checkpoint — 28 December 2026 (C2-48 Tara expansion)
+
+- PR #283 remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`; refresh exact head/CI before claims. No merge or rebase during the active Chapter Two pass.
+- C2-14 received a closing-reflection consolidation. C2-53 gained Devika's personal-reading exchange after she closes work. C2-26 gained Rohan's independent solo-game exploration beat. Their screenplay commits are recorded below in earlier checkpoints.
+- C2-48 now includes a short personal music beat: Tara remembers that she enjoys playing with the group, not only perfecting the transition. This is distinct from C2-37's later group-test outcome. Tara still owns the next rehearsal and no final arrangement is locked. Screenplay commit: `3eff89c727e1c653e68ce1f9ddc3a95db6dbb519`.
+- The narrative audit and expansion plan record the new beat. Exact-head route recount/CI are pending; the previous 51,823 / 51,884 / 52,011 count is stale.
+- Continue Chapter Two only. No Chapter Three, gameplay systems, Mira review/coordination unless she communicates first, merge/rebase or APK packaging.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (C2-26 Rohan expansion)
 
 - PR #283 remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`. Refresh live head and workflow state before making exact-head claims; do not merge/rebase during this story pass.
