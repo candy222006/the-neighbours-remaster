@@ -234,7 +234,7 @@ C2-61 occurs Wednesday 17 June evening at Meera's home, within her established M
 
 ## C2-63 — Optional Meera photo-essay continuation
 
-C2-63 remains screenplay-only and excluded from the 40-entry mainline route count. Its preferred candidate is Monday 22 June evening at Meera's home: Meera is scheduled there on Monday/Wednesday/Friday evenings, and no required mainline scene occupies Monday evening. The earlier Friday 26 June candidate is not used because C2-21 already occupies the player's single evening period, despite being at a different home. Do not schedule C2-63 if Meera's higher-priority existing arc or the legacy C2-05 Chapter Two event resolves in that slot; omit the optional continuation rather than displacing established content. No runtime event, schedule, flag or route gate is approved by this note.
+C2-63 remains screenplay-only and excluded from the 40-entry mainline route count. It has **no approved Chapter Two window**: Meera's Monday/Wednesday/Friday home evenings are occupied by required mainline scenes C2-29 (15 June), C2-61 (17 June), C2-48 (19 June), C2-44 (22 June), C2-20 (24 June) and C2-21 (26 June). The previous Monday 22 June suggestion was invalid because C2-44 occupies that same player period at Shetty home. Keep C2-63 unscheduled until a separate future-window audit finds a genuinely free period; do not displace a mainline scene, higher-priority Meera arc or legacy C2-05. No runtime event, schedule, flag or route gate is approved by this note.
 
 
 ## Ananya client-room continuity bridge — C2-51 to C3-03 — 28 December 2026
