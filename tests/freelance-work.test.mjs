@@ -42,11 +42,12 @@ test('freelance task payouts are positive safe integer amounts', async () => {
 });
 
 
-test('freelance completion history survives save restoration beyond the general flag cap', () => {
+test('active-day freelance completion survives save restoration beyond the general flag cap without retaining old days', () => {
   const completion = getFreelanceCompletionFlag(730);
-  const flags = [...Array.from({ length: 520 }, (_, index) => 'older-flag-' + index), completion, 'freelance-work-completed:not-a-day'];
-  const restored = retainFreelanceCompletionFlags(flags, flags.slice(0, 500));
+  const oldCompletion = getFreelanceCompletionFlag(729);
+  const flags = [...Array.from({ length: 520 }, (_, index) => 'older-flag-' + index), oldCompletion, completion];
+  const restored = retainFreelanceCompletionFlags(flags, flags.slice(0, 500), 730);
   assert.ok(restored.includes(completion));
-  assert.ok(!restored.includes('freelance-work-completed:not-a-day'));
+  assert.ok(!restored.includes(oldCompletion));
   assert.equal(new Set(restored).size, restored.length);
 });
