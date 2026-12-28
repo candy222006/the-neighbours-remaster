@@ -909,6 +909,21 @@ test('Thursday and Friday optional conversations preserve believable neighbour b
   assert.equal(story['friday-ananya-work'].next, 'friday-noticeboard');
 });
 
+test('Tuesday Ananya design follow-up answers the question before moving to personal time', () => {
+  const choice = story['tuesday-ananya-work-chat'].choices.find(option =>
+    option.next === 'tuesday-ananya-personal-life'
+  );
+  assert.match(choice.label, /thought about rooms that way/i);
+  assert.match(choice.effects?.[0]?.memory ?? '', /thinking behind her work/i);
+  assert.match(story['tuesday-ananya-personal-life'].text, /Not always\. I used to think a room was finished when it looked right/i);
+});
+
+test('Tuesday ordered tea is visibly served before the regulars conversation', () => {
+  const order = story['tuesday-tea'].choices.find(choice => /ondu chaha/i.test(choice.label));
+  assert.equal(order?.next, 'tuesday-regulars');
+  assert.match(story['tuesday-regulars'].text, /owner sets my tea down/i);
+});
+
 test('Tuesday Ananya introduction answers her name question in both reply options', () => {
   const introduction = story['tuesday-ananya'];
   assert.match(introduction.text, /ninna hesaru/i);
