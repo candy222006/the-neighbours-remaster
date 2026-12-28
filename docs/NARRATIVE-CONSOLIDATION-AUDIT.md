@@ -1,3 +1,11 @@
+## C2-37 trial-knowledge and Tara-ownership correction — 28 December 2026
+
+C2-37's recap now matches the trial evidence in C2-12: the path looked clear while the bench was empty, but a person carrying a bag had to slow and wait once the bench was occupied. The earlier wording implied an additional empty-bench pass that was not actually described in the trial scene. Tara's follow-through now stays within her own music group: she chooses another full rehearsal to test the transition, rather than advising the neighbourhood residents what to do with their layout. Her creative progression and the parallel between rehearsal and shared-space observation remain; she does not become part of the residents' decision.
+
+## C2-50 market dialogue repetition — 28 December 2026
+
+Removed a duplicated question asking whether Candy wanted anything from the market. Ajji's offer remains once, followed by Candy's answer and the existing small-quantity purchase conversation. No errand or household duty is created.
+
 ## C2-22 noticeboard access and Isha-presence fallback — 28 December 2026
 
 C2-22 was reconciled with the route matrix: its scene is now at the existing town-square noticeboard, not inside the Shetty home. The draft is available to a player who has not met Isha. Isha's dialogue and design collaboration are used only when Candy has already met her and she is actually present to check the proof. The Candy-only route reads the public notice without inventing a home visit, personal introduction, explanation from Isha or knowledge of the draft's authorship.
