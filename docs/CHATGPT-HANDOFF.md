@@ -1,15 +1,15 @@
-# Latest execution checkpoint — 29 December 2026 (clean Chapter Two screenplay + corrected route count)
+# Current Chapter Two handoff — 29 December 2026
 
-- Corrected the over-escaped digit/whitespace regexes in `scripts/count-chapter-two-route.mjs`; added a regression test for the exact source escapes.
-- Removed the 695-word author-only route-count/history tail from the screenplay after C2-14's final continuity note. Verification history remains in `docs/CAMPAIGN-ROUTE-INVENTORY.md`.
-- Executed the exact committed parser logic in an isolated JavaScript runtime against the cleaned exact screenplay text. Selected-path counts: **72,110 shortest / 72,161 representative / 72,312 longest**. At 240 WPM, shortest is approximately **5 h 0 min**. This is an editorial full-attendance/full-cast route estimate, not a measured playthrough.
-- Assumptions: all 61 required entries attended; all three eligible residents known/present at C2-01/C2-12 with Ananya leading; one branch at each of seven major choices; linked callbacks matched. Exclusions: 23 first-meeting recovery blocks / 1,342 words, C2-12 household-memory catalogue / 40 words, C2-22 Candy-only fallback / 340 words, optional C2-04/C2-13/C2-41/C2-63 and C2-28 morning. Representative is the lower median branch, not a typical-playthrough prediction.
-- Added **256 player-facing words** to C2-70: Kavitha keeps a mistaken plant label visible, records uncertainty honestly and sketches a plant rather than removing a scarce specimen. Added a regression assertion.
-- Parser blob: `03913d1da3d82a88c50924bf9de9197efaed0450`; cleaned screenplay blob counted: `b952ce843971d81a5582f0caae874c86426a97bd`; test blob: `333f0fc7a4acfbb6c282fa1dfb6e3f7271338914`.
-- Isolated V8 parser execution only; **Node tests and GitHub CI have not been executed**. No timed playthrough claimed.
-- Next gate: execute `node --test tests/chapter-two-route-count.test.mjs` and the project story/relationship validation on the exact head, then continue the full chapter quality pass.
+- Work remains limited to Chapter Two on PR #283; the PR is open, draft and unmerged. Do not begin Chapter Three, runtime systems, or Mira-owned feature review.
+- The master screenplay's chronology is Monday 15 June–Monday 6 July 2026, a **three-week** slice. The opening metadata was corrected and guarded by a regression assertion; older two-week wording in historical notes should not override the screenplay.
+- The route counter's digit/whitespace regexes and their source-pattern regression test have been corrected. The previously recorded 72,110 / 72,161 / 72,312 figures belong to older exact source hashes and are historical only. **Do not quote them as current** until the exact current parser and screenplay are executed together.
+- Current-head Node tests, story/relationship validation and GitHub CI remain unrun. No exact current-head selected-route total or measured runtime is claimed.
+- Next: run the test suite and story validation on the exact PR head, execute the route counter on that same head, reconcile its exclusions and selected branches, then continue the character-progression pass. Preserve the one-chapter-at-a-time boundary.
 
 ---
+
+# Historical checkpoint — previous isolated route-count run
+
 
 # Latest execution checkpoint — 29 December 2026 (corrected Chapter Two count + Kavitha progression)
 
