@@ -3,7 +3,9 @@ export const WORKSPACE_APPS = [
   { id: 'freelance', title: 'Work', detail: 'Small remote paid tasks' },
   { id: 'browser', title: 'Browser', detail: 'Offline reading and references' },
   { id: 'files', title: 'Files', detail: 'Authored and personal documents' },
-  { id: 'notes', title: 'Notes', detail: 'Private writing and saved thoughts' },
+  { id: 'notes', title: 'Notes', detail: 'Quick private notes' },
+  { id: 'notebooks', title: 'Notebooks', detail: 'Long-form notes and ideas' },
+  { id: 'spreadsheets', title: 'Spreadsheets', detail: 'Tables, plans and calculations' },
   { id: 'harbour', title: 'Harbour Days', detail: 'Run a little seaside business' }
 ] as const;
 
