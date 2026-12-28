@@ -143,7 +143,7 @@ The dates below are intended anchors. During implementation, availability window
 | Mon 22 Jun, morning | C2-42 — The shade changes before the day does | Deepa's plant, shade and children's-use perspective; no gardening duty is created. |
 | Mon 22 Jun, afternoon | C2-25 — The message for people who are busy | Noticeboard update includes Devika's revised wording and Kavitha/Sandeep's note; absence is not treated as consent. |
 | Mon 22 Jun, evening | C2-44 — A professional answer has edges | Kiran explains what observation, report and professional inspection do—and do not—mean. |
-| Tue 23 Jun, morning | C2-46 — A drawing that leaves room | Ananya compares two trade-offs without turning either drawing into a final answer. |
+| Tue 23 Jun, morning | C2-46 — A room that has to be lived in | Ananya follows a client's reversible furniture adjustment, then shares a brief personal exchange with Candy about using his own room before rearranging it. |
 | Tue 23 Jun, afternoon | C2-23 — The rain changes the route | Candy-only weather observation; no technical diagnosis or repair emergency. |
 | Tue 23 Jun, evening | C2-53 — The question that can wait until morning | Devika protects the quality of her work and her evening without becoming unavailable or dismissive. |
 | Wed 24 Jun, morning | C2-59 — The work she hasn't agreed to | Meera decides whether to renegotiate or decline a changed freelance scope; separate from the neighbourhood photo record. |
@@ -3413,7 +3413,7 @@ Before leaving, she asks whether I have started noticing how people arrange the 
 
 She heads towards the lane with the groceries and the envelope held separately. The client will decide what belongs in the room. Ananya's work is to make sure the choice responds to how the room is actually lived in.
 
-**Continuity:** This is a separate professional-life scene from C2-19's square-layout drawings and C2-46's resident trial comparison. It does not create a new client NPC, a new business, a design contract for Candy or a friendship/romance shortcut. Ananya's client work remains hers.
+**Continuity:** This is a separate professional-life scene from C2-19's square-layout drawings and C2-46's client-room follow-up. It does not create a new client NPC, a new business, a design contract for Candy or a friendship/romance shortcut. Ananya's client work remains hers.
 ---
 
 ## C2-52 — The window table changes hands
