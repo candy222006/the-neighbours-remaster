@@ -111,8 +111,21 @@ function stripAuthorText(id, scene) {
     }
     if (/^\*\*(Provisional window|Location|Cast|Mainline role|Status):/.test(line)) continue;
     if (/^#{1,4}\s/.test(line)) continue;
-    if (line.startsWith("**If an eligible resident led the scene:**") || line.startsWith("**If an eligible resident was present:**") || line.startsWith("**CHAPTER-CLOSE ACKNOWLEDGEMENT — C2-14**")) continue;
+    if (line.startsWith("**If an eligible resident led the scene:**")) {
+      const text = line.replace("**If an eligible resident led the scene:**", "").trim();
+      if (text) result.push(text);
+      continue;
+    }
+    if (line.startsWith("**If an eligible resident was present:**")) {
+      const text = line.replace("**If an eligible resident was present:**", "").trim();
+      if (text) result.push(text);
+      continue;
+    }
+    if (line.startsWith("**Author-only fallback:**")) continue;
+    if (line.startsWith("**CHAPTER-CLOSE ACKNOWLEDGEMENT — C2-14**")) continue;
     if (line.startsWith("**Already-known variation:**")) continue;
+    if (line.startsWith("- **Ananya leads:**") || line.startsWith("- **Meera leads:**") || line.startsWith("- **Devika leads:**")) continue;
+    if (line.startsWith("- **Asked about practical inconvenience:**") || line.startsWith("- **Suggested a temporary trial:**") || line.startsWith("- **Chose to hear the residents' decision:**")) continue;
     if (/^Do not include both lines\.?$|^Do not combine the two paths\.?$|^Do not use the callback merely/.test(line)) continue;
     if (id === "26" && line.startsWith("If Candy missed C2-58")) continue;
     if (id === "01" && (
@@ -169,6 +182,7 @@ function countRoute(mode) {
   scenes["58"] = c58.a;
   scenes["26"] = c58.b;
 
+  let c201Index = 0;
   let c243Index = 0;
   let c247Index = 0;
   for (const [id, marker, pattern] of [
@@ -179,9 +193,39 @@ function countRoute(mode) {
   ]) {
     const selected = apply(scenes[id], marker, pattern, mode);
     scenes[id] = selected.scene;
+    if (id === "01") c201Index = selected.index;
     if (id === "43") c243Index = selected.index;
     if (id === "47") c247Index = selected.index;
   }
+
+  // The full-cast estimate assumes all three residents are known and present,
+  // so the established priority rule makes Ananya the lead in both square scenes.
+  scenes["01"] = apply(
+    scenes["01"],
+    "Lead-resident dialogue — use only the first eligible resident in the established priority order:",
+    /^- \\*\\*/,
+    mode,
+    0
+  ).scene;
+  scenes["12"] = apply(
+    scenes["12"],
+    "Lead-resident dialogue — use only the first eligible resident in the established priority order:",
+    /^- \\*\\*/,
+    mode,
+    0
+  ).scene;
+
+  // C2-12 carries forward only the one C2-01 contribution Candy actually chose.
+  scenes["12"] = apply(
+    scenes["12"],
+    "C2-01 choice callback — include only the matching resident-led outcome:",
+    /^- \\*\\*/,
+    mode,
+    c201Index
+  ).scene;
+
+  // The Ajji plant-cutting memory comes from optional C2-04 and is excluded.
+  scenes["12"] = scenes["12"].filter((line) => !line.startsWith("- Ajji's offer"));
 
   // Devika's selected wording emphasis is carried into Isha's later notice review.
   scenes["22"] = apply(
@@ -258,6 +302,8 @@ function countRoute(mode) {
     "Isha design-thinking callback — use exactly one path",
     "C2-22 knowledge callback — use exactly one path",
     "C2-28 outcome callback — use exactly one path if Candy attended the Sunday review; otherwise omit this block:",
+    "C2-01 choice callback — include only the matching resident-led outcome:",
+    "Lead-resident dialogue — use only the first eligible resident in the established priority order:",
     "C2-43 wording callback — use exactly one path if Candy attended C2-43; otherwise omit this block:",
     "C2-44 callback — use exactly one path",
     "C2-47 outcome callback — use exactly one path if Candy attended C2-47; otherwise omit this block:",
@@ -276,7 +322,7 @@ function countRoute(mode) {
     total += words;
     perScene.push({ id: "C2-" + id, words });
   }
-  return { words: total, perScene, selected: { c228: c28.index, c212: c12.index, c243: c243Index, c247: c247Index, c258: c58.index } };
+  return { words: total, perScene, selected: { c201: c201Index, c212: c12.index, c228: c28.index, c243: c243Index, c247: c247Index, c258: c58.index, leadResident: "Ananya" } };
 }
 const results = [];
 results.push({
@@ -291,10 +337,10 @@ console.log(JSON.stringify({
   majorChoiceCount: 7,
   assumptions: [
     "All 40 required screenplay entries attended; C2-28 afternoon only.",
-    "All three eligible residents are known/present at C2-01 and C2-12.",
-    "One branch selected at each of seven major choices; C2-28/C2-12 outcomes and C2-58/C2-26 callback are paired.",
-    "Earlier mainline callbacks use their attended-scene path; C2-49 introduces Isha before C2-22, so her C2-22 callback is the attended path.",
-    "Author/continuity notes, first-meeting recovery alternatives, optional C2-41/C2-63, and missed-scene paths are excluded."
+    "All three eligible residents are known/present at C2-01 and C2-12, so Ananya is the lead in both scenes under the priority rule.",
+    "One branch selected at each of seven major choices; the C2-01 carry-forward, C2-28/C2-12 outcomes and C2-58/C2-26 callback are matched.",
+    "Mainline household callbacks are included only when their required scene flags exist; the optional C2-04 Ajji cutting callback is excluded.",
+    "Author/continuity notes, first-meeting recovery alternatives, optional C2-04/C2-13/C2-41/C2-63, C2-28 morning and missed-scene paths are excluded."
   ],
   results
 }, null, 2));
