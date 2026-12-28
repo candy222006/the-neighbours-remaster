@@ -52,6 +52,7 @@ test('phone Calls app is connected to existing family call actions and journal h
   assert.match(main, /recordJournalEntry\('personal', event\.title, choice\.response\)/);
   assert.match(main, /getVideoCallInvitation\(checkIns, contact\.character\)/);
   assert.match(main, /family-call-presentation/);
+  assert.match(main, /category: 'personal',\s*completeFlag: isVideo/);
   assert.match(main, /No live camera feed or microphone connection/);
   assert.match(main, /VIDEO CALL · INVITE NEEDED/);
   assert.match(main, /if \(event\.completeFlag && !state\.flags\.includes\(event\.completeFlag\)\)/);
