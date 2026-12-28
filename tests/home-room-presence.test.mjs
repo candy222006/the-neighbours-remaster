@@ -25,13 +25,24 @@ async function loadModuleGraph(relativePath, cache = new Map()) {
   return import(await compile(new URL('../' + relativePath, import.meta.url)));
 }
 const world = await loadModuleGraph('src/world/daily-loop.ts');
+const neighbourHomes = await loadModuleGraph('src/world/neighbour-homes.ts');
+const grandparentsRooms = await loadModuleGraph('src/world/home-rooms.ts');
 const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
 
-test('grandparents household schedules identify the room where each home activity happens', () => {
-  const homeSchedules = world.WEEKLY_SCHEDULE.filter(person => person.locationId === 'home');
+test('every scheduled household activity points to a room in its own home registry', () => {
+  const householdLocations = new Set(['home', 'ananya', 'meera-home', 'devika-home', 'shetty-home', 'nayak-home']);
+  const homeSchedules = world.WEEKLY_SCHEDULE.filter(person => householdLocations.has(person.locationId));
   assert.ok(homeSchedules.length > 0);
   assert.ok(homeSchedules.every(person => typeof person.homeRoomId === 'string' && person.homeRoomId.length > 0));
-  assert.ok(homeSchedules.every(person => ['living-room', 'kitchen', 'veranda', 'bedroom', 'entrance', 'dining-room', 'garden'].includes(person.homeRoomId)));
+  for (const person of homeSchedules) {
+    if (person.locationId === 'home') {
+      assert.ok(grandparentsRooms.HOME_ROOMS.some(room => room.id === person.homeRoomId), person.id + ' uses an unknown grandparents room');
+      continue;
+    }
+    const homeId = person.locationId === 'ananya' ? 'ananya-home' : person.locationId;
+    const home = neighbourHomes.NEIGHBOUR_HOMES.find(item => item.id === homeId);
+    assert.ok(home?.rooms.some(room => room.id === person.homeRoomId), person.id + ' uses an unknown room in ' + homeId);
+  }
 });
 
 test('morning household presence is split between the living room and kitchen', () => {
@@ -50,7 +61,9 @@ test('evening and night routines place residents in the veranda, garden, bedroom
   assert.equal(night.find(person => person.id === 'ajji')?.homeRoomId, 'kitchen');
 });
 
-test('the home explorer scopes household presence and conversation actions to the selected room', () => {
-  assert.match(main, /const residentsHere = peopleAt\(day, period, 'home', state\.flags, state\.world\.dayIndex\)\s*\.filter\(resident => resident\.homeRoomId === room\.id\)/);
-  assert.match(main, /const availableGrandparents = residentsHere\.filter/);
+test('both home explorers scope presence and resident-required interactions to the selected room', () => {
+  assert.match(main, /peopleAt\(day, period, 'home', state\.flags, state\.world\.dayIndex\)\s*\.filter\(resident => resident\.homeRoomId === room\.id\)/);
+  assert.match(main, /availableNeighbourHomeResidents\(homeLocation\)\.filter\(resident => resident\.homeRoomId === room\.id\)/);
+  assert.match(main, /availableNeighbourHomeResidents\(homeLocation\)\.filter\(resident => resident\.homeRoomId === room\.id\)/);
+  assert.match(main, /applyNeighbourHomeVisitAction\(activeNeighbourVisit, room\.id, hotspot\.id, action, residents\.map\(resident => resident\.id\)\)/);
 });
