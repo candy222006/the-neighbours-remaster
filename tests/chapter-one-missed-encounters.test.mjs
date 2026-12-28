@@ -630,3 +630,22 @@ test('Tuesday shop, tea-stall and Ananya introductions form one continuous route
   assert.match(chapterOneStory['tuesday-regulars'].text, /Shankar/);
   assert.match(chapterOneStory['tuesday-regulars-chat'].text, /Basavaraj/);
 });
+
+test('Saturday evening family scenes retain their clock metadata and Sunday handoff', () => {
+  const ids = [
+    'saturday-evening-home',
+    'saturday-evening-home-reflection',
+    'saturday-evening-garden',
+    'saturday-evening-neighbours'
+  ];
+  for (const id of ids) {
+    const beat = chapterOneStory[id];
+    assert.equal(beat.background, 'living-room', id + ' keeps the family setting');
+    assert.equal(beat.day, 'SATURDAY', id + ' stays on Saturday');
+    assert.equal(beat.period, 'EVENING', id + ' stays in the evening');
+  }
+  assert.equal(chapterOneStory['saturday-evening-home'].next, 'saturday-evening-home-reflection');
+  assert.equal(chapterOneStory['saturday-evening-garden'].next, 'sunday-morning');
+  assert.equal(chapterOneStory['saturday-evening-neighbours'].next, 'sunday-morning');
+  assert.ok(chapterOneStory['saturday-evening-home-reflection'].choices.length > 0);
+});
