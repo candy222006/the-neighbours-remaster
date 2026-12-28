@@ -3718,6 +3718,38 @@ She puts the checked bun aside for herself and wipes the small plate. The work r
 
 She makes a note and turns back to the counter. The smaller batch is underway, but she has not built the rest of the afternoon around one customer's request. If the customer returns, there may be buns. If not, the quantity is still reasonable for the people who usually come by.
 
+The light outside changes before I reach the door. A thin grey band moves across the window, then the first heavy drops strike the awning. The sound grows quickly, turning the street into a soft blur of water and moving leaves. Kavya glances towards the entrance and shifts the tray farther from the open side of the counter. She does it without rushing; the rain is sudden, but she has seen this kind of afternoon before.
+
+**KAVYA:** There it is. The sky waited until I started the next batch.
+
+She checks that the front mat is not curling up where water is blowing in. The walkway remains clear, and she moves one small display card away from the edge so it will not get damp. Outside, a scooter slows near the bakery and continues when the rider sees the rain has become heavier. Someone under the awning folds an umbrella that has turned inside out, gives it a small shake and waits for the road to ease.
+
+The air inside changes. The warmth near the oven is still there, but the open door brings in the smell of wet dust and leaves. Kavya checks the dough again. It has risen, but the surface feels softer than it did earlier.
+
+**CANDY:** Does the rain change the batch?
+
+**KAVYA:** The rain doesn't change the recipe. The air can change how the dough behaves. I watch it, then decide whether it needs more time.
+
+She presses one fingertip lightly into the dough and watches how quickly the mark settles. She says the timer gives her a useful reminder, but it cannot tell her whether the dough is ready. On a dry afternoon, the same mixture might rise at a different pace. She has learned to look at the surface and feel the texture instead of forcing every batch to follow the same minute.
+
+**KAVYA:** If I keep changing the recipe every time the weather changes, I'll never know what actually helped. First I check what the dough is doing. Then I change one thing if I need to.
+
+She leaves the tray where it is and closes the oven door. The rain is loud enough that the customer outside has to lean closer when asking whether the buns are ready. Kavya tells her they need a little longer. The customer says she can wait under the awning for a few minutes, then asks whether she should come back later.
+
+**KAVYA:** You can wait if you like. I won't ask you to stay. I'll tell you when they're ready, but I can't promise the rain will stop before then.
+
+The customer nods and returns to the shelter. Kavya does not keep looking at the door to see whether she is still there. She checks the oven, wipes a small patch of water from the counter and finishes the task she had already started.
+
+I ask whether the rain usually brings more people into the bakery.
+
+**KAVYA:** Sometimes. Some people come in because they were already nearby. Others wait until it passes. One shower isn't a forecast.
+
+She says the same thing happens with the buns. A customer asking for them is useful information, but it does not tell her how many people will return. The rain might bring someone in for tea and send another person home without stopping. She can notice the pattern after the day has passed; she cannot bake for a crowd she has only imagined.
+
+A few minutes later, the customer under the awning checks the road and decides to leave before the rain becomes heavier again. She waves through the glass. Kavya raises a hand in reply, then returns to the oven. The batch is still rising. Nobody has been disappointed by a promise she never made.
+
+The shower eases as quickly as it arrived. Water runs along the edge of the road, carrying a few leaves towards the drain. Kavya waits until the entrance is no longer being sprayed before moving the tray back to its usual place. She checks the dough once more and decides it needs a little longer. The decision is small, but it belongs to what she can see now, not to what she expected when the afternoon began.
+
 I take the packet of biscuits and move towards the door. Behind me, Kavya sets the next tray in place and checks the timer. The bakery's rhythm is made of decisions that look small from the counter: what to bake, when to stop, what to promise and what to leave open. She is not trying to make every customer happy in advance. She is trying to make good food without pretending she can know exactly what the day will bring.
 
 **Continuity:** This scene uses Kavya's established all-days morning/afternoon bakery schedule. It does not create a stock-management system, a player job, a recurring purchase obligation or a new named customer. Kavya's decision to make a smaller batch belongs to her; Candy's purchase choice is a light local-familiarity callback only.
