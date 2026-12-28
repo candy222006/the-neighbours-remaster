@@ -1,3 +1,19 @@
+## Authoritative Version 1 scope and current story execution — 29 December 2026
+
+**Version 1 contains exactly two authored story chapters: Chapter One and Chapter Two. Chapters Three through Seven are future-expansion material and are not part of Version 1. Do not continue Chapter Three after Chapter Two.**
+
+Execution order:
+1. Finish and polish Chapter One completely: voice, pacing, meaningful-choice cadence, chronology, character knowledge, attendance gates, missed-encounter recovery, route accessibility, screenplay/runtime reconciliation and exact-head verification.
+2. Finish and polish Chapter Two completely using the same quality gates, preserving its established three-week structure and seven major choices.
+3. Only after both chapters are genuinely complete, move to free-roam and other Version 1 activities/systems. Do not switch to point-and-click integration or unrelated gameplay work before the two story chapters pass their gates.
+4. After the story gate, resume the agreed free-roam/activity integration work. Chapters Three–Seven remain outside the Version 1 scope.
+
+**Current Chapter One branch:** PR #371 remains open, draft and unmerged. Latest recorded code/test head after the duplicate-destination dialogue consolidation is `af9cbe6e0023f7082c04f18142dc6823269a8dba`. Five redundant reply menus were converted to visible continuous responses; no distinct destination or meaningful relationship outcome was removed. The exact-head Verify run has not yet been observed for this head. The earlier run #52381852989 passed on the older head `5f13ac40fdde3e756390554cfd1d9b40d900c211` only.
+
+The PR branch is diverged from `main` (192 commits ahead, 34 behind at the last comparison) and currently reports non-mergeable. Do not merge or rebase during the active editorial pass. Continue the Chapter One audit on its existing branch; resolve integration/mergeability after the story pass, with the current mainline changes preserved.
+
+**Ownership:** Avi handles story/narrative and related story documentation. Mira continues to own gameplay systems and feature implementation autonomously. Do not review, redesign or change Mira-owned systems during this story phase. No Chapter Three, no free-roam integration, no APK build and no user playtest is part of the current work.
+
 ## Current handoff override — 29 December 2026 (public routine journal continuity merged)
 
 - **Merged PR #366:** public resident routine context now carries into the journal entry when Candy spends time with a resident. Merge SHA: `294cfc5eda5f0202e0bae278d9daba73be131421`; exact-head Verify run #52370209041 passed story/relationship validation, TypeScript checking and production build at head `ff2c304a44d61132b24747374a786434603860fc`.
