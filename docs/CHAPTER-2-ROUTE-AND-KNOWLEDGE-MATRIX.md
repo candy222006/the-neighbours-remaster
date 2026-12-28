@@ -535,3 +535,10 @@ The route estimate assumes full attendance and full cast availability at the sha
 ## C2-60 household continuity addition — 28 December 2026
 
 C2-60 now includes Deepa, who is scheduled at Shetty home on Saturday morning. She gives Isha a non-designer first impression of the coursework and leaves the design decision entirely with her daughter. If C2-42 was missed, C2-60 can introduce Deepa using the existing `met-deepa-shetty` memory. This replaces the unnamed classmate's preview message with an existing household relationship; no new NPC, choice, flag, deadline or academic outcome is created.
+
+
+## Latest selected-path recount — 28 December 2026
+
+Verify game **#2943 passed** on screenplay commit `47808a7d1569e791ea1b930387e690ed910d776e`: **52,859 shortest / 52,920 representative / 53,047 longest** player-facing words across 40 required entries and seven major choices. The parser excludes 15 first-meeting recovery blocks / 866 author-only words, one household-memory catalogue / 40 words, the C2-22 presence fallback / 340 words, optional C2-41/C2-63 and author/continuity material. It assumes full attendance/full cast and known Isha at C2-22; this is a selected-path estimate, not measured playtime. At 240 WPM the shortest is about 3 h 40 min and remains 19,141 words below the 72,000-word lower target. The later C2-63 schedule correction changes only an excluded optional scene; exact-head Verify #2947 is pending.
+
+The same batch removed 3,810 characters of repetition from C2-29, C2-25, C2-46 and C2-52. C2-63 has no approved Chapter Two window: every remaining Monday/Wednesday/Friday Meera-home evening is occupied by a required mainline scene. It remains optional, screenplay-only and unscheduled.
