@@ -1,3 +1,13 @@
+# Latest execution handoff — 28 December 2026 (C2-46 Ananya editorial pass)
+
+- PR #283 remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`.
+- C2-46 was tightened by removing 356 characters of repeated explanation around diagnosing a client's room and testing a reversible furniture arrangement. The client's original concern, Ananya's two practical options, the client's independent trial, the newly noticed lighting issue, and the separate low-pressure exchange about Candy's own room remain.
+- No choice, cast, location, scene window, flag, schedule, system or Candy responsibility changed.
+- Screenplay commit: `bb57a0e7189fce5e5a2a035df42561a78443e4e4`. Verify game #2874 passed on the immediately preceding head `2a052061781faf8ceb6297b5411c396dd61f9b57`; this new screenplay commit requires its own exact-head verification. Do not reuse the preceding pass as evidence for this edit.
+- Route parser has not yet been refreshed for this screenplay commit. Do not publish a new route count until exact-head verification completes.
+- Continue Chapter Two only. Preserve seven major choices, presence/knowledge gates and current scene windows. Do not start Chapter Three, review systems, coordinate with Mira unless she communicates first, or merge/rebase PR #283.
+
+
 # Latest execution checkpoint — 28 December 2026 (C2-54 bakery-craft trim)
 
 - **PR #283** remains open, draft and unmerged. Continue Chapter Two only. Latest screenplay commit: `9c024f99da755d515eb71c27e85791659607b8ce`; refresh the PR head before relying on the final branch SHA.
