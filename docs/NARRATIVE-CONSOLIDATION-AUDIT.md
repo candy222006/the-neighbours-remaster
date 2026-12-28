@@ -1,3 +1,11 @@
+## C2-84 physical-state continuity and duration language — 29 December 2026
+
+The last C2-84 continuity note now matches its body: drawer when C2-62 was attended, bag when missed, shelf in either path. The regression test checks both retrieval states. Corrected the last two-week references so the opening and C2-14 close consistently describe the three-week 15 June–6 July chronology.
+
+Current exact-head route count is pending execution; older totals remain historical only.
+
+---
+
 ## Chapter Two chronology and route-count status — 29 December 2026
 
 The chapter's actual scene chronology spans Monday 15 June–Monday 6 July 2026, three weeks. Corrected the master screenplay header and added a regression assertion; older two-week descriptions are stale.
