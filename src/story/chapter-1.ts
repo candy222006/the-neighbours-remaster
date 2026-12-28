@@ -534,7 +534,7 @@ export const chapterOneStory: Story = {
     text: 'Hi! ninu Srinivasa uncle avara mommaga alva? I’m Ananya. ninna hesaru?',
     choices: [
       { label: '“Yeah. Candy. Still getting used to the place.”', next: 'tuesday-ananya-open', effects: [{ character: 'ananya', changes: { familiarity: 1 }, memory: 'Their first proper introduction in the neighbourhood.', flag: 'met-ananya' }] },
-      { label: '“howdu. nimmannu hinde nodida nenapide.” (Yes. I think I’ve seen you before.)', next: 'tuesday-ananya-brief', effects: [{ character: 'ananya', changes: { familiarity: 2 }, memory: 'Candy recognises Ananya from an earlier visit.', flag: 'met-ananya' }] }
+      { label: '“howdu, nanu Candy. nimmannu hinde nodida nenapide.” (Yes, I’m Candy. I think I’ve seen you before.)', next: 'tuesday-ananya-brief', effects: [{ character: 'ananya', changes: { familiarity: 2 }, memory: 'Candy recognises Ananya from an earlier visit.', flag: 'met-ananya' }] }
     ]
   },
   'tuesday-ananya-bye': {
