@@ -263,6 +263,7 @@ let selectedPhoneTarget: { tab: 'messages' | 'private' | 'feed' | 'calendar'; id
 let activeComputerApp: 'desktop' | 'workspace' | 'projects' | 'freelance' | 'browser' | 'files' | 'notes' | 'notebooks' | 'spreadsheets' | 'email' | 'harbour' | 'arcade' | 'learning' = 'desktop';
 let battleState: BattleState = createBattleState();
 let battleStop: (() => void) | null = null;
+let tideboundStop: (() => void) | null = null;
 let battleCompletionRecorded = false;
 let activeComputerTaskId: string | null = null;
 let activeComputerLearningTargetId = '';
@@ -4484,6 +4485,7 @@ function performHomeAction(actionId: HomeHotspot['actions'][number]['id'], hotsp
 function stopBattleArena(): void { if (battleStop) { battleStop(); battleStop = null; } }
 
 function renderComputerArcade(container: HTMLElement): void {
+  if (tideboundStop) { tideboundStop(); tideboundStop = null; }
   stopBattleArena();
   container.innerHTML = '';
   const progress = getTideboundProgress(state.flags);
@@ -4496,6 +4498,7 @@ function renderComputerArcade(container: HTMLElement): void {
 }
 
 function renderComputerAdventure(container: HTMLElement): void {
+  if (tideboundStop) { tideboundStop(); tideboundStop = null; }
   stopBattleArena();
 
   const showStageSelect = (): void => {
@@ -4610,7 +4613,9 @@ function renderComputerAdventure(container: HTMLElement): void {
       window.removeEventListener('keydown', keydown);
       window.removeEventListener('keyup', keyup);
       window.removeEventListener('blur', clearInput);
+      if (tideboundStop === stop) tideboundStop = null;
     };
+    tideboundStop = stop;
 
     for (const button of shell.querySelectorAll<HTMLButtonElement>('[data-direction], [data-dash]')) {
       const release = (): void => {
@@ -4928,6 +4933,7 @@ function openComputerApp(appId: 'workspace' | 'projects' | 'freelance' | 'browse
 }
 
 function renderComputerApp(): void {
+  if (activeComputerApp !== 'arcade' && tideboundStop) { tideboundStop(); tideboundStop = null; }
   const content = $('#computer-app-content');
   content.innerHTML = '';
   $('#computer-status').textContent = activeComputerApp.toUpperCase() + ' · ' + currentWorldDay(state.world) + ' · ' + currentWorldPeriod(state.world);
