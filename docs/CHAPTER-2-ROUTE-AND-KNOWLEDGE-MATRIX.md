@@ -74,7 +74,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Mon 22 Jun, morning | C2-42 | Shetty home; Deepa | Her school-administrator perspective on student work and permission, alongside shade and children's use; no maintenance duty. |
 | Mon 22 Jun, afternoon | C2-25 | Noticeboard; Candy | Written update carries Devika's revised wording and the availability note; absence is not consent. |
 | Mon 22 Jun, evening | C2-44 | Shetty home; Kiran | Distinguish observation, report and professional inspection. |
-| Tue 23 Jun, morning | C2-46 | Ananya's home; Ananya | Follow through on the client's room-use problem; an offscreen family call about a school model briefly interrupts, then a personal exchange lets Candy reflect on his own unsettled room without turning it into a design task. |
+| Tue 23 Jun, morning | C2-46 | Ananya's home; Ananya | Follow through on the client's room-use problem; an offscreen family call about a paper-bridge school project briefly interrupts, then a personal exchange lets Candy reflect on his own unsettled room without turning it into a design task. |
 | Tue 23 Jun, afternoon | C2-23 | Rain-affected route; Candy | Weather observation only; no repair diagnosis or emergency. |
 | Tue 23 Jun, evening | C2-53 | Devika's home; Devika | Protect work quality and personal time. |
 | Wed 24 Jun, morning | C2-59 | Green path; Meera | If needed, first-meeting recovery in a public setting; then Meera separates the added visit/edit request from the agreed set. The client confirms the original delivery, while extra images remain unbooked. |
@@ -163,7 +163,7 @@ The scene windows were checked against the current resident schedule in `src/wor
 - C2-43: Devika is at home Thursday evening.
 - C2-44 and C2-21: Kiran is at the Shetty home Monday and Friday evenings respectively.
 - C2-45: Kavitha and Sandeep are both at the Nayak home Sunday morning; Rohan is not assumed present.
-- C2-46: Ananya is at home Tuesday morning. The client-room follow-through includes a short offscreen family call about one child's school model, then a brief personal exchange about Candy's own room: he has not settled where to keep his laptop, and Ananya encourages him to use the space before deciding how to arrange it. The family detail introduces no named child or new schedule. This is not a client consultation or a new room-customisation task; it gives Ananya a glimpse of family life and Candy and Ananya a personal point of connection.
+- C2-46: Ananya is at home Tuesday morning. The client-room follow-through includes a short offscreen family call about one child's paper-bridge school project, then a brief personal exchange about Candy's own room: he has not settled where to keep his laptop, and Ananya encourages him to use the space before deciding how to arrange it. The family detail introduces no named child or new schedule. This is not a client consultation or a new room-customisation task; it gives Ananya a glimpse of family life and Candy and Ananya a personal point of connection.
 - C2-47: Meera is at the green path Friday morning.
 - C2-48: Tara is at the Nayak home Friday evening.
 - C2-50: Ajji and Ramesh are available at the market Tuesday afternoon. Leela is busy packing the last bundles, so her contribution remains a short working exchange about smaller bundles rather than a prolonged conversation.
