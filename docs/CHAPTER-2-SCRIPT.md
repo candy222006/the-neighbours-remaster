@@ -4895,6 +4895,8 @@ If Meera's privacy or consent choices were part of my time here, her photographs
 - **If Candy suggested asking for permission only if they naturally met again:** I remember that Meera left the possibility open without searching for the person or making publication depend on a yes. The image remained private unless a natural opportunity arose.
 - **If Candy suggested holding the whole sequence unpublished:** I remember that Meera was willing to wait, but she did not let one uncertain photograph make the two appropriate images unusable. A smaller, honest selection remained possible.
 
+If I visited Meera while she was arranging her personal photo essay, I remember her provisional title, *Between showers*. She had not decided whether the sequence would become anything public, and she was still free to change its order. The title belonged to her work, not to a promise she had made to me.
+
 If Devika's boundary or agreement work was part of my time here, I remember the difference between explaining a rule and deciding it for someone else. A shared arrangement only works when the people living with it have a say.
 
 If Ananya's design work was part of my time here, her sketches have made me look at the square as a place people actually move through and use, not just a shape that looks good on paper.
