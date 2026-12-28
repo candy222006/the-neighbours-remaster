@@ -29,6 +29,7 @@ test('short landscape phone viewports receive a compact, readable scene layout',
 test('short landscape modal panels fit the padded viewport and remain scrollable', () => {
   const landscape = styles.slice(styles.lastIndexOf('@media screen and (orientation:landscape) and (max-height:560px)'));
   assert.match(landscape, /\.modal > \*\{max-height:100%;overflow:auto\}/);
+  assert.match(landscape, /\.daily-life-screen\{padding-left:max\(12px,env\(safe-area-inset-left\)\);padding-right:max\(12px,env\(safe-area-inset-right\)\)\}/);
 });
 
 test('short landscape layouts keep controls clear of horizontal display cutouts', () => {
