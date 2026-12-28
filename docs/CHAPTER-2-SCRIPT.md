@@ -5498,7 +5498,7 @@ I walk towards the green path. The place has not become perfect, and it does not
 
 ## C2-72 — A call from Appa
 
-**Provisional window:** Thursday 2 July, evening.  
+**Provisional window:** Wednesday 1 July, evening.  
 **Location:** Grandparents' home; Candy's room or the veranda.  
 **Cast:** Candy and Raghav (Appa) by phone. Amma and other family members are not assumed to join.  
 **Mainline role:** Give Candy and his father a direct, warm conversation during the longer stay. Raghav is not a distant authority or a source of pressure; he has his own work and family rhythm, and he can miss Candy without asking him to end the visit.
@@ -6478,6 +6478,75 @@ He says he will try to keep the plan. Ajji says that is the best anyone can prom
 I stay on the veranda until the air cools further. The newspaper remains folded, the plants are in their places and the kitchen light is still on. Tomorrow will have its own small arrangements.
 
 **Continuity:** This is a family pause, not a farewell or a decision about Candy's length of stay. Ajja and Ajji keep their independent routines and do not ask Candy to take responsibility for the house. The Lake Lights callback is attendance-gated. No visit date, daily obligation or family task is created.
+
+---
+
+## C2-83 — The folder she closes
+
+**Provisional window:** Thursday 2 July, evening.  
+**Location:** Meera's home.  
+**Cast:** Meera and Candy.  
+**Mainline role:** Give Meera's personal monsoon photo essay a deliberate pause. She decides what she wants to keep private and unfinished, without turning Candy into an editor or making publication a milestone.
+
+Meera has several prints spread across the low table. They are not arranged in a finished sequence. One shows rain gathering on a window ledge, another catches a wet road after the traffic has passed, and a third is mostly the empty space beneath a tree.
+
+She looks up when I arrive.
+
+**MEERA:** I was going to put these away. Then I decided I should look at them once more before I do.
+
+I ask whether she has finished the photo essay.
+
+**MEERA:** I don't think it wants to be finished yet.
+
+She moves one print to the side and places another in its position. The images are from different days, not all from the same walk. Some were taken just after the rain stopped; others were taken while the sky was still dark. The sequence has a quiet rhythm, but it does not explain exactly what happened in each place.
+
+**MEERA:** I thought I needed a beginning, middle and end. Now I'm not sure. The rain doesn't happen in that order.
+
+She says the working title, *Between showers*, still feels right on some days and too neat on others. It suggests a gap between two events, but the photographs are not all about waiting for the next shower. Some are about what remains after the rain has moved away.
+
+If Candy attended C2-61, Meera refers to the earlier print arrangement and the provisional title. If he missed it, she explains that she has been collecting photographs from the monsoon and has been trying to find a sequence that feels honest. Do not assume Candy has seen the earlier prints or knows the title.
+
+I look at the photographs without touching them. The one beneath the tree seems empty at first, but there is a small reflection in the wet ground. Meera notices where I am looking.
+
+**MEERA:** That's the one I keep moving.
+
+She says she likes the space in the frame, but she worries that the reflection is too small to notice. She could crop closer, but then the tree would lose its place in the image. She has tried both versions and keeps returning to the wider one.
+
+**CANDY:** Maybe the reflection isn't meant to be the first thing you see.
+
+Meera looks at the print again.
+
+**MEERA:** That's possible. I keep trying to make every part explain itself immediately.
+
+She moves the print back to the wider sequence. It is not a final decision; she is simply giving the image another chance to sit where it belongs.
+
+I ask whether she plans to show the essay to anyone.
+
+**MEERA:** Not yet. I might show a few prints to someone later, but I don't want to decide that just because I have enough pictures for a folder.
+
+She says she has been thinking about what happens when a personal project becomes something other people can comment on. Feedback can be useful, but it changes the way she looks at the work. She does not want to begin arranging the photographs around an imagined audience before she understands what she wants the sequence to hold.
+
+**MEERA:** I don't want to make it private because I'm afraid of an opinion. I want to keep it private because I still have things I want to notice.
+
+She gathers the prints into two small stacks. One is the sequence she wants to keep working with. The other contains images she likes but does not yet know where to place. She does not throw them away or declare them mistakes.
+
+**CANDY:** So you're not abandoning it.
+
+**MEERA:** No. I'm giving it time without making it a deadline.
+
+She places the working sequence in a folder and leaves the other prints in a separate sleeve. The title remains written on a small piece of paper inside the folder, with a question mark beside it.
+
+The camera is on the shelf. Meera does not pick it up. She says she may go out again tomorrow if the light is interesting, or she may stay home and do nothing with the photographs. Both are acceptable.
+
+The conversation moves to ordinary things. She asks whether I have been enjoying the longer stay and whether I have found a place where I like to sit when I want quiet. I tell her I have a few. She says that is good; a town feels different when you have places where you do not need to be doing anything.
+
+She closes the folder and puts it away.
+
+**MEERA:** That's enough looking for tonight.
+
+There is no publication plan, client delivery or request for approval. The essay is still hers, and the next step can wait until she knows what she wants to see.
+
+**Continuity:** This is a personal-project pause, not a publication decision or romance milestone. If C2-61 was missed, Meera introduces the essay and its working title as new. If C2-61 was attended, the title remains provisional and Meera-owned. Candy is not an editor or client; no deadline, public release or new flag is created.
 
 ---
 
