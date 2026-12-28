@@ -1669,3 +1669,10 @@ C2-29 now continues briefly after Candy leaves the square. At home he opens his 
 This is a new player-facing character beat, not another square observation. It gives Candy a small piece of ordinary life alongside the residents' arcs and makes his later C2-46 remark about moving his laptop between desk and bed feel more grounded. No new activity system, task, flag, schedule or choice is introduced.
 
 Screenplay commit: `d586f45d9fe455ea6e0788818d88575a8818100a`. The addition is +114 parser-token words. Combined with the C2-46 Ananya family beat (+81), the arithmetic selected-path estimate from the previous +758 baseline becomes **52,776 / 52,837 / 52,964** shortest/representative/longest. This is not a fresh parser run or measured runtime; exact-head verification remains pending.
+
+
+## C2-46 attendance-gate correction — 28 December 2026
+
+A full continuity check found that the C2-14 closing prose already phrased the client-room memory conditionally, but the screenplay did not explicitly label it as an attendance-gated callback. Added an author-facing gate immediately above the callback paragraph and updated the route-count script to exclude the gate text while retaining the callback in the full-attendance route. This preserves the existing C2-46 → C2-14 memory only for players who attended the client-room follow-up.
+
+The route matrix now also records C2-46's brief offscreen family call about one child's school model, in addition to the client-room follow-through and Candy's personal-room exchange. The client-room arc remains distinct from the shared-square design work in C2-19. No new character, choice, flag, schedule, task, system or romance milestone was added.
