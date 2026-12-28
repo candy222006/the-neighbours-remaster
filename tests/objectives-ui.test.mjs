@@ -130,7 +130,7 @@ test('calendar scheduled plans use the shared day-and-status resolver', () => {
 test('scheduled phone calendar commitments can open their canonical destination on the town map', () => {
   assert.match(objectiveContent, /locationId: 'lane'/);
   assert.match(main, /if \(plan\.locationId\)/);
-  assert.match(main, /selectedMapLocation = plan\.locationId!/);
+  assert.match(main, /locationButton\.addEventListener\('click', \(\) => openObjectiveLocationOnMap\(plan\.locationId!\)\)/);
   assert.match(main, /renderTownMap\(\);[\s\S]*?\$\('#phone-modal'\)\.hidden = true;[\s\S]*?\$\('#town-map-modal'\)\.hidden = false;/);
   assert.match(main, /locationButton\.textContent = 'VIEW LOCATION ON MAP'/);
 });
