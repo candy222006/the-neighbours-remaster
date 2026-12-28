@@ -17,7 +17,7 @@ import { getCharacterArcEvent } from './story/arcs';
 import { getChapterTwoCloseEvent } from './story/chapter-two-close';
 import { getFamilyCallArcEvent } from './story/arcs/family';
 import { getFamilyCheckIns, type FamilyCheckIn, type FamilyCheckInCharacter } from './story/family-checkins';
-import { getPhoneCallHistory } from './world/phone-calls';
+import { getFamilyCallJournalTitle, getPhoneCallHistory } from './world/phone-calls';
 import { createPlayerPhoneMessage, getPlayerPhoneMessages, retainPlayerPhoneMessageFlags, PLAYER_PHONE_MESSAGE_MAX_LENGTH } from './world/phone-outbox';
 import { getVideoCallInvitation } from './world/video-calls';
 import { createPhoneReminder, deletePhoneReminder, getDuePhoneReminders, getPhoneReminders, setPhoneReminderCompleted, updatePhoneReminder, type PhoneReminder, type PhoneReminderPeriod } from './world/phone-reminders';
@@ -6990,6 +6990,7 @@ function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true):
     button.className = 'choice-button';
     button.textContent = choice.label;
     button.addEventListener('click', () => {
+      const journalTitle = event.id === 'family-call' ? getFamilyCallJournalTitle(choice.flag) ?? event.title : event.title;
       if (event.id === 'family-call') {
         const familyArc = getFamilyCallArcEvent(choice.flag, state.flags, state.world.week);
         if (familyArc) {
@@ -6997,7 +6998,7 @@ function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true):
           state.history.push('You chose: ' + choice.label);
           state.history.push(choice.response);
           if (event.completeFlag && !state.flags.includes(event.completeFlag)) state.flags.push(event.completeFlag);
-          recordJournalEntry('personal', event.title, choice.response);
+          recordJournalEntry('personal', journalTitle, choice.response);
           save(true);
           $('#personal-activity-modal').hidden = true;
           openCharacterArc(familyArc);
@@ -7030,7 +7031,7 @@ function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true):
           state.history.push('You chose: ' + choice.label);
           state.history.push(choice.response);
           applyPersonalActivityCompletionFlags(state.flags, event, choice);
-          recordJournalEntry(event.category ?? (event.completeFlag ? 'festival' : 'personal'), event.title, choice.response, event.category === 'festival' || (!event.category && event.completeFlag) ? 'festival:' + event.completeFlag : undefined);
+          recordJournalEntry(event.category ?? (event.completeFlag ? 'festival' : 'personal'), journalTitle, choice.response, event.category === 'festival' || (!event.category && event.completeFlag) ? 'festival:' + event.completeFlag : undefined);
         }
         if (state.mode === 'free-roam' && advanceTime) advanceWorldTimeWithinNeighbourHomeVisit();
         $('#personal-activity-modal').hidden = true;
