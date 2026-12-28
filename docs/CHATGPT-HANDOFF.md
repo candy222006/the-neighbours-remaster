@@ -2582,3 +2582,11 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - C2-46 also includes the brief offscreen family-model exchange for Ananya. These two additions contribute +114 and +81 parser-token words respectively.
 - Combined with the previous +758-word arithmetic update, the current arithmetic selected-path estimate is **52,776 shortest / 52,837 representative / 52,964 longest**. The shortest remains 19,224 words below the 72,000-word lower target. This is not a fresh route-parser run or measured runtime.
 - Latest screenplay commit: `d586f45d9fe455ea6e0788818d88575a8818100a`. Expansion plan refreshed; exact-head CI and parser verification pending. No new choice, flag, cast member, location, schedule or system.
+
+
+## C2-46 route-knowledge reconciliation — 28 December 2026
+
+- Rechecked the full C2-46 scene, route matrix and C2-14 close. C2-46 is Ananya's client-room follow-through from C2-51, not a shared-square scene. It also contains a brief offscreen family call about one child's school model before the personal exchange about Candy's room.
+- Added an explicit author-facing attendance gate above the C2-46 → C2-14 client-room callback. Missed-C2-46 routes omit the callback rather than showing a hypothetical memory.
+- Updated the route matrix timeline and Ananya arc note, the narrative audit, and the route parser's author-marker list. No new named NPC, route flag, choice, schedule, location, task, system or romance milestone.
+- Route count remains **unverified** after the prior screenplay edits. The arithmetic 52,776 / 52,837 / 52,964 estimate is withdrawn pending a clean parser run against the exact current screenplay and independent audit. Do not quote it as current.
