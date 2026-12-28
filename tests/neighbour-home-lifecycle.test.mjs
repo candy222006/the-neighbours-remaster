@@ -192,3 +192,17 @@ test('neighbour-home explorer displays current household schedule presence witho
   assert.match(render, /No household members are scheduled to be here this period\./);
   assert.doesNotMatch(render, /resident\.activity/);
 });
+
+
+test('neighbour-home actions that need a resident are visibly unavailable until their household member is free', () => {
+  const renderStart = main.indexOf('function renderNeighbourHomeExploration(): void');
+  const renderEnd = main.indexOf('function finalizeWorldTimeAdvance()', renderStart);
+  const render = main.slice(renderStart, renderEnd);
+  assert.match(main, /neighbourHomeActionRequiresResident, getMissingNeighbourHomeActionResidents/);
+  assert.match(render, /const availableResidents = homeLocation \? availableNeighbourHomeResidents\(homeLocation\) : \[\]/);
+  assert.match(render, /getMissingNeighbourHomeActionResidents\(selected, action, availableResidentIds\)/);
+  assert.match(render, /No household member is free right now\./);
+  assert.match(render, /A required household member is not available right now\./);
+  assert.match(render, /button\.disabled = alreadyDone \|\| Boolean\(unavailableReason\)/);
+  assert.match(render, /button\.title = unavailableReason/);
+});
