@@ -100,6 +100,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 ## 3. Knowledge and authorship invariants
 
 - **Shared-space attendance:** C2-01 and C2-12 include only residents who are actually around and whom Candy has already met. Lead priority is Ananya, then Meera, then Devika, but only among eligible present residents; there is no neutral Ananya fallback. If none are eligible, each anchor remains a Candy-only observation. Its major choice records Candy's private perspective and cannot set a resident agreement or alter the residents' next step. A scene outline is not permission to spawn a character.
+- **Cross-scene knowledge:** C2-12 may carry forward Candy's C2-01 choice only when C2-01 was a resident-led conversation and an eligible resident actually heard him. If C2-01 was Candy-only or missed, his private choice cannot explain the residents' later trial arrangement, notes or decisions; those must stand as resident-led developments independent of Candy.
 - **Participation:** listening, observing, helping briefly and declining to take responsibility remain valid approaches. Candy does not become the organiser or the person who must solve the square.
 - **Meera:** consent belongs to the photographed person and Meera. A private contact sheet, unshared conversation or unconsented portrait cannot become public knowledge or public material.
 - **Devika:** draft wording is not public until she or the residents actually share it. Her professional explanation is not legal authority over the residents.
