@@ -2058,6 +2058,23 @@ test('Wednesday town-square route returns naturally to the green path before Mee
 });
 
 
+test('Wednesday homecoming does not promise an unimplemented next-day gate repair', () => {
+  const choice = story['wednesday-homecoming'].choices.find(option =>
+    option.next === 'wednesday-homecoming-gate'
+  );
+  assert.equal(choice?.label, 'Ask whether the back gate needs oiling.');
+  assert.equal(story['wednesday-homecoming-gate'].next, 'thursday-morning');
+  assert.doesNotMatch(story['wednesday-homecoming-gate'].text, /tomorrow|after breakfast|we agree to look|I can help/i);
+  assert.match(story['wednesday-homecoming-gate'].text, /if it starts sticking/i);
+});
+
+test('Thursday batter conversation does not schedule an unimplemented next-day activity', () => {
+  assert.match(story['thursday-homecoming'].text, /learn how she checks dosa batter sometime/i);
+  assert.doesNotMatch(story['thursday-homecoming'].text, /help make dosa batter tomorrow/i);
+  assert.match(story['thursday-homecoming-kitchen'].text, /batter should be thick enough/i);
+  assert.equal(story['thursday-homecoming-kitchen'].next, 'friday-morning');
+});
+
 test('Week One story transitions never move backwards along a player-visible, flag-valid route', () => {
   const days = ['MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY', 'FRIDAY', 'SATURDAY', 'SUNDAY'];
   const periods = ['MORNING', 'AFTERNOON', 'EVENING', 'NIGHT'];
