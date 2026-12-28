@@ -1,5 +1,17 @@
 
 
+## C2-72–C2-75 — family and supporting-local expansion — 28 December 2026
+
+Added four distinct scenes to give the third week more than a shared-space aftermath:
+
+- **C2-72:** Candy and Raghav have a direct father-son phone call. Raghav is warm and practical, has his own work, and does not pressure Candy to return or promise a visit.
+- **C2-73:** Nandini follows through on the sample lesson she said she would inspect in C2-57. She has not enrolled and chooses to compare one more course before deciding; her schedule and decision remain her own.
+- **C2-74:** Shankar, the established retired bus conductor and tea-stall regular, appears with Basavaraj. Their different perspectives show the town's public spaces as places where people wait as well as travel. This is not another route-directions lesson.
+- **C2-75:** Candy shares breakfast with Ajji. The moment is about ordinary company, not a chore, tutorial or caretaking role.
+
+C2-14 now includes attendance-gated callbacks for each scene. No new system, daily-contact obligation, task, family visit date or recurring household duty is created.
+
+
 ## C2-68–C2-71 — third-week character and trial closure — 28 December 2026
 
 Added four scenes that move distinct arcs forward rather than extending the same conversations:
