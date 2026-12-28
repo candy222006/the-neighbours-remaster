@@ -152,7 +152,7 @@ function stripAuthorText(id, scene, exclusions) {
     if (line.startsWith("**Already-known variation:**")) continue;
     if (line.startsWith("- **Ananya leads:**") || line.startsWith("- **Meera leads:**") || line.startsWith("- **Devika leads:**")) continue;
     if (line.startsWith("- **Asked about practical inconvenience:**") || line.startsWith("- **Suggested a temporary trial:**") || line.startsWith("- **Chose to hear the residents' decision:**")) continue;
-    if (/^Do not include both lines\.?$|^Do not combine the two paths\.?$|^Do not use the callback merely/.test(line)) continue;
+    if (/^If Candy missed C2-43, do not imply|^Do not include both lines\.?$|^Do not combine the two paths\.?$|^Do not use the callback merely/.test(line)) continue;
     if (id === "26" && line.startsWith("If Candy missed C2-58")) continue;
     if (id === "01" && (
       line.startsWith("The lead is selected only") ||
@@ -346,6 +346,7 @@ function countRoute(mode) {
     "C2-01 choice callback — include only the matching resident-led outcome:",
     "Lead-resident dialogue — use only the first eligible resident in the established priority order:",
     "C2-43 wording callback — use exactly one path if Candy attended C2-43; otherwise omit this block:",
+    "Isha-present route — use only if Candy has met Isha and she is actually present at the noticeboard:",
     "C2-44 callback — use exactly one path",
     "C2-47 outcome callback — use exactly one path if Candy attended C2-47; otherwise omit this block:",
     "C2-48 callback — use exactly one path",
