@@ -221,3 +221,7 @@ The latest C2-12 wording distinguishes residents' willingness to continue observ
 
 The final scene-level presence pass now gates each named resident's response and action throughout C2-01 and C2-12, including major-choice replies, post-choice dialogue and all four C2-12 outcome summaries. The rule is individual: each named resident must be both known to Candy and actually present. One resident's attendance cannot justify another resident's dialogue or work. When nobody eligible is present, both scenes remain Candy-only, and no resident agreement or action is inferred. The seven major choices and their existing meanings are unchanged.
 
+## C2-12 final dialogue gate — 28 December 2026
+
+The final dialogue scan added explicit met-and-present conditions to two remaining Meera/Devika lines in C2-12. Each named resident's speech is individually gated; a preceding character's conditional action cannot carry over to the next speaker. No route or choice changed.
+
