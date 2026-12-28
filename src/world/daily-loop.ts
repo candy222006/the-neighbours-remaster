@@ -173,7 +173,9 @@ export function normalizeWorldState(value: unknown): WorldState {
   const locationId = typeof candidate.locationId === 'string' && isKnownTownLocation(candidate.locationId) ? candidate.locationId : 'home';
   return {
     dayIndex: Number.isSafeInteger(candidate.dayIndex) && (candidate.dayIndex as number) >= 0 ? candidate.dayIndex as number : 0,
-    week: Number.isSafeInteger(candidate.week) && (candidate.week as number) > 0 ? candidate.week as number : 1,
+    // Week is derived from the monotonic day index so restored saves cannot
+    // display a calendar week that contradicts their actual in-game date.
+    week: Math.floor((Number.isSafeInteger(candidate.dayIndex) && (candidate.dayIndex as number) >= 0 ? candidate.dayIndex as number : 0) / WORLD_DAYS.length) + 1,
     periodIndex: Number.isSafeInteger(candidate.periodIndex) && (candidate.periodIndex as number) >= 0 && (candidate.periodIndex as number) < WORLD_PERIODS.length ? candidate.periodIndex as number : 0,
     locationId,
     started: candidate.started === true
