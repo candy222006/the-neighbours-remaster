@@ -1,3 +1,9 @@
+## C2-15 / C2-16 observation and route-advice consolidation — 28 December 2026
+
+C2-15's malformed speaker label was corrected to Candy narration, the second retelling of the same bench-and-cyclist observation was shortened, and the repeated question about whether Ajja would move the bench alone was reframed as what he would tell someone asking him to decide. The childhood lake-walk memory and Ajja's own limited perspective remain.
+
+C2-16's second explanation of how to ask for directions repeated Basavaraj's earlier examples and questions. It was removed; the practical advice now moves from Candy's preference for a familiar route to one landmark and one daylight return walk, before Candy tests how to explain the route to the grandparents' house. Basavaraj's established auto-driver role and receipt sketch remain.
+
 ## C2-32 veranda seat adjustment — 28 December 2026
 
 Clarified the physical sequence in the grandparents' veranda scene. Ajji now tests the passage with the tray before Candy moves the light seat, so her caution about repeatedly shifting furniture no longer contradicts the later adjustment. The seat remains a temporary household arrangement, not a new chore or permanent furniture decision.
