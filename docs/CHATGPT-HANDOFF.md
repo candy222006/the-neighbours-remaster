@@ -2390,3 +2390,12 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - No choice, cast, location, scene window, flag, schedule, system or Candy responsibility changed. The seven major choices and all route/presence gates remain untouched.
 - The preceding exact branch head `1da0ff743ee683634f601fb421d127178100b45c` passed Verify game #2928: story/relationship validation, **732/732 tests**, TypeScript and Vite production build. Its parser count was 53,546 / 53,607 / 53,734. These are superseded by the new C2-46 trim; do not reuse them as the current count.
 - Exact-head CI and refreshed route parser output for `8f0d660e...` are pending. No Chapter Three, systems work, Mira coordination, merge, rebase or APK work.
+
+
+## Current execution checkpoint — 28 December 2026 (C2-52 café repetition trim)
+
+- Latest screenplay commit: `ac448279ce967fa003bd27c6dc518ff6f176e8b6` on PR #283. C2-52 lost 794 characters of repeated summary after Nikhil's sweet-tea exchange and repeated narration about leaving quiet customers undisturbed.
+- Kept the actual café beats: the window-table handover, Nikhil's flexible hospitality, the customer's choice not to request a remake, clarification of sweetness versus strength, no false promise to remember an unstated preference, and Candy's modest first-visit familiarity.
+- The preceding screenplay commit `8f0d660e7c57bf9935f477a97cb28e8943a1f696` trimmed 729 repeated characters from C2-46 while preserving the client's independent chair test, improved route, unresolved lighting issue and Candy's personal room conversation.
+- No choice, cast, location, scene window, flag, schedule, system or Candy responsibility changed. Exact-head verification and current route count are pending for the latest screenplay commit. The earlier #2928 count is stale after these edits.
+- Continue Chapter Two only; preserve the seven major choices and all resident-presence/knowledge gates. No Chapter Three, systems work, Mira coordination, merge, rebase or APK work.
