@@ -1,3 +1,11 @@
+## Current handoff override — 28 December 2026 (C2-52 Nikhil scene deepening)
+
+- **Latest story commit:** `aec17dc0ac66796d392c770c83b4f387d2e36e40` on `avi/chapter-two-mainline-expansion-1`, PR #283 (open, draft, unmerged).
+- Added a short customer-feedback exchange inside existing scene C2-52. Nikhil responds to a customer's comment about sweetness by checking what they mean and offering a practical adjustment, rather than becoming defensive or promising to remember an unstated preference. This gives his quiet hospitality a concrete action beat.
+- No new named NPC, location, choice, flag, schedule, task, system, customer roster or Candy responsibility. Existing scene window and cast are unchanged.
+- Exact-head CI has **not** appeared for this commit. The previous confirmed run #2628 passed on the prior screenplay head `e20071124ebcd252d40bc780cc9ae1817853fadb`; its 55,306 / 55,344 / 55,429 route totals are now historical and must not be presented as the current count.
+- **Next:** continue meaningful Chapter Two-only narrative work. Refresh the route counter and obtain exact-head verification before recording a new count or claiming the latest work is green. Do not start Chapter Three, merge/rebase, work on systems, or initiate Mira coordination.
+
 ## Current handoff override — 28 December 2026 (campaign-wide sparse-choice consolidation)
 
 - **User direction:** only a few consequential story choices per chapter; ordinary conversations should not repeatedly interrupt the story with response menus, and missing an optional conversation must not hide mainline content.
