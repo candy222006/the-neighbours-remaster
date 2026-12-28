@@ -10,18 +10,20 @@ const javascript = ts.transpileModule(source, {
 const interactions = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
 const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
 
-test('each open-area destination has one distinct environmental observation', () => {
+test('each outdoor destination has one distinct environmental observation', () => {
   const expected = {
     lane: 'the rain-tree roots along the verge',
     'green-path': 'the rainwater channel',
     square: 'the planted edge beside the benches',
-    lake: 'the reedbed along the shoreline'
+    lake: 'the reedbed along the shoreline',
+    market: 'the baskets of seasonal greens beneath the awnings',
+    boathouse: 'the worn timber grain along the landing'
   };
   for (const [locationId, label] of Object.entries(expected)) {
     assert.deepEqual(interactions.getOutdoorObservation(locationId), { locationId, label });
   }
   assert.equal(interactions.getOutdoorObservation('home'), null);
-  assert.equal(interactions.getOutdoorObservation('market'), null);
+  assert.equal(interactions.getOutdoorObservation('provision'), null);
 });
 
 test('observations use compact persistent flags and remain idempotent', () => {
@@ -34,6 +36,7 @@ test('observations use compact persistent flags and remain idempotent', () => {
   assert.equal(interactions.hasOutdoorObservation(flags, 'green-path'), true);
   assert.equal(flags.filter(item => item === flag).length, 1);
   assert.equal(interactions.recordOutdoorObservation(flags, 'home'), false);
+  assert.equal(interactions.recordOutdoorObservation(flags, 'provision'), false);
   assert.equal(interactions.hasOutdoorObservation(flags, 'square'), false);
 });
 

@@ -1,7 +1,7 @@
 import type { LocationId } from '../story/types';
 
 export type OutdoorObservation = {
-  locationId: Extract<LocationId, 'lane' | 'green-path' | 'square' | 'lake'>;
+  locationId: Extract<LocationId, 'lane' | 'green-path' | 'square' | 'lake' | 'market' | 'boathouse'>;
   label: string;
 };
 
@@ -9,7 +9,9 @@ const OBSERVATIONS: readonly OutdoorObservation[] = [
   { locationId: 'lane', label: 'the rain-tree roots along the verge' },
   { locationId: 'green-path', label: 'the rainwater channel' },
   { locationId: 'square', label: 'the planted edge beside the benches' },
-  { locationId: 'lake', label: 'the reedbed along the shoreline' }
+  { locationId: 'lake', label: 'the reedbed along the shoreline' },
+  { locationId: 'market', label: 'the baskets of seasonal greens beneath the awnings' },
+  { locationId: 'boathouse', label: 'the worn timber grain along the landing' }
 ];
 
 export function getOutdoorObservation(locationId: string): OutdoorObservation | null {
