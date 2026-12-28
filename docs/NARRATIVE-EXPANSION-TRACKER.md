@@ -4,25 +4,27 @@
 **Current source:** `src/story/chapter-1.ts`  
 **Purpose:** Expand the playable story itself—not inflate the beat count or count mutually exclusive branches as if one player sees all of them.
 
-## Latest reproducible source audit — 27 December 2026 (Sunday callback hub)
+## Latest reproducible source audit — 28 December 2026 (prologue integration)
 
-The existing route-metrics regression test in `tests/story.test.mjs` measures the declared Chapter One transition graph. Exact-head CI [#52005138396](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52005138396) passed all 334 tests, story/relationship validation, TypeScript checking and the production build on the refreshed callback-hub audit.
+The new-game entry now begins with a short Monday-morning family-home prologue before the existing town-arrival beat. One player-facing choice records why Candy is looking forward to the longer stay: unhurried time with Ajja and Ajji, seeing the neighbourhood as it is now, or experiencing a different everyday rhythm. The three branches converge before the existing arrival scene and cutscene. Existing saves already at `arrival` are not reset or replayed through the prologue.
 
-- **264 story beats**, all 264 reachable from `arrival` through declared transitions.
-- **23,654 all-branch words**, counting beat text, every choice label and every choice response.
-- **5,415 words on the shortest declared path** and **12,923 on the longest declared path**, counting beat text plus the selected choice label/response along that path.
-- **110,917,061,754,494,913,147,486,416,928,768 declared graph paths**, calculated with exact integer arithmetic.
-- The Sunday veranda hub now supports **17 one-shot optional callbacks**. The player can explore multiple callbacks, each disappears after selection, and the three chapter-closing choices remain available throughout.
+The selected motivation is stored as exactly one of:
+- `stay-motivation-grandparents`
+- `stay-motivation-neighbourhood`
+- `stay-motivation-rhythm`
 
-**Important metric limitation:** these are structural graph metrics, not a simulation of every selectable player route. The test respects `requiresNotFlag` so one-shot callbacks cannot loop forever, but it deliberately does not resolve positive `requiresFlag` eligibility. The longest declared path and graph-path count can therefore include combinations that are mutually exclusive or unavailable in a particular playthrough. Treat 12,923 as a theoretical upper bound, not a normal-route length or a playtime claim. The separate missed-encounter tests verify that contextual callbacks are reachable after their required flags are earned.
+Chapter Two's C2-57 family-call screenplay uses only the recorded flag for one short callback. Legacy saves without the flag omit it. This is a memory lens, not a personality diagnosis, relationship score or route gate.
 
-At 150 words per minute, the shortest declared path is about 36 minutes of reading and the theoretical longest path about 86 minutes. Neither is measured gameplay time. These metrics exclude optional inspection copy, exploration, travel, everyday activities, time spent considering choices and the later free-roam game.
+The reproducible Chapter One graph audit on the prologue-integrated code reports:
+- **274 story beats**, all reachable from `prologue` through declared transitions.
+- **24,752 all-branch words**, counting beat text, choice labels and choice responses.
+- **5,993 words on the shortest declared path** and **13,576 on the longest declared path**.
+- **998,253,555,790,454,218,327,377,752,358,912,000 declared graph paths**.
 
-**Separate conservative floor:** the legacy floor test uses Unicode tokenisation for scene text and counts every visible choice label at each visited beat. It logged 23,266 scene-text tokens and a 17,856-word path floor. This is a different diagnostic definition, not a competing route metric.
+**Metric limitation:** the route test respects one-shot `requiresNotFlag` callbacks but does not fully simulate positive `requiresFlag` eligibility. The longest path and graph-path count are therefore theoretical structural bounds, not guaranteed player routes. These figures exclude exploration copy, travel, free-roam activities and time spent considering choices. No actual playtime or Android-device test is claimed.
 
-Earlier 142-beat/7,947-word, 258-beat/23,302-word, and 263-beat/23,433-word snapshots, along with the screenplay's approximate 12,144-word estimate, are historical only. The current source/test definitions above govern future comparisons.
+Exact-head Verify run **#52192737392** passed on code head `0ede61bcd3765211e8fc9204d847f54a345e789b`: 552 tests passed, story/relationship validation passed, TypeScript checking passed and the production build passed. A later documentation-only route-matrix update is awaiting its own exact-head Verify on the current PR head.
 
-This audit and callback fix do **not** complete the line-by-line dialogue, knowledge-ownership, character-voice, Kannada-English or optional-scene pacing review, and they do not prove the intended 1.5–2.5-hour player experience. A real timed playthrough remains unclaimed and is reserved for the completed Android build.
 
 ## Chapter-length target
 
@@ -64,11 +66,12 @@ A short route chosen by declining an activity should still feel complete and sub
 
 ## Remaining narrative work
 
-1. **Deepen the representative route:** The longest route is now about 6,100 words, still well below the 12,000–16,000 target. Expand through meaningful character-led scenes, not repeated descriptions or filler.
-2. **Strengthen continuity:** Make later scenes reflect whether Candy met Meera, what he chose to do at the gathering, and the tone of his conversations. Use only a small number of relevant callbacks at a time.
-3. **Give the neighbours more independent life:** Add selective glimpses of Ananya's family and work, Meera's photography commitments and Devika's professional responsibilities without making every scene a visit from a neighbour.
-4. **Review the short routes:** Declining the tea stall, Meera encounter, Saturday event or Sunday outing must remain satisfying and coherent.
-5. **Manual pacing review:** Read a representative route end-to-end, calculate both longest and shortest complete routes, then test actual playtime on an Android device.
+1. **Validate a realistic representative route:** The shortest declared path is 5,993 words and the longest theoretical path is 13,576. Positive-flag eligibility is not fully simulated, so calculate a route that can actually occur before claiming the 12,000–16,000 target has been met.
+2. **Strengthen cross-week continuity:** The prologue motivation is now recorded and has a Chapter Two screenplay callback. Continue carrying forward only choices and encounters the player actually experienced.
+3. **Give neighbours independent lives:** Preserve selective glimpses of Ananya's family/work, Meera's photography commitments and Devika's professional responsibilities without making every scene a visit from a neighbour.
+4. **Review short routes:** Declining the tea stall, Meera encounter, Saturday event or Sunday outing must still produce a coherent and satisfying first week.
+5. **Complete the editorial read-through:** Read a representative route end-to-end, remove repeated explanations, and check that the opening prologue flows naturally into the existing arrival scene.
+6. **Manual pacing remains unverified:** Actual playtime still requires a real playthrough on the target Android build. Automated route metrics are not a substitute.
 
 ## Writing and quality rules
 
