@@ -2820,19 +2820,13 @@ Ananya places a second photograph beside the first. In this one, the table has b
 
 **ANANYA:** Not by itself. The room was asking people to move the same things every time they used it.
 
-The client had called the room crowded, but Ananya's visit showed that the repeated interruption mattered more than the number of objects: each time someone sat down, the chair and lamp disrupted the route. The tidy photograph had hidden what happened once the room was in use.
-
 Ananya opens her notebook. She has written two possible arrangements. One keeps the table near the window and moves the lamp to the cabinet. The other turns the table slightly and gives the chairs a more direct route into the room. Neither requires buying new furniture.
 
 **ANANYA:** I want to show them the version that uses what they already own before I suggest replacing anything.
 
-The requests tell her what clients have been thinking, but not always what makes the room difficult to use. She has to take the concern seriously without treating the proposed purchase as the answer.
-
 I ask whether the client might feel disappointed if she tells them they do not need a new table.
 
 **ANANYA:** They might. People sometimes want to see a change they can point to. Moving a chair doesn't look like much in a photograph.
-
-She smiles and turns the notebook around. There is a small sketch of the room with the chair pulled out. Beside it she has drawn a second version with the lamp moved to the cabinet. The change is modest, but the route behind the chair is now open.
 
 **ANANYA:** I can explain why it works. I can't decide whether they'll like living with it until they try.
 
