@@ -439,3 +439,7 @@ The met-and-present condition applies to every resident-specific line and action
 
 Two remaining C2-12 lines by Meera and Devika now carry their own explicit met-and-present conditions. A conditional paragraph does not implicitly authorise a following speaker; each named line must independently satisfy the presence rule. This closes the remaining dialogue-level gap without changing route meaning.
 
+## C2-14 C2-12 outcome-memory boundary — 28 December 2026
+
+C2-14 may recall the C2-12 outcome only when Candy actually attended the resident-led trial with an eligible resident present. The clear-path outcome means residents chose to examine the route with the bench occupied; it does not prove the layout was already changed or safer. The shaded-seat and compare-both outcomes remain temporary review directions. A Candy-only private choice changes no resident action. If C2-12 was missed, Candy cannot know which next step the residents chose.
+
