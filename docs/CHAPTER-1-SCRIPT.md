@@ -1531,10 +1531,10 @@ Kannada is a regular part of the spoken world, not a rare garnish. The target is
 - Neighbours should use Kannada phrases and short clauses where they would plausibly do so, while retaining their distinct voices. Ananya's warmth, Meera's playful spontaneity and Devika's measured precision should remain recognisable.
 - Candy should also use Kannada naturally when replying to locals and family. Do not make him speak unnaturally formal textbook Kannada or force Kannada into every sentence.
 - Shopkeepers, vendors, tea-stall regulars and residents can use more Kannada than the central cast, especially among people who already know one another.
-- Use Kannada in greetings, reactions, fillers and everyday expressions (for example: ಅಯ್ಯೋ, ಹೌದಾ, ಸರಿ, ಪರವಾಗಿಲ್ಲ, ಸ್ವಲ್ಪ, ಬಾ, ನೋಡೋಣ, ಏನಪ್ಪಾ, ಆಯ್ತಾ?) as well as complete short sentences.
+- Use Kannada in greetings, reactions, fillers and everyday expressions (for example: `Ayyo`, `Howda`, `Sari`, `paravagilla`, `svalpa`, `baa`, `nodona`, `enappa`, `ayta?`) as well as complete short sentences.
 - Avoid the opposite mistake: do not turn every character into the same voice or make every line bilingual. Code-switching should reflect relationship, age, context and comfort.
 - English remains the main reading language. For less obvious Kannada lines, convey meaning through the reply, action or occasional concise parenthetical gloss. Do not translate every familiar phrase; let the player absorb recurring expressions.
-- Keep Kannada script in the authored source. Do not replace it with romanised Kannada.
+- Write all player-facing Kannada in readable Roman letters. Do not leave Kannada Unicode in the authored runtime source; follow `docs/KANNADA-ENGLISH-VOICE-GUIDE.md`. Internal linguistic notes may use Kannada script only when strictly necessary.
 - Have a fluent Kannada speaker review spelling, colloquial register, dialect fit and naturalness before voice recording or final release. These lines are a stronger direction pass, not a claim that every expression is final.
 
 **Frequency target:** In ordinary family/local conversations, Kannada should appear in most exchanges, often as a phrase or clause within an English sentence. Across a full chapter, the player should hear Kannada repeatedly on every day, not only at the tea stall or community event.
@@ -1861,7 +1861,7 @@ Latest code/test head: `6dc6b1d9b16663cfb3dfef4baeef51dc62940a78`. The earlier V
 A final small consistency pass aligned several recurring forms with the guide's familiar spoken spellings (`neevu`, `chennagittu`, `hagidre`, `hogu`, `ideya`, `ade`). Character dialect remains intact; this is not a formal transliteration scheme.
 
 
-The final consistency pass brings the conservative Romanised spelling and English-loanword corrections to 109 word-level replacements. Latest code/test head is `6dc6b1d9b16663cfb3dfef4baeef51dc62940a78`; the branch's latest head `4a49b5afeb6c02cc225f8ad2188d471308d90a25` adds only the screenplay/handoff documentation after that code/test change. No fresh Actions run is available for the latest code/test head.
+The earlier conservative spelling pass completed 109 word-level replacements. A follow-on normalization pass simplified remaining high-friction forms (`ii` to `ee`, `aaytu` to `aytu`, `aaytaa` to `ayta`, `hoogoona` to `hogona`, `beeda` to `beda`, `saasive` to `sasive`, and `kaanuttide` to `kanstide`) and restored standard English spelling for loanwords such as `gloves`, `biscuit`, `sorry` and `Hi`. A regression test rejects the old forms. The current exact-head CI remains pending.
 
 
 ## Choice-cadence consolidation — 29 December 2026
