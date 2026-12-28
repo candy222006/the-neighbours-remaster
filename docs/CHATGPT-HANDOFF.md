@@ -2556,3 +2556,13 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - Current parser: **51,823 shortest / 51,884 representative / 52,011 longest** across 40 required entries and seven major choices. Excludes 15 first-meeting recovery blocks / 866 words, one household-memory catalogue / 40 words, C2-22 presence fallback / 340 words, optional C2-41/C2-63 and author/continuity material. Full-attendance/full-cast selected-path estimate, not measured playtime; shortest is about 3 h 36 min at 240 WPM and remains 20,177 words below 72,000-word target.
 - Current repetition consolidation: **12,117 characters across eleven scenes/entries**. No route structure or major choice changed.
 - PR #283 remains open, draft and unmerged. Continue Chapter Two only. No Chapter Three, systems work, Mira coordination, merge, rebase or APK work.
+
+
+## Latest execution checkpoint — 28 December 2026 (second expansion audit)
+
+- Live branch head after the expansion-plan audit: `cba89333c6fc688f7e72a5aa650272b89c31fb26`. PR #283 remains open, draft, unmerged and reported `mergeable: false`; no merge or rebase.
+- The first character-led expansion batch remains: C2-14 closing-reflection consolidation; C2-53 Devika's personal-reading exchange; C2-26 Rohan's independent solo-game exploration; C2-48 Tara's personal connection to playing music. The arithmetic route estimate from the last verified #2962 baseline is 52,581 / 52,642 / 52,769; it is not an exact-head parser run or measured playtime.
+- Completed a full-scene comparison of C2-59/C2-61 (Meera) and C2-51/C2-46 (Ananya). These already contain their distinct professional/personal progressions; adding more explanation about freelance scope, photo-essay uncertainty, room diagnosis or client ownership would repeat existing material. No screenplay text changed in this audit.
+- The audit is recorded in `docs/CHAPTER-2-MAINLINE-EXPANSION.md`. No route, choice, cast, schedule, flag, task or system changed.
+- No workflow run is currently associated with documentation head `cba89333c6fc688f7e72a5aa650272b89c31fb26`; the latest verified screenplay-bearing baseline remains #2962, not this head. Do not claim exact-head verification.
+- Continue Chapter Two only. Next work should identify a genuinely new relationship or lived-character beat elsewhere in the existing cast, not add filler to the four reviewed scenes. No Chapter Three, systems work, Mira coordination unless she communicates first, merge/rebase or APK packaging.
