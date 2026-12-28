@@ -2267,7 +2267,7 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - Updated tests cover the six-callback one-shot hub, three-task selector, earned community callback, exact flag-aware route reachability and retained family-memory callbacks.
 
 
-## Current handoff override — 29 December 2026 (Chapter One continuity follow-through)
+## Historical handoff override — 29 December 2026 (259-beat snapshot; superseded by the Wednesday continuity and source re-count below)
 
 - **Active scope:** finish Chapter One completely before beginning Chapter Two. No Chapter Three, gameplay integration, APK work or review of Mira-owned systems during this story pass. Keep PR #371 open and draft; do not merge/rebase while the editorial audit is active.
 - **PR status before this handoff update:** PR #371 was open/draft/unmerged, not mergeable, with observed branch head `b5490483da28814e39dc86dcfa25c352bb898bb8`. The current code/test head is `c70ff21985c445091aaece0f97f3ff943c11406c`; later commits in this sequence update documentation and this handoff.
