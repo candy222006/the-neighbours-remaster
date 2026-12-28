@@ -3616,6 +3616,17 @@ She does not ask for a list of places Candy has visited or people he has met. Sh
 
 I say it is different, though I am still learning which parts of the day belong to which people. Some places are familiar from childhood. The way people use them now is not.
 
+**PROLOGUE CONTINUITY — USE ONLY THE RECORDED MOTIVATION**
+
+If Candy's opening motivation flag is present, use exactly one of the following short exchanges before Nandini asks whether the neighbourhood has changed. Do not add a player prompt.
+
+- If `stay-motivation-grandparents`: **CANDY:** I wanted the ordinary time with Ajja and Ajji. I think that is what I am getting used to most—not having to wait for a special plan to sit with them. **AMMA:** That's the part I hoped you would have. The rest can happen around it.
+- If `stay-motivation-neighbourhood`: **CANDY:** I wanted to see what the neighbourhood is like now. I have started noticing that knowing a road and knowing the people who use it are two different things. **NANDINI:** That's a better discovery than a list of shops.
+- If `stay-motivation-rhythm`: **CANDY:** I wanted a few ordinary weeks without planning every day around the visit. I am still settling in, but the days are beginning to feel less like an itinerary. **AMMA:** Good. You don't have to make them prove anything.
+
+If the flag is absent on an older save, omit this callback. Never infer a motivation from later behaviour or from a missed scene.
+
+
 Nandini asks whether the neighbourhood has changed or whether Candy is only noticing it because he has more time.
 
 **NANDINI:** Maybe both. You used to come home and say you went to the shop and then came back. Now you're learning which person is at the shop and when.
@@ -3624,7 +3635,7 @@ Nandini asks whether the neighbourhood has changed or whether Candy is only noti
 
 **NANDINI:** I'm trying to understand the research.
 
-Amma laughs and asks Nandini to let him answer in his own way. She says the point of the stay was never to collect experiences or prove that he could become part of a place. His grandparents wanted more time with him, and he wanted to spend it with them. Everything else could happen naturally.
+Amma laughs and asks Nandini to let him answer in his own way. She says the point of the stay was never to collect experiences or prove that he could become part of a place. His grandparents wanted more time with him, and he wanted to stay long enough to find out what ordinary days there felt like. The reason he chose before leaving home was one thing he hoped to find, not a promise to turn the visit into a project. Everything else could happen naturally.
 
 **AMMA:** If you have a good day, tell us. If you have an ordinary day, that's also a day. You don't need to make it sound interesting for us.
 

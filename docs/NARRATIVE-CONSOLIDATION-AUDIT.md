@@ -407,7 +407,7 @@ The following mechanical counts are useful for comparing authored scale. They ar
 
 | Chapter | Current screenplay scene-body estimate | Basis |
 |---|---:|---|
-| One | 5,415 shortest declared path; 12,923 longest declared path | Structural graph audit; longest path remains theoretical because positive-flag eligibility is not simulated |
+| One | **5,993 shortest declared path; 13,576 longest declared path** | 274-beat structural graph audit after prologue integration; longest path remains theoretical because positive-flag eligibility is not simulated |
 | Two | **48,181** | 38 screenplay-designated main-story units, including C2-14 close; excludes 12 optional/alternate sections. This is not a runtime mandatory-route count. |
 | Three | 11,019 | 13 designated anchors/closes, including Ananya's room handoff, Meera's publication proof, Isha's usable design proof and Tara/Rohan's full run |
 | Four | 11,395 | 13 designated anchors/closes, including the family visit, Meera's bounded paid assignment, Deepa/Kavitha's school planning and Nandini's project |

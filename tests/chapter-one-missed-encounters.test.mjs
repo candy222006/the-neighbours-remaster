@@ -218,7 +218,7 @@ test('every Week One scene and contextual callback is reachable with flags earne
   const reachableScenes = new Set();
   const reachableCallbacks = new Set();
   const maximalFlagsByScene = new Map();
-  const queue = [{ id: 'arrival', flags: [] }];
+  const queue = [{ id: 'prologue', flags: [] }];
   let cursor = 0;
 
   const containsAll = (candidate, required) => required.every(flag => candidate.includes(flag));
@@ -234,7 +234,7 @@ test('every Week One scene and contextual callback is reachable with flags earne
     queue.push({ id, flags: relevant });
   };
 
-  enqueue('arrival', []);
+  enqueue('prologue', []);
   while (cursor < queue.length) {
     const current = queue[cursor++];
     const beat = chapterOneStory[current.id];
