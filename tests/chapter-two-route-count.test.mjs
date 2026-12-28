@@ -11,7 +11,7 @@ test("Chapter Two route counter covers the required route and seven major choice
   );
   assert.equal(result.status, 0, result.stderr || result.stdout);
   const report = JSON.parse(result.stdout);
-  assert.equal(report.requiredEntries, 40);
+  assert.equal(report.requiredEntries, 60);
   assert.equal(report.majorChoiceCount, 7);
   assert.deepEqual(report.excludedOptionalSections, ["C2-04", "C2-13", "C2-41", "C2-63", "C2-28 morning"]);
   assert.ok(report.assumptions.some((item) => item.includes("C2-12 household-memory callback catalogue and the C2-22 Candy-only presence fallback are excluded")));
@@ -26,7 +26,7 @@ test("Chapter Two route counter covers the required route and seven major choice
   })));
   for (const state of report.results) {
     for (const key of ["shortest", "representative", "longest"]) {
-      assert.equal(state[key].perScene.length, 40);
+      assert.equal(state[key].perScene.length, 60);
       assert.ok(state[key].words > 40000);
     }
     const requiredIds = state.shortest.perScene.map((scene) => scene.id);
