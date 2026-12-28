@@ -6153,7 +6153,7 @@ He says it as though that is the best part. The model can change because he is s
 
 ## C2-80 — The reply to the report
 
-**Provisional window:** Friday 3 July, afternoon.  
+**Provisional window:** Saturday 4 July, afternoon.  
 **Location:** Shetty home.  
 **Cast:** Kiran and Candy. Deepa and the children are not assumed present.  
 **Mainline role:** Give C2-21 a concrete but limited follow-through. The report is acknowledged by the responsible channel, but no inspection result or repair is invented. Kiran's professional boundary remains intact.
