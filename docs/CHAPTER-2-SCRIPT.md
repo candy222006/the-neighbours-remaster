@@ -2523,41 +2523,13 @@ Sandeep's phone lights again. He reads the message, types a short reply and puts
 
 **SANDEEP:** I'd rather say I can't make it than tell someone I'll come and leave them waiting.
 
-Kavitha agrees. She says there are things she would like to attend, but she has learned not to treat every invitation as an obligation. Sometimes she can read what happened afterwards and understand enough to take part the next time. Their absence from one discussion does not mean they have stopped caring about the place.
+Kavitha agrees. She would like to attend some discussions, but she cannot promise that her teaching schedule will allow it. Their absence from one conversation does not mean they have stopped caring, and it should not be recorded as approval or opposition.
 
-**KAVITHA:** If I say I can't come, I don't want someone writing down that I agree with whatever was decided. I also don't want the whole discussion stopped until I can attend.
+They agree that a short note is enough. It will say that they could not attend, that they understand the layout is temporary, and that they have not approved or rejected a permanent arrangement. They will raise a specific concern when one appears; they are not asking for a special meeting, a new contact channel or a promise that the discussion wait for them.
 
-She explains that the family uses the square at different times. Sometimes she walks through after returning from school. Sometimes Sandeep passes by after work. They do not always use the bench or stay long enough to talk to anyone. Their needs are ordinary, and they may change with the weather or what they are carrying.
+Kavitha writes the note while Sandeep checks the wording. He removes a sentence that sounds as if they are requesting an exception from a rota. No rota exists, and they are not asking to be excused from one. They add that the trial can continue while they are busy, and that they would like the notice to explain the temporary bench position and the route that should remain clear.
 
-Sandeep says he would like to know what is actually being tried. He does not need a full account of every conversation. He wants to know where the temporary bench is, which route should remain clear and whether the arrangement is still being tested.
-
-**SANDEEP:** If I know what is happening, I can use the place. If something doesn't work for me, I can say so when I see someone. I don't need a meeting for every small thing.
-
-Kavitha agrees, but says the information should not make it sound as though every resident has already approved the layout. A notice can explain the trial without claiming that the trial is a permanent decision.
-
-They decide to write a short note. It will say that they could not attend the discussion, that they understand the layout is temporary, and that their absence should not be treated as approval or opposition. They will not ask for a special meeting, volunteer to collect comments or take responsibility for the noticeboard.
-
-Kavitha drafts the first version. Sandeep reads it and asks her to remove a sentence that sounds as if they are requesting an exception for themselves. They are not asking to be excused from a rota; no rota exists. They simply want the residents to avoid inventing a commitment on their behalf.
-
-**KAVITHA:** We can say what we know and what we haven't agreed to. That should be enough.
-
-Sandeep suggests adding that they will raise a specific concern through the ordinary neighbourly route if one appears. They do not name a coordinator or create a new contact channel. Kavitha asks whether they should request another meeting at a different time. Sandeep says he would attend if he could, but he does not want the residents to keep moving the discussion around his work schedule. A different time may help one household and exclude another.
-
-**SANDEEP:** The trial can continue while we're busy. I don't want our absence to become a request for everyone to wait.
-
-Kavitha says she would rather understand the arrangement while it is happening. If she notices a problem, she wants to know whether the bench is temporary and whether the route is meant to stay clear. She does not need a special promise that somebody will contact her. She can raise a concern herself when one appears.
-
-They compare the note with the trial notice. The trial notice explains the layout. Their note explains their availability. Neither document replaces the other. The note stays short: they could not attend, the layout is temporary, and their absence is not a vote. They have not promised to attend the next discussion, collect comments, maintain the noticeboard or manage the trial.
-
-**KAVITHA:** If I am not there, someone else can still use the square. I don't need them to stop until I arrive.
-
-Sandeep says he often comes through when he is carrying something or thinking about the next day's work. He does not always have time to stop. He would still like to know whether the bench is temporary and whether the route is meant to stay clear.
-
-**SANDEEP:** I don't need to be part of every conversation to understand what is happening. But I don't want my silence used as a vote.
-
-Kavitha reads the note once more. The first version sounded as if they were asking the residents to wait for them. She has removed that implication. The trial can continue. They simply want the information to remain honest.
-
-They date and sign the note. They will pin it beside the trial notice when they pass the square. They do not ask Candy to carry it or explain it. The conversation ends because they have other things to do, not because they have settled the residents' decision.
+They compare their note with the trial notice. One explains what is being tested; the other explains their availability. Neither document claims that every household has agreed. They do not ask Candy to carry it or explain it. The conversation ends because they have other things to do, not because they have settled the residents' decision.
 
 
 **Continuity and consequence:** This scene establishes the source of the note later seen in C2-25. It does not create a group chat, meeting, coordinator or volunteer duty. Their absence is neither approval nor opposition. Candy is not asked to deliver the note.
