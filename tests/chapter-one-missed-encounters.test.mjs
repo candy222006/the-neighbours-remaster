@@ -299,7 +299,13 @@ test('Wednesday evening summaries do not assume the optional square route was ta
   assert.doesNotMatch(places, /watercourse|small square/i);
   assert.match(meera, /describe the walk and the route back towards the main road/i);
   assert.doesNotMatch(meera, /describe the path and the square/i);
-  assert.match(meera, /I tell him I have not gone in yet/i);
+  assert.doesNotMatch(places, /I have not gone in yet|bakery changes its display/i);
+  assert.doesNotMatch(meera, /I have not gone in yet|bakery changes its display/i);
+  assert.equal(chapterOneStory['wednesday-evening-places'].next, 'wednesday-evening-bakery');
+  assert.equal(chapterOneStory['wednesday-tell-meera'].next, 'wednesday-evening-bakery');
+  assert.equal(chapterOneStory['wednesday-evening-bakery'].next, 'wednesday-end');
+  assert.match(chapterOneStory['wednesday-evening-bakery'].text, /I tell him I have not gone in yet/i);
+  assert.match(chapterOneStory['wednesday-evening-bakery'].text, /Your grandmother knows which things are fresh/i);
 });
 
 
