@@ -403,7 +403,7 @@ test('daily life is unlocked at the first-week ending and resumes from its saved
   assert.match(main, /id="daily-life-screen"/);
   assert.match(main, /id="start-free-roam"/);
   assert.match(main, /id="explore-button" hidden/);
-  assert.match(main, /version: 11/);
+  assert.match(main, /version: 12/);
   assert.match(main, /mode: 'story' \| 'free-roam'/);
   assert.match(main, /world: restoredWorld/);
   assert.match(main, /if \(state\.beatId !== 'sunday-end'\) return/);
@@ -675,14 +675,14 @@ test('save system migrates previous versions and older slots to version eleven',
   assert.match(source, /neighbours-remaster-save-v4/);
   assert.match(source, /neighbours-remaster-save-v3/);
   assert.match(source, /neighbours-remaster-save-v2/);
-  assert.match(source, /neighbours-remaster-slot-v11-/);
+  assert.match(source, /neighbours-remaster-slot-v12-/);
   assert.match(source, /neighbours-remaster-slot-v9-/);
   assert.match(source, /neighbours-remaster-slot-v8-/);
   assert.match(source, /PREVIOUS_SLOT_KEY_PREFIXES/);
   assert.match(source, /copyForwardSaveSlots\(localStorage, slotIds, SLOT_KEY_PREFIX, PREVIOUS_SLOT_KEY_PREFIXES\)/);
   assert.match(source, /const SLOT_COUNT = 5/);
   assert.match(source, /for \(const key of LEGACY_SAVE_KEYS\)/);
-  assert.match(source, /version: 11/);
+  assert.match(source, /version: 12/);
   assert.match(source, /readMessages: Array\.isArray\(candidate\.readMessages\)/);
   assert.match(source, /readBeats: Array\.isArray\(candidate\.readBeats\)/);
   assert.match(source, /journal: Array\.isArray\(candidate\.journal\)/);
@@ -1291,7 +1291,7 @@ test('Ravi Stores connects the tested economy to purchases, wallet, inventory an
   assert.match(main, /renderStoreEconomy\(\)/);
   assert.match(main, /store-wallet/);
   assert.match(main, /store-inventory/);
-  assert.match(main, /version: 11/);
+  assert.match(main, /version: 12/);
   assert.match(main, /normalizeEconomyState\(candidate\.economy\)/);
   assert.match(main, /neighbours-remaster-save-v5/);
   assert.match(main, /store-buy-button/);
