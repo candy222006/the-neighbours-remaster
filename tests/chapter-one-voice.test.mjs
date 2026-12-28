@@ -23,7 +23,7 @@ test('Romanised Kannada uses simple spoken spellings and normal English loanword
 });
 
 test('Chapter One keeps parenthetical English translations selective', () => {
-  const translations = [...source.matchAll(/[\u0C80-\u0CFF][^()\n]{0,260}\([A-Z][^()\n]{4,180}\)/g)];
+  const translations = [...source.matchAll(/\([A-Z][^()\n]{4,180}\)/g)];
   assert.ok(translations.length <= 16, 'retain glosses only where they protect choice clarity or essential practical information');
 });
 
