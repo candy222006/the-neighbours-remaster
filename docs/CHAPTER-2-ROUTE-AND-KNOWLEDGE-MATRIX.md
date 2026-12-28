@@ -1,3 +1,11 @@
+## Chapter Two chronology and verification gate — 29 December 2026
+
+The screenplay chronology is Monday 15 June–Monday 6 July 2026 (three weeks). The header now reflects this; an automated assertion guards against reverting to a two-week description.
+
+Route-count regexes and regression assertions were corrected. Earlier 72,110 / 72,161 / 72,312 counts belong to older parser/screenplay hashes and are historical only. Current exact-head count is pending execution of the parser and tests; no measured runtime is claimed.
+
+---
+
 ## C2-14 screenplay cleanup — 29 December 2026
 
 Removed the author-only route-count/history tail from the player-facing screenplay. Historical verification is maintained in the route inventory. Corrected isolated exact-source parser result remains **72,110 shortest / 72,161 representative / 72,312 longest**. Node suite/CI not yet executed; no timed playthrough claimed.
