@@ -1028,3 +1028,12 @@ C2-17 now ends with a casual invitation for Candy to stop by Meera's home later 
 ## Verified Chapter Two selected-path count after Meera invitation — 28 December 2026
 
 Verify game run **#2808** passed on route-bearing screenplay commit `b40ef022132485af84f9d2ae258ce4d4c973d1b1`: story/relationship validation passed, **707/707 tests passed**, TypeScript check passed and Vite production build passed. The route counter reports **56,951 shortest / 57,012 representative / 57,139 longest player-facing words** across 40 required mainline entries and seven major choices. It excludes **15 first-meeting recovery blocks / 866 author-only words** and **one household-memory catalogue / 40 author-only words**. The full-attendance/full-cast selected-path estimate is not a typical route or measured runtime. At 240 WPM, the shortest estimate is about **3 h 57 min**, still **15,049 words below** the 72,000-word minimum. The raw screenplay file contains **84,181 words across 42 top-level C2 sections**, including branches, optional material and author-facing text; it is not a route count. The count includes C2-17's new personal-photo-essay invitation and is the latest verified player-facing route estimate.
+
+
+## C2-42 and C2-57 repetition pass — 28 December 2026
+
+- C2-42's early child-drawing example and first consent explanation repeated the later, fuller account of the classroom exercise. Removed the early duplicate; retained the detailed discussion of the children's different ideas about waiting, play and open space, plus Deepa's clear permission boundary.
+- Removed one repeated sentence in C2-42 that restated Deepa's boundary around offering a plant without accepting ongoing maintenance.
+- C2-57 repeated the cupboard/fan exchange after already having completed it earlier in the same call. Removed the second version and its repeated call-stage housekeeping; the first exchange and the later emotional conversation about missing family remain.
+- C2-46 was checked against the current scene, route matrix and consolidation audit: it is Ananya's client-room follow-through from C2-51, followed by a brief personal exchange about Candy's own room. It is not a shared-square scene and creates no design task or flag. No relabelling was needed in the current matrix/audit references.
+- No choice, scene window, cast member, location, flag, schedule, system or Candy responsibility changed. Route recount and exact-head verification are pending.
