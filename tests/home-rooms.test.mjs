@@ -141,7 +141,7 @@ test('the latest player-made kitchen routine is visible on later visits without 
   assert.match(improvised, /improvised a meal/);
   assert.match(rooms.getHomeRoomDescription('kitchen', ['personal-cooking-upma', 'personal-cooking-omelette']), /omelette and toast/);
   assert.equal(rooms.getHomeRoomDescription('living-room', ['personal-cooking-omelette']), rooms.getHomeRoom('living-room').description);
-  assert.match(await readFile(new URL('../src/main.ts', import.meta.url), 'utf8'), /getHomeRoomDescription\(room\.id, state\.flags\)/);
+  assert.match(await readFile(new URL('../src/main.ts', import.meta.url), 'utf8'), /getHomeRoomDescription\(room\.id, state\.flags, state\.economy\.inventory\)/);
 });
 
 
