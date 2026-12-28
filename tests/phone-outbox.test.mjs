@@ -22,6 +22,8 @@ test('player messages are normalized, bounded and stored in save flags', async (
   assert.equal(outbox.createPlayerPhoneMessage([], 'lane-residents', 'Lane Residents', 'x'.repeat(outbox.PLAYER_PHONE_MESSAGE_MAX_LENGTH + 1), 8, 'AFTERNOON'), null);
   assert.equal(outbox.createPlayerPhoneMessage([], 'lane-residents', 'Lane Residents', 'Hello', -1, 'AFTERNOON'), null);
   assert.equal(outbox.createPlayerPhoneMessage([], 'lane-residents', 'Lane Residents', 'Hello', 8, 'INVALID'), null);
+  assert.equal(outbox.createPlayerPhoneMessage([], 'Bad Recipient!', 'Someone', 'Hello', 8, 'MORNING'), null);
+  assert.equal(outbox.createPlayerPhoneMessage([], 'ananya', '   ', 'Hello', 8, 'MORNING'), null);
 });
 
 test('player messages keep stable IDs and chronological ordering', async () => {
@@ -100,4 +102,6 @@ test('private family and neighbour threads expose local composers without adding
   assert.match(main, /appendPlayerPhoneMessages\(card, thread\.id\)/);
   assert.match(main, /This note does not create an automatic reply or story effect/);
   assert.match(main, /createPlayerPhoneMessage\(state\.flags, recipientId, recipientName/);
+  assert.match(main, /label\.htmlFor = draft\.id/);
+  assert.match(main, /state\.history\.push\('Phone — sent a private message to '/);
 });
