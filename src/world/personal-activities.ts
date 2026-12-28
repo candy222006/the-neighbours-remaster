@@ -152,6 +152,29 @@ const activities: Record<string, PersonalActivityEvent> = {
       }
     ]
   },
+  'square-visit': {
+    id: 'square-visit',
+    title: 'A little time at the town square',
+    category: 'activity',
+    text: 'The square is open to the day in its own unhurried way. A few people pass between the benches, and the noticeboard has fresh paper pinned over older announcements. You can stay for a little while without needing to join anything.',
+    choices: [
+      {
+        label: 'Read the newer notices on the board.',
+        response: 'You read the latest community notices, including a reminder about the next shared-space meeting and a small announcement about a weekend plant exchange. Nothing needs your attention right now, but you have a better sense of what is happening around town.',
+        flag: 'personal-square-noticeboard'
+      },
+      {
+        label: 'Sit on a bench and watch the square go by.',
+        response: 'You choose a shaded bench and let the square carry on around you. Two neighbours stop to compare shopping bags, a child tries to keep a paper pinwheel turning, and someone pauses to straighten a notice that has come loose.',
+        flag: 'personal-square-bench'
+      },
+      {
+        label: 'Walk around the edges and look at the small details.',
+        response: 'You take an easy loop around the square. A newly watered planter darkens the paving, the old paint on one bench has begun to peel, and the noticeboard creaks softly when the breeze catches it.',
+        flag: 'personal-square-loop'
+      }
+    ]
+  },
   'lake-walk': {
     id: 'lake-walk',
     title: 'A walk beside the lake',
