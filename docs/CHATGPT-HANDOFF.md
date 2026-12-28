@@ -1,3 +1,15 @@
+# Latest execution checkpoint — 29 December 2026 (late Chapter Two polish)
+
+- Tightened C2-71 by removing repeated explanatory passages while preserving the resident disagreement, the selected C2-28 outcome, the passerby's notice question and the final limited decision.
+- Tightened C2-84's repeated post-action reflections while preserving the book-on-shelf action, Ajja/Ajji exchange and C2-62 attendance-gated childhood memory.
+- Added natural Kannada-English code-switching in C2-72, C2-73, C2-75 and C2-81: `Sari`, `Ayyo`, `Swalpa wait`.
+- Screenplay commit: `ec7ed1ca937edb6763ebf03baf316f073bfae011`; screenplay blob: `1bbee31ac0cb9e52b9edd005e1a2734c5cb6e987`.
+- Net common-prose change: **−283 words** under the committed parser tokenizer. Previous exact parser baseline: 72,319 / 72,370 / 72,521. Arithmetic estimate after this edit: **72,036 / 72,087 / 72,238**. Not a fresh parser execution; no new CI/Node run or measured playthrough is claimed.
+- All 61 required entries, seven major choices, existing branch matches and route gates remain unchanged. No new scenes, flags, schedules, systems or duties.
+- Continue Chapter Two's chapter-order continuity/progression pass. No Chapter Three, Mira systems review, merge/rebase or APK work.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (61-entry Chapter Two route target)
 
 - Added C2-84, **“The book on the shelf”** (Monday 6 July morning), a personal follow-through to C2-62 that does not decide how long Candy stays.
