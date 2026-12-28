@@ -26,6 +26,8 @@ test("Chapter Two route counter covers the required route and seven major choice
     }
     assert.ok(Number.isInteger(state.shortest.selected.c243));
     assert.ok(state.shortest.selected.c243 >= 0 && state.shortest.selected.c243 < 4);
+    assert.ok(Number.isInteger(state.shortest.selected.c247));
+    assert.ok(state.shortest.selected.c247 >= 0 && state.shortest.selected.c247 < 4);
     assert.ok(state.longest.words >= state.representative.words);
     assert.ok(state.representative.words >= state.shortest.words);
   }
