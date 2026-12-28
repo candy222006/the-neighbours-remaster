@@ -422,3 +422,7 @@ C2-12 now gates its opening resident observations, all three paired exchanges an
 ## C2-12 lead-priority clarification — 28 December 2026
 
 The C2-12 lead priority is explicitly Ananya, then Meera, then Devika, but only among residents Candy has already met who are actually present. Pair exchanges still require both residents to be known and present. The no-eligible-resident path omits all resident-present narration and remains Candy-only.
+
+## C2-01 full-scene presence correction — 28 December 2026
+
+The C2-01 presence gate now covers individual resident descriptions and the opening group conversation as well as lead selection and paired dialogue. Each named resident must be both known to Candy and actually present. If no eligible resident is present, all resident-present narration and dialogue are omitted and the choice remains Candy's private perspective.
