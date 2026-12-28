@@ -158,3 +158,29 @@ test('a resident schedule update refreshes the current window instead of keeping
   ], 'MORNING', 12);
   assert.equal(state.records.length, 0);
 });
+
+test('only earlier public-place routines become encounter context; household routines stay private', async () => {
+  const ledger = await loadModuleGraph('src/world/resident-activity-ledger.ts');
+  const publicState = ledger.recordResidentActivityEntries(ledger.emptyResidentActivityState(), [{
+    id: 'ananya', name: 'Ananya Rao', role: 'Interior designer',
+    locationId: 'market', activity: 'Picking up fresh vegetables', status: 'around'
+  }], 'MORNING', 20);
+  assert.equal(
+    ledger.getLatestPublicResidentActivity(publicState, 'ananya', 20, 'AFTERNOON')?.locationId,
+    'market'
+  );
+  const privateState = ledger.recordResidentActivityEntries(ledger.emptyResidentActivityState(), [{
+    id: 'ananya', name: 'Ananya Rao', role: 'Interior designer',
+    locationId: 'ananya', activity: 'Sorting personal papers at home', status: 'around'
+  }], 'MORNING', 20);
+  assert.equal(ledger.getLatestPublicResidentActivity(privateState, 'ananya', 20, 'AFTERNOON'), null);
+  assert.equal(ledger.getLatestPublicResidentActivity(publicState, 'ananya', 20, 'MORNING'), null);
+});
+
+test('encounter journal records reuse the same public routine context shown on the resident card', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /getLatestPublicResidentActivity\(\s*state\.residentActivities,\s*person\.id/);
+  assert.match(main, /const routineNote = earlierRoutine && earlierPlace/);
+  assert.match(main, /recordJournalEntry\('people', 'A little time with ' \+ person\.name, exchange \+ \(routineNote/);
+  assert.doesNotMatch(main, /getLatestResidentActivity\(/);
+});
