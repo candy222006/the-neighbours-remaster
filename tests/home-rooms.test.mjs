@@ -88,33 +88,42 @@ test('rest and radio actions retain their distinct contextual outcomes', () => {
 });
 
 
-test('veranda jasmine and garden tulsi can be watered as distinct home interactions', () => {
+test('veranda jasmine, garden tulsi and the shared pot row can be watered as distinct home interactions', () => {
   const jasmine = rooms.getHomeRoom('veranda').hotspots.find(item => item.id === 'jasmine-pot');
-  const tulsi = rooms.getHomeRoom('garden').hotspots.find(item => item.id === 'tulsi-plant');
+  const garden = rooms.getHomeRoom('garden');
+  const tulsi = garden.hotspots.find(item => item.id === 'tulsi-plant');
+  const pots = garden.hotspots.find(item => item.id === 'garden-pots');
   assert.ok(jasmine.actions.some(action => action.id === 'water'));
   assert.ok(tulsi.actions.some(action => action.id === 'water'));
+  assert.ok(pots.actions.some(action => action.id === 'water'));
   assert.match(rooms.describeHomeActionOutcome('water', jasmine), /water the jasmine plant carefully/i);
   assert.match(rooms.describeHomeActionOutcome('water', tulsi), /water the tulsi plant carefully/i);
+  assert.match(rooms.describeHomeActionOutcome('water', pots), /water the row of pots carefully/i);
 });
 
 test('plant care is day-scoped, validated and retained through the general save-flag cap', () => {
   const jasmineFlag = rooms.getHomePlantWaterFlag('jasmine-pot', 12);
   const tulsiFlag = rooms.getHomePlantWaterFlag('tulsi-plant', 12);
+  const potsFlag = rooms.getHomePlantWaterFlag('garden-pots', 12);
   assert.equal(jasmineFlag, 'home-plant-watered:v1:12:jasmine-pot');
   assert.equal(rooms.isHomePlantWateredToday([jasmineFlag], 'jasmine-pot', 12), true);
   assert.equal(rooms.isHomePlantWateredToday([jasmineFlag], 'jasmine-pot', 13), false);
   assert.equal(rooms.isHomePlantWateredToday([jasmineFlag], 'tulsi-plant', 12), false);
+  assert.equal(rooms.isHomePlantWateredToday([potsFlag], 'garden-pots', 12), true);
+  assert.equal(rooms.isHomePlantWateredToday([potsFlag], 'jasmine-pot', 12), false);
   assert.throws(() => rooms.getHomePlantWaterFlag('unknown-plant', 12));
   const old = rooms.getHomePlantWaterFlag('tulsi-plant', 1);
   const recentJasmineFlag = rooms.getHomePlantWaterFlag('jasmine-pot', 39);
   const recentTulsiFlag = rooms.getHomePlantWaterFlag('tulsi-plant', 40);
+  const recentPotsFlag = rooms.getHomePlantWaterFlag('garden-pots', 40);
   const retained = rooms.retainHomePlantCareFlags(
-    [...Array.from({ length: 500 }, (_, index) => 'older-flag:' + index), recentJasmineFlag, recentTulsiFlag, old, 'home-plant-watered:v1:41:unknown-plant'],
+    [...Array.from({ length: 500 }, (_, index) => 'older-flag:' + index), recentJasmineFlag, recentTulsiFlag, recentPotsFlag, old, 'home-plant-watered:v1:41:unknown-plant'],
     ['older-flag:0'],
     40
   );
   assert.ok(retained.includes(recentJasmineFlag));
   assert.ok(retained.includes(recentTulsiFlag));
+  assert.ok(retained.includes(recentPotsFlag));
   assert.ok(!retained.includes(old));
   assert.ok(!retained.includes('home-plant-watered:v1:13:unknown-plant'));
 });
