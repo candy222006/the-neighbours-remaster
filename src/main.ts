@@ -29,6 +29,7 @@ import { migrateAnanyaChapterFlags } from './story/arcs/ananya';
 import type { CharacterArcEvent } from './story/arcs/types';
 import { createEconomyState, normalizeEconomyState, purchaseStoreItem, recordExpense, recordIncome, raviStoreItems } from './story/economy';
 import { getRaviStoreStockRemaining, recordRaviStorePurchase, retainRaviStoreStockFlags } from './world/ravi-store-stock';
+import { getTeaStallStockRemaining, recordTeaStallPurchase, retainTeaStallStockFlags } from './world/tea-stall-stock';
 import { MITRA_GARMENTS_CATALOGUE, PREMIUM_BOUTIQUE_CATALOGUE, purchaseClothingOutfit, purchaseBoutiqueOutfit } from './world/clothing-store';
 import { BARBER_SERVICES, purchaseBarberService } from './world/barber-shop';
 import { BOAT_TRIPS, purchaseBoatTrip } from './world/boating';
@@ -2448,6 +2449,7 @@ function restoreSave(raw: string): boolean {
     );
     const restoredFlags = retainFreelanceCompletionFlags(rawFlags, retainComputerTaskFlags(rawFlags, migrateAnanyaChapterFlags(retainHomeInspectionFlags(rawFlags, retainNeighbourHomeCriticalFlags(rawFlags, retainedActivityFlags, restoredWorld.dayIndex)), relationshipFor('ananya'))), restoredWorld.dayIndex);
     const restoredFlagsWithRaviStoreStock = retainRaviStoreStockFlags(rawFlags, restoredFlags, restoredWorld.dayIndex);
+    const restoredFlagsWithTeaStallStock = retainTeaStallStockFlags(rawFlags, restoredFlagsWithRaviStoreStock, restoredWorld.dayIndex);
     state = {
       version: 11,
       mode: candidate.mode === 'free-roam' ? 'free-roam' : 'story',
@@ -2509,8 +2511,8 @@ function restoreSave(raw: string): boolean {
         ajja: memoriesFor('ajja'),
         ajji: memoriesFor('ajji')
       },
-      flags: restoredFlagsWithRaviStoreStock,
-      neighbourHomeVisitNumbers: normalizeNeighbourHomeVisitNumbers(candidate.neighbourHomeVisitNumbers, restoredFlagsWithRaviStoreStock)
+      flags: restoredFlagsWithTeaStallStock,
+      neighbourHomeVisitNumbers: normalizeNeighbourHomeVisitNumbers(candidate.neighbourHomeVisitNumbers, restoredFlagsWithTeaStallStock)
     };
     const savedVisit = state.mode === 'free-roam' && restoredWorld.started
       ? restoreNeighbourHomeVisitSnapshot(candidate.activeNeighbourVisit, restoredWorld.dayIndex, {
@@ -6721,7 +6723,10 @@ function renderTeaStallWallet(): void {
   $('#tea-stall-wallet').textContent = '₹' + state.economy.wallet.toLocaleString('en-IN');
   document.querySelectorAll<HTMLButtonElement>('[data-tea-order]').forEach(button => {
     const price = Number(button.dataset.price);
-    button.disabled = !Number.isSafeInteger(price) || state.economy.wallet < price;
+    const remaining = getTeaStallStockRemaining(state.flags, state.world.dayIndex, button.dataset.teaOrder ?? '');
+    const stockLabel = button.querySelector('span');
+    if (stockLabel) stockLabel.textContent = remaining > 0 ? '₹' + price + ' · ' + remaining + ' left' : 'SOLD OUT TODAY';
+    button.disabled = remaining <= 0 || !Number.isSafeInteger(price) || state.economy.wallet < price;
   });
 }
 
@@ -6734,13 +6739,19 @@ function renderTeaStallSeatAction(): void {
     : 'TAKE THE WINDOW SEAT · SPEND A PERIOD';
 }
 document.querySelectorAll<HTMLButtonElement>('[data-tea-order]').forEach(button => button.addEventListener('click', () => {
-  const menu: Record<string, { name: string; price: number }> = {
-    tea: { name: 'Ginger tea', price: 15 },
-    coffee: { name: 'Filter coffee', price: 20 },
-    bajji: { name: 'Onion bajji', price: 25 }
+  const menu: Record<string, { id: string; name: string; price: number }> = {
+    tea: { id: 'tea', name: 'Ginger tea', price: 15 },
+    coffee: { id: 'coffee', name: 'Filter coffee', price: 20 },
+    bajji: { id: 'bajji', name: 'Onion bajji', price: 25 }
   };
   const item = menu[button.dataset.teaOrder ?? ''];
   if (!item || Number(button.dataset.price) !== item.price) return;
+  const stock = recordTeaStallPurchase([...state.flags], state.world.dayIndex, item.id, 1);
+  if (!stock.ok) {
+    toast(stock.reason === 'sold-out' ? 'That item has sold out for today.' : 'That order is unavailable.');
+    renderTeaStallWallet();
+    return;
+  }
   const result = recordExpense(state.economy, item.price, item.name + ' at the tea stall');
   if (!result.ok) {
     toast(result.reason === 'insufficient-funds' ? 'Not enough cash for that.' : 'That order is unavailable.');
@@ -6748,6 +6759,7 @@ document.querySelectorAll<HTMLButtonElement>('[data-tea-order]').forEach(button 
     return;
   }
   state.economy = result.state;
+  state.flags = stock.flags;
   state.history.push('Tea stall — ' + item.name + ' for ₹' + item.price + '. Wallet: ₹' + state.economy.wallet + '.');
   recordJournalEntry('activity', 'Tea stall · ' + item.name, 'Bought ' + item.name + ' for ₹' + item.price + '. Wallet remaining: ₹' + state.economy.wallet + '.');
   $('#tea-stall-detail').textContent = item.name + ' arrives warm, with a little curl of steam. The owner gives a quick nod before turning to the next customer.';
