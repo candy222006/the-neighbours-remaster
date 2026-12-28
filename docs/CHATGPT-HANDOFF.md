@@ -1,3 +1,10 @@
+## Current handoff override — 28 December 2026 (Phase 4 contacts and social feed)
+
+- **PR #359 merged:** [Remove unsupported private chat links from phone contacts](https://github.com/candy222006/the-neighbours-remaster/pull/359), squash merge `17217f6c599ffd24d8126125329673c7ca1430b1`. Exact-head Verify #3029 passed on `3364e3c302982d3663e15efbc5677b2f1e42401b`: story/relationship validation, automated tests, TypeScript and production build passed. No unresolved review threads.
+- **Contacts:** private-chat links now appear only for contacts with existing thread renderers (Lakshmi, Nandini, Ananya, Meera and Devika). Raghav and Arjun remain callable but no longer have a dead-end chat button.
+- **Next:** implement the missing player-authored social comments in the existing neighbourhood feed. Keep comments attached to their originating post, save them per slot, render them distinctly from the post author's content, and record them in the journal/history. Reuse the player-message persistence module where appropriate. Do not invent replies, likes, relationship effects or NPC story reactions; keep the existing like/read state unchanged.
+- **Next after comments:** finish the Phase 4 audit across notification routing, family call history, calendar/reminders, invitations/My Plans, camera/gallery and workspace links in roadmap order. Remove only real dead ends or incomplete flows; preserve Avi-owned dialogue and story decisions.
+
 ## Current handoff override — 28 December 2026 (Phase 4 private messaging)
 
 - **PR #357 merged:** [Add player-authored messages to the phone group chat](https://github.com/candy222006/the-neighbours-remaster/pull/357), squash merge `f0c5a002b93842b9d6ffff9d13a6333215ab2739`. Exact-head Verify #3022 passed.
