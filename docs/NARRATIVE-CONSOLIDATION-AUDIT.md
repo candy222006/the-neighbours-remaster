@@ -1264,3 +1264,8 @@ Total repetition removed in this batch: **3,810 characters** across C2-29 (1,047
 - Added a distinct personal beat after Tara writes the one question she wants the group to test. She briefly returns to the musical phrase itself and explains that she joined because she enjoys playing with others, not only correcting an arrangement.
 - This adds a positive side to her competitive perfectionism without repeating C2-37's later account of the group's actual transition test. Tara still owns the next rehearsal; no final arrangement, group attendance, new choice, flag or schedule is established.
 - Screenplay commit: `3eff89c727e1c653e68ce1f9ddc3a95db6dbb519`. Exact-head verification and route recount are pending.
+
+
+## Selected-path estimate after C2-14 / C2-53 / C2-26 / C2-48 prose changes — 28 December 2026
+
+The verified #2962 baseline was 51,823 / 51,884 / 52,011 shortest/representative/longest. The four subsequent screenplay edits changed only common player-facing prose; no branch groups, selected choices, callbacks or route gates changed. Using the parser's exact Unicode word-token pattern, the net delta is +758 words, yielding **52,581 / 52,642 / 52,769**. Shortest remains **19,419 words below** the 72,000-word floor. This arithmetic update is not an exact-head CI run or measured playtime; a full workflow run remains pending.
