@@ -82,7 +82,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Wed 24 Jun, evening | C2-20 | Shetty home; Kabir, Kiran | Kabir tests his own model; Kiran asks questions but does not take over. |
 | Wed 24 Jun, night | C2-62 | Grandparents' home; Candy, Ajja and Ajji | Quiet family midpoint; Candy's own science/computer interests appear alongside the grandparents' independent routines, without creating a task or attendance obligation. |
 | Thu 25 Jun, afternoon | C2-22 | Noticeboard / Isha's design work | Test newcomer readability; Devika's wording arrives as a written contribution. |
-| Thu 25 Jun, evening | C2-26 | Nayak home; Rohan | Friendship develops through reciprocal unstructured time, not a hosting duty. |
+| Thu 25 Jun, evening | C2-26 | Nayak home; Rohan | Friendship develops through a shared game and an honest exchange about gaming habits, without a hosting duty or pressure to replace an old routine. |
 | Fri 26 Jun, morning | C2-47 | Green path; Meera | Truthful editorial selection; no unconsented passer-by is used. |
 | Fri 26 Jun, afternoon | C2-36 | Shared-space area; Candy | Approach the trial as an ordinary user, not an organiser. |
 | Fri 26 Jun, evening | C2-21 | Shetty home; Kiran | Distinguish an observation from a professional inspection or promise. |
