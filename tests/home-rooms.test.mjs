@@ -143,3 +143,23 @@ test('the latest player-made kitchen routine is visible on later visits without 
   assert.equal(rooms.getHomeRoomDescription('living-room', ['personal-cooking-omelette']), rooms.getHomeRoom('living-room').description);
   assert.match(await readFile(new URL('../src/main.ts', import.meta.url), 'utf8'), /getHomeRoomDescription\(room\.id, state\.flags\)/);
 });
+
+
+test('the latest computer or gaming routine is visible on later bedroom visits', () => {
+  const base = rooms.getHomeRoomDescription('bedroom', []);
+  const project = rooms.getHomeRoomDescription('bedroom', ['personal-computer-project']);
+  const learning = rooms.getHomeRoomDescription('bedroom', ['personal-computer-learning']);
+  const organised = rooms.getHomeRoomDescription('bedroom', ['personal-computer-organised']);
+  const balanced = rooms.getHomeRoomDescription('bedroom', ['personal-gaming-balanced']);
+  const explored = rooms.getHomeRoomDescription('bedroom', ['personal-gaming-explored']);
+  const longSession = rooms.getHomeRoomDescription('bedroom', ['personal-gaming-long-session']);
+  for (const description of [project, learning, organised, balanced, explored, longSession]) assert.notEqual(description, base);
+  assert.match(project, /personal computer project/);
+  assert.match(learning, /technology or science video/);
+  assert.match(organised, /sorted the files/);
+  assert.match(balanced, /couple of matches/);
+  assert.match(explored, /unfamiliar game or mode/);
+  assert.match(longSession, /longer casual gaming session/);
+  assert.match(rooms.getHomeRoomDescription('bedroom', ['personal-computer-project', 'personal-gaming-explored']), /unfamiliar game or mode/);
+  assert.match(rooms.getHomeRoomDescription('bedroom', ['personal-gaming-explored', 'personal-computer-project']), /personal computer project/);
+});
