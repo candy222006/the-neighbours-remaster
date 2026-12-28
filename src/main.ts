@@ -408,23 +408,33 @@ function renderPhone(): void {
   }
   updatePhoneBadge();
 }
-function openFamilyCall(character: FamilyCheckInCharacter): void {
+type PhoneFamilyCallCharacter = FamilyCheckInCharacter | 'raghav' | 'arjun';
+
+function openFamilyCall(character: PhoneFamilyCallCharacter): void {
   const activity = getPersonalActivityEvent('family-call');
   if (!activity) return;
-  const flag = character === 'lakshmi' ? 'personal-call-lakshmi' : 'personal-call-nandini';
-  const baseChoice = activity.choices.find(choice => choice.flag === flag);
+  const callDetails: Record<PhoneFamilyCallCharacter, { title: string; flag: string }> = {
+    lakshmi: { title: 'A call with Amma', flag: 'personal-call-lakshmi' },
+    raghav: { title: 'A call with Appa', flag: 'personal-call-raghav' },
+    nandini: { title: 'A call with Akka', flag: 'personal-call-nandini' },
+    arjun: { title: 'A call with Arjun', flag: 'personal-call-arjun' }
+  };
+  const details = callDetails[character];
+  const baseChoice = activity.choices.find(choice => choice.flag === details.flag);
   if (!baseChoice) return;
-  const latest = getFamilyCheckIns(getObjectiveDayIndex()).filter(message => message.character === character).at(-1);
-  const isAmma = character === 'lakshmi';
+  const latest = character === 'lakshmi' || character === 'nandini'
+    ? getFamilyCheckIns(getObjectiveDayIndex()).filter(message => message.character === character).at(-1)
+    : undefined;
   const event: PersonalActivityEvent = {
     ...activity,
-    title: isAmma ? 'A call with Amma' : 'A call with Akka',
-    text: isAmma
+    title: details.title,
+    text: character === 'lakshmi'
       ? 'You call Amma. She answers after the second ring, and the familiar rhythm settles in almost immediately. She has been going about her day, but she makes time to hear your voice. ' + (latest?.prompt ?? 'She asks how you are settling in.')
-      : 'You call Nandini. She answers with a half-finished thought, then laughs and starts again. There is no formal reason for the call; you are both simply making room for each other in the day. ' + (latest?.prompt ?? 'She asks what you have been doing.')
-    ,
+      : character === 'nandini'
+        ? 'You call Nandini. She answers with a half-finished thought, then laughs and starts again. There is no formal reason for the call; you are both simply making room for each other in the day. ' + (latest?.prompt ?? 'She asks what you have been doing.')
+        : activity.text,
     choices: latest
-      ? latest.replies.map(reply => ({ label: reply.label, response: reply.response, flag }))
+      ? latest.replies.map(reply => ({ label: reply.label, response: reply.response, flag: details.flag }))
       : [baseChoice]
   };
   openPersonalActivity(event);
@@ -438,7 +448,9 @@ function renderPhoneCalls(): void {
   contacts.className = 'phone-call-contacts';
   for (const contact of [
     { character: 'lakshmi' as const, name: 'Amma · Lakshmi', detail: 'Your mother' },
-    { character: 'nandini' as const, name: 'Akka · Nandini', detail: 'Your sister' }
+    { character: 'raghav' as const, name: 'Appa · Raghav', detail: 'Your father' },
+    { character: 'nandini' as const, name: 'Akka · Nandini', detail: 'Your older sister' },
+    { character: 'arjun' as const, name: 'Arjun Rao', detail: 'Your older brother' }
   ]) {
     const card = document.createElement('article');
     card.className = 'phone-private-thread phone-call-contact';
@@ -449,7 +461,7 @@ function renderPhoneCalls(): void {
     const call = document.createElement('button');
     call.type = 'button';
     call.className = 'phone-family-call';
-    call.textContent = 'CALL ' + (contact.character === 'lakshmi' ? 'AMMA' : 'AKKA');
+    call.textContent = 'CALL ' + ({ lakshmi: 'AMMA', raghav: 'APPA', nandini: 'AKKA', arjun: 'ARJUN' }[contact.character]);
     call.addEventListener('click', () => openFamilyCall(contact.character));
     card.append(heading, detail, call);
     contacts.append(card);
