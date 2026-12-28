@@ -1,3 +1,13 @@
+# Latest execution checkpoint — 28 December 2026 (C2-45 Kavitha personal facet)
+
+- Added a short personal beat to C2-45: Kavitha's private notebook of pressed leaves, begun before her teaching career, and a small shared memory with Sandeep. This distinguishes her personal curiosity from classroom work and Deepa's plant-care/administration arc.
+- Screenplay head: `8b949bc6225523cf6f52b737f7841797668f93ef`; screenplay blob: `757ce09a7b15880aa1c25a18bb84f34b69487f9e`.
+- Added **273** player-facing tokens using the committed parser's Unicode tokenizer. Last exact parser baseline: 49,239 / 49,300 / 49,427. Arithmetic updated estimate: **49,512 / 49,573 / 49,700**; shortest remains 22,488 below the 72,000 lower target. Not a fresh parser execution or measured runtime.
+- Exact-head CI/parser verification pending. No route, choice, cast, location, schedule, flag, task or system changed.
+- Continue Chapter Two only; no merge/rebase, Chapter Three or Mira systems review.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (deferred companion-candidate recheck)
 
 - Re-read C2-V04, C2-N01, C2-N03 and C2-W05 against the master screenplay and current main schedule. V04 lacks a verified Rohan/Kabir shared window; N01 repeats Ananya/Devika wording; N03 lacks a shared Kiran/Rohan window and repeats existing observation material; W05's Rohan/Tara presence is not co-located in its proposed evening.
