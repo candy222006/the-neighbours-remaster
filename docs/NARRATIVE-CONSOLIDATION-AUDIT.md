@@ -1,3 +1,9 @@
+## C2-14 screenplay cleanliness and route-count verification — 29 December 2026
+
+Removed the 695-word author-only route-count/history tail from the screenplay after the final continuity note; retained verification records in the route inventory. Re-ran the corrected parser logic against the cleaned exact screenplay: **72,110 / 72,161 / 72,312** shortest/representative/longest. The selected-path count did not change because the removed text was already excluded by the C2-14 continuity boundary. Node tests/CI remain pending; no timed playthrough claimed.
+
+---
+
 ## C2-70 Kavitha character progression — 29 December 2026
 
 Expanded Kavitha's field-notebook scene by 256 player-facing words. The added exchange shows her retaining a corrected label, recording uncertainty and choosing to sketch a scarce plant rather than remove it. The beat gives her an individual practice and a small imperfection; it does not turn her hobby into a player task or classroom lesson. Added a regression assertion.
