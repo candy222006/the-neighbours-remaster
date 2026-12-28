@@ -41,4 +41,5 @@ test('phone Calls app is connected to existing family call actions and journal h
   assert.match(main, /character: 'nandini'/);
   assert.match(main, /openFamilyCall\(contact\.character\)/);
   assert.match(main, /renderPhoneCalls\(\)/);
+  assert.match(main, /recordJournalEntry\('personal', event\.title, choice\.response\)/);
 });
