@@ -1,5 +1,14 @@
 
 
+## C2-67 — Lake Lights Evening and C2-57 schedule move — 28 December 2026
+
+Added **C2-67 — A lake full of small lights** to Sunday 21 June evening, using the established Lake Lights Evening already defined in the calendar. Candy visits with Ajja and Ajji; known neighbours may appear only when naturally present. The scene keeps the lamps away from the water and the walking path clear, and gives the lake a public gathering atmosphere distinct from C2-55's ordinary walk. No new festival, task, flag or system is created.
+
+Moved C2-57's family call from Sunday 21 June evening to Tuesday 30 June evening so it no longer competes with the established lake event. The call's content and Nandini's independent course decision remain unchanged. C2-14 now has an attendance-gated C2-67 callback.
+
+Screenplay commits: `3ce717331208e56595591dcbd36925d44bdb73a3` and `d7a69ef4c41d713b559264050e5e1f54f2b25795`. Exact parser/CI pending; no selected-path count is claimed.
+
+
 ## C2-65 and C2-66 — market life and the first trial follow-through — 28 December 2026
 
 **C2-65 — The market under the awnings** was added to Saturday 20 June morning, using the established Monsoon Welcome Market already present in the calendar. The scene is distinct from C2-50's ordinary Tuesday market visit: seasonal stalls, handmade goods, longer browsing and a glimpse of Isha/Tara's friendship when both are known and present. It does not invent a festival or replace the existing festival activity.
