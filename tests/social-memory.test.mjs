@@ -176,11 +176,11 @@ test('market, grandparents and square groups recall only their own shared topics
   }
 });
 
-test('the save layer records each eligible group event once per world window and migrates v8/v9/v10 slots', async () => {
+test('the save layer records each eligible group event once per world window and migrates v8/v9/v10/v11 slots', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(main, /version: 12/);
   assert.match(main, /neighbours-remaster-slot-v12-/);
-  assert.match(main, /PREVIOUS_SLOT_KEY_PREFIXES = \['neighbours-remaster-slot-v10-', 'neighbours-remaster-slot-v9-', 'neighbours-remaster-slot-v8-'\]/);
+  assert.match(main, /PREVIOUS_SLOT_KEY_PREFIXES = \['neighbours-remaster-slot-v11-', 'neighbours-remaster-slot-v10-', 'neighbours-remaster-slot-v9-', 'neighbours-remaster-slot-v8-'\]/);
   assert.match(main, /socialMemories: normalizeSocialMemoryState\(candidate\.socialMemories\)/);
   assert.match(main, /resolveAmbientSocialConversationsForWindow\(day, period, state\.flags, state\.world\.dayIndex, state\.socialMemories\)/);
   assert.match(main, /rememberSocialConversation\(state\.socialMemories/);
