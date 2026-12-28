@@ -24,9 +24,27 @@ C2-02, C2-03, C2-04, C2-05, C2-06, C2-07, C2-08, C2-09, C2-10, C2-11 and C2-13 r
 - C2-13 is the optional callback window for Meera, Tara, Rohan, Kabir, Deepa and Devika. It is not required exposition. Its Saturday/Sunday window must not pre-empt C2-37 (Tara, Saturday evening) or C2-32 (grandparents, Sunday evening); keep the callbacks lower priority or omit them when the mainline scene occupies the period.
 - Earlier short versions of C2-02/C2-03/C2-05–C2-11 must not be scheduled as duplicate encounters when their longer screenplay material is later integrated. Preserve their distinct memories only when the player actually saw the optional runtime scene.
 
+### Runtime arc counterparts — verified 28 December 2026
+
+The free-roam character resolver returns the first available event in its priority order; it does not play every eligible event as a chapter sequence. These are the confirmed current runtime counterparts or thematic parallels. They are **optional authored arc events**, not proof that the numbered screenplay scene is integrated.
+
+| Screenplay topic | Current runtime event | Actual runtime availability | Editorial treatment |
+|---|---|---|---|
+| C2-04 — Ajji's cuttings | `c2-ajji-cuttings` | Grandparents' home, Tuesday/Wednesday/Friday evenings, from world week 2; one-shot until complete. | Existing optional plant-sharing beat. Keep optional; do not add a duplicate mandatory visit. |
+| C2-17 — Meera's first photography conversation | `meera-first-meeting-recovery` / `meera-arc-path` | Green path, scheduled morning windows from week 2; first-meeting recovery is used only if `met-meera` is absent. | Related existing Meera arc, not the same numbered screenplay scene. Preserve the arc's own knowledge and consent state. |
+| C2-42 — Deepa's shade perspective | `c2-deepa-shade` | Shetty home, any morning from week 2, until completed. | Existing optional runtime counterpart. The screenplay's Monday date is not a hard runtime appointment. |
+| C2-43 — Devika's agreement wording | `c2-devika-agreement` | Devika's home, Tuesday or Thursday evening from week 2; requires `met-devika`. | Existing optional runtime counterpart. Do not schedule it if Devika has not been introduced. |
+| C2-44 — Kiran's professional boundary | `c2-kiran-repair` | Shetty home, Monday/Wednesday/Friday evenings from week 2, until completed. | Existing optional runtime counterpart; only Kiran is assumed present. |
+| C2-47 — Meera's consent decision | `meera-arc-consent` | Existing Meera arc's scheduled green-path stage, gated by earlier arc progression. | Related runtime arc stage; the screenplay version is not an additional consent prompt. |
+| C2-53 — Devika's exception question | `c2-devika-exception` | Devika's home, Thursday evening from week 3; requires `met-devika` and completed `c2-devika-agreement`. | Existing optional follow-up to the agreement event. Do not treat the screenplay as a second independent trigger. |
+| C2-60 — Isha's print test | `c2-isha-print-test` | Shetty home, Tuesday/Thursday afternoon or Saturday morning from week 3; requires `isha-arc-3-complete`. | Existing optional runtime counterpart. It is not available merely because Candy read the notice. |
+| C2-61 — Meera's independent monsoon essay | `c2-meera-photo-essay` | Meera's home, Monday/Wednesday/Friday evenings from week 2; requires `met-meera`. | Existing optional runtime counterpart. If missed, Chapter Three must introduce the developing project without claiming Candy saw these prints. |
+
+Additional thematic parallels have different windows and must not be mistaken for exact scene integration: `c2-kabir-bridge` is a week-3-or-later Saturday-afternoon Shetty-home event; `c2-rohan-game-night` is a week-3-or-later Monday/Thursday-evening Nayak-home event; and `c2-tara-rehearsal-message` is a week-3-or-later Monday/Wednesday/Thursday-afternoon Nayak-home event. The corresponding screenplay scenes occur at different points in the draft chronology. Reconcile their order and prerequisites before replacing or duplicating the runtime arcs.
+
 ### Screenplay-only mainline candidates
 
-C2-15–C2-17, C2-19–C2-26, C2-28–C2-29, C2-32, C2-36–C2-37, C2-42–C2-60 are the current additional mainline progression draft. These scenes are not runtime-implemented. Their date windows below are intended production anchors, not proof that a player can currently encounter them.
+C2-15–C2-17, C2-19–C2-26, C2-28–C2-29, C2-32, C2-36–C2-37 and C2-42–C2-60 are the current additional mainline screenplay draft. They are **not implemented as one continuous, numbered mainline sequence**. Some topics already have optional runtime arc counterparts under different event IDs and availability windows; see the crosswalk below. A related runtime event does not mean the screenplay scene has been integrated verbatim or become mandatory. Their date windows are intended production anchors, not proof that a player can currently encounter the numbered scene.
 
 C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-path morning segment. It now advances Kabir's model from the road-turn decision in C2-20 to a separate bus-stop/access decision; if C2-20 was missed, it gives only a brief recovery. It is not an additional mandatory stop.
 
