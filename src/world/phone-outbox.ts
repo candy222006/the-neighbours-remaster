@@ -8,7 +8,7 @@ export type PlayerPhoneMessage = {
 
 const PREFIX = 'phone-player-message:v1:';
 const PERIODS: PlayerPhoneMessagePeriod[] = ['MORNING', 'AFTERNOON', 'EVENING', 'NIGHT'];
-const MAX_TOTAL_MESSAGES = 40;
+const MAX_TOTAL_MESSAGES = 100;
 export const PLAYER_PHONE_MESSAGE_MAX_LENGTH = 300;
 
 function normalizeBody(body: string): string {
@@ -59,8 +59,7 @@ export function createPlayerPhoneMessage(
   if (
     !normalizedBody || normalizedBody.length > PLAYER_PHONE_MESSAGE_MAX_LENGTH ||
     !Number.isSafeInteger(dayIndex) || dayIndex < 0 ||
-    !PERIODS.includes(period) ||
-    messages.length >= MAX_TOTAL_MESSAGES
+    !PERIODS.includes(period)
   ) return null;
   const nextId = messages.reduce((maximum, message) => {
     const number = Number(message.id.slice('player-message-'.length));
@@ -72,7 +71,9 @@ export function createPlayerPhoneMessage(
     dayIndex,
     period
   };
-  return { flags: [...flags, encodeMessage(message)], message };
+  const retainedMessages = [...messages, message].slice(-MAX_TOTAL_MESSAGES);
+  const otherFlags = flags.filter(flag => !flag.startsWith(PREFIX));
+  return { flags: [...otherFlags, ...retainedMessages.map(encodeMessage)], message };
 }
 
 export function retainPlayerPhoneMessageFlags(flags: readonly string[], retainedFlags: readonly string[]): string[] {
