@@ -5102,7 +5102,7 @@ When the relevant household-memory flag is set, one brief observation may recall
 - Ajji's offer may be a small hardy cutting, with no assumption that she will maintain every plant.
 - Meera's photo sequence may be arranged by route, quiet opening frame or changing light.
 - Devika's draft may prioritise clear exceptions, task sequence or plain wording; any essential check remains distinct from a voluntary rota.
-- Kabir's model may preserve the tree, add a bus stop and waiting area, or reflect the layout he chose himself.
+- Kabir's model may preserve the tree, keep the road turn open, or reflect the layout he chose himself.
 - Rohan's game plan may keep an open joining point, a slower game he enjoys, or something that works if Candy cannot attend.
 - Isha's print test may focus on distance, hierarchy or the balance between illustration and essential information.
 
