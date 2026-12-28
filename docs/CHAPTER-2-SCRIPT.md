@@ -4885,7 +4885,7 @@ If I attended the first conversation but missed the later trial, I do not preten
 - **If the residents chose to preserve the open patch:** They left that part of the square unassigned. It could remain useful for passing, pausing or play without being filled just to make the plan look complete.
 - **If the residents chose to wait for more observations:** Nothing new was moved or rewritten. The current arrangement remained temporary while people continued using it in ordinary ways.
 
-The other things I learned are smaller and less tidy. Ajja has a walk he enjoys whether someone joins him or not. Ajji changes what she buys when the market changes, without treating every adjustment as a problem. The shopkeepers remember their regular customers, but they do not need to know everyone's business. People have work that continues after a conversation ends. A room, a drawing, a rehearsal or a photograph can belong to someone without becoming a project for the whole neighbourhood.
+The other things I learned are smaller and less tidy. People here have routines that continue whether I am there to see them or not. Some conversations stay with me; others end without needing a conclusion. Work continues after a conversation ends, and a room, a drawing, a rehearsal or a photograph can belong to someone without becoming a project for the whole neighbourhood.
 
 If Meera's privacy or consent choices were part of my time here, her photographs have left me paying attention to the people behind an image, not only the frame. Asking before including someone matters as much as choosing what to show.
 
