@@ -855,11 +855,16 @@
 .cafe-header>button{border:0;background:none;color:#eee1d0;font-size:28px}
 .cafe-layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(240px,.8fr);gap:14px;padding:16px 0}
 .cafe-menu-area{padding:15px;border:1px solid #d9c19c44;background:linear-gradient(180deg,#987d60,#c0a27e 62%,#604b39 62%)}
+.cafe-customer-panel{display:grid;gap:5px;margin-top:10px;padding:11px 12px;border:1px solid #74583e;background:#ead9bf;color:#49372a}
+.cafe-customer-panel strong{font-size:9px;letter-spacing:.12em;color:#805b39}
+.cafe-customer-panel p{margin:0;color:#70583f;font:11px/1.5 Georgia,serif}
 .cafe-menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:12px}
 .cafe-product{display:grid;gap:7px;align-content:start;padding:12px;border:1px solid #74583e;background:linear-gradient(145deg,#f0e1ca,#d7c0a0);color:#49372a;box-shadow:0 5px 12px #0003}
 .cafe-product>small{color:#946f4d;font-size:8px;font-weight:900;letter-spacing:.12em}
 .cafe-product>strong{font:16px Georgia,serif}
 .cafe-product>p{margin:0;color:#70583f;font:11px/1.5 Georgia,serif}
+.cafe-product>.cafe-stock{color:#46684c;font:900 9px/1.3 Arial,sans-serif;letter-spacing:.04em}
+.cafe-product>.cafe-stock.is-sold-out{color:#9a4d43}
 .cafe-product>button{padding:9px 8px;border:1px solid #76573a;background:#674a32;color:#fff0d5;font-size:8px;font-weight:900;letter-spacing:.1em}
 .cafe-product>button:disabled{opacity:.45}
 .cafe-counter{display:flex;flex-direction:column;gap:12px;padding:14px;border:1px solid #ffffff20;background:#ffffff08}

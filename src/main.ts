@@ -46,7 +46,7 @@ import { getFreelanceCompletionFlag, getFreelanceTask } from './world/freelance-
 import { BAKERY_PRODUCTS, getBakeryCustomerPresence, getBakeryProduct, getBakeryStockRemaining, recordBakeryPurchase, type BakeryProduct } from './world/bakery';
 import { PHARMACY_PRODUCTS, getPharmacyStockRemaining, recordPharmacyPurchase } from './world/pharmacy';
 import { MARKET_PRODUCTS, MARKET_STALLS, getMarketStall, getMarketStockRemaining, recordMarketPurchase } from './world/market';
-import { CAFE_PRODUCTS, CAFE_SEATS, getCafeProduct } from './world/cafe';
+import { CAFE_PRODUCTS, CAFE_SEATS, getCafeCustomerPresence, getCafeProduct, getCafeStockRemaining, recordCafePurchase } from './world/cafe';
 import type { HomeHotspot, HomeRoom } from './world/home-rooms';
 import type { PersonalActivityEvent } from './world/personal-activities';
 import type { WorldState, VisiblePerson } from './world/daily-loop';
@@ -164,7 +164,7 @@ app.innerHTML = `
     <div class="modal boathouse-modal" id="boathouse-modal" hidden><section class="boathouse-interior" role="dialog" aria-modal="true" aria-labelledby="boathouse-title"><header class="boathouse-header"><div><span class="map-eyebrow">LAKESIDE BOATHOUSE · ROWBOAT LANDING</span><h2 id="boathouse-title">A slower way across the water</h2><p>A few wooden rowboats rest against the landing. Beyond them, reeds move in the breeze and the low green ridge sits quietly across the lake.</p></div><button type="button" data-close="boathouse-modal" aria-label="Leave the boathouse">×</button></header><div class="boathouse-scene"><div class="boathouse-water" aria-hidden="true"><span></span><span></span><span></span></div><div class="boathouse-note"><strong>Choose a rowboat outing from your daily activities.</strong><p>Each trip uses one in-game period and charges the fare shown. The landing operates in the morning and afternoon.</p></div></div><div class="boathouse-fares"><span>QUIET OUTINGS · NO RUSH</span><div><strong>Shoreline loop</strong><span>₹80</span></div><div><strong>Reed-bed birdwatching drift</strong><span>₹100</span></div><div><strong>Longer lake circuit</strong><span>₹140</span></div></div><footer class="boathouse-footer"><span>KEEP TO THE SHELTERED WATER · LEAVE THE BIRDS UNDISTURBED</span><button type="button" data-close="boathouse-modal">BACK TO THE DAY</button></footer></section></div>
     <div class="modal pharmacy-modal" id="pharmacy-modal" hidden><section class="pharmacy-interior" role="dialog" aria-modal="true" aria-labelledby="pharmacy-title"><header class="pharmacy-header"><div><span class="map-eyebrow">SAHANA PHARMACY · EVERYDAY ESSENTIALS</span><h2 id="pharmacy-title">A tidy little neighbourhood pharmacy</h2><p>Labels face forward on the shelves. Sahana is sorting a delivery behind the counter and looks up as you come in.</p></div><button type="button" data-close="pharmacy-modal" aria-label="Leave the pharmacy">×</button></header><div class="pharmacy-layout"><div class="pharmacy-shelves"><span class="pharmacy-shelf-label">PRODUCTS & EVERYDAY SUPPLIES</span><div id="pharmacy-menu" class="pharmacy-menu"></div></div><aside class="pharmacy-counter"><div class="pharmacist-profile"><div class="pharmacist-avatar">S</div><div><strong>Sahana</strong><span>Pharmacist · helpful with product information</span></div></div><p id="pharmacy-detail-text">You can browse the shelves or ask Sahana a general question about the products here.</p><div id="pharmacy-questions" class="pharmacy-questions"><button type="button" data-pharmacy-question="first-aid">Where are the first-aid supplies?</button><button type="button" data-pharmacy-question="sunscreen">How should I compare sunscreen labels?</button><button type="button" data-pharmacy-question="thermometer">Do you have a household thermometer?</button></div></aside></div><div class="pharmacy-wallet"><span>YOUR WALLET</span><strong id="pharmacy-wallet">₹500</strong><span id="pharmacy-bag-note">Purchased essentials are added to your bag.</span></div><footer class="store-footer"><span>GENERAL PRODUCT INFORMATION · FOLLOW LABEL DIRECTIONS</span><button type="button" data-close="pharmacy-modal">BACK TO TOWN MAP</button></footer></section></div>
     <div class="modal market-modal" id="market-modal" hidden><section class="market-interior" role="dialog" aria-modal="true" aria-labelledby="market-title"><header class="market-header"><div><span class="map-eyebrow">MORNING MARKET · OPEN-AIR STALLS</span><h2 id="market-title">The market is already awake</h2><p>Canvas awnings move in the breeze. Crates are stacked beside the stalls, and the air smells of wet leaves and fresh produce.</p></div><button type="button" data-close="market-modal" aria-label="Leave the market">×</button></header><section class="market-ambient-social" id="market-ambient-social" hidden aria-label="A conversation nearby" aria-live="polite"><span class="map-eyebrow">A CONVERSATION NEARBY</span><p id="market-ambient-social-text"></p><button type="button" id="market-ambient-social-join" hidden>JOIN THE CONVERSATION</button></section><nav class="market-stall-tabs" id="market-stall-tabs" aria-label="Market stalls"></nav><div class="market-layout"><aside class="market-vendor-card"><div class="market-vendor-avatar" id="market-vendor-avatar">R</div><strong id="market-vendor-name">Ramesh</strong><span id="market-vendor-role">Produce seller</span><p id="market-vendor-greeting"></p><button type="button" id="market-ask-vendor">ASK WHAT’S FRESH TODAY</button><p class="market-vendor-answer" id="market-vendor-answer"></p></aside><section class="market-products-area"><span class="map-eyebrow">ON THE STALL TODAY</span><div id="market-products" class="market-products"></div></section></div><div class="market-wallet"><span>YOUR WALLET</span><strong id="market-wallet">₹500</strong><span>Purchases are added to your bag.</span></div><footer class="store-footer"><span>LOCAL PRODUCE · MORNING DELIVERIES</span><button type="button" data-close="market-modal">BACK TO TOWN MAP</button></footer></section></div>
-    <div class="modal cafe-modal" id="cafe-modal" hidden><section class="cafe-interior" role="dialog" aria-modal="true" aria-labelledby="cafe-title"><header class="cafe-header"><div><span class="map-eyebrow">THE CORNER CAFÉ · COFFEE & LIGHT FOOD</span><h2 id="cafe-title">A quiet table by the window</h2><p>The front windows are open. Cups clink softly near the counter, and the afternoon light settles across the empty tables.</p></div><button type="button" data-close="cafe-modal" aria-label="Leave the cafe">×</button></header><div class="cafe-layout"><section class="cafe-menu-area"><span class="map-eyebrow">SHORT MENU · MADE TO ORDER</span><div id="cafe-menu" class="cafe-menu"></div></section><aside class="cafe-counter"><div class="cafe-owner"><div class="cafe-owner-avatar">N</div><div><strong>Nikhil</strong><span>Café owner · knows the quieter corners</span></div></div><button type="button" id="cafe-talk-button">ASK NIKHIL ABOUT THE CAFÉ</button><div class="cafe-detail"><span class="map-eyebrow">YOUR ORDER & TABLE</span><p id="cafe-detail-text">Choose something from the menu, then settle into one of the tables.</p><button type="button" id="cafe-collect-button" hidden>COLLECT YOUR ORDER</button></div><div class="cafe-seating"><span class="map-eyebrow">CHOOSE A SEAT</span><div id="cafe-seat-options"></div></div></aside></div><div class="cafe-wallet"><span>YOUR WALLET</span><strong id="cafe-wallet">₹500</strong><span>Orders are served here.</span></div><footer class="store-footer"><span>A QUIET PLACE TO PAUSE</span><button type="button" data-close="cafe-modal">BACK TO TOWN MAP</button></footer></section></div>
+    <div class="modal cafe-modal" id="cafe-modal" hidden><section class="cafe-interior" role="dialog" aria-modal="true" aria-labelledby="cafe-title"><header class="cafe-header"><div><span class="map-eyebrow">THE CORNER CAFÉ · COFFEE & LIGHT FOOD</span><h2 id="cafe-title">A quiet table by the window</h2><p id="cafe-header-description">The front windows are open. Cups clink softly near the counter, and the afternoon light settles across the tables.</p></div><button type="button" data-close="cafe-modal" aria-label="Leave the cafe">×</button></header><div class="cafe-layout"><section class="cafe-menu-area"><span class="map-eyebrow">SHORT MENU · MADE TO ORDER</span><section id="cafe-customer-panel" class="cafe-customer-panel" aria-live="polite"><strong id="cafe-customer-label">A QUIET MORNING</strong><p id="cafe-customer-description"></p></section><div id="cafe-menu" class="cafe-menu"></div></section><aside class="cafe-counter"><div class="cafe-owner"><div class="cafe-owner-avatar">N</div><div><strong>Nikhil</strong><span>Café owner · knows the quieter corners</span></div></div><button type="button" id="cafe-talk-button">ASK NIKHIL ABOUT THE CAFÉ</button><div class="cafe-detail"><span class="map-eyebrow">YOUR ORDER & TABLE</span><p id="cafe-detail-text">Choose something from the menu, then settle into one of the tables.</p><button type="button" id="cafe-collect-button" hidden>COLLECT YOUR ORDER</button></div><div class="cafe-seating"><span class="map-eyebrow">CHOOSE A SEAT</span><div id="cafe-seat-options"></div></div></aside></div><div class="cafe-wallet"><span>YOUR WALLET</span><strong id="cafe-wallet">₹500</strong><span>Orders are served here.</span></div><footer class="store-footer"><span>A QUIET PLACE TO PAUSE</span><button type="button" data-close="cafe-modal">BACK TO TOWN MAP</button></footer></section></div>
     <div class="modal inventory-modal" id="inventory-modal" hidden><div class="modal-card inventory-card" role="dialog" aria-modal="true" aria-labelledby="inventory-title"><header><div><span class="map-eyebrow">PERSONAL BELONGINGS</span><h2 id="inventory-title">My bag</h2></div><button data-close="inventory-modal" aria-label="Close inventory">×</button></header><section class="inventory-balance"><span>WALLET BALANCE</span><strong id="inventory-wallet">₹500</strong></section><section class="inventory-section"><h3>WHAT I'M CARRYING</h3><div id="inventory-items" class="inventory-items"><p class="inventory-empty">Your bag is empty. Nothing wrong with travelling light.</p></div></section><section class="inventory-section"><h3>RECENT TRANSACTIONS</h3><div id="inventory-transactions" class="inventory-transactions"><p class="inventory-empty">No purchases or income recorded yet.</p></div></section><footer class="inventory-footer"><span>YOUR BELONGINGS ARE SAVED WITH YOUR STORY</span><button type="button" data-close="inventory-modal">CLOSE BAG</button></footer></div></div>
     <div class="modal phone-modal" id="phone-modal" hidden><div class="modal-card phone-card" role="dialog" aria-modal="true" aria-labelledby="phone-title"><header><div><span class="map-eyebrow">PERSONAL DEVICE · LANE NETWORK</span><h2 id="phone-title">Phone</h2></div><button data-close="phone-modal" aria-label="Close phone">×</button></header><nav class="phone-app-tabs" id="phone-app-tabs" aria-label="Phone apps"></nav><div class="phone-app-content"><section class="phone-app-view" id="phone-messages-view"><div class="phone-thread"><div class="phone-thread-heading"><div class="group-avatar">L</div><div><strong>Lane Residents</strong><span>Neighbourhood group</span></div><span class="group-status">GROUP</span></div><div class="phone-messages" id="phone-messages" aria-live="polite"><p class="phone-empty">No messages yet. The neighbourhood is quiet for now.</p></div></div></section><section class="phone-app-view" id="phone-private-view" hidden><div id="phone-private-threads" class="phone-private-threads"></div></section><section class="phone-app-view" id="phone-feed-view" hidden><div id="phone-feed-posts" class="phone-feed-posts"></div></section><section class="phone-app-view" id="phone-contacts-view" hidden><div id="phone-contact-list" class="phone-contact-directory"></div><p class="phone-privacy-note">Your family is always here. Neighbours appear after you have exchanged a few words; private numbers are shared only when the story establishes an exchange.</p></section><section class="phone-app-view" id="phone-calendar-view" hidden><div id="phone-calendar-content" class="phone-calendar-content"></div></section><section class="phone-app-view" id="phone-notifications-view" hidden><div id="phone-notifications-content" class="phone-notifications-content"></div></section><section class="phone-app-view" id="phone-plans-view" hidden><div id="phone-plans-content" class="phone-plans-content"></div></section><section class="phone-app-view" id="phone-camera-view" hidden><div id="phone-camera-content" class="phone-camera-content"></div></section><section class="phone-app-view" id="phone-gallery-view" hidden><div id="phone-gallery-content" class="phone-gallery-content"></div></section></div><footer class="phone-footer"><span id="phone-footer-note">GROUP MESSAGES APPEAR AS YOUR STORY UNFOLDS</span><button type="button" data-close="phone-modal">CLOSE PHONE</button></footer></div></div>
     <div class="modal town-life-modal" id="town-life-modal" hidden><div class="modal-card town-life-card" role="dialog" aria-modal="true" aria-labelledby="town-life-title"><header><div><span class="map-eyebrow">CHAPTER ONE · AUTHORED ROUTINES</span><h2 id="town-life-title">Who’s around</h2></div><button data-close="town-life-modal" aria-label="Close town life">×</button></header><p class="small-note">A small view of the neighbours’ established plans for this story moment. It shows authored availability, not live tracking.</p><div id="town-life-presence" class="town-life-presence"></div><footer class="phone-footer"><span>THE TOWN KEEPS ITS OWN RHYTHM</span><button type="button" data-close="town-life-modal">BACK TO STORY</button></footer></div></div>
@@ -988,6 +988,13 @@ function getPendingCafeOrder(): PendingCafeOrder | null {
 }
 function renderCafe(): void {
   $('#cafe-wallet').textContent = '₹' + state.economy.wallet.toLocaleString('en-IN');
+  const period = currentWorldPeriod(state.world);
+  const presence = getCafeCustomerPresence(period, state.world.dayIndex);
+  $('#cafe-customer-label').textContent = presence.label;
+  $('#cafe-customer-description').textContent = presence.description;
+  $('#cafe-header-description').textContent = presence.open
+    ? 'The front windows are open. ' + presence.description
+    : 'The lights are low and the shutters are down. Nikhil has closed up for the day.';
   const menu = $('#cafe-menu');
   menu.innerHTML = '';
   const pending = getPendingCafeOrder();
@@ -1000,12 +1007,22 @@ function renderCafe(): void {
     name.textContent = product.name;
     const detail = document.createElement('p');
     detail.textContent = product.description;
+    const stock = document.createElement('small');
+    const remaining = getCafeStockRemaining(product, state.world.dayIndex, state.flags);
+    stock.className = 'cafe-stock' + (remaining === 0 ? ' is-sold-out' : '');
+    stock.textContent = remaining === 0 ? 'SOLD OUT TODAY' : remaining + ' available today';
     const order = document.createElement('button');
     order.type = 'button';
     order.textContent = 'ORDER · ₹' + product.price;
-    order.disabled = !!pending || state.economy.wallet < product.price;
+    order.disabled = !!pending || !presence.open || remaining === 0 || state.economy.wallet < product.price;
     order.addEventListener('click', () => {
       if (getPendingCafeOrder()) { toast('Collect your current order first.'); return; }
+      const stockPurchase = recordCafePurchase(product, state.world.dayIndex, state.flags);
+      if (!stockPurchase.ok) {
+        toast(stockPurchase.reason === 'sold-out' ? 'That item has sold out for today.' : 'That order quantity is not available.');
+        renderCafe();
+        return;
+      }
       const purchase = recordExpense(state.economy, product.price, product.name + ' at The Corner Café');
       if (!purchase.ok) {
         toast(purchase.reason === 'insufficient-funds' ? 'Not enough cash for that.' : 'That item is unavailable.');
@@ -1013,6 +1030,7 @@ function renderCafe(): void {
         return;
       }
       state.economy = purchase.state;
+      state.flags = stockPurchase.flags;
       const orderKey = state.world.week + '-' + state.world.dayIndex + '-' + state.world.periodIndex + '-' + state.history.length;
       state.flags.push('cafe-order-pending:' + orderKey + ':' + product.id);
       state.history.push('The Corner Café — Ordered ' + product.name + ' for ₹' + product.price + '.');
@@ -1024,9 +1042,10 @@ function renderCafe(): void {
       $('#cafe-detail-text').textContent = 'Nikhil has your ' + product.name.toLowerCase() + ' being prepared. You can collect it at the counter.';
       $('#cafe-collect-button').hidden = false;
     });
-    card.append(category, name, detail, order);
+    card.append(category, name, detail, stock, order);
     menu.append(card);
   }
+  $<HTMLButtonElement>('#cafe-talk-button').disabled = !presence.open;
   $('#cafe-collect-button').hidden = !pending;
   if (pending) {
     const product = getCafeProduct(pending.productId);
@@ -1039,9 +1058,10 @@ function renderCafe(): void {
   for (const seat of CAFE_SEATS) {
     const button = document.createElement('button');
     button.type = 'button';
-    button.textContent = seat.name;
-    button.className = selectedCafeSeat === seat.id ? 'is-selected' : '';
-    button.disabled = !!pending;
+    const occupied = presence.occupiedSeatIds.includes(seat.id);
+    button.textContent = seat.name + (occupied ? ' · OCCUPIED' : '');
+    button.className = selectedCafeSeat === seat.id && !occupied ? 'is-selected' : '';
+    button.disabled = !!pending || !presence.open || occupied;
     button.addEventListener('click', () => chooseCafeSeat(seat.id));
     seats.append(button);
   }
@@ -1062,6 +1082,9 @@ function finishCafeOrder(): void {
 }
 function chooseCafeSeat(seatId: string): void {
   if (getPendingCafeOrder()) { toast('Collect your order before choosing a table.'); return; }
+  const presence = getCafeCustomerPresence(currentWorldPeriod(state.world), state.world.dayIndex);
+  if (!presence.open) { toast('The café is closed for today.'); return; }
+  if (presence.occupiedSeatIds.includes(seatId)) { toast('That seat is occupied right now.'); renderCafe(); return; }
   const seat = CAFE_SEATS.find(item => item.id === seatId);
   if (!seat) return;
   const flag = 'cafe-seat:' + state.world.week + ':' + state.world.dayIndex + ':' + state.world.periodIndex + ':' + seat.id;
@@ -1080,6 +1103,8 @@ function chooseCafeSeat(seatId: string): void {
   $('#cafe-detail-text').textContent = seat.description;
 }
 function talkToNikhil(): void {
+  const presence = getCafeCustomerPresence(currentWorldPeriod(state.world), state.world.dayIndex);
+  if (!presence.open) { toast('Nikhil has closed the café for today.'); return; }
   const visitCount = getPublicPlaceVisitCount('cafe', state.flags);
   if (visitCount >= 2) {
     const returnLine = takePublicPlaceReturnCallback('cafe', 'cafe-nikhil', [
