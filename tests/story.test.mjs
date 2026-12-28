@@ -1524,6 +1524,15 @@ test('Saturday contribution choices create distinct relationship consequences wi
   assert.ok(!available.some(candidate => candidate.requiresFlag?.startsWith('saturday-contribution-')));
 });
 
+test('Saturday watering rota remains a provisional shared draft', () => {
+  assert.match(story['saturday-team-rota'].text, /send it to the residents’ group as a draft/i);
+  assert.match(story['saturday-team-rota'].text, /swap a day.*before Monday/i);
+  assert.match(story['saturday-team-rota'].text, /nobody treats it as a permanent schedule/i);
+  assert.match(story['saturday-end'].text, /draft watering rota/i);
+  assert.match(story['sunday-community-callback'].text, /Devika has a draft rota/i);
+  assert.match(story['sunday-community-callback'].text, /check that the days still work for everyone/i);
+});
+
 test('Sunday at home offers three distinct family and quiet-time routes', () => {
   const home = story['sunday-home'];
   const expected = ['sunday-home-kitchen', 'sunday-home-radio', 'sunday-home-rest'];
