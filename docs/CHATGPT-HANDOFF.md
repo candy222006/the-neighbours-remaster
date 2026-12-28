@@ -1,3 +1,15 @@
+# Latest execution checkpoint — 28 December 2026 (61-entry Chapter Two route target)
+
+- Added C2-84, **“The book on the shelf”** (Monday 6 July morning), a personal follow-through to C2-62 that does not decide how long Candy stays.
+- Chapter Two now has **61 required screenplay entries**, including C2-64–C2-84. C2-66 and C2-71 are branch-matched to the selected C2-28 outcome. The route-count test now asserts all 21 added entries and a 72,000-word shortest-path floor.
+- Exact route-counter output against screenplay head `d38108ab1b8ad4c1c0282e66f0d10a00f8abf7d8`: **72,319 shortest / 72,370 representative / 72,521 longest**. At 240 WPM: shortest ≈5 h 1 min. The 5-hour lower bound is met by 319 words; 6-hour upper end not reached.
+- Exclusions: 18 first-meeting recovery blocks / 1,037 words; one household-memory catalogue / 40 words; C2-22 Candy-only fallback / 340 words; optional C2-04/C2-13/C2-41/C2-63 and C2-28 morning.
+- Exact committed route-counter logic was evaluated against the exact screenplay snapshot. No GitHub CI or Node test run is claimed; test execution remains pending.
+- Screenplay date boundary is Monday 6 July. Runtime date-boundary integration remains Mira-owned for later integration; no Mira-owned runtime files were changed.
+- Continue Chapter Two only. Next: full chapter-order continuity/progression pass, then exact test/CI verification if available. No merge/rebase, Chapter Three or Mira systems review.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (60-entry route recount)
 
 - Route counter expanded from 40 to **60 required Chapter Two scenes**, including C2-64–C2-83. Test expectation updated to 60 entries and >65,000 shortest-path words; parser checks now assert C2-66/C2-71 matched outcomes and full-attendance conditional-prefix handling.
