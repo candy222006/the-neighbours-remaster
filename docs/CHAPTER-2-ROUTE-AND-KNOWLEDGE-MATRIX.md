@@ -403,3 +403,8 @@ The approved Chapter Two target remains **72,000–86,400 player-facing words**.
 ## Chapter Two route-count status — 28 December 2026
 
 The previous 50,931 / 51,008 / 51,024 differential estimate is **withdrawn**. The latest editorial cleanup removed repeated passages from the Meera and Rohan scenes, so the earlier additive calculation is no longer reliable. No replacement route-length number is claimed here. The next count must be produced by an independent parser against the current unified screenplay, selecting one branch at each of the seven major choices, excluding optional/alternate entries and author/continuity notes, and counting only the intended C2-28 afternoon segment. The Chapter Two draft remains in progress; its approved target is 72,000–86,400 player-facing words. Do not use raw document size or optional scenes to claim the target has been met.
+
+
+## C2-57 family-call refinement — 28 December 2026
+
+The mainline call keeps its family-specific progression while removing a repeated explanation that Candy need not provide daily reports. Amma's occasional-update preference is stated once; Nandini's course decision and Amma's independent evening walk remain separate personal beats. The possible later visit remains tentative, with no date or planning obligation. No choice count or route gate changes.
