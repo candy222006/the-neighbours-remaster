@@ -125,11 +125,11 @@ export function recordResidentActivityEntries(
     const signatures = new Set(entries.map(person => [
       person.locationId, person.status, person.activity, person.name, person.role
     ].join('|')));
-    if (signatures.size !== 1 || entries[0].status === 'away') {
+    const person = entries[0];
+    if (!person || signatures.size !== 1 || person.status === 'away') {
       if (existingIndex >= 0) records = records.filter(record => record.id !== id);
       continue;
     }
-    const person = entries[0];
     if (person.status !== 'around' && person.status !== 'busy') continue;
     const record: ResidentActivityRecord = {
       id,
