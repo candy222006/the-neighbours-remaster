@@ -5223,7 +5223,9 @@ I leave by the green path. Behind me, the bench, notice and open patch remain pa
 
 ## C2-68 — The version she sent
 
-**Provisional window:** Wednesday 1 July, afternoon.  
+**Provisional window:** Wednesday 1 July, afternoon.
+
+**First-meeting recovery:** If Candy has not met Isha, she introduces herself before showing the print: **ISHA:** I'm Isha. I live here with my parents. You're staying with your grandparents, right? I don't think we've properly met. Set the existing met-isha flag and first-meeting memory. Do not replay this introduction if C2-49 or C2-60 was attended.  
 **Location:** Shetty home.  
 **Cast:** Isha; Candy. Deepa is not assumed to be present.  
 **Mainline role:** Pay off Isha's independent coursework from C2-60 with a decision she makes herself. This is not another notice-design exercise, and Candy is not asked to approve or edit the work.
@@ -5298,7 +5300,9 @@ She closes the folder. There is no deadline announcement or dramatic sense of co
 
 ## C2-69 — The version the group kept
 
-**Provisional window:** Friday 3 July, evening.  
+**Provisional window:** Friday 3 July, evening.
+
+**First-meeting recovery:** If Candy has not met Tara, she introduces herself before discussing rehearsal: **TARA:** I'm Tara. I live at the Nayak house. We've crossed paths, but I don't think we've properly met. Set the existing met-tara flag and first-meeting memory. Do not replay this introduction if C2-48 or C2-37 was attended.  
 **Location:** Nayak home.  
 **Cast:** Tara; Candy. Other music-group members are not physically present.  
 **Mainline role:** Complete the next step Tara chose in C2-48 and C2-37. Show her accepting a group solution without losing her own competitive spark or making Candy responsible for her confidence.
@@ -5355,7 +5359,9 @@ She grins and takes the sheet towards her room. The group will play it again whe
 
 ## C2-70 — The names in the notebook
 
-**Provisional window:** Saturday 4 July, morning.  
+**Provisional window:** Saturday 4 July, morning.
+
+**First-meeting recovery:** If Candy has not met Kavitha, she introduces herself before showing the notebook: **KAVITHA:** I'm Kavitha, Rohan and Tara's mother. I don't think we've properly met. Set the existing met-kavitha-nayak flag and first-meeting memory. Do not repeat the introduction if C2-45 was attended.  
 **Location:** Nayak home, veranda.  
 **Cast:** Kavitha; Candy. Sandeep, Rohan and Tara are not assumed present.  
 **Mainline role:** Give Kavitha a personal moment beyond family scheduling and teaching logistics. Her interest in biology is shown through a private field notebook, not a lesson or a task for Candy.
@@ -5441,7 +5447,7 @@ She carries the notebook inside. The conversation has not become a biology lesso
 
 The square has had another week to settle around the temporary arrangement. The chalk marks are lighter now. The notice has been replaced once, and the bench has shifted only when someone needed a little more room. Nothing looks newly built or permanently fixed.
 
-I arrive while a few residents are already talking near the noticeboard. If Ananya is known and present, she has the two layout sketches folded in her notebook. If Meera is known and present, she has a small set of photographs from different days, all framed around the space rather than the people using it. If Devika is known and present, she has the latest wording of the temporary note. Each has brought something useful, but none has arrived with a finished answer.
+If at least one eligible resident is present, I arrive while a few residents are already talking near the noticeboard. If Ananya is known and present, she has the two layout sketches folded in her notebook. If Meera is known and present, she has a small set of photographs from different days, all framed around the space rather than the people using it. If Devika is known and present, she has the latest wording of the temporary note. Each has brought something useful, but none has arrived with a finished answer.
 
 If C2-28 was missed, the residents explain the current arrangement from what they can see and use. They do not assume Candy attended the Sunday review or knows which alternative was selected. If C2-66 was missed, no one claims Candy saw the first follow-through.
 
@@ -5476,9 +5482,9 @@ A brief disagreement follows about how long the temporary arrangement should rem
 
 **MEERA, if present:** I can keep the photographs as a record of these dates. If something changes later, we can compare it. I won't use them to say everyone agreed.
 
-The residents settle on a simple description: the current temporary arrangement will remain in place for ordinary use. The one limited adjustment from the C2-28 review is retained where applicable. No new committee, maintenance rota, payment agreement or permanent layout is created. If a specific concern appears, residents can raise it through their usual conversations and the appropriate responsible person can decide what to do.
+If at least one eligible resident is present, the residents settle on a simple description: the current temporary arrangement will remain in place for ordinary use. The one limited adjustment from the C2-28 review is retained where applicable. No new committee, maintenance rota, payment agreement or permanent layout is created. If a specific concern appears, residents can raise it through their usual conversations and the appropriate responsible person can decide what to do.
 
-Nobody asks Candy to approve the wording. If an eligible resident is present, the lead thanks him for listening and turns back to the others. If no eligible resident is present, the scene remains a Candy-only observation and no resident decision is presented as something he heard.
+If an eligible resident is present, nobody asks Candy to approve the wording. The lead thanks him for listening and turns back to the others. If no eligible resident is present, omit the group discussion, all resident dialogue, the C2-28 outcome review and the paragraph describing the residents' decision. Keep only Candy's observation of the visible arrangement; he does not know what the residents decided.
 
 I look around the square. The bench is still a place to sit. The path is still a way through. The open patch is still open. The notice tells people what is being tried without pretending the residents have solved every future problem.
 
