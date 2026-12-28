@@ -301,12 +301,12 @@ const phoneMessages: PhoneMessage[] = [
 ];
 const phoneContacts: { id: string; name: string; role: string; flag: string; family?: boolean; callCharacter?: 'lakshmi' | 'raghav' | 'nandini' | 'arjun'; privateChat?: boolean }[] = [
   { id: 'lakshmi', name: 'Lakshmi · Amma', role: 'Immediate family · Mother', flag: '', family: true, callCharacter: 'lakshmi', privateChat: true },
-  { id: 'raghav', name: 'Raghav · Appa', role: 'Immediate family · Father', flag: '', family: true, callCharacter: 'raghav' },
+  { id: 'raghav', name: 'Raghav · Appa', role: 'Immediate family · Father', flag: '', family: true, callCharacter: 'raghav', privateChat: false },
   { id: 'nandini', name: 'Nandini · Akka', role: 'Immediate family · Older sister', flag: '', family: true, callCharacter: 'nandini', privateChat: true },
-  { id: 'arjun', name: 'Arjun Rao', role: 'Immediate family · Older brother', flag: '', family: true, callCharacter: 'arjun' },
-  { id: 'ananya', name: 'Ananya Rao', role: 'Neighbour · Interior designer', flag: 'met-ananya' },
-  { id: 'meera', name: 'Meera Iyer', role: 'Neighbour · Photographer', flag: 'met-meera' },
-  { id: 'devika', name: 'Devika Menon', role: 'Neighbour · Legal consultant', flag: 'returned-devika-folder' }
+  { id: 'arjun', name: 'Arjun Rao', role: 'Immediate family · Older brother', flag: '', family: true, callCharacter: 'arjun', privateChat: false },
+  { id: 'ananya', name: 'Ananya Rao', role: 'Neighbour · Interior designer', flag: 'met-ananya', privateChat: true },
+  { id: 'meera', name: 'Meera Iyer', role: 'Neighbour · Photographer', flag: 'met-meera', privateChat: true },
+  { id: 'devika', name: 'Devika Menon', role: 'Neighbour · Legal consultant', flag: 'returned-devika-folder', privateChat: true }
 ];
 const phoneThreads: PhoneThread[] = [
   {
@@ -1644,7 +1644,7 @@ function renderPhoneContacts(): void {
       const role = document.createElement('span');
       role.textContent = contact.role;
       card.append(name, role);
-      if (contact.privateChat !== false) {
+      if (contact.privateChat === true) {
         const open = document.createElement('button');
         open.type = 'button';
         open.textContent = 'OPEN PRIVATE CHAT';
