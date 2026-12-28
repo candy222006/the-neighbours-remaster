@@ -92,5 +92,5 @@ test('player-created computer files enforce limits and ignore malformed data', (
 test('Harbour Days state payload is retained and not truncated by save restoration', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(main, /flag\.startsWith\('harbour-days-state:'\) \? 12000/);
-  assert.match(main, /flag\.startsWith\('harbour-days-state:'\)\]\);/);
+  assert.match(main, /flag\.startsWith\('harbour-days-state:'\)\)\];/);
 });
