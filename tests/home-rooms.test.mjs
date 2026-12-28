@@ -199,3 +199,9 @@ test('pantry feedback updates after ingredients are consumed and stays save-slot
   assert.doesNotMatch(afterCooking, /eggs|bread/);
   assert.match(afterCooking, /semolina/);
 });
+
+test('pantry inventory feedback composes with existing kitchen routine memories', () => {
+  const description = rooms.getHomeRoomDescription('kitchen', ['personal-cooking-omelette'], { eggs: 1 });
+  assert.match(description, /omelette and toast/);
+  assert.match(description, /groceries you have brought home are on hand: eggs/);
+});
