@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
+import ts from 'typescript';
 
 const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
 const daily = await readFile(new URL('../src/world/daily-loop.ts', import.meta.url), 'utf8');
@@ -21,4 +22,74 @@ test('Ananya’s invitation reply controls its commitment state and the activity
   assert.match(daily, /days\?: WorldDay\[\]/);
   assert.match(daily, /days: \['SATURDAY'\]/);
   assert.match(daily, /objective:ananya-lane-cleanup:accepted/);
+});
+
+
+async function loadModuleGraph(path, cache = new Map()) {
+  async function compile(moduleUrl) {
+    if (cache.has(moduleUrl.href)) return cache.get(moduleUrl.href);
+    const pending = (async () => {
+      const source = await readFile(moduleUrl, 'utf8');
+      let javascript = ts.transpileModule(source, {
+        compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+      }).outputText;
+      const imports = [...javascript.matchAll(/from\s+(['"])(\.[^'"]+)\1/g)];
+      for (const match of imports) {
+        const childUrl = new URL(match[2].endsWith('.ts') ? match[2] : match[2] + '.ts', moduleUrl);
+        const childDataUrl = await compile(childUrl);
+        javascript = javascript.replace(match[0], 'from ' + JSON.stringify(childDataUrl));
+      }
+      return 'data:text/javascript;base64,' + Buffer.from(javascript).toString('base64');
+    })();
+    cache.set(moduleUrl.href, pending);
+    return pending;
+  }
+  return import(await compile(new URL('../' + path, import.meta.url)));
+}
+
+test('Ananya invitation stays consistent from phone reply through My Plans, calendar, activity and journal', async () => {
+  const [content, objectiveEngine, daily, personal] = await Promise.all([
+    loadModuleGraph('src/world/objective-content.ts'),
+    loadModuleGraph('src/world/objectives.ts'),
+    loadModuleGraph('src/world/daily-loop.ts'),
+    loadModuleGraph('src/world/personal-activities.ts')
+  ]);
+  const definition = content.OBJECTIVES.find(item => item.id === 'ananya-lane-cleanup');
+  assert.ok(definition);
+  const initialFlags = ['met-ananya'];
+  assert.equal(objectiveEngine.getObjectiveStatus(definition, { flags: initialFlags, dayIndex: 12 }), 'available');
+  assert.equal(daily.activitiesAt('lane', 'MORNING', initialFlags, 'SATURDAY', 12).some(item => item.id === definition.id), false);
+
+  const accepted = objectiveEngine.transitionObjective(definition, { flags: initialFlags, dayIndex: 12 }, 'accept');
+  assert.equal(accepted.ok, true);
+  assert.equal(objectiveEngine.getObjectiveStatus(definition, { flags: accepted.flags, dayIndex: 12 }), 'active');
+  assert.equal(daily.activitiesAt('lane', 'MORNING', accepted.flags, 'SATURDAY', 12).some(item => item.id === definition.id), true);
+
+  const event = personal.getPersonalActivityEvent(definition.id);
+  assert.ok(event);
+  assert.equal(event.completeFlag, definition.completeWhen.anyFlags[0]);
+  const completedFlags = [...accepted.flags];
+  personal.applyPersonalActivityCompletionFlags(completedFlags, event, event.choices[0]);
+  assert.equal(objectiveEngine.getObjectiveStatus(definition, { flags: completedFlags, dayIndex: 12 }), 'completed');
+
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const plansStart = main.indexOf('function renderPhonePlans(): void');
+  const plansEnd = main.indexOf('function renderPhoneContacts(): void', plansStart);
+  const plans = main.slice(plansStart, plansEnd);
+  assert.match(plans, /getObjectiveStatus\(definition/);
+  assert.match(plans, /transitionObjective\(item\.definition/);
+  assert.match(plans, /recordJournalEntry\('activity', \(accepted \? 'Accepted: '/);
+  assert.match(plans, /VIEW IN CALENDAR/);
+
+  const calendarStart = main.indexOf('function getScheduledObjectivesForDate');
+  const calendarEnd = main.indexOf('function recordJournalEntry', calendarStart);
+  const calendar = main.slice(calendarStart, calendarEnd);
+  assert.match(calendar, /definition\.scheduledDayIndex === dayIndex/);
+  assert.match(calendar, /status === 'active' \|\| status === 'completed'/);
+
+  const activityStart = main.indexOf('function openPersonalActivity');
+  const activityEnd = main.indexOf('function openCharacterArc', activityStart);
+  const activityHandler = main.slice(activityStart, activityEnd);
+  assert.match(activityHandler, /applyPersonalActivityCompletionFlags\(state\.flags, event, choice\)/);
+  assert.match(activityHandler, /recordJournalEntry\(event\.category/);
 });

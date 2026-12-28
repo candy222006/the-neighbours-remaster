@@ -76,3 +76,58 @@ test('the lane clean-up activity has two meaningful approaches and a shared comp
   assert.equal(event.choices.length, 2);
   assert.notEqual(event.choices[0].flag, event.choices[1].flag);
 });
+
+
+test('daily activity resolution returns one immutable time step and rejects unavailable actions', () => {
+  const world = { ...daily.DEFAULT_WORLD_STATE, started: true };
+  const before = { ...world };
+  const available = daily.activitiesAt(
+    world.locationId,
+    daily.currentWorldPeriod(world),
+    [],
+    daily.currentWorldDay(world),
+    world.dayIndex
+  );
+  assert.ok(available.length > 0, 'default home morning should offer at least one activity');
+  const accepted = daily.performDailyActivity(world, available[0].id, []);
+  assert.ok(accepted);
+  assert.deepEqual(accepted.state, daily.advanceWorldTime(world),
+    'a successful daily activity must advance exactly one period');
+  assert.deepEqual(world, before, 'successful activity resolution must not mutate the prior world state');
+
+  const rejected = daily.performDailyActivity(world, 'not-available-in-this-window', []);
+  assert.equal(rejected, null);
+  assert.deepEqual(world, before, 'a rejected activity must not advance or mutate the world clock');
+});
+
+
+test('world calendar reconciliation preserves the later saved week or day index without mutating input', () => {
+  const olderDayWithLaterWeek = {
+    ...daily.DEFAULT_WORLD_STATE,
+    started: true,
+    dayIndex: 3,
+    week: 4
+  };
+  const reconciledWeek = daily.reconcileWorldCalendar(olderDayWithLaterWeek);
+  assert.equal(reconciledWeek.dayIndex, 21);
+  assert.equal(reconciledWeek.week, 4);
+  assert.deepEqual(olderDayWithLaterWeek, {
+    ...daily.DEFAULT_WORLD_STATE,
+    started: true,
+    dayIndex: 3,
+    week: 4
+  });
+
+  const laterDayWithOlderWeek = {
+    ...daily.DEFAULT_WORLD_STATE,
+    started: true,
+    dayIndex: 29,
+    week: 2
+  };
+  const reconciledDay = daily.reconcileWorldCalendar(laterDayWithOlderWeek);
+  assert.equal(reconciledDay.dayIndex, 29);
+  assert.equal(reconciledDay.week, 5);
+
+  const unstarted = { ...olderDayWithLaterWeek, started: false };
+  assert.deepEqual(daily.reconcileWorldCalendar(unstarted), unstarted);
+});

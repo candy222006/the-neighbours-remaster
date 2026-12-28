@@ -43,3 +43,13 @@ test('the main save loader delegates slot copying to the tested migration helper
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(main, /copyForwardSaveSlots\(localStorage, slotIds, SLOT_KEY_PREFIX, PREVIOUS_SLOT_KEY_PREFIXES\)/);
 });
+
+
+test('save restoration and save-slot previews use the same legacy calendar reconciliation', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.equal(
+    main.split('reconcileWorldCalendar(normalizeWorldState(candidate.world))').length - 1,
+    2,
+    'restoreSave and save-slot summaries must use the same calendar recovery rule'
+  );
+});

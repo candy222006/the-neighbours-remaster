@@ -29,7 +29,7 @@ import { MITRA_GARMENTS_CATALOGUE, PREMIUM_BOUTIQUE_CATALOGUE, purchaseClothingO
 import { BARBER_SERVICES, purchaseBarberService } from './world/barber-shop';
 import { BOAT_TRIPS, purchaseBoatTrip } from './world/boating';
 import { getTownPresence } from './story/routines';
-import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople, currentWorldDay, currentWorldPeriod, isPublicPlaceOpen, normalizeWorldState, peopleAt, performDailyActivity, travelToPlace, WORLD_DAYS } from './world/daily-loop';
+import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople, currentWorldDay, currentWorldPeriod, isPublicPlaceOpen, normalizeWorldState, peopleAt, performDailyActivity, reconcileWorldCalendar, travelToPlace, WORLD_DAYS } from './world/daily-loop';
 import { applyPersonalActivityCompletionFlags, getPersonalActivityEvent } from './world/personal-activities';
 import { getObjectiveStatus, transitionObjective } from './world/objectives';
 import { OBJECTIVES } from './world/objective-content';
@@ -1773,11 +1773,7 @@ function restoreSave(raw: string): boolean {
         : [];
     };
 
-    const restoredWorld = normalizeWorldState(candidate.world);
-    if (restoredWorld.started) {
-      restoredWorld.dayIndex = Math.max(restoredWorld.dayIndex, (restoredWorld.week - 1) * 7);
-      restoredWorld.week = Math.floor(restoredWorld.dayIndex / 7) + 1;
-    }
+    const restoredWorld = reconcileWorldCalendar(normalizeWorldState(candidate.world));
     const rawFlags = Array.isArray(candidate.flags)
       ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, 100)))]
       : [];
@@ -1910,7 +1906,7 @@ function getSaveSlotDetails(id: string): SaveSlotDetails | null {
     if (typeof candidate.beatId !== 'string' || !story[candidate.beatId]) return { summary: 'Save data could not be read.', updated: 'UNKNOWN DATE' };
     let summary: string;
     if (candidate.mode === 'free-roam') {
-      const world = normalizeWorldState(candidate.world);
+      const world = reconcileWorldCalendar(normalizeWorldState(candidate.world));
       summary = 'WEEK ' + world.week + ' · ' + currentWorldDay(world) + ' · ' + currentWorldPeriod(world);
     } else {
       const beat = story[candidate.beatId];
@@ -2448,7 +2444,7 @@ function renderTownMap(): void {
   const current = currentLocationId();
   const beat = story[state.beatId];
   const presence = state.mode === 'free-roam'
-    ? allScheduledPeople(currentWorldDay(state.world), currentWorldPeriod(state.world), state.flags).map(person => ({
+    ? allScheduledPeople(currentWorldDay(state.world), currentWorldPeriod(state.world), state.flags, state.world.dayIndex).map(person => ({
         name: person.name, locationId: person.locationId, status: person.status
       }))
     : getTownPresence(beat.day ?? '', beat.period ?? '', state.beatId, beat.speaker, state.flags);
@@ -2548,7 +2544,7 @@ function renderTownLife(): void {
   const container = $('#town-life-presence');
   container.innerHTML = '';
   const presence = state.mode === 'free-roam'
-    ? allScheduledPeople(currentWorldDay(state.world), currentWorldPeriod(state.world), state.flags).map(person => ({
+    ? allScheduledPeople(currentWorldDay(state.world), currentWorldPeriod(state.world), state.flags, state.world.dayIndex).map(person => ({
         ...person, location: townLocations.find(place => place.id === person.locationId)?.name ?? person.locationId
       }))
     : getTownPresence(beat.day ?? '', beat.period ?? '', state.beatId, beat.speaker, state.flags);
@@ -2587,7 +2583,7 @@ function renderTownLife(): void {
     container.append(card);
   }
 }
-function recordAmbientSocialMemoriesForCurrentWindow(): void {
+function recordAmbientSocialMemoriesForCurrentWindow(persist = true): void {
   if (state.mode !== 'free-roam') return;
   const day = currentWorldDay(state.world);
   const period = currentWorldPeriod(state.world);
@@ -2606,7 +2602,7 @@ function recordAmbientSocialMemoriesForCurrentWindow(): void {
       knownBy: [...event.participantIds]
     }) || changed;
   }
-  if (changed) save(true);
+  if (changed && persist) save(true);
 }
 
 function renderDailyLife(): void {
@@ -2773,6 +2769,7 @@ function renderDailyLife(): void {
         state.economy = purchase.economy;
         state.history.push(day + ' · ' + period + ' — ' + result.activity.label + '. ' + purchase.trip.resultText);
         recordJournalEntry('activity', purchase.trip.name, purchase.trip.resultText);
+        finalizeWorldTimeAdvance();
         save(true);
         renderDailyLife();
         toast(purchase.trip.resultText);
@@ -2804,6 +2801,7 @@ function renderDailyLife(): void {
       } as const;
       const firstVisitDestination = firstVisitDestinations[result.activity.id as keyof typeof firstVisitDestinations];
       if (firstVisitDestination) state.world = travelToPlace(state.world, firstVisitDestination);
+      finalizeWorldTimeAdvance();
       save(true);
       renderDailyLife();
       if (result.activity.id === 'visit-store') {
@@ -2893,7 +2891,7 @@ function renderDailyLife(): void {
 
   const schedule = $('#daily-schedule');
   schedule.innerHTML = '';
-  const townPeople = allScheduledPeople(day, period, state.flags);
+  const townPeople = allScheduledPeople(day, period, state.flags, state.world.dayIndex);
   if (!townPeople.length) {
     const empty = document.createElement('p');
     empty.className = 'daily-empty';
@@ -3155,9 +3153,15 @@ function renderNeighbourHomeExploration(): void {
   }
 }
 
+function finalizeWorldTimeAdvance(): void {
+  activeNeighbourVisit = synchronizeNeighbourHomeVisitDay(activeNeighbourVisit, state.world.dayIndex);
+  // Materialise the new window even when the player stays inside a device or shop UI.
+  recordAmbientSocialMemoriesForCurrentWindow(false);
+}
+
 function advanceWorldTimeWithinNeighbourHomeVisit(): void {
   state.world = advanceWorldTime(state.world);
-  activeNeighbourVisit = synchronizeNeighbourHomeVisitDay(activeNeighbourVisit, state.world.dayIndex);
+  finalizeWorldTimeAdvance();
 }
 
 function performNeighbourHomeAction(action: NeighbourHomeAction): void {
