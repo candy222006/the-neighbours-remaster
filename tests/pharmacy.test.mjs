@@ -46,6 +46,23 @@ test('pharmacy is a registered enterable destination with daily access and a sch
 });
 
 
+test('every pharmacy product offers distinct, general counter guidance', () => {
+  const notes = pharmacy.PHARMACY_PRODUCTS.map(product => product.counterNote);
+  assert.equal(notes.length, 5);
+  assert.ok(notes.every(note => typeof note === 'string' && note.length > 80));
+  assert.equal(new Set(notes).size, notes.length);
+  assert.ok(pharmacy.PHARMACY_PRODUCTS.every(product => product.counterNote.includes('label') || product.counterNote.includes('instructions') || product.counterNote.includes('directions')));
+});
+
+test('pharmacy shelf cards expose a persistent product-specific Ask Sahana interaction', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /ask\.className = 'pharmacy-ask-button'/);
+  assert.match(main, /ask\.addEventListener\('click', \(\) => askSahanaAboutProduct\(product\.id\)\)/);
+  assert.match(main, /takePublicPlaceReturnCallback\('pharmacy', 'pharmacy-product-' \+ product\.id/);
+  assert.match(main, /pharmacy-product-question:' \+ product\.id/);
+  assert.match(main, /recordJournalEntry\('people', 'A product question for Sahana'/);
+});
+
 test('pharmacy shelf stock is tracked per product and replenishes on the next in-game day', () => {
   const bandages = pharmacy.getPharmacyProduct('bandage-strips');
   const wipes = pharmacy.getPharmacyProduct('antiseptic-wipes');
