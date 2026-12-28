@@ -329,7 +329,7 @@ test('Thursday rain route completes shopping before the Devika encounter and hom
 });
 
 
-test('Sunday community callback is gated by Saturday attendance and preserves the tea-stall recognition', () => {
+test('Sunday community callback is gated by Saturday attendance and stays within the attended gathering', () => {
   const callbackChoice = chapterOneStory['sunday-evening'].choices.find(item => item.next === 'sunday-community-callback');
   assert.equal(callbackChoice?.requiresFlag, 'attended-saturday-gathering');
   assert.ok(chapterOneStory['saturday-arrival'].enterFlags.includes('attended-saturday-gathering'));
