@@ -5902,6 +5902,83 @@ I do. She finishes her breakfast, then carries the bowl to the sink. The kitchen
 
 ---
 
+## C2-76 — The label in small print
+
+**Provisional window:** Wednesday 1 July, morning.  
+**Location:** Sahana Pharmacy.  
+**Cast:** Candy and Sahana, the scheduled pharmacist. Other customers remain unnamed and their private questions are not exposed.  
+**Mainline role:** Give an established public destination a memorable human interaction. Sahana's care is shown through patient explanations and privacy, not through a medical emergency or a new service system.
+
+The pharmacy is cool compared with the humid street. The shelves are arranged in neat rows, with small labels facing out and a clear space near the counter. A fan turns slowly above the doorway. Sahana is checking the front of a box before placing it back on the shelf.
+
+She looks up when I enter.
+
+**SAHANA:** Good morning. Looking for something?
+
+I say I am only browsing. She nods and returns to the shelf, leaving me room to look without following me around the shop.
+
+A small card beside the counter lists a few everyday essentials. The print is smaller than the headings on the boxes. I lean closer to read one of the lines, then step back.
+
+Sahana notices.
+
+**SAHANA:** The packaging is not always easy to read. If you want, I can help you check it.
+
+I ask whether people often need help with the labels.
+
+**SAHANA:** More than you would think. Sometimes the important part is on the side, sometimes the writing is too small, and sometimes two boxes look almost the same from the front.
+
+She keeps a small magnifying sheet near the counter. It is not a special device or a new service; she simply uses it when someone needs to read a detail more clearly. She says people sometimes feel embarrassed about asking, so she tries to make it ordinary.
+
+A customer comes to the counter and asks about a product. Sahana asks one quiet question, then turns the box so they can see the relevant information. She explains the label without repeating the customer's question loudly. The customer nods, thanks her and takes the box.
+
+Sahana does not discuss the customer's reason after they leave. She returns the product information card to its place and checks the next shelf.
+
+**CANDY:** You seem to know where everything is.
+
+**SAHANA:** I should. If I have to search for every box, the person waiting will have to search with me.
+
+She says the shop has a rhythm. Some people know exactly what they need and want to be in and out quickly. Others have a question and need a little time. She tries not to make either kind of customer feel rushed.
+
+I ask whether she prefers people to ask questions rather than guess.
+
+**SAHANA:** Yes. But I also don't want to make a simple visit complicated. If the label answers it, I show them the label. If it doesn't, I check before I say anything.
+
+She points towards a shelf where two products have similar packaging. The difference is written on the side, not the front. She says she has seen people pick the wrong one because they looked only at the colour and the large heading. She has moved the boxes so the labels face out, but the shelf still needs a little attention.
+
+**SAHANA:** The shop is small. If I put everything in the easiest place for me, it won't be the easiest place for the person looking.
+
+She shifts one box forward and leaves a little space beside it. The arrangement is practical rather than decorative.
+
+I ask whether she ever gets tired of explaining the same things.
+
+**SAHANA:** Sometimes. But the person asking today may not have been here yesterday. I don't expect everyone to remember what I said to somebody else.
+
+She says the work is not always interesting in a dramatic way. Most days are ordinary: check the shelves, help people find what they need, make sure the packaging is clear and keep the counter moving. She likes that the small details matter. A person can leave with the right information and get on with the rest of their day.
+
+A man at the entrance asks whether the pharmacy is open later in the evening. Sahana tells him the usual hours and points to the notice beside the door. He thanks her and leaves.
+
+She turns back to me.
+
+**SAHANA:** That's the easiest question today.
+
+I smile. She says the difficult questions are not always complicated. Sometimes someone only needs to know whether two products are the same, or whether a label applies to the thing they already have at home. She does not guess when the packaging is unclear. She checks.
+
+I look at the shelf again. The boxes are still neatly arranged, but now I notice the small differences between them: a line of text, a symbol, a date and a storage note. The front of a package tells only part of the story.
+
+**CANDY:** I thought the shop would be mostly about finding the right shelf.
+
+**SAHANA:** That is the easy part. The person has to know what they are looking at too.
+
+She says it without turning the conversation into a lecture. The next customer comes in, and she gives them the same calm greeting she gave me.
+
+I leave without buying anything. Sahana does not ask whether I am sure or suggest something I might need. She simply says goodbye and returns to the shelf.
+
+Outside, the road is brighter than it looked from the pharmacy. I have spent only a few minutes inside, but I understand why the place feels orderly without feeling unwelcoming. The shelves are arranged for people who may not know exactly what they are looking for, and the person behind the counter is willing to slow down just enough to make the label make sense.
+
+**Continuity:** This is a first mainline conversation with Sahana, an established scheduled pharmacist at Sahana Pharmacy. It does not expose a customer's private information, give diagnosis or treatment advice, create a medical quest, require a purchase or add a new service system. Candy may remember Sahana as a helpful local pharmacist; no romance or special route is implied.
+
+---
+
 ## C2-14 — The next week begins
 
 **Provisional window:** Monday 6 July, date boundary after Sunday 5 July.  
