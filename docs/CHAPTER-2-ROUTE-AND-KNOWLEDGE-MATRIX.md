@@ -1,3 +1,11 @@
+## C2-62/C2-84 book-state chain — 29 December 2026
+
+C2-62 moves the book from bag to drawer after the family conversation. C2-84 retrieves it from the drawer if C2-62 was attended, or from the bag if missed, then moves it onto the shelf. The charger remains on the bedside table. C2-14's callback is origin-neutral.
+
+The current arithmetic selected-route estimate is **72,046 / 72,097 / 72,248** after a +10-word player-facing tokenizer delta; not a fresh parser run.
+
+---
+
 ## C2-14 date-boundary sequence — 29 December 2026
 
 C2-84 is Monday 6 July morning. C2-14 follows later that morning as the date-boundary close, so its C2-84 callback is chronologically valid.
