@@ -12,7 +12,7 @@ The current work is screenplay-only. Chapters Three–Seven have no runtime scen
 
 ## Chapter Two mainline expansion status — 28 December 2026
 
-**Current status override — 28 December 2026:** PR #283 remains open, draft and unmerged. Verify game run #2459 passed on predecessor `cb90c184ca3b8b22bcab000b228ed1cfa7fee34e`; the current head is `3224484455cd86a772670dcb3127ca1b473814e7`, with exact-head Verify game run #2495 queued at the last check. No current selected-path word count or playtime is claimed. Historical parser totals elsewhere in this document are archived only and must not be quoted as current. Chapter Two remains the only active writing chapter.
+**Current status override — 28 December 2026:** PR #283 remains open, draft and unmerged. Exact-head Verify game run #2497 passed on current head `80abe0c8419aac7cafb6a7c2de8e42fd59b0d822`. No current selected-path word count or playtime is claimed. Historical parser totals elsewhere in this document are archived only and must not be quoted as current. Chapter Two remains the only active writing chapter.
 
 
 The user-approved Chapter Two target remains **5–6 hours of main authored story on a normal playthrough**, excluding free-roam, travel, everyday activities and optional encounters. At 240 words per minute, that is 72,000–86,400 player-facing words on the shortest coherent route.
