@@ -5573,7 +5573,7 @@ She carries the notebook inside. The conversation has not become a biology lesso
 
 The square has had another week to settle around the temporary arrangement. The chalk marks are lighter now. The notice has been replaced once, and the bench has shifted only when someone needed a little more room. Nothing looks newly built or permanently fixed.
 
-I approach the noticeboard. The temporary arrangement is visible from the path, whether anyone is there to discuss it or not. If Ananya is known and present, she has the two layout sketches folded in her notebook. If Meera is known and present, she has a small set of photographs from different days, all framed around the space rather than the people using it. If Devika is known and present, she has the latest wording of the temporary note. Each has brought something useful, but none has arrived with a finished answer.
+I approach the noticeboard. The temporary arrangement is visible from the path, whether anyone is there to discuss it or not. If Ananya is known and present, she has the two layout sketches folded in her notebook. If Meera is known and present, she has a small set of photographs from different days, all framed around the space rather than the people using it. If Devika is known and present, she has the latest wording of the temporary note. The material that is present is useful, but none of it provides a finished answer.
 
 **Author-only fallback:** If C2-28 was missed, the residents explain the current arrangement from what they can see and use. If C2-66 was missed, omit the callback to the first follow-through. Do not claim Candy attended either earlier scene.
 
@@ -5585,9 +5585,9 @@ I approach the noticeboard. The temporary arrangement is visible from the path, 
 
 The first thing to consider is what has actually changed, not what anyone hoped would happen. Someone used the bench while another person passed behind them. The route remained open, though a person carrying a large bag moved closer to the tree. The notice was easier to find from one approach than the other. The open patch was used differently at different times, and nobody needed to assign it a single purpose.
 
-They compare the different hours without trying to turn every observation into a rule. The bench is useful when someone wants to sit, but its shade changes as the afternoon moves on. The open patch gives children room to pause or play, but it is also part of the way people cross the square. The notice is easier to read from one approach, though it cannot explain the condition of the paving or answer questions about a future repair.
+The different hours can be compared without turning every observation into a rule. The bench is useful when someone wants to sit, but its shade changes as the afternoon moves on. The open patch gives children room to pause or play, but it is also part of the way people cross the square. The notice is easier to read from one approach, though it cannot explain the condition of the paving or answer questions about a future repair.
 
-A person arrives from the lane, reads the note and walks towards the shop. Another person sits beneath the tree without looking at the notice at all. The residents let both moments pass. They are not asking people to demonstrate how the space works; they are trying to understand what happens when nobody is thinking about the trial.
+A person arrives from the lane, reads the note and walks towards the shop. Another person sits beneath the tree without looking at the notice at all. Nobody stops either person or asks them to demonstrate how the space works. The ordinary moments show what happens when nobody is thinking about the trial.
 
 **C2-28 outcome — use exactly one path:**
 
@@ -5598,11 +5598,11 @@ A person arrives from the lane, reads the note and walks towards the shop. Anoth
 
 **Author-only fallback:** If C2-28 was missed, the residents describe the limited step they chose in their own words. Candy hears the current decision now; he does not remember the earlier discussion or claim to have influenced it.
 
-Kiran's paving report remains separate from the layout review. The residents remember that the visible uneven edge was reported without a cause being invented. No inspection or repair is declared complete. The residents agree that a surface concern should go through the appropriate responsible channel rather than being folded into a discussion about where the bench belongs.
+The paving report remains separate from the layout review. The visible uneven edge was reported without a cause being invented. No inspection or repair is declared complete. A surface concern belongs with the appropriate responsible channel rather than a discussion about where the bench belongs.
 
 If Deepa is known and present, she says the open patch has been useful because it has not been given a fixed purpose.
 
-The noticeboard cover remains a separate practical question. The rain has shown why it would be useful, but nobody has volunteered to build, buy or maintain one. Devika does not add a name to the note. Ananya does not turn the drawing into a work order. Meera does not treat a photograph as a record of consent.
+The noticeboard cover remains a separate practical question. The rain has shown why it would be useful, but nobody has volunteered to build, buy or maintain one. The note does not assign the work to anyone, a drawing does not become a work order, and photographs are not treated as evidence of consent.
 
 A brief disagreement follows about how long the temporary arrangement should remain in place. One resident would prefer to stop discussing it and leave the bench alone. Another thinks the first week after a change is not enough to understand how it behaves in different weather. They listen to each other without pretending the difference has disappeared.
 
@@ -5618,15 +5618,15 @@ The resident who wants to stop adjusting it says that people need to be able to 
 
 **MEERA, if present:** I can keep the photographs as a record of these dates. If something changes later, we can compare it. I won't use them to say everyone agreed.
 
-Ananya looks once more at the current arrangement, then closes her notebook. She says she is comfortable keeping the limited adjustment for now, provided the note does not imply that every concern has been settled. Devika agrees to keep the wording short and factual.
+The residents look once more at the current arrangement. They are comfortable keeping the limited adjustment for now, provided the note does not imply that every concern has been settled. The wording stays short and factual.
 
-A passerby stops near the noticeboard and asks whether the bench is staying in its current position. Devika answers that it is the temporary arrangement the residents are trying at the moment, not a permanent decision. The passerby looks towards the bench, nods and says they only wanted to know where there would be room to sit. They continue across the square without joining the conversation.
+A passerby stops near the noticeboard and asks whether the bench is staying in its current position. One of the residents answers that it is the temporary arrangement they are trying at the moment, not a permanent decision. The passerby looks towards the bench, nods and says they only wanted to know where there would be room to sit. They continue across the square without joining the conversation.
 
-Nobody treats the question as a new objection. It is simply someone using the information that has been left for them. Ananya says that is what the note is for: a person should be able to understand what is happening without needing to find one of the residents. Meera says she will not photograph the passerby or turn the exchange into evidence that the wording works for everyone. It is one ordinary question, answered once.
+Nobody treats the question as a new objection. It is simply someone using the information that has been left for them. The answer is simple: the note should help a person understand what is happening without needing to find one of the residents. Nobody photographs the passerby or turns the exchange into evidence that the wording works for everyone. It is one ordinary question, answered once.
 
-The resident who preferred the earlier bench position asks whether the note should mention that the bench can be moved back. Devika says the note should not try to predict every possible change. It only needs to describe what is in place now and make clear that it is temporary. If a specific problem appears, the residents can discuss it then.
+One resident asks whether the note should mention that the bench can be moved back. Another says the note should not try to predict every possible change. It only needs to describe what is in place now and make clear that it is temporary. If a specific problem appears, the residents can discuss it then.
 
-Ananya agrees. She does not want the wording to become a list of hypothetical problems that makes the square sound harder to use than it is. The arrangement can remain simple while the residents stay honest about what they have not decided. Meera says that is a better record than a photograph with a long explanation attached.
+The residents agree. They do not want the wording to become a list of hypothetical problems that makes the square sound harder to use than it is. The arrangement can remain simple while the residents stay honest about what they have not decided. A plain note is a better record than a photograph with a long explanation attached.
 
 The resident who preferred the original position says they can live with the temporary version while it remains easy to change.
 
