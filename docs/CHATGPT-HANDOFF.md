@@ -2357,3 +2357,11 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - **Target gap:** shortest route remains **16,841 words** below the 72,000-word minimum. The approved 72,000–86,400-word Chapter Two target remains unmet. No timed story-only playthrough exists, so no 5–6 hour runtime claim is made.
 - **Recent narrative work:** C2-37 Tara collaborative authorship, C2-24 child-led square play and C2-54 Kavya's baking craft. These remain inside existing scenes; no new NPCs, locations, schedules, player choices, flags, tasks, systems or Candy responsibilities.
 - **Next:** continue Chapter Two only, one chapter at a time. Preserve seven major choices, resident-presence/knowledge gates, optional-scene status, schedules and responsibility boundaries. Do not pad, start Chapter Three, review systems, coordinate with Mira unless she communicates first, merge/rebase, or claim APK/runtime validation.
+
+
+## Current execution checkpoint — 28 December 2026 (C2-59)
+
+- Latest screenplay commit: `064cb407c6623b13315dda71213c93ba57d29f98`, which consolidates 1,165 characters of repeated freelance-scope explanation in C2-59. Meera's client acceptance, concern about future work and separate personal monsoon photography thread remain.
+- Verify #2914 passed on the previous branch head `a51f8c7fb1f686d0daf6f8e7f5dd8ca414ddaa3a`: story/relationship validation, 729/729 tests, TypeScript and Vite production build passed. It does not verify the newer C2-59 edit.
+- The previous exact screenplay parser output, before this trim, was 54,052 shortest / 54,113 representative / 54,240 longest. Treat those figures as superseded for the current screenplay; recount after exact-head verification.
+- PR #283 remains open, draft and unmerged. Continue Chapter Two only; no Chapter Three, system review, Mira coordination, merge or rebase.
