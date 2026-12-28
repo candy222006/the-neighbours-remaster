@@ -158,6 +158,9 @@ test("C2-84 Ajji's drawer remark follows the C2-62 book location", () => {
   assert.ok(closing.includes("If I attended C2-62, **AJJI:** Good. It was taking up space in the drawer."));
   assert.ok(closing.includes("If I missed C2-62, **AJJI:** Good. Now you'll know where to find it."));
   assert.ok(!closing.includes("**AJJI:** Good. It was taking up space in the drawer.\n"));
+  assert.ok(closing.includes("If Candy attended C2-62, the childhood book memory may be recalled and the book is retrieved from the drawer"));
+  assert.ok(closing.includes("If he missed C2-62, omit the memory callback and retrieve the book from the bag"));
+  assert.ok(closing.includes("In either path, he moves it onto the shelf."));
 });
 
 
