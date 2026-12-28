@@ -2290,7 +2290,7 @@ She has seen children move away when someone needs to pass with a bag. They do n
 
 She does not speak for every child. Some want to sit; some want to run; some only pass through with an older family member. A single plant or bench cannot solve all those needs.
 
-She takes the school folder back and opens it to a page with a few notes. One is about children having room to make choices. Another is about adults asking questions before deciding what a space is for. She does not show Candy the whole folder; it is her work, and she has not finished it.
+She takes the school folder back and opens it to a page with a few notes. One is about children having room to make choices. Another is about adults asking questions before deciding what a space is for. She does not show Candy the whole folder; it is her work, and she has not finished it. She has also kept a few drawings the students made after she asked them to sketch a place where they like to wait. One child drew the tree much larger than the bench; another left the open patch blank and wrote that it was where games could change. Deepa says the drawings are not a survey and cannot speak for every child. They have simply reminded her to ask what people use the space for before deciding what should be added.
 
 **CANDY:** Do you think the square needs a garden?
 
@@ -2324,36 +2324,6 @@ She says she will come to the trial if her schedule allows, but she does not wan
 
 The school folder stays on the table. Deepa has work to finish, and she returns to it. The two pots remain on the veranda, where she can care for them herself.
 
-
-Deepa says she has seen people try to solve the shade problem by moving the bench, but that only changes where the sun reaches it. The tree is not going to move, and she does not want anyone to cut branches just to make one seat more comfortable. She has watched the shadow move across the ground for several mornings. The useful question is not where the bench looks best at one moment; it is where people can sit without narrowing the path when the shade changes.
-
-She takes a small scrap of paper and draws the veranda as a rough rectangle. One side is the wall, one is the open edge, and the two pots are small circles. She marks where the light falls now, then adds an arrow for where it will move later. The drawing is not a plan for the square. It is a way of explaining why a fixed arrangement can feel different after an hour.
-
-**DEEPA:** If I put a pot here, it looks lovely in the morning. By afternoon, somebody has to walk around it. Then the plant becomes the problem, even though it was meant to make the place nicer.
-
-I ask whether she would prefer no plants in the square at all.
-
-**DEEPA:** I wouldn't say that. I like plants. I just don't want to volunteer everybody's time because I like them.
-
-She says she can enjoy looking after the pots at home because she chooses when to water them and where to put them. A shared space is different. If a plant is placed there, someone has to notice when it dries out, someone has to carry water, and someone has to decide what happens if it grows wider than expected. Those tasks may sound small, but they still belong to a person.
-
-She has seen arrangements begin with enthusiasm and fade when the person who started them becomes busy. Nobody means to abandon the work. The trouble begins when everyone assumes somebody else will notice.
-
-**DEEPA:** I can bring a cutting if someone asks. I can't promise to look after a whole row of plants outside my house.
-
-She says this without defensiveness. She is not withdrawing from the neighbourhood; she is being honest about the amount of time she can give. She would rather offer one small thing she can actually do than agree to a bigger arrangement and disappoint people later.
-
-I ask whether the children would like more room to play.
-
-**DEEPA:** They would. But they don't all play the same game. Kabir wants to build things. Other children want to run. Sometimes they want to sit and draw. If we mark every part of the ground for one purpose, we make it harder for them to change their minds.
-
-She folds the paper and puts it beside the school folder. She has not drawn a final layout or asked me to carry the idea to the residents. The observation is hers, and she can decide whether to mention it when the others discuss the trial.
-
-A small sound comes from inside the house. Deepa glances towards the doorway, then checks the time. She has a few things to finish before the next part of the day. She moves the pots back from the edge and leaves enough room for someone to pass with the folder.
-
-**DEEPA:** That's the sort of space I mean. Not empty because nobody is allowed to use it. Empty enough that people can use it differently.
-
-She picks up the tumbler and carries it inside. The paper remains on the table for a moment before she slips it into the folder. She has not taken responsibility for the square. She has made one practical concern easier to explain: shade matters, but so do the path, the changing light and the people who would have to maintain anything placed there.
 
 **Continuity and consequence:** Deepa's perspective is part of the mainline route. It does not create a gardening rota, assign her maintenance of the square or guarantee that a plant will be donated. Any later reference to a cutting requires a separate explicit offer and acceptance. Kabir's model and the children's use of the square remain distinct from adult layout decisions.
 
@@ -3362,38 +3332,6 @@ Before I leave, her phone lights up once more. She glances at it, sees no new me
 
 She returns to the notebook, not to the client's message. The work is still there, but it can wait until the time she chose for it.
 
-
-Devika says the message is not the problem by itself. The problem is that it arrived after she had already decided when to finish the review. If she opens the document now, she may spend another hour trying to answer a question that cannot be answered properly until she checks the surrounding clauses.
-
-**DEVIKA:** I can be responsive without being permanently available. Those are different things.
-
-She shows me the sentence she has highlighted, keeping the client's name and document details turned away. The requested change looks small when read alone. In the paragraph above it, however, the same phrase has a defined meaning. If she changes the sentence without checking the rest of the document, the wording could become inconsistent.
-
-I ask whether the client knows that.
-
-**DEVIKA:** They may not. That's why they're asking me. It doesn't mean I have to answer before I've checked it.
-
-She explains that professional work often looks like a series of small questions from the outside. A person sees one sentence and wants to know whether it can be changed. The answer may depend on a definition several pages earlier, or on a promise made in another section. A quick yes can create more work later, especially if the client assumes the change has been reviewed in context.
-
-She writes a short acknowledgement on a blank page: she has received the message and will review the point in the morning. She reads it once, removes a phrase that sounds overly apologetic, and sends it. It is not a legal opinion or a final answer. It tells the client when they can expect a considered response.
-
-**DEVIKA:** That's enough for tonight. They know I haven't ignored them. I know I haven't agreed to something I haven't checked.
-
-She closes the laptop, but leaves the notebook open. There is one line on the page for tomorrow's work. She writes the client's name in the margin, then underlines the time she plans to review the document. She does not put the message at the top of the list simply because it arrived last.
-
-I ask whether it is difficult to stop thinking about a document once she has opened it.
-
-**DEVIKA:** Sometimes. Especially when I know exactly where the question is. But if I keep working because I don't want to stop, I start making tired decisions and calling them efficient.
-
-She says she has learned to distinguish a real deadline from the feeling that a message should be answered immediately. Some work genuinely cannot wait. Some work can wait until she has the full context and a clear head. Treating every request as urgent makes it harder to recognise the difference.
-
-The room feels quieter once the screen goes dark. Devika asks whether I have eaten. I say I have. She offers tea, and I accept. She does not turn the evening into a work discussion again.
-
-Before I leave, her phone lights up once more. She glances at it, sees no new message and leaves it where it is.
-
-**DEVIKA:** Tomorrow is soon enough.
-
-She returns to the notebook, not to the client's message. The work is still there, but it can wait until the time she chose for it. The boundary is not a wall between her and other people. It is a way to give them an answer she can stand behind.
 
 **Continuity:** This is a personal work-boundary scene, separate from Devika's shared-space wording in C2-43. Do not make Candy responsible for managing her client, create a new client character, imply a legal emergency or grant Devika authority over the neighbourhood agreement. Devika independently decides to acknowledge the message and review the document tomorrow; Candy's conversational response changes tone only and creates no hidden player choice or professional obligation.
 
