@@ -70,7 +70,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Sat 20 Jun, evening | C2-58 | Nayak home; Rohan | Earlier choice about a future group invitation; C2-26 later shows a more relaxed game with Candy. |
 | Sun 21 Jun, morning | C2-45 | Nayak home; Kavitha and Sandeep | Family availability and a written note; they check whether either can collect Tara after rehearsal without promising before checking work or her preference. |
 | Sun 21 Jun, afternoon | C2-54 | Kavya's Bakery; Kavya | Small-batch craft decision through a monsoon shower; she reads the dough and customer wait without promising an exact time. |
-| Sun 21 Jun, evening | C2-57 | Grandparents' home; Lakshmi and Nandini by phone | Mainline family conversation about the longer stay; distinct from optional multi-stage calls, no visit date promised. |
+| Sun 21 Jun, evening | C2-67 | Lakeside gathering area; Candy, Ajja, Ajji; neighbours only if known and present | Established Lake Lights Evening; quiet family outing and public gathering, separate from the ordinary C2-55 lake walk. |\n| Tue 30 Jun, evening | C2-57 | Grandparents' home; Lakshmi and Nandini by phone | Mainline family conversation about the longer stay; distinct from optional multi-stage calls, no visit date promised. |
 | Mon 22 Jun, morning | C2-42 | Shetty home; Deepa | Her school-administrator perspective on student work and permission, alongside shade and children's use; no maintenance duty. |
 | Mon 22 Jun, afternoon | C2-25 | Noticeboard; Candy | Written update carries Devika's revised wording and the availability note; absence is not consent. |
 | Mon 22 Jun, evening | C2-44 | Shetty home; Kiran | Distinguish observation, report and professional inspection. |
@@ -558,3 +558,11 @@ The campaign window now runs Monday 15 June–Sunday 5 July 2026, with C2-14 clo
 - **C2-64 — The lane without lights:** Monday 29 June evening at the grandparents' veranda and lane. A brief power cut provides a one-off ensemble glimpse. It is not an emergency or recurring event. The C2-20 model callback is gated by actual attendance.
 
 Do not let C2-65's festival replace the existing festival activity, and do not convert C2-66 into a daily monitoring obligation. The remaining third-week scenes must deepen consequences and character lives without adding filler or duplicating prior beats.
+
+
+## Established festival scenes and third-week continuity — 28 December 2026
+
+- **C2-67 — A lake full of small lights:** Sunday 21 June evening at the lakeside gathering area, using the existing Lake Lights Evening. The scene is a quiet outing with Ajja and Ajji; neighbours appear only when already known and naturally present. Lamps remain set back from the water and the walking path stays clear. This is distinct from C2-55's ordinary lake walk. C2-14 recalls the outing only if Candy attended C2-67.
+- **C2-57 — A call that isn't a report:** moved from Sunday 21 June evening to Tuesday 30 June evening, making room for the established Lake Lights Evening. Its content remains a family call, not an event or task. Amma and Nandini retain independent plans; the course decision remains Nandini's.
+
+Both festival scenes use existing calendar events and do not invent a new festival or replace the existing festival activities. The third-week sequence now has C2-66 as the first follow-through to C2-28, C2-64 as a one-off neighbourhood power cut, and C2-57 as a later family check-in.
