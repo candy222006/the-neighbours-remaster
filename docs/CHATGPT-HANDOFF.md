@@ -2085,3 +2085,6 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - Latest screenplay commit: `42304dfd23da74ebec2bceb35472a49da206527f`.
 - Exact-head Verify game #2564 was queued for `42304dfd...` when this update was recorded. Do not claim it passed until the run completes. Verify #2561 on the immediately preceding screenplay commit `52023d0270aef693c94db375e2d552d346ff6f91` was still in progress.
 - The selected player-route count remains unverified. Do not quote the raw screenplay total or older 39k–51k estimates as a current route count. The parser must account for the 40 required entries, seven major choices, mutually exclusive callbacks, presence-gated C2-01/C2-12 dialogue, the C2-28 afternoon segment only, and all author/continuity exclusions.
+
+- Additional C2-24 expansion: 239 words showing the unnamed children adapting their own game around the square's shared use. It does not give a child authority over the residents' decision or add a named NPC, task, flag or schedule.
+- Latest screenplay commit after that addition: `c2acfb695ef2be063bca64cd836db1339f601bec`. Verify #2564 passed on the immediately preceding screenplay commit `42304dfd23da74ebec2bceb35472a49da206527f`; exact-head verification for `c2acfb69...` is pending.
