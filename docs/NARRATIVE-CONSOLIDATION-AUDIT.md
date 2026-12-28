@@ -1,3 +1,11 @@
+## C2-14 closing reflection knowledge safety — 28 December 2026
+
+Removed unconditional references to Ajja's lake walk, Ajji's market decisions and shopkeepers' familiarity, since those specific observations depend on scenes Candy may have missed. Replaced them with a general reflection that does not claim he witnessed those details. The explicit attendance-gated callbacks remain.
+
+No new route or flag. Net −19 tokens; route figures are arithmetic updates, not a fresh parser run.
+
+---
+
 ## C2-14 Nandini course knowledge gate — 28 December 2026
 
 The closing summary no longer assumes Candy knows about Nandini's course if he missed C2-57. A new attendance-gated callback preserves the actual state from the call: she was comparing the course with her available time and had not enrolled. It does not invent a later decision.
