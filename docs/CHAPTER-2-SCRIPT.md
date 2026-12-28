@@ -1882,6 +1882,8 @@ I walk towards the green path and look back once. The square remains somewhere t
 **Cast:** Kiran; Devika's written wording note may be present, but Devika is not physically in the scene.  
 **Mainline role:** Apply Kiran's earlier professional boundary to one specific report. This is a practical follow-through, not another introductory explanation of inspection and maintenance.
 
+**First-meeting recovery:** If Candy has not met Kiran because C2-44 and C2-20 were both missed, he introduces himself before discussing the photograph: **KIRAN:** I'm Kiran Shetty. I live here with my family. I don't think we've properly met. Set the existing `met-kiran-shetty` flag and first-meeting memory. Do not repeat the introduction if Candy already knows him.
+
 Kiran has returned from a site visit. His work bag is beside the chair, and a rolled drawing is tucked under one arm. A photograph is open on his phone.
 
 It shows one paving stone near the edge of the square. The angle is close enough to show that the surface is uneven, but it does not show what lies beneath it.
@@ -6272,6 +6274,8 @@ He says it as though that is the best part. The model can change because he is s
 **Cast:** Kiran and Candy. Deepa and the children are not assumed present.  
 **Mainline role:** Give C2-21 a concrete but limited follow-through. The report is acknowledged by the responsible channel, but no inspection result or repair is invented. Kiran's professional boundary remains intact.
 
+**First-meeting recovery:** If Candy has not met Kiran because C2-44, C2-20 and C2-21 were all missed, he introduces himself before showing the reply: **KIRAN:** I'm Kiran Shetty. We haven't met properly. Set the existing `met-kiran-shetty` flag and first-meeting memory. Do not repeat the introduction if Candy already knows him.
+
 Kiran is at the table with his phone beside a folded drawing. He has finished a call and is reading a short message. When he notices me, he turns the screen down before speaking.
 
 **KIRAN:** I heard back about that paving report.
@@ -6341,13 +6345,17 @@ I leave the house with the same information he has: the concern was received, an
 **Cast:** Candy; Ananya, Meera and Devika only if each is already known and naturally present. Nikhil is at work behind the counter.  
 **Mainline role:** Give the adult neighbours a brief social moment outside the shared-square discussion and their professional lives. This is not a meeting, group project or romance milestone. Each person arrives and leaves on her own schedule.
 
+**First-meeting recovery:** If Candy missed C2-52, Nikhil introduces himself as the owner of Corner Café before the table exchange. Do not imply he recognises Candy or knows his usual seat. No persistent route flag is needed; this is the first introduction in this encounter.
+
 The café is quiet enough that I can hear the cups being set down behind the counter. The morning crowd has thinned, leaving a few people at the window tables and one person reading near the wall.
 
-Nikhil recognises me and gives a small nod as he places a glass of water on the table.
+If I attended C2-52, Nikhil recognises me and gives a small nod as he places a glass of water on the table.
 
 **NIKHIL:** Same table?
 
-I say yes. He leaves me to settle in and returns to the counter.
+If I missed C2-52, he uses the first-meeting introduction above and asks whether I would like the window table. Do not imply he recognises me.
+
+I choose a seat. He leaves me to settle in and returns to the counter.
 
 I have only just opened the menu when Ananya comes in. If she is known to me, she greets me with a familiar smile and asks whether the seat opposite is free. If she is not known, she remains an unnamed customer in the background and no conversation is forced.
 
@@ -6445,6 +6453,8 @@ When I leave, the envelope is gone with Meera, the book with Devika and the note
 **Location:** Nayak home, dining area.  
 **Cast:** Sandeep and Candy. Kavitha, Rohan and Tara are not assumed present.  
 **Mainline role:** Show Sandeep's own professional judgement and family rhythm outside the schedule conversation in C2-45. His work is about people and timing, not simply moving things as quickly as possible.
+
+**First-meeting recovery:** If Candy has not met Sandeep because C2-45 was missed, Sandeep introduces himself before explaining the delivery delay: **SANDEEP:** I'm Sandeep Nayak. I manage the logistics business from here. We haven't properly met. Record the ordinary first-meeting memory in his existing resident acquaintance record. Do not create a new persistent route flag or romance route. Omit the introduction if Candy already knows him.
 
 Sandeep has a laptop open at the dining table and a small notebook beside it. A route sheet is visible on the screen, with several delivery windows marked in different colours. He is speaking quietly on the phone when I arrive.
 
