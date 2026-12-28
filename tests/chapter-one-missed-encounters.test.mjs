@@ -329,7 +329,7 @@ test('Thursday rain route completes shopping before the Devika encounter and hom
   assert.match(chapterOneStory['thursday-homecoming'].text, /smaller jaggery packet was out of stock/i);
   assert.doesNotMatch(chapterOneStory['thursday-homecoming'].text, /folder slipped from her tote|Devika/i);
   assert.ok(chapterOneStory['thursday-home'].choices.some(choice => choice.next === 'thursday-devika-story'));
-  assert.match(chapterOneStory['thursday-devika-story'].text, /ದೇವಿಕಾ ಮೆನನ್/);
+  assert.match(chapterOneStory['thursday-devika-story'].text, /Devika Menon/i);
   assert.equal(chapterOneStory['thursday-quiet'].next, 'thursday-end');
 });
 
@@ -354,7 +354,7 @@ test('Tuesday homecoming does not claim Candy heard the tea-stall regulars when 
 test('Thursday shopping list is prepared before every route reaches the market', () => {
   const choices = chapterOneStory['thursday-morning'].choices;
   assert.deepEqual(choices.map(choice => choice.next), ['thursday-market', 'thursday-list', 'thursday-route']);
-  assert.match(chapterOneStory['thursday-morning'].text, /List ಬರೆದು ಇಟ್ಟಿದ್ದೀನಿ/i);
+  assert.match(chapterOneStory['thursday-morning'].text, /List baredu ittiddiini/i);
   assert.match(chapterOneStory['thursday-morning'].text, /small bunch of coriander/i);
   assert.equal(chapterOneStory['thursday-list'].next, 'thursday-market');
   assert.match(chapterOneStory['thursday-list'].text, /reads it back: coffee powder, jaggery, mustard seeds and a small bunch of coriander/i);
