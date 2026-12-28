@@ -2432,3 +2432,10 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - Latest screenplay commit: `47808a7d1569e791ea1b930387e690ed910d776e`. Exact-head CI and route recount pending. Prior route counts are stale after C2-29 and C2-25 edits.
 - Recent edits in this chronological batch: C2-29 (-1,047 chars), C2-25 (-1,240 chars), C2-46 (-729 chars), C2-52 (-794 chars), plus C2-63 optional-window correction. No choices, cast, locations, schedule, flags, tasks or systems added.
 - Continue Chapter Two chronologically. No Chapter Three, systems review, Mira coordination, merge, rebase or APK work.
+
+
+## Chronological schedule correction — C2-63 unscheduled — 28 December 2026
+
+- The earlier proposed Monday 22 June evening for optional C2-63 was invalid: C2-44 occupies that same player period at Shetty home. A complete check shows every remaining Monday/Wednesday/Friday evening in Chapter Two is occupied by required mainline scenes: C2-29 (15 Jun), C2-61 (17 Jun), C2-48 (19 Jun), C2-44 (22 Jun), C2-20 (24 Jun), C2-21 (26 Jun).
+- Correct state: C2-63 has **no approved Chapter Two slot**. It remains optional, screenplay-only, unscheduled and excluded from the 40-entry route count. Do not displace a mainline scene, higher-priority Meera arc or legacy C2-05. The script and route matrix now agree.
+- No runtime event, schedule, flag or route gate changed. Latest screenplay commit: `1f8bad82388f56cb712ba92d4bf13b42f6ee4941`; latest route-matrix commit: `7f918f0da0ff5226e1834985de406c942a63b545`. Exact-head CI and current route count pending.
