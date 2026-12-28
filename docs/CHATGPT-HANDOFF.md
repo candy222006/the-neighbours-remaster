@@ -1,3 +1,9 @@
+## Narrative consolidation audit update — 29 December 2026
+
+- Added the speaker/narration attribution principle and the scope of this editorial pass to `docs/NARRATIVE-CONSOLIDATION-AUDIT.md`.
+- Audit commit: `2111b56746f7b2845414482f888eb21cd3d9a674`.
+- The next remaining candidate pass should inspect the longer Friday family-call scenes and any remaining mixed character/action beats, then continue the full chronology, route-accessibility and prose-quality audit. Do not treat the current attribution pass as complete Chapter One sign-off.
+
 ## Sunday optional-neighbour and family dialogue pass — 29 December 2026
 
 - Corrected Sunday family outing/home scenes, relationship callbacks, optional visits to Ananya/Meera/Devika, family video-call exchanges, and personal-topic follow-ups so multi-speaker/action beats use narration rather than a misleading single character speaker label.
