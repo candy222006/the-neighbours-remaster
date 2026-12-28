@@ -1,3 +1,7 @@
+## Chapter Two editorial status — 28 December 2026 (C2-45 second repetition correction)
+
+A further read of C2-45 found one remaining duplicate paraphrase of Kavitha's student-observation/lesson-adjustment exchange. It was consolidated to the concrete decision to move the student's photograph ahead of the textbook diagram and leave room for the class to question the example. No new scene, choice, schedule, character or runtime contract was added. Screenplay commit `7d9c90d31c828d6b8a729d2a50d85a602052fefe` requires exact-head verification and a fresh route count. The earlier #2902 count is not current after this edit.
+
 # THE NEIGHBOURS — Long-form Narrative Campaign Architecture
 
 ## Campaign-wide writing directive — 27 December 2026 (first-draft benchmark met; normal route still expanding)
