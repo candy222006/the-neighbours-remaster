@@ -1663,45 +1663,29 @@ Isha asks what I notice first when I stand a few steps back. The heading is easy
 
 She takes a few steps back along the path and holds the page at about eye level. From there, the diagram loses detail. The route line is too thin, and the words beneath the heading look like one block.
 
-She explains that visual communication is not only making a page attractive. It is deciding what a person sees first, what they can understand quickly and what they might mistake for something else. A large heading can make a notice look official even when it is only describing a temporary trial. A decorative border can make a page feel finished before the information is ready.
+She explains that visual communication is not only making a page attractive. The reader needs to see what is temporary, what the route is and what remains undecided. A large heading can make a draft look official; a decorative border can make unfinished information feel settled.
 
 **ISHA:** If I make it look too final, people may think the decision is final. The design can accidentally say something the words don't.
 
-She asks which missing detail would make the notice hardest to use. She also asks whether the wording should say that residents will maintain the square, or whether it should stay with the smaller request about keeping the route clear.
-
-I look at the page from the path again. The route line is the part that disappears first, so I tell her it needs to be easier to see. The contact box is also still empty.
+She asks what I notice first from the path. The heading is clear, but the route line is too thin and the contact box is empty.
 
 **CANDY:** The diagram should show where the bench is during the trial. And if there isn't a contact route yet, the page should say that instead of leaving a blank box.
 
-**ISHA:** That gives me two real edits. I can make the route line clearer. I can't invent the person who receives comments.
+**ISHA:** Two real edits. I can make the route clearer. I can't invent the person who receives comments.
 
-She thickens the route line, moves *temporary* closer to the heading and removes the empty contact box. In its place, she writes that residents are still deciding how comments can be received. The review date remains marked as awaiting confirmation. She also replaces the broad maintenance sentence with the narrower request to keep the walking route clear; Devika's note stays beside the draft so nobody mistakes a report for a repair promise.
+She thickens the route line, moves *temporary* closer to the heading and removes the empty contact box. In its place, she writes that residents are still deciding how comments can be received. She also replaces the broad maintenance sentence with the narrower request to keep the walking route clear; Devika's note remains beside the draft so nobody mistakes a report for a repair promise.
 
-Isha removes a decorative border and prints the revised page in two sizes. She pins the larger version to the board and holds the smaller one beside it. She asks me to read both from the distance of someone passing by. The heading and temporary status are clear, but the route line disappears where it crosses the bench. She thickens that section and moves its label to the side.
-
-The smaller version takes less space, but the route and status are harder to distinguish. The larger version is easier to read, while the sentence about the undecided comment process still needs to be noticed.
-
-**ISHA:** That's the part people will want when something goes wrong. I can make the sentence visible. I still can't invent a contact route.
-
-I look at the wording. It is better than an empty box because it tells someone the question has not been forgotten.
-
-**CANDY:** I'd say plainly that the residents are still deciding. A blank space looks like an error.
-
-**ISHA:** Beda. No name, no phone number, no imaginary group chat.
-
-She compares both sizes from the edge of the path. The larger version takes more room, but its route line and temporary status remain legible. The smaller one fits neatly but loses those details at a glance.
+Isha prints the revised page in two sizes and pins the larger one to the board. From the path, the heading and temporary status are clear, but the route line fades where it crosses the bench. She thickens that section and moves its label to the side. The smaller version takes less room, but its route and status are harder to distinguish.
 
 **ISHA:** The page doesn't have to look elegant from here. It has to make sense to the person who sees it for five seconds.
 
-She chooses the larger version for the trial notice and keeps the smaller one in her folder as a reference. The decision is based on reading distance, not on which page looks more finished on the table.
+She chooses the larger version for the trial notice and keeps the smaller one in her folder as a reference. The choice is based on reading distance, not on which page looks more finished on the table.
 
 I ask whether she is happy with it now.
 
 **ISHA:** I'm happier with the reading order. The content still has questions. That's not a design failure.
 
-She explains that she could make the page look polished in another hour, but polishing the wrong information would only make it harder to change later. She is learning to separate a layout that is ready to be reviewed from a layout that is ready to publish.
-
-**ISHA:** I've been trying to make the notice readable from the entrance without turning it into a warning.
+She could polish the page for another hour, but that would only make the wrong information harder to change. She leaves the review date awaiting confirmation and keeps the comment process honest rather than filling the space with a name or number that nobody has agreed to provide.
 
 She leaves the revised draft for the residents to review. She does not present it as a final notice or claim the contact method has been settled. Devika can check the wording later; the residents still own the decision about how they want to receive comments.
 
