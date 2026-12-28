@@ -408,7 +408,7 @@ The following mechanical counts are useful for comparing authored scale. They ar
 | Chapter | Current screenplay scene-body estimate | Basis |
 |---|---:|---|
 | One | **5,993 shortest declared path; 13,576 longest declared path** | 274-beat structural graph audit after prologue integration; longest path remains theoretical because positive-flag eligibility is not simulated |
-| Two | **47,827 provisional mechanical scene-body words** | 40 screenplay-designated main-story units after C2-62 and mainline dialogue consolidation; excludes optional/alternate scenes. This is an all-body inventory, not a selected player route. |
+| Two | **53,342 provisional mechanical scene-body words** | 40 screenplay-designated main-story units after C2-62 and mainline dialogue consolidation; excludes optional/alternate scenes. This is an all-body inventory, not a selected player route. |
 | Three | 11,019 | 13 designated anchors/closes, including Ananya's room handoff, Meera's publication proof, Isha's usable design proof and Tara/Rohan's full run |
 | Four | 11,395 | 13 designated anchors/closes, including the family visit, Meera's bounded paid assignment, Deepa/Kavitha's school planning and Nandini's project |
 | Five | 6,439 | 10 designated anchors/closes, including the trial review, Kabir's model, open-afternoon preparation/attendance/pack-down, resident review and chapter close |
@@ -774,3 +774,12 @@ The prior 48,181-word mechanical scene-body estimate is superseded. After C2-62 
 The selected-path differential recount, using the prior parser's seven major choices and callback rules, is **45,416 shortest / 45,493 representative / 45,509 longest words** (about 3 h 09 min / 3 h 10 min / 3 h 10 min at 240 wpm). It assumes all 40 mainline units are attended and the full authored cast is available at C2-01/C2-12. Optional C2-04/C2-13/C2-41, author/continuity notes and legacy recovery alternatives are excluded. This is not a mandatory or typical route, a fresh parser run or measured playtime.
 
 The approved 5–6-hour Chapter Two target remains unmet by approximately **26,584 words** at the shortest differential estimate. The overall eight-hour normal-playthrough target remains unverified. A fresh automated route parser and end-to-end editorial read are still required.
+
+
+## Chapter Two narrative and selected-path recount update — 28 December 2026
+
+The latest narrative pass adds **5,515 words** to the previous differential route baseline. The updated estimate is **50,931 shortest / 51,008 representative / 51,024 longest words** (approximately **3 h 32 min / 3 h 33 min / 3 h 33 min** at 240 words per minute).
+
+The additions deepen the existing mainline scenes for Ananya (C2-51), Meera (C2-59), Tara (C2-37), Deepa (C2-42), Devika (C2-53), Rohan (C2-58 and C2-26), Ravi (C2-56), and the shared-space trial (canonical C2-12). They do not add player-facing choices, NPCs, locations, schedules, jobs, chores or new systems. The trial expansion is located in the canonical runtime-anchor screenplay section, not the legacy source scene.
+
+This remains a **differential recount**, not an independent fresh parser run or measured playtime. It adds the selected-path body-word delta to the previous 45,416 / 45,493 / 45,509 baseline, preserving the prior seven-choice and callback assumptions. The 40 required screenplay route entries are counted; optional C2-04/C2-13/C2-41, author/continuity notes and legacy recovery alternatives are excluded. The 72,000-word minimum remains about **NaN words** above the shortest estimate. Chapter Two is not complete. Continue with distinct character and family progression, then run an independent route parser and an end-to-end editorial read.
