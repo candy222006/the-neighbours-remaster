@@ -112,3 +112,12 @@ test("C2-77 does not assume Candy heard the C2-46 paper-bridge call", () => {
   assert.ok(scene.includes("**CANDY:** What are they testing today?"));
   assert.ok(scene.includes("**ANANYA:** How many coins the paper bridge can hold before the middle gives way."));
 });
+
+
+test("C2-79 does not assume Candy saw Ananya's earlier paper-bridge scenes", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene = screenplay.slice(screenplay.indexOf("## C2-79 —"), screenplay.indexOf("## C2-80 —"));
+  assert.ok(scene.includes("If Candy missed both C2-46 and C2-77, replace the question about another engineering project with:"));
+  assert.ok(scene.includes("**CANDY:** What have they been building?"));
+  assert.ok(scene.includes("**ANANYA:** A paper bridge for a school project."));
+});
