@@ -1468,3 +1468,26 @@
 }
 
 .business-staff-status{display:block;margin:5px 0 9px;color:#b9b8ac;font-size:9px;line-height:1.4;letter-spacing:.08em;text-transform:uppercase}
+
+/* Greenway Mall: a small, purposeful town-centre destination. */
+.mall-modal{align-items:center}
+.mall-interior{width:min(820px,100%);max-height:92%;overflow:auto;padding:clamp(16px,3vw,27px);border:1px solid #c4b58b77;background:linear-gradient(145deg,#eee9dc,#d5d8c9);color:#3d453c;box-shadow:0 24px 80px #0009}
+.mall-header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding-bottom:15px;border-bottom:1px solid #8a876d55}
+.mall-header h2{margin:5px 0 7px;color:#414d3f;font:400 clamp(24px,4vw,35px)/1.1 Georgia,serif}
+.mall-header p{max-width:650px;margin:0;color:#666a5a;font:13px/1.55 Georgia,serif}
+.mall-header>button{flex:0 0 38px;width:38px;height:38px;border:1px solid #8a876d66;background:#ffffff70;color:#414d3f;font-size:22px}
+.mall-attractions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+.mall-attractions article{min-width:0;padding:16px;border:1px solid #8c967d66;background:#f4f1e7}
+.mall-attraction-label{color:#788064;font-size:8px;font-weight:900;letter-spacing:.14em}
+.mall-attractions h3{margin:8px 0;color:#425344;font:400 21px Georgia,serif}
+.mall-attractions p{min-height:40px;margin:0 0 12px;color:#62695b;font:12px/1.5 Georgia,serif}
+.mall-attractions strong{color:#596e59;font-size:9px;font-weight:900;letter-spacing:.08em}
+.mall-attractions article:nth-child(n+3){background:linear-gradient(145deg,#f7f4eb,#e8ecdf)}
+.mall-attractions article:nth-child(n+3) h3{font-size:19px}
+.mall-attractions article:nth-child(n+3) p{min-height:36px}
+.mall-atrium-note{padding:13px 15px;border-left:3px solid #82906f;background:#ffffff80;color:#465446}
+.mall-atrium-note strong{font:600 13px Georgia,serif}.mall-atrium-note p{margin:6px 0 0;font:12px/1.5 Georgia,serif}
+.mall-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px;color:#788064;font-size:8px;font-weight:900;letter-spacing:.1em}
+.mall-footer button{min-height:38px;padding:9px 12px;border:1px solid #566d56;background:#566d56;color:#fff9e9;font-size:9px;font-weight:900;letter-spacing:.08em}
+@media(max-width:700px){.mall-attractions{grid-template-columns:1fr}.mall-interior{max-height:94%;padding:13px}.mall-footer{align-items:flex-start;flex-direction:column}.mall-footer button{width:100%}}
+@media(max-height:520px) and (min-width:701px){.mall-interior{max-height:96%;padding:12px 16px}.mall-attractions{margin:8px 0;gap:8px}.mall-attractions article{padding:10px}.mall-attractions h3{margin:5px 0;font-size:17px}.mall-attractions p{min-height:0;margin-bottom:7px;font-size:11px}.mall-atrium-note{padding:8px 10px}.mall-footer{margin-top:7px}}
