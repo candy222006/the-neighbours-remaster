@@ -5141,6 +5141,12 @@ I think about the square. If I completed C2-12 with at least one eligible reside
 
 If I attended the first conversation but missed the later trial, I do not pretend to know which arrangement the residents kept. I remember being present for the beginning and absent from the later decision. If I missed both conversations, the neighbourhood carried on without me, as it should. I do not know every discussion or decision. I only know the square is still part of everyone's ordinary day.
 
+**C2-28 outcome callback — use exactly one path if Candy attended the Sunday review; otherwise omit this block:**
+- **If the residents chose to move the bench slightly:** I remember that the next step was a small, reversible adjustment and another look at the walking route. The seat might lose a little shade, but the residents wanted to see what changed before deciding anything further.
+- **If the residents chose to improve the notice:** The bench stayed where it was. The next step was to make the temporary arrangement easier to understand from the green-path approach, without confusing a visibility problem with a layout problem.
+- **If the residents chose to preserve the open patch:** They left that part of the square unassigned. It could remain useful for passing, pausing or play without being filled just to make the plan look complete.
+- **If the residents chose to wait for more observations:** Nothing new was moved or rewritten. The current arrangement remained temporary while people continued using it in ordinary ways.
+
 The other things I learned are smaller and less tidy. Ajja has a walk he enjoys whether someone joins him or not. Ajji changes what she buys when the market changes, without treating every adjustment as a problem. The shopkeepers remember their regular customers, but they do not need to know everyone's business. People have work that continues after a conversation ends. A room, a drawing, a rehearsal or a photograph can belong to someone without becoming a project for the whole neighbourhood.
 
 If Meera's privacy or consent choices were part of my time here, her photographs have left me paying attention to the people behind an image, not only the frame. Asking before including someone matters as much as choosing what to show.
