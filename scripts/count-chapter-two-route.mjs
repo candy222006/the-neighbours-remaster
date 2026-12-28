@@ -172,10 +172,10 @@ function countRoute(mode) {
   let c243Index = 0;
   let c247Index = 0;
   for (const [id, marker, pattern] of [
-    ["01", "MAJOR PLAYER CHOICE — C2-01", /^\\d+\\. \\*\\*/],
-    ["43", "CHOICE — What should the draft make clear first?", /^- \\*\\*/],
-    ["47", "CHOICE — What should she do with the third print?", /^- \\*\\*/],
-    ["60", "CHOICE — How do you look at the three versions?", /^- \\*\\*/]
+    ["01", "MAJOR PLAYER CHOICE — C2-01", /^\d+\. \*\*/],
+    ["43", "CHOICE — What should the draft make clear first?", /^- \*\*/],
+    ["47", "CHOICE — What should she do with the third print?", /^- \*\*/],
+    ["60", "CHOICE — How do you look at the three versions?", /^- \*\*/]
   ]) {
     const selected = apply(scenes[id], marker, pattern, mode);
     scenes[id] = selected.scene;
@@ -187,9 +187,7 @@ function countRoute(mode) {
   scenes["22"] = apply(
     scenes["22"],
     "C2-43 wording callback — use exactly one path if Candy attended C2-43; otherwise omit this block:",
-    "C2-47 outcome callback — use exactly one path if Candy attended C2-47; otherwise omit this block:",
-    "C2-28 outcome callback — use exactly one path if Candy attended the Sunday review; otherwise omit this block:",
-    /^- \\*\\*/,
+    /^- \*\*/,
     mode,
     c243Index
   ).scene;
@@ -221,7 +219,7 @@ function countRoute(mode) {
   scenes["14"] = apply(
     scenes["14"],
     "C2-28 outcome callback — use exactly one path if Candy attended the Sunday review; otherwise omit this block:",
-    /^- \\*\\*/,
+    /^- \*\*/,
     mode,
     c28.index
   ).scene;
@@ -230,7 +228,7 @@ function countRoute(mode) {
   scenes["14"] = apply(
     scenes["14"],
     "C2-47 outcome callback — use exactly one path if Candy attended C2-47; otherwise omit this block:",
-    /^- \\*\\*/,
+    /^- \*\*/,
     mode,
     c247Index
   ).scene;
@@ -259,9 +257,11 @@ function countRoute(mode) {
     "Consent-method callback — use exactly one path",
     "Isha design-thinking callback — use exactly one path",
     "C2-22 knowledge callback — use exactly one path",
-    "C2-44 callback — use exactly one path",
-    "C2-48 callback — use exactly one path",
+    "C2-28 outcome callback — use exactly one path if Candy attended the Sunday review; otherwise omit this block:",
     "C2-43 wording callback — use exactly one path if Candy attended C2-43; otherwise omit this block:",
+    "C2-44 callback — use exactly one path",
+    "C2-47 outcome callback — use exactly one path if Candy attended C2-47; otherwise omit this block:",
+    "C2-48 callback — use exactly one path",
     "C2-58 callback — display exactly one line",
     "PROLOGUE CONTINUITY — USE ONLY THE RECORDED MOTIVATION"
   ];
