@@ -2669,11 +2669,9 @@ She explains that the group has been trying to make the transition smoother. Eve
 
 She says she used to send a recording only when she thought it was finished. That made feedback feel like a judgement on the whole thing. Now she is trying to share an unfinished section with one clear question, but she is not sure how to do it without making the group listen to every version she has tried.
 
-She plays the first recording again. The pause feels longer when heard alone. The second version sounds cleaner, but the next phrase arrives a little too quickly.
+She plays the first recording again, then the second. In the longer version, there is room to breathe before the next phrase; in the shorter one, the movement feels natural but the entrance arrives sooner.
 
-She places the phone between us and plays each excerpt once more, this time without looking at the screen. I listen for the point where the next phrase begins. In the longer version, there is room to breathe before it arrives. In the shorter one, the movement feels more natural, but the change happens almost before I expect it.
-
-**CANDY:** They don't feel like two different answers. More like two different ways of getting into the same next part.
+**CANDY:** They don't feel like two different answers. More like two ways of getting into the same next part.
 
 Tara looks at the waveform and nods.
 
@@ -2681,21 +2679,13 @@ Tara looks at the waveform and nods.
 
 **TARA:** The pause isn't empty. Someone has to know what to do with it.
 
-She says she has been listening for the length of the gap as if that were the only problem. The group may hear something else: the breath before an entrance, the weight of the previous phrase, or the feeling that one part is waiting for another. She cannot decide those things by staring at the waveform.
+She taps the rhythm once, then lets it stop naturally. The group may hear the breath before an entrance, the weight of the previous phrase or the way one part waits for another. A phone recording cannot tell her how those pieces will fit together.
 
 **CANDY:** You can hear the space. You can't hear what the others will do with it until they're there.
 
-Tara nods and taps the rhythm once more, then lets it stop naturally.
-
 **TARA:** That's why I want to bring both. Not because I can't choose, but because the question changes when everyone is playing.
 
-**TARA:** If I make it longer because I want room, I might be taking room away from somebody else. If I shorten it because I want the whole thing to move, someone may not get the breath they need.
-
-She says that the group has become better at telling one another when something feels difficult, but it is still easy to hear a suggestion as criticism when everyone has spent time practising. She does not want to arrive with a recording that sounds like a finished instruction. She wants to bring something they can try together.
-
-I ask whether she usually notices these things while they are playing or only afterwards.
-
-**TARA:** Both. Sometimes I feel it in the room and can't explain it until I hear the recording. Other times the recording sounds fine, and then the whole thing feels crowded when we're together.
+She says she wants to bring unfinished material without making the group feel that they are judging a finished performance. The question should be small enough for everyone to test together.
 
 She scrolls back to the start of the excerpt. The recordings are short enough to compare without replaying the entire piece. She has not written down which one she prefers. Instead, she adds a small note beside the question: *listen to the next phrase, not only the pause.*
 
@@ -2713,9 +2703,10 @@ Tara nods. She writes that question in the folder. She will let the group hear t
 
 **TARA:** I want the group to have a shared version, not one everyone accepts because I've worked on it for too long. I want to be able to say, "This part isn't working for me," and still let someone else have a better idea.
 
-She closes the message draft without sending it. There is no group reply to interpret yet. Both recordings stay in the folder, and she leaves the decision open until the next rehearsal, where the full arrangement can answer a question that a phone speaker cannot.
+She closes the message draft without sending it. Both recordings stay in the folder, with the question she has written beside them. She will let the group hear them in sequence at rehearsal and decide what works when the instruments are together.
 
-She puts the phone down. The recording remains unfinished. The group will hear both versions together, and the next rehearsal will show whether the change works in context.
+She puts the phone down. The recording remains unfinished, but the next step is clear.
+
 
 
 **Continuity:** This is a first mainline rehearsal-process scene. Tara independently decides to bring both versions to rehearsal; Candy's conversational response does not create a hidden choice or friendship flag. It does not establish that the group has chosen a final arrangement. C2-37 remains the later post-trial follow-up where Tara reflects on the group's actual response. No other group member is physically present.
