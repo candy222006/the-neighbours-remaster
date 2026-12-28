@@ -1701,3 +1701,8 @@ Removed a back-to-back duplicate saying the evening would not become another gro
 ## C2-22 notice-design consolidation — 28 December 2026
 
 The Isha-present route was tightened by removing repeated explanations of the notice's legibility and undecided contact route. The scene retains a concrete sequence: diagnose from the reader's position, identify the route line and blank contact box, revise the page, compare two print sizes and choose the larger version for the trial. Isha's authorship and the Candy-only fallback remain intact. No new public communication process or duty is implied. Exact-head verification and route recount remain pending.
+
+
+## C2-55 lake-walk consolidation — 28 December 2026
+
+C2-55 was tightened to reduce repeated explanations of Ajja's casual familiarity with other walkers and his independence from scheduled companionship. The scene retains the woman he knows through repeated encounters, their natural conversation, the uneven-path observation boundary, the bird/water pause and Candy's optional companionship. No new obligation, recurring meeting or route gate was added. Exact-head verification and route recount remain pending.
