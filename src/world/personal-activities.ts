@@ -25,6 +25,44 @@ const activities: Record<string, PersonalActivityEvent> = {
       { label: 'Help organise the supplies and water for everyone.', response: 'You sort the gloves, bags and drinking water so people can take what they need without interrupting the work. A neighbour brings an extra crate from home, and the small group settles into an easy rhythm.', flag: 'ananya-lane-cleanup-supplies' }
     ]
   },
+  'weekend-plant-exchange': {
+    id: 'weekend-plant-exchange',
+    title: 'The weekend plant exchange',
+    category: 'activity',
+    completeFlag: 'weekend-plant-exchange-complete',
+    text: 'The town square has turned into a little open-air plant table. Neighbours have brought cuttings in reused jars, small pots wrapped in newspaper and care notes written on scraps of card. Ananya is helping people compare what they have brought, while Meera photographs a few of the more unusual leaves.',
+    choices: [
+      {
+        label: 'Swap a healthy cutting and share its care notes.',
+        response: 'You compare a couple of cuttings, talk through how much light they need and choose one that should settle well at home. The exchange is small, but the handwritten care note makes it feel like a proper introduction.',
+        flag: 'plant-exchange-cutting-swap'
+      },
+      {
+        label: 'Help arrange the pots and make a simple care guide.',
+        response: 'You help group the plants by the light and water they prefer, then add a few clear labels so people can browse without guessing. Ananya says the table is much easier to use now.',
+        flag: 'plant-exchange-organising'
+      }
+    ]
+  },
+  'meera-photo-walk': {
+    id: 'meera-photo-walk',
+    title: 'A morning photo walk with Meera',
+    category: 'activity',
+    completeFlag: 'meera-photo-walk-complete',
+    text: 'The green path is cool after the night air. Meera checks the light near the water channel, then slows down rather than deciding what the photographs should be before you have looked around. She suggests taking the walk at your own pace and comparing what catches each of your eyes.',
+    choices: [
+      {
+        label: 'Look for reflections, changing light and broad shapes.',
+        response: 'You follow the reflections along the channel and wait for the breeze to settle before taking a few photographs. Meera notices a composition you had almost walked past, and you both spend a moment comparing the way the water changes it.',
+        flag: 'meera-photo-walk-reflections'
+      },
+      {
+        label: 'Focus on small textures and everyday details.',
+        response: 'You notice the rough grain of an old bench, water gathered along a leaf and the worn paint on a footbridge rail. Meera likes that you have found details that would disappear in a wider view.',
+        flag: 'meera-photo-walk-details'
+      }
+    ]
+  },
   'private-time': {
     id: 'private-time',
     title: 'Private Time',
