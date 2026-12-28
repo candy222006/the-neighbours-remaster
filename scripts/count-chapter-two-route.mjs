@@ -179,6 +179,7 @@ function countRoute(mode) {
     scenes["22"],
     "C2-43 wording callback — use exactly one path if Candy attended C2-43; otherwise omit this block:",
     "C2-47 outcome callback — use exactly one path if Candy attended C2-47; otherwise omit this block:",
+    "C2-28 outcome callback — use exactly one path if Candy attended the Sunday review; otherwise omit this block:",
     /^- \\*\\*/,
     mode,
     c243Index
@@ -205,6 +206,15 @@ function countRoute(mode) {
     "PROLOGUE CONTINUITY — USE ONLY THE RECORDED MOTIVATION",
     /^- /,
     mode
+  ).scene;
+
+  // The Sunday review's selected next step is remembered only if Candy attended C2-28.
+  scenes["14"] = apply(
+    scenes["14"],
+    "C2-28 outcome callback — use exactly one path if Candy attended the Sunday review; otherwise omit this block:",
+    /^- \\*\\*/,
+    mode,
+    c28.index
   ).scene;
 
   // Meera's selected consent decision is remembered only if Candy attended C2-47.
