@@ -3627,6 +3627,16 @@ function renderHomeExploration(): void {
   const day = currentWorldDay(state.world);
   const period = currentWorldPeriod(state.world);
   const residentsHere = peopleAt(day, period, 'home', state.flags, state.world.dayIndex);
+  const homePresence = $('#neighbour-home-presence');
+  homePresence.replaceChildren();
+  const presenceLabel = document.createElement('span');
+  presenceLabel.className = 'map-eyebrow';
+  presenceLabel.textContent = 'HOUSEHOLD RIGHT NOW';
+  const presenceSummary = document.createElement('p');
+  presenceSummary.textContent = residentsHere.length
+    ? residentsHere.map(resident => resident.name + ' · ' + (resident.status === 'around' ? 'AVAILABLE' : 'BUSY')).join('  ·  ')
+    : 'No household members are scheduled to be here this period.';
+  homePresence.append(presenceLabel, presenceSummary);
   const storyEvent = getCharacterArcEvent(day, period, 'home', state.flags, state.relationships, state.world.week);
   const storyResidentAvailable = storyEvent && residentsHere.some(person => person.id === storyEvent.character && person.status === 'around');
   const storyResidentId = storyResidentAvailable && storyEvent ? storyEvent.character : null;
