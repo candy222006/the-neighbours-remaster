@@ -71,7 +71,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Sun 21 Jun, morning | C2-45 | Nayak home; Kavitha and Sandeep | Family availability and a written note; neither speaks for absent residents. |
 | Sun 21 Jun, afternoon | C2-54 | Kavya's Bakery; Kavya | Small-batch decision based on the bakery's actual afternoon rhythm. |
 | Sun 21 Jun, evening | C2-57 | Grandparents' home; Lakshmi and Nandini by phone | Mainline family conversation about the longer stay; distinct from optional multi-stage calls, no visit date promised. |
-| Mon 22 Jun, morning | C2-42 | Shetty home; Deepa | Shade, plants and children's use; no maintenance duty. |
+| Mon 22 Jun, morning | C2-42 | Shetty home; Deepa | Her school-administrator perspective on student work and permission, alongside shade and children's use; no maintenance duty. |
 | Mon 22 Jun, afternoon | C2-25 | Noticeboard; Candy | Written update carries Devika's revised wording and the availability note; absence is not consent. |
 | Mon 22 Jun, evening | C2-44 | Shetty home; Kiran | Distinguish observation, report and professional inspection. |
 | Tue 23 Jun, morning | C2-46 | Ananya's home; Ananya | Follow through on the client's room-use problem; a brief personal exchange lets Candy reflect on his own unsettled room without turning it into a design task. |
