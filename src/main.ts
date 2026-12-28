@@ -62,6 +62,7 @@ import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior'
 import type { PetId } from './world/pets/types';
 import { createHarbourState, normaliseHarbourState, restockHarbour, buyHarbourUpgrade, setHarbourPrice, openHarbourDay, getHarbourForecast, HARBOUR_UPGRADES } from './world/harbour-days';
 import { createBattleState, stepBattle, reloadBattleWeapon, battleAliveCount, getBattleRadar, type BattleState, type BattleInput } from './world/last-stand';
+import { createTideboundState, getTideboundProgress, recordTideboundClear, setTideboundLastLevel, stepTideboundState, TIDEBOUND_LEVELS, TIDEBOUND_TILE_SIZE, type TideboundState } from './world/computer-adventure';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS, getComputerNotes, hasLegacyComputerNote, replaceComputerNotes, MAX_COMPUTER_NOTES, MAX_COMPUTER_NOTE_BODY_LENGTH, MAX_COMPUTER_NOTE_TITLE_LENGTH, type ComputerNote, getComputerUserFiles, replaceComputerUserFiles, MAX_COMPUTER_USER_FILES, MAX_COMPUTER_USER_FILE_NAME_LENGTH, MAX_COMPUTER_USER_FILE_CONTENT_LENGTH, type ComputerUserFile, retainComputerTaskFlags } from './world/computer';
 import { COMPUTER_WEBSITES, getComputerWebsite, getComputerWebPage, searchComputerWeb, retainComputerWebReadFlags } from './world/computer-web';
 import { LEARNING_COURSES, evaluateLearningQuiz, getLearningCourse, getLearningCourseProgress, getLearningLesson, retainLearningProgressFlags } from './world/learning';
@@ -2666,9 +2667,9 @@ function restoreSave(raw: string): boolean {
 
     const restoredWorld = reconcileWorldCalendar(normalizeWorldState(candidate.world));
     const rawFlags = Array.isArray(candidate.flags)
-      ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-notebooks:v1:') || flag.startsWith('computer-spreadsheets-state:') || flag.startsWith('computer-email-state:') || flag.startsWith('computer-device-handoffs:v1:') ? 50000 : flag.startsWith('home-keepsake:v1:') || flag.startsWith('phone-photo:') ? 2000 : flag.startsWith('harbour-days-state:') ? 12000 : flag.startsWith('computer-note:') ? 12000 : flag.startsWith('phone-reminder:v1:') ? 512 : flag.startsWith('phone-player-message:v1:') ? 4096 : flag.startsWith('private-time-state:v1:') ? 4096 : 100)))]
+      ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-notebooks:v1:') || flag.startsWith('computer-spreadsheets-state:') || flag.startsWith('computer-email-state:') || flag.startsWith('computer-device-handoffs:v1:') ? 50000 : flag.startsWith('home-keepsake:v1:') || flag.startsWith('phone-photo:') ? 2000 : flag.startsWith('harbour-days-state:') ? 12000 : flag.startsWith('computer-note:') ? 12000 : flag.startsWith('phone-reminder:v1:') ? 512 : flag.startsWith('phone-player-message:v1:') ? 4096 : flag.startsWith('computer-tidebound-progress:v1:') ? 1024 : flag.startsWith('private-time-state:v1:') ? 4096 : 100)))]
       : [];
-    const retainedFlags = retainLearningProgressFlags(rawFlags, retainComputerWebReadFlags(rawFlags, [...rawFlags.slice(0, 500), ...rawFlags.filter(flag => flag.startsWith('phone-reminder:v1:') || flag.startsWith('phone-player-message:v1:') || flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-notebooks:v1:') || flag.startsWith('computer-spreadsheets-state:') || flag.startsWith('computer-email-state:') || flag.startsWith('computer-device-handoffs:v1:') || flag.startsWith('computer-note:') || flag.startsWith('harbour-days-state:') || flag.startsWith('computer-workspace-pin:'))]));
+    const retainedFlags = retainLearningProgressFlags(rawFlags, retainComputerWebReadFlags(rawFlags, [...rawFlags.slice(0, 500), ...rawFlags.filter(flag => flag.startsWith('phone-reminder:v1:') || flag.startsWith('phone-player-message:v1:') || flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-notebooks:v1:') || flag.startsWith('computer-spreadsheets-state:') || flag.startsWith('computer-email-state:') || flag.startsWith('computer-device-handoffs:v1:') || flag.startsWith('computer-note:') || flag.startsWith('harbour-days-state:') || flag.startsWith('computer-workspace-pin:') || flag.startsWith('computer-tidebound-progress:v1:'))]));
     const retainedActivityFlags = retainFestivalActivityFlags(
       rawFlags,
       retainPrivateTimeState(rawFlags, retainPersonalActivityFlags(
@@ -4483,7 +4484,255 @@ function performHomeAction(actionId: HomeHotspot['actions'][number]['id'], hotsp
 function stopBattleArena(): void { if (battleStop) { battleStop(); battleStop = null; } }
 
 function renderComputerArcade(container: HTMLElement): void {
-  renderBattleArena(container, true);
+  stopBattleArena();
+  container.innerHTML = '';
+  const progress = getTideboundProgress(state.flags);
+  const shell = document.createElement('section');
+  shell.className = 'computer-arcade-library';
+  shell.innerHTML = '<div class="computer-arcade-heading"><small>OFFLINE GAME LIBRARY</small><h3>Arcade</h3><p>Choose a game. Your progress stays in this save slot.</p></div><div class="computer-arcade-grid"><article class="computer-arcade-card"><span class="computer-arcade-tag">ACTION · BATTLE ROYALE</span><h4>Last Stand</h4><p>Drop into the arena, gather supplies and outlast eleven opponents.</p><button type="button" data-play-last-stand>PLAY LAST STAND</button></article><article class="computer-arcade-card"><span class="computer-arcade-tag">ADVENTURE · EXPLORATION</span><h4>Tidebound Trail</h4><p>Explore four coastal stages, collect signal markers, avoid tide hazards and reach the beacon.</p><p class="computer-arcade-progress">STAGE ' + progress.unlockedLevel + ' / ' + TIDEBOUND_LEVELS.length + ' UNLOCKED · ' + progress.completedLevels.length + ' CLEARED</p><button type="button" data-play-tidebound>PLAY TIDEBOUND TRAIL</button></article></div>';
+  container.append(shell);
+  shell.querySelector<HTMLButtonElement>('[data-play-last-stand]')!.addEventListener('click', () => renderBattleArena(container, true));
+  shell.querySelector<HTMLButtonElement>('[data-play-tidebound]')!.addEventListener('click', () => renderComputerAdventure(container));
+}
+
+function renderComputerAdventure(container: HTMLElement): void {
+  stopBattleArena();
+
+  const showStageSelect = (): void => {
+    const progress = getTideboundProgress(state.flags);
+    container.innerHTML = '';
+    const shell = document.createElement('section');
+    shell.className = 'tidebound-library';
+    const heading = document.createElement('div');
+    heading.className = 'tidebound-heading';
+    const kicker = document.createElement('small');
+    kicker.textContent = 'OFFLINE COASTAL ADVENTURE';
+    const title = document.createElement('h3');
+    title.textContent = 'Tidebound Trail';
+    const intro = document.createElement('p');
+    intro.textContent = 'Explore each stretch of coast, collect three signal markers and reach the beacon. Avoid the tide pools; a dash can get you out of trouble.';
+    heading.append(kicker, title, intro);
+    shell.append(heading);
+
+    const progressLine = document.createElement('p');
+    progressLine.className = 'tidebound-progress-line';
+    progressLine.textContent = progress.completedLevels.length + ' / ' + TIDEBOUND_LEVELS.length + ' stages cleared · ' + progress.totalMarkers + ' markers collected across ' + progress.runs + ' successful runs';
+    shell.append(progressLine);
+
+    const resume = document.createElement('button');
+    resume.type = 'button';
+    resume.className = 'tidebound-resume';
+    resume.textContent = progress.runs ? 'RESUME STAGE ' + progress.lastLevel : 'START EXPEDITION';
+    resume.addEventListener('click', () => startLevel(progress.lastLevel));
+    shell.append(resume);
+
+    const stageGrid = document.createElement('div');
+    stageGrid.className = 'tidebound-stage-grid';
+    for (const level of TIDEBOUND_LEVELS) {
+      const card = document.createElement('article');
+      card.className = 'tidebound-stage-card';
+      const stageTitle = document.createElement('h4');
+      stageTitle.textContent = '0' + level.id + ' · ' + level.name;
+      const description = document.createElement('p');
+      description.textContent = level.description;
+      const best = document.createElement('small');
+      best.textContent = progress.bestTimes[String(level.id)] === undefined
+        ? (progress.completedLevels.includes(level.id) ? 'CLEARED' : 'NO RUN RECORDED')
+        : 'BEST TIME · ' + Math.floor(progress.bestTimes[String(level.id)]) + 's';
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.disabled = level.id > progress.unlockedLevel;
+      button.textContent = button.disabled ? 'LOCKED' : progress.completedLevels.includes(level.id) ? 'REPLAY STAGE' : 'PLAY STAGE';
+      button.addEventListener('click', () => startLevel(level.id));
+      card.append(stageTitle, description, best, button);
+      stageGrid.append(card);
+    }
+    shell.append(stageGrid);
+    const back = document.createElement('button');
+    back.type = 'button';
+    back.className = 'tidebound-back';
+    back.textContent = 'BACK TO ARCADE';
+    back.addEventListener('click', () => renderComputerArcade(container));
+    shell.append(back);
+    container.append(shell);
+  };
+
+  const startLevel = (levelId: number): void => {
+    state.flags = setTideboundLastLevel(state.flags, levelId);
+    save(true);
+    renderRun(levelId);
+  };
+
+  const renderRun = (levelId: number): void => {
+    let gameState = createTideboundState(levelId);
+    const level = TIDEBOUND_LEVELS.find(item => item.id === levelId);
+    if (!gameState || !level) { showStageSelect(); return; }
+    container.innerHTML = '';
+    const shell = document.createElement('section');
+    shell.className = 'tidebound-game-shell';
+    shell.innerHTML = '<div class="tidebound-game-top"><div><small>COASTAL ADVENTURE · STAGE ' + level.id + '</small><h3>' + level.name + '</h3></div><div class="tidebound-game-actions"><button type="button" data-back-stages>STAGES</button><button type="button" data-back-arcade>EXIT GAME</button></div></div><div class="tidebound-game-hud"><span data-markers>0 / 3 MARKERS</span><span data-health>♥ ♥ ♥</span><span data-time>0s</span><span data-dash>DASH READY</span></div><div class="tidebound-canvas-wrap"><canvas width="800" height="480" aria-label="Tidebound Trail coastal adventure game"></canvas><div class="tidebound-overlay" hidden><div><strong data-overlay-title></strong><p data-overlay-copy></p><button type="button" data-overlay-primary></button><button type="button" data-overlay-back>STAGE SELECT</button></div></div></div><p class="tidebound-hint" data-hint></p><div class="tidebound-touch-controls"><div class="tidebound-dpad"><button type="button" data-direction="up" aria-label="Move up">▲</button><button type="button" data-direction="left" aria-label="Move left">◀</button><button type="button" data-direction="down" aria-label="Move down">▼</button><button type="button" data-direction="right" aria-label="Move right">▶</button></div><button type="button" class="tidebound-dash" data-dash>DASH</button></div><p class="tidebound-help">KEYBOARD: WASD / ARROWS TO MOVE · SHIFT OR SPACE TO DASH · TOUCH: DIRECTION PAD + DASH</p>';
+    container.append(shell);
+    const canvas = shell.querySelector<HTMLCanvasElement>('canvas')!;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) { shell.textContent = 'This browser could not start the adventure canvas.'; return; }
+    const markersHud = shell.querySelector<HTMLElement>('[data-markers]')!;
+    const healthHud = shell.querySelector<HTMLElement>('[data-health]')!;
+    const timeHud = shell.querySelector<HTMLElement>('[data-time]')!;
+    const dashHud = shell.querySelector<HTMLElement>('[data-dash]')!;
+    const hint = shell.querySelector<HTMLElement>('[data-hint]')!;
+    const overlay = shell.querySelector<HTMLElement>('.tidebound-overlay')!;
+    const overlayTitle = shell.querySelector<HTMLElement>('[data-overlay-title]')!;
+    const overlayCopy = shell.querySelector<HTMLElement>('[data-overlay-copy]')!;
+    const overlayPrimary = shell.querySelector<HTMLButtonElement>('[data-overlay-primary]')!;
+    const overlayBack = shell.querySelector<HTMLButtonElement>('[data-overlay-back]')!;
+    const keys = new Set<string>();
+    const touchDirections = new Set<string>();
+    let touchDash = false;
+    let running = true;
+    let last = performance.now();
+    let frame = 0;
+
+    const clearInput = (): void => { keys.clear(); touchDirections.clear(); touchDash = false; };
+    const keydown = (event: KeyboardEvent): void => {
+      const key = event.key.toLowerCase();
+      if (['arrowup', 'arrowdown', 'arrowleft', 'arrowright', ' '].includes(key)) event.preventDefault();
+      keys.add(key);
+    };
+    const keyup = (event: KeyboardEvent): void => { keys.delete(event.key.toLowerCase()); };
+    window.addEventListener('keydown', keydown);
+    window.addEventListener('keyup', keyup);
+    window.addEventListener('blur', clearInput);
+
+    const stop = (): void => {
+      if (!running) return;
+      running = false;
+      if (frame) cancelAnimationFrame(frame);
+      window.removeEventListener('keydown', keydown);
+      window.removeEventListener('keyup', keyup);
+      window.removeEventListener('blur', clearInput);
+    };
+
+    for (const button of shell.querySelectorAll<HTMLButtonElement>('[data-direction], [data-dash]')) {
+      const release = (): void => {
+        const direction = button.dataset.direction;
+        if (direction) touchDirections.delete(direction);
+        if (button.hasAttribute('data-dash')) touchDash = false;
+      };
+      button.addEventListener('pointerdown', event => {
+        event.preventDefault();
+        const direction = button.dataset.direction;
+        if (direction) touchDirections.add(direction);
+        if (button.hasAttribute('data-dash')) touchDash = true;
+        try { button.setPointerCapture(event.pointerId); } catch { /* Pointer capture is optional. */ }
+      });
+      button.addEventListener('pointerup', release);
+      button.addEventListener('pointercancel', release);
+      button.addEventListener('lostpointercapture', release);
+    }
+
+    shell.querySelector<HTMLButtonElement>('[data-back-stages]')!.addEventListener('click', () => { stop(); showStageSelect(); });
+    shell.querySelector<HTMLButtonElement>('[data-back-arcade]')!.addEventListener('click', () => { stop(); renderComputerArcade(container); });
+    overlayBack.addEventListener('click', () => { stop(); showStageSelect(); });
+
+    const draw = (): void => {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      ctx.fillStyle = '#183b49';
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+      for (let y = 0; y < level.map.length; y += 1) {
+        for (let x = 0; x < level.map[y].length; x += 1) {
+          const tile = level.map[y][x];
+          const px = x * TIDEBOUND_TILE_SIZE;
+          const py = y * TIDEBOUND_TILE_SIZE;
+          if (tile === '#') {
+            ctx.fillStyle = '#59645f';
+            ctx.fillRect(px, py, TIDEBOUND_TILE_SIZE, TIDEBOUND_TILE_SIZE);
+            ctx.strokeStyle = '#83908a';
+            ctx.lineWidth = 2;
+            ctx.strokeRect(px + 2, py + 2, TIDEBOUND_TILE_SIZE - 4, TIDEBOUND_TILE_SIZE - 4);
+          } else {
+            ctx.fillStyle = (x + y) % 2 ? '#d6c18e' : '#cdb783';
+            ctx.fillRect(px, py, TIDEBOUND_TILE_SIZE, TIDEBOUND_TILE_SIZE);
+            if (tile === 'H') {
+              ctx.fillStyle = '#4a9a9b';
+              ctx.beginPath(); ctx.arc(px + 20, py + 20, 15, 0, Math.PI * 2); ctx.fill();
+              ctx.strokeStyle = '#b4e0d7'; ctx.lineWidth = 2;
+              ctx.beginPath(); ctx.arc(px + 20, py + 20, 9, 0, Math.PI * 2); ctx.stroke();
+            } else if (tile === 'M' && !gameState!.collectedMarkers.includes(x + ',' + y)) {
+              ctx.fillStyle = '#f5d16e';
+              ctx.beginPath(); ctx.arc(px + 20, py + 20, 10, 0, Math.PI * 2); ctx.fill();
+              ctx.strokeStyle = '#fff1b7'; ctx.lineWidth = 3;
+              ctx.beginPath(); ctx.arc(px + 20, py + 20, 15, 0, Math.PI * 2); ctx.stroke();
+            } else if (tile === 'K' && !gameState!.collectedMedkits.includes(x + ',' + y)) {
+              ctx.fillStyle = '#f6efe0';
+              ctx.fillRect(px + 11, py + 11, 18, 18);
+              ctx.fillStyle = '#b85d55';
+              ctx.fillRect(px + 18, py + 13, 4, 14);
+              ctx.fillRect(px + 13, py + 18, 14, 4);
+            } else if (tile === 'E') {
+              ctx.strokeStyle = '#e7a94e'; ctx.lineWidth = 4;
+              ctx.beginPath(); ctx.arc(px + 20, py + 20, 15, 0, Math.PI * 2); ctx.stroke();
+              ctx.fillStyle = '#fff0a9'; ctx.beginPath(); ctx.arc(px + 20, py + 20, 5, 0, Math.PI * 2); ctx.fill();
+            }
+          }
+        }
+      }
+      const p = gameState!.player;
+      ctx.save();
+      ctx.globalAlpha = p.invulnerable > 0 && Math.floor(gameState!.elapsed * 12) % 2 ? 0.45 : 1;
+      ctx.fillStyle = '#276c78'; ctx.strokeStyle = '#e8f0d5'; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.arc(p.x, p.y, 12, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = '#f5df9b'; ctx.beginPath(); ctx.arc(p.x + 3, p.y - 2, 3, 0, Math.PI * 2); ctx.fill();
+      ctx.restore();
+      markersHud.textContent = gameState!.collectedMarkers.length + ' / ' + level.requiredMarkers + ' MARKERS';
+      healthHud.textContent = '♥ '.repeat(Math.max(0, p.health)) + '♡ '.repeat(Math.max(0, 3 - p.health));
+      timeHud.textContent = Math.floor(gameState!.elapsed) + 's';
+      dashHud.textContent = p.dashCooldown <= 0 ? 'DASH READY' : 'DASH ' + p.dashCooldown.toFixed(1) + 's';
+      hint.textContent = gameState!.hint;
+    };
+
+    const finish = (): void => {
+      stop();
+      if (gameState!.won) {
+        state.flags = recordTideboundClear(state.flags, levelId, Math.max(0.01, gameState!.elapsed), gameState!.collectedMarkers.length);
+        save(true);
+        overlayTitle.textContent = 'BEACON REACHED';
+        overlayCopy.textContent = levelId < TIDEBOUND_LEVELS.length
+          ? 'Stage cleared in ' + Math.floor(gameState!.elapsed) + ' seconds. The next stretch is unlocked.'
+          : 'All four coastal stages are complete. Your best times are saved.';
+        overlayPrimary.textContent = levelId < TIDEBOUND_LEVELS.length ? 'NEXT STAGE' : 'BACK TO STAGES';
+        overlayPrimary.onclick = () => {
+          if (levelId < TIDEBOUND_LEVELS.length) startLevel(levelId + 1);
+          else showStageSelect();
+        };
+      } else {
+        overlayTitle.textContent = 'RUN OVER';
+        overlayCopy.textContent = 'The tide caught up with you. Your stage remains unlocked; give it another try.';
+        overlayPrimary.textContent = 'RETRY STAGE';
+        overlayPrimary.onclick = () => startLevel(levelId);
+      }
+      overlay.hidden = false;
+    };
+
+    const loop = (now: number): void => {
+      if (!running) return;
+      if ($('#computer-modal').hidden || activeComputerApp !== 'arcade') { stop(); return; }
+      const dt = Math.min(0.05, (now - last) / 1000 || 0);
+      last = now;
+      const input = {
+        moveX: (keys.has('d') || keys.has('arrowright') || touchDirections.has('right') ? 1 : 0) - (keys.has('a') || keys.has('arrowleft') || touchDirections.has('left') ? 1 : 0),
+        moveY: (keys.has('s') || keys.has('arrowdown') || touchDirections.has('down') ? 1 : 0) - (keys.has('w') || keys.has('arrowup') || touchDirections.has('up') ? 1 : 0),
+        dash: keys.has('shift') || keys.has(' ') || touchDash
+      };
+      gameState = stepTideboundState(gameState!, input, dt);
+      draw();
+      if (gameState!.won || gameState!.failed) { finish(); return; }
+      frame = requestAnimationFrame(loop);
+    };
+    draw();
+    frame = requestAnimationFrame(loop);
+  };
+
+  showStageSelect();
 }
 
 function renderBattleArena(container: HTMLElement, desktop: boolean): void {
@@ -4491,8 +4740,13 @@ function renderBattleArena(container: HTMLElement, desktop: boolean): void {
   battleState = createBattleState((Date.now() ^ Math.floor(Math.random()*100000)) >>> 0);
   battleCompletionRecorded = false;
   const shell=document.createElement('section');shell.className='last-stand-shell'+(desktop?' is-desktop':'');
-  shell.innerHTML='<div class="last-stand-top"><div><span class="last-stand-kicker">OFFLINE SURVIVAL ARENA</span><h3>LAST STAND</h3><p>12 drop in. Only one walks out.</p></div><div class="last-stand-alive"><strong data-alive>12</strong><span>ALIVE</span></div></div><div class="last-stand-hud"><span>♥ <b data-health>100</b></span><span>ARMOUR <b data-armour>0</b></span><span>ELIMS <b data-kills>0</b></span><span>⦿ <b data-ammo>12 / 48</b></span><span data-zone>ZONE 790m</span></div><div class="last-stand-canvas-wrap"><canvas class="last-stand-canvas" width="960" height="600" aria-label="Top-down survival battle arena"></canvas><div class="last-stand-overlay" data-overlay><strong>LAST STAND</strong><span>MOVE · LOOT · SURVIVE</span><button type="button" data-start>DROP INTO THE ARENA</button></div></div><div class="last-stand-message" data-message>Find supplies. Stay inside the safe zone.</div><div class="last-stand-controls"><div class="last-stand-mobile"><div class="last-stand-stick" data-stick><span></span></div><div class="last-stand-action-buttons"><button type="button" data-reload>↻ RELOAD</button><button type="button" class="last-stand-fire" data-fire>FIRE</button></div></div><div class="last-stand-desktop-help">WASD / ARROWS TO MOVE · MOUSE TO AIM · CLICK / SPACE TO FIRE · R TO RELOAD</div><button type="button" class="last-stand-new" data-restart>NEW MATCH</button></div></section>';
+  shell.innerHTML='<div class="last-stand-top"><div><span class="last-stand-kicker">OFFLINE SURVIVAL ARENA</span><h3>LAST STAND</h3><p>12 drop in. Only one walks out.</p></div><div class="last-stand-alive"><strong data-alive>12</strong><span>ALIVE</span></div></div><div class="last-stand-hud"><span>♥ <b data-health>100</b></span><span>ARMOUR <b data-armour>0</b></span><span>ELIMS <b data-kills>0</b></span><span>⦿ <b data-ammo>12 / 48</b></span><span data-zone>ZONE 790m</span></div><div class="last-stand-canvas-wrap"><canvas class="last-stand-canvas" width="960" height="600" aria-label="Top-down survival battle arena"></canvas><div class="last-stand-overlay" data-overlay><strong>LAST STAND</strong><span>MOVE · LOOT · SURVIVE</span><button type="button" data-start>DROP INTO THE ARENA</button></div></div><div class="last-stand-message" data-message>Find supplies. Stay inside the safe zone.</div><div class="last-stand-controls"><div class="last-stand-mobile"><div class="last-stand-stick" data-stick><span></span></div><div class="last-stand-action-buttons"><button type="button" data-reload>↻ RELOAD</button><button type="button" class="last-stand-fire" data-fire>FIRE</button></div></div><div class="last-stand-desktop-help">WASD / ARROWS TO MOVE · MOUSE TO AIM · CLICK / SPACE TO FIRE · R TO RELOAD</div><button type="button" class="last-stand-new" data-restart>NEW MATCH</button><button type="button" class="last-stand-new" data-arcade-back>BACK TO ARCADE</button></div></section>';
   container.append(shell);
+  const backToArcade = shell.querySelector<HTMLButtonElement>('[data-arcade-back]');
+  if (backToArcade) {
+    backToArcade.hidden = !desktop;
+    backToArcade.addEventListener('click', () => { stopBattleArena(); renderComputerArcade(container); });
+  }
   const canvas=shell.querySelector('canvas')!,ctx=canvas.getContext('2d')!;
   const overlay=shell.querySelector<HTMLElement>('[data-overlay]')!,start=shell.querySelector<HTMLButtonElement>('[data-start]')!;
   const message=shell.querySelector<HTMLElement>('[data-message]')!;
