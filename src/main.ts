@@ -4190,6 +4190,7 @@ $('#visit-location-button').addEventListener('click', () => {
     $('#tea-stall-modal').hidden = false;
     renderTeaStallRegulars();
     renderTeaStallWallet();
+    renderTeaStallSeatAction();
     $('#tea-stall-detail').textContent = 'A steel tumbler lands on the counter with a soft ring. The owner gives you time to decide.';
     return;
   }
@@ -4271,6 +4272,15 @@ function renderTeaStallWallet(): void {
     button.disabled = !Number.isSafeInteger(price) || state.economy.wallet < price;
   });
 }
+
+function renderTeaStallSeatAction(): void {
+  const button = $<HTMLButtonElement>('[data-tea-talk="seat"]');
+  const usedToday = state.flags.includes('tea-stall-seat:' + state.world.dayIndex);
+  button.disabled = state.mode === 'free-roam' && usedToday;
+  button.textContent = state.mode === 'free-roam' && usedToday
+    ? 'YOU HAVE SPENT TIME HERE TODAY'
+    : 'TAKE THE WINDOW SEAT · SPEND A PERIOD';
+}
 document.querySelectorAll<HTMLButtonElement>('[data-tea-order]').forEach(button => button.addEventListener('click', () => {
   const menu: Record<string, { name: string; price: number }> = {
     tea: { name: 'Ginger tea', price: 15 },
@@ -4297,12 +4307,30 @@ document.querySelectorAll<HTMLButtonElement>('[data-tea-talk]').forEach(button =
   const details: Record<string, string> = {
     regulars: '“ನಿನ್ನೆ ಕೂಡ ಇದೇ ಹೇಳಿದ್ದೆ!” one man says. His friend taps the newspaper. “At least the pothole has a name now. Everybody knows it.” The owner shakes his head, smiling, and keeps pouring tea.',
     owner: '“ಇವತ್ತು onion bajji ಚೆನ್ನಾಗಿದೆ. Rain ಬಂದರೆ ಇನ್ನೂ ಚೆನ್ನಾಗಿರುತ್ತೆ.” He lifts the lid from a steel container; the smell of fried curry leaves and onion drifts across the counter.',
-    seat: 'You take the window seat. From here, the junction looks unhurried: a scooter passes, someone calls out across the road, and the kettle starts its familiar hiss again.'
+    seat: 'You take the window seat and settle in for a little while. A newspaper rustles nearby, the kettle gives its familiar hiss, and a cool breeze slips beneath the awning.'
   };
-  const detail = details[button.dataset.teaTalk ?? ''];
+  const action = button.dataset.teaTalk ?? '';
+  const detail = details[action];
   if (!detail) return;
   $('#tea-stall-detail').textContent = detail;
-  const flag = 'tea-stall-interaction:' + (button.dataset.teaTalk ?? '');
+  if (action === 'seat' && state.mode === 'free-roam') {
+    const dailySeatFlag = 'tea-stall-seat:' + state.world.dayIndex;
+    if (state.flags.includes(dailySeatFlag)) {
+      toast('You have already spent a little while here today.');
+      renderTeaStallSeatAction();
+      return;
+    }
+    state.flags.push(dailySeatFlag);
+    state.history.push('Tea stall — ' + detail);
+    recordJournalEntry('activity', 'A little while at the tea stall', detail);
+    advanceWorldTimeWithinNeighbourHomeVisit();
+    save(true);
+    renderDailyLife();
+    renderTeaStallRegulars();
+    renderTeaStallSeatAction();
+    return;
+  }
+  const flag = 'tea-stall-interaction:' + action;
   if (!state.flags.includes(flag)) {
     state.flags.push(flag);
     state.history.push('Tea stall — ' + detail);
