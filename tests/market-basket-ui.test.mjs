@@ -12,7 +12,7 @@ test('market supports one basket across both stalls and a single checkout action
   assert.match(main, /id="market-basket-checkout"/);
   assert.match(renderMarket, /marketBasket\[product\.id\]/);
   assert.match(renderMarket, /activeMarketStall = stall\.id/);
-  assert.match(renderMarket, /purchaseMarketBasket\(state\.economy, state\.flags, state\.world\.dayIndex, basketLines\)/);
+  assert.match(renderMarket, /purchaseMarketBasket\(state\.economy, state\.flags, state\.world\.dayIndex, pricePeriod, basketLines\)/);
   assert.match(renderMarket, /state\.economy = result\.state/);
   assert.match(renderMarket, /state\.flags = result\.flags/);
   assert.match(renderMarket, /recordJournalEntry\('activity', 'Market basket/);
@@ -42,4 +42,16 @@ test('unsaved market basket never leaks into a different save slot', async () =>
     assert.ok(start >= 0 && end > start, name + ' should exist');
     assert.match(main.slice(start, end), /marketBasket = \{\}/);
   }
+});
+
+test('market shows the same daily price basis used by basket totals and checkout', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const start = main.indexOf('function renderMarket(): void');
+  const end = main.indexOf('function recordPublicPlaceVisitNow', start);
+  const renderMarket = main.slice(start, end);
+  assert.match(renderMarket, /const pricePeriod = currentWorldPeriod\(state\.world\) === 'AFTERNOON' \? 'AFTERNOON' : 'MORNING'/);
+  assert.match(renderMarket, /const price = getMarketDailyPrice\(product, state\.world\.dayIndex, pricePeriod\)/);
+  assert.match(renderMarket, /getMarketDailyPrice\(product, state\.world\.dayIndex, pricePeriod\) : 0/);
+  assert.match(renderMarket, /purchaseMarketBasket\(state\.economy, state\.flags, state\.world\.dayIndex, pricePeriod, basketLines\)/);
+  assert.match(renderMarket, /priceLabel\.textContent = '₹' \+ price \+ ' today'/);
 });

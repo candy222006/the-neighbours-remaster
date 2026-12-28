@@ -1284,7 +1284,7 @@ test('economy purchases validate funds, update inventory and preserve a transact
 test('Ravi Stores connects the tested economy to purchases, wallet, inventory and version-nine saves', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(main, /purchaseStoreItem\(state\.economy, selectedStoreItem\)/);
-  assert.match(main, /purchaseMarketBasket\(state\.economy, state\.flags, state\.world\.dayIndex, basketLines\)/);
+  assert.match(main, /purchaseMarketBasket\(state\.economy, state\.flags, state\.world\.dayIndex, pricePeriod, basketLines\)/);
   assert.match(main, /recordExpense\(state\.economy, product\.price, product\.name \+ ' at Sahana Pharmacy', \{ itemId: product\.id \}\)/);
   assert.match(main, /state\.economy = purchase\.state/);
   assert.match(main, /state\.economy = result\.state/);

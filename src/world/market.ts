@@ -55,6 +55,18 @@ export function getMarketProduct(productId: string): MarketProduct | undefined {
   return MARKET_PRODUCTS.find(product => product.id === productId);
 }
 
+export type MarketPricePeriod = 'MORNING' | 'AFTERNOON';
+
+/** A tiny deterministic daily/period adjustment keeps market prices lively without meaningful price shocks. */
+export function getMarketDailyPrice(product: MarketProduct, dayIndex: number, period: MarketPricePeriod): number {
+  if (!Number.isSafeInteger(dayIndex) || dayIndex < 0) return product.price;
+  const productIndex = MARKET_PRODUCTS.findIndex(item => item.id === product.id);
+  if (productIndex < 0) return product.price;
+  const periodOffset = period === 'AFTERNOON' ? 1 : 0;
+  const adjustment = ((dayIndex + productIndex + periodOffset) % 3) - 1;
+  return Math.max(1, product.price + adjustment);
+}
+
 
 export type MarketStockResult =
   | { ok: true; flags: string[]; remaining: number }
