@@ -1385,6 +1385,13 @@ function renderPhoneReminderList(container: HTMLElement): void {
   container.append(section);
 }
 
+function openObjectiveLocationOnMap(locationId: typeof selectedMapLocation): void {
+  selectedMapLocation = locationId;
+  renderTownMap();
+  $('#phone-modal').hidden = true;
+  $('#town-map-modal').hidden = false;
+}
+
 function renderPhoneCalendar(): void {
   const container = $('#phone-calendar-content');
   container.innerHTML = '';
@@ -1444,12 +1451,7 @@ function renderPhoneCalendar(): void {
         const locationButton = document.createElement('button');
         locationButton.type = 'button';
         locationButton.textContent = 'VIEW LOCATION ON MAP';
-        locationButton.addEventListener('click', () => {
-          selectedMapLocation = plan.locationId!;
-          renderTownMap();
-          $('#phone-modal').hidden = true;
-          $('#town-map-modal').hidden = false;
-        });
+        locationButton.addEventListener('click', () => openObjectiveLocationOnMap(plan.locationId!));
         entry.append(locationButton);
       }
       plansSection.append(entry);
@@ -1681,6 +1683,13 @@ function renderPhonePlans(): void {
         $('#calendar-modal').hidden = false;
       });
       calendarActions.append(viewCalendar);
+      if (item.definition.locationId) {
+        const viewLocation = document.createElement('button');
+        viewLocation.type = 'button';
+        viewLocation.textContent = 'VIEW LOCATION ON MAP';
+        viewLocation.addEventListener('click', () => openObjectiveLocationOnMap(item.definition.locationId!));
+        calendarActions.append(viewLocation);
+      }
       card.append(calendarActions);
     }
     container.append(card);
