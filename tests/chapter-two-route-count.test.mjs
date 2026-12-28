@@ -103,3 +103,12 @@ test("C2-84 book payoff follows the established C2-62 bag state", () => {
   assert.ok(closing.includes("moving the book from the bag to the shelf."));
   assert.ok(!closing.includes("book from the drawer to the shelf"));
 });
+
+
+test("C2-77 does not assume Candy heard the C2-46 paper-bridge call", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene = screenplay.slice(screenplay.indexOf("## C2-77 —"), screenplay.indexOf("## C2-78 —"));
+  assert.ok(scene.includes("If Candy missed C2-46, replace the two-line bridge callback with:"));
+  assert.ok(scene.includes("**CANDY:** What are they testing today?"));
+  assert.ok(scene.includes("**ANANYA:** How many coins the paper bridge can hold before the middle gives way."));
+});
