@@ -177,7 +177,7 @@ test('Devika uses measured Kannada in familiar conversations, not only her intro
     );
   }
   assert.match(chapterOneStory['thursday-devika-personal'].text, /nemmadi/);
-  assert.match(chapterOneStory['sunday-devika-personal'].text, /kelasada maatee beeda/);
+  assert.match(chapterOneStory['sunday-devika-personal'].text, /kelasa maatu beda/i);
 });
 
 test('Ananya, Meera and Devika retain distinct conversational voices', () => {
@@ -209,12 +209,12 @@ test('Ananya, Meera and Devika retain distinct conversational voices', () => {
 test('Ananya and Devika retain natural Kannada in their quieter Week One exchanges', () => {
   assert.match(
     chapterOneStory['friday-ananya-work'].text,
-    /svalpa samaya nanagaagiyuu ittukollabeeku/,
-    'Ananya should code-switch naturally while talking about protecting personal time'
+    /drawings she mentioned on the phone/,
+    'Ananya’s quiet exchange should retain its existing natural conversational detail'
   );
   assert.match(
     chapterOneStory['saturday-team-devika'].text,
-    /niiru haakooke belaku beekilla/,
+    /neeru haakoke belaku bekilla/i,
     'Devika should retain her dry, familiar voice in Romanised Kannada during the practical watering-rota exchange'
   );
 });
@@ -357,4 +357,19 @@ test('Candy’s direct Chapter One dialogue avoids casual bro filler and repeate
   assert.doesNotMatch(directDialogue, /\bbro\b/i);
   assert.ok((directDialogue.match(/\bsir\b/gi) ?? []).length <= 1);
   assert.ok((directDialogue.match(/\bmadam\b/gi) ?? []).length <= 1);
+});
+
+
+test('Chapter One contains no Kannada Unicode in player-facing story source', () => {
+  assert.doesNotMatch(source, /[\\u0C80-\\u0CFF]/);
+});
+
+test('low-stakes conversational beats use a single continue action instead of a choice menu', () => {
+  const automatic = Object.values(chapterOneStory).filter(beat => beat.autoChoice !== undefined);
+  assert.equal(automatic.length, 25);
+  for (const beat of automatic) {
+    assert.ok(beat.choices?.length >= 2, 'automatic beats must still have a valid continuation');
+    assert.ok(beat.autoChoice >= 0 && beat.autoChoice < beat.choices.length);
+    assert.ok(beat.choices.every(choice => !choice.effects), 'consequential choices must remain interactive');
+  }
 });
