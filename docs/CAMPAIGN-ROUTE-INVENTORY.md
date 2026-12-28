@@ -212,3 +212,8 @@ Lead selection is explicitly Ananya, then Meera, then Devika among previously me
 ## C2-01 full-scene presence correction — 28 December 2026
 
 The C2-01 presence rule now gates individual descriptions and group conversation as well as the lead. If no eligible resident is both known and present, resident-present narration and dialogue are omitted and the choice cannot affect resident outcomes.
+
+## C2-12 temporary-trial wording boundary — 28 December 2026
+
+The latest C2-12 wording distinguishes residents' willingness to continue observing a temporary arrangement from any professional safety assessment. No resident's decision is treated as a safety certification, repair approval or permanent layout decision. This is a narrative clarification only; it adds no route content, choice, flag or time.
+
