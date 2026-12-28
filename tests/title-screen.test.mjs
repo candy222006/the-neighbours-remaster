@@ -12,8 +12,8 @@ test('cinematic title menu preserves the established save and settings entry poi
   assert.match(main, /id="save-slots-button">[\s\S]*?LOAD GAME/);
   assert.match(main, /id="continue-button" hidden>CONTINUE SAVED STORY/);
   assert.match(main, /id="start-button">[\s\S]*?NEW GAME/);
-  assert.match(main, /id="save-slots-button"\)\.addEventListener\('click', \(\) => openSaveSlots\('load'\)\)/);
-  assert.match(main, /id="start-button"\)\.addEventListener\('click', \(\) => openSaveSlots\('new'\)\)/);
+  assert.match(main, /\$\('#save-slots-button'\)\.addEventListener\('click', \(\) => openSaveSlots\('load'\)\)/);
+  assert.match(main, /\$\('#start-button'\)\.addEventListener\('click', \(\) => openSaveSlots\('new'\)\)/);
 });
 
 test('boot screen waits for page load and then fades away without blocking the game', () => {
