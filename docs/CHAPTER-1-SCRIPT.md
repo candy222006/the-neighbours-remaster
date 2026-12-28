@@ -1966,3 +1966,8 @@ The first Meera encounter and Wednesday evening family conversation have been cl
 ## Runtime editorial correction — Thursday dialogue attribution (29 December 2026)
 
 The Thursday shopping and first Devika encounter have been revised so named-character panels contain spoken lines only. Ajji's list, Ajja's directions, the shopkeeper exchange, and the return-home conversation now use first-person narration where Candy's actions or multiple speakers are present. Devika's greetings, thanks, introduction and brief follow-up remain her direct dialogue. The two distinct folder-return approaches and their familiarity/trust versus familiarity/respect outcomes are unchanged.
+
+
+## Runtime editorial correction — Friday and Saturday dialogue attribution (29 December 2026)
+
+Friday's reading and garden beats and Saturday's gathering/home-route exchanges now distinguish spoken dialogue from Candy's first-person actions. Named character panels remain for direct replies; scenes with several speakers, physical actions and Candy's responses use narration. The Saturday task selector and all three contribution routes remain unchanged, as do the opt-in gathering and reconsideration routes.
