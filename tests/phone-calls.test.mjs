@@ -12,7 +12,7 @@ async function loadModule(relativePath) {
 }
 
 test('phone call history includes only completed family calls in newest-first order', async () => {
-  const { getPhoneCallHistory } = await loadModule('../src/world/phone-calls.ts');
+  const { getFamilyCallJournalTitle, getPhoneCallHistory } = await loadModule('../src/world/phone-calls.ts');
   const entries = [
     { id: '1', date: 'MONDAY', period: 'EVENING', category: 'personal', title: 'A call with Amma', body: 'First call.' },
     { id: '2', date: 'TUESDAY', period: 'NIGHT', category: 'people', title: 'Message with Amma', body: 'A message.' },
@@ -50,7 +50,8 @@ test('phone Calls app is connected to existing family call actions and journal h
   assert.match(main, /openFamilyCall\(contact\.character, 'voice'\)/);
   assert.match(main, /openFamilyCall\(contact\.character, 'video'\)/);
   assert.match(main, /renderPhoneCalls\(\)/);
-  assert.match(main, /recordJournalEntry\('personal', event\.title, choice\.response\)/);
+  assert.match(main, /recordJournalEntry\('personal', journalTitle, choice\.response\)/);
+  assert.match(main, /getFamilyCallJournalTitle\(choice\.flag\)/);
   assert.match(main, /getVideoCallInvitation\(checkIns, contact\.character\)/);
   assert.match(main, /family-call-presentation/);
   assert.match(main, /category: 'personal',\s*completeFlag: isVideo/);
@@ -154,4 +155,26 @@ test('phone contacts include every immediate family member and reuse existing ca
   assert.match(renderer, /if \(contact\.callCharacter\)/);
   assert.match(renderer, /openFamilyCall\(contact\.callCharacter!\)/);
   assert.match(renderer, /CALL ' \+ \(contact\.callCharacter/);
+});
+
+
+test('daily family-call choices use the same canonical journal titles as Recent Calls', async () => {
+  const { getFamilyCallJournalTitle, getPhoneCallHistory } = await loadModule('../src/world/phone-calls.ts');
+  const choices = [
+    ['personal-call-lakshmi', 'A call with Amma'],
+    ['personal-call-raghav', 'A call with Appa'],
+    ['personal-call-nandini', 'A call with Akka'],
+    ['personal-call-arjun', 'A call with Arjun']
+  ];
+  const entries = choices.map(([flag, expected], index) => ({
+    id: String(index),
+    date: 'DAY ' + index,
+    period: 'EVENING',
+    category: 'personal',
+    title: getFamilyCallJournalTitle(flag),
+    body: 'Completed family conversation.'
+  }));
+  assert.deepEqual(entries.map(entry => entry.title), choices.map(([, expected]) => expected));
+  assert.deepEqual(getPhoneCallHistory(entries).map(entry => entry.title), choices.map(([, expected]) => expected).reverse());
+  assert.equal(getFamilyCallJournalTitle('unknown-call-choice'), null);
 });
