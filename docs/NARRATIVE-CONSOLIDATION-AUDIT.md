@@ -1,3 +1,9 @@
+## C2-22 noticeboard access and Isha-presence fallback — 28 December 2026
+
+C2-22 was reconciled with the route matrix: its scene is now at the existing town-square noticeboard, not inside the Shetty home. The draft is available to a player who has not met Isha. Isha's dialogue and design collaboration are used only when Candy has already met her and she is actually present to check the proof. The Candy-only route reads the public notice without inventing a home visit, personal introduction, explanation from Isha or knowledge of the draft's authorship.
+
+The noticeboard version keeps the existing Devika wording boundary and C2-43 attended-only callback. The fallback does not create a contact channel, maintenance duty, new choice, flag, location or schedule. The selected-path parser now counts the Isha-present full-attendance route and explicitly excludes the Candy-only fallback; its test checks that exclusion.
+
 ## C2-45 exact-head verification — 28 December 2026
 
 Verify game #2863 passed on screenplay head `30a97290f12775ac4fde173c0bc35e4a924b1fad`: **717/717 tests**, story/relationship validation, TypeScript checking and Vite production build succeeded. Route parser: **54,900 shortest / 54,961 representative / 55,088 longest** across 40 required entries and seven major choices. This is a selected-path estimate, not measured runtime. The 72,000–86,400 target remains unmet; shortest is 17,100 words below the lower bound. Do not pad to close the gap.
