@@ -1,5 +1,10 @@
 
 
+## C2-76–C2-80 — Sahana, Ananya, Kabir and Kiran follow-through — 28 December 2026
+
+Added Sahana's first mainline pharmacy conversation, a family follow-up to Ananya's paper-bridge call, Kabir's movable bus-stop card and Kiran's limited acknowledgement of the paving report. These are distinct from the earlier scenes: no medical quest or purchase, no child-care duty, no adult takeover of Kabir's model, and no invented inspection/repair. All closing callbacks require attendance. C2-80 was moved to Saturday afternoon to avoid a period collision with C2-78.
+
+
 ## C2-72–C2-75 family and local-life scenes — 28 December 2026
 
 Added a one-time father-son call in C2-72, a follow-up to Nandini's independent course evaluation in C2-73, a tea-stall conversation introducing the established Shankar in C2-74, and a quiet shared breakfast with Ajji in C2-75. These scenes widen family and town texture without creating new duties, tasks, systems or forced relationship milestones. C2-14 callbacks are attendance-gated.
