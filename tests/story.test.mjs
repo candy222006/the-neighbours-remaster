@@ -681,7 +681,7 @@ test('save system migrates previous versions and older slots to version eleven',
   assert.match(source, /PREVIOUS_SLOT_KEY_PREFIXES/);
   assert.match(source, /copyForwardSaveSlots\(localStorage, slotIds, SLOT_KEY_PREFIX, PREVIOUS_SLOT_KEY_PREFIXES\)/);
   assert.match(source, /const SLOT_COUNT = 5/);
-  assert.match(source, /legacy && !localStorage\.getItem\(slotStorageKey\('slot-1'\)\)/);
+  assert.match(source, /for \(const key of LEGACY_SAVE_KEYS\)/);
   assert.match(source, /version: 11/);
   assert.match(source, /readMessages: Array\.isArray\(candidate\.readMessages\)/);
   assert.match(source, /readBeats: Array\.isArray\(candidate\.readBeats\)/);
