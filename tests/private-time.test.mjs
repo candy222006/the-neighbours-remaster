@@ -54,7 +54,7 @@ test('rolling seven- and thirty-day frequency windows count only sessions in ran
   for (const period of [20, 112, 114, 120, 140]) routine.recordPrivateTimeSession(flags, period);
   const summary = routine.getPrivateTimeSummary(flags, 140);
   assert.equal(summary.sessionsLast7Days, 3);
-  assert.equal(summary.sessionsLast30Days, 5);
+  assert.equal(summary.sessionsLast30Days, 4);
 });
 
 test('routine familiarity progresses gradually without using frequency as a penalty', async () => {
@@ -85,5 +85,12 @@ test('private routine is available only from the player bedroom and remains outs
   assert.match(main, /getPersonalActivityEvent\('private-time'\)/);
   assert.match(main, /recordPrivateTimeSession\(state\.flags, state\.world\.dayIndex \* 4 \+ state\.world\.periodIndex \+ 1\)/);
   assert.match(main, /retainPrivateTimeState\(rawFlags, retainPersonalActivityFlags/);
+  const handlerStart = main.indexOf('function openPersonalActivity');
+  const handlerEnd = main.indexOf('function openCharacterArc', handlerStart);
+  const handler = main.slice(handlerStart, handlerEnd);
+  const privateBranchStart = handler.indexOf("if (event.id === 'private-time') {");
+  const privateBranchEnd = handler.indexOf('} else {', privateBranchStart);
+  assert.ok(privateBranchStart >= 0 && privateBranchEnd > privateBranchStart);
+  assert.doesNotMatch(handler.slice(privateBranchStart, privateBranchEnd), /state\\.history\\.push|recordJournalEntry/);
   assert.doesNotMatch(main, /private-time[\s\S]{0,300}renderPhone/);
 });
