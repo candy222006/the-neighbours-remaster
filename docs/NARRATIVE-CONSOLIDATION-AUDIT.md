@@ -1290,3 +1290,10 @@ The verified #2962 baseline was 51,823 / 51,884 / 52,011 shortest/representative
 ## C2-29 cast and location reconciliation — 28 December 2026
 
 The C2-29 square observation remains Candy-only. Its return-home coda now includes Ajji in the grandparents' home, so the screenplay cast note and route matrix explicitly distinguish the two portions. The matrix no longer lists the entire C2-29 entry as a Candy-only observation. A regression assertion checks that this distinction remains visible in the screenplay and matrix.
+
+
+## C2-16 route conversation consolidation — 28 December 2026
+
+- Tightened Basavaraj's Tuesday-morning tea-stall scene by removing repeated explanations of the same route-choice principle while preserving both contrasting customer needs, his practical driving perspective, Candy's attempt to give directions to the grandparents' house, and the optional receipt sketch.
+- Kept the scene's outcome non-gating: the keepsake is optional and no destination is unlocked or blocked. Basavaraj remains available only in the established Tuesday-morning window.
+- No cast, location, choice, schedule, flag, task, system or route prerequisite changed. Exact-head tests and route recount are pending.
