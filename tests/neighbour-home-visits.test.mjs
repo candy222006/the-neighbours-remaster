@@ -581,3 +581,14 @@ test('each neighbour household keeps its own authored room and activity signatur
   }
   assert.equal(roomSignatures.size, Object.keys(signatures).length, 'each household must retain a distinct room layout');
 });
+
+
+test('resident-dependent action availability distinguishes any-resident and named-resident requirements', () => {
+  const home = neighbours.getNeighbourHome('meera-home');
+  const sofa = home.rooms.flatMap(room => room.hotspots).find(hotspot => hotspot.id === 'living-sofa');
+  assert.ok(sofa);
+  assert.equal(visits.neighbourHomeActionRequiresResident('talk'), true);
+  assert.deepEqual(visits.getMissingNeighbourHomeActionResidents(sofa, 'talk', []), ['meera']);
+  assert.deepEqual(visits.getMissingNeighbourHomeActionResidents(sofa, 'talk', ['meera']), []);
+  assert.equal(visits.neighbourHomeActionRequiresResident('look'), false);
+});
