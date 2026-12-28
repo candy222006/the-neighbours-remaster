@@ -103,7 +103,7 @@ export const chapterOneStory: Story = {
     period: 'AFTERNOON',
     background: 'veranda',
     next: 'grandfather',
-    text: 'nimmanna nodiddu tumba khushiyaytu, ajji. Really missed this place. I give her a quick hug.'
+    text: 'nimmannu nodi tumba khushi aytu, ajji. Really missed this place. I give her a quick hug.'
   },
   'tease-reply': {
     speaker: 'Candy',
@@ -165,7 +165,7 @@ export const chapterOneStory: Story = {
     period: 'AFTERNOON',
     background: 'living-room',
     next: 'arrival-unpack',
-    text: 'I leave my bag in the guest room. The bed has fresh sheets, and the desk has been moved closer to the window. Someone has made the room ready without making it feel like a hotel.'
+    text: 'I take a quick look at the guest room before bringing my bag up. The bed has fresh sheets, and the desk has been moved closer to the window. Someone has made the room ready without making it feel like a hotel.'
   },
   'coffee-first': {
     speaker: 'Saraswathi',
