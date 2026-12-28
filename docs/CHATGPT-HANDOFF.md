@@ -1,3 +1,12 @@
+# Latest execution checkpoint — 28 December 2026 (C2-14 Kabir callback)
+
+- Added a C2-20-attendance-gated closing callback: Candy remembers Kabir leaving the bus-stop question open, with the model still his to change. If C2-20 was missed, omit the callback; do not claim a final design or optional C2-41 outcome.
+- Screenplay head: `80b9fe74f465c02be642273c19dfc80b60b5fa38`; screenplay blob: `3e61e9388e9387cf31e252b6cf1d868afe52e952`.
+- Added **62** full-attendance tokens under the committed tokenizer. Arithmetic route estimate: **50,095 / 50,156 / 50,283**; shortest is 21,905 below 72,000. Not a fresh parser run or measured runtime.
+- Continue Chapter Two only; no merge/rebase, Chapter Three or Mira systems review.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (C2-14 closing knowledge safety)
 
 - Removed unconditional specific observations about Ajja's lake walk, Ajji's market decisions and shopkeepers' familiarity from C2-14; these could claim knowledge from scenes Candy missed. Replaced them with a general reflection. Explicit attendance-gated callbacks remain.
