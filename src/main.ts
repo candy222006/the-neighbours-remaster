@@ -2632,9 +2632,6 @@ function saveUserSettings(): void {
 function updateDialogueControls(): void {
   const beat = story[state.beatId];
   const availableChoices = getAvailableChoices(beat.choices, state);
-  const displayedChoices = beat.autoChoice === undefined
-    ? availableChoices
-    : availableChoices.slice(beat.autoChoice, beat.autoChoice + 1);
   $('#choices').hidden = isTyping;
   $('#next-button').hidden = isTyping ? false : availableChoices.length > 0 || !beat.next;
   $('#next-button').textContent = isTyping ? 'SKIP TEXT　↧' : 'CONTINUE　⌄';
@@ -6966,17 +6963,17 @@ function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true):
   const availableChoices = event.id === 'cook-something'
     ? event.choices.filter(choice => getAvailableCookingChoiceFlags(state.economy.inventory).includes(choice.flag))
     : event.choices;
-  for (const choice of displayedChoices) {
+  for (const choice of availableChoices) {
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'choice-button';
-    button.textContent = beat.autoChoice === undefined ? choice.label : 'CONTINUE';
+    button.textContent = choice.label;
     button.addEventListener('click', () => {
       if (event.id === 'family-call') {
         const familyArc = getFamilyCallArcEvent(choice.flag, state.flags, state.world.week);
         if (familyArc) {
           state.history.push('Candy — ' + event.title);
-          if (beat.autoChoice === undefined) state.history.push('You chose: ' + choice.label);
+          state.history.push('You chose: ' + choice.label);
           state.history.push(choice.response);
           if (event.completeFlag && !state.flags.includes(event.completeFlag)) state.flags.push(event.completeFlag);
           recordJournalEntry('personal', event.title, choice.response);
@@ -7261,6 +7258,7 @@ function render(): void {
   startDialogueText(beat.text, state.beatId);
   const character = $('#character');
   const availableChoices = getAvailableChoices(beat.choices, state);
+  const displayedChoices = beat.autoChoice === undefined ? availableChoices : availableChoices.slice(beat.autoChoice, beat.autoChoice + 1);
   // Candy is always represented through first-person narration, never as an on-screen avatar.
   character.hidden = beat.speaker === 'Narration' || beat.speaker === 'Candy';
   if (character.hidden) {
@@ -7303,13 +7301,13 @@ function render(): void {
   choices.hidden = isTyping;
   updateDialogueControls();
   $('#explore-button').hidden = state.mode !== 'free-roam';
-  for (const choice of availableChoices) {
+  for (const choice of displayedChoices) {
     const button = document.createElement('button');
     button.className = 'choice-button';
-    button.textContent = choice.label;
+    button.textContent = beat.autoChoice === undefined ? choice.label : 'CONTINUE';
     button.addEventListener('click', () => {
       state.history.push(beat.speaker + ': ' + beat.text);
-      state.history.push('You chose: ' + choice.label);
+      if (beat.autoChoice === undefined) state.history.push('You chose: ' + choice.label);
       recordJournalEntry('story', beat.speaker === 'Narration' ? 'A story moment' : 'A conversation with ' + beat.speaker, (beat.autoChoice === undefined ? choice.label + ' — ' : '') + beat.text.slice(0, 360), 'story:' + state.beatId);
       applyChoiceEffects(state, choice.effects);
       state.beatId = choice.next;
