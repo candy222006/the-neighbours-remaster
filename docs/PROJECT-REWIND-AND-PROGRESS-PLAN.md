@@ -24,7 +24,8 @@ The game is **not** a third-person 3D free-roam game, a chores checklist, a sequ
 
 ### Main and verification
 
-- Updated baseline after PR #325: `main` at `fa2b683f1dc82885fdc66b813062cb3b88fabd69`.
+- Updated baseline after PR #326: `main` at `00c3d4e91f4ffc9f8176ed42c22204434e57308e`.
+- PR #326, Old Junction tea-stall daily stock and sold-out handling, merged as `00c3d4e91f4ffc9f8176ed42c22204434e57308e`. Exact-head Verify run **#52294394759** passed dependency installation, story/relationship validation, TypeScript checking and production build. The three existing items have independent deterministic daily batches, click-time stock rechecks, transaction-ordered stock commits and next-day restocking; current-day flags survive the general save-flag cap. No manual gameplay or Android-device test is claimed.
 - PR #325, Ravi Stores daily stock and sold-out handling, merged as `fa2b683f1dc82885fdc66b813062cb3b88fabd69`. Exact-head Verify run **#52292493823** passed dependency installation, story/relationship validation, TypeScript checking and production build. Daily stock is deterministic per item/day, purchases recheck and commit stock only after successful wallet/inventory transactions, and the next in-game day restocks. No manual gameplay or Android-device test is claimed.
 - Audited `main`: `b4a737eb60feddff10f5c9123c193f5232f4c8b2`.
 - Post-merge main CI after PR #142, run **#52002721824**, passed. PR #145 exact-head CI **#52004587607** passed; post-merge main CI after PR #145, run **#52004810990**, passed.
