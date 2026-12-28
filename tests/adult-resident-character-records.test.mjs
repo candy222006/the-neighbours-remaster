@@ -73,7 +73,7 @@ test('adult resident story effects update only their own relationship and memory
 
 test('version-nine saves remain additive and legacy records default safely', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  assert.match(main, /version: 11/);
+  assert.match(main, /version: 12/);
   assert.match(main, /const relationshipFor = \(key: CharacterKey\)/);
   assert.match(main, /const memoriesFor = \(key: CharacterKey\)/);
   assert.match(main, /familiarity: validNumber\(stats\.familiarity\)/);
