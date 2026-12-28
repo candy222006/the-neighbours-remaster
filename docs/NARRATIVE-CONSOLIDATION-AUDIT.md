@@ -1317,3 +1317,11 @@ Removed the immediately repeated statement that Candy and Rohan do not turn the 
 - Consolidated the Isha-present design iteration: retained the initial reader-distance diagnosis, Candy's two useful observations, Isha's revision of the route line and unresolved contact wording, the two-size comparison and her reasoned choice of the larger version.
 - Removed repeated explanations of the same visibility/contact-route boundary. Preserved Isha's ownership, Devika's written wording contribution, the Candy-only fallback and the rule that no contact route, review date, rota or repair duty may be invented.
 - No choice, cast, location, schedule, flag, task, system or route gate changed. Exact-head verification and route recount pending.
+
+
+## C2-55 lake-walk repetition consolidation — 28 December 2026
+
+- Tightened the Friday lake-walk scene while preserving Ajja's independent routine, the casual recognition of familiar walkers, the woman he knows only through repeated path encounters, Candy's place as an invited companion, the uneven-path observation boundary and the bird/water pause.
+- Reduced repeated statements of the same idea: familiar walkers need not become close friends, meetings are not promised, and Ajja's walk remains worthwhile without company. His warmth and independence remain visible through action and dialogue rather than repeated explanation.
+- No new character, location, schedule, task, flag, obligation, choice or system. No change to the established Monday/Wednesday/Friday and occasional Sunday walk pattern.
+- Screenplay commit: `f0c597fa846ccf3a764d72890cc503f273200325`. Exact-head CI/parser verification pending.
