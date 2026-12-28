@@ -2,7 +2,7 @@
 
 PR #292, [Add a dedicated family Calls app and call history](https://github.com/candy222006/the-neighbours-remaster/pull/292), is merged to `main` as `ee7bc6aaa43bf2c994a6725a0bbc00ce52c02104`. Exact-head Verify run #52204726928 passed story/relationship validation, TypeScript checks and production build. The phone now has a dedicated Calls tab with direct calls to Amma and Akka and newest-first history derived from existing persisted journal entries; no duplicate call-history save state or schema change was introduced. Existing family call flows are reused; broader authored voice/video-call experiences remain outstanding. No manual gameplay or Android-device test is claimed.
 
-Next: implement the remaining family-specific message threads and richer private conversation history, reusing existing family check-in sources and message persistence rather than duplicating story content. Then continue to editable reminders and actionable player-created calendar entries.
+The family-specific message threads were confirmed already implemented in the Private Messages view: daily Amma/Akka check-ins, saved reply choices, read state and an earlier-message archive. The Phase 4 checklist has been reconciled. Next: implement editable private reminders and actionable player-created calendar entries, then assess the remaining broader voice/video-call experiences.
 
 ## Wardrobe and everyday clothing shop — 27 December 2026
 
