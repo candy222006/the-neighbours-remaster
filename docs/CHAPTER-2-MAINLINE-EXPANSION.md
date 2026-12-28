@@ -1,3 +1,9 @@
+## C2-14 date-boundary ordering — 29 December 2026
+
+Clarified that C2-14 occurs later on Monday 6 July, after the final morning scene C2-84. This preserves the date-boundary close while making the C2-84 attendance-gated book callback chronologically possible. Added a regression assertion; no selected-path word-count change.
+
+---
+
 ## C2-79 Ananya paper-bridge knowledge gate — 29 December 2026
 
 Extended the C2-79 continuity fallback: if Candy missed both C2-46 and C2-77, Ananya introduces the children's paper-bridge school project before mentioning its road extension. The familiar "another engineering project" question remains for players who attended either earlier scene. Added a regression assertion for the missed-both path.
