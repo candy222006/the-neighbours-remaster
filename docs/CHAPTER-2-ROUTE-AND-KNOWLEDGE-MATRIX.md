@@ -1,3 +1,9 @@
+## Route counter correction — 29 December 2026
+
+The counter's attendance/missed-scene regexes were double-escaped and have been corrected. A regression test now guards the intended `\d` and `\s` tokens. Selected-path totals remain unverified until the corrected parser and Node suite execute on the exact head.
+
+---
+
 ## C2-84 Ajji drawer remark gate — 29 December 2026
 
 If Candy attended C2-62, Ajji may say the book had been taking up space in the drawer. If he missed C2-62 and the book remained in the bag, use the bag-neutral "Now you'll know where to find it" line. Full-attendance route count unchanged.
