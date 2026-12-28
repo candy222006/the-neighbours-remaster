@@ -1,3 +1,12 @@
+# Latest execution checkpoint — 28 December 2026 (C2-81–C2-82)
+
+- Added C2-81, **“The route he won't rush”** (Sandeep's responsible adjustment to a weather-delayed delivery), and C2-82, **“The evening that stays ordinary”** (a quiet Sunday evening with Ajja and Ajji, not a farewell).
+- C2-14 has attendance-gated callbacks. No unsafe driving, customer identity, player task, family promise or stay-length decision.
+- Screenplay commits: `44f3ed3160c19c48d62380755bd2706c85dcaddf`, `432c1d22f25267a7e2f03cc8e40205f3dbde91ce`, `887c85a95aa12008f731fd22e5e1a6552c305feb`.
+- Exact-head parser/CI pending; no selected-path count claimed. Continue Chapter Two only.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (C2-79 Corner Café)
 
 - Added C2-79, **“A table between errands”** (Sunday 5 July morning): a casual Corner Café encounter where Ananya, Meera and Devika may appear only if already known and naturally present. They discuss their own lives, not the square project; no meeting or recurring gathering is created.
