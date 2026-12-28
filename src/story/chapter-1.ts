@@ -745,20 +745,20 @@ export const chapterOneStory: Story = {
     ]
   },
   'thursday-list': {
-    speaker: 'Saraswathi',
+    speaker: "Narration",
     background: 'living-room',
     day: 'THURSDAY',
     period: 'MORNING',
     next: 'thursday-market',
-    text: 'She hands me the list and reads it back: coffee powder, jaggery, mustard seeds and a small bunch of coriander. She circles the smaller jaggery packet. “idu chikkadu saaku. Don’t bring the large one unless they have run out.”'
+    text: "Ajji hands me the list and reads it back: coffee powder, jaggery, mustard seeds and a small bunch of coriander. She circles the smaller jaggery packet. 'idu chikkadu saaku. Don’t bring the large one unless they have run out.'"
   },
   'thursday-route': {
-    speaker: 'Srinivasa',
+    speaker: "Srinivasa",
     background: 'veranda',
     day: 'THURSDAY',
     period: 'MORNING',
     next: 'thursday-market',
-    text: 'mukhya rasteyalli hogu. male bandare haleya bas nildaanada shed kelage nillabahudu. (Take the main road. If it rains, you can wait under the old bus-stop shelter.) He folds his newspaper. “matte dari tappidre yaarannaadaruu kelu. naksheginta jana olleyadu.” (If you get lost, ask someone. People are better than maps.)'
+    text: "mukhya rasteyalli hogu. male bandare haleya bas nildaanada shed kelage nillabahudu. If it rains, you can wait under the old bus-stop shelter. Matte dari tappidre yaarannaadaruu kelu. naksheginta jana olleyadu. If you get lost, ask someone. People are better than maps."
   },
   'thursday-market': {
     speaker: 'Narration',
@@ -773,12 +773,12 @@ export const chapterOneStory: Story = {
     ]
   },
   'thursday-shopping': {
-    speaker: 'Shopkeeper',
+    speaker: "Narration",
     background: 'market-street',
     day: 'THURSDAY',
     period: 'MORNING',
     next: 'thursday-market-chat',
-    text: "“coffee pudi yaavadu beku? ade haleya brand?” (Which coffee powder? The same old brand?) I show him the list. He reads it twice, then adds, “bella illi ide. sasive matra pakkada angadiyalli sigutte.” (Jaggery is here. You’ll get mustard seeds at the next shop.) He asks whether Saraswathi is still buying the smaller jaggery packet. I say I think so. “She will tell me if I get it wrong.” He checks the back shelf, then shakes his head. “The smaller one is finished today. Take this one; it is only a little more.” I accept the next size. He weighs the coriander too, adds it to the bag and wraps the coffee powder and jaggery separately. He points out the next shop and tells me to take the inside path because the van is blocking the road. I thank him and tuck the bag under my arm."
+    text: "'coffee pudi yaavadu beku? ade haleya brand?' (Which coffee powder? The same old brand?) I show him the list. He reads it twice, then adds, 'bella illi ide. sasive matra pakkada angadiyalli sigutte.' (Jaggery is here. You’ll get mustard seeds at the next shop.) He asks whether Saraswathi is still buying the smaller jaggery packet. I say I think so. 'She will tell me if I get it wrong.' He checks the back shelf, then shakes his head. 'The smaller one is finished today. Take this one; it is only a little more.' I accept the next size. He weighs the coriander too, adds it to the bag and wraps the coffee powder and jaggery separately. He points out the next shop and tells me to take the inside path because the van is blocking the road. I thank him and tuck the bag under my arm."
   },
   'thursday-awning': {
     speaker: 'Narration',
@@ -801,52 +801,52 @@ export const chapterOneStory: Story = {
     ]
   },
   'thursday-devika-hello': {
-    speaker: 'Devika',
+    speaker: "Devika",
     background: 'market-street',
     day: 'THURSDAY',
     period: 'MORNING',
-    text: 'ayyo, nanna file! Thank you. I was wondering where I’d put it. She checks the papers quickly, then looks up. “At least the rain has not managed to reorganise my entire morning.”',
+    text: "ayyo, nanna file! Thank you. I was wondering where I’d put it. At least the rain has not managed to reorganise my entire morning."
     next: 'thursday-devika-response'
   },
   'thursday-devika-response': {
-    speaker: 'Candy',
+    speaker: "Candy",
     background: 'market-street',
     day: 'THURSDAY',
     period: 'MORNING',
     next: 'thursday-devika-intro',
-    text: 'I tell her it looked important and I did not want the rain to get to it. “Nimmadu anta anisitu,” I add.'
+    text: "It looked important, and I did not want the rain to get to it. Nimmadu anta anisitu."
   },
   'thursday-devika-return': {
-    speaker: 'Devika',
+    speaker: "Devika",
     background: 'market-street',
     day: 'THURSDAY',
     period: 'MORNING',
     next: 'thursday-devika-intro',
-    text: 'Thank you. nijavaagi upakaara aytu. She takes the folder, checks that the papers are still inside, and gives me a brief, appreciative nod.'
+    text: "Thank you. nijavaagi upakaara aytu."
   },
   'thursday-devika-intro': {
-    speaker: 'Devika',
+    speaker: "Devika",
     enterFlags: ['met-devika'],
     background: 'market-street',
     day: 'THURSDAY',
     period: 'MORNING',
-    text: 'nanu Devika Menon. illee hattira kelasa ide. (I’m Devika Menon. I work nearby.) She tucks the folder safely into her bag. “You’re Srinivasa uncle’s grandson, aren’t you? I’ve seen you around this week.”',
+    text: "nanu Devika Menon. illee hattira kelasa ide. I’m Devika Menon. I work nearby. You’re Srinivasa uncle’s grandson, aren’t you? I’ve seen you around this week."
     next: 'thursday-devika-intro-response'
   },
   'thursday-devika-intro-response': {
-    speaker: 'Candy',
+    speaker: "Candy",
     background: 'market-street',
     day: 'THURSDAY',
     period: 'MORNING',
     next: 'thursday-devika-chat',
-    text: 'I tell her I’m staying with my grandparents for a while. “Howdu, avara maneyallee iddiini.”'
+    text: "I’m staying with my grandparents for a while. Howdu, avara maneyallee iddiini."
   },
   'thursday-devika-chat': {
-    speaker: 'Devika',
+    speaker: "Devika",
     background: 'market-street',
     day: 'THURSDAY',
     period: 'MORNING',
-    text: 'sari, Candy. matte sigona. Her phone vibrates. She glances at the screen and exhales. “Work has found me even here. Enjoy the rest of your morning.”',
+    text: "sari, Candy. matte sigona. Work has found me even here. Enjoy the rest of your morning."
     choices: [
       { label: 'Wish her a good day and let her go.', next: 'thursday-devika-close' },
       { label: 'Ask what kind of work she does nearby.', next: 'thursday-devika-work', effects: [{ character: 'devika', changes: { familiarity: 1 }, memory: 'Devika briefly explains her legal consulting work before returning to a deadline.' }] },
@@ -854,12 +854,12 @@ export const chapterOneStory: Story = {
     ]
   },
   'thursday-devika-help': {
-    speaker: 'Devika',
+    speaker: "Devika",
     background: 'market-street',
     day: 'THURSDAY',
     period: 'MORNING',
     next: 'thursday-devika-close',
-    text: 'That’s kind of you, but I’m all right. dhanyavada. She gives a small smile, already composing a reply as she walks towards the parked scooters.'
+    text: "That’s kind of you, but I’m all right. dhanyavada."
   },
   'thursday-devika-close': {
     speaker: 'Narration',
@@ -882,28 +882,28 @@ export const chapterOneStory: Story = {
     ]
   },
   'thursday-rain-story': {
-    speaker: 'Saraswathi',
+    speaker: "Narration",
     background: 'living-room',
     day: 'THURSDAY',
     period: 'AFTERNOON',
     next: 'thursday-end',
-    text: "“male bandare svalpa kaayabeku ashte. batte odde madkondu barodu beda.” She checks the groceries and immediately notices the larger jaggery packet. “idu yaake doddadu?” I explain that the smaller packet was out of stock. She turns it over and checks the weight. “He said that last month too.” She does not sound annoyed; she sounds like someone who has heard the same excuse from the same person for twenty years. She asks whether the rain caused much trouble. I tell her it slowed the market for a few minutes and the delivery van had blocked the road. “That is why I sent you before the afternoon. The market becomes a different place when everyone is trying to get home at once.” She gives me a towel for my damp sleeve, then returns to putting the groceries in their usual places."
+    text: "'male bandare svalpa kaayabeku ashte. batte odde madkondu barodu beda.' Ajji checks the groceries and immediately notices the larger jaggery packet. 'idu yaake doddadu?' I explain that the smaller packet was out of stock. She turns it over and checks the weight. 'He said that last month too.' She does not sound annoyed; she sounds like someone who has heard the same excuse from the same person for twenty years. She asks whether the rain caused much trouble. I tell her it slowed the market for a few minutes and the delivery van had blocked the road. 'That is why I sent you before the afternoon. The market becomes a different place when everyone is trying to get home at once.' She gives me a towel for my damp sleeve, then returns to putting the groceries in their usual places."
   },
   'thursday-devika-story': {
-    speaker: 'Srinivasa',
+    speaker: "Narration",
     background: 'veranda',
     day: 'THURSDAY',
     period: 'AFTERNOON',
     next: 'thursday-end',
-    text: 'Devika Menon alva? kelasadalli tumba kattunittu, adare olleyavaru. He returns to his newspaper before the comment can become a full explanation.'
+    text: "'Devika Menon alva? kelasadalli tumba kattunittu, adare olleyavaru.' Ajja returns to his newspaper before the comment can become a full explanation."
   },
   'thursday-quiet': {
-    speaker: 'Saraswathi',
+    speaker: "Saraswathi",
     background: 'living-room',
     day: 'THURSDAY',
     period: 'AFTERNOON',
     next: 'thursday-end',
-    text: 'sari, modalu kai toledu baa. coffee madtini. The familiar rhythm of the house resumes around the kitchen.'
+    text: "sari, modalu kai toledu baa. Coffee madtini."
   },
   'thursday-end': {
     speaker: 'Narration',
