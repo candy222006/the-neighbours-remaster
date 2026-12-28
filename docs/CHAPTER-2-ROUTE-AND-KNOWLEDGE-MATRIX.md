@@ -1,3 +1,11 @@
+## C2-70 Kavitha notebook progression — 29 December 2026
+
+Kavitha's field notebook now includes a visible correction and an example of choosing to sketch a plant rather than remove a scarce specimen. This develops her personal curiosity and honest treatment of uncertainty outside the classroom. Added a regression assertion; +256 player-facing words.
+
+Corrected isolated exact-source parser result: **72,110 shortest / 72,161 representative / 72,312 longest**. Node suite and CI not yet executed; no timed playthrough claimed.
+
+---
+
 ## Route counter correction — 29 December 2026
 
 The counter's attendance/missed-scene regexes were double-escaped and have been corrected. A regression test now guards the intended `\d` and `\s` tokens. Selected-path totals remain unverified until the corrected parser and Node suite execute on the exact head.
