@@ -93,7 +93,11 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Sun 28 Jun, morning (alternate) | C2-41 | Shetty home; Deepa and Kabir | Optional household alternative to C2-28 morning; not an extra mandatory stop. |
 | Sun 28 Jun, afternoon | C2-28 afternoon segment | Square; Candy | Independent busy-view observation; can run even if the morning was missed. |
 | Sun 28 Jun, evening | C2-32 | Grandparents' veranda; Ajja and Ajji | Ordinary household close; preserve both grandparents' independent routines. |
-| Mon 29 Jun, afternoon | C2-66 | Town square; Candy; eligible known residents only if present | First ordinary follow-through to the selected C2-28 next step; use one matching outcome and preserve its provisional status. |\n| Mon 29 Jun, evening | C2-64 | Grandparents' veranda and lane; Candy, Ajja, Ajji; known neighbours only when naturally present | Brief neighbourhood power cut creates an ordinary shared moment across verandas. No emergency, new duty or recurring event. |\n| After Sun 5 Jul | C2-14 | First-person date-boundary transition | Close the three-week slice using only recorded knowledge, including the C2-64 outage memory only if Candy attended it. |
+| Mon 29 Jun, afternoon | C2-66 | Town square; Candy; eligible known residents only if present | First ordinary follow-through to the selected C2-28 next step; use one matching outcome and preserve its provisional status. |\n| Mon 29 Jun, evening | C2-64 | Grandparents' veranda and lane; Candy, Ajja, Ajji; known neighbours only when naturally present | Brief neighbourhood power cut creates an ordinary shared moment across verandas. No emergency, new duty or recurring event. |\n| Wed 1 Jul, afternoon | C2-68 | Shetty home; Isha and Candy | Isha follows through on her own college composition and chooses the version she wants to continue. |
+| Fri 3 Jul, evening | C2-69 | Nayak home; Tara and Candy | Tara reports the group's shared transition solution; her creative arc resolves without a final performance claim. |
+| Sat 4 Jul, morning | C2-70 | Nayak home, veranda; Kavitha and Candy | Kavitha's personal field notebook reveals her interest in biology outside teaching and family logistics. |
+| Sun 5 Jul, afternoon | C2-71 | Town square; eligible known residents and Candy | Residents review the temporary arrangement after another week and retain a limited provisional state; no new player choice or duty. |
+| After Sun 5 Jul | C2-14 | First-person date-boundary transition | Close the three-week slice using only recorded knowledge, including the C2-64 outage memory only if Candy attended it. |
 
 **C2-04 optional window:** prefer Wednesday 17 June evening at the grandparents' home. Tuesday 16 June evening is already assigned to C2-56 and Friday 19 June evening to C2-48; those windows should not be displaced. Keep the plant-sharing scene optional; do not count it as a mandatory main-story scene.
 
@@ -210,7 +214,7 @@ The approved Chapter Two target is 5–6 hours (72,000–86,400 player-facing wo
 
 ## 11. Family-arc access — C2-57
 
-C2-57 is a one-time mainline call with Lakshmi and Nandini on Sunday 21 June evening. It makes the family relationship accessible in a normal playthrough without requiring the player to discover optional call stages. It is not one of the existing multi-stage optional call arcs and must not set their flags. The call discusses how the longer stay feels, gives Amma and Nandini room to share their own week, and leaves any later family visit as a possibility rather than a promise. It does not duplicate daily check-in messages or require Appa to join.
+C2-57 is a one-time mainline call with Lakshmi and Nandini on Tuesday 30 June evening, moved to make room for the established Lake Lights Evening on Sunday 21 June. It makes the family relationship accessible in a normal playthrough without requiring the player to discover optional call stages. It is not one of the existing multi-stage optional call arcs and must not set their flags. The call discusses how the longer stay feels, gives Amma and Nandini room to share their own week, and leaves any later family visit as a possibility rather than a promise. It does not duplicate daily check-in messages or require Appa to join.
 
 
 ## 12. Rohan's two-step friendship progression
@@ -566,3 +570,13 @@ Do not let C2-65's festival replace the existing festival activity, and do not c
 - **C2-57 — A call that isn't a report:** moved from Sunday 21 June evening to Tuesday 30 June evening, making room for the established Lake Lights Evening. Its content remains a family call, not an event or task. Amma and Nandini retain independent plans; the course decision remains Nandini's.
 
 Both festival scenes use existing calendar events and do not invent a new festival or replace the existing festival activities. The third-week sequence now has C2-66 as the first follow-through to C2-28, C2-64 as a one-off neighbourhood power cut, and C2-57 as a later family check-in.
+
+
+## Third-week character follow-through and final review — 28 December 2026
+
+- **C2-68 — The version she sent:** Wednesday 1 July afternoon at the Shetty home. Isha follows through on her own visual composition from C2-60. If that scene was missed, she supplies only enough context to make the current work understandable. Her design and submission remain hers; no grade, deadline or portfolio decision is invented.
+- **C2-69 — The version the group kept:** Friday 3 July evening at the Nayak home. Tara reports the group's next rehearsal result, keeping the part she wanted while accepting a useful shared change. It completes her C2-48/C2-37 arc without making Candy the judge or fixing a final performance.
+- **C2-70 — The names in the notebook:** Saturday 4 July morning at the Nayak home. Kavitha's personal field notebook gives her a life beyond family scheduling and teaching logistics. If C2-45 was missed, she uses the existing first-meeting recovery and met-kavitha-nayak memory. No new collection mechanic or school task.
+- **C2-71 — What the trial leaves behind:** Sunday 5 July afternoon at the square. Residents review the C2-28 outcome after another week. Only known, present residents speak; if none are eligible, Candy sees the visible state but does not learn the residents' decision. The current arrangement remains provisional, with no new major choice, committee or maintenance duty.
+
+C2-14 now closes Monday 6 July. Its callbacks for C2-68/C2-69/C2-70 require actual attendance; the C2-71 callback additionally requires Candy to have heard an eligible resident-led review.
