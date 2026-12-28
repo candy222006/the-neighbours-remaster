@@ -222,10 +222,8 @@ export function getHomeRoomDescription(
         .map(item => item.name)
     : [];
   const inventoryFeedback = pantryDetail.length
-    ? ' The groceries you have brought home are on hand: ' + pantryDetail.join(', ') + '.'
+    ? 'The groceries you have brought home are on hand: ' + pantryDetail.join(', ') + '.'
     : '';
-  const details = [latest?.detail, ...recentlyWatered].filter((detail): detail is string => Boolean(detail));
-  return details.length || inventoryFeedback
-    ? room.description + ' ' + details.join(' ') + inventoryFeedback
-    : room.description;
+  const details = [latest?.detail, ...recentlyWatered, inventoryFeedback].filter((detail): detail is string => Boolean(detail));
+  return details.length ? room.description + ' ' + details.join(' ') : room.description;
 }
