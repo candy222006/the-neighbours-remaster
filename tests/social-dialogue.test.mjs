@@ -102,6 +102,12 @@ test('grandparents home renders schedule-gated social actions and refreshes afte
   assert.ok(homeStart >= 0 && homeEnd > homeStart);
   const home = main.slice(homeStart, homeEnd);
   assert.match(home, /const residentsHere = peopleAt\(day, period, 'home', state\.flags, state\.world\.dayIndex\)/);
+  assert.match(home, /const homePresence = \$\('#neighbour-home-presence'\)/);
+  assert.match(home, /homePresence\.replaceChildren\(\)/);
+  assert.match(home, /presenceLabel\.textContent = 'HOUSEHOLD RIGHT NOW'/);
+  assert.match(home, /resident\.status === 'around' \? 'AVAILABLE' : 'BUSY'/);
+  assert.match(home, /No household members are scheduled to be here this period\./);
+  assert.doesNotMatch(home, /resident\.activity/);
   assert.match(home, /person\.id === 'ajja' \|\| person\.id === 'ajji'/);
   assert.match(home, /person\.status === 'around'/);
   assert.match(home, /talk\.addEventListener\('click', \(\) => spendTimeWithPerson\(person\)\)/);
