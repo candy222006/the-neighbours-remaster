@@ -1282,7 +1282,35 @@ The contact line is limited to what has actually been agreed. There is no new co
 
 I think about the difference between being included in a discussion and being expected to attend one. The trial can continue without claiming that absence is consent. It can also continue without making me its messenger. The residents can decide what to do with the information; I do not need to organise a response.
 
-The notice remains pinned beside the trial description. It does not create a new process. It simply makes clear that people can have their own schedules and still care about what happens in a shared place. As I leave the square, the page is still there for the next person who wants to understand what is happening.
+The notice remains pinned beside the trial description. It does not create a new process. It simply makes clear that people can have their own schedules and still care about what happens in a shared place.
+
+A person comes through the entrance carrying a folded umbrella. They stop near the board and read the larger heading, then lean closer to the smaller lines. I move a little to one side so they can see the page without having to ask me to move.
+
+**PASSER-BY:** Is this the arrangement they're trying now?
+
+I say that the notice describes it as temporary. They read the three points again, looking from the words to the square beyond the board.
+
+**PASSER-BY:** So the bench can still move?
+
+I tell them that is what the notice says. The person looks towards the bench, then back at the page.
+
+**PASSER-BY:** And if something needs fixing?
+
+I read the final line again. The residents have not agreed a contact route yet. I do not know who will receive a report, and the notice does not name anyone.
+
+**CANDY:** It says they're still deciding how comments should be received. I don't think there's a name or number yet.
+
+The person nods. They do not seem angry, only interested in knowing what to do if they notice something. They say they will ask one of the residents when they next see them. That is an ordinary conversation, not a new reporting arrangement.
+
+They read the note from Kavitha and Sandeep as well. Their eyes pause on the sentence about absence not being approval or opposition.
+
+**PASSER-BY:** That's fair. People aren't always free when everyone else is.
+
+They fold the umbrella more tightly and continue towards the square. They have not endorsed the trial or objected to it. They have understood what is temporary, what is still undecided and why the notice does not give them a contact that the residents have not agreed to provide.
+
+I remain by the board for another moment. The page cannot answer every question, and it should not pretend to. It gives someone arriving late enough information to use the space and enough honesty to know what remains open. That is more useful than a polished notice that quietly invents certainty.
+
+As I leave the square, the page is still there for the next person who wants to understand what is happening.
 
 
 **Continuity and consequence:** Kavitha and Sandeep's note is a written contribution, not a meeting or a request for Candy to respond. Their absence must not be recorded as agreement or opposition. Do not create a group chat, new contact channel, coordinator, meeting obligation or volunteer duty from this scene.
@@ -2300,6 +2328,38 @@ I ask whether she has a plant that could tolerate the changing light. She names 
 She says she will come to the trial if her schedule allows, but she does not want to promise that she will stay the whole afternoon. She can use the square when she is there. That is different from being responsible for watching it.
 
 The school folder stays on the table. Deepa has work to finish, and she returns to it. The two pots remain on the veranda, where she can care for them herself.
+
+She turns one page in the folder and checks the drawings again. I ask whether the children were surprised when she asked them to draw somewhere they liked waiting instead of somewhere they liked playing.
+
+**DEEPA:** A few of them asked if waiting counted as an activity. They thought I wanted a playground.
+
+She says the question changed the way they approached the page. Some drew a place where they could see the person they were waiting for. Others drew a corner where they could stand without being in the middle of everyone else's movement. One child drew a bench with no one sitting on it and explained that the empty space beside it was where a friend could join later.
+
+Deepa says she had expected drawings of swings, slides or open ground. Instead, the children had shown her how much of a place is made up of small moments between one activity and another.
+
+**DEEPA:** I was asking what they wanted added. Some of them were showing me what they wanted left alone.
+
+She does not treat the drawings as a vote. They came from a classroom exercise, not a public consultation, and the children were not asked to decide what the square should become. She says the drawings are useful because they remind an adult to ask a better question, not because they provide an answer that can be carried into a residents' discussion without context.
+
+I ask whether she will show the drawings to the other residents.
+
+**DEEPA:** Not the children's work. I can explain the thought without passing their pages around. If I wanted to show a drawing outside the class, I'd need to ask first.
+
+She closes the folder halfway, leaving the page visible to herself. There is a small note in the margin where she has written *space to wait is not the same as space to play*. She says she may use that distinction when she talks about the square, but she will not tell the residents that children have asked for a particular layout. They have not.
+
+The distinction seems important to her. She can care about the square without making herself the voice of every family. She can offer a plant without becoming responsible for watering it. She can share what she has noticed without turning a child's drawing into public evidence.
+
+**CANDY:** It sounds like you have to be careful even when you're trying to help.
+
+**DEEPA:** Especially then. Good intentions can make you take up more space than you meant to.
+
+She says she likes a place that gives people a few choices without telling them what they must do. At home, she can move a pot when the sun changes or bring it inside when the rain is too heavy. In the square, the same decision affects people she may not see. That is why she would rather leave the open patch open until the residents know what they want it to do.
+
+She puts the folder away from the edge of the table and takes a sip from the tumbler. The school work is not finished, and neither is the question about the square. She does not look troubled by that. Some things need another conversation; others need to remain undecided until the people involved are ready.
+
+I look at the two pots beside the veranda wall. One catches more light than the other. Deepa turns the smaller one slightly, then leaves it where it is. She has noticed what it needs without deciding that every corner must be filled.
+
+The two pots remain on the veranda, where she can care for them herself.
 
 
 **Continuity and consequence:** Deepa's perspective is part of the mainline route. It does not create a gardening rota, assign her maintenance of the square or guarantee that a plant will be donated. Any later reference to a cutting requires a separate explicit offer and acceptance. Kabir's model and the children's use of the square remain distinct from adult layout decisions.
