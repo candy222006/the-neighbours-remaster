@@ -1,15 +1,23 @@
 import type { CutsceneCharacter } from './cutscene';
+import { applyPortraitMotion, startNaturalBlink, type PortraitCharacterKey } from './portrait-motion';
 
 export type CharacterStageAssets = Record<string, string>;
+
+const blinkStops = new Map<HTMLElement, () => void>();
+const portraitKeys = new Set<PortraitCharacterKey>(['ananya', 'meera', 'devika']);
 
 function clampPercent(value: number): number {
   return Math.min(100, Math.max(0, Number.isFinite(value) ? value : 50));
 }
 
+function stopBlink(frame: HTMLElement): void {
+  blinkStops.get(frame)?.();
+  blinkStops.delete(frame);
+}
+
 /**
- * Reconcile the visible actors in an authored cutscene with a reusable stage.
- * Existing nodes are updated in place so movement transitions are not reset
- * when a caption or another timeline step is rendered.
+ * Reconcile visible actors by stable character ID. Existing nodes are updated
+ * in place so caption renders do not reset movement or facial idle animation.
  */
 export function renderCharacterStage(
   container: HTMLElement,
@@ -34,7 +42,15 @@ export function renderCharacterStage(
       const image = document.createElement('img');
       image.draggable = false;
       image.loading = 'eager';
-      frame.append(image);
+      const motion = document.createElement('div');
+      motion.className = 'portrait-motion';
+      motion.setAttribute('aria-hidden', 'true');
+      const left = document.createElement('span');
+      left.className = 'portrait-eyelid portrait-eyelid-left';
+      const right = document.createElement('span');
+      right.className = 'portrait-eyelid portrait-eyelid-right';
+      motion.append(left, right);
+      frame.append(image, motion);
       container.append(frame);
     }
 
@@ -49,11 +65,19 @@ export function renderCharacterStage(
     frame.dataset.pose = actor.pose;
     frame.style.left = clampPercent(actor.x) + '%';
     frame.style.bottom = clampPercent(actor.y) + '%';
+
+    if (portraitKeys.has(actor.id as PortraitCharacterKey) && !blinkStops.has(frame)) {
+      applyPortraitMotion(frame, actor.id as PortraitCharacterKey);
+      blinkStops.set(frame, startNaturalBlink(frame));
+    }
   }
 
   for (const child of Array.from(container.children)) {
     if (!(child instanceof HTMLElement)) continue;
-    if (!visibleIds.has(child.dataset.stageCharacter ?? '')) child.hidden = true;
+    if (!visibleIds.has(child.dataset.stageCharacter ?? '')) {
+      stopBlink(child);
+      child.hidden = true;
+    }
   }
 }
 
@@ -64,5 +88,8 @@ export function getCharacterStageActor(container: HTMLElement, id: string): HTML
 }
 
 export function clearCharacterStage(container: HTMLElement): void {
+  for (const child of Array.from(container.children)) {
+    if (child instanceof HTMLElement) stopBlink(child);
+  }
   container.replaceChildren();
 }
