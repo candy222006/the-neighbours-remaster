@@ -163,25 +163,25 @@ The dates below are intended anchors. During implementation, availability window
 | Sun 28 Jun, morning | C2-28 — Quiet-view segment, or optional C2-41 — The road Kabir wants to keep | Green-path route may include Meera; Shetty-home alternative gives Deepa and Kabir a child-led household scene. Both complete within the morning period. |
 | Sun 28 Jun, afternoon | C2-28 — Busy-view segment | Candy's independent square visit can run even if the morning segment was missed; a noticeboard note supplies a truthful recap. |
 | Sun 28 Jun, evening | C2-32 — The hour when nobody stops | Ajja and Ajji share an ordinary quiet evening with Candy on the veranda. |
+| Mon 29 Jun, morning | C2-75 — The spoon in the kitchen | Candy and Ajji share breakfast company without turning it into a household duty. |
 | Mon 29 Jun, afternoon | C2-66 — The first follow-through | Begin only the limited next step selected at C2-28; keep it temporary and resident-owned. |
-| Mon 29 Jun, evening | C2-64 — The lane without lights | Brief power cut creates an ordinary shared neighbourhood moment; no emergency or new system. |
+| Mon 29 Jun, evening | C2-80 — The reply to the report | Kiran receives acknowledgement of the paving report; only after the existing Kiran repair event. |
 | Tue 30 Jun, morning | C2-74 — The people who wait | Shankar and Basavaraj discuss public space from the perspective of people who wait and travel. |
-| Tue 30 Jun, evening | C2-57 — A call that isn't a report | Mainline family conversation with Amma and Nandini, separate from optional call stages; no visit date is promised. |
+| Tue 30 Jun, evening | C2-69 — The version the group kept | Tara accepts a workable group arrangement without losing her own perspective. |
+| Tue 30 Jun, night | C2-57 — A call that isn't a report | Mainline family conversation with Amma and Nandini, separate from optional call stages; no visit date is promised. |
 | Wed 1 Jul, morning | C2-76 — The label in small print | Sahana explains a product label patiently while protecting customers' privacy. |
-| Wed 1 Jul, afternoon | C2-68 — The version she sent | Isha shares the first impression of her own coursework; Candy does not approve or edit it. |
-| Wed 1 Jul, evening | C2-72 — A call from Appa | Candy and Raghav share a warm conversation without pressure to shorten the stay. |
-| Thu 2 Jul, morning | C2-75 — The spoon in the kitchen | Candy and Ajji share breakfast company without turning it into a household duty. |
+| Wed 1 Jul, evening | C2-83 — The folder she closes | Meera pauses her personal photo essay on her own terms; only after C2-61 is complete. |
+| Wed 1 Jul, night | C2-64 — The lane without lights | Brief power cut creates an ordinary shared neighbourhood moment; no emergency or new system. |
 | Thu 2 Jul, afternoon | C2-77 — The bridge that stayed up | Ananya's children continue their paper-bridge experiment; Candy is a neighbour, not a helper or tutor. |
-| Thu 2 Jul, evening | C2-83 — The folder she closes | Meera pauses her personal photo essay on her own terms; no publication or romance milestone. |
+| Thu 2 Jul, evening | C2-72 — A call from Appa | Candy and Raghav share a warm conversation without pressure to shorten the stay. |
 | Fri 3 Jul, morning | C2-81 — The route he won't rush | Sandeep handles a delivery delay honestly and leaves ordinary decisions with his team. |
 | Fri 3 Jul, afternoon | C2-78 — The stop on a separate card | Kabir tests a movable bus-stop card and retains ownership of his model. |
-| Fri 3 Jul, evening | C2-69 — The version the group kept | Tara accepts a workable group arrangement without losing her own perspective. |
 | Sat 4 Jul, morning | C2-70 — The names in the notebook | Kavitha's private field notebook shows curiosity beyond teaching and family logistics. |
-| Sat 4 Jul, afternoon | C2-80 — The reply to the report | Kiran receives acknowledgement of the paving report, not an invented inspection result. |
+| Sat 4 Jul, afternoon | C2-68 — The version she sent | Isha shares the first impression of her own coursework; Candy does not approve or edit it. |
 | Sat 4 Jul, evening | C2-73 — The sample lesson | Nandini evaluates a real course sample and keeps the decision hers. |
 | Sun 5 Jul, morning | C2-79 — A table between errands | A café visit; the full neighbour exchange occurs only if all three women are known and present. |
 | Sun 5 Jul, afternoon | C2-71 — What the trial leaves behind | Residents make a proportionate, temporary decision; Candy's knowledge follows actual attendance. |
-| Sun 5 Jul, evening | C2-82 — The evening that stays ordinary | Family pause without a farewell or a demand that Candy decide how long to stay. |
+| Sun 5 Jul, night | C2-82 — The evening that stays ordinary | Family pause without a farewell or a demand that Candy decide how long to stay. |
 | Mon 6 Jul, morning | C2-84 — The book on the shelf | Candy gives an unfinished book a visible place without making a permanent move-in decision. |
 | Mon 6 Jul, later morning | C2-14 — The next week begins | Date-boundary close after C2-84; no NPC event or second time cost. |
 
@@ -3728,12 +3728,12 @@ I say I will. Outside, the lane looks the same as it did when I entered, but I k
 
 ## C2-57 — A call that isn't a report
 
-**Provisional window:** Tuesday 30 June, evening.  
+**Provisional window:** Tuesday 30 June, night.  
 **Location:** Grandparents' home, in the sitting room or veranda.  
 **Cast:** Lakshmi (Amma) and Nandini by phone; Candy. Appa is not assumed to join the call.  
 **Mainline role:** Give the family relationship a substantial, accessible beat during the longer stay without turning the call into a daily status report. Let Amma and Nandini have their own lives and questions. This is separate from the optional multi-stage call arcs; it does not complete or replace any of those stages.
 
-The house has settled into its evening rhythm. Ajji is finishing something in the kitchen, and Ajja has taken his newspaper to the veranda. My phone lights up with Amma's name.
+The house has settled into its night-time quiet. Ajji is finishing something in the kitchen, and Ajja has taken his newspaper to the veranda. My phone lights up with Amma's name.
 
 I answer from the sitting room. Nandini is already beside her on the video call, leaning into the edge of the frame.
 
@@ -5049,7 +5049,7 @@ If an eligible resident was present, I step away while the conversation continue
 
 ## C2-64 — The lane without lights
 
-**Provisional window:** Monday 29 June, evening.  
+**Provisional window:** Wednesday 1 July, night.  
 **Location:** Grandparents' veranda and the lane between the principal homes.  
 **Cast:** Candy, Ajja and Ajji; neighbours appear only if Candy has already met them and they are naturally present outside their homes.  
 **Mainline role:** Give the neighbourhood an ordinary shared moment outside the square discussion. A brief power cut changes the evening rhythm without becoming an emergency, a quest or a new system. The scene is about people being near one another without needing a meeting or a reason to organise anything.
@@ -5338,7 +5338,7 @@ I leave by the green path. Behind me, the bench, notice and open patch remain pa
 
 ## C2-68 — The version she sent
 
-**Provisional window:** Wednesday 1 July, afternoon.
+**Provisional window:** Saturday 4 July, afternoon.
 
 **First-meeting recovery:** If Candy has not met Isha, she introduces herself before showing the print: **ISHA:** I'm Isha. I live here with my parents. You're staying with your grandparents, right? I don't think we've properly met. Set the existing met-isha flag and first-meeting memory. Do not replay this introduction if C2-49 or C2-60 was attended.  
 **Location:** Shetty home.  
@@ -5415,13 +5415,13 @@ Isha gathers the remaining prints and places them in a folder. The page is not c
 
 She closes the folder. There is no deadline announcement or dramatic sense of completion. The work has moved forward because she made a decision, not because somebody else told her which version to choose.
 
-**Continuity:** This scene follows C2-60's personal coursework. If C2-60 was missed, Isha briefly explains that she has been working on a visual composition for college; she does not assume Candy saw the three earlier prints. Isha owns the design and submission. No grade, deadline, portfolio decision, new character or academic system is created.
+**Continuity and availability:** This scene follows C2-60's personal coursework. If C2-60 was missed, Isha briefly explains that she has been working on a visual composition for college; she does not assume Candy saw the three earlier prints. Candy must already have met Isha; if `met-isha` is absent, skip this home visit and omit the C2-14 callback. Saturday afternoon follows Isha's existing Saturday-morning print-test window; do not suppress that event. Isha owns the design and submission. No grade, deadline, portfolio decision, new character or academic system is created.
 
 ---
 
 ## C2-69 — The version the group kept
 
-**Provisional window:** Friday 3 July, evening.
+**Provisional window:** Tuesday 30 June, evening.
 
 **First-meeting recovery:** If Candy has not met Tara, she introduces herself before discussing rehearsal: **TARA:** I'm Tara. I live at the Nayak house. We've crossed paths, but I don't think we've properly met. Set the existing met-tara flag and first-meeting memory. Do not replay this introduction if C2-48 or C2-37 was attended.  
 **Location:** Nayak home.  
@@ -5480,7 +5480,7 @@ She folds the sheet again, more carefully this time. The revised marks remain vi
 
 She grins and takes the sheet towards her room. The group will play it again when they next meet. For now, Tara has accepted a shared version without pretending she never preferred her own.
 
-**Continuity:** This is a follow-up to Tara's own rehearsal process, not a neighbourhood-square decision. If C2-48 or C2-37 was missed, Tara supplies only the brief context needed to understand that the group has been testing a transition. No group member is physically present, no final performance is scheduled and no permanent music arrangement is locked.
+**Continuity:** This is a follow-up to Tara's own rehearsal process, not a neighbourhood-square decision. If C2-48 or C2-37 was missed, Tara supplies only the brief context needed to understand that the group has been testing a transition. Tuesday evening at Nayak home avoids Tara's existing Tuesday-evening café arc event and her Monday/Wednesday/Thursday-afternoon Chapter Two message window. No group member is physically present, no final performance is scheduled and no permanent music arrangement is locked.
 
 ---
 
@@ -5671,7 +5671,7 @@ I walk towards the green path. The place has not become perfect, and it does not
 
 ## C2-72 — A call from Appa
 
-**Provisional window:** Wednesday 1 July, evening.  
+**Provisional window:** Thursday 2 July, evening.  
 **Location:** Grandparents' home; Candy's room or the veranda.  
 **Cast:** Candy and Raghav (Appa) by phone. Amma and other family members are not assumed to join.  
 **Mainline role:** Give Candy and his father a direct, warm conversation during the longer stay. Raghav is not a distant authority or a source of pressure; he has his own work and family rhythm, and he can miss Candy without asking him to end the visit.
@@ -5970,7 +5970,7 @@ The tea stall remains behind me, with the newspaper folded on the table and the 
 
 ## C2-75 — The spoon in the kitchen
 
-**Provisional window:** Thursday 2 July, morning.  
+**Provisional window:** Monday 29 June, morning.  
 **Location:** Grandparents' home, kitchen.  
 **Cast:** Candy and Ajji. Ajja is not assumed to be present.  
 **Mainline role:** Give Candy and Ajji a small shared domestic moment that is not an errand or a household duty. The scene shows how their relationship has room for ordinary company without making Candy responsible for the meal.
@@ -6093,7 +6093,7 @@ When I finish, I take my plate towards the sink. Ajji tells me to leave it there
 
 I do. She finishes her breakfast, then carries the bowl to the sink. The kitchen returns to its ordinary rhythm.
 
-**Continuity:** This is a one-off shared breakfast, not a cooking tutorial, household chore or recurring activity requirement. Ajji retains control of the meal; Candy is a guest in the kitchen, not her helper or caretaker. No task, inventory item, schedule flag or relationship milestone is created.
+**Continuity:** This is a one-off Monday-morning shared breakfast, not a cooking tutorial, household chore or recurring activity requirement. Monday morning avoids Ajja's established Thursday-morning home event. Ajji retains control of the meal; Candy is a guest in the kitchen, not her helper or caretaker. No task, inventory item, schedule flag or relationship milestone is created.
 
 ---
 
@@ -6352,7 +6352,7 @@ He says it as though that is the best part. The model can change because he is s
 
 ## C2-80 — The reply to the report
 
-**Provisional window:** Saturday 4 July, afternoon.  
+**Provisional window:** Monday 29 June, evening.  
 **Location:** Shetty home.  
 **Cast:** Kiran and Candy. Deepa and the children are not assumed present.  
 **Mainline role:** Give C2-21 a concrete but limited follow-through. The report is acknowledged by the responsible channel, but no inspection result or repair is invented. Kiran's professional boundary remains intact.
@@ -6417,7 +6417,7 @@ He gets up and takes the work bag towards the other room. The conversation is ov
 
 I leave the house with the same information he has: the concern was received, and the appropriate assessment has not yet happened. It is more than silence, but less than a result.
 
-**Continuity:** This is a follow-up to C2-21's paving report. If C2-21 was missed, Kiran supplies only the context needed to understand the reply. The responsible party has acknowledged the report but no inspection, cause, repair, safety certification, timeline or maintenance duty is established. Kiran does not become the report's coordinator.
+**Continuity and availability:** This is a follow-up to C2-21's paving report and uses Kiran's existing Monday/Wednesday/Friday-evening home window. It may run only after the existing `c2-kiran-repair-complete` household event; if that higher-priority event is still pending, let it run and omit C2-80 and its C2-14 callback rather than suppress it. If C2-21 was missed, Kiran supplies only the context needed to understand the reply. The responsible party has acknowledged the report but no inspection, cause, repair, safety certification, timeline or maintenance duty is established. Kiran does not become the report's coordinator.
 
 ---
 
@@ -6607,7 +6607,7 @@ As I leave, he returns to the table and picks up the glass of water. The work ha
 
 ## C2-82 — The evening that stays ordinary
 
-**Provisional window:** Sunday 5 July, evening.  
+**Provisional window:** Sunday 5 July, night.  
 **Location:** Grandparents' home, veranda.  
 **Cast:** Candy, Ajja and Ajji.  
 **Mainline role:** Give the three-week stay a warm family pause without turning it into a farewell or asking Candy to decide how long he will remain. The grandparents can enjoy his company while keeping their own routines.
@@ -6704,13 +6704,13 @@ He says he will try to keep the plan. Ajji says that is the best anyone can prom
 
 I stay on the veranda until the air cools further. The newspaper remains folded, the plants are in their places and the kitchen light is still on. Tomorrow will have its own small arrangements.
 
-**Continuity:** This is a family pause, not a farewell or a decision about Candy's length of stay. Ajja and Ajji keep their independent routines and do not ask Candy to take responsibility for the house. The Lake Lights callback is attendance-gated. No visit date, daily obligation or family task is created.
+**Continuity:** This is a Sunday-night family pause after the ordinary Sunday-evening household window. Do not run it in the same evening slot as Ajji's existing Sunday home event. It is not a farewell or a decision about Candy's length of stay. Ajja and Ajji keep their independent routines and do not ask Candy to take responsibility for the house. The Lake Lights callback is attendance-gated. No visit date, daily obligation or family task is created.
 
 ---
 
 ## C2-83 — The folder she closes
 
-**Provisional window:** Thursday 2 July, evening.  
+**Provisional window:** Wednesday 1 July, evening.  
 **Location:** Meera's home.  
 **Cast:** Meera and Candy.  
 **Mainline role:** Give Meera's personal monsoon photo essay a deliberate pause. She decides what she wants to keep private and unfinished, without turning Candy into an editor or making publication a milestone.
@@ -6775,7 +6775,7 @@ She closes the folder and puts it away.
 
 There is no publication plan, client delivery or request for approval. The essay is still hers, and the next step can wait until she knows what she wants to see.
 
-**Continuity:** This is a personal-project pause, not a publication decision or romance milestone. If C2-61 was missed, Meera introduces the essay and its working title as new. If C2-61 was attended, the title remains provisional and Meera-owned. Candy is not an editor or client; no deadline, public release or new flag is created.
+**Continuity and availability:** This is a personal-project follow-up, not a publication decision or romance milestone. It uses Meera's established Monday/Wednesday/Friday-evening home window and is available only after Candy has met Meera and completed C2-61's existing photo-essay introduction (`met-meera` and `c2-meera-photo-essay-complete`). If either prerequisite is absent, let the existing first-meeting or photo-essay event take priority; omit C2-83 and its C2-14 callback rather than forcing an unacquainted home visit or repeating the introduction. The title remains provisional and Meera-owned. Candy is not an editor or client; no deadline, public release or new flag is created.
 
 ---
 
