@@ -4126,7 +4126,7 @@ function renderComputerWorkspace(container: HTMLElement): void {
       .filter(item => !item.requiresFlag || state.flags.includes(item.requiresFlag))
       .map(item => ({ id: 'authored-file:' + item.id, title: item.name, detail: item.kind + ' · ' + item.description, appId: 'files' as const, keywords: 'file document reference ' + item.content })),
     ...getComputerUserFiles(state.flags)
-      .map(item => ({ id: 'personal-file:' + item.id, title: item.name, detail: item.content.slice(0, 180), appId: 'files' as const, keywords: 'personal file document ' + item.content })),
+      .map(item => ({ id: 'personal-file:' + item.id, title: item.name, detail: (item.folder ?? 'Unfiled') + ' · ' + item.content.slice(0, 180), appId: 'files' as const, keywords: 'personal file document folder ' + (item.folder ?? 'Unfiled') + ' ' + item.content })),
     ...getComputerNotes(state.flags)
       .map(item => ({ id: 'note:' + item.id, title: item.title, detail: item.body.slice(0, 180), appId: 'notes' as const, keywords: 'personal note writing ' + item.body })),
     ...getComputerNotebooks(state.flags)
@@ -5331,6 +5331,7 @@ function renderComputerFiles(container: HTMLElement): void {
     const rename = document.createElement('button');
     rename.type = 'button';
     rename.textContent = 'RENAME FOLDER';
+    rename.disabled = activeComputerFolder === 'Unfiled';
     rename.addEventListener('click', () => {
       const name = renameInput.value.trim();
       if (!name) { toast('Folder name cannot be empty.'); return; }
@@ -5345,6 +5346,7 @@ function renderComputerFiles(container: HTMLElement): void {
     const remove = document.createElement('button');
     remove.type = 'button';
     remove.textContent = 'DELETE FOLDER';
+    remove.disabled = activeComputerFolder === 'Unfiled';
     remove.addEventListener('click', () => {
       const updated = userFiles.map(file => (file.folder ?? 'Unfiled') === activeComputerFolder ? { ...file, folder: 'Unfiled' } : file);
       state.flags = replaceComputerUserFiles(state.flags, updated);
@@ -5452,7 +5454,7 @@ function renderComputerUserFileEditor(container: HTMLElement, files: ComputerUse
   folderInput.type = 'text';
   folderInput.maxLength = 32;
   folderInput.placeholder = 'Folder name (e.g. Projects)';
-  folderInput.value = existing?.folder ?? 'Unfiled';
+  folderInput.value = existing?.folder ?? (activeComputerFolder === 'All files' ? 'Unfiled' : activeComputerFolder);
   folderInput.setAttribute('aria-label', 'Folder name');
   const editor = document.createElement('textarea');
   editor.className = 'computer-file-editor';
