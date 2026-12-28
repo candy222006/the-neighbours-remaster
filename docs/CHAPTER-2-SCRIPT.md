@@ -6588,6 +6588,14 @@ If I saw the paper bridge at Ananya's home, I remember that the children kept ch
 
 If Kabir showed me the separate card for his bus stop, I remember that he could move it without changing the whole road. He had found another way to test his own idea, and he had not decided it was finished.
 
+**C2-81 Sandeep logistics callback — include only if Candy attended C2-81; otherwise omit this paragraph:**
+
+If I spoke with Sandeep while he adjusted a delayed delivery, I remember that he chose to give the customer an honest new window rather than ask the driver to rush. He left the work with the people handling it.
+
+**C2-82 grandparents' evening callback — include only if Candy attended C2-82; otherwise omit this paragraph:**
+
+If I sat with Ajja and Ajji on the last Sunday evening, I remember that nobody treated it as a farewell. They had their own plans for Monday, and I could enjoy being there without promising when I would return.
+
 **C2-80 paving-report callback — include only if Candy attended C2-80; otherwise omit this paragraph:**
 
 If Kiran showed me the reply to the paving report, I remember that it had been acknowledged but not assessed. The next step belonged to the responsible people, not to Kiran or me.
