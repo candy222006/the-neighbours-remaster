@@ -8,6 +8,8 @@ const styles = await readFile(new URL('../src/style.css', import.meta.url), 'utf
 
 test('cutscene character stage reuses existing nodes for stable movement and caption updates', () => {
   assert.match(stage, /renderCharacterStage/);
+  assert.match(stage, /startNaturalBlink\(frame\)/);
+  assert.match(stage, /stopBlink\(child\)/);
   assert.match(stage, /data\.stageCharacter === actor\.id/);
   assert.match(stage, /frame\.style\.left = clampPercent\(actor\.x\)/);
   assert.match(stage, /frame\.style\.bottom = clampPercent\(actor\.y\)/);
