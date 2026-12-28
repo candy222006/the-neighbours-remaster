@@ -3268,6 +3268,7 @@ function renderDailyLife(): void {
   $('#chapter-tag').textContent = 'DAILY LIFE · WEEK ' + state.world.week + ' · ' + day;
   $('#progress').textContent = 'AUTOSAVE ON · ' + activeSlotId.toUpperCase();
   $('#explore-button').hidden = false;
+  updatePhoneBadge();
 }
 
 function openHomeExploration(roomId: HomeRoom['id'] = 'living-room'): void {
