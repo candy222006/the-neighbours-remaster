@@ -1,3 +1,14 @@
+## Current handoff override — 28 December 2026 (C2-62 family midpoint deepening)
+
+- **Latest screenplay commit:** `0e699b8f00580a126b83a89927c64cbc18a4df99` on `avi/chapter-two-mainline-expansion-1`, PR #283.
+- Added a short, natural exchange to C2-62: Ajja asks Candy about the science video, follows the basic idea of a gravity assist, and leaves with a question to ask another day. This gives Ajja curiosity and a small shared point of connection without turning him into an exposition device or making Candy responsible for teaching him.
+- No new NPC, location, choice, flag, schedule, task, system or Candy responsibility. Existing family scene window and cast unchanged.
+- The latest confirmed exact-head CI remains Verify game #52288160489 on the preceding screenplay head `2d9db8e38bf6ba48b3499df3e9b3ab9200db5690`: all steps passed, including story/relationship validation, **677/677 tests**, TypeScript and Vite production build. This is not yet verification of the new C2-62 commit.
+- The exact parser output on that preceding head was **55,697 shortest / 55,735 representative / 55,820 longest**. Full-attendance/full-cast selected-path estimates, not typical playthrough or measured runtime. The C2-62 addition is not included. The 72,000–86,400 target remains unmet.
+- **Next:** continue Chapter Two only; refresh exact-head CI and parser after the latest commit. No Chapter Three, systems work, Mira coordination, merge or rebase.
+
+---
+
 ## Current handoff override — 28 December 2026 (C2-52 verification refreshed)
 
 - **PR #283** remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`. Exact head: `d7009e9aa1409d920f8710bd3eaa02964cd80475`.
