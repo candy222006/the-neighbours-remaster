@@ -1,3 +1,11 @@
+# Latest execution checkpoint — 28 December 2026 (deferred companion-candidate recheck)
+
+- Re-read C2-V04, C2-N01, C2-N03 and C2-W05 against the master screenplay and current main schedule. V04 lacks a verified Rohan/Kabir shared window; N01 repeats Ananya/Devika wording; N03 lacks a shared Kiran/Rohan window and repeats existing observation material; W05's Rohan/Tara presence is not co-located in its proposed evening.
+- No candidate was promoted; no screenplay change. Updated expansion plan and narrative audit.
+- Continue Chapter Two only. PR #283 remains draft/open/unmerged; no merge/rebase, Chapter Three or Mira systems review.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (Shetty and Nayak household progression audit)
 
 - Re-read C2-42, C2-44, C2-45, C2-20, C2-21, C2-25 and C2-60 as connected adult/household arcs.
