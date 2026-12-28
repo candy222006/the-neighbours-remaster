@@ -1147,3 +1147,10 @@ Verify game run **#2808** passed on route-bearing screenplay commit `b40ef022132
 - Replaced the unsuitable Friday 26 June evening candidate, which competes with C2-21's one-event evening period, with Monday 22 June evening at Meera's home. The date is inside her established Monday/Wednesday/Friday home schedule and has no required mainline scene in that period.
 - The scene remains optional and screenplay-only. It may use the slot only when Meera's higher-priority existing arc and legacy C2-05 counterpart do not occupy it; otherwise it is skipped rather than displacing established content. No runtime event, schedule, flag or route-count inclusion was added.
 - Screenplay commit: `5ebe5a595d9f2f1df88caf78c6be624868c1c627`. Exact-head verification and route recount pending.
+
+
+## C2-29 repeated-observation consolidation — 28 December 2026
+
+- Removed 1,047 characters that repeated the same point about the tree-side shade, people pausing without using the bench, and the low wall as an alternative stopping place.
+- Preserved the distinct encounter at the tree, Candy shifting his own viewpoint to test the route, the drawing-versus-lived-use observation, his habitual phone-checking pause, and the uncertainty about whether the bench should move.
+- This is the chronological follow-through after C2-15, not an expansion: it adds no new character, event, choice, location, schedule, flag or task. Screenplay commit: `387b1dfee7cde075fab347c3aee7a7bea4de7eb2`. Exact-head verification and route recount pending.
