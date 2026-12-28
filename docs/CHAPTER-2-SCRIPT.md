@@ -6408,6 +6408,10 @@ If I spoke with Shankar and Basavaraj at Old Junction, I remember their differen
 
 If I shared breakfast with Ajji, I remember the first uneven piece she made for the pan and the better-shaped one she left for me. She did not need help; she was happy to have me sit with her.
 
+**C2-79 Corner Café callback — include only if Candy attended C2-79; otherwise omit this paragraph:**
+
+If I spent the morning at Corner Café, I remember a quiet conversation with the neighbours who happened to be there. They spoke about their own unfinished plans, not the square, and left when it was time for them to go.
+
 **C2-76 Sahana Pharmacy callback — include only if Candy attended C2-76; otherwise omit this paragraph:**
 
 If I stopped at Sahana Pharmacy, I remember how she took time to explain a label without making a simple visit feel complicated. I left without buying anything, and she did not make that a problem.
