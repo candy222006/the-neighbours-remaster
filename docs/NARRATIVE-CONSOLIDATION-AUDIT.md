@@ -1,5 +1,14 @@
 
 
+## C2-65 market scene and C2-66 trial follow-through — 28 December 2026
+
+Added C2-65 at the established Monsoon Welcome Market on Saturday 20 June morning. It gives the market a festival atmosphere distinct from C2-50's ordinary market outing. Isha and Tara's friendship is visible only when both are known and present; no romance is implied. The scene does not replace the existing festival activity or add a system.
+
+Added C2-66 on Monday 29 June afternoon as the first ordinary follow-through to C2-28. It selects exactly one of the four existing C2-28 outcomes and shows its limited, reversible first use. If C2-28 was missed, the scene shows only the current visible state. No second major choice, permanent layout, repair, monitoring duty or new flag is created.
+
+C2-14 includes attendance-gated callbacks for both scenes. Exact parser and CI remain pending.
+
+
 ## C2-64 — The lane without lights and third-week boundary — 28 December 2026
 
 Added a one-off evening power-cut scene on Monday 29 June. It uses Candy, Ajja and Ajji as the guaranteed cast, with neighbours appearing only when already known and naturally present. The outage is brief and ordinary: households use rechargeable lamps, exchange a few remarks across verandas and return to their evenings when power returns. Kabir's shadow bus provides an attendance-gated continuity touchpoint to C2-20. The scene does not create an emergency, repair task, recurring event, relationship flag or group obligation.
