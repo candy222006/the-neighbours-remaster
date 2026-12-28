@@ -5979,6 +5979,178 @@ Outside, the road is brighter than it looked from the pharmacy. I have spent onl
 
 ---
 
+## C2-77 — The bridge that stayed up
+
+**Provisional window:** Thursday 2 July, afternoon.  
+**Location:** Ananya's home.  
+**Cast:** Ananya and Candy; her children are present only as offscreen voices and activity.  
+**Mainline role:** Follow through on the family interruption in C2-46 and show Ananya's home life beyond client work. Candy is a neighbour visiting, not a helper, tutor or substitute parent.
+
+I can hear the children before Ananya reaches the door. Something taps against a table, followed by a small disagreement about whether a piece of paper is meant to bend.
+
+Ananya opens the door with a pencil tucked behind one ear.
+
+**ANANYA:** You're just in time. The engineering department is having a disagreement.
+
+I ask whether the paper bridge has survived.
+
+**ANANYA:** It has survived several opinions. The actual bridge is still under review.
+
+She lets me step inside. The dining table has been cleared at one end, leaving space for a folded sheet of paper supported between two stacks of books. A few coins sit nearby, and a small toy car has been placed on the floor. The children are working from the other side of the table, mostly hidden by the model.
+
+One of them presses a coin onto the paper. The middle bends, but the bridge stays up.
+
+**CHILD:** It needs another support.
+
+**ANANYA:** Maybe. Or maybe the paper needs to be folded differently.
+
+The other child says the bridge was stronger yesterday. Ananya asks whether yesterday's version was tested with the same number of coins. The answer is no. She nods and lets them argue about it without deciding who is right.
+
+I stand a little away from the table. Ananya offers me water, then returns to the bridge. She is not turning the experiment into a lesson. She is letting the children work out what changed between one attempt and the next.
+
+**ANANYA:** They were going to make a bridge that could carry the toy car. Then it became a bridge that could carry all the coins in the house.
+
+**CANDY:** Ambitious project.
+
+**ANANYA:** Very. I have advised them not to apply for a construction licence yet.
+
+The children laugh. One of them folds the paper into a shallow curve and places it back between the books. This time, the middle holds a little longer before dipping.
+
+**CHILD:** See? It works.
+
+**ANANYA:** It works with that many coins. That's what we know.
+
+She does not say it will hold more or that the design is finished. The children decide to test it once again, then move the toy car closer.
+
+Ananya watches without reaching in to adjust the paper. She has a client folder on the sideboard, but she does not open it. The bridge has taken over the dining table for the afternoon, and she seems content to let it.
+
+I ask whether she used to make things like this when she was young.
+
+**ANANYA:** I used to make houses from whatever boxes I could find. They were never square. My mother kept asking why every room had a different roof.
+
+She says she liked arranging small spaces long before she knew interior design was a profession. She would move a chair, put a cloth over a box and decide that the corner was a room. The children have inherited the urge to build something out of whatever is nearby, though their projects are less interested in looking neat.
+
+One of them asks whether the bridge can be made wider. Ananya asks what they want it to do differently. The child says the car should be able to turn around on it. She points out that a wider bridge may need a different support, but she does not draw one for them.
+
+**ANANYA:** Try it. If it falls, you'll know what needs changing.
+
+The children look at each other, then begin folding another sheet. The first bridge stays on the table, slightly bent but still standing.
+
+Ananya comes back to the kitchen entrance and leans against the counter.
+
+**CANDY:** You seem to be letting them figure it out.
+
+**ANANYA:** I am. If I fix it every time, they'll learn that I can fix it. They won't learn what the paper does.
+
+She says it with a smile. She is not comparing the children to clients or turning their game into a design exercise. She simply likes seeing what they come up with when she does not take over.
+
+Her phone vibrates. She checks the message and says it is from her husband, asking whether the bridge is still standing. She replies with a photograph of the bent paper and the coins beside it. A moment later, a message comes back asking whether the bridge has been inspected by a qualified engineer.
+
+Ananya laughs.
+
+**ANANYA:** He's not allowed to make jokes until he comes home and sees it.
+
+She puts the phone away. The children have finished folding the second sheet and are testing it with one coin at a time. The first bridge remains on the table as a record of the earlier attempt.
+
+I ask whether the project will be finished today.
+
+**ANANYA:** Probably not. They have decided it needs a road now.
+
+She says the bridge can stay on the table until they lose interest or find a better place for it. She does not need to turn the afternoon into a schedule. The children will decide when they are done, and she has other things she can do around them.
+
+I say goodbye before they begin the road. Ananya walks me to the door, still listening to the debate behind her.
+
+**ANANYA:** If they ask, tell them the bridge is doing fine. Don't tell them it needs a road.
+
+I leave with the sound of another paper fold behind me. The house is busy in its own way, and Ananya has not stopped being herself to make room for the project. She has let the children have the table and kept her own afternoon moving around them.
+
+**Continuity:** This is a family-life follow-up to the offscreen paper-bridge call in C2-46. The children remain unnamed and are never framed romantically. Candy is a guest and does not help design, build or supervise the project. No client work, new family schedule or task is created.
+
+---
+
+## C2-78 — The stop on a separate card
+
+**Provisional window:** Friday 3 July, afternoon.  
+**Location:** Shetty home.  
+**Cast:** Kabir and Candy; Kiran may be nearby but does not take over the model.  
+**Mainline role:** Give Kabir a small, child-led continuation of his model-town idea. He finds a way to test the stop without making the whole road depend on one fixed answer.
+
+Kabir has brought the cardboard town back to the table. The bus is beside the road, and a small rectangle of card lies near the open patch.
+
+He looks up when I arrive.
+
+**KABIR:** I made something.
+
+He picks up the rectangle and holds it beside the road. There is a tiny sign drawn on one side and a short line beneath it.
+
+**KABIR:** This is the stop.
+
+I ask where it goes.
+
+**KABIR:** That's what I'm testing.
+
+He places it near the bend. The bus can stop there, but the turning space becomes narrow. He moves it closer to the building. The road is clear, but the waiting figure has to stand where another person might walk.
+
+He makes a small frustrated sound and puts the card down.
+
+**KABIR:** It keeps being wrong.
+
+**CANDY:** Maybe it is just in the wrong place.
+
+Kabir thinks about that, then moves the card again. This time he places it beside the open patch, with the sign facing the road. The bus can turn, and the waiting figure has room to stand. The stop is not attached to the cardboard base; he can move it whenever he wants.
+
+**KABIR:** It can go here for now. If I change the road, I can move it.
+
+Kiran is passing through the room and pauses near the table. He looks at the model without touching it.
+
+**KIRAN:** What happens when the bus comes from the other side?
+
+Kabir turns the bus around and tries the approach. The stop still works, but the bus has to pass the figure before it reaches the sign.
+
+**KABIR:** Maybe the people wait on this side.
+
+He moves the figure. The road remains clear.
+
+Kiran nods.
+
+**KIRAN:** You can test that. You don't have to decide both sides at once.
+
+Kabir turns the card over and draws a small arrow on the back. He says the sign can face whichever direction the bus comes from. The waiting place does not have to be exactly beside the sign.
+
+If Candy attended C2-20 or C2-41, Kabir may refer to the earlier question about keeping the bus turn open. If both were missed, he explains that he has been trying to fit a bus stop into the model without blocking the road. Do not imply Candy saw an earlier version.
+
+I ask whether he is going to glue the stop down.
+
+**KABIR:** No. Then I can't move it.
+
+He says he wants to keep it loose until he has tried the bus from both sides. The little card is easier to change than the whole road, and he likes that. He puts the bus back at the starting point and moves it slowly through the turn.
+
+This time it passes without knocking over the waiting figure.
+
+**KABIR:** See? It works.
+
+He pauses, then looks at the figure again.
+
+**KABIR:** I still don't know if people would stand there.
+
+He is pleased with the bus getting through, but he has not decided that the stop is finished. He places the card beside the model rather than attaching it.
+
+Kiran asks whether he wants to leave the town on the table until dinner. Kabir says yes, but he wants the bus kept away from the edge so nobody knocks it down. Kiran moves his own work bag from the chair and leaves the model where Kabir can see it.
+
+I ask if I can look at the stop again.
+
+**KABIR:** You can. Don't move it.
+
+I look without touching. The small card is simple, and the sign is slightly crooked. Kabir does not seem bothered by that. He has found a way to keep testing the position without pretending the answer is final.
+
+**KABIR:** Maybe tomorrow I'll make another one.
+
+He says it as though that is the best part. The model can change because he is still thinking about it. Nobody has asked him to finish it for the adults.
+
+**Continuity:** This is Kabir's own model-town project, not a design of the real square or a child-sized version of the residents' trial. Kiran asks questions but does not decide. If C2-20/C2-41 were missed, Kabir supplies enough context to make the current model understandable. No task, deadline or adult responsibility is created.
+
+---
+
 ## C2-14 — The next week begins
 
 **Provisional window:** Monday 6 July, date boundary after Sunday 5 July.  
