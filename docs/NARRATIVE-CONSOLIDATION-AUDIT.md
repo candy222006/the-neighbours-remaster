@@ -1,3 +1,9 @@
+## C2-16 / C2-52 / C2-54 / C2-56 town-texture audit — 28 December 2026
+
+A full read found no missing interaction that would justify further prose. Basavaraj's route examples and Candy's directions exercise are distinct; Nikhil's table handover and sweet-tea feedback already show practical hospitality; Kavya's batch decision and rain interruption form a complete bakery sequence; Ravi's family recognition and stockout exchange establish the store relationship without creating a false childhood friendship. No additional generic customer exchanges were added. No screenplay/runtime changes; exact-head parser and CI remain pending.
+
+---
+
 ## C2-32 / C2-50 / C2-60 expansion audit — 28 December 2026
 
 Reviewed the complete current screenplay sections and their adjacent callbacks. No new prose was justified:
