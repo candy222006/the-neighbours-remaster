@@ -1052,7 +1052,7 @@ test('town map uses the shared grounded location registry and maps the active st
   for (const place of ['Grandparents’ home', 'Ravi Stores', 'The tea stall', 'Ananya’s home', 'The green walking path', 'Town square', 'Morning market', 'The lakeside']) {
     assert.ok(registry.includes(place), 'missing map location: ' + place);
   }
-  assert.match(source, /import \{ townLocations \} from '\.\/world\/places'/);
+  assert.match(source, /import \{ getTownLocationDescription, townLocations \} from '\.\/world\/places'/);
   assert.match(source, /function currentLocationId\(\): string/);
   assert.match(source, /townLocations\.find\(location => location\.backgrounds\.includes\(beat\.background\)\)/);
   assert.match(source, /id="map-button"/);
