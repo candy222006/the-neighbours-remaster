@@ -9,6 +9,19 @@ const javascript = ts.transpileModule(source, {
 }).outputText;
 const { chapterOneStory } = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
 
+test('Romanised Kannada uses simple spoken spellings and normal English loanwords', () => {
+  const playerText = Object.values(chapterOneStory)
+    .flatMap(beat => [beat.text ?? '', ...(beat.choices ?? []).map(choice => choice.label ?? '')])
+    .join(' ');
+  assert.doesNotMatch(playerText, /\b(?:aaytaa|aaytu|ii|haay|saari|saasive|beeda|glauvs|biskat|hoogoona|hoogoonavaa|hooguva|hoogi|kaanuttide|hagadare|badalaayitaa|bandiddiiyaa|badukideyaa|aagtideyaa|maadtiiyaa|parishiilisabahudaa|biiloo|nijavaagiyuu|iirulli|tunbikondittu|tunbide)\b/i);
+  assert.match(playerText, /\bgloves\b/i);
+  assert.match(playerText, /\bbiscuit\b/i);
+  assert.match(playerText, /\bsorry\b/i);
+  assert.match(playerText, /\bee vaara\b/i);
+  assert.match(playerText, /\baytu\b/i);
+  assert.match(playerText, /\bbeda\b/i);
+});
+
 test('Chapter One keeps parenthetical English translations selective', () => {
   const translations = [...source.matchAll(/[\u0C80-\u0CFF][^()\n]{0,260}\([A-Z][^()\n]{4,180}\)/g)];
   assert.ok(translations.length <= 16, 'retain glosses only where they protect choice clarity or essential practical information');
