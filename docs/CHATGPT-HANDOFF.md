@@ -2043,3 +2043,13 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - **Scope:** no new choice, route outcome, flag, NPC, location, schedule, system, runtime behavior or Candy responsibility. Chapter Two remains the only active chapter; no Chapter Three work or Mira-system review.
 - **Branch:** `avi/chapter-two-mainline-expansion-1`. The preceding screenplay/matrix/audit/inventory updates were committed through `836a40fb462d057b3a646c1469984d4f00fa15aa`; this handoff update creates the next head. Refresh exact-head Verify before claiming the batch green.
 - **Next step:** continue the Chapter Two route/knowledge audit and keep current route-length figures unclaimed until an independent parser and editorial route read are complete.
+
+
+## Current handoff override — 28 December 2026 (Chapter Two resident-arc expansion)
+
+- **Branch:** `avi/chapter-two-mainline-expansion-1`; PR #283 remains open, draft and unmerged.
+- **Narrative batch:** expanded three existing mainline scenes in `docs/CHAPTER-2-SCRIPT.md`: C2-21 (Kiran's professional boundary, the limits of visual evidence and why an informal favour must not become an assumed repair promise), C2-48 (Tara's rehearsal collaboration and the difference between collecting preferences and testing a shared musical question), and C2-54 (Kavya's bakery judgement about customer interest, batch timing, quality and promises).
+- **Content discipline:** the additions deepen each resident's existing arc and give each scene a distinct dramatic turn. They do not add a named NPC, location, scene slot, schedule, player choice, relationship flag, job, task, gameplay system or Candy responsibility. No optional scene is promoted.
+- **Route count:** no new selected-path total is claimed. The earlier route-count entry remains withdrawn; the next total must come from an independent parser of the current screenplay and a full ordered editorial route read. The approved 72,000–86,400 player-facing-word target remains unmet until proven otherwise.
+- **Latest screenplay commit:** `6145b580e69c4f7923e9ceefad8524cf71affd7d`. This handoff update will create a newer head; refresh exact-head Verify before claiming the batch green.
+- **Scope:** Chapter Two only. No Chapter Three work, no Mira-system review or coordination, and no runtime/playthrough/device/APK claim.
