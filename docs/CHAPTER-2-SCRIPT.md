@@ -3719,70 +3719,57 @@ He says it more to himself than to me. Then he puts the phone away and asks whet
 **Provisional window:** Wednesday 24 June, morning.  
 **Location:** Green path.  
 **Cast:** Meera; Candy.  
-**Mainline role:** Show Meera's independent freelance work through a concrete scope decision. This is not another general lesson about boundaries: the question is what the client actually commissioned, what the new request would require, and how Meera protects the quality of the original delivery.
+**Mainline role:** Show Meera's independent freelance work through a concrete scope decision. The scene focuses on what the client commissioned, what the new request would require, and how Meera protects the quality of the original delivery.
 
-Meera is standing near the low wall with her camera bag open beside her. She has taken a few photographs of the leaves where the morning light breaks through, but the camera is resting in her lap. Her phone vibrates.
-
-She reads the message, then checks the date on the original assignment in her notebook.
+Meera is standing near the low wall with her camera bag open beside her. Her phone vibrates. She reads the message, then checks the date on the original assignment in her notebook.
 
 **MEERA:** I thought this job was finished.
 
 I ask what happened.
 
-She shows me the message, keeping the client's name and the actual photographs turned away. The original agreement was for a small set of images. The client now wants several additional frames from a different angle, and has asked whether Meera can include them before the same delivery date without changing the fee.
+She shows me the message, keeping the client's name and photographs turned away. The original agreement was for a small set of images. The client now wants several additional frames from a different angle and asks whether Meera can include them before the same delivery date without changing the fee.
 
 **MEERA:** They aren't asking for anything strange. They just want more than we originally discussed.
 
-She opens the folder on her phone and shows me the selected images from the first visit. The set is coherent: a few wide frames, two details and one photograph that gives the sequence a sense of place. The new request would require her to return at a different time of day. The light would be different, and she would have to edit the new frames so they belonged with the existing set.
+She opens the folder on her phone and shows me the selected images from the first visit. The set is coherent: a few wide frames, two details and one photograph that gives the sequence a sense of place. The new request would mean another visit at a different time of day, followed by editing to make the additional frames sit naturally beside the existing set.
 
-**MEERA:** If I try to make these look as though they came from the same visit, I'll either have to spend too long correcting them or deliver something that doesn't quite match.
+**MEERA:** If I try to make these look as though they came from the same visit, I'll either spend too long correcting them or deliver something that doesn't quite match.
 
-She scrolls to the original message where the client confirmed the scope. The number of images is written plainly. So is the delivery date. Nothing in the agreement includes another visit.
+She checks the original confirmation. The agreed number of images and delivery date are both clear; another visit was not included.
 
 **CANDY:** Could you do the extra ones later?
 
-**MEERA:** Probably. But not as part of this delivery, and not without checking what else I have promised that week.
+**MEERA:** Probably. But not as part of this delivery, and not without checking what else I've promised that week.
 
-She puts the phone down and opens her notebook. Instead of drafting a reply immediately, she writes two headings: *agreed* and *new request*. Under the first she lists the selected images and the delivery date. Under the second she notes the extra visit, different light, additional editing and a revised delivery plan.
+She opens her notebook and writes two headings: *agreed* and *new request*. Under the first she lists the selected images and delivery date. Under the second: another visit, different light, additional editing and a separate timeline.
 
-The distinction makes the answer simpler. She can finish the original assignment as promised. If the client wants the additional frames, they can agree on a separate fee and timeline before she books another visit.
+The distinction gives her a practical reply. She can complete the original set as promised. If the client still wants the additional angles, they can agree on a separate estimate and schedule before she books another visit.
 
 **MEERA:** I don't want to say yes and then quietly make the original work worse because I've run out of time.
 
-She considers whether to offer a date. Her calendar is open, but she does not know yet how long the other assignment will take. She decides not to invent an estimate just to make the reply sound helpful.
+She considers offering a date, then checks her calendar. Another assignment may take longer than expected, so she decides not to invent an estimate just to make the reply sound helpful.
 
 She types:
 
-*I'll deliver the agreed set on the original date. The additional angles would need another visit and a separate edit, so I can quote for those as a second set once we've confirmed the timing.*
+*I'll deliver the agreed set on the original date. The additional angles would need another visit and a separate edit, so I can send a separate estimate once we've confirmed the timing.*
 
-She reads it once, changes *quote* to *send a separate estimate*, then sends it.
+She reads it once and sends it.
 
 **MEERA:** That's enough for now. They can decide whether they still need the extra images.
-
-She closes the message and looks at the photographs from the morning. A person walks past the far end of the wall, outside the frame. Meera waits until the path is clear, then takes a photograph of the light on the leaves. She checks the image and gives a small nod.
-
-**CANDY:** Is that for the client?
-
-**MEERA:** No. This one doesn't need to be useful to anybody.
-
-She shows me the screen. The image is simple: the wall, the leaves and a patch of sunlight that will move before the afternoon. She does not ask whether it is good. She puts the camera away when she is ready.
 
 I ask whether she misses having a fixed job.
 
 **MEERA:** Sometimes. Mostly when an invoice is late or three people decide the same week is urgent. But I like choosing what I look at. I like that a job can take me somewhere I wouldn't have gone otherwise.
 
-She says she is still learning how to estimate the parts of a job that are difficult to see from the outside. A client may count photographs; she has to count travel, waiting for the right light, selection, editing and the time it takes to make a set feel consistent. The finished images are only the visible part.
+She says freelance work has taught her to count the parts a client may not see: travel, waiting for the right light, selection, editing and the time it takes to make a set feel consistent. A photograph may be the deliverable, but it is not the whole job.
 
-Her phone remains quiet. The client may accept the separate estimate or decide the original set is enough. Neither answer changes what Meera has already agreed to deliver.
-
-She closes the camera bag and stands.
+Her phone remains quiet. The client may accept the separate estimate or decide the original set is enough. Meera closes the notebook and camera bag.
 
 **MEERA:** I should get the original set ready. That's the work I actually promised.
 
-We walk a little way along the path before going our separate ways. She does not check the phone again. The morning has returned to being hers.
+We walk a little way along the path before going our separate ways. She leaves the reply where it is and returns her attention to the morning.
 
 **Continuity:** This is Meera's independent freelance-work decision, separate from the neighbourhood photo record and C2-61/C2-63's personal monsoon essay. The original delivery remains as agreed. No client identity, fee, new deadline or future contract is fixed. Candy's response is informal conversation, not professional advice or approval. The shared-space photographs remain governed by their separate consent and editorial rules.
-
 ---
 
 ## C2-60 — A page that belongs to her
