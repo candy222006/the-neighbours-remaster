@@ -1,3 +1,17 @@
+# Version 1 release scope — 29 December 2026
+
+Version 1's authored campaign is limited to **Chapter One and Chapter Two**. Chapters Three–Seven are not part of this release and must not be treated as the next story-development task.
+
+The release sequence is:
+1. Finish and polish Chapter One.
+2. Finish and polish Chapter Two.
+3. After both chapters pass their story, continuity, route-accessibility and verification gates, return to free-roam and the remaining everyday activities/systems for Version 1 integration.
+4. Complete integration, polish and Android delivery after the story and gameplay scope are ready.
+
+Do not begin Chapter Three or resume point-and-click integration while either of the first two chapters remains unfinished. This release-scope note supersedes older roadmap sequencing that places Chapter Three immediately after Chapter Two. Older Chapter Three–Seven material is retained as future-expansion design only.
+
+---
+
 ## Phase 2 — grandparents' home household presence (28 December 2026)
 
 PR #333, [Show household availability in grandparents' home](https://github.com/candy222006/the-neighbours-remaster/pull/333), merged to `main` as `3de7ac8b23b0360239bd31645cc1f356b33577e3`. Exact-head Verify run [#52301364501](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52301364501) passed on `13c40bd2936403b56ddef743115fa80ca7b12581`: dependency installation, story/relationship validation, TypeScript checking and production build all succeeded. The grandparents' home explorer now uses the existing schedule resolver to show household members present in the current period as AVAILABLE or BUSY, with an explicit empty state when nobody is scheduled. The panel is rebuilt on each render and intentionally shows no authored activity descriptions. Regression coverage extends the existing schedule-aware home interaction test. No authored story/dialogue, relationship effects, save flags/schema, dependencies, assets, audio or Android packaging changes. No manual gameplay or Android-device test is claimed.
