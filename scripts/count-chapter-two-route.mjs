@@ -102,7 +102,7 @@ function stripAuthorText(id, scene) {
     }
     if (/^\*\*(Provisional window|Location|Cast|Mainline role|Status):/.test(line)) continue;
     if (/^#{1,4}\s/.test(line)) continue;
-    if (line.includes("First-meeting recovery")) continue;
+    if (line.includes("First-meeting recovery") || line.startsWith("**Already-known variation:**")) continue;
     if (/^Do not include both lines\.?$|^Do not combine the two paths\.?$|^Do not use the callback merely/.test(line)) continue;
     if (id === "26" && line.startsWith("If Candy missed C2-58")) continue;
     if (id === "01" && (
@@ -117,6 +117,7 @@ function stripAuthorText(id, scene) {
       line.startsWith("When the relevant household-memory flag") ||
       line.startsWith("The selected response does not become a binding decision")
     )) continue;
+    if ((id === "01" || id === "12") && line.startsWith("**If no eligible resident was present:**")) continue;
     if (id === "14" && (
       line.startsWith("If I attended the first conversation but missed the later trial") ||
       line.startsWith("This is a single closing acknowledgement")
