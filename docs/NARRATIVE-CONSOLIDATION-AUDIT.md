@@ -1126,3 +1126,10 @@ Verify game run **#2808** passed on route-bearing screenplay commit `b40ef022132
 - Removed 598 characters of repeated explanation around Nandini's course decision and the family-home responsibility boundary. Her independent decision process, sample-lesson check, and Amma's explicit reassurance that Candy is not expected to take charge of the grandparents' house remain.
 - Preserved the family call's emotional progression, the small household memories, Nandini's independent plans, and Candy's ability to say he misses home without ending his stay.
 - No choice, cast, location, schedule, flag, route or runtime contract changed. Screenplay commit: `10f79ddf0aeb2ad049841048880db8decce6e172`. Exact-head validation pending.
+
+
+## C2-46 second repetition trim — 28 December 2026
+
+- Removed a further 729 characters of repeated room-diagnosis explanation: the same chair/lamp obstruction, the client's initial "crowded" description, and the reversible-layout sketch were already established in C2-51 or restated elsewhere in C2-46.
+- Preserved the new development: the client independently tries the chair adjustment, the route improves, the lamp/corner becomes a separate lighting question, and Ananya leaves the next decision with the people who use the room. The later personal exchange about Candy's own room remains intact.
+- No choice, cast, location, scene window, flag, schedule, system or Candy responsibility changed. Screenplay commit: `8f0d660e7c57bf9935f477a97cb28e8943a1f696`. Exact-head verification and route recount pending.
