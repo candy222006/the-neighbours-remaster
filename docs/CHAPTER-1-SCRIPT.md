@@ -85,11 +85,11 @@ Do not expose these flags to the player. They exist to support authored callback
 
 This index maps the first-pass screenplay to the current playable structure. It records important route differences so future edits do not reintroduce continuity errors. It is a navigation aid, **not** a line-by-line replacement of the screenplay below.
 
-**Opening screenplay status:** P01–P04 and the revised M01–M05 above are editorial screenplay drafts only. The executable runtime still begins at `arrival`; no prologue, new `stay_motivation` flag or revised gate/dinner dialogue has been implemented or tested. The runtime remains authoritative until the later story/runtime reconciliation.
+**Opening implementation status — updated 29 December 2026:** P01–P03 are now implemented in the new-game runtime. Fresh games begin at `prologue`, continue through `prologue-motivation`, one of three motivation branches, and `prologue-departure`, then enter the existing `arrival` sequence. The road transition described as P04 is folded into the departure text and arrival beat rather than represented by a separate scene key. Exactly one `stay-motivation-*` flag is recorded. Existing saves retain their saved `beatId` (including saves already at `arrival`); they are not reset. The runtime in `src/story/chapter-1.ts` and `src/main.ts` is authoritative; the screenplay below remains a design/reference document, not verbatim runtime dialogue.
 
 | Day | Runtime structure and current behaviour |
 |---|---|
-| Monday | Runtime begins at `arrival` and expands the first-pass M01–M05 into the gate welcome, room, kitchen/coffee, afternoon veranda, evening veranda and dinner. The two optional family-memory conversations set `asked-ajjas-house-memory` and `asked-ajjis-house-changes`, which unlock their matching Sunday callbacks. The first-pass travel choices, family-photo inspection, distant Ananya cameo and Monday gathering-introduction choice are not current runtime beats. See the detailed crosswalk below. |
+| Monday | A fresh game begins with the implemented prologue (`prologue` → `prologue-motivation` → one of three short response branches → `prologue-departure`), then reaches `arrival` in the afternoon. The existing arrival sequence continues through the gate welcome, guest room, kitchen/coffee, veranda conversations and dinner. The two optional family-memory conversations set `asked-ajjas-house-memory` and `asked-ajjis-house-changes`, unlocking their matching Sunday callbacks. Existing saves already at `arrival` continue from their saved scene. The first-pass travel choices, family-photo inspection, distant Ananya cameo and Monday gathering-introduction choice are not current runtime beats. See the detailed crosswalk below. |
 | Tuesday | `tuesday-breakfast` offers help, breakfast conversation or leaving a little later; every route still proceeds to the shop. The tea stall is always visited, but Candy may order tea or decline; both choices record the visit, while the regulars' conversation occurs only if he stays. Ananya's garden introduction follows either tea choice, with optional deeper conversation and an opt-in lane WhatsApp invitation. The afternoon homecoming branches to kitchen or veranda. See the detailed crosswalk below. |
 | Wednesday | `wednesday-morning` sends Candy along the green path, through the town square and back to the green path, or to ask Ajja for directions. Meera's first encounter occurs on the path and can be accepted, delayed briefly or missed. The evening Meera-specific recap requires `met-meera`; route-neutral walk and quiet responses remain available otherwise. The later night homecoming uses details shared by the path/square routes and never assumes Candy met Meera. See the detailed crosswalk below. |
 | Thursday | `thursday-morning` offers three ways to prepare for the same market errand; every route reaches the market. Reviewing Ajji's list and asking Ajja for directions are optional. The drizzle/awning choice rejoins the shopping route before the Devika folder encounter. The first meeting happens during the market sequence; the later home conversation about returning the folder is optional. Night-time homecoming has its own kitchen/neighbour follow-ups. See the detailed crosswalk below. |
@@ -223,13 +223,13 @@ The first-pass U01–U05 outline remains useful as an intent record, but the pla
 
 **Verified runtime metrics (26 December 2026):** 263 authored beats; 23,526 all-branch words; 5,420 shortest-route words; 10,849 longest-route words. These are generated content metrics, not estimated playtime. GitHub Actions run [#51979093350](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51979093350) passed 265 tests, story/relationship validation, TypeScript checking and the production build.
 
-**Seven-day crosswalk audit:** Monday–Sunday now each have a scene-by-scene route crosswalk. A static reference check confirmed 264 runtime scene keys and no unresolved scene/flag references in the crosswalks. The Sunday crosswalk now records the one-shot follow-up hub. This is a documentation-reference check, not a playtest or a line-by-line dialogue audit.
+**Seven-day crosswalk audit — historical count:** Monday–Sunday have scene-by-scene route crosswalks. The earlier 26 December reference check counted 264 runtime scene keys; the current source contains 259 after later prologue and callback/menu changes. The old count is historical, not a current source count. The Sunday crosswalk now records the one-shot follow-up hub. The crosswalk is a navigation aid, not a playtest or a line-by-line dialogue audit; a fresh scene-by-scene reference reconciliation remains part of the current editorial pass.
 
 **Still outstanding:** The route-level crosswalk does not certify dialogue line by line, stage directions, Kannada-English naturalness, character knowledge, optional-scene pacing or every callback's narrative accuracy. Continue those editorial passes against the current runtime. Do not copy first-pass text into the engine without checking the runtime.
 
 # PROLOGUE — BEFORE THE STAY
 
-**Status:** Structural prologue screenplay drafted (P01–P03), pending campaign consolidation. Not runtime content and not dialogue-polished.  
+**Status:** P01–P03 are implemented in the new-game runtime. The prose in this section is a screenplay reference, not a verbatim copy of the player-facing runtime dialogue; `src/story/chapter-1.ts` is authoritative. Romanised Kannada in the runtime follows `docs/KANNADA-ENGLISH-VOICE-GUIDE.md`. The separate P04 road transition is folded into `prologue-departure` and `arrival`.
 **Placement:** Immediately before Monday's existing `arrival` beat.  
 **Purpose:** Give the player a reason to care about this arrival before the game asks them to meet the neighbourhood.
 
@@ -272,9 +272,9 @@ The player is not required to be instantly sociable. Quietness, curiosity, warmt
 
 ### Consolidation and implementation boundary
 
-This prologue is a structural addition to the Chapter One screenplay only. It does not yet define runtime scene keys, flags, message payloads, schedule periods or save migration. Those are deferred until the whole campaign is stitched and the opening's final dialogue is written. The eventual implementation must preserve first-person Candy POV, landscape scene presentation, the existing family check-in system, and clean save progression.
+The prologue is now implemented for fresh games. Runtime scene keys are `prologue`, `prologue-motivation`, the three `prologue-motivation-*` response branches and `prologue-departure`; the three choice effects record exactly one `stay-motivation-*` flag before converging on `arrival`. The immediate branch dialogue is the current payoff. No later conditional callback currently reads these motivation flags; the older callback sketch below is a future design note, not an implemented scene. Existing saves retain their saved scene and are not forced back through the prologue.
 
-## Integrated prologue — P01 to P03 — 28 December 2026
+## Integrated prologue — P01 to P03 — 29 December 2026
 
 **Status:** Integrated into the new-game story entry. Existing saves that already begin at `arrival` are not reset.  
 **Time:** Monday 8 June 2026, morning.  
