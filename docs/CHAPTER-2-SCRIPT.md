@@ -1414,6 +1414,12 @@ He asks whether I think the town needs a bigger bus stop. I say I have not seen 
 
 Kabir looks at the open patch. Sometimes he imagines people waiting there; sometimes he uses it as room for the bus to stop without blocking the road. Other times he leaves it empty so he can move the pieces around.
 
+He takes a blank piece of card and lays it beside the road. He moves the bus towards it, then places the paper figure where someone might wait. The figure ends up inside the bus's turning space. He shifts the card closer to one building; the bus can stop there, but the road becomes narrow again. He leaves the card blank.
+
+**KABIR:** I know where the bus can go. I don't know where people should stand before it comes.
+
+Kiran does not answer for him. He asks whether everyone needs to wait in the same place. Kabir shakes his head, then moves the figure back to the open patch. The question is still there, but he has made it smaller: the stop and the waiting space do not have to be the same thing.
+
 **KIRAN:** Does it need a name before you know what it's for?
 
 Kabir shakes his head. If he labels it *bus stop*, he will feel he has to make it look like one. If he calls it a *park*, he will have to fill it with something. He likes that the patch can stay open.
