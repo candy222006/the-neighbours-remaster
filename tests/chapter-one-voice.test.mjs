@@ -361,7 +361,7 @@ test('Candy’s direct Chapter One dialogue avoids casual bro filler and repeate
 
 
 test('Chapter One contains no Kannada Unicode in player-facing story source', () => {
-  assert.doesNotMatch(source, /[\\u0C80-\\u0CFF]/);
+  assert.doesNotMatch(source, /[\u0C80-\u0CFF]/);
 });
 
 test('low-stakes conversational beats use a single continue action instead of a choice menu', () => {
