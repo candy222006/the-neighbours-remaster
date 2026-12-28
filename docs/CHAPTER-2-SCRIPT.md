@@ -2122,9 +2122,7 @@ He remembers that when I was younger, the visits were short. He used to point ou
 
 **AJJA:** You don't have to make a visit out of every evening.
 
-Before she sits, Ajji carries a tray through the doorway. The seat is out of the way now, but Ajja has shifted it just enough that he can sit without blocking the passage. Ajji checks the space as she walks past and gives a small nod. The compromise is not perfect, but it works for both of them tonight.
-
-She puts the tray down and asks whether I have eaten enough. I say yes. She looks at the plate anyway, as if the answer is only one piece of evidence.
+Ajji carries the tray through the doorway and puts it down. She asks whether I have eaten enough. I say yes. She looks at the plate anyway, as if the answer is only one piece of evidence.
 
 **AJJI:** You say yes very quickly.
 
@@ -2173,8 +2171,6 @@ He hums a few notes when the melody returns. He is not quite in tune. Ajji looks
 Ajja stops humming and laughs. He says she has never appreciated a live performance. She tells him that she appreciates one when it is in tune.
 
 The song continues beneath their conversation. Nobody tries to turn the memory into a story with a lesson at the end. They disagree about the details, remember different parts and let the rest remain uncertain. Ajji returns to her chair with the tray. Ajja leaves the radio where it is.
-
-The radio continues at a low volume. Ajji finishes her work and sits for a few minutes. The three of us share the veranda without needing to keep a conversation going.
 
 The small seat has not been permanently assigned to one place. Nobody has been given a new task. The evening ends with the ordinary comfort of a family that can disagree, adjust and leave one thing undecided.
 
