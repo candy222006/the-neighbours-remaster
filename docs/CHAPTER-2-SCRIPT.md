@@ -3458,7 +3458,7 @@ Nandini looks away from the screen for a moment. Someone has called to her from 
 
 **NANDINI:** Don't get promoted too quickly.
 
-Amma says she has enjoyed hearing about the small things, even when they are not particularly interesting. She also says there is no need to call every time something happens. A message is enough when Candy feels like sending one; a longer call can happen when everyone has time.
+Amma says she likes hearing about the small things, but she does not need a message every time something happens. The occasional ordinary update is enough.
 
 I ask what their week has been like. Amma says it was mostly ordinary. She finally finished a small task she had been postponing, then spent the rest of the afternoon doing something else instead of finding another task to replace it. Nandini says that is not the same as having a free afternoon.
 
@@ -3514,7 +3514,7 @@ Amma says they may come down later in the year if work and Nandini's plans allow
 
 Nandini asks whether Ajja and Ajji are nearby. I say they are in the house. Amma asks me to tell them she called, and Nandini adds that she wants to hear about the lake walk when she visits. It is a simple message, not a new task.
 
-The call has lasted longer than the usual check-in. Nobody has asked me to account for every afternoon, and nobody has tried to turn the stay into a project. Amma and Nandini have shared a little of their own week, too.
+The call has lasted longer than the usual check-in, but it has not become a list of things I have done. Amma and Nandini have shared their own week, too.
 
 Before hanging up, Nandini leans closer to the camera.
 
