@@ -1835,9 +1835,25 @@ export const chapterOneStory: Story = {
     period: 'NIGHT',
     text: `Arjun answers after the second ring. “Everything working? Phone charged? Did you find the shop?” I tell him I managed to find the shop without needing a rescue team. “Good. I was going to send you a map, but then I remembered you have lived in a city before.” He asks whether Ajja is still arguing with the newspaper and whether the old veranda chair is still making that noise. I say both are exactly as expected. His laugh comes through clearly. He tells me he has been busy and asks whether I am getting enough time to myself. It is a practical question, but he waits for the answer instead of immediately changing the subject.`,
     choices: [
-      { label: 'Tell him you are settling in and enjoying the slower pace.', next: 'saturday-morning' },
-      { label: 'Ask what he has been busy with lately.', next: 'saturday-morning' }
+      { label: 'Tell him you are settling in and enjoying the slower pace.', next: 'friday-call-arjun-settled' },
+      { label: 'Ask what he has been busy with lately.', next: 'friday-call-arjun-busy' }
     ]
+  },
+  'friday-call-arjun-settled': {
+    speaker: 'Arjun',
+    background: 'living-room',
+    day: 'FRIDAY',
+    period: 'NIGHT',
+    next: 'saturday-morning',
+    text: `“Good. Let the place get familiar at its own speed. You don't have to come back with a list of recommendations.” He asks whether Ajja still keeps the newspaper folded on the veranda chair. I tell him yes. “Then some things are clearly under control.” He says he has been busy with work and helping Amma sort out a few things at home, but nothing dramatic. We talk for another minute about ordinary plans before he says he'll let me get back to my evening. “Message if you need anything. Not because you need a reason to call.”`
+  },
+  'friday-call-arjun-busy': {
+    speaker: 'Arjun',
+    background: 'living-room',
+    day: 'FRIDAY',
+    period: 'NIGHT',
+    next: 'saturday-morning',
+    text: `“Work, mostly. A couple of deadlines landed together, and Amma has decided the cupboard near the dining table is a project that cannot wait.” He laughs before I can ask. “I've moved the same three things between two shelves and called it progress.” He says it is manageable, just the usual collection of small jobs that somehow fills an evening. I ask whether he has finished. “Not even close. But I have stopped pretending it will be finished tonight.” He asks me to give Ajja and Ajji his regards, then says he will let me get back to the quiet house.`
   },
 
   'friday-call-amma': {
