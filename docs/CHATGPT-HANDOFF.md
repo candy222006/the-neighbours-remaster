@@ -1,3 +1,12 @@
+# Latest execution checkpoint — 28 December 2026 (C2-42 repetition trim)
+
+- Added the C2-46 attended-only client-room callback to C2-14 and updated the route matrix. Then removed a repeated garden question/answer in C2-42; Deepa's plant-care boundary, conditional offer, children's classroom insight and permission boundary remain intact.
+- Screenplay commits: C2-46 callback `fbad56b92168bf553d9b59b7e920f2f0f28b0c40`; latest C2-42 trim `a84d105656d12e0a57a5c335b5132392afb90a87`.
+- Verify #2879 was queued for the C2-46 callback head. The new C2-42 edit requires a fresh exact-head run; do not claim either pending commit verified until its run completes.
+- Previous exact parser count remains 54,267 / 54,328 / 54,455 from the earlier screenplay head. Recount on the latest exact-head run.
+- Chapter Two only. No new choice, cast, location, schedule, flag, task or system; no Chapter Three or Mira systems work.
+
+
 # Latest execution checkpoint — 28 December 2026 (C2-46 closing callback)
 
 - Verify #2876 passed on screenplay commit `bb57a0e7189fce5e5a2a035df42561a78443e4e4`; Verify #2877 passed on the following documentation head. The run on the latest callback edit is pending.
