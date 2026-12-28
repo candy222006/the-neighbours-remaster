@@ -1,3 +1,17 @@
+## Version 1 release-scope override — 29 December 2026
+
+This override supersedes older sequencing and status snapshots in this historical rewind document. **Version 1's authored campaign is exactly Chapter One and Chapter Two.** Chapters Three through Seven are future-expansion material and are not Version 1 tasks.
+
+The current execution order is:
+1. Finish and polish Chapter One completely.
+2. Finish and polish Chapter Two completely.
+3. Only after both chapters pass their story, continuity, route-accessibility and verification gates, resume free-roam and the remaining Version 1 activities/systems.
+4. Complete integration, polish and Android delivery after the story and gameplay scope are ready.
+
+Do not start Chapter Three or return to point-and-click integration while either of the first two chapters remains unfinished. Older statements in this document about Chapter One transitioning directly to free-roam, or Chapter Two having only the original 14-scene map, describe earlier baselines and are not the current Version 1 plan.
+
+---
+
 **Latest verified main update (28 December 2026):** PR #333, [Show household availability in grandparents' home](https://github.com/candy222006/the-neighbours-remaster/pull/333), merged as `3de7ac8b23b0360239bd31645cc1f356b33577e3`. Exact-head Verify run **#52301364501** passed on `13c40bd2936403b56ddef743115fa80ca7b12581`, including dependency installation, story/relationship validation, TypeScript checking and production build. The grandparents' home explorer now shows scheduled household members as AVAILABLE or BUSY, or an empty state when nobody is scheduled. It rebuilds the panel on each render and does not expose authored activity descriptions. Regression coverage extends the existing schedule-aware home interaction test. No authored story/dialogue, relationship effects, save flags/schema, dependencies, assets, audio or Android packaging changes. No manual gameplay or Android-device test is claimed.
 
 **Latest verified main update (28 December 2026):** PR #332, [Show remembered objects in grandparents' home](https://github.com/candy222006/the-neighbours-remaster/pull/332), merged as `922fc3edea8b8f03dadc719240505bf094d84bf3`. Exact-head Verify run **#52300589913** passed on `1e3112f4c855cc0cd5340371254b872276b95497`, including dependency installation, story/relationship validation, TypeScript checking and production build. Inspected objects in the grandparents' home now display **REMEMBERED** in both the hotspot list and selected hotspot heading, using the existing save-backed `home-inspected:` flag; accessible labels describe the state. The wardrobe's separate outfit interaction remains excluded. No authored story/dialogue, save schema, dependency, assets, audio or Android packaging changes. No manual gameplay or Android-device test is claimed.
