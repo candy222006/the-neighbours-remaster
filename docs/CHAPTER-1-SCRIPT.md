@@ -1938,3 +1938,7 @@ The mustard-seed shop directions are now given once: the first shopkeeper beat p
 ## Saturday rota narration preservation — 29 December 2026
 
 The multi-speaker narration rewrite retains Devika's original practical follow-up: she photographs the corrected rota, sends it as a draft to the residents' group, and invites day swaps before Monday. Existing regression tests continue to guard the provisional status and the Wednesday correction.
+
+## Remaining same-destination choices — 29 December 2026
+
+A fresh source scan finds only three menus with multiple choices sharing a destination: the Sunday Ananya, Meera and Devika personal follow-ups. These are intentional and remain interactive because their options produce distinct familiarity/trust versus respect outcomes. No other duplicate-destination dialogue menus remain.
