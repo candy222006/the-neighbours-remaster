@@ -25,6 +25,37 @@ export type ResidentAutonomyWindow = {
  * If malformed schedule data places one resident at multiple locations in the
  * same window, that resident is excluded rather than arbitrarily teleporting.
  */
+
+export type ScheduledResidentAvailability = {
+  status: 'available' | 'busy' | 'away' | 'not-scheduled' | 'ambiguous';
+  activity?: string;
+};
+
+/** Resolve whether one scheduled resident can be approached at a particular destination. */
+export function getScheduledResidentAvailability(
+  day: WorldDay,
+  period: WorldPeriod,
+  flags: string[],
+  dayIndex: number,
+  residentId: string,
+  locationId: LocationId
+): ScheduledResidentAvailability {
+  const entries = allScheduledPeople(day, period, flags, dayIndex).filter(person => person.id === residentId);
+  if (entries.length === 0) return { status: 'not-scheduled' };
+
+  const locations = new Set(entries.map(person => person.locationId));
+  if (locations.size !== 1) return { status: 'ambiguous' };
+  const entry = entries[0];
+  if (entry.locationId !== locationId) return { status: 'away', activity: entry.activity };
+
+  const statuses = new Set(entries.map(person => person.status));
+  if (statuses.size !== 1) return { status: 'ambiguous', activity: entry.activity };
+  return {
+    status: entry.status === 'around' ? 'available' : 'busy',
+    activity: entry.activity
+  };
+}
+
 export function resolveResidentCoPresence(
   day: WorldDay,
   period: WorldPeriod,

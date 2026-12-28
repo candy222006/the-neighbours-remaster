@@ -1,6 +1,7 @@
 export type MarketStall = {
   id: string;
   name: string;
+  residentId: string;
   vendor: string;
   role: string;
   greeting: string;
@@ -20,6 +21,7 @@ export const MARKET_STALLS: MarketStall[] = [
   {
     id: 'produce',
     name: 'Fresh produce',
+    residentId: 'ramesh-market-vendor',
     vendor: 'Ramesh',
     role: 'Fruit and vegetable seller',
     greeting: 'Ramesh straightens a crate and gives you a quick nod. “Take your time. Everything came in early today.”',
@@ -28,6 +30,7 @@ export const MARKET_STALLS: MarketStall[] = [
   {
     id: 'spices',
     name: 'Greens and spices',
+    residentId: 'leela-market-vendor',
     vendor: 'Leela',
     role: 'Greens and household produce',
     greeting: 'Leela is sorting a bundle of curry leaves. “Careful near the basket; the leaves are still damp.”',

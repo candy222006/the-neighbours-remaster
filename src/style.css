@@ -1466,3 +1466,5 @@
   .modal[class]{padding:max(20px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}
   .cutscene-overlay{padding:max(18px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left))}
 }
+
+.business-staff-status{display:block;margin:5px 0 9px;color:#b9b8ac;font-size:9px;line-height:1.4;letter-spacing:.08em;text-transform:uppercase}
