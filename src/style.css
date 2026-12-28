@@ -1283,3 +1283,31 @@
 
 
 .computer-content-card.is-workspace-target{border-color:#a9c1aa99;background:#a9c1aa12;box-shadow:inset 3px 0 #a9c1aa}
+
+
+/* Functional long-form notebooks and spreadsheet workbooks. */
+.computer-notebook-toolbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:12px 0}
+.computer-notebook-editor{display:grid;gap:10px;margin-top:12px}
+.computer-notebook-editor textarea{width:100%;min-height:240px;resize:vertical;padding:14px;border:1px solid #a9c1aa55;background:#0e1815;color:#e3e9dc;font:14px/1.65 Georgia,serif}
+.computer-notebook-toolbar button,.computer-sheets-toolbar button,.computer-sheets-workbook-bar button,.computer-sheets-formula-bar button{min-height:38px;padding:9px 12px;border:1px solid #a9c1aa77;background:#a9c1aa12;color:#e0eadb;font-size:9px;font-weight:900;letter-spacing:.08em}
+.computer-sheets-toolbar,.computer-sheets-workbook-bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0}
+.computer-sheets-toolbar input,.computer-sheets-workbook-bar input,.computer-sheets-formula-bar input{min-width:0;min-height:38px;padding:9px 11px;border:1px solid #a9c1aa55;background:#0e1815;color:#e3e9dc;font:13px Georgia,serif}
+.computer-sheets-toolbar input{flex:1 1 180px}
+.computer-sheets-list{display:grid;gap:9px}
+.computer-sheets-card{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px;border:1px solid #ffffff20;background:#ffffff08}
+.computer-sheets-open{display:grid;gap:5px;min-width:0;flex:1;text-align:left;border:0;background:none;color:#e1d5bb}
+.computer-sheets-open strong{font:16px Georgia,serif;overflow-wrap:anywhere}
+.computer-sheets-open small{color:#a8c0aa;font-size:9px}
+.computer-sheets-delete{padding:8px 10px;border:1px solid #d8a18a66;background:#d8a18a12;color:#f0c7b6;font-size:8px;font-weight:900}
+.computer-sheets-formula-bar{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px;margin:12px 0}
+.computer-sheets-formula-bar>strong{color:#e4d2b2;font:14px Georgia,serif}
+.computer-sheets-formula-bar input{width:100%}
+.computer-sheets-grid-wrap{max-width:100%;overflow:auto;border:1px solid #ffffff20}
+.computer-sheets-grid{width:100%;min-width:570px;border-collapse:collapse;table-layout:fixed}
+.computer-sheets-grid th{height:30px;background:#26352f;color:#d5c8ac;font-size:10px;font-weight:800}
+.computer-sheets-grid td{padding:0;border:1px solid #ffffff18}
+.computer-sheets-cell{width:100%;min-height:35px;padding:6px 7px;overflow:hidden;border:0;background:#101a16;color:#e4eadf;text-align:left;text-overflow:ellipsis;white-space:nowrap;font:11px ui-monospace,monospace}
+.computer-sheets-cell.is-selected{outline:2px solid #d5b58a;outline-offset:-2px;background:#26362d}
+.computer-sheets-cell.has-error{color:#ffb9a5}
+.computer-sheets-help{margin-top:10px;color:#aeb9a8;font:11px/1.55 Georgia,serif}
+@media(max-width:560px){.computer-sheets-card{align-items:flex-start}.computer-sheets-formula-bar{grid-template-columns:auto minmax(0,1fr)}.computer-sheets-formula-bar button{grid-column:1/-1;justify-self:start}}
