@@ -1,3 +1,11 @@
+# Latest execution checkpoint — 29 December 2026 (C2-77 missed-scene recovery)
+
+- C2-77 now has an explicit C2-46-missed variation: Ananya introduces the children's paper-bridge school project and Candy asks what they are testing. The familiar "has the bridge survived?" question is retained only if Candy attended C2-46.
+- Added a regression assertion for the alternate exchange. The guidance is author-only; no selected-path count change.
+- Screenplay commit: `46f193fe01cc59f1f4da415550831d79ae8d7af8`; test commit: `203ae2de9ac06dfa1c1c8afc5aeceb5229c25394`. No Node/CI run claimed.
+
+---
+
 # Latest execution checkpoint — 29 December 2026 (C2-84 book continuity)
 
 - Corrected C2-84's physical state to match C2-62: the book remains in Candy's bag until he moves it to the shelf; the charger remains on the bedside table. The missed-C2-62 fallback also uses the bag-to-shelf action.
