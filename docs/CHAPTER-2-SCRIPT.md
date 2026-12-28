@@ -2235,14 +2235,6 @@ She is not talking about a design drawing. She has noticed the light changing ac
 
 She points to the two pots. One would tolerate more sun than the other, but neither is suited to being left in a place where people might knock it over. She says a plant can make a corner pleasant, but it can also narrow a route if it is placed without thinking about how people pass.
 
-The school folder catches her eye. She closes it, then explains that they have been discussing how children use shared spaces. Adults often decide what a place is for before asking the children who spend time there. Kabir thinks every empty patch is somewhere he can build something. Other children use the open area to invent games that change as soon as someone new arrives.
-
-**DEEPA:** Sometimes the empty part is what lets them change the game.
-
-She has seen children move away when someone needs to pass with a bag. They do not always need a marked play area. They need enough room to make a game, stop it, and start something else without being told that they are using the wrong part of the square.
-
-She does not speak for every child. Some want to sit; some want to run; some only pass through with an older family member. A single plant or bench cannot solve all those needs.
-
 She takes the school folder back and opens it to a page with a few notes. One is about children having room to make choices. Another is about adults asking questions before deciding what a space is for. She does not show Candy the whole folder; it is her work, and she has not finished it. She has also kept a few drawings the students made after she asked them to sketch a place where they like to wait. One child drew the tree much larger than the bench; another left the open patch blank and wrote that it was where games could change. Deepa says the drawings are not a survey and cannot speak for every child. They have simply reminded her to ask what people use the space for before deciding what should be added.
 
 **CANDY:** Do you think the square needs a garden?
@@ -2254,12 +2246,6 @@ She says she enjoys looking after plants at home because she can see when they n
 **DEEPA:** I can give something. I can't promise to be there every day to look after it.
 
 She asks whether I have noticed the shade myself. I say I have seen people stand beneath the tree, but I have not paid attention to how long they stay. Deepa listens without correcting me. She says the point is not to collect one perfect opinion. It is to remember that people use the same place differently.
-
-She returns to the school folder, but pauses when she sees a page with children's drawings. She has been asking students to draw a place they use often and mark where they like to wait, where they feel crowded and where they can move freely. The drawings are not being used as a formal survey. She wanted to see what children notice before an adult explains what the space is supposed to be.
-
-One child drew the tree much larger than the bench. Another drew the open patch as a blank space and wrote that it was where games could change. A third drew a route from the gate to the shop and marked the place where they usually wait for someone.
-
-**DEEPA:** They don't all use the square in the same way. That's what I wanted to see.
 
 She says one child drew the bench but left the seat empty. When Deepa asked why, the child said they liked sitting there when a parent was nearby, but not when older children were playing around it. Deepa does not treat that as a rule about who may sit. It is one child's description of how the place feels at one time.
 
