@@ -498,8 +498,16 @@ export const chapterOneStory: Story = {
     day: 'TUESDAY',
     period: 'MORNING',
     background: 'shop',
+    next: 'tuesday-shopkeeper-directions',
+    text: 'nanage angadi ashtu nenapilla. adare biscuit matra khandita nenapirutte.'
+  },
+  'tuesday-shopkeeper-directions': {
+    speaker: 'Shopkeeper',
+    day: 'TUESDAY',
+    period: 'MORNING',
+    background: 'shop',
     next: 'tuesday-shop-followup',
-    text: 'nanage angadi ashtu nenapilla. adare biscuit matra khandita nenapirutte. The shopkeeper laughs and points down the junction. “chaha angadi allee ide. ketli saddu keelisutte.”'
+    text: 'The shopkeeper laughs and points down the junction. “chaha angadi allee ide. ketli saddu keelisutte.”'
   },
   'tuesday-tea': {
     speaker: 'Tea-stall owner',
