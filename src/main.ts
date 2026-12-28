@@ -48,6 +48,7 @@ import { describeHomeActionOutcome, getHomePlantWaterFlag, getHomeRoom, isHomePl
 import { getHomeKeepsake, getLatestPhonePhoto, isSameHomeKeepsakePhoto, replaceHomeKeepsake, retainHomeKeepsakeFlags } from './world/home-keepsakes';
 import { getHomeHotspotTimeDetail } from './world/home-room-context';
 import { getOutdoorPlaceBackground, getOutdoorWeatherDetail, getOutdoorWeatherEffect } from './world/outdoor-weather';
+import { getOutdoorActivityEvent } from './world/outdoor-activity-loop';
 import { getOutdoorObservation, getOutdoorObservationFlag, hasOutdoorObservation, recordOutdoorObservation } from './world/outdoor-interactions';
 import { getPeriodsUntilMorning } from './world/sleep';
 import { getRoomNavigationOptions, resolveRoomNavigation } from './world/room-navigation';
@@ -3551,7 +3552,9 @@ function renderDailyLife(): void {
     cost.textContent = 'USES THIS PART OF THE DAY';
     button.append(label, detail, cost);
     button.addEventListener('click', () => {
-      const personalEvent = getPersonalActivityEvent(activity.id);
+      const personalEvent = activity.id === 'green-walk'
+        ? getOutdoorActivityEvent({ day, period, weather: weather.condition, people: localPeople })
+        : getPersonalActivityEvent(activity.id);
       if (personalEvent) {
         openPersonalActivity(personalEvent);
         return;
