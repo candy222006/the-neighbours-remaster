@@ -1,3 +1,10 @@
+## Current handoff override — 29 December 2026 (public routine journal continuity merged)
+
+- **Merged PR #366:** public resident routine context now carries into the journal entry when Candy spends time with a resident. Merge SHA: `294cfc5eda5f0202e0bae278d9daba73be131421`; exact-head Verify run #52370209041 passed story/relationship validation, TypeScript checking and production build at head `ff2c304a44d61132b24747374a786434603860fc`.
+- **Privacy rule:** only earlier public-place routines are surfaced; household routines are excluded. The resident encounter card and journal reuse the same lookup.
+- **Next step for Mira:** Phase 6 cross-system continuity — put existing scheduled/accepted objective commitments into the phone's own Calendar view. Current scheduled objectives already appear in the separate calendar upcoming list, but `renderPhoneCalendar()` currently renders custom reminders and resident schedules without the objective plans. Reuse `getScheduledObjectivesForDay(OBJECTIVES, selectedDayIndex, { flags: state.flags, dayIndex: currentDayIndex })`; show only active/completed scheduled objectives for the selected in-game date, with clear status and existing description. Do not duplicate objective state or create new flags. Add tests for scheduled active/completed inclusion, unscheduled/other-day exclusion and unchanged reminder/resident entries. Exact-head Verify and merge when green, then continue to the next distinct Phase 6 gap.
+- **Boundaries:** no authored story/dialogue, art, audio, puzzle, board or card games. No manual gameplay/device testing claimed.
+
 ## Current handoff override — 29 December 2026 (off-screen resident routine ledger merged)
 
 - **Merged PR #365:** persistent off-screen resident activity history is integrated into main as `98e90ebd95d9b9a6f671ee49069ed59c17791cc6`. Exact-head Verify run #52364590131 passed story/relationship validation, TypeScript checking and production build.
