@@ -68,8 +68,8 @@ test('computer notes enforce collection and field limits while rejecting malform
 
 test('player-created computer files preserve multiple documents, Unicode and long text', () => {
   const files = [
-    { id: 'file-one', name: 'monsoon-notes.txt', content: 'ಮಳೆ 🌧️ '.repeat(100), updatedAt: 123 },
-    { id: 'file-two', name: 'project-outline.md', content: 'A saved project thought. '.repeat(40), updatedAt: 456 }
+    { id: 'file-one', name: 'monsoon-notes.txt', content: 'ಮಳೆ 🌧️ '.repeat(100), folder: 'References', updatedAt: 123 },
+    { id: 'file-two', name: 'project-outline.md', content: 'A saved project thought. '.repeat(40), folder: 'Projects', updatedAt: 456 }
   ];
   const flags = computer.replaceComputerUserFiles(['unrelated-flag'], files);
   assert.equal(flags.filter(flag => flag.startsWith('computer-files:v1:')).length, 1);
@@ -85,6 +85,7 @@ test('player-created computer files enforce limits and ignore malformed data', (
   const restored = computer.getComputerUserFiles(flags);
   assert.equal(restored.length, computer.MAX_COMPUTER_USER_FILES);
   assert.equal(restored[0].name, 'File 0');
+  assert.equal(restored[0].folder, 'Unfiled');
   assert.equal(restored[0].content.length, computer.MAX_COMPUTER_USER_FILE_CONTENT_LENGTH);
   assert.deepEqual(computer.getComputerUserFiles(['computer-files:v1:not-valid-base64']), []);
 });
