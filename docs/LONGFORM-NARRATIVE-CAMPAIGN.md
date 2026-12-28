@@ -12,7 +12,7 @@ The current work is screenplay-only. Chapters Three–Seven have no runtime scen
 
 ## Chapter Two mainline expansion status — 28 December 2026
 
-**Current status override — 28 December 2026:** PR #283 remains open, draft and unmerged. Verify game run #2459 passed on commit `cb90c184ca3b8b22bcab000b228ed1cfa7fee34e`; subsequent C2-46, C2-26, C2-01/C2-12 and C2-14 edits are on the current head `bcdd75e9bad4922da8bc77be7864cfd9abc8c9b8`, whose exact-head run #2493 was queued at the last check. No current selected-path word count or playtime is claimed. Historical parser totals elsewhere in this document are archived only and must not be quoted as current. Chapter Two remains the only active writing chapter.
+**Current status override — 28 December 2026:** PR #283 remains open, draft and unmerged. Verify game run #2459 passed on predecessor `cb90c184ca3b8b22bcab000b228ed1cfa7fee34e`; the current head is `3224484455cd86a772670dcb3127ca1b473814e7`, with exact-head Verify game run #2495 queued at the last check. No current selected-path word count or playtime is claimed. Historical parser totals elsewhere in this document are archived only and must not be quoted as current. Chapter Two remains the only active writing chapter.
 
 
 The user-approved Chapter Two target remains **5–6 hours of main authored story on a normal playthrough**, excluding free-roam, travel, everyday activities and optional encounters. At 240 words per minute, that is 72,000–86,400 player-facing words on the shortest coherent route.
@@ -581,3 +581,8 @@ The previous 50,931 / 51,008 / 51,024 differential estimate is **withdrawn**. Th
 ## Chapter Two protagonist and attendance continuity update — 28 December 2026
 
 This batch deepens Candy's own life and his personal connections without adding systems or duties: C2-46 lets him talk with Ananya about using his own room before deciding how to arrange it; C2-26 gives him and Rohan a reciprocal exchange about gaming habits after Candy stopped a long-running mobile game; C2-14 includes a brief teasing text exchange with his older brother Arjun. C2-01 and C2-12 no longer insert Ananya as a neutral lead when she has not been met or is absent. Both anchors now use only residents who are already known and actually present; when none qualify, Candy's choice is private and cannot be recorded as a resident recommendation. C2-14 preserves that distinction. The seven major choices are unchanged. The current branch head and exact-head CI status are recorded in the PR; no current route-length or playtime claim is made.
+
+
+## Chapter Two protagonist, sibling and presence-gating batch — 28 December 2026
+
+C2-46 now gives Ananya and Candy a brief personal exchange about Candy's own room and his preference to use it before deciding how to arrange it. C2-26 adds a reciprocal conversation between Candy and Rohan about gaming habits, without turning it into a shared schedule. C2-14 brings Arjun into the close through a short sibling text exchange about Candy stopping a familiar mobile game. The shared-space anchors C2-01 and C2-12 now use only residents Candy has met who are actually present; no neutral lead is inserted, and Candy-only choices do not change resident outcomes. The seven major choices remain unchanged. The current route estimate is unclaimed until an independent parser and route read are completed.
