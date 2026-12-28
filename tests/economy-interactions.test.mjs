@@ -182,3 +182,68 @@ test('service expenses reject malformed inventory identifiers atomically', () =>
   assert.equal(nullAddition.reason, 'invalid-inventory');
   assert.equal(nullAddition.state, initial);
 });
+
+
+test('market basket checkout commits multiple stall items, stock, inventory and one ledger transaction atomically', () => {
+  const initial = createEconomyState(200);
+  const originalFlags = ['met-ramesh'];
+  const result = economy.purchaseMarketBasket(initial, originalFlags, 4, [
+    { itemId: 'market-bananas', quantity: 2 },
+    { itemId: 'market-curry-leaves', quantity: 3 },
+    { itemId: 'market-coconut', quantity: 1 }
+  ]);
+  assert.equal(result.ok, true);
+  assert.equal(result.total, 130);
+  assert.equal(result.itemCount, 6);
+  assert.equal(result.state.wallet, 70);
+  assert.deepEqual(result.state.inventory, {
+    'market-bananas': 2,
+    'market-curry-leaves': 3,
+    'market-coconut': 1
+  });
+  assert.equal(result.state.transactions.length, 1);
+  assert.equal(result.state.transactions[0].amount, -130);
+  assert.equal(result.state.transactions[0].balanceAfter, 70);
+  assert.match(result.state.transactions[0].description, /6 items/);
+  assert.equal(result.flags.includes('met-ramesh'), true);
+  assert.equal(economy.getMarketStockRemaining(
+    (awaitMarketProduct => awaitMarketProduct)({ id: 'market-bananas', stallId: 'produce', name: 'Small bananas', price: 30, dailyStock: 8, description: 'A small bunch of ripe local bananas.' }),
+    4,
+    result.flags
+  ), 6);
+  assert.deepEqual(initial, { wallet: 200, inventory: {}, transactions: [] });
+  assert.deepEqual(originalFlags, ['met-ramesh']);
+});
+
+test('market basket rejects insufficient funds and sold-out lines without partial stock or inventory changes', () => {
+  const initial = createEconomyState(50);
+  const flags = ['met-leela'];
+  const tooExpensive = economy.purchaseMarketBasket(initial, flags, 2, [
+    { itemId: 'market-bananas', quantity: 2 },
+    { itemId: 'market-coconut', quantity: 1 }
+  ]);
+  assert.deepEqual(tooExpensive, { ok: false, reason: 'insufficient-funds', state: initial, flags });
+  const soldOutFlags = ['market-purchased:2:market-bananas:8'];
+  const soldOut = economy.purchaseMarketBasket(initial, soldOutFlags, 2, [
+    { itemId: 'market-coconut', quantity: 1 },
+    { itemId: 'market-bananas', quantity: 1 }
+  ]);
+  assert.deepEqual(soldOut, { ok: false, reason: 'sold-out', state: initial, flags: soldOutFlags });
+  assert.deepEqual(initial, { wallet: 50, inventory: {}, transactions: [] });
+});
+
+test('market basket rejects empty, duplicate, unknown and invalid quantity lines', () => {
+  const initial = createEconomyState(500);
+  const flags = ['keep-this'];
+  assert.equal(economy.purchaseMarketBasket(initial, flags, 1, []).reason, 'empty-basket');
+  assert.equal(economy.purchaseMarketBasket(initial, flags, 1, [
+    { itemId: 'market-bananas', quantity: 1 },
+    { itemId: 'market-bananas', quantity: 2 }
+  ]).reason, 'duplicate-item');
+  assert.equal(economy.purchaseMarketBasket(initial, flags, 1, [{ itemId: 'unknown', quantity: 1 }]).reason, 'unknown-item');
+  for (const quantity of [0, -1, 1.5, 100, Number.NaN]) {
+    assert.equal(economy.purchaseMarketBasket(initial, flags, 1, [{ itemId: 'market-bananas', quantity }]).reason, 'invalid-quantity');
+  }
+  assert.deepEqual(initial, { wallet: 500, inventory: {}, transactions: [] });
+  assert.deepEqual(flags, ['keep-this']);
+});
