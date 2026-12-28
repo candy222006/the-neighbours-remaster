@@ -2287,3 +2287,18 @@ test('the discovered Premium Boutique has a visible map entry with its own open-
   assert.match(source, /if \(selectedMapLocation === 'boutique'\)/);
   assert.match(source, /renderBoutique\(\);\s*\$\('#boutique-modal'\)\.hidden = false/);
 });
+
+test('Nandini’s Week One course remains an interest rather than a false enrollment', () => {
+  const call = story['friday-call-nandini'].text;
+  const hesitation = story['friday-nandini-course'].text;
+  const discussion = story['friday-nandini-course-talk'].text;
+  const interest = story['friday-nandini-course-interest'].text;
+  const plan = story['friday-nandini-course-plan'].text;
+  assert.match(call, /short weekend course she might take/i);
+  assert.match(call, /first session is tomorrow, but she has not enrolled/i);
+  assert.match(hesitation, /I have not enrolled/i);
+  assert.match(discussion, /course page on her laptop/i);
+  assert.match(interest, /If I sign up, I’ll tell you how the first session went/i);
+  assert.match(plan, /reminder in her calendar to decide before registration closes/i);
+  assert.doesNotMatch([call, hesitation, discussion, interest, plan].join(' '), /she has signed up|she has enrolled|she attended the first session/i);
+});
