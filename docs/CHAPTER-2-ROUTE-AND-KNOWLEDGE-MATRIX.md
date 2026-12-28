@@ -1,3 +1,11 @@
+## Chapter Two schedule/callback audit — 29 December 2026
+
+All 61 required route entries have distinct date/period windows. The only planned overlap is optional C2-41 as an alternative to C2-28's Sunday-morning segment. C2-28's morning and afternoon segments are separate visits. All twenty-one C2-64–C2-84 entries have attendance-gated callbacks in C2-14; C2-71 additionally requires an eligible resident-led review.
+
+The late first-meeting recovery corrections are recorded in C2-21, C2-79, C2-80 and C2-81, plus C2-78's earlier recovery. These blocks are author-only and excluded by the route counter; the aggregate exclusion total awaits a fresh exact-head parser run.
+
+---
+
 ## Late Chapter Two first-meeting recovery corrections — 29 December 2026
 
 The late-scene recovery chain now covers Kiran at C2-21 and C2-80, Sandeep at C2-81, Nikhil at C2-79 and Kabir at C2-78. Kiran uses existing `met-kiran-shetty`; Kabir uses existing `met-kabir`; Sandeep's first meeting is recorded in the existing resident acquaintance record; Nikhil's introduction is local to C2-79 and creates no persistent route flag. Known residents do not receive duplicate introductions.
