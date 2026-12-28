@@ -2053,3 +2053,14 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - **Route count:** no new selected-path total is claimed. The earlier route-count entry remains withdrawn; the next total must come from an independent parser of the current screenplay and a full ordered editorial route read. The approved 72,000–86,400 player-facing-word target remains unmet until proven otherwise.
 - **Latest screenplay commit:** `6145b580e69c4f7923e9ceefad8524cf71affd7d`. This handoff update will create a newer head; refresh exact-head Verify before claiming the batch green.
 - **Scope:** Chapter Two only. No Chapter Three work, no Mira-system review or coordination, and no runtime/playthrough/device/APK claim.
+
+
+## Current handoff override — 28 December 2026 (Chapter Two resident and town-life expansion)
+
+- **Branch / PR:** `avi/chapter-two-mainline-expansion-1`; PR #283 remains open and draft. Do not merge while Chapter Two is incomplete.
+- **Narrative additions:** expanded existing mainline scenes C2-21, C2-48 and C2-54. Kiran's scene now develops his own professional judgement about visible evidence, scope and the danger of informal promises; Tara's scene distinguishes collecting individual preferences from testing a shared musical question; Kavya's scene gives the bakery decision a customer follow-through and a clearer account of her standards around timing and promises.
+- **Further additions:** C2-25 now shows an unnamed passer-by reading the notice and understanding what is temporary and still undecided, without Candy becoming a coordinator or inventing a contact route. C2-42 deepens Deepa's perspective through the classroom drawings, while preserving the distinction between a child's individual expression and a collective view of the square.
+- **Scope discipline:** all five additions deepen existing arcs and existing scene slots. No new NPC, location, schedule, choice, relationship flag, system, job, task or Candy responsibility. No optional encounter was promoted.
+- **Route length:** still no current selected-path count. The previous differential estimate remains withdrawn. The 72,000–86,400 player-facing-word target remains unmet until a fresh independent parser and ordered editorial route read establish otherwise. Do not use raw screenplay totals or optional content as a substitute.
+- **Latest screenplay commit:** `a8bacc65d4610f6f7925990aa5fcaa1ac470e4f7`. Refresh exact-head Verify after this handoff update; no earlier passing check is substituted.
+- **Scope:** Chapter Two only. No Chapter Three work, no Mira-system review or coordination, and no runtime, playthrough, Android-device or APK claim.
