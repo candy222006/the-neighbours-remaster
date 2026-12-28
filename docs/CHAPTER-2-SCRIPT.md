@@ -1358,6 +1358,18 @@ I continue towards the lane. The square is still being used: someone crosses nea
 
 The rain has changed the path for an hour. I can leave it at that.
 
+I stop beneath the edge of the awning before turning towards the lane. A thin line of water has gathered along the paving seam. It runs for a short distance, then breaks into separate drops where the surface becomes uneven. I watch it long enough to see that it is moving, but not long enough to know where it began or where it will end.
+
+A person comes out of the nearby doorway carrying a small cloth bag. They look towards the wet patch, then wait while a cyclist passes. When the path is clear, they take the wider side without stepping into the water. They do not look towards me or ask whether I know something about the surface. Their choice is ordinary and self-contained.
+
+I realise I had almost turned the passer-by's earlier question into a conversation about the condition of the path. They only wanted to know which side looked drier. I could answer that much from where I stood. Anything beyond it would have been a guess.
+
+The rain has made the route less comfortable, but it has also made the difference visible. On a dry afternoon, I might have walked straight through without noticing the shallow groove. Today I have to choose where to place my feet. That is an experience, not an assessment.
+
+I take one last look at the paving. The water is thinner now. If I come back later, it may have disappeared. If it rains again, the same place may look different. I don't know whether anyone needs to change anything. I don't need to decide that from a single walk.
+
+I turn towards the lane and continue home. The weather has given the afternoon a different shape, then carried on without waiting for me to understand it.
+
 **Continuity and consequence:** This is a Candy-only observation. Do not insert Ajja, Meera or another named resident into the scene; their schedules do not establish a conversation here. Candy may remember the temporary route difference, but the scene cannot set a drainage fault, safety assessment, repair or bench-move decision. Any later technical follow-up must come from an appropriate source.
 
 
@@ -2997,6 +3009,36 @@ She draws three boxes:
 
 She says the third box may be the most difficult. Designers are often asked to make a page look complete. But if the information is unfinished, making it look complete can create a false impression.
 
+Isha draws a thin line beneath the third box, then erases it. The line made the section look like a footnote, as though the undecided information mattered less than the other two parts.
+
+**ISHA:** I keep doing that. I put the uncertain bit at the bottom because I don't know how to make it look important without making it look like a warning.
+
+She tries a second arrangement. The three boxes sit side by side, each with the same amount of space. That looks balanced, but the page now suggests that all three pieces of information are equally settled. She turns the paper around and studies it from the other side of the table.
+
+I ask whether the design has to show the difference between something people need to do and something they still need to decide.
+
+**ISHA:** Yes. Otherwise the page makes the decision for them. It tells them the unfinished part is less important, or that the first two things are already permanent.
+
+She writes a small heading above the third box: *Still being decided*. It is plain, but it changes the way the page reads. The first two boxes explain the current situation; the third tells the reader where certainty ends.
+
+She says she has been learning that visual hierarchy is not decoration. It can give one piece of information more authority than another, even when the words do not. A large heading can make a temporary suggestion sound official. A tiny note can make an important limitation look optional.
+
+**CANDY:** So the page can accidentally sound more certain than the person who wrote it.
+
+**ISHA:** Exactly. And then everyone blames the words, even though the layout helped create the misunderstanding.
+
+She takes a photograph of the rough page for her own reference, then puts the phone down. She is not sending it to anyone. The exercise is still about learning how the page behaves, not offering the residents a finished design.
+
+I ask which version she likes.
+
+**ISHA:** The one with the three boxes is easier to scan. But I like the version where the undecided part has its own heading. I need to see whether I can keep both without making the page crowded.
+
+She places the two drafts beside each other. The difference is small, but it gives her a clearer question to take back to the assignment: can the reader see what is happening, what is expected and what is not yet known without confusing one for another?
+
+She says she does not want to use the neighbourhood notice as an excuse to make a portfolio piece. The square belongs to the people who use it. If the residents later ask her to help, she can show them a draft and listen to what they need. Until then, the exercise remains hers.
+
+Isha stacks the sheets and slides them beneath her notebook. She has not solved the page. She has found a more useful problem to work on, and that is enough for this afternoon.
+
 **ISHA:** I can make a blank space look intentional. I can't make an undecided answer true.
 
 She asks Candy to look at the three boxes and tell her which one he notices first. The answer changes depending on where the sheet is placed. When the heading is at the top, the first box is obvious. When the page is held at an angle, the second box draws attention. The third is easy to miss because it contains less text.
@@ -3155,6 +3197,34 @@ She has asked to see the room when it feels most crowded. She wants to observe w
 **ANANYA:** I don't want to sell someone a new table when moving the old one might be enough.
 
 A vendor calls to ask whether she wants another bag. Ananya folds the samples into their sleeves and buys a small amount of vegetables. She thanks him and steps aside for the next customer.
+
+She tells me the client initially described the room as "too busy". That phrase could mean too many colours, too many objects, too much movement or simply that nobody has a comfortable place to sit. Ananya had sent a few questions before choosing any materials. The answers changed the direction of the work.
+
+The client had assumed the table was the problem because it was the largest object in the room. But when Ananya asked which part of the day felt most difficult, the answer was the evening, when two people wanted to talk and another needed to pass through to the window. The table was not necessarily too large. Its position and the chair route were making the room feel crowded.
+
+**ANANYA:** If I replace the table, I might spend their money and leave the actual problem where it was.
+
+She says the next visit will be about testing the room's use before recommending a purchase. She can bring the warmer sample and a second lighting reference, but she wants to see the room at the hour the family described. A colour that feels calm in the morning may look dull beneath the evening light. A chair that appears small in a photograph may still block the route when someone pulls it out.
+
+I ask whether clients usually know how to explain what they want.
+
+**ANANYA:** Sometimes. Sometimes they know exactly what bothers them but use the wrong word for it. That's not their fault. It's my job to ask enough questions before I start solving the wrong problem.
+
+She tells me about a client who asked for a "minimal" room but later explained that they did not want to lose the objects they had collected over years. They wanted less visual clutter, not an empty room. Ananya had to understand what mattered to them before deciding what could move.
+
+She says that is why she keeps asking people to show her how they use a room. A design can look elegant and still make someone feel they have to ask permission to sit down, move a chair or leave a book where they can find it.
+
+**ANANYA:** The room belongs to the people living in it. I'm there to make it work better for them, not make them live inside my photograph.
+
+She puts the sample cards away. The warmer one remains a possibility, not a decision. She will compare them in the actual room and explain the trade-off before recommending anything.
+
+Her phone lights up with a reminder for the next call. She checks it, then slips the envelope into her bag. The market is busy around us, and she has not turned the conversation into a client consultation. She has simply let me see how she thinks when a brief sounds simple but the answer may be somewhere else.
+
+**CANDY:** You ask more questions than you give answers.
+
+**ANANYA:** That's usually cheaper for the client.
+
+She smiles and heads towards the next stall. The samples are still in her bag. The room has not changed, and neither has the client brief. Ananya has a better question to take into the next visit, which is more useful than choosing a colour in the wrong light.
 
 **CANDY:** Do clients usually know what they want?
 
@@ -4095,6 +4165,30 @@ She reads it once more, then locks the screen.
 **MEERA:** The original work is. The extra work isn't. That's a useful difference.
 
 She does not sound triumphant, only relieved that the two requests are no longer being treated as one promise. She says she will finish the agreed set before deciding whether there is room for another visit. No date is offered, and no additional work has been booked.
+
+Meera opens the original selection once more. She moves through the images slowly, not because she doubts the set but because she wants to remember what each frame is doing. One gives the client the overall view. Another shows a detail that would be easy to overlook. The last makes the sequence feel complete without repeating the first photograph.
+
+**MEERA:** The extra request made me look at the original set as if it was missing something. It isn't. It's just not every possible photograph of the place.
+
+She says this is a difficult part of freelance work. Once a client sees the first images, they may discover another angle they would like. That can be a good conversation, and sometimes it leads to more work. But she has to distinguish a genuine new brief from an assumption that the original assignment was unfinished.
+
+I ask whether she worries that saying no to the extra images will make the client choose someone else next time.
+
+**MEERA:** They might. I can't control that. I can make the work clear, deliver what I agreed to, and be honest about what another visit would involve.
+
+She says she used to think being flexible meant absorbing every change quietly. Now she understands that flexibility can mean finding a different way to meet a new request without pretending it costs nothing. A second visit has a travel cost, a time cost and a different light to work with. Editing the new frames into the old set is also work, not an automatic extra.
+
+She checks the two folders on her phone. One contains the commissioned images; the other holds the personal photographs she has been taking when the weather changes. The second folder is not part of the client's delivery. She keeps it separate because she wants to be able to look at the town without wondering whether every frame can be sold or used to satisfy a brief.
+
+**MEERA:** If I turn everything I notice into work, I won't have anything left that I take just because I wanted to see it.
+
+I ask whether the monsoon photographs are easier because nobody is waiting for them.
+
+**MEERA:** Easier in one way. Harder in another. Nobody tells me what they need, so I have to decide what I want to say.
+
+She does not show me the images as though she needs approval. She says she is still learning what the personal sequence is about. Some days the rain makes the town look different; other days it only makes the same road shine. She wants to notice the difference without forcing every photograph to become meaningful.
+
+The client reply remains on the screen, accepted but not expanded into another commitment. Meera closes the folder and puts the phone away. The work she promised is still the work she will deliver. The rest can wait until she knows whether she wants to take it on.
 
 **MEERA:** I should get the original set ready. That's the work I actually promised.
 
