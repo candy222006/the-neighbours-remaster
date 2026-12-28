@@ -897,7 +897,7 @@ She gives a small nod, not as if she has learned a new subject, but as if the an
 
 I follow her out, leaving the laptop closed and the video unfinished. She has not asked me to fix anything or show her how to use the camera. We have only exchanged a few sentences before dinner, and the evening continues around us.
 
-**Continuity and consequence:** This is a Candy-only observation. It must not create a new seat, a designated waiting area or a new NPC encounter. The brief laptop/video beat reflects Candy's established interest in technology and tendency to follow a question for longer than he planned; it creates no new activity system, task, flag or schedule. The selected perspective may be recalled in later scenes, but it does not determine the residents' final arrangement.
+**Continuity and consequence:** The square portion is a Candy-only observation; Ajji appears only after Candy returns home. The square beat must not create a new seat, a designated waiting area or a new NPC encounter. The laptop/video exchange reflects Candy's established interest in technology and tendency to follow a question for longer than he planned; it creates no new activity system, task, flag or schedule. The selected perspective may be recalled in later scenes, but it does not determine the residents' final arrangement.
 
 ---
 
