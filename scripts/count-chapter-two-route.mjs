@@ -3,7 +3,7 @@
  * Reproducible player-facing word-count estimate for Chapter Two.
  * Run from the repository root: node scripts/count-chapter-two-route.mjs
  *
- * This editorial count models all 40 required screenplay entries as attended,
+ * This editorial count models all 60 required screenplay entries as attended,
  * assumes all three eligible residents are known/present at C2-01 and C2-12,
  * selects one branch at each of seven major choices, and follows attended
  * callbacks. C2-28 morning and optional C2-41/C2-63 are excluded.
@@ -17,7 +17,9 @@ const lines = source.split(/\r?\n/);
 const REQUIRED = [
   "15","29","16","17","19","25","23","24","20","62","22","26","36","21",
   "37","28","32","42","43","44","45","46","47","48","49","50","51","52",
-  "53","54","55","56","57","58","59","60","61","01","12","14"
+  "53","54","55","56","57","58","59","60","61",
+  "64","65","66","67","68","69","70","71","72","73","74","75","76","77","78","79","80","81","82","83",
+  "01","12","14"
 ];
 const wordCount = (value) =>
   (value.match(/[\p{L}\p{N}]+(?:['’][\p{L}\p{N}]+)?/gu) ?? []).length;
@@ -106,6 +108,7 @@ function stripAuthorText(id, scene, exclusions) {
       else exclusions.householdMemoryWords += wordCount(line);
       continue;
     }
+    if (/^\*\*C2-\d{2} .*callback — include only if Candy attended C2-\d{2}.*:\*\*$/.test(line)) continue;
     if (/^\*\*(Continuity|Continuity and consequence|Safe resume and continuity rules):/.test(line)) {
       inContinuity = true;
       continue;
