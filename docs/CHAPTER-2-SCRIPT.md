@@ -2021,11 +2021,9 @@ The open patch has not been given a special purpose. It is simply space that can
 
 Two people approach the bench from opposite directions. One slows and shifts towards the tree. The other moves their bag closer to their side. They pass without speaking. It is a small adjustment, not a dramatic obstruction, but I can see why someone might record it. The route works. It also asks people to notice one another for a moment.
 
-I look back at the notes. They are not trying to turn these moments into a score. One records the narrow turn when the bench is occupied. Another says the notice is easier to read from the entrance than from the green-path side. A third describes how the open patch remains useful when the square becomes busier. They are different observations, not three votes for one answer.
+I look back at the notes. They record three different things: the tighter turn beside an occupied bench, the notice being easier to read from the entrance, and the open patch remaining useful when the square is busy. They are observations, not votes, and the paper does not claim that every person who uses the square has been consulted. It tells the next visitor what is being tried and what remains undecided.
 
-The paper does not say that everyone who uses the square has been asked. It does not claim that the people passing through agree with the residents. It only tells someone arriving now what is being tried and what remains undecided. That seems more honest than a notice that sounds finished.
-
-I stand near the edge of the path for another minute. The bench is still useful to the person sitting there. The open patch is useful to the child who has already left. The route is usable, though not invisible; people adjust when they meet. I cannot tell from one afternoon whether the bench should move, whether the notice needs a different position or whether the residents should leave the arrangement alone for longer. I can see what each question is asking.
+The bench still offers shade; the open patch has served someone passing through and someone pausing with a child; the route remains usable, though people sometimes adjust to let one another pass. One afternoon cannot tell me whether the bench should move, the notice should change position or the arrangement should simply remain in place longer. It can show why each question is worth keeping separate.
 
 **CHOICE — What should the residents try next?**
 
