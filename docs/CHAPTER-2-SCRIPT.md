@@ -5056,6 +5056,10 @@ If I spoke with Amma and Nandini on the call, I remember that Nandini was compar
 
 If I visited the Shetty home while Kabir was building his model, I remember that he left the bus-stop question open. He could test the turning space, but he had not decided where people should wait. It was his model, and he could change it.
 
+**C2-64 power-cut callback — include only if Candy attended C2-64; otherwise omit this paragraph:**
+
+If I sat on the veranda during the brief power cut, I remember the small lights appearing across the lane and the conversations that carried between the houses. Kabir's shadow bus crossed a wall, someone put a book aside, and the evening carried on without turning the outage into an event. When the power returned, everyone went back to their own plans.
+
 If I visited Ananya for the client-room follow-up, I remember that the client tried moving the chair before waiting for a finished drawing. The route became easier to use, but the corner still needed a lighting check. Ananya left that next decision with the people who live in the room; the project was not finished just because one adjustment helped.
 
 I do not need to turn every conversation into a lesson. Some were simply pleasant; others were awkward for a moment and then passed. Some people were busy, while others had time to sit and talk. Nobody has become a different person because I spent two weeks nearby, and I have not become responsible for keeping the town in motion.
@@ -5093,7 +5097,7 @@ I put the phone down before the conversation turns into another round of teasing
 
 This is a single closing acknowledgement, not a branching decision or an additional major player choice. It completes Chapter Two without awarding a relationship change or implying that every optional encounter happened.
 
-**Continuity:** C2-14 is a date-boundary transition that occurs once the world moves beyond Sunday 28 June 2026. It does not consume another daily period. The shared-space reflection must follow the flags actually recorded. Personal callbacks for Meera, Devika and Ananya appear only when the relevant acquaintance and arc flags are present. Do not claim Candy attended an optional scene or witnessed an outcome that was not recorded.
+**Continuity:** C2-14 is a date-boundary transition that occurs once the world moves beyond Sunday 5 July 2026. It does not consume another daily period. The shared-space reflection must follow the flags actually recorded. Personal callbacks for Meera, Devika and Ananya appear only when the relevant acquaintance and arc flags are present. Do not claim Candy attended an optional scene or witnessed an outcome that was not recorded.
 
 ## Current Chapter Two route-count status — 28 December 2026
 
