@@ -1053,3 +1053,10 @@ Verify game run **#2808** passed on route-bearing screenplay commit `b40ef022132
 - Removed 356 characters of repeated explanation about client requests, diagnosis and the need to test a furniture arrangement before ordering replacements.
 - Preserved Ananya's concrete room-use diagnosis, two reversible layouts, the client's independent adjustment, the newly noticed lighting issue and the distinction between Ananya's professional work and Candy's brief personal reflection about his own room.
 - No choice, cast, location, scene window, flag, schedule, system or Candy responsibility changed. Exact-head verification and route recount are pending.
+
+
+## C2-46 to C2-14 client-room callback — 28 December 2026
+
+- Added a conditional closing callback for players who attended Ananya's C2-46 client-room follow-up. Candy remembers the client's own reversible chair adjustment, the improved route and the unresolved lighting question without implying the room or commission is finished.
+- The callback appears only when the corresponding scene-attendance state is recorded. It does not imply Candy attended C2-46 on a missed route, and it preserves the client's ownership of the room and Ananya's professional boundary.
+- Updated the route matrix's C2-14 close note. No new choice, flag, schedule, NPC, location, task or system was introduced; runtime integration remains subject to the existing scene-attendance callback model.
