@@ -3976,7 +3976,21 @@ function openComputerApp(appId: 'workspace' | 'projects' | 'freelance' | 'browse
   activeComputerTaskId = appId === 'projects' ? targetId ?? null : null;
   activeComputerNotebookId = appId === 'notebooks' ? targetId ?? '' : '';
   activeSpreadsheetId = appId === 'spreadsheets' ? targetId ?? '' : '';
-  if (appId === 'email') { selectedComputerMailId = targetId ?? ''; editingComputerMailId = ''; newComputerMailSeed = null; }
+  if (appId === 'email') {
+    selectedComputerMailId = targetId ?? '';
+    editingComputerMailId = '';
+    newComputerMailSeed = null;
+    if (targetId) {
+      const targetMail = getComputerEmails(state.flags).find(email => email.id === targetId);
+      if (targetMail) {
+        activeComputerMailFolder = targetMail.folder;
+        if (targetMail.unread) {
+          const read = updateComputerEmail(state.flags, targetId, email => ({ ...email, unread: false }));
+          if (read.saved) { state.flags = read.flags; save(true); }
+        }
+      }
+    }
+  }
   if (appId !== 'notes') activeComputerNoteId = null;
   if (appId !== 'files') activeComputerFileId = null;
   activeComputerApp = appId;
