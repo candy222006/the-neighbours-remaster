@@ -392,6 +392,10 @@ Merged PR #101 (`672f4c811c88f580d72bff6b0453dfe3e5114b49`) adds contextual Kann
 
 PR #304, [Preserve objective lifecycle state through save restoration](https://github.com/candy222006/the-neighbours-remaster/pull/304), merged to `main` as `53696fcccaa7e5734bf33be1d18e17eafc18eb01`. Exact-head Verify run #52213515493 passed all 600 automated tests, story/relationship validation, TypeScript checking and production build. Explicit accepted/declined/completed/missed objective flags, plus the associated prerequisite, blocker and completion flags declared by objective definitions, now survive save restoration beyond the general 500-flag cap. My Plans continues to derive status from restored flags. No save-version bump or new objective content was added. No manual gameplay or Android-device test is claimed.
 
+## Phase 5 — invitation calendar and activity edge-case acceptance (28 December 2026)
+
+PR #306, [Harden invitation calendar and repeat-activity edge cases](https://github.com/candy222006/the-neighbours-remaster/pull/306), merged to `main` as `dd23971e2fc5f8d2c2b9d0026ae730b6d7f83aa4`. Exact-head Verify run #52215142735 passed all 606 automated tests, story/relationship validation, TypeScript checking and production build. The calendar now uses one shared day/status resolver for scheduled objectives. Regression coverage confirms correct-day visibility, no display for declined/missed invitations, continued visibility for completed plans after expiry, and prevention of declined/completed/expired activity attempts. Completion conditions now take precedence over expiry so a completed invitation cannot later turn into a missed one. No new authored objective content, save-version bump, manual gameplay or Android-device test was added.
+
 ## Phase 5 — daily, personal and festival outcome retention (28 December 2026)
 
 PR #305, [Preserve daily, personal and festival activity outcomes in saves](https://github.com/candy222006/the-neighbours-remaster/pull/305), merged to `main` as `ea33ebf45f4617fc85ce36cd33c962e6a7bc052c`. Exact-head Verify run #52214271842 passed all 603 automated tests, story/relationship validation, TypeScript checking and production build. Save restoration now retains flags referenced by daily activity and resident-schedule availability definitions, known personal activity choice/completion outcomes, and festival choice/year-specific completion outcomes beyond the general 500-flag cap. This builds on PR #304's objective lifecycle/prerequisite/completion retention. No save-version bump, new activity content, manual gameplay or Android-device test was added.
@@ -432,7 +436,7 @@ PR #305, [Preserve daily, personal and festival activity outcomes in saves](http
 
 **Acceptance:** a player can receive an optional invitation, understand when and where it matters, accept/decline or miss it, complete the associated interaction and later see a believable consequence. Existing daily/personal/festival activities continue to work and no parallel duplicate state is introduced.
 
-**Next technical slice:** verify the first invitation's expiry and calendar edge cases (day rollover, selected-day details, declined/undecided states, repeated activity attempts and save/load continuity) before broadening the objective model. Keep optional activities distinct from commitments; new authored invitation examples and later callbacks remain Avi-owned.
+**Phase 5 technical acceptance:** the first invitation's lifecycle, save persistence, calendar surfacing and activity repeat/expiry behaviour are now covered. Further expansion to more story objectives, personal plans and optional discoveries is a narrative/content handoff to Avi; do not invent filler objectives. The next technical phase can begin with a bounded Phase 6 world-state consistency audit.
 
 ## Phase 6 — Living-world simulation and continuity
 
