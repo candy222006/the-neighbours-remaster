@@ -408,7 +408,7 @@ The following mechanical counts are useful for comparing authored scale. They ar
 | Chapter | Current screenplay scene-body estimate | Basis |
 |---|---:|---|
 | One | **5,993 shortest declared path; 13,576 longest declared path** | 274-beat structural graph audit after prologue integration; longest path remains theoretical because positive-flag eligibility is not simulated |
-| Two | **53,342 provisional mechanical scene-body words** | 40 screenplay-designated main-story units after C2-62 and mainline dialogue consolidation; excludes optional/alternate scenes. This is an all-body inventory, not a selected player route. |
+| Two | **Current mechanical scene-body total not claimed** | 40 screenplay-designated main-story units after C2-62 and mainline dialogue consolidation; the screenplay has received further edits since the last inventory. Historical totals are archived, not current. |
 | Three | 11,019 | 13 designated anchors/closes, including Ananya's room handoff, Meera's publication proof, Isha's usable design proof and Tara/Rohan's full run |
 | Four | 11,395 | 13 designated anchors/closes, including the family visit, Meera's bounded paid assignment, Deepa/Kavitha's school planning and Nandini's project |
 | Five | 6,439 | 10 designated anchors/closes, including the trial review, Kabir's model, open-afternoon preparation/attendance/pack-down, resident review and chapter close |
@@ -793,3 +793,8 @@ The previous 50,931 / 51,008 / 51,024 differential estimate is **withdrawn**. Th
 ## C2-59 client-response addition and route-status correction — 28 December 2026
 
 C2-59 now includes the client's bounded reply: the original delivery proceeds on the agreed terms, while the additional angles remain undecided and no second visit or new commission is booked. This is a concrete consequence of Meera's independent scope decision, not a new contract, fee, deadline, player choice or relationship gate. The route matrix and long-form campaign summary have been updated to match. The campaign route inventory now explicitly treats earlier Chapter Two parser totals as historical; no current selected-path word count or playtime is claimed pending a fresh parser pass against the current screenplay.
+
+
+## C2-62 protagonist-interest addition — 28 December 2026
+
+The close of C2-62 now briefly shows Candy returning to his room, watching a saved science explainer about gravity assists, getting absorbed in the diagram, and choosing to stop at a natural break. Ajja's brief doorway exchange is affectionate and non-intrusive. This grounds Candy's established interest in science and his tendency to lose track of time in something he actually does, rather than leaving the chapter focused almost entirely on neighbours' projects. It creates no new player choice, activity system, sleep mechanic, household duty or recurring schedule. The route matrix and long-form campaign description have been aligned; current word-count totals remain unclaimed pending a fresh parser pass.
