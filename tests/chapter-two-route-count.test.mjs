@@ -132,3 +132,15 @@ test("C2-14 date boundary follows the final Monday-morning scene", () => {
   assert.ok(closing.includes("Monday 6 July, later morning, after C2-84"));
   assert.ok(closing.includes("C2-84 book-shelf callback"));
 });
+
+
+test("C2-71 respects one-resident and no-resident attendance paths", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene = screenplay.slice(screenplay.indexOf("## C2-71 —"), screenplay.indexOf("## C2-72 —"));
+  assert.ok(scene.includes("If two or more eligible residents are present"));
+  assert.ok(scene.includes("If exactly one eligible resident is present, replace the group-decision passage"));
+  assert.ok(scene.includes("**[present resident]:** We've agreed to keep the current arrangement for now."));
+  assert.ok(scene.includes("Omit the disagreement, the passerby's group exchange and every line/action that implies a second resident is present."));
+  assert.ok(scene.includes("If no one was present, I leave with only the visible temporary arrangement"));
+  assert.ok(scene.includes("If no resident was present, I finish my walk and leave the square as it is."));
+});
