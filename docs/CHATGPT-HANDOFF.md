@@ -1,3 +1,14 @@
+## Additional Chapter One continuity/presentation pass — 29 December 2026
+
+- Extended the dialogue-attribution correction into Tuesday's Ananya follow-ups and homecoming, Wednesday's Meera follow-ups and homecoming, Thursday's deeper Devika conversation/homecoming, and Saturday's maintenance discussion.
+- Corrected the Monday neighbours branch and removed a non-spoken action from traffic-reply.
+- Corrected the Friday Appa response so Candy's reaction is not attributed to Appa.
+- Source commits: 265747a69674c87d0a7967622670cc9cfa997076, 6f8696d919083b10f1c67cced0821da37112ffbb, 17ebdb4f55b2ad526a5b9bb0a66dfb3d2a0824e7, cecad4dbcda7a0fc498d73aabe1424bde1bf7ce3.
+- Regression commits: 1c8f7e8646c5d25d6a34494b4c64680875855d24, e08adad07a0631dae746cf6e0657c78951477a2f, 3354662ad003a9f85f9d252de67b8a491a38350e, 26120a95812226e3a5dadc2442c961df8ca4d684.
+- Static scene inventory: 267 Chapter One scenes. No missing commas remain where a text field is followed by another scene property.
+- Remaining mixed-speaker candidates are primarily the longer Friday family-call scenes; preserve their visible family interactions while deciding whether to split them into speaker-specific beats or retain a carefully authored narration format. Do not mechanically remove all family portraits.
+- Exact-head CI remains pending. The branch has not received a fresh TypeScript compile, automated test run or build in this session.
+
 ## Narrative consolidation audit update — 29 December 2026
 
 - Added the speaker/narration attribution principle and the scope of this editorial pass to `docs/NARRATIVE-CONSOLIDATION-AUDIT.md`.
