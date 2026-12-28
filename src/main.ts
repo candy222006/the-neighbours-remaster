@@ -1430,6 +1430,7 @@ function renderPhoneCalendar(): void {
       const entry = document.createElement('article');
       entry.className = 'phone-calendar-entry phone-calendar-objective';
       entry.dataset.objectiveId = plan.id;
+      entry.dataset.phoneTarget = 'objective:' + plan.id;
       const name = document.createElement('strong');
       name.textContent = plan.title;
       const detail = document.createElement('p');
@@ -1521,6 +1522,17 @@ function renderPhoneNotifications(): void {
   }
   for (const reminder of getDuePhoneReminders(state.flags, getObjectiveDayIndex(), currentPhoneReminderPeriod())) {
     notifications.push({ title: 'Reminder · ' + reminder.title, detail: formatWorldDate(phoneReminderDate(reminder.dayIndex)) + ' · ' + reminder.period, tab: 'calendar', targetId: reminder.id, dayIndex: reminder.dayIndex });
+  }
+  const todayIndex = getObjectiveDayIndex();
+  for (const plan of getScheduledObjectivesForDay(OBJECTIVES, todayIndex, { flags: state.flags, dayIndex: todayIndex })) {
+    if (getObjectiveStatus(plan, { flags: state.flags, dayIndex: todayIndex }) !== 'active') continue;
+    notifications.push({
+      title: 'Plan today · ' + plan.title,
+      detail: plan.timing ?? plan.description,
+      tab: 'calendar',
+      targetId: 'objective:' + plan.id,
+      dayIndex: todayIndex
+    });
   }
   const heading = document.createElement('h3');
   heading.textContent = 'Notifications';
