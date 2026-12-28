@@ -13,7 +13,7 @@ async function loadModule(path) {
 
 test('Ravi Stores has deterministic, changing daily stock for its existing catalogue', async () => {
   const stock = await loadModule('src/world/ravi-store-stock.ts');
-  assert.deepEqual(stock.RAVI_STORE_STOCK_ITEM_IDS, ['parle-g', 'good-day', 'mixture', 'soap', 'tea-powder', 'notebook']);
+  assert.deepEqual(stock.RAVI_STORE_STOCK_ITEM_IDS, ['parle-g', 'good-day', 'mixture', 'soap', 'tea-powder', 'notebook', 'eggs', 'bread', 'rava']);
   assert.equal(stock.getRaviStoreBaseStock(0, 'parle-g'), 2);
   assert.equal(stock.getRaviStoreBaseStock(1, 'parle-g'), 3);
   assert.equal(stock.getRaviStoreBaseStock(0, 'good-day'), 4);
