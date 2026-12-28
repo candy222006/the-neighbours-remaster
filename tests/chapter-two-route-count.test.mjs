@@ -305,3 +305,28 @@ test("C2-57 family call describes the actual length of Candy's stay", () => {
   assert.ok(scene.includes("**NANDINI:** You've been there just over two weeks."));
   assert.ok(!scene.includes("You've been there nearly two weeks."));
 });
+
+
+test("Chapter Two third-week windows respect established character availability", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene = id => {
+    const start = screenplay.indexOf(`## C2-${id} —`);
+    const next = screenplay.indexOf("\\n## C2-", start + 5);
+    return screenplay.slice(start, next < 0 ? undefined : next);
+  };
+  assert.ok(scene("57").includes("**Provisional window:** Tuesday 30 June, evening."));
+  assert.ok(scene("57").includes("You've been there just over two weeks."));
+  assert.ok(scene("64").includes("**Provisional window:** Wednesday 1 July, night."));
+  assert.ok(scene("68").includes("**Provisional window:** Saturday 4 July, afternoon."));
+  assert.ok(scene("68").includes("First-meeting recovery"));
+  assert.ok(scene("69").includes("**Provisional window:** Tuesday 30 June, night."));
+  assert.ok(scene("69").includes("Tuesday night at Nayak home follows Tara's existing Tuesday-evening café window"));
+  assert.ok(scene("72").includes("**Provisional window:** Thursday 2 July, evening."));
+  assert.ok(scene("75").includes("**Provisional window:** Monday 29 June, morning."));
+  assert.ok(scene("80").includes("**Provisional window:** Monday 29 June, evening."));
+  assert.ok(scene("80").includes("c2-kiran-repair-complete"));
+  assert.ok(scene("82").includes("**Provisional window:** Sunday 5 July, night."));
+  assert.ok(scene("83").includes("**Provisional window:** Wednesday 1 July, evening."));
+  assert.ok(scene("83").includes("c2-meera-photo-essay-complete"));
+  assert.ok(scene("83").includes("omit C2-83 and its C2-14 callback"));
+});
