@@ -523,7 +523,7 @@ export const chapterOneStory: Story = {
     background: 'tea-stall',
     effect: 'steam',
     next: 'tuesday-regulars-chat',
-    text: 'Srinivasara maneya huduganaa? ajjanige namma namaskara helappa. The two older men return to their Kannada argument about the road. “ninna kaladalli ellavu chennaagittante!” “howdu, ninna kaladalli matra gundigalee iralilla!” Their laughter follows me as I leave.'
+    text: 'The owner sets my tea down with a small nod before turning back to the regulars. “Srinivasara maneya huduganaa? ajjanige namma namaskara helappa.” The two older men return to their Kannada argument about the road. “ninna kaladalli ellavu chennaagittante!” “howdu, ninna kaladalli matra gundigalee iralilla!” Their laughter follows me as I leave.'
   },
   'tuesday-ananya': {
     speaker: 'Ananya',
@@ -1724,7 +1724,7 @@ export const chapterOneStory: Story = {
     background: 'ananya-garden',
     day: 'TUESDAY',
     period: 'MORNING',
-    text: `“I used to think I needed a completely free afternoon to do anything for myself,” she says. “Now I take ten minutes when I find them. Water the plants, finish a page of a book, sit outside with tea before somebody asks where the scissors went.” She looks towards the house as another muffled question comes from inside. “I love them. I also like being a person who can finish a cup of tea while it is still hot.” There is no complaint in her voice, only a small, amused truth. “My husband is away for work quite often, so the calendar gets interesting. We manage. Some days better than others.” She gathers the empty paper wrapping from the parcel. “Anyway, I have already used up more than five of my imaginary free minutes.”`,
+    text: `“Not always. I used to think a room was finished when it looked right. Then I learned to ask who uses it every day, and what they need within reach.” She glances at the parcel. “I used to think I needed a completely free afternoon to do anything for myself,” she says. “Now I take ten minutes when I find them. Water the plants, finish a page of a book, sit outside with tea before somebody asks where the scissors went.” She looks towards the house as another muffled question comes from inside. “I love them. I also like being a person who can finish a cup of tea while it is still hot.” There is no complaint in her voice, only a small, amused truth. “My husband is away for work quite often, so the calendar gets interesting. We manage. Some days better than others.” She gathers the empty paper wrapping from the parcel. “Anyway, I have already used up more than five of my imaginary free minutes.”`,
     next: 'tuesday-ananya-bye'
   },
 
