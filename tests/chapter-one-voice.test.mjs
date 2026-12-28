@@ -372,19 +372,17 @@ test('Chapter One contains no Kannada Unicode in player-facing story source', ()
   assert.doesNotMatch(source, /[\u0C80-\u0CFF]/);
 });
 
-test('only convergent no-effect neighbour replies collapse into a single continue action', () => {
-  const automatic = Object.entries(chapterOneStory).filter(([, beat]) => beat.autoChoice !== undefined);
-  assert.deepEqual(automatic.map(([id]) => id).sort(), [
-    'saturday-ananya-personal',
-    'saturday-devika-personal',
-    'saturday-meera-personal'
-  ]);
-  for (const [id, beat] of automatic) {
-    assert.ok(beat.choices?.length >= 2, id + ' must retain its authored alternatives in source');
-    assert.ok(beat.autoChoice >= 0 && beat.autoChoice < beat.choices.length);
-    assert.ok(beat.choices.every(choice => !choice.effects && !choice.requiresFlag && !choice.requiresNotFlag),
-      id + ' must not hide effects or conditional access');
-    assert.equal(new Set(beat.choices.map(choice => choice.next)).size, 1,
-      id + ' may collapse only when every response reaches the same next beat');
+test('low-stakes neighbour replies stay visible while advancing with one CONTINUE action', () => {
+  const expected = {
+    'saturday-ananya-personal': /I ask which plant she would let them choose/i,
+    'saturday-meera-personal': /I tell her the candid frame feels more alive/i,
+    'saturday-devika-personal': /I wish her a peaceful five minutes/i
+  };
+  for (const [id, response] of Object.entries(expected)) {
+    const beat = chapterOneStory[id];
+    assert.equal(beat.speaker, 'Narration');
+    assert.equal(beat.next, 'saturday-team');
+    assert.equal(beat.choices, undefined, id + ' should not present a low-stakes choice menu');
+    assert.match(beat.text, response, id + ' must retain the selected player response in visible text');
   }
 });
