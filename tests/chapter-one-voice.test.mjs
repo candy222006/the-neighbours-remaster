@@ -364,12 +364,19 @@ test('Chapter One contains no Kannada Unicode in player-facing story source', ()
   assert.doesNotMatch(source, /[\u0C80-\u0CFF]/);
 });
 
-test('low-stakes conversational beats use a single continue action instead of a choice menu', () => {
-  const automatic = Object.values(chapterOneStory).filter(beat => beat.autoChoice !== undefined);
-  assert.equal(automatic.length, 25);
-  for (const beat of automatic) {
-    assert.ok(beat.choices?.length >= 2, 'automatic beats must still have a valid continuation');
+test('only convergent no-effect neighbour replies collapse into a single continue action', () => {
+  const automatic = Object.entries(chapterOneStory).filter(([, beat]) => beat.autoChoice !== undefined);
+  assert.deepEqual(automatic.map(([id]) => id).sort(), [
+    'saturday-ananya-personal',
+    'saturday-devika-personal',
+    'saturday-meera-personal'
+  ]);
+  for (const [id, beat] of automatic) {
+    assert.ok(beat.choices?.length >= 2, id + ' must retain its authored alternatives in source');
     assert.ok(beat.autoChoice >= 0 && beat.autoChoice < beat.choices.length);
-    assert.ok(beat.choices.every(choice => !choice.effects), 'consequential choices must remain interactive');
+    assert.ok(beat.choices.every(choice => !choice.effects && !choice.requiresFlag && !choice.requiresNotFlag),
+      id + ' must not hide effects or conditional access');
+    assert.equal(new Set(beat.choices.map(choice => choice.next)).size, 1,
+      id + ' may collapse only when every response reaches the same next beat');
   }
 });
