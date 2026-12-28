@@ -1,3 +1,16 @@
+## C2-16 / C2-52 / C2-54 / C2-56 town-texture audit — 28 December 2026
+
+Reviewed the full scenes after the earlier consolidation passes. They already contain four distinct kinds of lived town interaction, so no additional customer or passer-by material was added:
+
+- **C2-16 — Basavaraj:** two customers have different route constraints; Candy's own directions exercise gives him a personal learning moment; Basavaraj's work rhythm and optional receipt sketch keep the exchange grounded. Another route example would repeat the scene's point.
+- **C2-52 — Nikhil:** the window-table handover, the customer's tea-sweetness feedback and Nikhil's measured response establish hospitality through specific behaviour. The scene already shows him respecting quiet customers and not promising to remember unstated preferences. No further café customer exchange is needed.
+- **C2-54 — Kavya:** the small-batch decision, oven judgement and rain interruption form a complete bakery work sequence. Candy remains a customer; no shop-management task or promise is added.
+- **C2-56 — Ravi:** his recognition of Candy through the grandparents, the stockout exchange and the changing store layout establish familiarity without inventing a close childhood friendship or turning the visit into an errand.
+
+**Decision:** defer further expansion in these four scenes. This closes the current town-texture candidate pass, not the Chapter Two duration target. The selected-path count remains unverified at the current screenplay head and the approved lower target remains unmet. No screenplay, route, choice, cast, schedule, flag, task or system changed.
+
+---
+
 ## C2-32 / C2-50 / C2-60 full-scene expansion audit — 28 December 2026
 
 A close read of three remaining household scenes found distinct player-facing progression already in place. No prose was added merely to increase the route count.
