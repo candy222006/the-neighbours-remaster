@@ -1,3 +1,13 @@
+# Latest execution checkpoint — 28 December 2026 (C2-72–C2-75 family and local-life scenes)
+
+- Added C2-72 (Candy/Raghav phone call), C2-73 (Nandini's sample-lesson decision), C2-74 (Shankar and Basavaraj at Old Junction) and C2-75 (Candy and Ajji sharing breakfast).
+- C2-72 is separate from C2-57; C2-73 follows Nandini's stated plan but does not make her enrol. C2-74 introduces the established retired bus conductor Shankar without inventing a new route system. C2-75 is company, not a chore.
+- C2-14 has attendance-gated callbacks for all four. No daily-contact obligation, family visit date, task, recurring duty or new system.
+- Screenplay commits: `8ef2e8c585e5f0b285b5ac114e623fcabbdc043b`, `72eea7fa0d403f283ebd046b97ec8950b4881909`, `494636cd7ee8e6b52092c9ba0001c03543cf1902`, `39f98ec7452a188ca354a28c04f6e1d0fc303578`, `f354f5a8d07133efb16abd11937ca2bb891311c4`.
+- Exact-head parser and CI pending. Continue Chapter Two only.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (C2-68–C2-71 third-week follow-through)
 
 - Added C2-68 (Isha's independent college composition follow-up), C2-69 (Tara's next rehearsal result), C2-70 (Kavitha's private biology field notebook) and C2-71 (resident-led final review of the temporary square arrangement).
