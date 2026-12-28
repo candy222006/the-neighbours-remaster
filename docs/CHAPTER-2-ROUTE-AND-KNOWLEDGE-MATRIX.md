@@ -1,3 +1,9 @@
+## C2-79 Nikhil greeting gate — 29 December 2026
+
+If Candy attended C2-52, Nikhil recognises him and uses the familiar "Same table?" greeting. If C2-52 was missed, Nikhil introduces himself as the café owner and offers the window table. No persistent route flag is created.
+
+---
+
 ## Chapter Two schedule/callback audit — 29 December 2026
 
 All 61 required route entries have distinct date/period windows. The only planned overlap is optional C2-41 as an alternative to C2-28's Sunday-morning segment. C2-28's morning and afternoon segments are separate visits. All twenty-one C2-64–C2-84 entries have attendance-gated callbacks in C2-14; C2-71 additionally requires an eligible resident-led review.
