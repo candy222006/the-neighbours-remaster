@@ -28,8 +28,8 @@ The technical integration checklist is merged in `docs/PHASE7-TECHNICAL-INTEGRAT
 
 Current Avi-owned work:
 
-- **PR #283 — Chapter Two mainline expansion:** exact head `8c767e5fd7d2d67099fa140e4a0e3287230e26d3`; currently changes Chapter Two screenplay/continuity documents, route-count script and tests.
-- **PR #371 — Chapter One dialogue flow/Romanised Kannada:** exact head `09427d95b4499a64d661e8562cacc720847c7d65`; includes `src/story/chapter-1.ts`, story regression tests and narrative documentation.
+- **PR #283 — Chapter Two mainline expansion:** exact head `8c767e5fd7d2d67099fa140e4a0e3287230e26d3`; currently changes Chapter Two screenplay/continuity documents, route-count script and tests. The branch remains draft and has no exact-head verification run yet.
+- **PR #371 — Chapter One dialogue flow/Romanised Kannada:** latest exact head `adce83b765f56b077998adf64f4713b48a186f70`; includes `src/story/chapter-1.ts`, story regression tests and narrative documentation. The branch changed after the prior handoff, but remains draft and has no exact-head verification run yet.
 
 Mira may inspect technical contracts and prepare integration support, but must not edit story files, dialogue, beat IDs, arcs, authored campaign decisions or character assets. Wait for Avi's integration window/requirements. Do not treat authored screenplay text as runtime-integrated content.
 
@@ -44,3 +44,11 @@ Mira may inspect technical contracts and prepare integration support, but must n
 ## Boundaries
 
 No artwork/character assets while the upload hold remains active; audio remains paused; no puzzle, board-game or card-game additions. No Android packaging or device acceptance before Phase 10. The feature freeze is lifted. Do not repeat completed audits or recreate features already present on main.
+
+
+### Latest check — 29 December 2026
+- PR #283 remains draft at `8c767e5fd7d2d67099fa140e4a0e3287230e26d3`; changes are narrative documents, route inventory/matrix/script and route-count tests.
+- PR #371 remains draft at `adce83b765f56b077998adf64f4713b48a186f70`; its newer head includes Chapter One authored script, `src/story/chapter-1.ts` and story regression tests.
+- Neither exact head has a workflow run or review threads/reviews at this check. Both report non-mergeable while draft.
+- No runtime integration was attempted. Avi remains the content owner and must mark the relevant branch ready/provide the integration window before Mira touches dependent technical integration.
+- PR #384 merged as `cad6ba9efd353b54255941b758bf266a3ebfec34`.
