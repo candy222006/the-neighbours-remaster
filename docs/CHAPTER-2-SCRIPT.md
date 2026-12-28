@@ -1810,8 +1810,6 @@ The second attempt works. I hold the switch until he signals, then cross after h
 
 He gets more water. The game sits paused while I look through the menu. There are several titles I have never tried, but neither of us turns the moment into a plan for the next visit.
 
-He saves the game. Neither of us turns the evening into a plan for another group night.
-
 Before I leave, he notices a slower game lower down the menu. He has kept it out of the group list because it takes longer to learn and is not ideal for people dropping in.
 
 **ROHAN:** Maybe I'll play that when I don't have to explain it to anyone.
