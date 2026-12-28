@@ -2606,3 +2606,11 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - The earlier arithmetic route estimate is withdrawn. The exact current selected-path count remains unknown until the committed parser is executed and independently checked. No new route count or playtime claim is made.
 - No GitHub Actions run is associated with the current head for either push or pull_request events. The new regression test and route parser have **not** been executed in this session. The last verified run remains #2962 on its older route-bearing commit; it does not verify these later edits.
 - Scope remains Chapter Two only. No Chapter Three, Mira systems review, merge/rebase, APK work or asset review was started.
+
+
+## Latest execution checkpoint — 28 December 2026 (C2-16)
+
+- Tightened C2-16, Basavaraj's Tuesday-morning Old Junction tea-stall scene. Removed repeated explanations of route choice while preserving the two contrasting customer needs, Basavaraj's practical working perspective, Candy's directions exercise for the grandparents' house and the optional receipt sketch.
+- No destination gating, new choice, NPC, location, schedule, flag, task or system was introduced. Basavaraj remains available only in the existing Tuesday-morning window.
+- Screenplay commit: `96bd6500d1ecff950b2fd2632c2a7a781e6f6686`. Exact-head CI and parser recount are pending; do not use the older route count as current.
+- Continue Chapter Two only. No Chapter Three, Mira-owned systems review, merge, rebase or APK work.
