@@ -458,11 +458,11 @@ export const chapterOneStory: Story = {
   },
   "wednesday-evening-detail": {
     speaker: "Srinivasa", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-tell-meera",
-    text: "He listens while I describe the walk and the route back towards the main road. “alli belagge jana jasti irtare. Evening hottige makkalu aata adtare.” I mention the photographer. “Meera irabeku. avalu belakannee hinbaalisuttaale,” he says. He asks whether she was working or simply taking pictures for herself. I admit I am not sure. “adu olleyadu. modala dinavee ellavannuu tilkollabekilla.” He returns to his newspaper, letting the conversation settle around the walk and the person I noticed."
+    text: "He listens while I describe the walk and the route back towards the main road. “alli belagge jana jasti irtare. Evening hottige makkalu aata adtare.” I mention the photographer near the hedge. He asks whether she introduced herself. I tell him her name is Meera. He gives a small nod, as if the name places the scene for him."
   },
   "wednesday-evening-places": {
     speaker: "Srinivasa", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-evening-bakery",
-    text: "He listens while I describe the route back towards the residential edge and the green strip behind the houses. “alli belagge jana jasti irtare. Evening hottige makkalu aata adtare.” He says the green path gives people a quieter way between the houses and the main road. I tell him the traffic faded as I got closer to the flowering hedge. He nods, then asks whether I found anything else worth remembering on the way back."
+    text: "He listens while I describe the route back towards the residential edge and the green strip behind the houses. “alli belagge jana jasti irtare. Evening hottige makkalu aata adtare.” He says the green path gives people a quieter way between the houses and the main road. I tell him the traffic faded as I got closer to the flowering hedge. He nods and lets the conversation drift back towards the practical errands of the week."
   },
   "wednesday-evening-quiet-extra": {
     speaker: "Saraswathi", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-quiet",
@@ -696,7 +696,7 @@ export const chapterOneStory: Story = {
     day: 'WEDNESDAY',
     period: 'EVENING',
     next: 'wednesday-evening-bakery',
-    text: 'avalaa? Meera olleya hudugi. yavaglu camera hidkondee oodaadtirtaale. He says it as a passing observation, not a biography.'
+    text: 'avalaa? Meera olleya hudugi. yavaglu camera hidkondee oodaadtirtaale. He says it as a passing observation, not a biography. He asks whether she was working or taking pictures for herself. I admit I am not sure. “adu olleyadu. modala dinavee ellavannuu tilkollabekilla.” He returns to his newspaper, letting the conversation settle around the walk and the person I noticed.'
   },
   'wednesday-quiet': {
     speaker: 'Saraswathi',
