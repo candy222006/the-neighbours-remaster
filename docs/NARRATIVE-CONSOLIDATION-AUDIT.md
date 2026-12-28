@@ -1,3 +1,20 @@
+## Seven-choice payoff and recovery-chain audit — 28 December 2026
+
+Reviewed the current master screenplay's major choices and downstream callbacks, including the shared-square resident-presence rules, Devika's wording note, Meera's editorial decision, Rohan's invitation memory and Isha's knowledge gate.
+
+The route pairings remain internally consistent:
+- C2-01/C2-12 carry forward only resident-heard information; C2-14 distinguishes a resident-led outcome from Candy-only or missed attendance.
+- C2-28's four afternoon outcomes map to the four C2-14 callbacks; its optional morning segment is independent.
+- C2-43's four wording choices map to one corresponding C2-22 written-note treatment. A missed C2-43 does not create a private Candy/Devika conversation.
+- C2-47's four print decisions map to one C2-14 memory each. No branch turns a passer-by's presence into consent.
+- C2-58's four invitation choices map to one C2-26 update each. The unsent branch stays unsent and no group event or hosting duty is implied.
+- C2-60's noticeboard callback requires an actual conversation with Isha, not merely Candy's presence at or reading of the notice.
+- Meera's C2-17 → C2-59 → C2-47 public recovery sequence and C2-61 home-visit gate do not claim an introduction or visit that Candy missed.
+
+No screenplay edit was justified by this pass. The route/knowledge rules remain unchanged. This is an editorial consistency result, not proof of runtime integration, test success or the approved 5–6-hour duration.
+
+---
+
 ## C2-16 / C2-52 / C2-54 / C2-56 town-texture audit — 28 December 2026
 
 A full read found no missing interaction that would justify further prose. Basavaraj's route examples and Candy's directions exercise are distinct; Nikhil's table handover and sweet-tea feedback already show practical hospitality; Kavya's batch decision and rain interruption form a complete bakery sequence; Ravi's family recognition and stockout exchange establish the store relationship without creating a false childhood friendship. No additional generic customer exchanges were added. No screenplay/runtime changes; exact-head parser and CI remain pending.
