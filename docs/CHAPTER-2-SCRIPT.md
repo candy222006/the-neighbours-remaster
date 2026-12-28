@@ -6087,7 +6087,7 @@ The pharmacy is cool compared with the humid street. The shelves are arranged in
 
 She looks up when I enter.
 
-**SAHANA:** Good morning. Looking for something?
+**SAHANA:** Good morning. I'm Sahana. Looking for something?
 
 I say I am only browsing. She nods and returns to the shelf, leaving me room to look without following me around the shop.
 
