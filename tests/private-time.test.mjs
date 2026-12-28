@@ -91,6 +91,7 @@ test('private routine is available only from the player bedroom and remains outs
   const privateBranchStart = handler.indexOf("if (event.id === 'private-time') {");
   const privateBranchEnd = handler.indexOf('} else {', privateBranchStart);
   assert.ok(privateBranchStart >= 0 && privateBranchEnd > privateBranchStart);
-  assert.doesNotMatch(handler.slice(privateBranchStart, privateBranchEnd), /state\\.history\\.push|recordJournalEntry/);
+  assert.equal(handler.slice(privateBranchStart, privateBranchEnd).includes('state.history.push'), false);
+  assert.equal(handler.slice(privateBranchStart, privateBranchEnd).includes('recordJournalEntry'), false);
   assert.doesNotMatch(main, /private-time[\s\S]{0,300}renderPhone/);
 });
