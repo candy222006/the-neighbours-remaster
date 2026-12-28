@@ -1269,3 +1269,11 @@ Total repetition removed in this batch: **3,810 characters** across C2-29 (1,047
 ## Selected-path estimate after C2-14 / C2-53 / C2-26 / C2-48 prose changes — 28 December 2026
 
 The verified #2962 baseline was 51,823 / 51,884 / 52,011 shortest/representative/longest. The four subsequent screenplay edits changed only common player-facing prose; no branch groups, selected choices, callbacks or route gates changed. Using the parser's exact Unicode word-token pattern, the net delta is +758 words, yielding **52,581 / 52,642 / 52,769**. Shortest remains **19,419 words below** the 72,000-word floor. This arithmetic update is not an exact-head CI run or measured playtime; a full workflow run remains pending.
+
+
+## C2-46 and C2-29 character-led additions — 28 December 2026
+
+- C2-46: Added a brief offscreen exchange with one of Ananya's children about the already-established school-model bridge. This gives Ananya a domestic moment distinct from her client work.
+- C2-29: Added a short return-home beat in which Candy follows a technology question on his laptop and loses track of time. This makes his established computer/technology interests visible in his own daily life rather than only through dialogue about them.
+- Neither addition creates a new NPC, choice, flag, schedule, activity system or Candy responsibility. Both are player-facing common prose.
+- Exact parser-token deltas: C2-46 +81 words; C2-29 +114 words. Combined with the prior +758-word arithmetic update, the estimated route is 52,776 / 52,837 / 52,964. This arithmetic estimate is not a fresh parser run or measured playtime. Exact-head CI is pending on screenplay commit `d586f45d9fe455ea6e0788818d88575a8818100a`.
