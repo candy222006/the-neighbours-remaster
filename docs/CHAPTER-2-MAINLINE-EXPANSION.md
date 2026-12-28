@@ -1,5 +1,10 @@
 
 
+## C2-83 — The folder she closes — 28 December 2026
+
+Added a personal Meera scene on Thursday 2 July evening. She reviews the monsoon photo essay, keeps the wider frame she prefers and chooses not to publish yet because she wants more time to understand the sequence. The title remains provisional and Meera-owned. If C2-61 was missed, she introduces the essay as new. This is not a romance milestone, client delivery or request for Candy to edit the work. C2-14 callback is attendance-gated.
+
+
 ## C2-81–C2-82 — Sandeep and grandparents' closing beats — 28 December 2026
 
 Added C2-81 to show Sandeep's logistics judgement through a routine weather delay: he adjusts the delivery window and gives an honest update rather than pressuring a driver. Added C2-82 as a quiet Sunday evening with Ajja and Ajji, making the three-week stay feel emotionally complete without turning it into a farewell or forcing Candy to decide how long he will remain. Both callbacks in C2-14 are attendance-gated.
