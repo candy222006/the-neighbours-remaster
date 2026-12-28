@@ -150,3 +150,12 @@ test("C2-71 respects one-resident and no-resident attendance paths", () => {
   assert.ok(playerText.includes("The residents begin with what has actually changed"));
   assert.ok(playerText.includes("The residents settle on a simple description"));
 });
+
+
+test("C2-84 Ajji's drawer remark follows the C2-62 book location", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const closing = screenplay.slice(screenplay.indexOf("## C2-84 —"), screenplay.indexOf("## C2-14 —"));
+  assert.ok(closing.includes("If I attended C2-62, **AJJI:** Good. It was taking up space in the drawer."));
+  assert.ok(closing.includes("If I missed C2-62, **AJJI:** Good. Now you'll know where to find it."));
+  assert.ok(!closing.includes("**AJJI:** Good. It was taking up space in the drawer.\n"));
+});
