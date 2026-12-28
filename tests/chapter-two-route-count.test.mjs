@@ -72,3 +72,22 @@ test("C2-46 client-room callback is attendance-gated and kept distinct from the 
   assert.ok(screenplay.includes("Ajji during the brief return-home exchange."));
   assert.match(matrix, /C2-29.*Ajji in the return-home coda/);
 });
+
+
+test("late Chapter Two first-meeting recovery handles missed prior encounters", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const requiredRecoveryText = [
+    "If Candy has not met Kiran because C2-44 and C2-20 were both missed",
+    "If Candy has not met Kiran because C2-44, C2-20 and C2-21 were all missed",
+    "If Candy has not met Sandeep because C2-45 was missed",
+    "If Candy missed C2-52, Nikhil introduces himself as the owner of Corner Café",
+    "If Candy has not met Kabir because C2-20 and optional C2-41 were both missed"
+  ];
+  for (const text of requiredRecoveryText) {
+    assert.ok(screenplay.includes(text), "missing first-meeting recovery: " + text);
+  }
+  assert.ok(screenplay.includes("Set the existing `met-kiran-shetty` flag and first-meeting memory."));
+  assert.ok(screenplay.includes("Set the existing `met-kabir` flag and first-meeting memory."));
+  assert.ok(screenplay.includes("If I attended C2-52, Nikhil recognises me"));
+  assert.ok(screenplay.includes("If I missed C2-52, he uses the first-meeting introduction above"));
+});
