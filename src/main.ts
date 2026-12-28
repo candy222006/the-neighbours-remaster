@@ -34,6 +34,7 @@ import { getTeaStallStockRemaining, recordTeaStallPurchase, retainTeaStallStockF
 import { MITRA_GARMENTS_CATALOGUE, PREMIUM_BOUTIQUE_CATALOGUE, purchaseClothingOutfit, purchaseBoutiqueOutfit } from './world/clothing-store';
 import { BARBER_SERVICES, purchaseBarberService } from './world/barber-shop';
 import { BOAT_TRIPS, purchaseBoatTrip } from './world/boating';
+import { getScheduledResidentAvailability } from './world/resident-autonomy';
 import { getTownPresence } from './story/routines';
 import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople, currentWorldDay, currentWorldPeriod, isPublicPlaceOpen, normalizeWorldState, peopleAt, performDailyActivity, reconcileWorldCalendar, retainDailyActivityFlags, travelToPlace, WORLD_DAYS } from './world/daily-loop';
 import { applyPersonalActivityCompletionFlags, getPersonalActivityEvent, retainPersonalActivityFlags } from './world/personal-activities';
