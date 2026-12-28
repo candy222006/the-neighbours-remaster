@@ -1428,6 +1428,14 @@ The first child says the route is too long if they go behind the bench. The seco
 
 Nobody announces that they have solved the square. They have adjusted their game to the people already using it. A moment later, one child decides the game needs a new rule and the others immediately disagree. Their voices rise, then settle when somebody suggests that the next round can use the other side of the wall.
 
+A smaller child comes back from the lane and watches for a moment without joining. One of the others notices and asks whether they want to play. The child nods, then points to the route around the bench and says they do not want to run. The first child says the game is a race. Another says they can do one round slowly and one quickly, but the child who suggested the change complains that it will take too long.
+
+They argue for a few seconds about whether walking counts. The smaller child starts to move away, and the others realise they have not actually explained the game. One of them demonstrates the route at a walking pace, stopping where the path meets the open patch. The new child follows, then changes the finish point so nobody has to cross the place where people are passing.
+
+The first child still wants a race. They decide that the next round can be fast for anyone who wants to run, while the walking version stays available. It is not a perfectly fair rule; two children disagree about whether the same points should count. They begin anyway, then stop halfway through to argue about the score. A moment later, one of them laughs and starts again.
+
+The game has changed because another child wanted to join, but it has not become a lesson about inclusion. They are still trying to make the rules work for themselves. The new child gets a turn without everyone having to pretend they all want the same pace.
+
 I watch them change the rules without asking an adult to decide which version is correct. The game belongs to them, but it still has to fit around everyone else. They are not thinking about the temporary trial or the residents' drawings. They are simply trying to play without getting in one another's way.
 
 That uncertainty feels different when I am standing here watching people use the space. On paper, the choices are a pair of drawings. Here, each choice is also somebody's pause, somebody's route home, a game that stops and starts, a person carrying something awkwardly.
