@@ -1,3 +1,9 @@
+## C2-84 Ajji drawer remark gate — 29 December 2026
+
+If Candy attended C2-62, Ajji may say the book had been taking up space in the drawer. If he missed C2-62 and the book remained in the bag, use the bag-neutral "Now you'll know where to find it" line. Full-attendance route count unchanged.
+
+---
+
 ## C2-71 single-resident outcome — 29 December 2026
 
 When exactly one eligible resident is present, that person reports the matched C2-28 outcome as an agreement already reached through ordinary conversations. Do not stage the disagreement, passerby exchange or lines/actions from a second resident. The observation sentence remains neutral across attendance states.
