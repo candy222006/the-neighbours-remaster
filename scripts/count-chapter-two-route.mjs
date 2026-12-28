@@ -3,7 +3,7 @@
  * Reproducible player-facing word-count estimate for Chapter Two.
  * Run from the repository root: node scripts/count-chapter-two-route.mjs
  *
- * This editorial count models all 60 required screenplay entries as attended,
+ * This editorial count models all 61 required screenplay entries as attended,
  * assumes all three eligible residents are known/present at C2-01 and C2-12,
  * selects one branch at each of seven major choices, and follows attended
  * callbacks. C2-28 morning and optional C2-41/C2-63 are excluded.
@@ -18,7 +18,7 @@ const REQUIRED = [
   "15","29","16","17","19","25","23","24","20","62","22","26","36","21",
   "37","28","32","42","43","44","45","46","47","48","49","50","51","52",
   "53","54","55","56","57","58","59","60","61",
-  "64","65","66","67","68","69","70","71","72","73","74","75","76","77","78","79","80","81","82","83",
+  "64","65","66","67","68","69","70","71","72","73","74","75","76","77","78","79","80","81","82","83","84",
   "01","12","14"
 ];
 const wordCount = (value) =>
@@ -434,7 +434,7 @@ console.log(JSON.stringify({
   majorChoiceCount: 7,
   excludedOptionalSections: ["C2-04", "C2-13", "C2-41", "C2-63", "C2-28 morning"],
   assumptions: [
-    "All 60 required screenplay entries attended; C2-28 afternoon only. Full-attendance character appearances are included where residents are known and present.",
+    "All 61 required screenplay entries attended; C2-28 afternoon only. Full-attendance character appearances are included where residents are known and present.",
     "All three eligible residents are known/present at C2-01 and C2-12, so Ananya is the lead in both scenes under the priority rule.",
     "One branch selected at each of seven major choices; C2-01/C2-12, C2-28/C2-14, C2-43/C2-22, C2-47/C2-14 and C2-58/C2-26 callbacks are jointly optimised and matched.",
     "Representative uses the lower median-length branch within each matched choice group; it is not a typical-playthrough estimate.",
