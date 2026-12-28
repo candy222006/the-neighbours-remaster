@@ -1,3 +1,9 @@
+## C2-72 Arjun callback alignment — 29 December 2026
+
+Adjusted Candy's reference to Arjun's Chapter One advice: he now remembers Arjun telling him to enjoy the slower pace while he has it, rather than claiming Arjun gave the same specific advice about replacing an old game. Added a regression assertion. This ties the callback to the actual Week One family conversation.
+
+---
+
 ## C2-84 physical-state continuity and duration language — 29 December 2026
 
 The last C2-84 continuity note now matches its body: drawer when C2-62 was attended, bag when missed, shelf in either path. The regression test checks both retrieval states. Corrected the last two-week references so the opening and C2-14 close consistently describe the three-week 15 June–6 July chronology.
