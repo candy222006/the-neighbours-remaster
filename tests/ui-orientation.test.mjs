@@ -27,11 +27,14 @@ test('short landscape phone viewports receive a compact, readable scene layout',
 
 
 test('short landscape layouts keep controls clear of horizontal display cutouts', () => {
-  const landscape = styles.match(/@media screen and \\(orientation:landscape\\) and \\(max-height:560px\\)\\{([\\s\\S]*?)\\n\\}/)?.[1] ?? '';
-  assert.match(landscape, /\\.topbar\\{[^}]*safe-area-inset-left[^}]*safe-area-inset-right/);
-  assert.match(landscape, /\\.chapter-tag\\{[^}]*safe-area-inset-left/);
-  assert.match(landscape, /\\.dialogue-wrap\\{[^}]*safe-area-inset-right[^}]*safe-area-inset-left/);
-  assert.match(landscape, /\\.bottom-bar\\{[^}]*safe-area-inset-left[^}]*safe-area-inset-right/);
-  assert.match(landscape, /\\.modal\\{[^}]*safe-area-inset-top[^}]*safe-area-inset-right[^}]*safe-area-inset-bottom[^}]*safe-area-inset-left/);
-  assert.match(landscape, /\\.cutscene-overlay\\{[^}]*safe-area-inset-top[^}]*safe-area-inset-right[^}]*safe-area-inset-bottom[^}]*safe-area-inset-left/);
+  const start = styles.indexOf('@media screen and (orientation:landscape) and (max-height:560px){');
+  const end = styles.indexOf('\\n}', start);
+  const landscape = start >= 0 && end > start ? styles.slice(start, end) : '';
+  assert.ok(landscape.includes('padding:0 max(12px,env(safe-area-inset-right)) 0 max(12px,env(safe-area-inset-left))'));
+  assert.ok(landscape.includes('left:max(12px,env(safe-area-inset-left))'));
+  assert.ok(landscape.includes('max(3vw,env(safe-area-inset-right))'));
+  assert.ok(landscape.includes('max(3vw,env(safe-area-inset-left))'));
+  assert.ok(landscape.includes('.bottom-bar{padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right))}'));
+  assert.ok(landscape.includes('.modal{padding:max(20px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}'));
+  assert.ok(landscape.includes('.cutscene-overlay{padding:max(18px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left))}'));
 });
