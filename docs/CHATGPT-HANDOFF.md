@@ -1,3 +1,13 @@
+# Latest execution checkpoint — 28 December 2026 (C2-32 / C2-50 / C2-60 audit)
+
+- Refreshed PR #283 before continuing. It remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`; pre-audit head `2e33b71895c8988ebe2c43a8ba578d755eeccbb7`. No PR comments or exact-head workflow runs were present.
+- Audited C2-32, C2-50 and C2-60 against adjacent family/character material. No new screenplay prose was warranted: C2-32's household disagreement and travel memory are distinct from C2-62's book memory; C2-50 already gives Ajji a specific independent market outing; C2-60 already has a complete Isha-owned coursework progression and friendship callback with Tara.
+- Updated the expansion plan and narrative audit with the defer rationale. No screenplay, route, choice, cast, schedule, flag, task or system changed.
+- Selected-path recount remains pending on the current screenplay head. No route count, runtime, CI or test pass is claimed.
+- Continue Chapter Two only; no Chapter Three, Mira systems review, merge/rebase or APK work.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (C2-62 family midpoint)
 
 - Refreshed PR #283 before editing. It remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`; the pre-edit head was `0d2294c8fc9c68b7142c6b40021188fd619d4321`. No PR comments or exact-head workflow runs were present at that head.
