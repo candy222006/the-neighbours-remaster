@@ -634,3 +634,10 @@ These are full-attendance/full-cast selected-path estimates, not a mandatory or 
 The full chapter-order audit has added missed-first-meeting recovery to C2-20 (Kabir, and Kiran if C2-44 was missed), C2-42 (Deepa), C2-44 (Kiran) and C2-45 (the unfamiliar Nayak parent or parents). The recovery dialogue is conditional and does not become an extra mandatory story beat. Existing resident acquaintance records are reused; no new route flags are introduced.
 
 Three existing major choices now have proportionate later payoffs: C2-43's wording emphasis is carried into Isha's C2-22 notice, C2-28's selected next step is remembered in C2-14, and C2-47's third-print decision is remembered in C2-14. These callbacks render only when Candy attended the relevant scene. C2-48 remains consolidated, with C2-37 as the later rehearsal outcome. The seven-choice ceiling and all character ownership boundaries remain unchanged.
+
+
+## Verified Chapter Two selected-path count — 28 December 2026
+
+Verify game run **#2681** passed on screenplay/parser commit `2f4a831ea95f8ed1fd7352cd915cd1b4f8c7523e`. The current route counter reports **55,461 shortest / 55,516 representative / 55,600 longest player-facing words** across 40 required entries and seven major choices. The count includes C2-62, consolidated C2-48 and the attended-only C2-28/C2-43/C2-47 callbacks. It excludes C2-41/C2-63, complete conditional first-meeting recovery paragraphs, author/continuity notes and everyday-activity outcomes.
+
+This assumes full attendance and full cast availability at the shared-space anchors. It is a selected-path estimate, not a typical playthrough or measured runtime. At 240 WPM it is about 3 h 51 min; the shortest path remains 16,539 words below the 72,000-word minimum. No five-to-six-hour duration claim is supported.
