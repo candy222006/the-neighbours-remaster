@@ -1,3 +1,12 @@
+## Current handoff override — 28 December 2026 (Phase 3 contextual outdoor activities)
+
+- **PR #351 merged:** [Make town square visits respond to the living world](https://github.com/candy222006/the-neighbours-remaster/pull/351), squash merge commit `96669993066caadfc456f850469d9728181e1689`.
+- **PR #351 exact-head verification:** Verify game run #2993 passed on head `bb07c3f6abe9e22bff4f9a335a5a72cd8c03b477`; no unresolved review threads or review blockers. The existing square visit now responds to daypart, weather and scheduled residents actually present, while preserving its three choices and existing personal-activity save/time flow.
+- **Next implementation:** PR #352, [Make lakeside walks respond to the living world](https://github.com/candy222006/the-neighbours-remaster/pull/352), is open on branch `mira/contextual-lakeside-visit`, current head `98da7a91ae980af46db1af19accaedc1605c7045`. It turns the existing free `lake-walk` activity into a repeatable, choice-led lakeside visit contextualized by daypart, weather and schedule-resolved company. Its three choice flags are retained through the existing personal-activity save path. This remains distinct from paid boathouse rowing.
+- **PR #352 verification:** exact-head workflow has not yet appeared at the time of this handoff update. Check the workflow for the exact current head before merge; if it passes, re-check PR head, mergeability and review threads, then squash-merge using the exact expected head SHA. No manual gameplay or Android-device testing is claimed.
+- **Scope:** technical world/activity integration and focused tests only. No story/dialogue, relationship effects, schedule, save schema, assets, audio, dependencies or Android packaging changes.
+- **Next after #352:** continue the next unfinished Phase 3 public-place/outdoor/economy feature. Inspect current main and open PRs before selecting it; avoid duplicating stock, orders, seating, staff availability, crowds, weather, observations, Green Path, town-square and lakeside loops. Keep Avi-owned narrative and art untouched.
+
 ## Current handoff override — 28 December 2026 (short-landscape modal and safe-area audit)
 
 - **PR #348 merged:** [Fit modal panels inside short landscape viewports](https://github.com/candy222006/the-neighbours-remaster/pull/348), squash merge commit `8d034ab7bfeac001bdfeffa206e2e4eed702e55f`.
