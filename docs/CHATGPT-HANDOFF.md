@@ -2075,3 +2075,13 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - **Length accounting:** the screenplay's raw Unicode-aware word count is now approximately 74,359. This is not a selected-route count. A section-level count excluding the two optional sections C2-41 and C2-63 is approximately 57,484, but it still includes author notes, continuity text, alternate choice outcomes and the C2-28 morning segment; it is not player-facing length. The approved 72,000–86,400 player-facing-word target is therefore not demonstrated and remains unmet until the route parser and editorial read establish the true selected path.
 - **Latest screenplay commit:** `cd254ad1a0e3760a0bd4e758f4e81f3d2a757f2b`. Refresh exact-head Verify after this handoff update; do not reuse earlier passing checks.
 - **Scope:** Chapter Two only. No Chapter Three work, no Mira-system review or coordination, and no runtime/playthrough/device/APK claim.
+
+
+## Chapter Two work update — 28 December 2026 (Kavitha/Sandeep and Kabir)
+
+- Expanded C2-45 with a further 653 words on Kavitha's lesson preparation and Sandeep's work judgement, using their distinct approaches to uncertainty and a small domestic exchange to deepen their established relationship.
+- Expanded C2-20 with a further 458 words on Kabir's deliberate choice to leave one part of his model open-ended. Kiran continues to ask questions rather than taking ownership of the model.
+- No new NPCs, locations, schedules, player choices, relationship flags, tasks, systems or Candy responsibilities were added. The seven major Chapter Two choices and all route boundaries remain unchanged.
+- Latest screenplay commit: `42304dfd23da74ebec2bceb35472a49da206527f`.
+- Exact-head Verify game #2564 was queued for `42304dfd...` when this update was recorded. Do not claim it passed until the run completes. Verify #2561 on the immediately preceding screenplay commit `52023d0270aef693c94db375e2d552d346ff6f91` was still in progress.
+- The selected player-route count remains unverified. Do not quote the raw screenplay total or older 39k–51k estimates as a current route count. The parser must account for the 40 required entries, seven major choices, mutually exclusive callbacks, presence-gated C2-01/C2-12 dialogue, the C2-28 afternoon segment only, and all author/continuity exclusions.
