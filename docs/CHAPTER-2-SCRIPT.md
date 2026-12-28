@@ -5031,3 +5031,10 @@ The previous exact parser result of **51,823 shortest / 51,884 representative / 
 - `3eff89c727e1c653e68ce1f9ddc3a95db6dbb519` — C2-48 Tara personal connection to music.
 
 The route parser has not yet been rerun against these screenplay edits. **No updated selected-path count or runtime estimate is claimed.** The 40 required entries, seven major choices, existing schedule/knowledge gates and optional-scene exclusions remain unchanged. The previously measured 20,177-word gap to the 72,000-word floor is a pre-expansion baseline only; the current gap must be recalculated from the exact new screenplay head.
+
+
+## Updated selected-path estimate after C2-14 and character expansions — 28 December 2026
+
+The last fully verified parser baseline was **51,823 shortest / 51,884 representative / 52,011 longest** on the screenplay included in Verify game #2962. Since that baseline, only common player-facing prose changed in C2-14, C2-53, C2-26 and C2-48; no branch group, choice, callback selection or route gate changed. Applying the route parser's exact Unicode word-token pattern to the replaced and inserted text gives a net **+758 words**. The updated selected-path estimate is therefore **52,581 shortest / 52,642 representative / 52,769 longest**.
+
+At 240 WPM, the shortest estimate is about **3 h 39 min**, still **19,419 words below** the 72,000-word lower target. This is a text estimate under the existing full-attendance/full-cast assumptions, not a measured playthrough. The arithmetic update is not a replacement for a full exact-head workflow run; CI has not run on the latest branch head.
