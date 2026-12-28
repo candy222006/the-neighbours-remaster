@@ -93,6 +93,22 @@ const weekdays = WORLD_DAYS.slice(0, 5);
 const allDays = [...WORLD_DAYS];
 
 export const WEEKLY_SCHEDULE: ScheduledPerson[] = [
+  { id: 'ravi-store-owner', name: 'Ravi uncle', role: 'Shopkeeper', activity: 'Checking the morning deliveries and arranging the shelves', locationId: 'provision', status: 'around', days: allDays, periods: ['MORNING'] },
+  { id: 'ravi-store-owner', name: 'Ravi uncle', role: 'Shopkeeper', activity: 'Serving neighbours and keeping the small ledger up to date', locationId: 'provision', status: 'around', days: allDays, periods: ['AFTERNOON'] },
+  { id: 'ravi-store-owner', name: 'Ravi uncle', role: 'Shopkeeper', activity: 'Closing the ledger and putting away the last deliveries', locationId: 'provision', status: 'busy', days: allDays, periods: ['EVENING'] },
+  { id: 'tea-stall-owner', name: 'Tea-stall owner', role: 'Owner', activity: 'Preparing tea and opening the counter', locationId: 'tea', status: 'around', days: allDays, periods: ['MORNING'] },
+  { id: 'tea-stall-owner', name: 'Tea-stall owner', role: 'Owner', activity: 'Serving tea and tiffin through the afternoon', locationId: 'tea', status: 'around', days: allDays, periods: ['AFTERNOON'] },
+  { id: 'tea-stall-owner', name: 'Tea-stall owner', role: 'Owner', activity: 'Cleaning the kettle and settling the day’s accounts', locationId: 'tea', status: 'busy', days: allDays, periods: ['EVENING'] },
+  { id: 'mitra-garments-shopkeeper', name: 'The shopkeeper', role: 'Mitra Garments · Shopkeeper', activity: 'Opening the racks and folding the new arrivals', locationId: 'clothing-store', status: 'around', days: allDays, periods: ['MORNING'] },
+  { id: 'mitra-garments-shopkeeper', name: 'The shopkeeper', role: 'Mitra Garments · Shopkeeper', activity: 'Helping customers compare sizes and outfit combinations', locationId: 'clothing-store', status: 'around', days: allDays, periods: ['AFTERNOON'] },
+  { id: 'mitra-garments-shopkeeper', name: 'The shopkeeper', role: 'Mitra Garments · Shopkeeper', activity: 'Checking the day’s sales and tidying the displays', locationId: 'clothing-store', status: 'busy', days: allDays, periods: ['EVENING'] },
+  { id: 'boutique-attendant', name: 'The boutique attendant', role: 'Showroom attendant', activity: 'Preparing the current collection and arranging the display', locationId: 'boutique', status: 'around', days: allDays, periods: ['MORNING'] },
+  { id: 'boutique-attendant', name: 'The boutique attendant', role: 'Showroom attendant', activity: 'Helping visitors compare fabrics and fits', locationId: 'boutique', status: 'around', days: allDays, periods: ['AFTERNOON'] },
+  { id: 'boutique-attendant', name: 'The boutique attendant', role: 'Showroom attendant', activity: 'Securing the collection and closing the showroom', locationId: 'boutique', status: 'busy', days: allDays, periods: ['EVENING'] },
+  { id: 'corner-barber', name: 'The barber', role: 'Barber', activity: 'Setting out combs and preparing the chair', locationId: 'barber-shop', status: 'around', days: allDays, periods: ['MORNING'] },
+  { id: 'corner-barber', name: 'The barber', role: 'Barber', activity: 'Serving appointments and cleaning between customers', locationId: 'barber-shop', status: 'around', days: allDays, periods: ['AFTERNOON'] },
+  { id: 'corner-barber', name: 'The barber', role: 'Barber', activity: 'Cleaning the tools and closing the shop', locationId: 'barber-shop', status: 'busy', days: allDays, periods: ['EVENING'] },
+
   { id: 'nikhil-cafe-owner', name: 'Nikhil', role: 'Café owner', activity: 'Preparing the coffee machine and setting out the morning menu', locationId: 'cafe', status: 'around', days: allDays, periods: ['MORNING'] },
   { id: 'nikhil-cafe-owner', name: 'Nikhil', role: 'Café owner', activity: 'Serving customers and checking the window tables', locationId: 'cafe', status: 'around', days: allDays, periods: ['AFTERNOON'] },
   { id: 'nikhil-cafe-owner', name: 'Nikhil', role: 'Café owner', activity: 'Wiping the tables and preparing to close', locationId: 'cafe', status: 'busy', days: allDays, periods: ['EVENING'] },
