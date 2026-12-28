@@ -1716,7 +1716,7 @@ export const chapterOneStory: Story = {
     text: 'The fan turns slowly above the living room. Ajji has left a steel tumbler near the sink; Ajja’s newspaper is folded on the armrest. Outside, a scooter passes the gate and the rain tree moves once in the evening breeze. I can hear the tea stall closing somewhere down the road. Tomorrow the lane will start again, whether I join it or not. There will be more ordinary days here. I set my phone down and leave the curtain open.'
   },
   'tuesday-ananya-garden-chat': {
-    speaker: 'Ananya',
+    speaker: 'Narration',
     background: 'ananya-garden',
     day: 'TUESDAY',
     period: 'MORNING',
@@ -1728,7 +1728,7 @@ export const chapterOneStory: Story = {
   },
 
   'tuesday-ananya-work-chat': {
-    speaker: 'Ananya',
+    speaker: 'Narration',
     background: 'ananya-garden',
     day: 'TUESDAY',
     period: 'MORNING',
@@ -1740,7 +1740,7 @@ export const chapterOneStory: Story = {
   },
 
   'tuesday-ananya-personal-life': {
-    speaker: 'Ananya',
+    speaker: 'Narration',
     background: 'ananya-garden',
     day: 'TUESDAY',
     period: 'MORNING',
@@ -1749,7 +1749,7 @@ export const chapterOneStory: Story = {
   },
 
   'wednesday-meera-personal-work': {
-    speaker: 'Meera',
+    speaker: 'Narration',
     background: 'green-path',
     day: 'WEDNESDAY',
     period: 'MORNING',
@@ -1761,7 +1761,7 @@ export const chapterOneStory: Story = {
   },
 
   'wednesday-meera-personal-photo': {
-    speaker: 'Meera',
+    speaker: 'Narration',
     background: 'green-path',
     day: 'WEDNESDAY',
     period: 'MORNING',
@@ -1773,7 +1773,7 @@ export const chapterOneStory: Story = {
   },
 
   'wednesday-meera-path-walk': {
-    speaker: 'Meera',
+    speaker: 'Narration',
     background: 'green-path',
     effect: 'breeze',
     day: 'WEDNESDAY',
@@ -2377,7 +2377,7 @@ export const chapterOneStory: Story = {
 
 
   'tuesday-homecoming': {
-    speaker: 'Saraswathi', background: 'veranda', day: 'TUESDAY', period: 'AFTERNOON',
+    speaker: 'Narration', background: 'veranda', day: 'TUESDAY', period: 'AFTERNOON',
     text: `By the time I get back, the sun has shifted behind the house. Ajji is sorting vegetables on a wide steel plate, separating the good leaves from the ones that need trimming. She looks up when the gate clicks. “bandeyaa? angadiyalli ella sikkitaa?” I tell her the shopkeeper remembered her usual brand and complained about the price before I had even asked. She laughs. “avanu hagee. Every time he says the packet has become smaller. Every time he sells it to me anyway.” Ajja calls from the veranda that the shopkeeper has been saying the same thing since before the packets became small. Ajji tells him that at least the shopkeeper notices things. I put the shopping bag on the table and help her arrange the vegetables. She asks what the town felt like on foot. I describe the tea stall and the road that bends behind the junction. She listens without turning it into a quiz. “olleyadu. Slowly learn the place. You don't have to remember every road today.”`,
     choices: [
       { label: 'Help Ajji finish sorting the vegetables.', next: 'tuesday-homecoming-kitchen' },
@@ -2385,11 +2385,11 @@ export const chapterOneStory: Story = {
     ]
   },
   'tuesday-homecoming-kitchen': {
-    speaker: 'Saraswathi', background: 'living-room', day: 'TUESDAY', period: 'AFTERNOON', next: 'tuesday-evening',
+    speaker: 'Narration', background: 'living-room', day: 'TUESDAY', period: 'AFTERNOON', next: 'tuesday-evening',
     text: `She moves the plate closer and shows me which leaves can still be used. The work is simple, but she has a particular order: wash first, trim after, keep the stems separate. I ask whether she always did it this way. “Not always. Your great-grandmother had a different method, and I spent years insisting mine was faster.” She smiles at the memory. “Then I realised I had copied half of hers without noticing.” A little later she asks whether I remember helping her with this when I was small. I remember sitting on the floor and being trusted with the easiest pieces. “You were very serious about it,” she says. “You thought every leaf had to be perfect.” She taps the plate. “Now you can be less serious. This is only lunch.”`
   },
   'tuesday-homecoming-veranda': {
-    speaker: 'Srinivasa', background: 'veranda', day: 'TUESDAY', period: 'AFTERNOON', next: 'tuesday-evening',
+    speaker: 'Narration', background: 'veranda', day: 'TUESDAY', period: 'AFTERNOON', next: 'tuesday-evening',
     text: `Ajja listens while I describe the tea stall and the owner recognising the family. He smiles when I mention the junction. “The regulars have been arguing about the road for years,” he says. He recognises one of them from the sound of his complaints. “He has been predicting the end of that road for fifteen years.” I ask whether he goes there every morning. “Not every morning. Some mornings I go to the other stall.” He says this as though he has revealed a complicated secret. I ask what the difference is. “At one place they make stronger tea. At the other, people mind their own business.” He considers the question again. “Actually, the people are the same. It depends on what mood I am in.” He tells me the stall used to have a wooden bench outside, before the owner replaced it with plastic chairs. He still prefers standing near the counter. “Come by a few more times. Then you'll know which stall you like better.”`
   },
   'tuesday-evening': {
@@ -2406,7 +2406,7 @@ export const chapterOneStory: Story = {
     ]
   },
   'tuesday-evening-table': {
-    speaker: 'Saraswathi',
+    speaker: 'Narration',
     background: 'living-room',
     day: 'TUESDAY',
     period: 'EVENING',
@@ -2442,7 +2442,7 @@ Ajji calls from inside to ask whether we are planning to sit there until dinner 
 I put away the things I brought back from the shop and straighten the few items still sitting in my bag. The room is quieter now. Through the open window I can see the veranda light come on, and hear the low movement of the house below: a cupboard closing, Ajji speaking to Ajja, the tap running for a moment. I sit for a while without looking for something else to do. When dinner is ready, I go downstairs and join them. The conversation has already moved on to tomorrow's breakfast, and nobody asks me to account for the time I spent upstairs.`
   },
   'wednesday-homecoming': {
-    speaker: 'Srinivasa', background: 'living-room', day: 'WEDNESDAY', period: 'NIGHT',
+    speaker: 'Narration', background: 'living-room', day: 'WEDNESDAY', period: 'NIGHT',
     text: `Dinner is nearly finished when Ajja asks whether I found the green strip behind the houses as quiet as people say. I tell him about the path bending towards the flowering hedge and how the traffic fades behind the trees. Ajji asks whether I enjoyed having somewhere green so close to the houses. I say I did; it was nice to find a place people use without making a big occasion of it. Ajja nods. “ade chennagide. It's good having somewhere nearby to walk when you need a bit of air.” He asks whether I noticed how people use the path at different times; I say I only saw a little. The conversation moves to the weather, then to whether the back gate needs attention. Nothing is announced as important, but I find myself listening more carefully than I expected.`,
     choices: [
       { label: 'Ask Ajji about the old path she used to walk.', next: 'wednesday-homecoming-memory' },
@@ -2450,11 +2450,11 @@ I put away the things I brought back from the shop and straighten the few items 
     ]
   },
   'wednesday-homecoming-memory': {
-    speaker: 'Saraswathi', background: 'living-room', day: 'WEDNESDAY', period: 'NIGHT', next: 'thursday-morning',
+    speaker: 'Narration', background: 'living-room', day: 'WEDNESDAY', period: 'NIGHT', next: 'thursday-morning',
     text: `Ajji says the path was narrower when she first started walking there. A few houses had not been built, and the trees made the route feel farther from town than it really was. She used to walk with a neighbour after the morning chores, sometimes carrying a small cloth bag in case someone needed something from the market. “We did not call it exercise. We were going somewhere, or coming back.” She remembers the places where the ground used to flood and the tree whose branches made a natural shelter. Some things have changed; some have simply grown older. “You should go again when it rains lightly. The smell is different.” She does not insist that I do it. She just returns to clearing the plates, leaving the suggestion where it can stay until I want it.`
   },
   'wednesday-homecoming-gate': {
-    speaker: 'Srinivasa', background: 'veranda', day: 'WEDNESDAY', period: 'NIGHT', next: 'thursday-morning',
+    speaker: 'Narration', background: 'veranda', day: 'WEDNESDAY', period: 'NIGHT', next: 'thursday-morning',
     text: `Ajja looks towards the back of the house. “It has been making that sound for a week.” I ask why he has not fixed it. “Because it still opens.” Ajji calls from the kitchen that this is his answer to everything. He says the hinge catches when the weather is damp, but it still moves and does not need attention tonight. He shows me how the latch has to be lifted slightly, then says he will deal with it if it starts sticking. The explanation is practical, not a request for help. We leave it there, and the conversation moves on.`
   },
   'thursday-homecoming': {
