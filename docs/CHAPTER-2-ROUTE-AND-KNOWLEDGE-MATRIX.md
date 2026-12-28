@@ -130,9 +130,9 @@ The date/location anchors in Section 2 were checked against the master screenpla
 
 ## 5. Route-length boundary
 
-The current screenplay inventory contains 39 designated main-story units and 49,388 full-section words in the latest complete-section count. This includes all branches, headings, metadata, stage directions and continuity notes; it is not a route count. C2-04, C2-13, C2-41 and the C2-28 morning segment are optional or alternate, and the short C2-02/C2-03/C2-05–C2-11 runtime encounters remain optional. This count is not the shortest coherent player-facing route.
+The current screenplay file contains 42 C2 section headings: 40 required mainline entries and two optional screenplay sections (C2-41 and C2-63). Its raw file inventory is **84,081 words**, including all branches, headings, metadata, stage directions, continuity notes and optional material; it is not a route count. The selected-path counter on screenplay commit `cf0cb0686b7bf47ad81b339102c049935749d42d` reports **56,094 shortest / 56,149 representative / 56,233 longest player-facing words** under full-attendance/full-cast assumptions. It selects one branch at each of seven major choices and matching callbacks, counts C2-28 afternoon only, and excludes C2-41/C2-63, complete first-meeting recovery paragraphs, author/continuity notes and everyday-activity outcomes. This is not a typical route or measured runtime.
 
-The approved Chapter Two target is 72,000–86,400 player-facing words on a normal route at the agreed 240-words-per-minute calculation. The current inventory does not meet that target. Do not claim the 5–6-hour target until a route-level dialogue count and timed story-only playthrough verify it.
+The approved Chapter Two target is **72,000–86,400 player-facing main-story words** at the agreed 240-words-per-minute calculation. The shortest current selected-path estimate is **15,906 words below** the 72,000-word lower bound. This remains a screenplay estimate, not a measured runtime or a typical route; do not claim the 5–6-hour target is met.
 
 ## 6. Next editorial pass
 
@@ -140,7 +140,7 @@ The approved Chapter Two target is 72,000–86,400 player-facing words on a norm
 2. Finish any remaining runtime-counterpart and resolver-collision classifications without changing Mira-owned systems. C2-07 is a later optional Kabir callback, not a first meeting, and must never suppress C2-12.
 3. Review the central route for missing progression rather than merely adding dialogue. Prioritise the consequences of the temporary square trial, resident-to-resident relationships and independent household life where the current chapter genuinely lacks a beat.
 4. Keep the seven existing major choices. Their selected outcomes must have proportionate consequences or later callbacks; do not add more choice prompts to increase word count.
-5. Expand only genuine gaps toward the approved **72,000–86,400 player-facing-word** target. The latest verified shortest path is **55,461 words**, leaving **16,539 words** to the lower bound. Do not use errands, shopping, idle time, optional scenes or repeated explanations to close the gap.
+5. Expand only genuine gaps toward the approved **72,000–86,400 player-facing-word** target. The latest verified shortest path is **56,094 words**, leaving **15,906 words** to the lower bound. Do not use errands, shopping, idle time, optional scenes or repeated explanations to close the gap.
 6. Recount the selected path after each substantive story batch using the current parser and preserve the full-attendance/full-cast assumptions. Do not claim actual playtime without a timed story-only playthrough.
 7. Defer broad line-level polish until the complete campaign stories are stitched, except where a clear continuity error or duplicated passage would mislead the player.
 
