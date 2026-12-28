@@ -6964,34 +6964,3 @@ I put the phone down before the conversation turns into another round of teasing
 This is a single closing acknowledgement, not a branching decision or an additional major player choice. It completes Chapter Two without awarding a relationship change or implying that every optional encounter happened.
 
 **Continuity:** C2-14 is a date-boundary transition that occurs once the world moves beyond Sunday 5 July 2026. It does not consume another daily period. The shared-space reflection must follow the flags actually recorded. Personal callbacks for Meera, Devika and Ananya appear only when the relevant acquaintance and arc flags are present. Do not claim Candy attended an optional scene or witnessed an outcome that was not recorded.
-
-## Current 61-entry route-count checkpoint — 29 December 2026
-
-The 40-entry estimates in the historical notes above predate the third-week expansion and are not current. The corrected route counter was executed in an isolated JavaScript runtime against the exact screenplay at blob `359e9fc5e90d3352ec5b097ebc3f555768b39d59`, using parser blob `03913d1da3d82a88c50924bf9de9197efaed0450`. It returned **72,110 shortest / 72,161 representative / 72,312 longest** across all 61 required entries and seven major choices. At 240 WPM, the shortest selected-path estimate is about **5 h 0 min**. This is a full-attendance/full-cast editorial route estimate, not a typical-playthrough estimate or timed playthrough. The representative path uses the lower median-length branch within each matched choice group. The Node test suite and GitHub CI have not been executed on this head; the isolated parser run does not substitute for those checks.
-
-## Historical 40-entry Chapter Two route-count baseline — 28 December 2026 (superseded by the 61-entry recount)
-
-Verify game **#2962 passed** on campaign/document commit `ebf2bee28fee0b5dbecc5db9e26ce1da5d23ede6`, which includes the latest route-bearing screenplay commit `e9b188236c4b956740addaaf0622f4608d27cd54`. Story/relationship validation passed, **736/736 tests passed**, TypeScript checking passed and the Vite production build succeeded.
-
-The current parser reports **51,823 shortest / 51,884 representative / 52,011 longest player-facing words** across 40 required mainline entries and seven major choices. The parser excludes 15 first-meeting recovery blocks / 866 author-only words, one household-memory catalogue / 40 author-only words, and the C2-22 presence fallback / 340 author-only words. The run selected the Isha-spoke-at-C2-22 path. Optional C2-41 and C2-63, author notes and continuity instructions are excluded. This is a full-attendance/full-cast selected-path estimate, not a typical route or measured runtime. At 240 WPM, the shortest estimate is about **3 h 36 min**, still **20,177 words below** the approved 72,000-word lower target. The 5–6-hour target remains unmet.
-
-The raw screenplay includes conditional branches, optional entries and author-facing material; its raw word count must not be substituted for the selected-path parser result. The seven major choices, 40-entry route structure, first-meeting recovery gates and knowledge rules remain unchanged. C2-63 has no approved Chapter Two window and remains optional, screenplay-only and unscheduled. Chapter Two is the only active chapter; Chapter Three remains untouched.
-
-
-## Historical pre-third-week expansion status — 28 December 2026 (superseded by the 61-entry recount)
-
-The previous exact parser result of **51,823 shortest / 51,884 representative / 52,011 longest** belongs to screenplay head `e9b188236c4b956740addaaf0622f4608d27cd54` and is now historical. Subsequent screenplay edits are:
-
-- `bc876a44043adaa83b9dd68a76e79417b40f3eb5` — C2-14 closing-reflection consolidation.
-- `8faa98c944b2173285a924b080ae467c563c7bf8` — C2-53 Devika personal-reading exchange.
-- `75875bf27dbcec8378641b4aeb70cebbd4865a83` — C2-26 Rohan independent solo-game exploration.
-- `3eff89c727e1c653e68ce1f9ddc3a95db6dbb519` — C2-48 Tara personal connection to music.
-
-The route parser has not yet been rerun against these screenplay edits. **No updated selected-path count or runtime estimate is claimed.** The 40 required entries, seven major choices, existing schedule/knowledge gates and optional-scene exclusions remain unchanged. The previously measured 20,177-word gap to the 72,000-word floor is a pre-expansion baseline only; the current gap must be recalculated from the exact new screenplay head.
-
-
-## Historical 40-entry selected-path estimate — 28 December 2026 (superseded by the 61-entry recount)
-
-The last fully verified parser baseline was **51,823 shortest / 51,884 representative / 52,011 longest** on the screenplay included in Verify game #2962. Since that baseline, only common player-facing prose changed in C2-14, C2-53, C2-26 and C2-48; no branch group, choice, callback selection or route gate changed. Applying the route parser's exact Unicode word-token pattern to the replaced and inserted text gives a net **+758 words**. The updated selected-path estimate is therefore **52,581 shortest / 52,642 representative / 52,769 longest**.
-
-At 240 WPM, the shortest estimate is about **3 h 39 min**, still **19,419 words below** the 72,000-word lower target. This is a text estimate under the existing full-attendance/full-cast assumptions, not a measured playthrough. The arithmetic update is not a replacement for a full exact-head workflow run; CI has not run on the latest branch head.
