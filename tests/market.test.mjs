@@ -94,3 +94,8 @@ test('market stock cannot be overdrawn and invalid quantities leave flags untouc
   assert.equal(exhausted.remaining, 0);
   assert.deepEqual(exhausted.flags, flags);
 });
+
+test('each market stall maps to its scheduled vendor', () => {
+  assert.equal(market.MARKET_STALLS.find(stall => stall.id === 'produce').residentId, 'ramesh-market-vendor');
+  assert.equal(market.MARKET_STALLS.find(stall => stall.id === 'spices').residentId, 'leela-market-vendor');
+});
