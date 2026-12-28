@@ -1099,6 +1099,24 @@ I ask whether she could simply photograph the space when it is empty.
 
 She says the residents want a small record of how the shared space looks during the trial, especially if the bench or the open patch changes. It is not a formal report and it is not a vote. Meera offered to take a few consistent photographs because she already carries a camera and knows how to keep the viewpoint steady.
 
+She lifts the camera again, but does not take another picture. Instead, she shifts half a step to the left and studies the screen. A bright patch of water near the wall catches the light and pulls attention away from the bench. From this angle, the path looks wider than it did a moment ago. She moves back to the original position.
+
+**CANDY:** You're checking the frame even though you already know where you want to stand.
+
+**MEERA:** The place is the same. The picture isn't. A little change in light can make one thing look more important than it is.
+
+She says that keeping a viewpoint steady does not mean pretending the conditions are identical. The weather, shade and people will change. The useful comparison is that the camera is looking from the same place, so those changes can be seen rather than hidden. She wants the photographs to leave room for the ordinary differences, not make the trial look more orderly than it is.
+
+I ask whether she usually knows what she wants from a photograph before taking it.
+
+**MEERA:** Sometimes. Sometimes I only know what I don't want to lose. The difficult part is waiting long enough to see whether the picture is actually about that.
+
+She points to the line where the paving meets the green strip. It is not the most attractive part of the frame, but it helps show where the walking route begins. If she crops it out, the bench becomes more prominent and the space looks simpler than it is. She keeps the wider composition.
+
+**MEERA:** A cleaner picture isn't always a clearer one.
+
+She lowers the camera again. The decision is not dramatic; she has simply found a frame that shows the parts people need to compare without pretending that the square has only one use.
+
 **MEERA:** I can show where the bench was. I can show the shade. I can show whether the path looks clear from this angle. I cannot show that everyone agrees with the arrangement.
 
 A cyclist passes, followed by two people walking in the opposite direction. Meera waits until they have gone before checking the view again. She does not ask anyone to repeat the walk or move aside for the camera.
