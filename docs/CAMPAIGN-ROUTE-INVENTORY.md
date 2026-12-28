@@ -1,3 +1,13 @@
+## Exact-head Chapter Two verification refresh — 28 December 2026
+
+PR #283 remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`, at head `063415132518285fb932f88fd5ec8378949b6ae8`. Verify game **#2855** passed on that exact head: story/relationship validation, **712/712 tests**, TypeScript checking and Vite production build succeeded. The build emits a non-fatal large-chunk warning. This does not establish manual playability, Android-device compatibility, APK readiness or measured runtime.
+
+The exact-head route parser reports **55,506 shortest / 55,567 representative / 55,694 longest** player-facing words across 40 required entries and seven major choices. It assumes full attendance and full cast, and uses the established matched-choice/callback model. These are selected-path estimates, not typical-playthrough totals or measured runtime. The shortest route remains **16,494 words below** the 72,000-word minimum of the approved 72,000–86,400 target. Do not pad to close the gap.
+
+The latest C2-54/C2-56/C2-57/C2-58 editorial trims are included in this count. Chapter Two remains the only active narrative chapter. No Chapter Three work, systems review, merge or rebase is authorised during this pass.
+
+---
+
 # Full Campaign Route Inventory — First Diagnostic Pass
 
 **Date:** 28 December 2026  
