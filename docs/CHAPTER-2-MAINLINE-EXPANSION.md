@@ -1524,3 +1524,8 @@ The full screenplay audit added conditional first-meeting recovery to C2-20 (Kab
 Choice payoff was strengthened without adding prompts: C2-43's selected wording emphasis carries into C2-22; C2-28's selected Sunday-review outcome carries into C2-14; C2-47's selected third-print outcome carries into C2-14. Each callback is selected by the matching choice index and is omitted if the originating scene was missed. The seven major choices remain the Chapter Two limit.
 
 C2-48 was consolidated to remove repeated rehearsal explanation while preserving Tara's independent decision and C2-37 payoff. C2-42 received no further story expansion; only its missed-first-meeting recovery was added. No new NPC, location, schedule, task, system or Candy responsibility was introduced.
+
+
+## Verified route-count checkpoint after continuity audit — 28 December 2026
+
+The current route counter passed Verify game run **#2681** on screenplay/parser commit `2f4a831ea95f8ed1fd7352cd915cd1b4f8c7523e`. Exact selected-path output: **55,461 shortest / 55,516 representative / 55,600 longest** across 40 required mainline entries and seven major choices. This includes the C2-62 midpoint, consolidated C2-48, and attended-only C2-28/C2-43/C2-47 callbacks. It excludes C2-41/C2-63, full first-meeting recovery paragraphs, author/continuity notes and everyday-activity outcomes. Full attendance/full cast are assumed; the shortest path is 16,539 words below the 72,000-word lower target. This is not measured playtime.
