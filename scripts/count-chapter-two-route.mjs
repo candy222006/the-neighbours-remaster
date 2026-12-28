@@ -354,7 +354,7 @@ function countRoute(mode) {
       c247: c247Index,
       c258: c258Index,
       c260: c260Index,
-      c257Prologue: c57.index,
+      c257Prologue: c57Index,
       leadResident: "Ananya"
     }
   };
