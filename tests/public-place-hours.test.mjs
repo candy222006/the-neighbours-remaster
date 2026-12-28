@@ -55,12 +55,16 @@ test('the market closes earlier while neighbourhood businesses close at night', 
   assert.equal(world.isPublicPlaceOpen('market', 'EVENING'), false);
   assert.equal(world.isPublicPlaceOpen('market', 'NIGHT'), false);
 
-  for (const locationId of ['provision', 'tea', 'bakery', 'pharmacy', 'cafe', 'clothing-store', 'boutique', 'barber-shop', 'boathouse']) {
+  for (const locationId of ['provision', 'tea', 'bakery', 'pharmacy', 'cafe', 'clothing-store', 'boutique', 'barber-shop']) {
     assert.equal(world.isPublicPlaceOpen(locationId, 'MORNING'), true, locationId);
     assert.equal(world.isPublicPlaceOpen(locationId, 'AFTERNOON'), true, locationId);
     assert.equal(world.isPublicPlaceOpen(locationId, 'EVENING'), true, locationId);
     assert.equal(world.isPublicPlaceOpen(locationId, 'NIGHT'), false, locationId);
   }
+  assert.equal(world.isPublicPlaceOpen('boathouse', 'MORNING'), true);
+  assert.equal(world.isPublicPlaceOpen('boathouse', 'AFTERNOON'), true);
+  assert.equal(world.isPublicPlaceOpen('boathouse', 'EVENING'), false);
+  assert.equal(world.isPublicPlaceOpen('boathouse', 'NIGHT'), false);
 });
 
 test('homes and open-air destinations do not inherit shop opening hours', () => {
