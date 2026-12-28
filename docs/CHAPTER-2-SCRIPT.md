@@ -2735,10 +2735,6 @@ Tara looks at the waveform and nods.
 
 **TARA:** That's what I keep missing when I listen alone. I hear the pause as a gap that needs fixing. In rehearsal, someone else might hear it as the moment they need to come in.
 
-She taps a quiet rhythm against the edge of the table. The first pattern leaves a little space; the second carries straight through. She stops before either one reaches the next phrase.
-
-She plays the two recordings again, this time counting softly under her breath. The longer version gives the next player a clear place to enter, but it changes the energy of the phrase before it. The shorter version keeps the movement alive, though the entrance arrives sooner than she expects.
-
 **TARA:** The pause isn't empty. Someone has to know what to do with it.
 
 She says she has been listening for the length of the gap as if that were the only problem. The group may hear something else: the breath before an entrance, the weight of the previous phrase, or the feeling that one part is waiting for another. She cannot decide those things by staring at the waveform.
@@ -2767,23 +2763,13 @@ She smiles, relieved that the question has become smaller.
 
 **TARA:** Yes. One thing at a time.
 
-**TARA:** The problem is that I can make the transition sound right on my phone and still have it feel wrong when everyone is playing.
-
-She says she does not want to take over the arrangement. She can suggest a change, but the group has to hear whether it works together. She also does not want to send so many recordings that the others feel they have to answer immediately.
-
-Tara listens to both recordings again. She says she likes parts of each version, which is why she has kept changing them. The transition needs to be heard beside the other instruments; a phone reply would tell her how one person hears it in isolation, not whether the group can play it together.
-
 **CANDY:** Maybe bring both versions to rehearsal and ask one specific question. Not which whole version they prefer—whether the pause carries the transition without slowing the next phrase.
 
 Tara nods. She writes that question in the folder. She will let the group hear the excerpts in sequence and decide what works when the instruments are together. She does not send a preview or ask for an immediate answer.
 
 **TARA:** I want the group to have a shared version, not one everyone accepts because I've worked on it for too long. I want to be able to say, "This part isn't working for me," and still let someone else have a better idea.
 
-She says she does not want to pretend she has no opinion. She made the change for a reason, and she likes the idea behind it. But the timing may not work for everybody, and those are different questions. She can arrive at rehearsal with both versions and a question instead of trying to arrive with a finished answer.
-
 She closes the message draft without sending it. There is no group reply to interpret yet. Both recordings stay in the folder, and she leaves the decision open until the next rehearsal, where the full arrangement can answer a question that a phone speaker cannot.
-
-**TARA:** I think I keep editing because I want to arrive with an answer. Maybe I can arrive with a question instead.
 
 She puts the phone down. The recording remains unfinished. The group will hear both versions together, and the next rehearsal will show whether the change works in context.
 
