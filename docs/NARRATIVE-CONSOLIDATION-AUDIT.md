@@ -931,3 +931,8 @@ The schedule audit corrected a misleading label in the recovery matrix: C2-07 / 
 ## Verified Chapter Two route count — 28 December 2026
 
 Verify game run **#2681** passed on screenplay/parser commit `2f4a831ea95f8ed1fd7352cd915cd1b4f8c7523e`. The route counter reports **55,461 shortest / 55,516 representative / 55,600 longest** player-facing words across 40 required entries and seven major choices. The count includes C2-62, the consolidated C2-48 scene and the attended-only C2-28/C2-43/C2-47 callbacks; it excludes C2-41/C2-63, complete first-meeting recovery paragraphs, author/continuity notes and everyday-activity outcomes. Full attendance/full cast are assumed. This is not a typical route or measured runtime. The shortest path remains 16,539 words below the 72,000-word minimum.
+
+
+## C2-60 mother-daughter progression — 28 December 2026
+
+C2-60 now includes Deepa, who is scheduled at Shetty home on Saturday morning. She gives Isha a non-designer first impression of the independent coursework and then leaves the decision with Isha. This replaces the unnamed classmate preview message with an existing household relationship and gives Deepa a second, family-facing dimension beyond C2-42. If C2-42 was missed, C2-60 can supply Deepa's first-meeting recovery using the existing `met-deepa-shetty` memory. No new NPC, choice, flag, deadline or academic outcome is introduced.
