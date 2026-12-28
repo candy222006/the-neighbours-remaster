@@ -552,3 +552,10 @@ The designated mainline inventory is now **40 units**. The full-section count ri
 ## Chapter Two dialogue-variation editorial pass — 28 December 2026
 
 Five writer-only variation blocks were consolidated into continuous dialogue/narration in C2-15, C2-16, C2-17, C2-19 and C2-29. The scenes now carry one coherent Candy response without prompting the player to choose routine conversational phrasing. The seven major Chapter Two choices are unchanged. The previous additive selected-path estimate (43,993 / 44,299 / 44,535) is superseded because it predates this consolidation; a fresh route parser must recalculate the revised mainline. Twenty-three mainline variation blocks remain to be folded into natural dialogue, with optional-scene variants kept outside the route target.
+
+
+## Chapter Two mainline dialogue consolidation complete — 28 December 2026
+
+The 28 writer-only variation blocks on the normal mainline route have been converted into continuous dialogue or first-person narration across the Chapter Two scenes. The five remaining variation blocks belong only to optional/legacy scenes C2-04, C2-41 and C2-61. The chapter remains at seven major player-facing choices; routine conversation no longer asks the player to choose among small phrasings or ordinary responses.
+
+The previous additive route estimate (43,993 / 44,299 / 44,535) is superseded because it was calculated before this consolidation. Recalculate the 40-unit normal route from the current script, choosing one branch at each of the seven major decisions and excluding optional scenes, legacy recovery variants and author/continuity notes. The route target remains open until that calculation and an editorial playthrough are complete.
