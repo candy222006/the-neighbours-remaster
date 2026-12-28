@@ -140,6 +140,8 @@ test("C2-71 respects one-resident and no-resident attendance paths", () => {
   assert.ok(scene.includes("If two or more eligible residents are present"));
   assert.ok(scene.includes("If exactly one eligible resident is present, replace the group-decision passage"));
   assert.ok(scene.includes("**[present resident]:** We've agreed to keep the current arrangement for now."));
+  assert.ok(scene.includes("Use the matching C2-28 outcome as that person's report of what the residents previously agreed, not as a live group exchange."));
+  assert.ok(scene.includes("both lines from the resident who preferred the original position"));
   assert.ok(scene.includes("Omit the disagreement, the passerby's group exchange and every line/action that implies a second resident is present."));
   assert.ok(scene.includes("If no one was present, I leave with only the visible temporary arrangement"));
   assert.ok(scene.includes("If no resident was present, I finish my walk and leave the square as it is."));
