@@ -3628,15 +3628,36 @@ function renderHomeExploration(): void {
   const period = currentWorldPeriod(state.world);
   const residentsHere = peopleAt(day, period, 'home', state.flags, state.world.dayIndex);
   const storyEvent = getCharacterArcEvent(day, period, 'home', state.flags, state.relationships, state.world.week);
-  if (storyEvent && residentsHere.some(person => person.id === storyEvent.character && person.status === 'around')) {
+  const storyResidentAvailable = storyEvent && residentsHere.some(person => person.id === storyEvent.character && person.status === 'around');
+  const storyResidentId = storyResidentAvailable && storyEvent ? storyEvent.character : null;
+  if (storyEvent && storyResidentAvailable) {
     const storyButton = document.createElement('button');
     storyButton.type = 'button';
     storyButton.className = 'home-story-button';
     storyButton.textContent = 'STORY MOMENT · ' + storyEvent.speaker.toUpperCase() + ' — ' + storyEvent.title;
     storyButton.addEventListener('click', () => openCharacterArc(storyEvent));
     homeStory.append(storyButton);
-    homeStory.hidden = false;
-  } else homeStory.hidden = true;
+  }
+  // Reuse the existing authored everyday exchanges; only grandparents who are
+  // actually around at home receive a time-costed conversation option.
+  const availableGrandparents = residentsHere.filter(person =>
+    (person.id === 'ajja' || person.id === 'ajji') &&
+    person.status === 'around' &&
+    person.id !== storyResidentId
+  );
+  for (const person of availableGrandparents) {
+    const flag = 'daily-social:' + state.world.week + ':' + state.world.dayIndex + ':' + state.world.periodIndex + ':' + person.id;
+    const talk = document.createElement('button');
+    talk.type = 'button';
+    talk.className = 'home-story-button';
+    talk.textContent = state.flags.includes(flag)
+      ? 'ALREADY CAUGHT UP WITH ' + person.name.toUpperCase()
+      : 'SPEND A LITTLE TIME WITH ' + person.name.toUpperCase();
+    talk.disabled = state.flags.includes(flag);
+    talk.addEventListener('click', () => spendTimeWithPerson(person));
+    homeStory.append(talk);
+  }
+  homeStory.hidden = homeStory.childElementCount === 0;
   const navigation = $('#home-room-nav');
   navigation.innerHTML = '';
   const navigationContext = { kind: 'grandparents' as const, currentRoomId: room.id };
@@ -6198,7 +6219,8 @@ function spendTimeWithPerson(person: VisiblePerson): void {
   recordJournalEntry('people', 'A little time with ' + person.name, exchange);
   advanceWorldTimeWithinNeighbourHomeVisit();
   save(true);
-  renderDailyLife();
+  if (!$('#home-exploration-modal').hidden) renderHomeExploration();
+  else renderDailyLife();
 }
 
 function showDailyLife(): void {

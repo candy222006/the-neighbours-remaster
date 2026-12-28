@@ -65,3 +65,54 @@ test('daily social dialogue is integrated into the existing time-costing interac
 test('unknown characters keep the safe generic fallback', () => {
   assert.equal(social.getDailySocialExchange('unknown-person', 'MONDAY', 'MORNING', 0, 0, []), null);
 });
+
+
+test('grandparents home offers everyday conversations only for residents scheduled around', async () => {
+  const dailySource = await readFile(new URL('../src/world/daily-loop.ts', import.meta.url), 'utf8');
+  const standaloneSource = dailySource.replace(
+    "import { isKnownTownLocation } from './places';",
+    'const isKnownTownLocation = () => true;'
+  );
+  const dailyJavascript = ts.transpileModule(standaloneSource, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  const daily = await import('data:text/javascript;base64,' + Buffer.from(dailyJavascript).toString('base64'));
+  for (const character of ['ajja', 'ajji']) {
+    const windows = [];
+    for (let dayIndex = 0; dayIndex < 28; dayIndex++) {
+      for (const day of days) {
+        for (const period of periods) {
+          const person = daily.peopleAt(day, period, 'home', [], dayIndex)
+            .find(candidate => candidate.id === character && candidate.status === 'around');
+          if (person) windows.push({ person, day, period, dayIndex });
+        }
+      }
+    }
+    assert.ok(windows.length > 0, character + ' should have at least one scheduled home conversation window');
+    const { person, day, period, dayIndex } = windows[0];
+    assert.ok(social.getDailySocialExchange(character, day, period, dayIndex, periods.indexOf(period), []));
+    assert.equal(person.locationId, 'home');
+  }
+});
+
+test('grandparents home renders schedule-gated social actions and refreshes after the time cost', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const homeStart = main.indexOf('function renderHomeExploration(): void');
+  const homeEnd = main.indexOf('\nfunction renderNeighbourHomeExploration()', homeStart);
+  assert.ok(homeStart >= 0 && homeEnd > homeStart);
+  const home = main.slice(homeStart, homeEnd);
+  assert.match(home, /const residentsHere = peopleAt\(day, period, 'home', state\.flags, state\.world\.dayIndex\)/);
+  assert.match(home, /person\.id === 'ajja' \|\| person\.id === 'ajji'/);
+  assert.match(home, /person\.status === 'around'/);
+  assert.match(home, /talk\.addEventListener\('click', \(\) => spendTimeWithPerson\(person\)\)/);
+  assert.match(home, /homeStory\.hidden = homeStory\.childElementCount === 0/);
+
+  const socialStart = main.indexOf('function spendTimeWithPerson(person: VisiblePerson): void');
+  const socialEnd = main.indexOf('\nfunction showDailyLife()', socialStart);
+  assert.ok(socialStart >= 0 && socialEnd > socialStart);
+  const interaction = main.slice(socialStart, socialEnd);
+  assert.match(interaction, /daily-social:/);
+  assert.match(interaction, /advanceWorldTimeWithinNeighbourHomeVisit\(\)/);
+  assert.match(interaction, /if \(!\$\('#home-exploration-modal'\)\.hidden\) renderHomeExploration\(\)/);
+  assert.match(interaction, /else renderDailyLife\(\)/);
+});
