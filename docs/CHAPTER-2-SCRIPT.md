@@ -2470,10 +2470,6 @@ She is not talking about a design drawing. She has noticed the light changing ac
 She points to the two pots. One would tolerate more sun than the other, but neither is suited to being left in a place where people might knock it over. She says a plant can make a corner pleasant, but it can also narrow a route if it is placed without thinking about how people pass.
 
 
-**CANDY:** Do you think the square needs a garden?
-
-**DEEPA:** I think it needs to stay usable. A plant might help one corner. It won't make the whole place better by itself.
-
 She says she enjoys looking after plants at home because she can see when they need water and move them if the light changes. A shared space is different. If she brings a plant there, someone else may have to notice when it dries out. She does not want a kind offer to become a silent obligation.
 
 **DEEPA:** I can give something. I can't promise to be there every day to look after it.
