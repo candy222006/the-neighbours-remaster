@@ -1651,3 +1651,12 @@ A full-scene comparison was completed for C2-59, C2-61, C2-51 and C2-46 before a
 - **C2-46 — Ananya's client follow-through and personal exchange:** already shows the client's independent chair adjustment, the remaining lighting question, Ananya's refusal to declare the project finished, and a separate conversation about Candy's own room. Another furniture test or another explanation of client ownership would duplicate the existing progression. No expansion added.
 
 This is a deliberate **defer**, not a claim that the four scenes are complete in every editorial respect. They currently contain enough distinct action and character progression that the next words should not be added there merely to increase the route count. The next candidate must contribute a new relationship beat, personal choice or lived interaction not already represented in these scenes. No branch, route, choice, schedule, flag, cast member or system changed in this audit.
+
+
+## C2-46 — Ananya's family life enters the room — 28 December 2026
+
+After the full-scene audit, C2-46 received one distinct domestic beat rather than another client-design explanation. During the existing phone call, one of Ananya's children asks about the school model's paper bridge. Ananya tells them to leave it where it is until she gets home, jokes that yesterday it was a waterfall and today it has become structural engineering, and ends the call. This uses the already established children's science-model thread without naming or adding a character.
+
+The beat gives Ananya a glimpse of her family life in the middle of a professional visit and lets her humour appear outside client work. It does not turn Candy into a helper, introduce a romantic milestone, add a choice or flag, or change her household schedule. The scene's client outcome and personal-room exchange remain intact.
+
+Screenplay commit: `c5724f8a8d74785e01ff26d33332f8f97bd89ce6`. Exact-head parser and CI verification are pending; no updated route count is claimed.
