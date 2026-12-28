@@ -1,3 +1,11 @@
+# Latest execution checkpoint — 29 December 2026 (C2-84 book continuity)
+
+- Corrected C2-84's physical state to match C2-62: the book remains in Candy's bag until he moves it to the shelf; the charger remains on the bedside table. The missed-C2-62 fallback also uses the bag-to-shelf action.
+- Added a regression assertion in `tests/chapter-two-route-count.test.mjs`. No selected-path word-count change. Node/CI execution remains pending.
+- Screenplay commit: `8679c9035ad940a24e48c8d05fe39b38a02b07bd`; test commit: `a769cb2a788060028f1b9b977395ca9514298102`.
+
+---
+
 # Latest execution checkpoint — 29 December 2026 (Nikhil C2-79 greeting)
 
 - C2-79 now has an explicit first-meeting line for players who missed C2-52: Nikhil introduces himself as the café owner and offers the window table. The familiar "Same table?" greeting remains attendance-gated.
