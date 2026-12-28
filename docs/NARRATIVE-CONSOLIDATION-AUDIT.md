@@ -1,3 +1,11 @@
+## C2-84 book-location continuity correction — 29 December 2026
+
+Found a physical-state mismatch: C2-62 explicitly leaves the book in Candy's bag and the charger on the bedside table, while C2-84 had it in the drawer and the charger in the drawer. Corrected C2-84 to move the book from bag to shelf and retain the charger at the bedside table. The missed-C2-62 fallback now uses the same bag state, with no implied offscreen unpacking.
+
+Added a regression assertion. No token-count or selected-route change; tests remain unrun.
+
+---
+
 ## C2-79 Nikhil introduction wording — 29 December 2026
 
 Specified the exact Nikhil introduction for players who missed C2-52. The "Same table?" familiarity line is now limited to the attended-C2-52 path. This avoids implying an unearned acquaintance while keeping Nikhil's introduction local to this encounter. Added a static regression assertion; no Node/CI run is claimed.
