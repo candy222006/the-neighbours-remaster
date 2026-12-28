@@ -2717,79 +2717,81 @@ They date and sign the note. They will pin it beside the trial notice when they 
 
 ---
 
-## C2-46 — A drawing that leaves room
+## C2-46 — A room that has to be lived in
 
 **Provisional window:** Tuesday 23 June, morning.  
 **Location:** Ananya's home.  
 **Cast:** Ananya; Candy.  
-**Mainline role:** Advance Ananya's design process after the first round of observations. The drawing must remain a tool for comparing trade-offs, not a final answer.
+**Mainline role:** Continue Ananya's independent interior-design project after the market conversation in C2-51. Move from interpreting a client's vague request to testing a practical change in a real room. Keep this separate from the shared-square drawings in C2-19.
 
-Ananya has two versions of the square layout spread across the table. One keeps the walking route wide and moves the bench farther from the tree. The other keeps the bench in the shade but narrows the approach slightly.
+Ananya has spread a few photographs across the dining table. They show the same room from different corners: a wooden table near the window, two chairs that do not quite line up, a low cabinet and a lamp that seems to have been moved more than once. There is a small notebook beside the photographs, open to a page of measurements.
 
-She has drawn both versions carefully. The lines are clean. The labels are neat. The problem is that each drawing looks more convincing when she looks at it alone.
+She looks up when I come in.
 
-**ANANYA:** I keep choosing the one I looked at last.
+**ANANYA:** I went back to the room yesterday. The client was right about one thing. It feels busy. Just not for the reason they thought.
 
-She lays tracing paper over the first drawing and marks the route from the residential entrance. Then she places it over the second and marks the same route. The line is easy to follow in one version and bends closer to the bench in the other.
+She turns the first photograph towards me. The table is not especially large. The problem is the space around it. One chair has to be pulled back into the route people use to reach the window. The lamp sits behind it, so whoever moves the chair has to shift the lamp as well.
 
-She asks Candy to stand at the doorway and look at both drawings from a little distance. From there, the first is easier to read. The second looks more comfortable as a sitting place.
+**ANANYA:** They asked me to find a smaller table. I think they need to stop fighting with the chairs first.
 
-**CANDY:** Which one do you prefer?
+She has measured the distance between the table and the cabinet. There is enough room for the furniture itself, but not enough room for someone to sit comfortably and let another person pass behind them. The client had been moving the chairs after every meal, then putting them back where they looked balanced.
 
-**ANANYA:** That's the problem. I can tell you which one I like looking at. I can't tell you which one will work better for everyone.
+Ananya places a second photograph beside the first. In this one, the table has been moved a little away from the window. The chair nearest the cabinet can stay in place, while the other chair turns slightly towards the room. The route to the window is clearer, but the table no longer catches as much morning light.
 
-She says a layout can be clear on paper and awkward in use. The drawing does not show how long someone stays on the bench, whether they are carrying a bag, or whether the person approaching from the other side needs to wait.
+**CANDY:** So the table wasn't the problem.
 
-She has written three questions beside the drawings:
-- Can someone pass comfortably when the bench is occupied?
-- Does the shaded seat remain useful after the light moves?
-- Can a person pause without standing in the walking route?
+**ANANYA:** Not by itself. The room was asking people to move the same things every time they used it.
 
-She does not want to test every possible situation. That would turn a small trial into a formal study that nobody has agreed to run. She wants to compare two realistic versions and learn enough to decide whether a small adjustment is worth making.
+She says the client had described the room as crowded, but when she watched them use it, they were not bothered by the number of objects. They were frustrated by the repeated interruption: pull the chair out, move the lamp, let someone pass, put everything back. The room looked tidy in the photograph because the chairs had been pushed in. It did not look like the room after somebody had actually sat down.
 
-I tell her the clear route is the part that could make someone change direction, but the shaded seat is useful too. Ananya darkens the walking line on both versions and leaves the bench position as the variable.
+Ananya opens her notebook. She has written two possible arrangements. One keeps the table near the window and moves the lamp to the cabinet. The other turns the table slightly and gives the chairs a more direct route into the room. Neither requires buying new furniture.
 
-**CANDY:** They need to be compared with the same questions, not judged by which one looks better on the table.
+**ANANYA:** I want to show them the version that uses what they already own before I suggest replacing anything.
 
-**ANANYA:** That's what I was trying to get to. The drawing should make the trade-off visible, then the residents decide what they're willing to test.
+She explains that clients sometimes arrive with a solution already attached to the problem. They ask for a smaller table, a brighter wall or another shelf. Those requests tell her what they have been thinking about, but they do not always identify what makes the room difficult to use. She has to take the request seriously without treating it as an instruction to buy something.
 
-She then notices that the second drawing has a small label reading *clear passage*. The phrase sounds more final than she intended. She changes it to *temporary route to keep open during the trial*. The wording is longer, but it does not imply that the whole area is permanently restricted.
+I ask whether the client might feel disappointed if she tells them they do not need a new table.
 
-**ANANYA:** A drawing can make something look settled before anyone has tried it. I don't want the line to become a rule just because I drew it neatly.
+**ANANYA:** They might. People sometimes want to see a change they can point to. Moving a chair doesn't look like much in a photograph.
 
-I tell her both drawings make sense, but the labels need to explain that the route is temporary. The first is easier to read from the doorway; the second gives the seat more shade.
+She smiles and turns the notebook around. There is a small sketch of the room with the chair pulled out. Beside it she has drawn a second version with the lamp moved to the cabinet. The change is modest, but the route behind the chair is now open.
 
-Ananya changes the label to *temporary route to keep open during the trial*. She does not call either drawing the approved version.
+**ANANYA:** I can explain why it works. I can't decide whether they'll like living with it until they try.
 
-The drawings are now ready to be compared, not ready to be approved. Ananya puts them into a folder and writes the date on the front.
+She says she will ask the client to use the arrangement for a few days before ordering anything. If it works, they can keep it. If the table still feels too large, they can discuss alternatives with a clearer idea of what the room needs. She does not want to make the client feel that the first request was foolish. The request was a way of describing discomfort; her job is to find a practical response.
 
-**ANANYA:** I'll take both. If someone asks which one is correct, I can show them what each one gives up.
+A message arrives. Ananya reads it and laughs quietly. The client has sent a photograph of the room with one chair already moved. They have tried the arrangement themselves after she left.
 
-Before putting the drawings away, Ananya lays a folded paper bag on the table. She says it is not a scale model; it is simply a way to remember that a person may arrive carrying something that takes up space.
+**ANANYA:** Look at that. They have moved it before I've even sent the drawing.
 
-She places the paper bag beside the bench on the first drawing. The walking line still has room. She moves it to the second drawing, where the bag sits close to the route. The difference is small, but it changes where the person would stand while waiting.
+The photograph is slightly crooked. The chair is not in the exact position she marked, and the lamp is still on the table. But the route behind the chair is clearer.
 
-**ANANYA:** This is the part I keep missing when I look at the drawing. I imagine one person at a time.
+**CANDY:** They didn't wait for the professional version.
 
-She asks Candy to look at the two versions again and imagine someone sitting on the bench while another person arrives with the bag. The first layout makes passing easier. The second keeps the seat in better shade. Neither one is automatically wrong. The trial needs to show whether the trade-off is acceptable to the people using the space.
+**ANANYA:** Good. It's their room.
 
-She writes a short explanation under each drawing:
-- *More room to pass; less shade on the seat.*
-- *More shade; narrower approach when the bench is occupied.*
+She replies that the change is worth testing and asks whether the lamp feels comfortable where it is now. She does not tell them to keep the arrangement or praise it as a finished solution. The client sends another message saying the table feels easier to use, but the corner beside the cabinet is now darker.
 
-She reads both aloud. The second line sounds like a warning, so she changes it to *approach needs to be tested while the bench is occupied*. The wording is more neutral and does not tell the residents which option to prefer.
+Ananya looks at the lamp in the photograph.
 
-**ANANYA:** I don't want to sell one version. I want them to understand what they are choosing.
+**ANANYA:** That's useful. We solved one irritation and uncovered another. It doesn't mean the first change was wrong.
 
-I tell her that seeing the two drawings together makes the trade-off easier to understand. Ananya agrees to use them for a first look, but she will not present the comparison as a vote. If the residents prefer neither, she can make another version. She does not need to defend a drawing simply because she spent time on it.
+She draws a small lamp symbol beside the cabinet and writes a question mark. She might suggest a different lamp position or a warmer bulb, but she wants to see the room at the time the client uses it most. She does not want to choose a light based on a photograph taken in the morning.
 
-She puts the paper bag away and closes the folder. The next conversation will be about what people are willing to try, not about which sketch looks most polished.
+I ask whether this is the part of the job she enjoys.
 
-She does not ask Candy to choose the final layout or to persuade the residents. The next step belongs to the people who will use the space and to the trial they have agreed to try.
+**ANANYA:** I like when someone starts seeing their own room differently. Not because I've told them what to buy. Because they realise there was another way to use what they already had.
 
-**Continuity:** This is a design follow-up to C2-19, not a second introduction. It may run even if Candy missed C2-19; in that case Ananya explains the two options from the beginning. No permanent layout or construction decision is made.
+She gathers the photographs into a neat stack. The first request was for a smaller table. The next step is to test the chair position and see whether the lamp needs to move. The client has already made one adjustment without waiting for her, and Ananya seems pleased by that. It means the work has become something they can participate in rather than a plan they have to accept.
 
----
+Her phone rings. She checks the name and says she needs to take the call. Before answering, she moves the photographs away from the edge of the table so they will not get mixed with the school notebook beside them.
+
+**ANANYA:** The room belongs to them. I only get to visit it for a while.
+
+She answers the call and turns slightly towards the window. I leave her to it. The photographs remain on the table, showing a room that is not finished or transformed. It is simply becoming easier for the people who use it.
+
+**Continuity:** This is a follow-up to Ananya's client discussion in C2-51, not a second shared-square design scene. The client remains unnamed. The client has tried one reversible furniture adjustment; no purchase, final design approval or additional contract is implied. Ananya retains ownership of her professional recommendation, and Candy is not made her assistant or client.
+
 
 ## C2-47 — The photograph that stays in the folder
 
