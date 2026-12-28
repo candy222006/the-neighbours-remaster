@@ -707,7 +707,7 @@ test('scene interactions reference real beats and have valid, unique hotspot dat
   assert.ok(count >= 30, 'the first week should offer a substantial set of optional observations');
 });
 
-test('save system migrates previous versions and older slots to version eleven', async () => {
+test('save system migrates previous versions and older slots to version twelve', async () => {
   const source = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(source, /neighbours-remaster-save-v7/);
   assert.match(source, /neighbours-remaster-save-v6/);
