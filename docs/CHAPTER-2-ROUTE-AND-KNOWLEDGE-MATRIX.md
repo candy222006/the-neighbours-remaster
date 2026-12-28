@@ -77,7 +77,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Tue 23 Jun, morning | C2-46 | Ananya's home; Ananya | Follow through on the client's room-use problem with a reversible furniture adjustment; keep this separate from the square. |
 | Tue 23 Jun, afternoon | C2-23 | Rain-affected route; Candy | Weather observation only; no repair diagnosis or emergency. |
 | Tue 23 Jun, evening | C2-53 | Devika's home; Devika | Protect work quality and personal time. |
-| Wed 24 Jun, morning | C2-59 | Green path; Meera | Meera decides whether to renegotiate or decline a changed freelance scope, separate from the neighbourhood photo record. |
+| Wed 24 Jun, morning | C2-59 | Green path; Meera | Meera separates the added visit/edit request from the agreed set; the client confirms the original delivery, while extra images remain unbooked. Separate from the neighbourhood photo record. |
 | Wed 24 Jun, afternoon | C2-24 | Corner / after-school space | Show shared everyday use without forcing a named resident into the scene. |
 | Wed 24 Jun, evening | C2-20 | Shetty home; Kabir, Kiran | Kabir tests his own model; Kiran asks questions but does not take over. |
 | Wed 24 Jun, night | C2-62 | Grandparents' home; Candy, Ajja and Ajji | Quiet family midpoint; belonging without a report, task or attendance obligation. |
@@ -217,7 +217,7 @@ C2-58 (Saturday 20 June evening) introduces Rohan's choice about whether and how
 
 ## 13. Meera's independent freelance-work decision — C2-59
 
-C2-59 is a Wednesday-morning green-path scene about Meera deciding how to respond to a client who has changed the agreed scope. It is separate from the shared-space photo record and its consent rules. Candy may listen or offer a reaction, but Meera owns the professional decision. The scene must not fix a client identity, fee or future contract. It is one week after C2-17, not a simultaneous event: C2-17 establishes the consent method on 17 June; C2-59 covers Meera's separate freelance-work boundary on 24 June.
+C2-59 is a Wednesday-morning green-path scene about Meera responding to a client who has requested extra angles beyond the agreed freelance scope. She explains that the added work requires another visit, separate editing and a realistic estimate; the client confirms the original delivery while leaving the extra images undecided and unbooked. It is separate from the shared-space photo record and its consent rules. Candy may listen or offer a reaction, but Meera owns the professional decision. No new client identity, fee, deadline or contract is fixed. It is one week after C2-17, not a simultaneous event: C2-17 establishes the consent method on 17 June; C2-59 covers Meera's separate freelance-work boundary on 24 June.
 
 
 ## 14. Isha's independent coursework — C2-60
@@ -249,7 +249,7 @@ This is still a **first-pass estimate, not a verified route**. It continues to c
 ### Choice-cadence corrections
 
 - C2-48 no longer makes Tara's rehearsal decision depend on Candy's unselected conversational response. Tara independently brings both versions to rehearsal; C2-37 reports the actual group comparison and has an attended/missed recap.
-- C2-59 no longer branches Meera's professional decision according to an implied Candy menu. She independently declines the extra work on the requested deadline while preserving the original delivery.
+- C2-59 no longer branches Meera's professional decision according to an implied Candy menu. She separates the extra angles from the agreed set; the client confirms the original delivery, while no extra visit or commission is booked.
 - C2-53 explicitly keeps Devika's work-boundary decision hers; Candy's conversational response creates no hidden player choice or professional obligation.
 - The chapter remains at seven major player-facing choices. Ordinary dialogue variations are not additional menus.
 
