@@ -69,4 +69,16 @@ test('the cooking activity filters unavailable meals, closes cleanly with an emp
  assert.match(main,/state\.economy = cooked\.economy/);
  assert.match(main,/advanceWorldTimeWithinNeighbourHomeVisit\(\)/);
  assert.match(main,/personal-cooking/);
+ assert.match(main,/data-store-action="eggs"/);
+ assert.match(main,/data-store-action="bread"/);
+ assert.match(main,/data-store-action="rava"/);
+ const emptyStart=main.indexOf("if (event.id === 'cook-something' && availableChoices.length === 0)");
+ const emptyEnd=main.indexOf("$('#personal-activity-modal').hidden = false;",emptyStart);
+ const emptyState=main.slice(emptyStart,emptyEnd);
+ assert.match(emptyState,/BACK TO THE DAY/);
+ assert.doesNotMatch(emptyState,/advanceWorldTimeWithinNeighbourHomeVisit/);
+ const continueStart=main.indexOf("continueButton.addEventListener('click'",main.indexOf("function openPersonalActivity"));
+ const continueEnd=main.indexOf("choices.append(continueButton)",continueStart);
+ assert.ok(main.indexOf("prepareCookingChoice(state.economy, choice.flag)",continueStart)>continueStart);
+ assert.ok(main.indexOf("prepareCookingChoice(state.economy, choice.flag)",continueStart)<continueEnd);
 });
