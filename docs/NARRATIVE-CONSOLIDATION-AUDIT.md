@@ -1,3 +1,11 @@
+## Late Chapter Two missed-acquaintance recovery audit — 29 December 2026
+
+Found and corrected four late-chapter first-meeting gaps. C2-21 introduces Kiran if both C2-44 and C2-20 were missed; C2-80 can recover Kiran if C2-21 was also missed; C2-81 introduces Sandeep if C2-45 was missed; and C2-79 no longer assumes Nikhil recognises Candy when C2-52 was missed. Existing acquaintance state is reused where it exists; no new persistent route flags are created for Sandeep or Nikhil.
+
+Added regression assertions for these paths and the earlier C2-78 Kabir recovery. The new recovery text is author-only and excluded from route totals. Recovery exclusions now total **23 blocks / 1,331 words**; selected-path arithmetic estimate is unchanged at **72,036 / 72,087 / 72,238**. No Node or CI run is claimed.
+
+---
+
 ## C2-78 Kabir first-meeting recovery — 29 December 2026
 
 Found a missed-acquaintance gap: if Candy missed both C2-20 and optional C2-41, C2-78 showed Kabir's model without explicitly introducing him or setting the existing acquaintance memory. Added a brief first-meeting recovery using existing `met-kabir`; it is omitted if either earlier scene was attended. The model progression and player-facing selected route are unchanged.
