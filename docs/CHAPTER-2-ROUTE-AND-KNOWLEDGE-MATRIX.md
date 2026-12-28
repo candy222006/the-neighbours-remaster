@@ -300,6 +300,7 @@ Current selected-branch route estimates: **39,333 shortest / 39,657 representati
 | C2-61 / C3-02 Meera essay | C2-61 seeds the personal monsoon essay; later callbacks may recall it. | If C2-61 is missed, C3-02 introduces Meera's current project without claiming Candy saw the June prints. |
 | C2-19 Ananya | Use the conversation only when Ananya is met and present. | The drawing is a Candy-only observation; do not set a meeting flag or invent dialogue. |
 | C2-22 Isha | Isha's dialogue is available only if she is already introduced and present. | Candy may read the notice alone; this does not set `met-isha` or a shared-conversation memory. |
+| Prologue motivation / C2-57 | Use only the single `stay-motivation-*` flag recorded by the new-game prologue, and render its matching one-line family callback. | If the flag is absent on an existing save, omit the callback. Never infer a motivation from later actions. |
 
 C2-26, C2-37, C2-47 and C2-60 callbacks are mutually exclusive blocks. Never render both the attended and missed variants. The ordinary activity variations in C2-50/C2-52/C2-54/C2-56 remain simulation interactions, not extra major dialogue choices.
 
