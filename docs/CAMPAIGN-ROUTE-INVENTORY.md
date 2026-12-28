@@ -5,6 +5,12 @@
 **Owner:** Avi — creative direction and narrative.  
 **Purpose:** Establish the honest size of the current mainline, separate aggregate draft volume from what one player can read, and identify the next expansion work without padding.
 
+## Current Chapter Two status — 28 December 2026
+
+This status block supersedes the historical Chapter Two estimates retained later in this document. PR #283 remains open, draft and unmerged. The exact-head Verify game run #2443 passed on commit `30da25f9339f2d470ca315f004b3aaf3e741100e`; the current screenplay has since received another narrative edit, so a fresh exact-head check is required for the new commit. The latest story change gives Meera's freelance-scope scene (C2-59) a concrete, bounded client response: the original delivery remains as agreed, while the additional visit and images remain unbooked. No new character, contract, deadline or player responsibility is created.
+
+No current selected-path word count or playtime is claimed. The historical 40,710 / 41,016 / 41,252 estimate and earlier figures below must not be quoted as current. Recalculate only after the present editorial batch, using the seven declared choices, valid conditional callbacks, C2-28 afternoon segment, and player-visible narration/dialogue only. Chapter Two remains the only active chapter; do not start Chapter Three before its story gates are met.
+
 ## 1. Targets that govern the work
 
 - **Whole authored campaign:** at least **8 hours** of meaningful mainline story.
@@ -18,7 +24,7 @@
 | Chapter | Current source evidence | What it measures | Route status |
 |---|---|---|---|
 | One — A Place to Stay | 264 beats; 23,654 all-branch words; 5,415 shortest declared path; 12,923 longest declared path | Executable Chapter One transition graph. Positive `requiresFlag` eligibility is not fully simulated by the structural graph metric. | Best current route metric, but still not proof every selectable player route has been simulated. |
-| Two — The Shape of Ordinary Days | 39 screenplay-designated main-story units; 50,571 full-section words in the latest complete-section count, including headings, metadata, all branches, stage directions and continuity notes. Refined selected-branch route-text estimate: 39,333 shortest, 39,657 representative, 40,012 longest; this is not a runtime simulation. | Mixed screenplay inventory and preliminary explicit-choice calculation. Counts include stage directions and some conditional recovery text; the latter pass is not a runtime simulation. | Significantly below the 72,000–86,400-word chapter target. The selected-branch text parser now provides a route estimate; runtime selector simulation and a timed story-only playthrough are still required. |
+| Two — The Shape of Ordinary Days | 39 screenplay-designated main-story units. The screenplay has continued to change after the historical parser passes recorded below; their section totals and selected-path estimates are not current. | Current selected-path word count not claimed. Re-run the parser against the exact current screenplay after the active editorial batch, with seven choices, conditional callbacks, C2-28 afternoon only, and author-facing material excluded. | The approved 72,000–86,400-word player-facing target remains unverified. Do not use historical route estimates as current progress or duration claims. |
 | Three — Beyond the Residential Lane | 16 designated main-story anchors; approximately 12,495 scene-body words. | All-branch screenplay body across designated anchors. | Not a shortest route; no runtime keys/resolver. |
 | Four — What We Make Room For | 13 designated main-story anchors; approximately 5,605 scene-body words. | All-branch screenplay body across designated anchors. | Not a shortest route; no runtime keys/resolver. |
 | Five — The Work Between Us | 8 designated main-story anchors; approximately 3,710 scene-body words. | All-branch screenplay body across designated anchors. | Not a shortest route; no runtime keys/resolver. |
@@ -27,17 +33,13 @@
 
 The Chapter Three–Seven anchor inventories sum to approximately **31,708 scene-body words**. At 240 words per minute that is about **132 minutes of document-body text**, but it includes mutually exclusive branches and stage directions, so it is not 132 minutes on one player's route.
 
-A deliberately mixed-basis diagnostic — Chapter One's shortest declared path (5,415) + Chapter Two's refined shortest selected-branch route-text estimate (39,333) + every designated main-story body word in Chapters Three–Seven (31,708) — totals approximately **76,456 words / 5 hours 20 minutes**. This is **not a route measurement**: it combines shortest-path estimates for Chapters One and Two with all-branch body counts for later chapters. It is useful only as a warning that the current material is nowhere near a proven eight-hour normal route. The actual coherent route through Chapters Three–Seven will be shorter than their all-branch inventory.
+No current whole-campaign route total is published here. The older mixed-basis diagnostic combined Chapter One's shortest declared path, a now-stale Chapter Two estimate and all-branch scene-body counts for Chapters Three–Seven. It was never a coherent player route and should not be used as a duration claim. A new campaign total must wait until each chapter has a current, comparable selected-path calculation.
 
 ## 3. Chapter Two is the largest immediate content gap
 
-The current Chapter Two screenplay inventory contains 48,146 section words across 39 designated main-story units. The count includes mutually exclusive choice branches, stage directions, metadata and continuity notes. The earlier shortest explicit-choice estimate is approximately 22,593 words, or **1 hour 34 minutes** at 240 words per minute.
+Chapter Two remains the active narrative priority. Its 39 designated mainline units contain multiple exclusive branches, conditional callbacks, recovery text and author-facing notes. The historic counts preserved later in this file were produced by different parser passes and are superseded by subsequent screenplay edits; none is a current player-facing route count.
 
-Against the approved 5–6-hour target:
-
-- The shortest preliminary estimate is about **49,407 words below** the five-hour floor.
-- It is about **63,807 words below** the six-hour ceiling.
-- These are diagnostic differences, not final expansion quotas: a fresh route parser must first distinguish dialogue/narration the player sees from author notes, stage directions, conditional recovery and exclusive responses.
+The approved target remains **72,000–86,400 player-facing words**. The gap cannot be stated reliably until the current screenplay is parsed again using one consistent definition of player-visible text and the seven-choice route model. Do not turn the target into a quota for padding.
 
 Do not solve this by promoting optional scenes, inserting daily chores, repeating the shared-square debate, or making Candy attend every resident's private activity.
 
