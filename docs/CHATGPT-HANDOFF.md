@@ -1,3 +1,13 @@
+# Latest execution checkpoint — 28 December 2026 (C2-54 bakery-craft trim)
+
+- **PR #283** remains open, draft and unmerged. Continue Chapter Two only. Latest screenplay commit: `9c024f99da755d515eb71c27e85791659607b8ce`; refresh the PR head before relying on the final branch SHA.
+- C2-54 was reviewed for repeated explanations after the earlier monsoon/batch-size trim. Removed a redundant summary of demand uncertainty, combined the duplicate bun-inspection description, removed a second explanation of the timer/dough boundary, and removed a repeated smaller-batch summary before the rain interruption. The four distinct beats remain: demand uncertainty, customer promise boundary, baking judgement and monsoon adjustment.
+- Earlier in this pass, C2-42's repeated early child-drawing/consent explanation and repeated plant-boundary sentence were removed; C2-57's duplicated cupboard/fan exchange was removed. C2-46 was checked and remains correctly labelled as Ananya's client-room follow-through plus a personal Candy exchange.
+- No choices, scene windows, cast, locations, flags, schedules, systems or Candy responsibilities changed. **Fresh route count and exact-head CI are pending**. Do not publish a new count or claim verification until the latest branch head has a completed successful run.
+- Do not start Chapter Three, review Mira's systems, coordinate with Mira unless she communicates first, merge or rebase, or begin APK work.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (C2-42 / C2-57 repetition pass)
 
 - **PR #283** remains open, draft and unmerged. Branch: `avi/chapter-two-mainline-expansion-1`. Latest screenplay commit: `f84a8690c0383555e8d54e5ef88db3995c140930`; latest branch head at this checkpoint is the audit-doc follow-up commit (refresh PR metadata before relying on the exact SHA).
