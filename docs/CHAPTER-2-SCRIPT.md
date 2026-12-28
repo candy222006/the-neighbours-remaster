@@ -1731,6 +1731,14 @@ Beside the draft is a short note from Devika. Isha says Devika sent it earlier s
 
 *Please keep the marked walking route clear. People may pause beside the bench when doing so does not block the route. The residents have not yet agreed a contact route for maintenance concerns. No resident is expected to carry out repairs.*
 
+**C2-43 wording callback — use exactly one path if Candy attended C2-43; otherwise omit this block:**
+- **If Candy asked to keep the exception visible:** The note carries the unavailability sentence in the main text, not in a footnote. I recognise the point we discussed: someone who cannot attend a future voluntary arrangement should not have to ask permission to be treated as unavailable.
+- **If Candy asked to separate the current trial from future maintenance:** A short line states that the temporary layout is being reviewed separately from any future maintenance agreement. There is no rota and no repair duty hidden inside the notice.
+- **If Candy asked to keep the document short:** The note is shorter, but the sentence saying that no resident is expected to carry out repairs remains. Devika has removed repetition without removing the boundary.
+- **If Candy asked about a task-based arrangement:** A small note says that task-based help could be discussed only if residents later choose to organise voluntary help. It is not part of the current trial and does not assign anyone a task.
+
+If Candy missed C2-43, do not imply that he discussed the wording with Devika. The note remains understandable on its own and gives Isha the same accurate information to design around.
+
 The first sentence sounds reasonable until I try to explain what it asks me to do. Does it mean not leaving things in the walking route? Does it mean every household has to take a turn? Does it mean someone who notices a loose paving stone is expected to repair it?
 
 Isha reads Devika's note aloud: the person who wrote a sentence may mean one thing, while the person arriving late can read three others into it. The notice should not turn a small request into an open-ended duty. It should explain what people can do, where a concern goes if a channel has been agreed, and what nobody has promised to do.
