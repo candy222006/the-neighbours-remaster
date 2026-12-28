@@ -2932,7 +2932,19 @@ Do not include both lines. The second path is a concise recovery of the photogra
 - **Leave the whole sequence unpublished until she is sure.**  
   Meera says that is possible, but she does not want uncertainty about one image to stop her from using the two that are already clear and appropriate. She can publish a smaller, honest selection later.
 
-She places the third print in a separate sleeve. The first two remain in the working folder. Beside them she writes: *Temporary layout, photographed from the entrance and tree side; not a record of resident opinion.*
+She places the third print in a separate sleeve. The first two remain in the working folder.
+
+**MEERA:** I don't have to pretend I dislike the photograph just because I'm not going to use it.
+
+She turns the sleeve over so the image is no longer visible through the paper. She says she still likes the composition. The light is good, and the movement gives the frame something the empty photographs cannot provide. But the person in it has not agreed to become part of the record, and the strength of the picture does not change that.
+
+**CANDY:** You can keep the photograph without making it public.
+
+**MEERA:** Exactly. Keeping something and using it are different decisions.
+
+She writes a small note on the sleeve so she will remember why it was set aside. She does not mark it as a failed photograph or delete it from her work. It can remain part of her private archive without becoming evidence for the residents or an image in the shared-space sequence.
+
+Beside the two working prints she writes: *Temporary layout, photographed from the entrance and tree side; not a record of resident opinion.*
 
 The first caption reads: *A temporary arrangement at the square, photographed before the trial review.* Meera adds the date and identifies the two viewpoints. When she places the sentence beneath the bench photograph, she notices how easily a caption can sound like a complete account of a place. She changes the opening to *One view of the temporary layout* and keeps the description factual. The bench image shows the route; the tree image records the shaded sitting area. Neither image establishes whether the arrangement worked or how residents felt about it.
 
