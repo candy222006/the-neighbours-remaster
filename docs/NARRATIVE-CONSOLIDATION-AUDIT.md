@@ -1,3 +1,11 @@
+## C2-14 Meera photo-essay callback — 28 December 2026
+
+Added a closing callback to *Between showers*, gated by actual attendance at C2-61. Candy may remember Meera's provisional title only if he saw the photo-essay work; it remains her title and no publication is implied. The callback is omitted if C2-61 was missed.
+
+No new choice, route or flag. Added 54 full-attendance tokens; route figures are arithmetic updates, not a fresh parser run.
+
+---
+
 ## Full first-meeting and missed-scene recovery audit — 28 December 2026
 
 Rechecked first-meeting recovery and later knowledge gates across the required scenes and optional C2-41. Meera's C2-17/C2-59/C2-47/C2-28 recovery chain and C2-61 home-visit gate are consistent; Kiran's C2-44 → C2-20 recovery is consistent; Isha/Deepa have C2-60 recovery; Rohan/Tara have C2-26/C2-37 recovery; Kavitha/Sandeep's C2-45 introduction is not falsely assumed by C2-25's public note. C2-41 now recovers Deepa/Kabir if C2-42/C2-20 were missed. No other unsupported introduction or knowledge claim was found.
