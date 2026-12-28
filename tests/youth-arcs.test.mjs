@@ -126,7 +126,7 @@ test('existing version-nine saves gain empty youth relationship and memory recor
   assert.match(main, /const emptyMemories = \(\): MemoryBook => \(\{[\s\S]*?'isha-shetty': \[\][\s\S]*?'tara-nayak': \[\]/);
   assert.match(main, /'isha-shetty': relationshipFor\('isha-shetty'\)/);
   assert.match(main, /'tara-nayak': memoriesFor\('tara-nayak'\)/);
-  assert.match(main, /version: 11/);
+  assert.match(main, /version: 12/);
 });
 
 test('the People directory includes the four younger residents and uses placeholders without touching held art', async () => {
