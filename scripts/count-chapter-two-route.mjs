@@ -158,7 +158,7 @@ function stripAuthorText(id, scene, exclusions) {
       /^If I met .*?,\\s*/,
       /^If Candy attended C2-\\d{2}(?: or C2-\\d{2})?,\\s*/,
       /^If I attended C2-\\d{2},\\s*/,
-      /^If (?:Ananya|Meera|Devika|Deepa) is known(?: to Candy)? and (?:naturally )?present,\\s*/,
+      /^If (?:Ananya|Meera|Devika|Deepa|Kiran) is known(?: to Candy)? and (?:naturally )?present,\\s*/,
       /^If at least one eligible resident is present,\\s*/,
       /^If an eligible resident is present,\\s*/
     ];
