@@ -1,3 +1,6 @@
+import type { LocationId } from '../story/types';
+import { isKnownTownLocation } from './places';
+
 export type ObjectiveKind = 'story' | 'personal' | 'invitation' | 'discovery';
 
 export type ObjectiveStatus = 'locked' | 'available' | 'active' | 'completed' | 'declined' | 'missed';
@@ -10,6 +13,8 @@ export type ObjectiveDefinition = {
   source: string;
   timing?: string;
   nextStep?: string;
+  /** Canonical town-map destination for a scheduled commitment. */
+  locationId?: LocationId;
   requiredFlags?: readonly string[];
   blockedFlags?: readonly string[];
   availableFromDay?: number;
@@ -144,6 +149,9 @@ export function validateObjectiveDefinitions(definitions: readonly ObjectiveDefi
     }
     if (definition.expiresAfterDay !== undefined && definition.expiresAfterDay < 0) {
       errors.push('Objective ' + definition.id + ' has an invalid expiry day.');
+    }
+    if (definition.locationId !== undefined && !isKnownTownLocation(definition.locationId)) {
+      errors.push('Objective ' + definition.id + ' has an unknown town location.');
     }
     if (definition.scheduledDayIndex !== undefined && definition.scheduledDayIndex < 0) {
       errors.push('Objective ' + definition.id + ' has an invalid scheduled day.');
