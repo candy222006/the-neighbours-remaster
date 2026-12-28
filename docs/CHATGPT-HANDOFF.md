@@ -1,3 +1,11 @@
+# Latest execution checkpoint — 29 December 2026 (C2-14 closing chronology)
+
+- Clarified C2-14's window as later Monday 6 July morning, after C2-84. The date-boundary scene can now correctly include its attendance-gated C2-84 callback.
+- Added a regression assertion for the ordering. No selected-path word-count change; Node/CI remains pending.
+- Screenplay commit: `8aaee51cf7fa4db89e938103794c258e39df0fb6`; test commit: `4af43325bf2a903df4ee61dcb7d11c9aa8466bba`.
+
+---
+
 # Latest execution checkpoint — 29 December 2026 (C2-79 Ananya callback gate)
 
 - C2-79 now handles players who missed both C2-46 and C2-77: Ananya introduces the children's paper-bridge school project before mentioning the road extension. The familiar callback is retained if either earlier scene was attended.
