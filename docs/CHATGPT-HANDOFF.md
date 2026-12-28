@@ -1,3 +1,12 @@
+# Latest execution checkpoint — 28 December 2026 (C2-01 group texture)
+
+- Added a short presence-gated group beat to C2-01 for the route where Ananya, Meera and Devika are all known/present: a gust catches Ananya's sketchbook; Meera and Devika help keep it open; the three share a small joke. It does not begin the square discussion, add a choice or assign Candy responsibility.
+- Screenplay head: `f61abf0d1f6999c15335585361e0b0ffb4834cd3`; screenplay blob: `a5cee68057da834ca8996832f0889fcecda4eb40`.
+- Added **136** tokens under the committed parser tokenizer. Arithmetic route estimate: **49,648 / 49,709 / 49,836**; shortest is 22,352 below 72,000. Not a fresh parser run or measured runtime.
+- Continue Chapter Two only; no merge/rebase, Chapter Three or Mira systems review. Exact-head parser/CI verification remains pending.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (C2-45 Kavitha personal facet)
 
 - Added a short personal beat to C2-45: Kavitha's private notebook of pressed leaves, begun before her teaching career, and a small shared memory with Sandeep. This distinguishes her personal curiosity from classroom work and Deepa's plant-care/administration arc.
