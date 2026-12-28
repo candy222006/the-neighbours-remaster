@@ -1119,125 +1119,87 @@ As she puts the camera away, Meera mentions that she has another set of photogra
 **Cast:** Ananya, if already introduced; otherwise Candy examines the two-view drawing without an attributed conversation.  
 **Mainline role:** Let Ananya present two viable options with visible trade-offs, then test whether the drawing helps a person arriving from either approach understand the space. Show her professional confidence without making her preference a decision the residents must accept.
 
-Ananya has two sheets on the table. Neither is marked as final. One keeps the bench closer to the tree, where the shade reaches it earlier. The other moves it farther from the walking line, but leaves the seat exposed for part of the afternoon.
+Ananya has two sheets on the table. Neither is marked final. One keeps the bench closer to the tree, where the shade reaches it earlier. The other moves it farther from the walking line, but leaves the seat exposed for part of the afternoon.
 
-The room around the table is clearly used for more than one thing. A pencil case and a water bottle have been moved to the far end, and a child's drawing is held to the refrigerator with a magnet. A small plant sits near the window, where the morning light reaches its leaves. The table has been cleared just enough for the two drawings; there is still a folded piece of fabric and a school notebook near the wall.
-
-Ananya notices me looking at the table.
+The room is clearly used for more than one thing. A pencil case and water bottle have been moved to the far end; a child's drawing is held to the refrigerator with a magnet. A school notebook and folded fabric remain near the wall. The table has been cleared just enough for the client drawings.
 
 **ANANYA:** It becomes a homework table again when everyone gets back. I have a little window before the afternoon starts.
 
-She says the samples and drawings move depending on who needs the space. When the children are home, she does not expect them to work around her client material. She puts the samples away and takes them out again when she has time. The room is not a permanent work studio, even when a project occupies the table for an hour.
-
-Her phone lights with a message. She reads it and gives a small, familiar sigh.
+She says the samples move depending on who needs the space. When the children are home, she puts her client material away rather than expecting them to work around it. Her phone lights with a message.
 
 **ANANYA:** His return time has shifted again. Work travel. We'll decide the weekend when he knows for certain.
 
-She puts the phone face down. She says she has learned not to promise the children a plan around a travel time that may change, but she does not leave the whole weekend empty either. They make ordinary plans and adjust when they need to. It is a small piece of household timing, not a problem she is asking me to solve.
+She puts the phone face down. She has learned not to promise the children a plan around a travel time that may change, but they still make ordinary plans and adjust if needed. It is not a problem she is asking me to solve.
 
-She moves the school notebook a little farther from the client drawings. The table can hold both, but not at the same time.
-
-I stay near the table while she turns the drawings towards me. She does not take me through the rest of the house or turn the visit into a tour. The work is what she chose to share, and the rest of the home carries on around it.
-
-A pencil lies across the first page. There are small measurements beside the bench, a note about the tree's shadow and two arrows showing the directions people usually approach from. Ananya has drawn the same square twice, but the drawings do not feel like copies. The first is seen from the residential entrance. The second is seen from the green path.
+She turns the drawings towards me. The first shows the square from the residential entrance; the second, from the green path. The bench, noticeboard and walking line are visible in both, but the tree and bench overlap in the second view.
 
 **ANANYA:** I could make either one look convincing if I only showed you the drawing.
 
-She places them side by side.
+From the entrance, the open patch seems generous. From the green path, the bench appears closer to the turn. The measurements have not changed; the first thing a person notices has.
 
-**ANANYA:** I used to draw the layout from the view that made the room—or the place—look balanced. But a person doesn't arrive from a drawing. They arrive from somewhere.
+**ANANYA:** A person doesn't arrive from a drawing. They arrive from somewhere.
 
-She asks me to look at the entrance view first. The bench is visible, the noticeboard is easy to find, and the walking line looks clear. Then she turns to the green-path view. The tree and bench overlap. The route seems narrower, even though the measurements on the page have not changed.
+She says she has learned how easy it is to make a room look calm on a plan. A chair can move three centimetres on paper; someone carrying a laundry basket cannot always move three centimetres sideways in real life. A doorway may meet its measurement and still feel awkward when two people meet there.
 
-**ANANYA:** Same place. Different first impression.
+**ANANYA:** A drawing is useful because it lets you test an idea before you move anything. It becomes a problem when people treat it as if it has already tested the idea for them.
 
-I look again. From the entrance, the open patch seems generous. From the green path, the bench appears closer to the turn. The drawing has not changed the square. It has changed what I notice first.
+She points to the two bench positions. The shaded one is comfortable for someone sitting there. The farther one leaves more room for people walking through, but the seat loses some shade later in the day. Neither option solves every use.
 
-Ananya says she has been working on interior spaces for clients long enough to know how easy it is to make a room look calm in a plan. A chair can be moved three centimetres on paper. A person carrying a laundry basket cannot always move three centimetres sideways in real life. A doorway may be wide enough according to a measurement and still feel awkward when two people meet at it.
+I ask which she prefers.
 
-**ANANYA:** A drawing is useful because it lets you test an idea before you move anything. It becomes a problem when people start treating the drawing as if it has already tested the idea for them.
+**ANANYA:** I think the route should stay comfortable when the bench is occupied, even if the seat loses some shade later. But I don't want the residents to mistake my preference for a guarantee.
 
-She points to the bench. The shaded position is comfortable for someone sitting there. The farther position leaves more room for people walking through, but the seat loses some shade later in the day. Neither option is absurd. Neither solves every use at once.
+She writes two questions beneath the sketches: can someone pass comfortably while the bench is occupied, and is there still a useful place to pause when the shade moves? The trial should answer them through ordinary use, not staged demonstrations.
 
-I ask which of the two bench positions she prefers.
-
-**ANANYA:** I have a preference. I think the route should remain comfortable when the bench is occupied, even if that means the seat loses some shade later in the day. But I don't want the residents to mistake my preference for a guarantee.
-
-She points to two questions beneath the sketches:
-
-- Can someone pass comfortably while the bench is occupied?
-- Is there still a useful place to pause when the shade moves?
-
-The trial should help answer those questions through ordinary use. Nobody needs to stage a demonstration. She wants to see the bench used at the hours when people actually pass through, not ask someone to carry a bag back and forth for the sake of a photograph.
-
-A phone vibrates on the table. Ananya glances at the screen and turns it face down.
+A phone vibrates. Ananya glances at it.
 
 **ANANYA:** I have about twenty minutes before my next call. Enough time to show you this, not enough time to redesign the whole square.
 
-She says one of her clients recently asked her to make a room feel larger without removing any furniture. She had to explain that the room could feel less crowded, but the furniture still occupied the same physical space. They ended up changing the route through the room instead of changing the number of things in it.
+She mentions a client who wanted a room to feel larger without removing furniture. They changed the route through the room instead of changing the number of things in it.
 
-**ANANYA:** People sometimes ask for more space when what they really need is a better way through the space they have.
+**ANANYA:** People sometimes ask for more space when what they need is a better way through the space they have.
 
-She pauses, then looks at the drawings.
+Then she looks back at the drawings.
 
-**ANANYA:** That's not automatically the answer here. The square isn't a living room. People aren't in it for the same reasons or for the same length of time. I just don't want to assume that moving one object solves every problem.
+**ANANYA:** That's not automatically the answer here. The square isn't a living room. People aren't in it for the same reasons or for the same length of time.
 
 I ask whether she would be disappointed if the residents chose the option she likes less.
 
-**ANANYA:** I would have an opinion. I don't have to win.
+**ANANYA:** I'd have an opinion. I don't have to win.
 
-She says that a professional recommendation should be clear enough for people to question. If she hides her preference, the residents may think both options have exactly the same advantages. If she presents her preference as the only sensible choice, they may feel the decision has already been made.
+She says a recommendation should be clear enough to question. Hiding her preference would make the options seem identical; presenting it as the only sensible choice would make the decision appear settled before the residents had tested anything.
 
-Ananya asks me to stand near the doorway and look at the two sheets once more. From this angle, the second drawing is easier to understand. She says that is why she wanted the entrance view included. Someone arriving from the green path should not have to guess what the layout looks like from the other side.
+She asks me to stand near the doorway and look again. From there, the second drawing is easier to understand. She writes *Ananya's recommendation* beside it and adds the loss-of-shade trade-off. Her preference is visible, but it is not disguised as a measurement or a decision made by everyone.
 
-**CANDY:** Show them both options before the discussion settles on one. But if you think one works better, say so. They can still disagree.
-
-**ANANYA:** I prefer the option that gives the route more room. I'll explain the loss of shade rather than hide it.
-
-She writes *Ananya's recommendation* beside the second drawing, then adds one sentence about the trade-off. The preference is visible, but it is not disguised as a measurement or a decision made by everyone. She places the two sheets apart and writes a short comparison beneath each, so the residents can understand what changes before they hear her recommendation.
-
-**ANANYA:** A neat drawing can make an unfinished decision look finished. I don't want that. The trial should tell us what actually happens.
-
-She takes a thin sheet of tracing paper and lays it over the drawings. With a pencil, she marks two simple lines: one for a person approaching from the residential entrance, and one for someone coming from the green path. The lines meet near the bench.
-
-**ANANYA:** This is where a drawing can help. I can see that the paths meet. But I still don't know what happens when two people arrive at the same time.
-
-She places a small paper rectangle over the bench position. It is not a scale model; it is just a way to compare the two options without redrawing the whole square.
-
-She moves the rectangle a little farther from the tree. The walking line opens, but the shaded area no longer covers as much of the seat. She moves it back. The shade improves, but the two approach lines come closer together.
+She lays tracing paper over the drawings and marks two approach lines, one from the residential entrance and one from the green path. They meet near the bench. A small paper rectangle represents the seat. Moving it farther from the tree opens the walking line but reduces the shaded area; moving it back improves the shade and brings the approach lines closer together.
 
 **ANANYA:** There. I can make one problem smaller by making another one bigger.
 
 I ask whether there is a position that avoids the trade-off.
 
-**ANANYA:** Maybe. But if I keep searching for a perfect position on paper, I'll start believing it exists. The trial is there because the drawing cannot tell us how people actually move.
+**ANANYA:** Maybe. But if I keep searching for a perfect position on paper, I'll start believing it exists. The trial is there because the drawing can't tell us how people actually move.
 
-She says the residents do not need to test every possible arrangement. They need to test the two realistic options and notice the difference that matters most: whether someone can pass comfortably while another person is sitting, and whether the shaded seat remains useful at the hours people actually use it.
-
-She writes two questions beside the tracing paper: what happens when someone is sitting and another person passes from the green-path side; and whether the shaded position remains useful when the afternoon sun moves. Beneath them she adds one more note: *Do not ask people to repeat a movement for the drawing.* If the residents observe ordinary use, the observation should not interfere with the people using the square.
+She writes the two practical questions again in a shorter form: what happens when someone is sitting and another person passes from the green-path side; and whether the shaded seat remains useful when the afternoon sun moves. Beneath them she adds: *Do not ask people to repeat a movement for the drawing.*
 
 **ANANYA:** I don't want to make someone carry a bag through the same gap five times just so I can feel certain.
 
-The tracing paper makes the uncertainty visible. It does not solve it. Ananya folds it carefully and places it between the two drawings so she can bring the questions with her.
-
-She gathers the pages and places them in a clear sleeve. She will bring them to the residents when the next review happens, but she will not ask Candy to carry them around or explain them on her behalf.
+The tracing paper makes the uncertainty visible; it does not solve it. Ananya folds it between the drawings and puts everything in a clear sleeve. She will bring the pages to the residents at the next review, but she will not ask Candy to carry them or explain them on her behalf.
 
 **ANANYA:** If someone disagrees with the drawing, I want them to tell me what they actually need from the space. Not just which line they dislike.
 
-Her phone vibrates again. She checks the message, replies with a short note and closes the sketchbook.
+Her phone vibrates again. She replies, closes the sketchbook and gathers her things.
 
 **ANANYA:** That's my twenty minutes gone. Very efficient. I managed to discuss a bench and avoid finishing my client work.
 
-She says it lightly, without making Candy feel he has kept her from something important. She has chosen to take the break. Now she is returning to her own day.
+She has chosen to take the break. Now she is returning to her own day.
 
-If Ananya is absent because Candy has not yet met her, the two drawings can be presented as alternatives with their stated trade-offs. Candy can compare the entrance and green-path views and identify which details remain uncertain. No personal recommendation is attributed to Ananya, and no meeting flag is set. Her first-meeting recovery remains available through the appropriate Chapter One route.
+If Ananya is absent because Candy has not yet met her, the two drawings can be presented as alternatives with their stated trade-offs. Candy can compare the entrance and green-path views and identify what remains uncertain. No personal recommendation is attributed to Ananya, and no meeting flag is set. Her first-meeting recovery remains available through the appropriate Chapter One route.
 
 The drawings stay in their sleeve. They are ready to be tested, not ready to be obeyed.
 
 **Continuity and consequence:** The chosen presentation style may be recalled when the residents review the trial. It must not determine which layout they choose. Ananya's professional preference remains distinct from the residents' decision, and Candy is never made the person who delivers or defends her proposal.
 
 ---
-
 ## C2-25 — The message for people who are busy
 
 **Provisional window:** Monday 22 June, afternoon.  
