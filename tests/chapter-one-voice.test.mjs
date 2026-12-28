@@ -468,3 +468,20 @@ test('Saturday group exchanges use first-person narration when several neighbour
     assert.match(beat.text, /\bI\b/, id + ' should remain in Candy’s first-person perspective');
   }
 });
+
+test('family group conversations use first-person narration when grandparents share the exchange', () => {
+  const scenes = [
+    'saturday-evening-home',
+    'saturday-evening-home-reflection',
+    'saturday-evening-garden',
+    'saturday-evening-neighbours',
+    'sunday-family-chat',
+    'sunday-family-tea',
+    'sunday-family-changes'
+  ];
+  for (const id of scenes) {
+    const beat = chapterOneStory[id];
+    assert.equal(beat.speaker, 'Narration', id + ' contains more than one speaking family member');
+    assert.match(beat.text, /\bI\b/, id + ' should remain in Candy’s first-person perspective');
+  }
+});
