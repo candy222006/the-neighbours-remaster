@@ -1,3 +1,15 @@
+## Mainline chronology and resident-availability audit — 28 December 2026
+
+Compared all 40 required screenplay entries and their date/period/location/cast notes against the current `main` schedule source, `src/world/daily-loop.ts` at main head `c9f2d021b12c2bac2d4a476654a45d1b0b026df0` (file blob `3c2251f3ca820b4c228ce4b013359fd44861afed`).
+
+The named-resident windows line up with the authored schedule: Ajja's Monday-morning home and Friday-afternoon lake windows; Ajji's Tuesday-afternoon market window; Basavaraj Tuesday morning; Ananya's Thursday market, Friday home and Tuesday home windows; Meera's Wednesday/Friday/Sunday morning green-path windows and Wednesday home evening; Devika's Tuesday/Thursday home evenings; Kiran's Monday/Friday evenings; Deepa's morning availability; Isha's Thursday afternoon and Saturday morning; Kabir's Wednesday evening; Kavitha/Sandeep Sunday morning; Rohan's Saturday/Thursday evenings; and Tara's Friday home and Saturday post-rehearsal square windows. Nikhil, Ramesh, Leela and Kavya are also present during the café, market and bakery periods used by their scenes.
+
+The two shared-square anchors remain aligned with the Saturday-afternoon availability of the eligible Ananya/Meera/Devika residents. The Sunday C2-28 morning/afternoon split does not hold a scene open across a period change. C2-62 is a family-at-home night coda: Ajja and Ajji are physically home and winding down, not presented as available for a free-roam visit or as being somewhere their schedule excludes.
+
+**Decision:** no schedule-window or chronology correction was warranted. This is a screenplay-to-schedule audit only; it does not authorise changing the schedule/system implementation or treating screenplay-only scenes as runtime-integrated. No screenplay changes.
+
+---
+
 ## Seven-choice payoff and recovery-chain audit — 28 December 2026
 
 A second pass checked the seven major choices against their later callbacks and the relevant first-meeting/knowledge recovery paths. This was a continuity audit, not a prose-expansion pass.
