@@ -499,7 +499,7 @@ function renderPhone(): void {
     const messages = $('#phone-messages');
     messages.innerHTML = '';
     const available = unlockedPhoneMessages();
-    const playerMessages = getPlayerPhoneMessages(state.flags);
+    const playerMessages = getPlayerPhoneMessages(state.flags, 'lane-residents');
     if (!available.length && !playerMessages.length) {
       const empty = document.createElement('p');
       empty.className = 'phone-empty';
@@ -571,7 +571,7 @@ function renderPhone(): void {
     composer.onsubmit = event => {
       event.preventDefault();
       if (!groupJoined) { toast('Join the Lane Residents group before sending a message.'); return; }
-      const result = createPlayerPhoneMessage(state.flags, draft.value, getObjectiveDayIndex(), currentPhoneReminderPeriod());
+      const result = createPlayerPhoneMessage(state.flags, 'lane-residents', 'Lane Residents', draft.value, getObjectiveDayIndex(), currentPhoneReminderPeriod());
       if (!result) {
         toast('Your message is empty or too long.');
         return;
@@ -838,6 +838,8 @@ function renderFamilyPhoneThreads(container: HTMLElement): void {
       card.append(details);
     }
     for (const message of recent) appendFamilyCheckIn(card, message);
+    appendPlayerPhoneMessages(card, character);
+    appendPlayerPhoneComposer(card, character, character === 'lakshmi' ? 'Amma · Lakshmi' : 'Akka · Nandini');
     const call = document.createElement('button');
     call.type = 'button';
     call.className = 'phone-family-call';
@@ -846,6 +848,69 @@ function renderFamilyPhoneThreads(container: HTMLElement): void {
     card.append(call);
     container.append(card);
   }
+}
+
+function appendPlayerPhoneMessages(parent: HTMLElement, recipientId: string): void {
+  const messages = getPlayerPhoneMessages(state.flags, recipientId);
+  if (!messages.length) return;
+  const heading = document.createElement('p');
+  heading.className = 'phone-sent-heading';
+  heading.textContent = 'YOUR SENT MESSAGES';
+  parent.append(heading);
+  for (const message of messages) {
+    const bubble = document.createElement('article');
+    bubble.className = 'phone-player-private-message';
+    const meta = document.createElement('small');
+    meta.textContent = 'YOU · ' + WORLD_DAYS[message.dayIndex % WORLD_DAYS.length] + ' · ' + message.period;
+    const body = document.createElement('p');
+    body.textContent = message.body;
+    bubble.append(meta, body);
+    parent.append(bubble);
+  }
+}
+
+function appendPlayerPhoneComposer(parent: HTMLElement, recipientId: string, recipientName: string): void {
+  const form = document.createElement('form');
+  form.className = 'phone-private-message-composer';
+  const label = document.createElement('label');
+  label.textContent = 'Write to ' + recipientName;
+  const draft = document.createElement('textarea');
+  draft.rows = 2;
+  draft.maxLength = PLAYER_PHONE_MESSAGE_MAX_LENGTH;
+  draft.placeholder = 'Write a private message…';
+  const actions = document.createElement('div');
+  actions.className = 'phone-message-composer-actions';
+  const count = document.createElement('small');
+  count.textContent = '0 / ' + PLAYER_PHONE_MESSAGE_MAX_LENGTH;
+  const send = document.createElement('button');
+  send.type = 'submit';
+  send.textContent = 'SEND MESSAGE';
+  send.disabled = true;
+  actions.append(count, send);
+  const note = document.createElement('p');
+  note.className = 'phone-message-composer-note';
+  note.textContent = 'Saved with this game slot. This note does not create an automatic reply or story effect.';
+  const update = (): void => {
+    count.textContent = draft.value.length + ' / ' + PLAYER_PHONE_MESSAGE_MAX_LENGTH;
+    send.disabled = !draft.value.trim() || draft.value.length > PLAYER_PHONE_MESSAGE_MAX_LENGTH;
+  };
+  draft.oninput = update;
+  form.onsubmit = event => {
+    event.preventDefault();
+    const result = createPlayerPhoneMessage(state.flags, recipientId, recipientName, draft.value, getObjectiveDayIndex(), currentPhoneReminderPeriod());
+    if (!result) {
+      toast('Your message is empty or too long.');
+      return;
+    }
+    state.flags = result.flags;
+    state.history.push('Phone — sent a private message to ' + recipientName + '.');
+    recordJournalEntry('people', 'Message to ' + recipientName, result.message.body);
+    save(true);
+    renderPhone();
+    toast('Message sent to ' + recipientName + '.');
+  };
+  form.append(label, draft, actions, note);
+  parent.append(form);
 }
 
 function renderPrivatePhoneThreads(): void {
@@ -938,6 +1003,8 @@ function renderPrivatePhoneThreads(): void {
       }
       card.append(choices);
     }
+    appendPlayerPhoneMessages(card, thread.id);
+    appendPlayerPhoneComposer(card, thread.id, thread.name);
     container.append(card);
   }
 }
