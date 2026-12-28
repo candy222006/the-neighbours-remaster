@@ -6151,6 +6151,67 @@ He says it as though that is the best part. The model can change because he is s
 
 ---
 
+## C2-80 — The reply to the report
+
+**Provisional window:** Friday 3 July, afternoon.  
+**Location:** Shetty home.  
+**Cast:** Kiran and Candy. Deepa and the children are not assumed present.  
+**Mainline role:** Give C2-21 a concrete but limited follow-through. The report is acknowledged by the responsible channel, but no inspection result or repair is invented. Kiran's professional boundary remains intact.
+
+Kiran is at the table with his phone beside a folded drawing. He has finished a call and is reading a short message. When he notices me, he turns the screen down before speaking.
+
+**KIRAN:** I heard back about that paving report.
+
+If I attended C2-21, I know which photograph he means. If I missed it, he explains that someone had sent a picture of an uneven paving stone near the square and asked whether it needed fixing. He says the report was passed to the people responsible for the shared space, with the location and visible condition described but no cause guessed.
+
+**CANDY:** Did they say what happened?
+
+**KIRAN:** They acknowledged it. They haven't assessed it yet.
+
+He shows me the reply. It confirms that the location has been recorded and that the concern will be checked by the appropriate person. It does not give a date or say whether the stone needs repair.
+
+**KIRAN:** That's all the message can tell us. It has reached the right place. The next part is theirs.
+
+I ask whether he is going to inspect it himself.
+
+**KIRAN:** No. I wasn't asked to take the job, and the report doesn't make me responsible for it.
+
+He says he is glad the person sent the photograph, because a clear location and a simple description are useful. But a report being acknowledged is not the same as an inspection being completed. He does not want the sender to tell people that the issue has been checked when nobody has done that work yet.
+
+**CANDY:** At least they know about it now.
+
+**KIRAN:** Yes. That's a real step. It just isn't the last one.
+
+He puts the phone beside the drawing. The message has not changed what he needs to do for his own work. He has not added the square to his schedule or promised to follow up every day. If the responsible person needs a professional assessment, they can arrange one through the proper channel.
+
+I ask whether he gets frustrated when a job moves slowly.
+
+**KIRAN:** Of course. But frustration doesn't give me authority I don't have.
+
+He smiles slightly. He says there are times when he can take a project from the first drawing through to completion, and times when his role is only to explain what the drawing can show. The important thing is that everyone knows which situation they are in.
+
+**KIRAN:** If I take responsibility for something, I want to know the scope. If I don't, I shouldn't let someone else think I have.
+
+He folds the drawing and puts it back in his work bag. The phone stays on the table. He has no reason to keep checking the message.
+
+I ask whether the person who sent the report has been told.
+
+**KIRAN:** They know it was acknowledged. I didn't tell them anything beyond that.
+
+He says the sender can ask the responsible people for an update if they need one. Kiran does not want to become the middle person between the sender and a process he does not control.
+
+**CANDY:** So it isn't your job to keep everyone updated.
+
+**KIRAN:** Not unless I agree to that job. Being helpful doesn't mean becoming the contact point for everything.
+
+He gets up and takes the work bag towards the other room. The conversation is over because he has something else to do, not because the report has been solved.
+
+I leave the house with the same information he has: the concern was received, and the appropriate assessment has not yet happened. It is more than silence, but less than a result.
+
+**Continuity:** This is a follow-up to C2-21's paving report. If C2-21 was missed, Kiran supplies only the context needed to understand the reply. The responsible party has acknowledged the report but no inspection, cause, repair, safety certification, timeline or maintenance duty is established. Kiran does not become the report's coordinator.
+
+---
+
 ## C2-14 — The next week begins
 
 **Provisional window:** Monday 6 July, date boundary after Sunday 5 July.  
