@@ -1234,3 +1234,12 @@ Total repetition removed in this batch: **3,810 characters** across C2-29 (1,047
 - Verify game **#2962 passed** on commit `ebf2bee28fee0b5dbecc5db9e26ce1da5d23ede6`, which includes screenplay head `e9b188236c4b956740addaaf0622f4608d27cd54`: story/relationship validation, **736/736 tests**, TypeScript and Vite production build passed.
 - Route parser: **51,823 shortest / 51,884 representative / 52,011 longest** across 40 required entries and seven major choices. Exclusions: 15 first-meeting recovery blocks / 866 words; one household-memory catalogue / 40 words; C2-22 presence fallback / 340 words; optional C2-41/C2-63 and author/continuity text. Full-attendance/full-cast selected-path estimate, not measured playtime. At 240 WPM the shortest is about 3 h 36 min, still 20,177 words below the 72,000-word lower target.
 - Repetition consolidated across eleven scenes/entries: **12,117 characters**. The route structure and seven major choices are unchanged.
+
+
+## C2-14 closing reflection audit — 28 December 2026
+
+- Tightened the opening date-boundary paragraph by removing a repeated statement that the neighbourhood had not changed overnight; the concrete two-week observations remain.
+- Consolidated the two closing reflections that separately stated that conversations need not become lessons and that unresolved matters do not make the week unfinished. The scene still preserves the independent continuation of the square, bakery, Ajja's walks, Nandini's course, Meera's photography and Devika's work.
+- Replaced the final repeated calendar/date transition with a quieter house-and-morning beat before Arjun's message. The sibling exchange and its personal payoff remain unchanged.
+- Preserved all C2-12 and C2-28 outcome callbacks, the C2-47 consent-choice callback, the C2-46 Ananya client-room callback, all attendance/knowledge conditions, the single closing acknowledgement and the no-relationship-award boundary.
+- No new choice, cast, location, schedule, flag, task, system or Candy responsibility. Screenplay commit: `bc876a44043adaa83b9dd68a76e79417b40f3eb5`. Exact-head verification and route recount are pending; the previous 51,823 / 51,884 / 52,011 count is not current after this edit.
