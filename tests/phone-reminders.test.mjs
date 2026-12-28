@@ -115,6 +115,13 @@ test('the phone calendar includes only scheduled objective commitments for the s
   assert.match(calendar, /getScheduledObjectivesForDay\(OBJECTIVES, selectedDayIndex, \{\s*flags: state\.flags,\s*dayIndex: currentDayIndex\s*\}\)/);
   assert.match(calendar, /plansSection\.className = 'phone-calendar-period phone-calendar-plans'/);
   assert.match(calendar, /entry\.dataset\.objectiveId = plan\.id/);
+  assert.match(calendar, /entry\.dataset\.phoneTarget = 'objective:' \+ plan\.id/);
+  const notificationsStart = main.indexOf('function renderPhoneNotifications(): void');
+  const notificationsEnd = main.indexOf('function renderPhonePlans(): void', notificationsStart);
+  const notifications = main.slice(notificationsStart, notificationsEnd);
+  assert.match(notifications, /getScheduledObjectivesForDay\(OBJECTIVES, todayIndex/);
+  assert.match(notifications, /title: 'Plan today · ' \+ plan\.title/);
+  assert.match(notifications, /targetId: 'objective:' \+ plan\.id/);
   assert.match(calendar, /status\.textContent = getObjectiveStatus\(plan/);
   assert.match(calendar, /'COMPLETED'[\s\S]{0,100}'ACCEPTED PLAN'/);
   assert.match(calendar, /const selectedReminders = getPhoneReminders\(state\.flags\)\.filter\(reminder => reminder\.dayIndex === selectedDayIndex/);
