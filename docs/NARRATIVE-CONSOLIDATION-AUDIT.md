@@ -1,3 +1,11 @@
+## Chapter Two chronology and route-count status — 29 December 2026
+
+The chapter's actual scene chronology spans Monday 15 June–Monday 6 July 2026, three weeks. Corrected the master screenplay header and added a regression assertion; older two-week descriptions are stale.
+
+The attendance regexes in the route counter and their test assertions have been corrected. The previously recorded 72,110 / 72,161 / 72,312 figures are tied to older parser/screenplay hashes and must be treated as historical, not current exact-head counts. Node tests, story validation and CI have not been run on the current head.
+
+---
+
 ## C2-14 screenplay cleanliness and route-count verification — 29 December 2026
 
 Removed the 695-word author-only route-count/history tail from the screenplay after the final continuity note; retained verification records in the route inventory. Re-ran the corrected parser logic against the cleaned exact screenplay: **72,110 / 72,161 / 72,312** shortest/representative/longest. The selected-path count did not change because the removed text was already excluded by the C2-14 continuity boundary. Node tests/CI remain pending; no timed playthrough claimed.
