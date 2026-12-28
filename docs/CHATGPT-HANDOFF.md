@@ -1,3 +1,12 @@
+## Current handoff override — 28 December 2026 (short-landscape modal and safe-area audit)
+
+- **PR #348 merged:** [Fit modal panels inside short landscape viewports](https://github.com/candy222006/the-neighbours-remaster/pull/348), squash merge commit `8d034ab7bfeac001bdfeffa206e2e4eed702e55f`.
+- **Findings and repair:** viewport-based `90vh/92vh` limits on some modal children could exceed the modal's remaining height after safe-area padding on the shortest landscape screens. All direct modal content is now constrained to the padded modal area and scrollable; the inspection card also receives an overflow fallback. The full-screen daily-life panel now applies left/right safe-area padding in short landscape.
+- **Exact-head verification:** Verify game run [#2983](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52343360350) passed on PR head `b00b4a8376bf9272cf17dfb642eda28057c8ebe9`: story/relationship validation, automated tests, TypeScript checks and production build succeeded.
+- **Responsive audit:** Reviewed all 28 direct modal children, existing short-landscape panel overrides, daily-life layout, phone/computer panels and touch-control layout. No further definite clipping or overflow defect was found in this static pass. No physical Android visual test is claimed.
+- **Scope:** CSS and regression-test maintenance only. No gameplay, story, content or feature changes.
+- **Next:** continue maintenance-only audits of existing save, navigation, interaction and responsive regressions; keep the feature freeze active.
+
 ## Current handoff override — 28 December 2026 (navigation audit)
 
 - **PR #347 merged:** [Restore the Premium Boutique map entry](https://github.com/candy222006/the-neighbours-remaster/pull/347), squash merge commit `e92f4b2b540676e5c6ff3eb80f2e5730a9004a28`.
