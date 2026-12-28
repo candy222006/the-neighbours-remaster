@@ -5593,6 +5593,85 @@ The call has not made a plan or settled when I will return. It has made the dist
 
 ---
 
+## C2-73 — The sample lesson
+
+**Provisional window:** Saturday 4 July, evening.  
+**Location:** Candy's room or the grandparents' veranda; Nandini by phone.  
+**Cast:** Candy and Nandini. Lakshmi may be nearby but is not assumed to join.  
+**Mainline role:** Continue Nandini's independent course decision from C2-57. She tests the actual sample and makes her own next decision without asking Candy to choose for her.
+
+My phone lights up with a message from Nandini. It is a photograph of a notebook page, with two short columns and a small tick beside one of them.
+
+**NANDINI:** I tried the sample lesson.
+
+I ask whether she survived it.
+
+**NANDINI:** Barely. There was a quiz. I have been personally attacked by multiple-choice questions.
+
+I call her. She answers with a grin already on her face.
+
+**CANDY:** How bad was it?
+
+**NANDINI:** The lesson was good. The quiz was fine. The person who wrote the explanation after the quiz needs to learn how to use a full stop.
+
+She says the sample was more interesting than she expected. The instructor explained the topic clearly, and the examples were useful. She liked being able to pause and return to the lesson, but the next part required a longer uninterrupted block than she had expected.
+
+She turns the camera towards the notebook. The first column lists what she liked; the second lists what she still needs to check. She has written down the lesson length, the number of activities and the amount of time she would need if she wanted to complete each section properly.
+
+**NANDINI:** I thought I could fit it around everything else. I can, technically. But then I'd be doing it at the end of the day when I'm already tired.
+
+She has not enrolled. She is not saying the course is bad or that she has lost interest. She simply does not want to choose it because the description made it sound easy to fit into her week.
+
+**CANDY:** So what are you thinking?
+
+**NANDINI:** I'm going to compare one more course before I decide. This one is good, but the schedule is less flexible than I thought.
+
+She says she would rather wait a little than pay for something she might rush through. She has saved the sample lesson and the notes, and she can return to them if the other course turns out to be less suitable.
+
+**CANDY:** That sounds sensible.
+
+**NANDINI:** Don't agree so quickly. I was hoping you'd tell me I'm being dramatic.
+
+I laugh. She says she has already asked Amma, who told her to decide based on the actual time she has rather than the version of the week she wishes she had. Nandini admits that was irritatingly reasonable.
+
+**NANDINI:** She didn't even let me complain properly.
+
+She asks what I have been doing. I tell her the neighbourhood has been busy in small ways, and that the shared-space trial has had a follow-up. I do not turn the call into a report. She asks one question about the market and another about the lake, then tells me she would like to visit when there is enough time to enjoy both without rushing.
+
+**NANDINI:** If I come down, I want a day where we don't have to fit six things into it.
+
+**CANDY:** That sounds like a difficult request for this family.
+
+**NANDINI:** Exactly. You'll have to practise.
+
+She says she is not choosing a visit date yet. She wants to see how the next few weeks look and whether the course decision settles first. She does not ask me to arrange anything with the grandparents.
+
+The conversation moves to smaller things. She tells me Amma has started reorganising a cupboard and has already forgotten where she put one of the containers. I say Ajji has a similar system, except she remembers exactly where everything is and expects the rest of us to know too.
+
+**NANDINI:** That's not a system. That's a family test.
+
+We laugh. She asks whether I have found another game to replace the one I stopped playing. I say not yet. She tells me not to download something just because the phone has an empty space.
+
+**NANDINI:** You can leave an empty space. It's allowed.
+
+I tell her she and Ajja seem to be sharing the same philosophy lately. She says she is going to pretend she did not hear that.
+
+Before ending the call, she looks back at the notebook.
+
+**NANDINI:** I'll check the second course next week. If it fits better, I'll decide. If neither fits, I'll wait. I'm not going to make it a whole drama.
+
+**CANDY:** Good plan.
+
+**NANDINI:** Stop agreeing with me. It's unsettling.
+
+She ends the call with a quick wave. The notebook photograph remains in the chat, but she has not asked me to keep track of the decision. It is hers to make when she has enough information.
+
+I put the phone down. The evening continues around me. I can be interested in what Nandini is doing without taking responsibility for the choice. She has a sample lesson to compare, a week of her own to live and enough time to decide.
+
+**Continuity:** This is a follow-up to Nandini's course evaluation from C2-57. If Candy missed C2-57, Nandini gives the context naturally without claiming he heard the earlier conversation. She has not enrolled; she plans to compare one more course before deciding. No enrolment, payment, visit date or family task is created.
+
+---
+
 ## C2-14 — The next week begins
 
 **Provisional window:** Monday 6 July, date boundary after Sunday 5 July.  
