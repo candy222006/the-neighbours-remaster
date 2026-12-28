@@ -1,3 +1,12 @@
+## Latest continuation — 29 December 2026 (C2-84 and three-week consistency)
+
+- C2-84's final continuity note now agrees with the body: retrieve the book from the drawer if C2-62 was attended, or the bag if missed; move it to the shelf either way. Regression assertions cover both states.
+- Removed remaining stale two-week wording from the opening and C2-14 closing reflection. Chapter Two consistently spans Monday 15 June–Monday 6 July 2026.
+- Added a test for the three-week opening and closing language.
+- The older 72,110 / 72,161 / 72,312 totals remain historical because the parser and screenplay changed afterward. Current exact-head count, Node tests and CI are still pending.
+
+---
+
 # Current Chapter Two handoff — 29 December 2026
 
 - Work remains limited to Chapter Two on PR #283; the PR is open, draft and unmerged. Do not begin Chapter Three, runtime systems, or Mira-owned feature review.
