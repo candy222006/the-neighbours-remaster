@@ -1140,3 +1140,10 @@ Verify game run **#2808** passed on route-bearing screenplay commit `b40ef022132
 - Removed 794 characters of repeated summary after Nikhil's sweet-tea exchange and repeated explanation of how he gives quiet customers space. The dialogue and observed behaviour now carry those points without a second narrator explanation.
 - Preserved the customer's choice not to request a remake, Nikhil's clarification of sweetness versus strength, his refusal to promise an unstated preference, the window-table sequence and Candy's first-visit familiarity beat.
 - No choice, cast, location, scene window, flag, schedule, system or Candy responsibility changed. Screenplay commit: `ac448279ce967fa003bd27c6dc518ff6f176e8b6`. Exact-head verification and route recount pending.
+
+
+## C2-63 optional-scene window correction — 28 December 2026
+
+- Replaced the unsuitable Friday 26 June evening candidate, which competes with C2-21's one-event evening period, with Monday 22 June evening at Meera's home. The date is inside her established Monday/Wednesday/Friday home schedule and has no required mainline scene in that period.
+- The scene remains optional and screenplay-only. It may use the slot only when Meera's higher-priority existing arc and legacy C2-05 counterpart do not occupy it; otherwise it is skipped rather than displacing established content. No runtime event, schedule, flag or route-count inclusion was added.
+- Screenplay commit: `5ebe5a595d9f2f1df88caf78c6be624868c1c627`. Exact-head verification and route recount pending.
