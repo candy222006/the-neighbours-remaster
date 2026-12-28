@@ -43,13 +43,17 @@ test('malformed photos and keepsakes are ignored safely', () => {
 
 test('validated displayed keepsakes survive the general save-flag cap and invalid records do not', () => {
   const valid = keepsakes.getHomeKeepsakeFlag('family-photograph', photo);
+  const newerPhoto = { ...photo, id: '2-13-0-green-path', background: 'green-path', title: 'The green path' };
+  const newerPhotoFlag = 'phone-photo:' + newerPhoto.id + ':' + newerPhoto.background + ':' +
+    encodeURIComponent(newerPhoto.title) + ':' + encodeURIComponent(newerPhoto.caption);
   const retained = keepsakes.retainHomeKeepsakeFlags(
-    [...Array.from({ length: 600 }, (_, index) => 'old:' + index), valid, phonePhotoFlag, 'home-keepsake:v1:family-photograph:bad:lake:%E0%A4%A:caption'],
+    [...Array.from({ length: 600 }, (_, index) => 'old:' + index), valid, phonePhotoFlag, newerPhotoFlag, 'home-keepsake:v1:family-photograph:bad:lake:%E0%A4%A:caption'],
     ['old:0', 'home-keepsake:v1:family-photograph:bad:lake:%E0%A4%A:caption'],
   );
   assert.ok(retained.includes(valid));
   assert.ok(retained.includes(phonePhotoFlag));
-  assert.deepEqual(keepsakes.getLatestPhonePhoto(retained), photo);
+  assert.ok(retained.includes(newerPhotoFlag));
+  assert.deepEqual(keepsakes.getLatestPhonePhoto(retained), newerPhoto);
   assert.ok(!retained.includes('home-keepsake:v1:family-photograph:bad:lake:%E0%A4%A:caption'));
   assert.ok(retained.includes('old:0'));
 });
