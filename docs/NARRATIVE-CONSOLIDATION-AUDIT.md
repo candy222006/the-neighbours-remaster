@@ -900,3 +900,8 @@ Verify #2619 passed on exact screenplay commit `dc3ba7732e9d9946c4c355a708eff513
 ## C2-48 rehearsal-scene consolidation — 28 December 2026
 
 A full read of C2-48 found that the rehearsal problem, the group's different listening priorities and Tara's decision to bring both versions were each explained twice. The scene is now one continuous progression: Candy briefly tests the recordings as an outside listener; Tara recognises that she had been treating feedback as a competition; and she chooses one clear question for the next rehearsal. This restores pace while retaining Tara's creative ownership, her competitive spark and the later C2-37 payoff. No player choice, flag, cast member, location, schedule or system was added. The earlier 396-word expansion note is superseded; the current route count must be recalculated from the revised screenplay.
+
+
+## Chapter Two route recount after C2-48 consolidation — 28 December 2026
+
+A fresh application of the current selected-path counter to the consolidated master screenplay gives **55,375 shortest / 55,413 representative / 55,498 longest words** across 40 required entries and seven major choices. It includes C2-62 and the revised C2-48, counts C2-28 afternoon only, and excludes C2-41/C2-63, first-meeting recovery alternatives, author/continuity notes and everyday-activity outcomes. The full-attendance/full-cast assumptions remain; these are selected-path text estimates, not a typical route or measured runtime. The shortest estimate remains 16,625 words below the 72,000-word lower target.
