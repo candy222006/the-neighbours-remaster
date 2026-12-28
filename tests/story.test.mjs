@@ -972,21 +972,23 @@ test('Sunday family and solo outings offer distinct lake scenes before convergin
 });
 
 
-test('Sunday callbacks are unlocked only by the matching Saturday contribution', () => {
-  const callbacks = story['sunday-evening'].choices.filter(choice => choice.requiresFlag?.startsWith('saturday-contribution-'));
-  const expected = [
-    ['saturday-contribution-ananya', 'sunday-callback-ananya'],
-    ['saturday-contribution-meera', 'sunday-callback-meera'],
-    ['saturday-contribution-devika', 'sunday-callback-devika'],
-    ['saturday-contribution-rota', 'sunday-rota-devika'],
-    ['saturday-contribution-listened', 'sunday-listened-ananya'],
-    ['saturday-contribution-tools', 'sunday-tools-meera']
-  ];
-  assert.equal(callbacks.length, expected.length);
-  for (const [flag, destination] of expected) {
-    const choice = callbacks.find(item => item.requiresFlag === flag && item.next === destination);
-    assert.ok(choice, 'missing callback choice for ' + flag + ' -> ' + destination);
-    assert.equal(story[destination].next, 'sunday-evening-followup');
+test('Sunday callback hub uses earned context without contribution-specific prompt overload', () => {
+  const callbacks = story['sunday-evening'].choices.filter(choice => choice.requiresNotFlag);
+  assert.equal(callbacks.length, 6);
+  assert.ok(!callbacks.some(choice => choice.requiresFlag?.startsWith('saturday-contribution-')));
+  const community = callbacks.find(choice => choice.next === 'sunday-community-callback');
+  assert.equal(community?.requiresFlag, 'attended-saturday-gathering');
+  assert.equal(story['sunday-community-callback'].next, 'sunday-evening-followup');
+  for (const flag of [
+    'saturday-contribution-ananya',
+    'saturday-contribution-meera',
+    'saturday-contribution-devika',
+    'saturday-contribution-rota',
+    'saturday-contribution-listened',
+    'saturday-contribution-tools'
+  ]) {
+    assert.ok(!callbacks.some(choice => choice.requiresFlag === flag),
+      flag + ' should remain recorded for later interactions without creating another Sunday prompt');
   }
 });
 
@@ -1033,13 +1035,13 @@ test('Chapter One relationship conversations are not stat-gated', async () => {
   assert.match(renderer, /getAvailableChoices\(beat\.choices, state\)/);
   const choices = story['sunday-evening'].choices;
   const relationshipScenes = choices.filter(choice => [
-    'sunday-relationship-ananya', 'sunday-relationship-meera', 'sunday-relationship-devika',
-    'sunday-rota-devika', 'sunday-listened-ananya', 'sunday-tools-meera'
+    'sunday-relationship-ananya', 'sunday-relationship-meera', 'sunday-relationship-devika'
   ].includes(choice.next));
   assert.deepEqual(relationshipScenes.map(choice => choice.next), [
-    'sunday-relationship-ananya', 'sunday-relationship-meera', 'sunday-relationship-devika',
-    'sunday-rota-devika', 'sunday-listened-ananya', 'sunday-tools-meera'
+    'sunday-relationship-ananya', 'sunday-relationship-meera', 'sunday-relationship-devika'
   ]);
+  assert.ok(relationshipScenes.every(choice => choice.requiresFlag?.startsWith('met-')),
+    'neighbour callbacks require a meeting, not a relationship score');
   for (const choice of relationshipScenes) {
     assert.equal(story[choice.next].next, 'sunday-evening-followup');
   }
@@ -1453,7 +1455,7 @@ test('scene entrance choreography uses the shared Anime.js motion module and res
 });
 
 
-test('Saturday contribution choices create distinct relationship consequences and unlock matching Sunday conversations', async () => {
+test('Saturday contribution choices create distinct relationship consequences without per-contribution Sunday prompts', async () => {
   const progressionSource = await readFile(new URL('../src/story/progression.ts', import.meta.url), 'utf8');
   const javascript = ts.transpileModule(progressionSource, {
     compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
@@ -1471,9 +1473,9 @@ test('Saturday contribution choices create distinct relationship consequences an
   const contributionChoices = story['saturday-team-choice'].choices;
   const sundayChoices = story['sunday-evening'].choices;
   const cases = [
-    { next: 'saturday-team-rota', character: 'devika', stat: 'respect', flag: 'saturday-contribution-rota', sunday: 'sunday-rota-devika' },
-    { next: 'saturday-team-listen', character: 'ananya', stat: 'trust', flag: 'saturday-contribution-listened', sunday: 'sunday-listened-ananya' },
-    { next: 'saturday-team-tools', character: 'meera', stat: 'familiarity', flag: 'saturday-contribution-tools', sunday: 'sunday-tools-meera' }
+    { next: 'saturday-team-rota', character: 'devika', stat: 'respect', flag: 'saturday-contribution-rota' },
+    { next: 'saturday-team-listen', character: 'ananya', stat: 'trust', flag: 'saturday-contribution-listened' },
+    { next: 'saturday-team-tools', character: 'meera', stat: 'familiarity', flag: 'saturday-contribution-tools' }
   ];
   for (const scenario of cases) {
     const choice = contributionChoices.find(candidate => candidate.next === scenario.next);
@@ -1484,14 +1486,14 @@ test('Saturday contribution choices create distinct relationship consequences an
     assert.ok(state.flags.includes(scenario.flag));
     assert.equal(state.memories[scenario.character].length, 1);
     const available = progression.getAvailableChoices(sundayChoices, state);
-    assert.ok(available.some(candidate => candidate.next === scenario.sunday), scenario.sunday + ' should unlock from its matching contribution');
-    assert.equal(available.filter(candidate => candidate.requiresFlag === scenario.flag).length, 1, 'one contribution should expose exactly one matching Sunday callback');
-    for (const other of cases.filter(candidate => candidate !== scenario)) {
-      assert.ok(!available.some(candidate => candidate.next === other.sunday), other.sunday + ' must not unlock from an unrelated contribution');
-    }
+    assert.ok(!available.some(candidate => candidate.requiresFlag === scenario.flag),
+      scenario.flag + ' must not create a separate Sunday callback prompt');
   }
-  const noContribution = progression.getAvailableChoices(sundayChoices, blank());
-  assert.ok(!noContribution.some(candidate => cases.some(scenario => scenario.sunday === candidate.next)));
+  const attended = blank();
+  attended.flags.push('attended-saturday-gathering');
+  const available = progression.getAvailableChoices(sundayChoices, attended);
+  assert.ok(available.some(candidate => candidate.next === 'sunday-community-callback'));
+  assert.ok(!available.some(candidate => candidate.requiresFlag?.startsWith('saturday-contribution-')));
 });
 
 test('Sunday at home offers three distinct family and quiet-time routes', () => {
