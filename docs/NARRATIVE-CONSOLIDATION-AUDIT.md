@@ -823,3 +823,8 @@ The date-boundary close now includes a short text exchange with Arjun about Cand
 ## C2-57 family-call consolidation — 28 December 2026
 
 The family call was tightened to avoid repeating the same reassurance that Candy does not need to report every ordinary day. Amma's invitation to share occasional updates now appears once, while the scene retains its distinct material: Nandini's independent course decision, Amma's own unplanned walk and conversation, and the family's open-ended possibility of a later visit. No visit date, recurring call schedule, player task or new choice is created.
+
+
+## C2-23 rainy-route scene refinement — 28 December 2026
+
+The rainy-route scene was revised to replace repeated safety/diagnosis caveats with a more natural sequence: a passer-by asks about the water, Candy identifies only the visibly drier route, and the scene follows the weather and ordinary movement around the square. Candy chooses not to turn the moment into a photograph or report. The scene remains Candy-only and creates no technical conclusion, repair, resident agreement or player duty.
