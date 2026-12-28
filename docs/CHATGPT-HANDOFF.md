@@ -1,3 +1,11 @@
+# Latest execution checkpoint — 28 December 2026 (C2-79 Corner Café)
+
+- Added C2-79, **“A table between errands”** (Sunday 5 July morning): a casual Corner Café encounter where Ananya, Meera and Devika may appear only if already known and naturally present. They discuss their own lives, not the square project; no meeting or recurring gathering is created.
+- C2-14 has an attendance-gated callback. Screenplay commits: `4ea44f43cace5be24595f160d48fee316426f854` and `76a2169d982ed93f692e18bee76fc5b6b74ec30d`.
+- No romance milestone, new invitation, shared project or relationship obligation. Exact-head parser/CI pending.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (C2-76–C2-80)
 
 - Added C2-76 (Sahana Pharmacy first mainline conversation), C2-77 (Ananya's paper-bridge family follow-up), C2-78 (Kabir's movable bus-stop card) and C2-80 (Kiran's paving-report acknowledgement).
