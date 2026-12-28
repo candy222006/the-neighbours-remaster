@@ -5081,10 +5081,6 @@ The shadow has a long front and a square roof. It moves across the wall, stops, 
 
 **KABIR:** It's looking for the stop.
 
-If Candy attended C2-20, Kabir may refer to the earlier model question and say he has moved the waiting figure away from the turning space, but he is not sure whether the stop should be beside the road or closer to the building.
-
-If Candy missed C2-20, omit the earlier callback; Kabir only says he is still deciding where the people in his model should wait. Do not imply Candy has seen the earlier model.
-
 **Attendance gate:** Include Kiran's response only if he is also naturally present.
 
 Kiran looks at the shadow and then at the cardboard town visible through the open doorway.
@@ -5111,7 +5107,7 @@ Rohan points his phone towards the veranda ceiling.
 
 **ROHAN:** I'm providing atmosphere.
 
-**Attendance gate:** Include Tara's response only if Candy has met her and she is naturally present.
+**Attendance gate:** Include Tara's response only if Candy has met her and she is naturally present with Rohan.
 
 **TARA:** You're going to have two percent left before the power comes back.
 
@@ -5201,7 +5197,7 @@ The power cut has not changed anyone's plans. Nobody has become closer because t
 
 When I go inside, the lamp is still on the table. Ajji tells me to switch it off before I forget. I do.
 
-**Continuity and consequence:** This is a one-off atmospheric scene, not a recurring power-outage event or new simulation system. Every named resident is gated independently by prior acquaintance and natural presence; one family member's presence never implies another's. Child dialogue is included only when Candy has met the child and the child is naturally present. The C2-20 callback is conditional on actual attendance; the scene must not grant that memory otherwise. No repair, emergency, new relationship flag, household duty, group event or player task is created.
+**Continuity and consequence:** This is a one-off atmospheric scene, not a recurring power-outage event or new simulation system. Every named resident is gated independently by prior acquaintance and natural presence; one family member's presence never implies another's. Child dialogue is included only when Candy has met the child and the child is naturally present. Kabir's shadow-bus moment is self-contained and does not assume Candy saw the earlier model scene. No repair, emergency, new relationship flag, household duty, group event or player task is created.
 
 ---
 
