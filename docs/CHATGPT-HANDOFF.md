@@ -1,3 +1,11 @@
+# Latest execution checkpoint — 28 December 2026 (C2-41 recovery)
+
+- Added missed-introduction recovery for Deepa and Kabir in optional C2-41. If C2-42 or C2-20 was missed, the unfamiliar resident introduces themself and uses existing `met-deepa-shetty` / `met-kabir` flags and first-meeting memories. Known residents do not repeat introductions.
+- Screenplay commit: `4977bb9877a795ced46faa0cc86e03955979f38a`. C2-41 remains optional and excluded from the route word target; no selected-path count change.
+- Continue Chapter Two only; no merge/rebase, Chapter Three or Mira systems review.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (Meera recovery flag consistency)
 
 - Clarified C2-47 and C2-28 to name the existing `met-meera` flag and first-meeting memory explicitly, matching C2-17 and C2-59. No new flag or repeated introduction.
