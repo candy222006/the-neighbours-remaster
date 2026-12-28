@@ -231,6 +231,9 @@ test("Chapter Two metadata and closing reflection match its three-week chronolog
   assert.ok(opening.includes("The chapter is a three-week slice, not a promise of three weeks"));
   assert.ok(!opening.includes("two-week"));
   assert.ok(closing.includes("I spent three weeks nearby"));
+  assert.ok(closing.includes("that does not make these three weeks unfinished"));
+  assert.ok(!closing.includes("that does not make the week unfinished"));
+  assert.ok(closing.includes("Let the three weeks settle before moving on."));
   assert.ok(!closing.includes("I spent two weeks nearby"));
 });
 
