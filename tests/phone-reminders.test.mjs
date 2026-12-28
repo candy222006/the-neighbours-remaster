@@ -20,6 +20,9 @@ test('phone reminders persist in existing flags and round-trip in date order', (
     ['Call Amma', 4]
   ]);
   assert.deepEqual(original, ['story-flag']);
+  const longTitle = reminders.createPhoneReminder([], 'A'.repeat(60), 6, 'ANYTIME');
+  assert.ok(longTitle);
+  assert.ok(longTitle[0].length <= 512, 'reminder flags must fit the dedicated save-normalization allowance');
 });
 
 test('phone reminders validate title, date, period and active reminder limit', () => {
