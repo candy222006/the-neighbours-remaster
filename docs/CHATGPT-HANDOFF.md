@@ -1,3 +1,13 @@
+# Latest execution checkpoint — 28 December 2026 (C2-65 market and C2-66 follow-through)
+
+- Added C2-65, **“The market under the awnings”** (Saturday 20 June morning), using the existing Monsoon Welcome Market. It is distinct from C2-50's ordinary market visit. Isha/Tara's brief exchange is friendship-only and appears only if both are known and present.
+- Added C2-66, **“The first follow-through”** (Monday 29 June afternoon), carrying exactly one C2-28 outcome into its first ordinary use. It preserves the provisional status and has a neutral state if C2-28 was missed. No second major choice or monitoring duty.
+- C2-14 now has attendance-gated callbacks for C2-65 and C2-66. C2-64 remains the Monday 29 June evening one-off power-cut scene.
+- Screenplay commits: `a7075846900e9250b5acab55e0a7ce4222325ebd` and `cbc8da49d80765c6b42bb825a42d41323354accc`. Added approximately 2,025 scene tokens plus short conditional callbacks; no exact-head parser or CI result yet.
+- Continue the third-week expansion with meaningful aftermath and independent character progression. Chapter Two only; no merge/rebase, Chapter Three or Mira systems review.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (Chapter Two third-week expansion begins)
 
 - Extended Chapter Two's campaign window from 15–28 June to 15 June–5 July 2026. C2-14 now closes on Monday 6 July after the third week, rather than immediately after the two-week shared-space trial.
