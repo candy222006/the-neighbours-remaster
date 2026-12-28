@@ -1929,42 +1929,30 @@ export const chapterOneStory: Story = {
   },
 
   'saturday-ananya-personal': {
-    speaker: 'Ananya',
+    speaker: 'Narration',
     background: 'town-square',
     day: 'SATURDAY',
     period: 'MORNING',
-    text: `Ananya checks the labels, then steps back to see how the row of pots looks together. “I know this is a small thing, but I like when a place starts looking cared for without looking arranged for a photograph.” She notices a message from home and smiles. “The children will come later and immediately ask why the plants are not in the exact order they imagined.” She puts the phone away. “They'll move one anyway. I might as well let them choose which.” She checks the labels again, already expecting the discussion when the children arrive.`,
-    autoChoice: 0,
-    choices: [
-      { label: 'Ask which plant she would let them choose.', next: 'saturday-team' },
-      { label: 'Tell her the place already looks more welcoming.', next: 'saturday-team' }
-    ]
+    next: 'saturday-team',
+    text: `Ananya checks the labels, then steps back to see how the row of pots looks together. “I know this is a small thing, but I like when a place starts looking cared for without looking arranged for a photograph.” She notices a message from home and smiles. “The children will come later and immediately ask why the plants are not in the exact order they imagined.” She puts the phone away. “They'll move one anyway. I might as well let them choose which.” She checks the labels again, already expecting the discussion when the children arrive. I ask which plant she would let them choose. She looks over the row of pots, then returns to the labels with a smile.`
   },
 
   'saturday-meera-personal': {
-    speaker: 'Meera',
+    speaker: 'Narration',
     background: 'town-square',
     day: 'SATURDAY',
     period: 'MORNING',
-    text: `Meera lowers the camera and checks the last frame. “I am trying not to photograph only the finished result. The useful part is usually the middle: someone carrying a bucket, a person changing their mind about where a plant should go, the moment everyone realises the soil is heavier than expected.” She shows me a frame where two residents are laughing over a crooked row of pots. “I like this one. You can see the mud on their hands, and nobody noticed I was taking it.” She slips the camera strap back over her shoulder and joins the others.`,
-    autoChoice: 0,
-    choices: [
-      { label: 'Tell her the candid frame feels more alive.', next: 'saturday-team' },
-      { label: 'Ask whether she plans to print a small set for the residents.', next: 'saturday-team' }
-    ]
+    next: 'saturday-team',
+    text: `Meera lowers the camera and checks the last frame. “I am trying not to photograph only the finished result. The useful part is usually the middle: someone carrying a bucket, a person changing their mind about where a plant should go, the moment everyone realises the soil is heavier than expected.” She shows me a frame where two residents are laughing over a crooked row of pots. “I like this one. You can see the mud on their hands, and nobody noticed I was taking it.” I tell her the candid frame feels more alive. She gives a small nod, slips the camera strap back over her shoulder and joins the others.`
   },
 
   'saturday-devika-personal': {
-    speaker: 'Devika',
+    speaker: 'Narration',
     background: 'town-square',
     day: 'SATURDAY',
     period: 'MORNING',
-    text: `Devika checks the names once more and draws a neat line beneath the last entry. “I prefer lists that tell people what happens next. A sign-up sheet should not become a puzzle.” She hands the page to another resident, then finally puts her pen away. “I have done enough organising for one morning.” There is a trace of amusement in her expression. “I am going to buy something from the tea stall and spend five minutes not being responsible for anybody's handwriting.” She says goodbye to the group without waiting for a response, already heading towards the shade.`,
-    autoChoice: 0,
-    choices: [
-      { label: 'Wish her a peaceful five minutes.', next: 'saturday-team' },
-      { label: 'Offer to return the pen and papers for her.', next: 'saturday-team' }
-    ]
+    next: 'saturday-team',
+    text: `Devika checks the names once more and draws a neat line beneath the last entry. “I prefer lists that tell people what happens next. A sign-up sheet should not become a puzzle.” She hands the page to another resident, then finally puts her pen away. “I have done enough organising for one morning.” There is a trace of amusement in her expression. “I am going to buy something from the tea stall and spend five minutes not being responsible for anybody's handwriting.” I wish her a peaceful five minutes. She gives a brief nod and heads towards the shade.`
   },
 
   'sunday-neighbour-walk': {
