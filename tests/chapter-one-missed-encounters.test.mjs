@@ -178,32 +178,32 @@ test('the Sunday family group call remains accessible after either lake or neigh
 });
 
 
-test('Saturday callback routes record the neighbour contribution for Sunday follow-up', async () => {
+test('Saturday task choices record contributions while the Sunday community callback follows attendance', async () => {
   const progression = await loadModule('src/story/progression.ts');
   const routes = [
-    { scene: 'saturday-ananya-callback', flag: 'saturday-contribution-ananya', character: 'ananya' },
-    { scene: 'saturday-meera-callback', flag: 'saturday-contribution-meera', character: 'meera' },
-    { scene: 'saturday-devika-callback', flag: 'saturday-contribution-devika', character: 'devika' }
+    { scene: 'saturday-ananya', flag: 'saturday-contribution-ananya', character: 'ananya' },
+    { scene: 'saturday-meera', flag: 'saturday-contribution-meera', character: 'meera' },
+    { scene: 'saturday-devika', flag: 'saturday-contribution-devika', character: 'devika' }
   ];
+  assert.equal(chapterOneStory['saturday-task-choice'].choices.length, 3);
+  const attendanceFlags = chapterOneStory['saturday-arrival'].enterFlags;
+  assert.ok(attendanceFlags.includes('attended-saturday-gathering'));
   for (const route of routes) {
     const choice = chapterOneStory['saturday-task-choice'].choices.find(item => item.next === route.scene);
-    assert.ok(choice, route.scene + ' should remain an available contextual callback');
+    assert.ok(choice, route.scene + ' should remain one of the three actual task choices');
     assert.ok(choice.effects.some(effect => effect.flag === route.flag), route.scene + ' must record the contribution');
     assert.ok(choice.effects.some(effect => effect.character === route.character && effect.memory), route.scene + ' must preserve a character memory');
     const state = {
       relationships: { [route.character]: { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 } },
       memories: { [route.character]: [] },
-      flags: []
+      flags: [...attendanceFlags]
     };
     progression.applyChoiceEffects(state, choice.effects);
     assert.ok(state.flags.includes(route.flag));
     assert.equal(state.memories[route.character].length, 1);
-    const sundayChoices = progression.getAvailableChoices(chapterOneStory['sunday-evening'].choices, {
-      relationships: state.relationships,
-      memories: state.memories,
-      flags: state.flags
-    });
-    assert.ok(sundayChoices.some(item => item.requiresFlag === route.flag), route.flag + ' should unlock its Sunday callback');
+    const sundayChoices = progression.getAvailableChoices(chapterOneStory['sunday-evening'].choices, state);
+    assert.ok(sundayChoices.some(item => item.next === 'sunday-community-callback'),
+      'attending the gathering should unlock one general community callback, not a task-specific prompt');
   }
 });
 
@@ -213,48 +213,43 @@ test('every Week One scene and contextual callback is reachable with flags earne
   const progression = await loadModule('src/story/progression.ts');
   const requiredFlags = new Set(
     Object.values(chapterOneStory)
-      .flatMap(beat => (beat.choices ?? []).map(choice => choice.requiresFlag).filter(Boolean))
+      .flatMap(beat => (beat.choices ?? []).flatMap(choice =>
+        [choice.requiresFlag, choice.requiresNotFlag].filter(Boolean)
+      ))
   );
   const reachableScenes = new Set();
   const reachableCallbacks = new Set();
-  const maximalFlagsByScene = new Map();
+  const visitedStates = new Set();
   const queue = [{ id: 'prologue', flags: [] }];
   let cursor = 0;
 
-  const containsAll = (candidate, required) => required.every(flag => candidate.includes(flag));
-  const enqueue = (id, flags) => {
-    const beat = chapterOneStory[id];
-    assert.ok(beat, 'route points to a missing scene: ' + id);
-    const relevant = [...new Set(flags.filter(flag => requiredFlags.has(flag)))].sort();
-    const existing = maximalFlagsByScene.get(id) ?? [];
-    if (existing.some(candidate => containsAll(candidate, relevant))) return;
-    const survivors = existing.filter(candidate => !containsAll(relevant, candidate));
-    survivors.push(relevant);
-    maximalFlagsByScene.set(id, survivors);
-    queue.push({ id, flags: relevant });
-  };
-
-  enqueue('prologue', []);
   while (cursor < queue.length) {
     const current = queue[cursor++];
     const beat = chapterOneStory[current.id];
+    assert.ok(beat, 'route points to a missing scene: ' + current.id);
     const flags = [...new Set([
       ...current.flags,
       ...(beat.enterFlags ?? []).filter(flag => requiredFlags.has(flag))
     ])].sort();
+    const stateKey = current.id + '|' + flags.join(',');
+    if (visitedStates.has(stateKey)) continue;
+    visitedStates.add(stateKey);
     const state = { relationships: {}, memories: {}, flags };
     reachableScenes.add(current.id);
 
     const choices = progression.getAvailableChoices(beat.choices ?? [], state);
-    for (const choice of choices) {
-      if (choice.requiresFlag) reachableCallbacks.add(current.id + '|' + choice.requiresFlag);
-      const nextFlags = [
-        ...flags,
-        ...(choice.effects ?? []).map(effect => effect.flag).filter(flag => flag && requiredFlags.has(flag))
-      ];
-      enqueue(choice.next, nextFlags);
+    if (choices.length) {
+      for (const choice of choices) {
+        if (choice.requiresFlag) reachableCallbacks.add(current.id + '|' + choice.requiresFlag);
+        const nextFlags = [
+          ...flags,
+          ...(choice.effects ?? []).map(effect => effect.flag).filter(flag => flag && requiredFlags.has(flag))
+        ];
+        queue.push({ id: choice.next, flags: nextFlags });
+      }
+    } else if (beat.next) {
+      queue.push({ id: beat.next, flags });
     }
-    if (beat.next) enqueue(beat.next, flags);
   }
 
   assert.deepEqual(
@@ -334,12 +329,12 @@ test('Thursday rain route completes shopping before the Devika encounter and hom
 });
 
 
-test('Tuesday tea-stall recognition remains accurate even when Candy declines a drink', () => {
-  const callback = chapterOneStory['saturday-tea-stall-callback'].text;
-  const choice = chapterOneStory['saturday-task-choice'].choices.find(item => item.next === 'saturday-tea-stall-callback');
-  assert.equal(choice?.requiresFlag, 'visited-tea-stall');
-  assert.match(callback, /stopped by with Saraswathi’s shopping list/i);
-  assert.doesNotMatch(callback, /had one tea with less sugar/i);
+test('Sunday community callback is gated by Saturday attendance and preserves the tea-stall recognition', () => {
+  const callbackChoice = chapterOneStory['sunday-evening'].choices.find(item => item.next === 'sunday-community-callback');
+  assert.equal(callbackChoice?.requiresFlag, 'attended-saturday-gathering');
+  assert.ok(chapterOneStory['saturday-arrival'].enterFlags.includes('attended-saturday-gathering'));
+  assert.equal(chapterOneStory['sunday-community-callback'].next, 'sunday-evening-followup');
+  assert.match(chapterOneStory['sunday-community-callback'].text, /tea-stall owner recognising me from Tuesday/i);
 });
 
 
