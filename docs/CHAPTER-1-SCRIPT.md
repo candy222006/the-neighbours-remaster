@@ -1892,3 +1892,9 @@ Five low-stakes dialogue menus have been consolidated because every option in ea
 The Devika introduction's former two options both awarded the same additional familiarity point and led to the same scene. That point has been moved into each preceding folder-return route: both routes now award two familiarity points in total, while preserving their distinct trust-versus-respect difference. No meaningful activity choice, route, flag or relationship outcome was removed.
 
 Regression tests cover the visible responses, unchanged destinations and Devika's preserved relationship totals. The previous static route metrics above predate this pass and must be recalculated from the current source before being quoted as current. Exact-head CI is still pending; this is an editorial/source change, not a verified test result.
+
+## Romanised Kannada loanword and proper-name cleanup — 29 December 2026
+
+The final source scan found three remaining English loanwords written phonetically inside Kannada dialogue. They now use their normal English spellings: `tension`, `file` and `phone`. The shopkeeper's family-name reference now uses canonical `Rao`, and Devika's surname is consistently `Menon`, matching the character bible. Voice regression tests reject the old phonetic forms and assert the canonical names.
+
+A source-only check at code/test head `e854e08c087eccf04e2e90bef93152ec4366bb85` found 262 Chapter One scene keys, no unresolved `next` destinations, no Kannada Unicode characters and none of the known disallowed spellings. This is a static scan only; it is not an executed test suite or proof that every flag-gated callback is reachable. Exact-head Actions verification remains pending.
