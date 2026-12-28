@@ -455,3 +455,8 @@ C2-37 now gives Tara a further personal reflection on hearing her arrangement pl
 ## C2-24 child-led play expansion — 28 December 2026
 
 C2-24 now includes a small interaction in which another child wants to join the existing game but prefers a walking pace. The children argue over whether that still counts as a race, try a slower version, and retain some disagreement about scoring. The moment shows children negotiating their own play without turning them into adult spokespeople for the square. No child is named, no persistent relationship or opinion is recorded, and no layout decision is attributed to them. The scene's mainline window, Candy-only perspective and continuity constraints remain unchanged.
+
+
+## Route-count verification checkpoint — 28 December 2026
+
+Verify game #2614 passed on branch head `c425391b46972dc06173694b22ca9ebc481ee516`. The parser reports 54,793 / 54,831 / 54,916 words (shortest / representative / longest) under full-attendance/full-cast selected-path assumptions. This confirms the seven-choice and 40-required-entry route count, not a measured playtime or typical playthrough. Optional C2-41/C2-63 and the C2-28 morning segment remain excluded. No route gates or outcomes were changed by this count.
