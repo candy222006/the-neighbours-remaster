@@ -1,5 +1,6 @@
 import type { LocationId } from '../story/types';
 import type { WorldPeriod } from './daily-loop';
+import { isKnownTownLocation } from './places';
 
 export type SocialMemoryRecord = {
   id: string;
@@ -26,11 +27,7 @@ const PERIOD_ORDER: Record<WorldPeriod, number> = {
   NIGHT: 3
 };
 const VALID_PERIODS = new Set<WorldPeriod>(['MORNING', 'AFTERNOON', 'EVENING', 'NIGHT']);
-const VALID_LOCATIONS = new Set<LocationId>([
-  'home', 'lane', 'provision', 'tea', 'ananya', 'meera-home', 'devika-home',
-  'shetty-home', 'nayak-home', 'green-path', 'square', 'market', 'lake',
-  'bakery', 'pharmacy', 'cafe'
-]);
+// Keep save validation aligned with the canonical town registry as new places are added.
 
 export function emptySocialMemoryState(): SocialMemoryState {
   return { version: 1, records: [] };
@@ -70,7 +67,7 @@ export function normalizeSocialMemoryState(value: unknown): SocialMemoryState {
       !Number.isInteger(raw.dayIndex) ||
       raw.dayIndex < 0 ||
       !VALID_PERIODS.has(raw.period as WorldPeriod) ||
-      !VALID_LOCATIONS.has(raw.locationId as LocationId) ||
+      !isKnownTownLocation(raw.locationId as LocationId) ||
       raw.visibility !== 'participants' ||
       !Array.isArray(raw.participantIds) ||
       !Array.isArray(raw.knownBy) ||
