@@ -2639,3 +2639,11 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - Removed repeated explanations of the same design and contact-route boundary. Isha still owns the design; Devika remains a written contributor only; Candy-only fallback remains intact.
 - No new choice, cast, location, schedule, flag, task, system, contact route, review date, rota or repair duty. Screenplay commit: `5cf6a234bfbc20d45f02424f8085b70a97290d11`. Exact-head CI/parser verification pending.
 - Continue Chapter Two only. Do not begin Chapter Three, review Mira-owned systems, merge/rebase or compile APK.
+
+
+## Latest screenplay checkpoint — 28 December 2026 (C2-55)
+
+- Tightened C2-55's Friday lake walk. Preserved Ajja's own routine, the casual encounter with a familiar woman, the uneven-path observation boundary, the bird/water pause and Candy's invited-but-optional companionship.
+- Reduced repeated explanations of how Ajja relates to familiar walkers and why the walk does not depend on company. No new character, location, schedule, task, flag, obligation, choice or system.
+- Screenplay commit: `f0c597fa846ccf3a764d72890cc503f273200325`. Exact-head CI/parser verification pending.
+- Continue Chapter Two only; do not start Chapter Three, review Mira-owned systems, merge/rebase or compile APK.
