@@ -29,7 +29,7 @@ import { MITRA_GARMENTS_CATALOGUE, PREMIUM_BOUTIQUE_CATALOGUE, purchaseClothingO
 import { BARBER_SERVICES, purchaseBarberService } from './world/barber-shop';
 import { BOAT_TRIPS, purchaseBoatTrip } from './world/boating';
 import { getTownPresence } from './story/routines';
-import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople, currentWorldDay, currentWorldPeriod, isPublicPlaceOpen, normalizeWorldState, peopleAt, performDailyActivity, travelToPlace, WORLD_DAYS } from './world/daily-loop';
+import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople, currentWorldDay, currentWorldPeriod, isPublicPlaceOpen, normalizeWorldState, peopleAt, performDailyActivity, reconcileWorldCalendar, travelToPlace, WORLD_DAYS } from './world/daily-loop';
 import { applyPersonalActivityCompletionFlags, getPersonalActivityEvent } from './world/personal-activities';
 import { getObjectiveStatus, transitionObjective } from './world/objectives';
 import { OBJECTIVES } from './world/objective-content';
@@ -1773,11 +1773,7 @@ function restoreSave(raw: string): boolean {
         : [];
     };
 
-    const restoredWorld = normalizeWorldState(candidate.world);
-    if (restoredWorld.started) {
-      restoredWorld.dayIndex = Math.max(restoredWorld.dayIndex, (restoredWorld.week - 1) * 7);
-      restoredWorld.week = Math.floor(restoredWorld.dayIndex / 7) + 1;
-    }
+    const restoredWorld = reconcileWorldCalendar(normalizeWorldState(candidate.world));
     const rawFlags = Array.isArray(candidate.flags)
       ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, 100)))]
       : [];
@@ -1910,7 +1906,7 @@ function getSaveSlotDetails(id: string): SaveSlotDetails | null {
     if (typeof candidate.beatId !== 'string' || !story[candidate.beatId]) return { summary: 'Save data could not be read.', updated: 'UNKNOWN DATE' };
     let summary: string;
     if (candidate.mode === 'free-roam') {
-      const world = normalizeWorldState(candidate.world);
+      const world = reconcileWorldCalendar(normalizeWorldState(candidate.world));
       summary = 'WEEK ' + world.week + ' · ' + currentWorldDay(world) + ' · ' + currentWorldPeriod(world);
     } else {
       const beat = story[candidate.beatId];
