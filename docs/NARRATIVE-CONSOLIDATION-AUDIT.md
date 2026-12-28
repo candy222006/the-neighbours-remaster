@@ -1,3 +1,7 @@
+## C2-32 veranda seat adjustment — 28 December 2026
+
+Clarified the physical sequence in the grandparents' veranda scene. Ajji now tests the passage with the tray before Candy moves the light seat, so her caution about repeatedly shifting furniture no longer contradicts the later adjustment. The seat remains a temporary household arrangement, not a new chore or permanent furniture decision.
+
 ## C2-37 trial-knowledge and Tara-ownership correction — 28 December 2026
 
 C2-37's recap now matches the trial evidence in C2-12: the path looked clear while the bench was empty, but a person carrying a bag had to slow and wait once the bench was occupied. The earlier wording implied an additional empty-bench pass that was not actually described in the trial scene. Tara's follow-through now stays within her own music group: she chooses another full rehearsal to test the transition, rather than advising the neighbourhood residents what to do with their layout. Her creative progression and the parallel between rehearsal and shared-space observation remain; she does not become part of the residents' decision.
