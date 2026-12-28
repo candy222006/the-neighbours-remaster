@@ -81,7 +81,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Wed 24 Jun, afternoon | C2-24 | Corner / after-school space | Show shared everyday use without forcing a named resident into the scene. |
 | Wed 24 Jun, evening | C2-20 | Shetty home; Kabir, Kiran | Kabir tests his own model; Kiran asks questions but does not take over. |
 | Wed 24 Jun, night | C2-62 | Grandparents' home; Candy, Ajja and Ajji | Quiet family midpoint; Candy's own science/computer interests appear alongside the grandparents' independent routines, without creating a task or attendance obligation. |
-| Thu 25 Jun, afternoon | C2-22 | Noticeboard / Isha's design work | Test newcomer readability; Devika's wording arrives as a written contribution. |
+| Thu 25 Jun, afternoon | C2-22 | Noticeboard / Isha's design work | Test newcomer readability; if C2-43 was attended, carry Devika's selected wording emphasis into the written note. |
 | Thu 25 Jun, evening | C2-26 | Nayak home; Rohan | Friendship develops through a shared game and an honest exchange about gaming habits, without a hosting duty or pressure to replace an old routine. |
 | Fri 26 Jun, morning | C2-47 | Green path; Meera | Truthful editorial selection; no unconsented passer-by is used. |
 | Fri 26 Jun, afternoon | C2-36 | Shared-space area; Candy | Approach the trial as an ordinary user, not an organiser. |
@@ -93,7 +93,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Sun 28 Jun, morning (alternate) | C2-41 | Shetty home; Deepa and Kabir | Optional household alternative to C2-28 morning; not an extra mandatory stop. |
 | Sun 28 Jun, afternoon | C2-28 afternoon segment | Square; Candy | Independent busy-view observation; can run even if the morning was missed. |
 | Sun 28 Jun, evening | C2-32 | Grandparents' veranda; Ajja and Ajji | Ordinary household close; preserve both grandparents' independent routines. |
-| After Sun 28 Jun | C2-14 | First-person date-boundary transition | Close only with knowledge actually recorded; a brief Arjun text exchange gives the family thread a sibling callback without creating a visit or plan. |
+| After Sun 28 Jun | C2-14 | First-person date-boundary transition | Close only with knowledge actually recorded; reflect the C2-12 resident-led outcome and Meera's C2-47 print decision only when Candy attended those scenes. |
 
 **C2-04 optional window:** prefer Wednesday 17 June evening at the grandparents' home. Tuesday 16 June evening is already assigned to C2-56 and Friday 19 June evening to C2-48; those windows should not be displaced. Keep the plant-sharing scene optional; do not count it as a mandatory main-story scene.
 
@@ -484,3 +484,13 @@ C2-48 has been consolidated after a line-by-line read found that the same rehear
 The current route-counter rules were freshly applied to the master screenplay after the C2-48 duplicate-beat consolidation. The result is **55,375 shortest / 55,413 representative / 55,498 longest player-facing words** across the 40 required screenplay entries. The calculation selects one branch at each of the seven major choices, pairs the C2-28 and C2-12 outcomes, carries only the matching C2-58 callback, uses one attended callback per conditional state, counts C2-28 afternoon only, and excludes C2-41/C2-63, first-meeting recoveries, author/continuity notes and everyday-activity outcomes.
 
 This is a **full-attendance/full-cast selected-path estimate**, not a mandatory or typical route and not measured runtime. It assumes all 40 required scenes are attended and all three eligible shared-space residents are known and present at C2-01/C2-12. At 240 words per minute the estimate is approximately 3 h 51 min. The shortest path remains **16,625 words below** the approved 72,000-word lower target. The 5–6-hour target remains unmet; no playtime claim is made.
+
+
+## C2-43 and C2-47 choice continuity — 28 December 2026
+
+Two existing major choices now receive explicit, attended-only callbacks without adding choices or persistent systems:
+
+- **C2-43 → C2-22:** Isha's late-arrival notice carries the specific wording emphasis Candy and Devika discussed: visible unavailability exceptions, separation of the temporary trial from future maintenance, concise wording that retains the repair boundary, or a task-based idea clearly marked as future-only. If Candy missed C2-43, the notice remains self-contained and no shared conversation is invented.
+- **C2-47 → C2-14:** Candy's closing reflection recalls Meera's actual response to the third print: keep it private, test and reject a crop, leave permission open only for a natural future encounter, or hold the sequence while preserving the possibility of a smaller honest selection. If Candy missed C2-47, no specific decision is attributed to Meera.
+
+The route counter now pairs each callback with the corresponding selected choice index. The callbacks preserve NPC ownership of the decisions and do not create new flags, scenes, consent status, publication commitments or player responsibilities. The earlier selected-path total above predates these two callback blocks and is superseded by the next exact parser run.
