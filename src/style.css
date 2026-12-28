@@ -1518,3 +1518,17 @@
 .grocery-shelf .goods-packet{display:flex;align-items:center;justify-content:center;min-height:40px;padding:5px;color:#514737;font-size:9px;font-weight:900;letter-spacing:.1em}
 .grocery-shelf .packet-cream{background:linear-gradient(145deg,#fffdf0,#e5ddc7);border:1px solid #c5b99e}
 .cooking-empty-note{margin:0 0 10px;padding:12px;border-left:3px solid #9a8b69;background:#f5f0e5;color:#625a4b;font-size:12px;line-height:1.5}
+
+/* Player-authored notes in the existing Lane Residents group thread. */
+.phone-message-outgoing{margin-left:auto;max-width:88%;border-color:#a6b99a;background:#e7efe2}
+.phone-message-outgoing .phone-message-meta strong{color:#496447}
+.phone-message-body{white-space:pre-wrap;overflow-wrap:anywhere}
+.phone-sent-heading{margin:18px 0 8px;color:#78836c;font-size:9px;font-weight:900;letter-spacing:.13em}
+.phone-message-composer{display:grid;gap:8px;margin-top:14px;padding:14px;border:1px solid #9da98e66;background:#f3f0e6}
+.phone-message-composer>label{color:#4f614b;font-size:11px;font-weight:900;letter-spacing:.07em}
+.phone-message-composer textarea{width:100%;min-height:76px;resize:vertical;padding:10px;border:1px solid #b6b9a8;background:#fffdf7;color:#384336;font:13px/1.5 Georgia,serif}
+.phone-message-composer-actions{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.phone-message-composer-actions small{color:#7a806f;font-size:10px;font-variant-numeric:tabular-nums}
+.phone-message-composer-actions button{min-height:36px;padding:8px 14px;border:1px solid #526b50;background:#526b50;color:#fffdf2;font-size:9px;font-weight:900;letter-spacing:.08em}
+.phone-message-composer-actions button:disabled{border-color:#b6b8ac;background:#d8d9d1;color:#73766c}
+.phone-message-composer-note{margin:0;color:#737767;font-size:10px;line-height:1.45}
