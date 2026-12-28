@@ -6701,15 +6701,15 @@ There is no publication plan, client delivery or request for approval. The essay
 **Cast:** Candy; Ajja and Ajji may be heard elsewhere in the house.  
 **Mainline role:** Pay off the book memory from C2-62 with a small personal action. Candy makes room for an ordinary routine without deciding how long he will stay or turning the room into a permanent claim.
 
-The book is still in the drawer.
+The book is still in the bag.
 
-I find it when I open the drawer looking for the charger. It is lying where I left it after the first week, with the cover facing down and the bookmark tucked near the middle. The drawer has collected a few other things since then: a folded receipt, a spare cable and a pen I thought I had lost.
+I find it when I open the bag to put away a few things. It is lying where I left it, with the cover facing down and the bookmark tucked near the middle. The drawer has collected a few other things since then: a folded receipt, a spare cable and a pen I thought I had lost.
 
 I take the book out and sit on the edge of the bed. The bookmark has not moved much. I read the first few lines on the page, then turn back a little because I cannot remember exactly where I stopped.
 
 The room is quiet. From somewhere downstairs I hear Ajji moving a vessel across the kitchen counter. A cupboard closes. Ajja says something I cannot make out, and she answers without raising her voice.
 
-I look at the desk. There is enough space on the shelf beside the books already there. I could put this one back in the drawer and take it out whenever I want. It would be easy to leave it where it has been.
+I look at the desk. There is enough space on the shelf beside the books already there. I could put this one back in the bag and take it out whenever I want. It would be easy to leave it where it has been.
 
 Instead, I clear a small space between two other books and set it there.
 
@@ -6719,7 +6719,7 @@ I pick it up once more and check the bookmark. I have not finished it. There is 
 
 If I attended C2-62, I remember Ajja's story about how I used to bring the book packed and only open it near the end of a visit.
 
-If I missed C2-62, omit that memory and keep only the present fact that I have kept this book in the drawer for most of the stay.
+If I missed C2-62, omit that memory and keep only the present fact that I have kept this book in the bag for most of the stay.
 
 I go downstairs with the book in my hand. Ajji is at the kitchen counter, and Ajja is reading near the veranda door.
 
@@ -6749,9 +6749,9 @@ Ajja folds the newspaper.
 
 She gives him a look, then returns to the kitchen. The exchange is ordinary, and neither of them treats the book as a sign that I have decided to stay longer. It is simply something I wanted to read, and now it has a place where I can see it.
 
-I take the book back upstairs and leave it on the shelf. The charger is still in the drawer, where I was looking for it in the first place. I pick it up and plug in my phone.
+I take the book back upstairs and leave it on the shelf. My charger is still on the bedside table, where I left it. I pick it up and plug in my phone.
 
-The room has not changed in any large way. The suitcase is still in the corner. The desk is still the same desk. The book is just no longer packed away.
+The room has not changed in any large way. The suitcase is still in the corner. The desk is still the same desk. The book is simply no longer in the bag.
 
 I sit down for a few minutes and read another page. I stop when I reach the end of the section, place the bookmark between the pages and return the book to the shelf.
 
