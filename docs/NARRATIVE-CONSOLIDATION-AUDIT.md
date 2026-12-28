@@ -1,3 +1,11 @@
+## C2-79 Nikhil introduction wording — 29 December 2026
+
+Specified the exact Nikhil introduction for players who missed C2-52. The "Same table?" familiarity line is now limited to the attended-C2-52 path. This avoids implying an unearned acquaintance while keeping Nikhil's introduction local to this encounter. Added a static regression assertion; no Node/CI run is claimed.
+
+No selected-path count change.
+
+---
+
 ## Chapter-order schedule and callback audit — 29 December 2026
 
 Reviewed all 63 screenplay headings against their provisional windows. The 61 required entries have no same-period collisions. The only shared slot is intentional: optional C2-41 is an alternative to C2-28's Sunday-morning green-path segment; C2-28 morning and afternoon are separate visits.
