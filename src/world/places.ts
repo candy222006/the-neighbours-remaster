@@ -54,8 +54,28 @@ export function isKnownTownLocation(locationId: string): locationId is LocationI
 export function getTownLocationDescription(locationId: LocationId, flags: readonly string[] = []): string {
   const location = getTownLocation(locationId);
   if (!location) return '';
-  if (locationId === 'lane' && flags.includes('ananya-lane-cleanup-complete')) {
-    return location.description + ' After the neighbours’ Saturday clean-up, the shared path looks noticeably tidier: loose branches have been gathered and the edges near the drains are clearer.';
-  }
-  return location.description;
+  const details: Partial<Record<LocationId, { flag: string; detail: string }[]>> = {
+    'green-path': [
+      { flag: 'personal-green-path-waterline', detail: 'You have followed the water channel around its bend before; the stones and little caught leaves are familiar now.' },
+      { flag: 'personal-green-path-canopy', detail: 'You have spent time beneath the larger trees, and know the small gaps where the sky shows through the canopy.' },
+      { flag: 'personal-green-path-footbridge', detail: 'The footbridge has become a familiar pause on your walks, an easy place to stop before turning back.' }
+    ],
+    square: [
+      { flag: 'personal-square-noticeboard', detail: 'You have read the community notices here before, so the noticeboard feels like a familiar source of small neighbourhood updates.' },
+      { flag: 'personal-square-bench', detail: 'You have spent time on one of the shaded benches, watching the square carry on around you.' },
+      { flag: 'personal-square-loop', detail: 'You have walked the edges of the square and noticed its planters, benches and small everyday details.' }
+    ],
+    lake: [
+      { flag: 'personal-lakeside-reeds', detail: 'You have followed the reed line along the bank before and know where the birds sometimes move between the stems.' },
+      { flag: 'personal-lakeside-reflections', detail: 'You have stopped to watch the reflections here, noticing how the trees change shape with every small ripple.' },
+      { flag: 'personal-lakeside-pause', detail: 'The bank has become a familiar place to sit for a quiet pause before heading back.' }
+    ]
+  };
+  const rememberedDetails = (details[locationId] ?? [])
+    .filter(item => flags.includes(item.flag))
+    .map(item => item.detail);
+  const laneCleanup = locationId === 'lane' && flags.includes('ananya-lane-cleanup-complete')
+    ? ' After the neighbours’ Saturday clean-up, the shared path looks noticeably tidier: loose branches have been gathered and the edges near the drains are clearer.'
+    : '';
+  return location.description + laneCleanup + (rememberedDetails.length ? ' ' + rememberedDetails.join(' ') : '');
 }
