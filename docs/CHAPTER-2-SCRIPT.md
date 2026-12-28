@@ -6317,6 +6317,73 @@ When I leave, the envelope is gone with Meera, the book with Devika and the note
 
 ---
 
+## C2-81 — The route he won't rush
+
+**Provisional window:** Friday 3 July, morning.  
+**Location:** Nayak home, dining area.  
+**Cast:** Sandeep and Candy. Kavitha, Rohan and Tara are not assumed present.  
+**Mainline role:** Show Sandeep's own professional judgement and family rhythm outside the schedule conversation in C2-45. His work is about people and timing, not simply moving things as quickly as possible.
+
+Sandeep has a laptop open at the dining table and a small notebook beside it. A route sheet is visible on the screen, with several delivery windows marked in different colours. He is speaking quietly on the phone when I arrive.
+
+**SANDEEP:** No, don't try to make up the time. Tell me where you are and how long the delay looks.
+
+He listens, then asks whether the driver has a safe place to stop. The answer seems to settle something for him.
+
+**SANDEEP:** All right. Stay there until the rain eases. I'll move the next delivery window and let them know.
+
+He ends the call and writes a short note beside one of the times. When he notices me, he closes the notebook halfway.
+
+**SANDEEP:** Sorry. Work followed me home for a few minutes.
+
+I ask whether something went wrong.
+
+**SANDEEP:** Nothing serious. The rain has slowed one route, and the next stop depends on it. I would rather move the schedule than ask someone to hurry through a bad patch.
+
+He turns the laptop slightly so I can see the coloured blocks, but he does not show customer names or private details. One delivery has been moved to a later window, and another can still happen on time because it is on a different route.
+
+**CANDY:** Does the customer mind?
+
+**SANDEEP:** They may. They were expecting the earlier time. I'll tell them what changed and give them the new window. That's better than saying it will arrive soon when I don't know.
+
+He sends a short update. It is direct and gives the customer a realistic expectation without blaming the driver or making the delay sound like someone else's fault.
+
+I ask whether this happens often during the monsoon.
+
+**SANDEEP:** More than usual. A route can look simple on a screen. Then a road is slow, a shop is closed for lunch or someone needs a little more time to unload. The plan has to leave room for the real day.
+
+He says he likes the work because every route connects people who are waiting at different ends. A delivery is not finished just because a vehicle reaches the street; someone has to be ready to receive it, and the driver needs enough time to do the job properly.
+
+**SANDEEP:** The schedule is useful. It isn't more important than the people following it.
+
+He closes the laptop for a moment and gets up to pour water. He asks whether I have been out in the rain much. I say I have been trying to avoid getting caught in it, though that has not always worked.
+
+**SANDEEP:** That's sensible. You can enjoy the monsoon without proving you can walk through every shower.
+
+He sits again but does not reopen the laptop. The update has been sent, and the next step belongs to the people handling the route.
+
+I ask whether he ever finds it difficult to leave work alone.
+
+**SANDEEP:** Sometimes. If something changes, I want to know what happened. But if I keep checking every route after I've handed it to the team, I haven't really handed it to them.
+
+He says he has learned to give people enough information and then let them do their work. He will step in if they need a decision, but he does not want to make every small change depend on him.
+
+The phone stays quiet. Sandeep looks at the time and says he has a few minutes before he needs to leave. He asks whether I have seen Rohan or Tara today. I say not yet.
+
+**SANDEEP:** They're both around. They have their own plans, though. Don't expect the whole house to be free at the same time.
+
+He smiles. The family has learned to make space for different schedules without turning every day into a group outing. He says Kavitha sometimes wants a quiet morning, Rohan may have college work, and Tara can be in the middle of rehearsal practice even when she is not at rehearsal.
+
+**SANDEEP:** It's easier when nobody assumes everyone has to do the same thing.
+
+He puts the notebook away and leaves the laptop closed. The route will be updated by the team, and the driver can continue when the conditions allow. He does not ask me to check anything or pass on a message.
+
+As I leave, he returns to the table and picks up the glass of water. The work has not disappeared, but it is no longer the only thing in the room.
+
+**Continuity:** This scene shows Sandeep's established logistics role through a routine schedule adjustment. No accident, unsafe driving sequence, new business character, customer identity, delivery system or player task is introduced. Sandeep handles the work himself and does not make Candy a messenger.
+
+---
+
 ## C2-14 — The next week begins
 
 **Provisional window:** Monday 6 July, date boundary after Sunday 5 July.  
