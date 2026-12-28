@@ -58,3 +58,18 @@ test('phone Calls app is connected to existing family call actions and journal h
   assert.match(main, /VIDEO CALL · INVITE NEEDED/);
   assert.match(main, /if \(event\.completeFlag && !state\.flags\.includes\(event\.completeFlag\)\)/);
 });
+
+
+test('phone home screen launches every existing app and provides a return-home tab', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /id="phone-home-view"/);
+  assert.match(main, /function renderPhoneHome\(/);
+  assert.match(main, /\{ id: 'home', label: 'HOME' \}/);
+  for (const app of ['messages', 'private', 'calls', 'feed', 'contacts', 'calendar', 'notifications', 'plans', 'camera', 'gallery']) {
+    assert.match(main, new RegExp("id: '" + app + "'"));
+  }
+  assert.match(main, /activePhoneTab = app\.id/);
+  assert.match(main, /function openPhone\(\): void/);
+  assert.match(main, /activePhoneTab = 'home'/);
+  assert.match(main, /\$\('#phone-button'\)\.addEventListener\('click', openPhone\)/);
+});
