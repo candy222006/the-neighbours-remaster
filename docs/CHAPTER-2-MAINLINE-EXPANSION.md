@@ -1,3 +1,15 @@
+## C2-32 / C2-50 / C2-60 full-scene expansion audit — 28 December 2026
+
+A close read of three remaining household scenes found distinct player-facing progression already in place. No prose was added merely to increase the route count.
+
+- **C2-32 — The hour when nobody stops:** the temporary seat adjustment is a lived household interaction, not a miniature version of the public-square trial. Ajja and Ajji's remembered bus journey is an affectionate disagreement in which each remembers different practical details; their shared travel preferences and the radio exchange add present-day familiarity. It does not duplicate C2-62's newly added book memory, which concerns Candy's childhood habit and his present decision to unpack. Another general exchange about belonging or another travel memory would be repetitive.
+- **C2-50 — The list Ajji already knows:** Ajji's market judgement is expressed through concrete choices about quantity, freshness, price and what the household can use. Ramesh and Leela have distinct vendor interactions, and the scene gives Ajji an independent outing rather than assigning Candy an errand. More customer exchanges or another explanation of her practical judgement would dilute the existing progression.
+- **C2-60 — A page that belongs to her:** Isha's personal rain-composition assignment is distinct from her prototype in C2-49 and the actual public notice in C2-22. Deepa's response offers observation without taking authorship; Candy's four responses do not decide the submission; Isha's exchange with Tara gives the friendship a small, natural callback. The scrap-sheet revision and her decision to leave it unresolved provide a complete creative beat. Another explanation of design ownership or visual hierarchy would repeat it.
+
+**Decision:** defer further expansion in these three scenes. This is a scope/duplication decision, not a claim that Chapter Two has met its approved duration. The selected-path word target remains unmet and exact-head parser/CI verification remains pending. Continue to the next candidate only where a genuinely missing interaction or character progression can be identified. No screenplay, choice, route gate, cast, location, schedule, flag, task or system changed.
+
+---
+
 # Chapter Two — Mainline Expansion (First Draft)
 
 ## C2-62 — Family memory as a small progression beat (28 December 2026)
