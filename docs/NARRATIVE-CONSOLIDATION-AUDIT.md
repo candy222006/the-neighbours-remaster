@@ -1046,3 +1046,10 @@ Verify game run **#2808** passed on route-bearing screenplay commit `b40ef022132
 - Removed a repeated explanation of how the timer cannot determine dough readiness; retained the rain-specific observation, the one-change-at-a-time principle and the customer's choice to wait or leave.
 - Removed a second summary of the smaller-batch decision before the rain interruption. The scene still contains its four distinct beats: demand uncertainty, a customer boundary, baking judgement and a monsoon adjustment.
 - No choice, scene window, cast, location, flag, schedule, system or Candy responsibility changed. Recount and exact-head verification remain pending.
+
+
+## C2-46 Ananya client-room repetition pass — 28 December 2026
+
+- Removed 356 characters of repeated explanation about client requests, diagnosis and the need to test a furniture arrangement before ordering replacements.
+- Preserved Ananya's concrete room-use diagnosis, two reversible layouts, the client's independent adjustment, the newly noticed lighting issue and the distinction between Ananya's professional work and Candy's brief personal reflection about his own room.
+- No choice, cast, location, scene window, flag, schedule, system or Candy responsibility changed. Exact-head verification and route recount are pending.
