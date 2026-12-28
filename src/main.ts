@@ -1045,7 +1045,7 @@ function renderCafe(): void {
     card.append(category, name, detail, stock, order);
     menu.append(card);
   }
-  $('#cafe-talk-button').disabled = !presence.open;
+  $<HTMLButtonElement>('#cafe-talk-button').disabled = !presence.open;
   $('#cafe-collect-button').hidden = !pending;
   if (pending) {
     const product = getCafeProduct(pending.productId);
