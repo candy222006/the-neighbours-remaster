@@ -282,14 +282,34 @@ test("Chapter Two playable-order map matches the full three-week screenplay chro
   const rows = [
     "| Sat 20 Jun, morning | C2-65 — The market under the awnings",
     "| Sun 21 Jun, evening | C2-67 — A lake full of small lights",
+    "| Mon 29 Jun, morning | C2-75 — The spoon in the kitchen",
     "| Mon 29 Jun, afternoon | C2-66 — The first follow-through",
-    "| Mon 29 Jun, evening | C2-64 — The lane without lights",
+    "| Mon 29 Jun, evening | C2-80 — The reply to the report",
     "| Tue 30 Jun, morning | C2-74 — The people who wait",
     "| Tue 30 Jun, evening | C2-57 — A call that isn't a report",
-    "| Wed 1 Jul, morning | C2-76 — The label in small print",
+    "| Tue 30 Jun, night | C2-69 — The version the group kept",
+    "| Wed 1 Jul, evening | C2-83 — The folder she closes",
+    "| Wed 1 Jul, night | C2-64 — The lane without lights",
+    "| Thu 2 Jul, afternoon | C2-77 — The bridge that stayed up",
+    "| Thu 2 Jul, evening | C2-72 — A call from Appa",
+    "| Fri 3 Jul, morning | C2-81 — The route he won't rush",
+    "| Fri 3 Jul, afternoon | C2-78 — The stop on a separate card",
+    "| Sat 4 Jul, morning | C2-70 — The names in the notebook",
+    "| Sat 4 Jul, afternoon | C2-68 — The version she sent",
+    "| Sat 4 Jul, evening | C2-73 — The sample lesson",
+    "| Sun 5 Jul, morning | C2-79 — A table between errands",
     "| Sun 5 Jul, afternoon | C2-71 — What the trial leaves behind",
+    "| Sun 5 Jul, night | C2-82 — The evening that stays ordinary",
     "| Mon 6 Jul, morning | C2-84 — The book on the shelf",
     "| Mon 6 Jul, later morning | C2-14 — The next week begins"
+
+
+
+
+
+
+
+
   ];
   for (const row of rows) assert.ok(map.includes(row), `missing chronology row: ${row}`);
   assert.ok(!map.includes("| Sun 21 Jun, evening | C2-57"));
@@ -311,7 +331,7 @@ test("Chapter Two third-week windows respect established character availability"
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const scene = id => {
     const start = screenplay.indexOf(`## C2-${id} —`);
-    const next = screenplay.indexOf("\\n## C2-", start + 5);
+    const next = screenplay.indexOf("\n## C2-", start + 5);
     return screenplay.slice(start, next < 0 ? undefined : next);
   };
   assert.ok(scene("57").includes("**Provisional window:** Tuesday 30 June, evening."));
@@ -329,4 +349,10 @@ test("Chapter Two third-week windows respect established character availability"
   assert.ok(scene("83").includes("**Provisional window:** Wednesday 1 July, evening."));
   assert.ok(scene("83").includes("c2-meera-photo-essay-complete"));
   assert.ok(scene("83").includes("omit C2-83 and its C2-14 callback"));
+});
+
+
+test("route counter excludes all continuity heading variants", () => {
+  const counter = readFileSync("scripts/count-chapter-two-route.mjs", "utf8");
+  assert.ok(counter.includes("Continuity[^:]*"));
 });
