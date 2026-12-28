@@ -158,49 +158,18 @@ function countRoute(mode) {
   const c222Isha = scenes["22"].findIndex((line) => line.startsWith("If Isha is already known, she says"));
   if (c222Isha >= 0) scenes["22"][c222Isha] = "She says she has been trying to make the notice readable from the entrance without turning it into a warning.";
 
-  const c28 = paired(
-    scenes["28"], "CHOICE — What should the residents try next?", /^- \*\*/,
-    scenes["28"], "Conditional outcome — use only the paragraph matching", /^- \*\*/, mode
+  // C2-01's choice and its later C2-12 carry-forward are one matched decision.
+  const c01Choice = branchGroup(scenes["01"], "MAJOR PLAYER CHOICE — C2-01", /^\d+\. \*\*/);
+  const c01Carry = branchGroup(
+    scenes["12"],
+    "C2-01 choice callback — include only the matching resident-led outcome:",
+    /^- \*\*/
   );
-  scenes["28"] = c28.a;
-  const c28b = branchGroup(scenes["28"], "Conditional outcome — use only the paragraph matching", /^- \*\*/);
-  scenes["28"] = replaceBranch(scenes["28"], c28b, c28.index);
+  const c201Index = branchIndex([c01Choice, c01Carry], mode);
+  scenes["12"] = replaceBranch(scenes["12"], c01Carry, c201Index);
+  scenes["01"] = replaceBranch(scenes["01"], c01Choice, c201Index);
 
-  const c12 = paired(
-    scenes["12"], "MAJOR PLAYER CHOICE — C2-12", /^\d+\. \*\*/,
-    scenes["12"], "The selected response does not become a binding decision", /^- \*\*/, mode
-  );
-  scenes["12"] = c12.a;
-  const c12b = branchGroup(scenes["12"], "The selected response does not become a binding decision", /^- \*\*/);
-  scenes["12"] = replaceBranch(scenes["12"], c12b, c12.index);
-
-  const c58 = paired(
-    scenes["58"], "CHOICE — What do you suggest he changes?", /^- \*\*/,
-    scenes["26"], "C2-58 callback — display exactly one line", /^- /, mode
-  );
-  scenes["58"] = c58.a;
-  scenes["26"] = c58.b;
-
-  let c201Index = 0;
-  let c243Index = 0;
-  let c260Index = 0;
-  let c247Index = 0;
-  for (const [id, marker, pattern] of [
-    ["01", "MAJOR PLAYER CHOICE — C2-01", /^\d+\. \*\*/],
-    ["43", "CHOICE — What should the draft make clear first?", /^- \*\*/],
-    ["47", "CHOICE — What should she do with the third print?", /^- \*\*/],
-    ["60", "CHOICE — How do you look at the three versions?", /^- \*\*/]
-  ]) {
-    const selected = apply(scenes[id], marker, pattern, mode);
-    scenes[id] = selected.scene;
-    if (id === "01") c201Index = selected.index;
-    if (id === "43") c243Index = selected.index;
-    if (id === "47") c247Index = selected.index;
-    if (id === "60") c260Index = selected.index;
-  }
-
-  // The full-cast estimate assumes all three residents are known and present,
-  // so the established priority rule makes Ananya the lead in both square scenes.
+  // All three residents are assumed known and present, so Ananya is the lead.
   scenes["01"] = apply(
     scenes["01"],
     "Lead-resident dialogue — use only the first eligible resident in the established priority order:",
@@ -208,6 +177,37 @@ function countRoute(mode) {
     mode,
     0
   ).scene;
+
+  // C2-12's choice, local outcome and C2-14 reflection are a single four-way path.
+  const c12Choice = branchGroup(scenes["12"], "MAJOR PLAYER CHOICE — C2-12", /^\d+\. \*\*/);
+  const c12Outcome = branchGroup(
+    scenes["12"],
+    "The selected response does not become a binding decision",
+    /^- \*\*/
+  );
+  const closeIndex = scenes["14"].findIndex((line) => line.startsWith("I think about the square."));
+  if (closeIndex < 0) throw new Error("C2-14 C2-12 reflection not found.");
+  const closeLine = scenes["14"][closeIndex];
+  const closeClauses = [
+    "If I kept the clear path as the first priority,",
+    "If I prioritised the shaded sitting place,",
+    "If I asked to compare both layouts on different days,",
+    "If I stayed out of the decision,"
+  ];
+  const closeStarts = closeClauses.map((clause) => closeLine.indexOf(clause));
+  const candyOnly = closeLine.indexOf("If I completed C2-12 as a Candy-only");
+  if (closeStarts.some((position) => position < 0) || candyOnly < 0) {
+    throw new Error("C2-14 reflection no longer matches the C2-12 route contract.");
+  }
+  const c12Close = {
+    branches: closeStarts.map((position, index) => [
+      closeLine.slice(position, closeStarts[index + 1] ?? candyOnly)
+    ])
+  };
+  const c212Index = branchIndex([c12Choice, c12Outcome, c12Close], mode);
+  // Replace later blocks first so earlier line positions remain valid.
+  scenes["12"] = replaceBranch(scenes["12"], c12Outcome, c212Index);
+  scenes["12"] = replaceBranch(scenes["12"], c12Choice, c212Index);
   scenes["12"] = apply(
     scenes["12"],
     "Lead-resident dialogue — use only the first eligible resident in the established priority order:",
@@ -215,87 +215,78 @@ function countRoute(mode) {
     mode,
     0
   ).scene;
-
-  // C2-12 carries forward only the one C2-01 contribution Candy actually chose.
-  scenes["12"] = apply(
-    scenes["12"],
-    "C2-01 choice callback — include only the matching resident-led outcome:",
-    /^- \*\*/,
-    mode,
-    c201Index
-  ).scene;
-
-  // The Ajji plant-cutting memory comes from optional C2-04 and is excluded.
+  // The optional C2-04 plant-cutting memory is not part of this required route.
   scenes["12"] = scenes["12"].filter((line) => !line.startsWith("- Ajji's offer"));
+  scenes["14"][closeIndex] = closeLine.slice(0, closeStarts[0]) + c12Close.branches[c212Index][0];
 
-  // Devika's selected wording emphasis is carried into Isha's later notice review.
-  scenes["22"] = apply(
+  // C2-28's choice, local outcome and C2-14 callback are one matched path.
+  const c28Choice = branchGroup(scenes["28"], "CHOICE — What should the residents try next?", /^- \*\*/);
+  const c28Outcome = branchGroup(
+    scenes["28"],
+    "Conditional outcome — use only the paragraph matching",
+    /^- \*\*/
+  );
+  const c28Close = branchGroup(
+    scenes["14"],
+    "C2-28 outcome callback — use exactly one path if Candy attended the Sunday review; otherwise omit this block:",
+    /^- \*\*/
+  );
+  const c228Index = branchIndex([c28Choice, c28Outcome, c28Close], mode);
+  scenes["28"] = replaceBranch(scenes["28"], c28Outcome, c228Index);
+  scenes["28"] = replaceBranch(scenes["28"], c28Choice, c228Index);
+  scenes["14"] = replaceBranch(scenes["14"], c28Close, c228Index);
+
+  // C2-43's wording choice is paired with its later C2-22 notice callback.
+  const c43Choice = branchGroup(scenes["43"], "CHOICE — What should the draft make clear first?", /^- \*\*/);
+  const c43Callback = branchGroup(
     scenes["22"],
     "C2-43 wording callback — use exactly one path if Candy attended C2-43; otherwise omit this block:",
-    /^- \*\*/,
-    mode,
-    c243Index
-  ).scene;
+    /^- \*\*/
+  );
+  const c243Index = branchIndex([c43Choice, c43Callback], mode);
+  scenes["43"] = replaceBranch(scenes["43"], c43Choice, c243Index);
+  scenes["22"] = replaceBranch(scenes["22"], c43Callback, c243Index);
 
-  // Earlier mainline scenes are attended on this full-route estimate.
+  // C2-47's consent choice is paired with the later C2-14 memory.
+  const c47Choice = branchGroup(scenes["47"], "CHOICE — What should she do with the third print?", /^- \*\*/);
+  const c47Callback = branchGroup(
+    scenes["14"],
+    "C2-47 outcome callback — use exactly one path if Candy attended C2-47; otherwise omit this block:",
+    /^- \*\*/
+  );
+  const c247Index = branchIndex([c47Choice, c47Callback], mode);
+  scenes["47"] = replaceBranch(scenes["47"], c47Choice, c247Index);
+  scenes["14"] = replaceBranch(scenes["14"], c47Callback, c247Index);
+
+  // C2-58's invitation choice and C2-26's later callback are one matched path.
+  const c58Choice = branchGroup(scenes["58"], "CHOICE — What do you suggest he changes?", /^- \*\*/);
+  const c58Callback = branchGroup(scenes["26"], "C2-58 callback — display exactly one line", /^- /);
+  const c258Index = branchIndex([c58Choice, c58Callback], mode);
+  scenes["58"] = replaceBranch(scenes["58"], c58Choice, c258Index);
+  scenes["26"] = replaceBranch(scenes["26"], c58Callback, c258Index);
+
+  // C2-60 is the seventh independent major choice.
+  const c260 = apply(scenes["60"], "CHOICE — How do you look at the three versions?", /^- \*\*/, mode);
+  scenes["60"] = c260.scene;
+  const c260Index = c260.index;
+
+  // These are attended-scene callbacks, not additional choices.
   for (const [id, marker] of [
     ["21", "C2-44 callback — use exactly one path"],
     ["37", "C2-48 callback — use exactly one path"],
     ["47", "Consent-method callback — use exactly one path"],
-    ["47", "Isha design-thinking callback — use exactly one path"]
+    ["47", "Isha design-thinking callback — use exactly one path"],
+    ["60", "C2-22 knowledge callback — use exactly one path"]
   ]) scenes[id] = apply(scenes[id], marker, /^- \*\*/, mode, 0).scene;
 
-  scenes["60"] = apply(
-    scenes["60"],
-    "C2-22 knowledge callback — use exactly one path",
-    /^- \*\*/,
-    mode,
-    0
-  ).scene;
-
-  scenes["57"] = apply(
+  // C2-57 carries exactly one recorded new-game motivation callback when present.
+  const c57 = apply(
     scenes["57"],
     "PROLOGUE CONTINUITY — USE ONLY THE RECORDED MOTIVATION",
     /^- /,
     mode
-  ).scene;
-
-  // The Sunday review's selected next step is remembered only if Candy attended C2-28.
-  scenes["14"] = apply(
-    scenes["14"],
-    "C2-28 outcome callback — use exactly one path if Candy attended the Sunday review; otherwise omit this block:",
-    /^- \*\*/,
-    mode,
-    c28.index
-  ).scene;
-
-  // Meera's selected consent decision is remembered only if Candy attended C2-47.
-  scenes["14"] = apply(
-    scenes["14"],
-    "C2-47 outcome callback — use exactly one path if Candy attended C2-47; otherwise omit this block:",
-    /^- \*\*/,
-    mode,
-    c247Index
-  ).scene;
-
-  // C2-14 remembers only the C2-12 outcome selected above.
-  const closeIndex = scenes["14"].findIndex((line) => line.startsWith("I think about the square."));
-  if (closeIndex >= 0) {
-    const line = scenes["14"][closeIndex];
-    const clauses = [
-      "If I kept the clear path as the first priority,",
-      "If I prioritised the shaded sitting place,",
-      "If I asked to compare both layouts on different days,",
-      "If I stayed out of the decision,"
-    ];
-    const starts = clauses.map((clause) => line.indexOf(clause));
-    const candyOnly = line.indexOf("If I completed C2-12 as a Candy-only");
-    if (starts.some((position) => position < 0) || candyOnly < 0) {
-      throw new Error("C2-14 reflection no longer matches the C2-12 route contract.");
-    }
-    const end = starts[c12.index + 1] ?? candyOnly;
-    scenes["14"][closeIndex] = line.slice(0, starts[0]) + line.slice(starts[c12.index], end);
-  }
+  );
+  scenes["57"] = c57.scene;
 
   const authorMarkers = [
     "Conditional outcome — use only the paragraph matching",
@@ -323,7 +314,21 @@ function countRoute(mode) {
     total += words;
     perScene.push({ id: "C2-" + id, words });
   }
-  return { words: total, perScene, selected: { c201: c201Index, c212: c12.index, c228: c28.index, c243: c243Index, c247: c247Index, c258: c58.index, c260: c260Index, leadResident: "Ananya" } };
+  return {
+    words: total,
+    perScene,
+    selected: {
+      c201: c201Index,
+      c212: c212Index,
+      c228: c228Index,
+      c243: c243Index,
+      c247: c247Index,
+      c258: c258Index,
+      c260: c260Index,
+      c257Prologue: c57.index,
+      leadResident: "Ananya"
+    }
+  };
 }
 const results = [];
 results.push({
@@ -340,8 +345,9 @@ console.log(JSON.stringify({
   assumptions: [
     "All 40 required screenplay entries attended; C2-28 afternoon only.",
     "All three eligible residents are known/present at C2-01 and C2-12, so Ananya is the lead in both scenes under the priority rule.",
-    "One branch selected at each of seven major choices; the C2-01 carry-forward, C2-28/C2-12 outcomes and C2-58/C2-26 callback are matched.",
+    "One branch selected at each of seven major choices; C2-01/C2-12, C2-28/C2-14, C2-43/C2-22, C2-47/C2-14 and C2-58/C2-26 callbacks are jointly optimised and matched.",
     "Mainline household callbacks are included only when their required scene flags exist; the optional C2-04 Ajji cutting callback is excluded.",
+    "C2-57 includes exactly one recorded prologue-motivation callback when that flag exists; if absent, the line is omitted.",
     "Author/continuity notes, first-meeting recovery alternatives, optional C2-04/C2-13/C2-41/C2-63, C2-28 morning and missed-scene paths are excluded."
   ],
   results
