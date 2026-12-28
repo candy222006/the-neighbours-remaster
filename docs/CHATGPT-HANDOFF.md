@@ -1,5 +1,16 @@
 # Latest execution handoff — 28 December 2026
 
+## Latest continuation checkpoint — 28 December 2026 (C2-54 / C2-56 / C2-57 / C2-58 editorial pass)
+
+- **Current screenplay head:** `063c5c83cbf92a6d2a5bf3497fa1960c314bb4ca` on `avi/chapter-two-mainline-expansion-1`, PR #283 (open, draft, unmerged).
+- C2-54 was trimmed to remove repeated explanations of batch sizing, customer promises and baking-quality checks while retaining Kavya's smaller-batch decision, her boundary around holding fresh buns, and the rain/dough adjustment.
+- C2-56 was tightened by removing a second customer-stockout example that repeated the earlier out-of-stock/alternative explanation. Ravi's first customer exchange, his long familiarity with the grandparents, and the personal childhood-memory payoff remain.
+- C2-57's family-call timeline was corrected: Nandini now says Candy has been in town nearly two weeks, consistent with the 8 June arrival and the Sunday 21 June call.
+- C2-58 was tightened by removing a repeated explanation of Rohan interpreting an early departure as a judgement of his hosting. The four invitation outcomes, Candy's own disclosure about joining conversations, and Rohan's choice to keep the invitation low-pressure remain.
+- The route parser and full verification workflow have not yet completed on the current screenplay head. Do not record a new route count or claim the latest edits passed until an exact-head run completes.
+- Current `main` at the latest check: `dce537c9825da631275ce800a52ef2ce2f6fca5b`. PR base remains `912dd4f2667a7a6112468115667c1c9915576d23`; branch divergence is **402 ahead / 134 behind**. Do not merge or rebase during the Chapter Two story pass.
+- Scope remains Chapter Two only. No new choice, scene window, cast member, location, flag, schedule, system or Candy responsibility was added. No Chapter Three, systems work or Mira coordination.
+
 ## Latest continuation checkpoint — 28 December 2026
 
 - Live PR #283 remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`. Latest verified screenplay head: `952d3226200535b600fdf783beca1e71a231c079`.
