@@ -274,131 +274,21 @@ The player is not required to be instantly sociable. Quietness, curiosity, warmt
 
 This prologue is a structural addition to the Chapter One screenplay only. It does not yet define runtime scene keys, flags, message payloads, schedule periods or save migration. Those are deferred until the whole campaign is stitched and the opening's final dialogue is written. The eventual implementation must preserve first-person Candy POV, landscape scene presentation, the existing family check-in system, and clean save progression.
 
-## Screenplay draft — P01 to P04 — 28 December 2026
+## Integrated prologue — P01 to P03 — 28 December 2026
 
-This is a first-person, screenplay-level draft. The motivation choice is a memory lens, not a route gate or a diagnosis of Candy's personality. It does not add a fifth central Chapter One decision.
+**Status:** Integrated into the new-game story entry. Existing saves that already begin at `arrival` are not reset.  
+**Time:** Monday 8 June 2026, morning.  
+**Location:** Candy's family home, then the road towards the grandparents' town.  
+**Characters:** Candy, Amma (Lakshmi), Nandini.  
+**Purpose:** Establish why Candy agreed to stay for several weeks and preserve one small motivation memory for later family callbacks. The choice is a framing lens, not a personality diagnosis, relationship score or route gate.
 
-### P01 — The longer invitation
+### P01 — The plan is real
 
-**Time:** Evening before departure.  
-**Location:** Candy's family home.  
-**Characters:** Candy, Amma (Lakshmi), Nandini.
-
-[BG] An open travel bag rests on the bed. A few folded shirts are stacked beside it. The room is familiar and lived-in; this is not a dramatic packing scene.
-
-The invitation came a few days ago. Ajja had said that if I was coming, I should stay longer this time. Ajji had interrupted to say that I could stay only if I wanted to. They had both made it sound simple, as if a few weeks were no more complicated than a weekend.
-
-I said yes.
-
-Amma stands by the bag, checking whether I have packed enough for more than two nights.
-
-**AMMA:** They asked if you could stay for a few weeks this time. Not just come, eat, sleep and leave before the house gets used to you.
-
-**CANDY:** I know. I said yes.
-
-**AMMA:** I know you did. I'm only making sure you remember what you agreed to when Ajji starts asking where you've put everything.
-
-Nandini leans against the doorframe. She looks at the bag, then at me.
-
-**NANDINI:** Usually you arrive with one bag, say you remember the place, and leave before you can tell which neighbour lives in which house.
-
-**CANDY:** I remember the house.
-
-**NANDINI:** Exactly. The house. Not the people who live around it now.
-
-I think about the last few visits. They were good, but they were short. There was always a meal, a walk, a conversation with Ajja, and then the return journey. I remember the shape of the veranda better than I remember what an ordinary Tuesday looked like there.
-
-**CANDY:** I don't think I've spent enough time there as an adult to know what their days are actually like.
-
-Amma nods. She says the invitation is not an assignment. Ajja and Ajji are not expecting me to entertain them, and I do not have to spend every hour with them. They want me there because they want me there.
-
-**AMMA:** You can have your own days. They'll have theirs. That's the point of staying longer. Nobody has to turn every visit into an occasion.
-
-### P02 — What I am looking forward to
-
-The bag remains open. Nandini picks up a folded shirt and puts it back where it was, as if she has contributed something useful.
-
-**NANDINI:** So what are you actually looking forward to?
-
-**CHOICE — What appeals most about staying longer?**
-
-1. **Having unhurried time with Ajja and Ajji.**  
-   **CANDY:** I want to be there for the ordinary parts too. Not just the meals and the one outing everyone plans because I'm visiting.  
-   **AMMA:** Then don't try to make every evening special. Sit with them when nothing particular is happening. They'll like that.
-   [MEMORY] `stay_motivation = grandparents`
-2. **Seeing the neighbourhood as it is now.**  
-   **CANDY:** I remember bits of it, but I don't know what has changed or who lives there now. I'd like to find out without being shown everything in one afternoon.  
-   **NANDINI:** Good. Ajja will give you directions to one shop and consider the tour complete. You'll have to discover the rest yourself.
-   [MEMORY] `stay_motivation = neighbourhood`
-3. **Living at a different everyday rhythm for a while.**  
-   **CANDY:** I want a few weeks where the days don't have to be planned around a visit. I can settle in and see what each day becomes.  
-   **AMMA:** Then give yourself time. You don't have to fill the first day, or prove that you made the most of it.
-   [MEMORY] `stay_motivation = rhythm`
-
-The three answers lead to the same stay. They only establish what Candy is quietly hoping to find in it. No option is treated as more mature, sociable or rewarding than another.
-
-### P03 — Before the car leaves
-
-**Time:** Departure day, before the journey.  
-**Location:** Family home, entrance.  
-**Characters:** Candy, Amma, Nandini.
-
-Amma checks the side pocket of the bag and finds the charger where I put it. She does not repack anything. She only points out that the water bottle is still on the table.
-
-**AMMA:** Call when you reach. Not every ten minutes. Just when you get there.
-
-**CANDY:** I know.
-
-**NANDINI:** And don't send me a photograph of every meal. I know what rice looks like.
-
-**CANDY:** Only the interesting ones, then.
-
-**NANDINI:** There are no interesting meals at Ajji's house. There are meals, and then there is more food.
-
-Amma smiles and adjusts the strap on the bag. There is no long farewell speech. They know where I am going, they know I want to go, and we will speak again after I arrive.
-
-I step outside with the bag. The door closes behind me, and the car is waiting.
-
-### P04 — The road
-
-**Time:** Journey, late afternoon.  
-**Location:** Car, town approach.
-
-The first part of the journey passes in familiar fragments: a road I recognise, a stretch of shops, a bus stop that seems to have moved farther from the junction. The town grows quieter as the car leaves the busier road.
-
-The bag beside me makes the length of the stay feel real. I have brought enough to unpack, not just enough to get through a weekend. Nobody has sent me away. I agreed to come, and I am glad I did.
-
-I remember the grandparents' house clearly in some ways. I remember the gate, the veranda and the tree near the lane. I am less certain about the streets between them, or what the neighbours' lives look like now.
-
-I recognise the turn before the driver signals. The lane is closer than I remember, or I am simply paying more attention now.
-
-[TRANSITION] Continue into M01 — The turn into the lane.
-
-### First-draft screenplay — P01 to P03
-
-These scenes are written for first-person Candy POV. The single player-facing choice is the prologue motivation choice; the family exchanges and departure flow naturally without additional menus.
-
-## P01 — The plan is real
-
-**Time:** Monday morning, before departure.  
-**Location:** Family home, kitchen/dining area.  
-**Characters:** Candy, Amma.
-
-[BG] The house is already moving through its morning. A bag sits open near the dining chair. Amma is putting water and a small container of food beside it; she is not arranging a farewell ceremony.
-
-I check the side pocket of the bag again. The charger is there. So is the book I keep saying I will read when I have time. This time I have packed for more than a weekend.
+The house is already moving through its morning. A bag sits open near the bed. I check the side pocket again. The charger is there, along with the book I keep saying I will read when I have time. This time I have packed for more than a weekend.
 
 The invitation came a few weeks ago. Ajja asked whether I would stay for a longer stretch, not just arrive for a meal and leave again after a couple of days. He and Ajji wanted me around for some ordinary weeks. They had their own routines and did not need me to look after anything. They simply wanted me there. We talked it through at home, and I said yes.
 
-**AMMA:** You have enough clothes for a few weeks?
-
-**CANDY:** I think so.
-
-**AMMA:** That's more convincing than the bag you took last time.
-
-She checks the water bottle, then leaves it beside the bag. She does not ask whether I am sure. We have already talked about the plan; this is the practical part of getting out of the house.
-
-**AMMA:** Your Ajji has cleared a drawer. She said you can leave some things there instead of keeping everything in your bag.
+**AMMA:** Your Ajji has cleared a drawer. You can leave some things there instead of keeping everything in your bag.
 
 **CANDY:** She didn't have to do that.
 
@@ -406,75 +296,36 @@ She checks the water bottle, then leaves it beside the bag. She does not ask whe
 
 I smile. That sounds like him: offering freedom while quietly preparing three suggestions for what I should see first.
 
-Amma looks at the bag, then at me.
+### P02 — What I am looking forward to
 
-**AMMA:** What are you looking forward to most?
+Nandini moves one of her papers so the bag can pass without catching the table. She looks at me.
 
-[CHOICE — What has been on Candy's mind about the stay?]
+**NANDINI:** A few weeks is long enough to learn the house again. So what are you actually looking forward to?
+
+**CHOICE — What has been on Candy's mind about the stay?**
 
 1. **Having unhurried time with Ajja and Ajji.**  
    **CANDY:** I want to be there for the ordinary parts. Not just the meal, the stories everyone saves for a visit, and then the goodbye.  
-   **AMMA:** They'll like that. Your Ajja may pretend he has no time, but he'll make room for you.
+   **AMMA:** They'll like that. Your Ajja may pretend he has no time, but he'll make room for you.  
+   **Continuity flag:** `stay-motivation-grandparents`.
 
 2. **Getting to know the neighbourhood as it is now.**  
    **CANDY:** I remember the lane and a few places, but mostly from being driven around when I was younger. I want to see what it is like when I can walk through it myself.  
-   **AMMA:** You'll recognise some things and miss others. Let the place introduce itself properly.
+   **NANDINI:** You'll recognise some things and miss others. Let the place introduce itself properly.  
+   **Continuity flag:** `stay-motivation-neighbourhood`.
 
 3. **Experiencing a different everyday rhythm for a while.**  
-   **CANDY:** I want to see what a few ordinary weeks feel like somewhere else. I don't want every day of the visit to be planned before I arrive.  
-   **AMMA:** Then don't plan every day. You have time to settle in.
+   **CANDY:** I want to see what a few ordinary weeks feel like somewhere else. I don't want every day of the stay planned before I arrive.  
+   **AMMA:** Then don't plan every day. You have time to settle in.  
+   **Continuity flag:** `stay-motivation-rhythm`.
 
-[SCREENPLAY CONTINUITY] Record one motivation only: stay_motivation = grandparents | neighbourhood | rhythm. This is a narrative continuity marker, not the current runtime flag schema. It may colour a later reflection but must not change the campaign's events, schedule or character availability.
+The three answers lead to the same departure. They establish what Candy is quietly hoping to find; none is treated as more mature, sociable or rewarding than another. Exactly one flag is recorded.
 
-## P02 — Family shorthand
+### P03 — Leaving
 
-**Time:** Monday morning, moments later.  
-**Location:** Family home, dining area/front doorway.  
-**Characters:** Candy, Amma, Nandini.
+Amma checks that the water bottle is upright, then steps back. Nandini stays by the doorway, already half-turned towards the thing she was doing before I interrupted her.
 
-Nandini is at the dining table with her own things spread out. She looks up when I lift the bag and checks the small container Amma has put beside it.
-
-**NANDINI:** That's a lot of food for a drive.
-
-**AMMA:** It's for the drive. The rest of the food is at their house.
-
-**NANDINI:** I know. I'm checking whether you've packed enough for the first hour or enough to feed the whole car.
-
-**CANDY:** I can hear both of you.
-
-**NANDINI:** Good. Saves us repeating it.
-
-She moves one of her papers so the bag can pass without catching the table. She does not stop what she is doing to supervise me. The house continues around the departure, which makes it feel less like I am being sent away and more like I am leaving for something everyone already knows about.
-
-**NANDINI:** A few weeks is long enough to learn the house again.
-
-**CANDY:** I know the house.
-
-**NANDINI:** You know where the rooms are. That's not the same as knowing how the days work now.
-
-Amma gives her a small approving look. I cannot tell whether Nandini meant it as advice or a challenge. Probably both.
-
-**AMMA:** You can call when you get there. No need to keep checking in every hour. Enjoy the time with them.
-
-**CANDY:** I will.
-
-**NANDINI:** And don't come back saying you only saw the inside of the house.
-
-**CANDY:** I haven't even left yet.
-
-**NANDINI:** I'm planning ahead.
-
-She returns to her own work. Amma picks up the container and places it securely beside my bag. There is no long list of instructions, no promise that I will call at a certain time, and no one asking me to make the visit worth the effort. The invitation was enough. My answer was enough.
-
-## P03 — Leaving
-
-**Time:** Monday morning.  
-**Location:** Family home, front step and car.  
-**Characters:** Candy, Amma, Nandini; driver optional and not required to be shown.
-
-The bag goes into the car. Amma checks that the water bottle is upright, then steps back. Nandini stays by the doorway, already half-turned towards the thing she was doing before I interrupted her.
-
-**AMMA:** Have a good journey. When you reach, tell them you're there. That's all.
+**AMMA:** Message when you reach. Not every ten minutes. Just when you get there.
 
 **CANDY:** I will.
 
@@ -486,11 +337,12 @@ She laughs. Amma shakes her head, but she is smiling too.
 
 I get into the car. No one is watching as if I am leaving for the last time. The house will carry on with its morning, and I will be back after this stay. The difference is that I am not counting the days until the return journey before the first one has even begun.
 
-The car pulls away. The road out of the neighbourhood opens ahead of us.
+The road out of Bengaluru opens ahead of us. The town grows quieter as the car leaves the busier road. I recognise the turn before the driver signals.
 
-**Transition:** Continue to M01 — The turn into the lane. M01 is the existing sensory arrival scene and requires no additional player choice.
+**Transition:** Continue into M01 — The turn into the lane. The existing arrival scene and its arrival cutscene remain unchanged.
 
----
+**Runtime note:** New games begin at `prologue`; the existing `arrival` beat remains the town-entry scene so the established arrival cutscene still plays at the correct moment. Existing saves already at `arrival` continue without replaying the prologue.
+
 
 # MONDAY — ARRIVAL
 
