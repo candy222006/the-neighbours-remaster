@@ -90,7 +90,7 @@ test('map re-entry, save compatibility and compact landscape layout are wired', 
   assert.ok(main.includes("!(selected.id === 'barber-shop' && canVisitBarberShop)"));
   assert.match(main, /isPublicPlaceOpen\('barber-shop', currentWorldPeriod\(state\.world\)\)/);
   assert.match(main, /state\.economy = purchase\.economy/);
-  assert.match(main, /state\.version = 11/);
+  assert.match(main, /state\.version = 12/);
   assert.match(main, /economy: normalizeEconomyState\(candidate\.economy\)/);
   assert.match(main, /const restoredFlags = retainHomeKeepsakeFlags\(rawFlags, retainHomePlantCareFlags\(rawFlags, retainFreelanceCompletionFlags\(/);
   assert.match(css, /@media\(max-height:520px\) and \(min-width:701px\)/);

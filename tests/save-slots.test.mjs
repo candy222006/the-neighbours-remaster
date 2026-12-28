@@ -11,16 +11,17 @@ async function loadSaveSlots() {
   return import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
 }
 
-test('save-slot migration prefers v10 over v9 and v8, while preserving current slots', async () => {
+test('save-slot migration prefers v11 over v10, v9 and v8, while preserving current slots', async () => {
   const { copyForwardSaveSlots } = await loadSaveSlots();
   const values = new Map([
+    ['v11-slot-1', 'version-eleven-save'],
     ['v10-slot-1', 'version-ten-save'],
     ['v9-slot-1', 'version-nine-save'],
     ['v8-slot-1', 'older-version-eight-save'],
     ['v9-slot-2', 'version-nine-only-save'],
     ['v8-slot-2', 'version-eight-only-save'],
-    ['v11-slot-3', 'already-current-save'],
-    ['v10-slot-3', 'must-not-overwrite-current-save'],
+    ['v12-slot-3', 'already-current-save'],
+    ['v11-slot-3', 'must-not-overwrite-current-save'],
     ['v8-slot-4', 'version-eight-only-save']
   ]);
   const storage = {
@@ -28,12 +29,12 @@ test('save-slot migration prefers v10 over v9 and v8, while preserving current s
     setItem: (key, value) => values.set(key, value)
   };
 
-  copyForwardSaveSlots(storage, ['slot-1', 'slot-2', 'slot-3', 'slot-4'], 'v11-', ['v10-', 'v9-', 'v8-']);
+  copyForwardSaveSlots(storage, ['slot-1', 'slot-2', 'slot-3', 'slot-4'], 'v12-', ['v11-', 'v10-', 'v9-', 'v8-']);
 
-  assert.equal(values.get('v11-slot-1'), 'version-ten-save');
-  assert.equal(values.get('v11-slot-2'), 'version-nine-only-save');
-  assert.equal(values.get('v11-slot-3'), 'already-current-save');
-  assert.equal(values.get('v11-slot-4'), 'version-eight-only-save');
+  assert.equal(values.get('v12-slot-1'), 'version-eleven-save');
+  assert.equal(values.get('v12-slot-2'), 'version-nine-only-save');
+  assert.equal(values.get('v12-slot-3'), 'already-current-save');
+  assert.equal(values.get('v12-slot-4'), 'version-eight-only-save');
   assert.equal(values.get('v10-slot-1'), 'version-ten-save');
   assert.equal(values.get('v9-slot-1'), 'version-nine-save');
   assert.equal(values.get('v8-slot-1'), 'older-version-eight-save');
