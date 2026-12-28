@@ -1710,11 +1710,11 @@ It is a small change, but it is mine. Nobody has asked me to unpack everything, 
 ## C2-22 — A notice for someone arriving late
 
 **Provisional window:** Thursday 25 June, afternoon.  
-**Location:** Shetty home, where Isha is scheduled to be available.  
-**Cast:** Isha, if already introduced; otherwise the player can read the printed notice without an invented conversation.  
+**Location:** Existing noticeboard near the town square.  
+**Cast:** Isha only if Candy has already met her and she is present to check the draft; otherwise Candy reads it alone.  
 **Mainline role:** Test whether someone who missed every earlier discussion can understand the current state without being given a false contact route or a history lesson. Integrate Devika's wording boundary as a written note, not an unscheduled appearance.
 
-Isha has a draft notice on the table. It has a large heading, a simple diagram and three short lines:
+A draft notice is pinned to the existing board at eye level. It has a large heading, a simple diagram and three short lines.
 
 *Shared square — temporary layout trial.*
 
@@ -1722,7 +1722,7 @@ Isha has a draft notice on the table. It has a large heading, a simple diagram a
 - Keep the marked walking route clear.
 - No permanent arrangement has been decided.
 
-Beside the draft is a short note from Devika. Isha says Devika sent it earlier so the wording can be checked while the layout is still easy to change. It contains two versions of one sentence.
+A short wording note from Devika is clipped beneath the draft. Isha says Devika sent it earlier so the wording can be checked while the layout is still easy to change. It contains two versions of one sentence.
 
 *Residents will keep the square clear and make sure the shared area is maintained.*
 
@@ -1735,6 +1735,8 @@ Beside the draft is a short note from Devika. Isha says Devika sent it earlier s
 - **If Candy asked about a task-based arrangement:** A small note says that task-based help could be discussed only if residents later choose to organise voluntary help. It is not part of the current trial and does not assign anyone a task.
 
 If Candy missed C2-43, do not imply that he discussed the wording with Devika. The note remains understandable on its own and gives Isha the same accurate information to design around.
+
+**Isha-present route — use only if Candy has met Isha and she is actually present at the noticeboard:**
 
 The first sentence sounds reasonable until I try to explain what it asks me to do. Does it mean not leaving things in the walking route? Does it mean every household has to take a turn? Does it mean someone who notices a loose paving stone is expected to repair it?
 
@@ -1760,7 +1762,7 @@ Isha asks what I notice first when I stand a few steps back. The heading is easy
 
 **ISHA:** I keep looking at it from here, where I know what it says. I need to see it from where somebody actually reads it.
 
-She takes the page to the doorway and holds it at about eye level. From there, the diagram loses detail. The route line is too thin, and the words beneath the heading look like one block.
+She takes a few steps back along the path and holds the page at about eye level. From there, the diagram loses detail. The route line is too thin, and the words beneath the heading look like one block.
 
 She explains that visual communication is not only making a page attractive. It is deciding what a person sees first, what they can understand quickly and what they might mistake for something else. A large heading can make a notice look official even when it is only describing a temporary trial. A decorative border can make a page feel finished before the information is ready.
 
@@ -1768,7 +1770,7 @@ She explains that visual communication is not only making a page attractive. It 
 
 She asks which missing detail would make the notice hardest to use. She also asks whether the wording should say that residents will maintain the square, or whether it should stay with the smaller request about keeping the route clear.
 
-I look at the page from the doorway again. The route line is the part that disappears first, so I tell her it needs to be easier to see. The contact box is also still empty.
+I look at the page from the path again. The route line is the part that disappears first, so I tell her it needs to be easier to see. The contact box is also still empty.
 
 **CANDY:** The diagram should show where the bench is during the trial. And if there isn't a contact route yet, the page should say that instead of leaving a blank box.
 
@@ -1776,7 +1778,7 @@ I look at the page from the doorway again. The route line is the part that disap
 
 She thickens the route line, moves *temporary* closer to the heading and removes the empty contact box. In its place, she writes that residents are still deciding how comments can be received. The review date remains marked as awaiting confirmation. She also replaces the broad maintenance sentence with the narrower request to keep the walking route clear; Devika's note stays beside the draft so nobody mistakes a report for a repair promise.
 
-Isha removes a decorative border and prints the revised page in two sizes. She places the larger version on the wall near the doorway and asks me to read it from the distance of someone passing by. The heading and temporary status are clear, but the route line disappears where it crosses the bench. She thickens that section and moves its label to the side.
+Isha removes a decorative border and prints the revised page in two sizes. She pins the larger version to the board and holds the smaller one beside it. She asks me to read both from the distance of someone passing by. The heading and temporary status are clear, but the route line disappears where it crosses the bench. She thickens that section and moves its label to the side.
 
 The smaller version takes less space, but the route and status are harder to distinguish. The larger version is easier to read, while the sentence about the undecided comment process still needs to be noticed.
 
@@ -1788,7 +1790,7 @@ I look at the wording. It is better than an empty box because it tells someone t
 
 **ISHA:** Beda. No name, no phone number, no imaginary group chat.
 
-She pins both sizes side by side and compares them from the doorway. The larger version takes more room, but its route line and temporary status remain legible. The smaller one fits neatly but loses those details at a glance.
+She compares both sizes from the edge of the path. The larger version takes more room, but its route line and temporary status remain legible. The smaller one fits neatly but loses those details at a glance.
 
 **ISHA:** The page doesn't have to look elegant from here. It has to make sense to the person who sees it for five seconds.
 
@@ -1800,13 +1802,25 @@ I ask whether she is happy with it now.
 
 She explains that she could make the page look polished in another hour, but polishing the wrong information would only make it harder to change later. She is learning to separate a layout that is ready to be reviewed from a layout that is ready to publish.
 
-If Isha is already known, she says she has been trying to make the notice readable from the entrance without turning it into a warning. If Candy has not met her, the draft can still be read as a self-contained notice. The scene must not claim that Isha personally explained it or set a meeting flag unless the actual introduction occurs.
+**ISHA:** I've been trying to make the notice readable from the entrance without turning it into a warning.
 
-She saves the draft for the residents to review. She does not send it as a final notice or claim the contact method has been settled. Devika can check the wording later; the residents still own the decision about how they want to receive comments.
+She leaves the revised draft for the residents to review. She does not present it as a final notice or claim the contact method has been settled. Devika can check the wording later; the residents still own the decision about how they want to receive comments.
 
 **ISHA:** The page should help someone understand where things stand. It doesn't have to pretend every question has an answer.
 
 The person arriving late has not been asked to catch up on every conversation. They can understand that a temporary layout is being tested, what the visible change is, and which details are still awaiting a decision.
+
+**CANDY-ONLY FALLBACK — use only if Isha is unknown or not present; skip the Isha-present route above:**
+
+The draft is pinned at eye level. I read the heading first: *Shared square — temporary layout trial.* The three points explain that the bench may be moved during the trial, the marked walking route should remain clear, and no permanent arrangement has been decided.
+
+The diagram is small, but it gives me enough to understand which part of the square is being discussed. A line beneath it says that residents are still deciding how comments can be received. There is no name or number. The notice does not pretend that a contact route exists when one has not been agreed.
+
+I read the wording about maintenance. It asks people to keep the walking route clear, but it does not say that every household has accepted a rota or that someone who notices a problem must repair it. The distinction matters. A person can understand what is being tried without being handed a responsibility that was never discussed.
+
+I step back towards the path and look at the page from the distance where someone might notice it while passing. The heading is clear. The smaller details take longer, but the temporary status is visible before the rest. It is not a complete record of the conversations that led here, and it does not need to be. It tells someone arriving late what is happening now and what remains undecided.
+
+I leave the notice where it is. I do not know who prepared the draft, and I have not been asked to explain it to anyone else. I can read it, understand the limits of the trial and continue with my day.
 
 **Continuity and consequence:** The selected design priority may be recalled in later visual-material scenes, but it does not create a new notice system or assign Isha responsibility for public communication. Devika's wording remains a written contribution, not a meeting. Do not invent a contact channel, review date, rota or repair obligation.
 
