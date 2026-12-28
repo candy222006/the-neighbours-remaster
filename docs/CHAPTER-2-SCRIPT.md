@@ -3656,6 +3656,26 @@ The first tray has cooled enough to move. Kavya checks one bun, breaks it open a
 
 **KAVYA:** This one is right. The next batch might need a little less time because the oven is holding heat.
 
+She sets the bun on a small plate and turns it once, checking the underside as well as the top. The colour is even, but she presses the edge lightly with one finger before deciding it is ready. The centre springs back. She seems satisfied, though she does not put the plate away immediately.
+
+**CANDY:** You check every batch like that?
+
+**KAVYA:** Not every piece. I check enough to know whether the oven is behaving the way I expected.
+
+She says the written recipe gives her a starting point, but the room temperature, the dough and the oven do not behave exactly the same every day. If she follows the timer without looking, she can get a tray that is technically finished but not the texture she wanted. She has learned to notice the smell before the colour gets too dark, and to check the centre rather than trusting the surface.
+
+She remembers a morning when she took a tray out because the tops looked right. The outside had browned evenly, but the middle was still heavier than she wanted. She could have sold them, and most customers probably would not have complained. She kept them for the household instead and adjusted the next batch. It was frustrating to lose the time, but she would rather know why the result was wrong than repeat it because the tray looked good from the front.
+
+**KAVYA:** A recipe helps me repeat something. It doesn't do the looking for me.
+
+She writes a short note beside the batch time: *check centre before the last minute*. It is not a new recipe or a special item. It is a reminder about what this oven has done today. The next batch can use the same ingredients and still need a slightly different finish.
+
+I ask whether customers notice the difference.
+
+**KAVYA:** Some do. Some only know they like it. That's enough. I don't need to explain the oven to everyone who buys a biscuit.
+
+She puts the checked bun aside for herself and wipes the small plate. The work returns to its ordinary pace. She has made one adjustment because she saw something, not because a customer demanded a different product.
+
 She makes a note and turns back to the counter. The smaller batch is underway, but she has not built the rest of the afternoon around one customer's request. If the customer returns, there may be buns. If not, the quantity is still reasonable for the people who usually come by.
 
 I take the packet of biscuits and move towards the door. Behind me, Kavya sets the next tray in place and checks the timer. The bakery's rhythm is made of decisions that look small from the counter: what to bake, when to stop, what to promise and what to leave open. She is not trying to make every customer happy in advance. She is trying to make good food without pretending she can know exactly what the day will bring.
