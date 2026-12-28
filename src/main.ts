@@ -1416,6 +1416,33 @@ function renderPhoneCalendar(): void {
   selectedHeading.textContent = selectedPhoneCalendarDay + (selectedPhoneCalendarDay === currentDay ? ' · TODAY' : '');
   container.append(selectedHeading);
   const selectedDayIndex = Math.floor(currentDayIndex / WORLD_DAYS.length) * WORLD_DAYS.length + WORLD_DAYS.indexOf(selectedPhoneCalendarDay as typeof WORLD_DAYS[number]);
+  const scheduledPlans = getScheduledObjectivesForDay(OBJECTIVES, selectedDayIndex, {
+    flags: state.flags,
+    dayIndex: currentDayIndex
+  });
+  if (scheduledPlans.length) {
+    const plansSection = document.createElement('section');
+    plansSection.className = 'phone-calendar-period phone-calendar-plans';
+    const plansTitle = document.createElement('strong');
+    plansTitle.textContent = 'YOUR PLANS';
+    plansSection.append(plansTitle);
+    for (const plan of scheduledPlans) {
+      const entry = document.createElement('article');
+      entry.className = 'phone-calendar-entry phone-calendar-objective';
+      entry.dataset.objectiveId = plan.id;
+      const name = document.createElement('strong');
+      name.textContent = plan.title;
+      const detail = document.createElement('p');
+      detail.textContent = plan.description;
+      const status = document.createElement('small');
+      status.textContent = getObjectiveStatus(plan, { flags: state.flags, dayIndex: currentDayIndex }) === 'completed'
+        ? 'COMPLETED'
+        : plan.timing ?? 'ACCEPTED PLAN';
+      entry.append(name, detail, status);
+      plansSection.append(entry);
+    }
+    container.append(plansSection);
+  }
   const selectedReminders = getPhoneReminders(state.flags).filter(reminder => reminder.dayIndex === selectedDayIndex && !reminder.completed);
   if (selectedReminders.length) {
     const reminderSection = document.createElement('section');
