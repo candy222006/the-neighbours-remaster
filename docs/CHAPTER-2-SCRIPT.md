@@ -2213,9 +2213,7 @@ She picks up the tray and tries to pass. Its edge catches against the seat. She 
 
 **AJJA:** Tonight, then.
 
-He tests the seat, moving it a little nearer to the wall. Ajji checks the passage once more and returns to the kitchen. Neither of them treats the small adjustment as a permanent decision. The seat can move again tomorrow if the space asks for something different.
-
-The seat is left beside the veranda wall. Ajja turns the radio down when I sit nearby, but does not switch it off.
+He tests the seat, moving it a little nearer to the wall. Ajji checks the passage once more and returns to the kitchen. When I sit nearby, Ajja turns the radio down but does not switch it off.
 
 After a while, he asks whether I expected the square to be busier.
 
@@ -2257,7 +2255,7 @@ He gives me a look that suggests this is an old argument. I ask whether they alw
 
 **AJJI:** He means the things I notice before he does.
 
-Ajja laughs and leaves the radio playing. The disagreement is not resolved by one of them winning. The seat is where it works tonight. Tomorrow they may move it again.
+Ajja laughs and leaves the radio playing. The seat stays where it works for tonight.
 
 Ajja settles back into his chair and turns the radio up by one small notch. A presenter introduces an old song. Ajja recognises it before the first notes have finished.
 
@@ -2269,39 +2267,29 @@ Ajji pauses in the doorway.
 
 **AJJA:** Not every song. Only the good ones.
 
-She says he remembers the tune because he likes the singer, not because it was playing on any particular journey. Ajja insists he heard it on a bus once, years ago, when the rain had made the road slow and everyone was waiting to reach the next town. He cannot remember which year. He remembers the bus window fogging and the conductor asking people to move their bags away from the aisle.
+She says he remembers the tune because he likes the singer, not because it was playing on a particular journey. Ajja insists he heard it on a rainy bus ride years ago: the window fogged, the road slowed, and the conductor asked people to move their bags away from the aisle.
 
 I ask whether they were travelling together.
 
-Ajji says they were, but that he has made the journey sound much more interesting than it was. They had gone to visit relatives and spent most of the ride discussing whether they had packed enough food. Ajja says that was an important discussion. Ajji replies that he had packed enough for twice as many people as were travelling.
+Ajji says they were travelling together to visit relatives and spent most of the ride discussing whether they had packed enough food. Ajja says that was important; Ajji replies that he had packed enough for twice as many people as were travelling.
 
-Before the song reaches its second verse, Ajja asks whether I remember the road he mentioned. I say I remember the bus window and the bags in the aisle, but not the place they were travelling to. He thinks for a moment, then admits he may have combined two journeys. One had the rain; another had the crowded bus and the extra food.
+Before the song reaches its second verse, Ajja asks whether I remember the road. I remember the bus window and the bags in the aisle, but not the destination. He thinks for a moment, then admits he may have combined two journeys: one had the rain, another the crowded bus and extra food.
 
 **AJJA:** I remember the rain. Maybe I've put it on the wrong trip.
 
 **AJJI:** Ayyo, that is a convenient way to defend a story when the dates have gone missing. Ajja tells her she remembers the destination differently every time too. She replies that she remembers the destination perfectly; she simply refuses to pretend the bus ride was an adventure.
 
-I ask what they did when they finally arrived. Ajja says they were tired and went straight to the house. Ajji says they first had to find the bag with the food because he had packed it separately and then forgotten where he put it. He says the bag was safe. She says it was safe because she found it.
+Ajja says they were tired when they arrived and went straight to the house. Ajji says they first had to find the food bag he had packed separately and then forgotten. He says it was safe; she says it was safe because she found it.
 
-The two versions do not quite match, but neither seems interested in proving the other wrong. They remember the same journey from different places inside it. Ajja remembers the road and the song. Ajji remembers the bag, the delay and the practical business of getting everyone where they needed to be.
-
-**AJJI:** He remembers the part that sounds good when he tells it. I remember what we had to do.
-
-**AJJA:** We were both on the bus. We just paid attention to different things.
+Their versions do not quite match, but neither tries to prove the other wrong. Ajja remembers the road and the song; Ajji remembers the bag, the delay and getting everyone where they needed to be. **AJJI:** He remembers the part that sounds good when he tells it. I remember what we had to do. **AJJA:** We were both on the bus. We just paid attention to different things.
 
 She gives him a look that says she is not conceding the argument, but she does not continue it. The song has moved on. Ajja taps the arm of his chair once, quietly keeping time.
 
 I ask whether they still travel together when they can.
 
-Ajji says they do, though they do not always choose the same kind of day. Ajja likes to leave early and see how far they can go before lunch. She prefers knowing where they will stop and whether they can sit somewhere comfortably. They have learned to make room for both. Sometimes they take the longer route because he wants to see something; sometimes they return early because she has had enough of the heat.
+Ajji says they still travel together, though they do not always choose the same kind of day. Ajja likes early starts and seeing how far they can go before lunch; she prefers knowing where they will stop and whether they can sit comfortably. Sometimes they take the longer route for him; sometimes they return early because she has had enough of the heat. **AJJA:** We don't have to enjoy every minute in the same way. They used to mistake different preferences for disagreement about the whole trip. Now one can continue while the other turns back. Ajji teases him for calling a long route "just a little farther"; he says she is ready to leave before finding her sandals. Their smiles make the familiar argument feel safe.
 
-**AJJA:** We don't have to enjoy every minute in the same way.
-
-He says that when they were younger, they sometimes mistook a difference in preference for a disagreement about the whole trip. Now they can say one person wants to continue and the other wants to turn back. Neither has to turn that into a judgement about the other.
-
-Ajji says he still occasionally calls a route "just a little farther" when it is clearly not little. Ajja says she still says she is ready to leave before she has found her sandals. Their smiles make it clear that the argument is familiar and safe.
-
-I look at the seat near the wall. It is in a place that works for both of them tonight, but tomorrow one of them may want it somewhere else. Their evening has not become a negotiation that needs a final answer. They have made a small adjustment and carried on.
+I look at the seat near the wall. It works for both of them tonight; tomorrow they may want it somewhere else. They have made the adjustment they need without turning it into a permanent agreement.
 
 Ajja asks whether I have found that staying longer changes the way I remember a place. I say that a short visit leaves me with the things we did. This time I remember what happened between them: the radio being turned down, someone moving a chair, the kitchen light going off, the same conversation continuing after nobody has anything important to say.
 
@@ -2309,15 +2297,11 @@ Ajja asks whether I have found that staying longer changes the way I remember a 
 
 Ajji says that is probably because I have stopped asking what we are doing next. I tell her I still ask sometimes. She says she knows; she has heard me.
 
-The radio continues softly. Ajja does not need to explain the song, and Ajji does not need to agree with his version of the journey. They sit with the different memories, each keeping the part that matters to them.
-
 **AJJI:** The radio is better.
 
 Ajja stops humming and laughs. He says she has never appreciated a live performance. She tells him that she appreciates one when it is in tune.
 
-The song continues beneath their conversation. Nobody tries to turn the memory into a story with a lesson at the end. They disagree about the details, remember different parts and let the rest remain uncertain. Ajji returns to her chair with the tray. Ajja leaves the radio where it is.
-
-The small seat has not been permanently assigned to one place. Nobody has been given a new task. The evening ends with the ordinary comfort of a family that can disagree, adjust and leave one thing undecided.
+The song continues beneath their conversation. Nobody tries to turn the memory into a lesson or settle which details belong to which journey. Ajji returns to her chair with the tray; Ajja leaves the radio where it is. Their different memories can stay different.
 
 **Continuity and consequence:** The seat's position is a temporary household detail, not a new furniture system or player chore. The conversation about the longer stay should reinforce that Candy is welcome without making family time an obligation. Ajja and Ajji remain affectionate and comfortable disagreeing; neither needs to become a source of constant wisdom or exposition.
 
