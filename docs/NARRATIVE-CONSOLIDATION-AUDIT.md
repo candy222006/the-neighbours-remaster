@@ -1297,3 +1297,11 @@ The C2-29 square observation remains Candy-only. Its return-home coda now includ
 - Tightened Basavaraj's Tuesday-morning tea-stall scene by removing repeated explanations of the same route-choice principle while preserving both contrasting customer needs, his practical driving perspective, Candy's attempt to give directions to the grandparents' house, and the optional receipt sketch.
 - Kept the scene's outcome non-gating: the keepsake is optional and no destination is unlocked or blocked. Basavaraj remains available only in the established Tuesday-morning window.
 - No cast, location, choice, schedule, flag, task, system or route prerequisite changed. Exact-head tests and route recount are pending.
+
+
+## C2-20 Kabir model-town repetition consolidation — 28 December 2026
+
+- Consolidated repeated attempts and explanations around the bus turn, open patch and model-versus-real-road distinction.
+- Preserved the distinct story progression: Kabir tests the bus with the tree and bend, introduces a paper pedestrian, protects room for both movement and walking, distinguishes a deliberately blank patch from an unfinished road, and leaves a possible new building unattached.
+- Kiran continues to ask questions without taking over; Kabir retains full ownership. First-meeting recovery for Kabir/Kiran and the Wednesday-evening window remain unchanged.
+- No choice, cast, location, schedule, flag, task, system, route gate or real-world safety conclusion was added. Exact-head tests and route recount pending.
