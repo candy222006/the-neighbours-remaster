@@ -1660,3 +1660,12 @@ After the full-scene audit, C2-46 received one distinct domestic beat rather tha
 The beat gives Ananya a glimpse of her family life in the middle of a professional visit and lets her humour appear outside client work. It does not turn Candy into a helper, introduce a romantic milestone, add a choice or flag, or change her household schedule. The scene's client outcome and personal-room exchange remain intact.
 
 Screenplay commit: `c5724f8a8d74785e01ff26d33332f8f97bd89ce6`. Exact-head parser and CI verification are pending; no updated route count is claimed.
+
+
+## C2-29 — Candy's own evening — 28 December 2026
+
+C2-29 now continues briefly after Candy leaves the square. At home he opens his laptop to look up a question about low-light phone cameras, follows the explanation into sensor size, exposure and image processing, then realises more time has passed than he intended. The beat reflects the established Candy canon: technology/science curiosity, computer use and the tendency to follow an interesting question without turning it into a task or productivity goal.
+
+This is a new player-facing character beat, not another square observation. It gives Candy a small piece of ordinary life alongside the residents' arcs and makes his later C2-46 remark about moving his laptop between desk and bed feel more grounded. No new activity system, task, flag, schedule or choice is introduced.
+
+Screenplay commit: `d586f45d9fe455ea6e0788818d88575a8818100a`. The addition is +114 parser-token words. Combined with the C2-46 Ananya family beat (+81), the arithmetic selected-path estimate from the previous +758 baseline becomes **52,776 / 52,837 / 52,964** shortest/representative/longest. This is not a fresh parser run or measured runtime; exact-head verification remains pending.
