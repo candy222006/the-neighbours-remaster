@@ -188,3 +188,22 @@ test("C2-14 screenplay ends before author-only route-count history", () => {
   assert.ok(!closing.includes("## Historical 40-entry Chapter Two route-count baseline"));
   assert.ok(!closing.includes("## Historical pre-third-week expansion status"));
 });
+
+
+test("C2-64 gates every neighbour independently during the power cut", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene = screenplay.slice(screenplay.indexOf("## C2-64 —"), screenplay.indexOf("## C2-65 —"));
+  for (const name of ["Deepa", "Kiran", "Kabir", "Kavitha", "Sandeep", "Rohan", "Tara"]) {
+    assert.ok(scene.includes(`Include ${name}'s`) || scene.includes(`Include ${name}'s response`), `missing independent attendance gate for ${name}`);
+  }
+  assert.ok(scene.includes("one family member's presence never implies another's"));
+  assert.ok(!scene.includes("If Candy attended C2-20"));
+  const closing = screenplay.slice(screenplay.indexOf("## C2-14 —"));
+  assert.ok(closing.includes("a few voices crossing between the houses"));
+  assert.ok(!closing.includes("Kabir's shadow bus crossed a wall"));
+});
+
+test("route counter excludes author-only attendance gate notes", () => {
+  const counter = readFileSync("scripts/count-chapter-two-route.mjs", "utf8");
+  assert.ok(counter.includes('line.startsWith("**Attendance gate:**")'));
+});
