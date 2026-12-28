@@ -5061,19 +5061,31 @@ A reply comes from farther down the road. The outage seems to cover more than on
 
 Ajja opens the veranda door wider. The air outside is warmer than the room had been, though a faint breeze moves through the trees. I carry the lamp to the veranda and set it on the low table. The light makes a small circle around the chairs and leaves the garden beyond it in shadow.
 
-Across the lane, the Shetty house has a rechargeable lantern on its veranda. If I have met Deepa and she is outside, she is checking that the light reaches the steps rather than shining into the road. Kiran is nearby, making sure the extension lead from their backup lamp is not stretched across the walking space. Kabir stands behind the light, turning his hands into shapes on the wall.
+Across the lane, the Shetty house has a rechargeable lantern on its veranda.
+
+**Attendance gate:** Include Deepa's action and dialogue only if Candy has met her and she is naturally outside; her presence does not imply that Kiran or Kabir are present.
+
+Deepa checks that the light reaches the steps rather than shining into the road. She shifts the lantern a little and watches the edge of the veranda become visible.
+
+**Attendance gate:** Include Kiran's action and dialogue only if Candy has met him and he is naturally outside.
+
+Kiran checks that the extension lead from the backup lamp does not cross the walking space. He moves it closer to the wall and tests that nobody can catch a foot on it.
+
+**Attendance gate:** Include Kabir's action and dialogue only if Candy has met him and he is naturally present.
+
+Kabir stands behind the lantern, turning his hands into shapes on the wall.
 
 **KABIR:** Look. This one is a bus.
 
 The shadow has a long front and a square roof. It moves across the wall, stops, then moves again.
 
-**DEEPA:** A bus that keeps changing direction.
-
 **KABIR:** It's looking for the stop.
 
-If Candy attended C2-20, Kabir refers to the earlier model question and says he has moved the waiting figure away from the turning space, but he is not sure whether the stop should be beside the road or closer to the building.
+If Candy attended C2-20, Kabir may refer to the earlier model question and say he has moved the waiting figure away from the turning space, but he is not sure whether the stop should be beside the road or closer to the building.
 
 If Candy missed C2-20, omit the earlier callback; Kabir only says he is still deciding where the people in his model should wait. Do not imply Candy has seen the earlier model.
+
+**Attendance gate:** Include Kiran's response only if he is also naturally present.
 
 Kiran looks at the shadow and then at the cardboard town visible through the open doorway.
 
@@ -5081,17 +5093,33 @@ Kiran looks at the shadow and then at the cardboard town visible through the ope
 
 **KABIR:** I know.
 
-He moves the shadow bus across the wall once more. It disappears when Deepa shifts the lamp to make room for someone passing along the veranda.
+He moves the shadow bus across the wall once more.
 
-At the Nayak house, another lamp comes on near the front window. If Candy has met Kavitha and she is outside, she is holding a small torch while Sandeep brings a second rechargeable light from inside. Rohan points his phone towards the veranda ceiling, and Tara tells him he is wasting battery on a place that already has a lamp.
+At the Nayak house, another lamp comes on near the front window.
 
-**TARA:** You're going to have two percent left before the power comes back.
+**Attendance gate:** Include Kavitha's action and dialogue only if Candy has met her and she is naturally outside.
+
+Kavitha holds a small torch and checks that the path from the gate remains visible.
+
+**Attendance gate:** Include Sandeep's action and dialogue only if Candy has met him and he is naturally outside.
+
+Sandeep brings a second rechargeable light from inside and sets it on the ledge.
+
+**Attendance gate:** Include Rohan's action and dialogue only if Candy has met him and he is naturally present.
+
+Rohan points his phone towards the veranda ceiling.
 
 **ROHAN:** I'm providing atmosphere.
 
+**Attendance gate:** Include Tara's response only if Candy has met her and she is naturally present.
+
+**TARA:** You're going to have two percent left before the power comes back.
+
+**Attendance gate:** Include Kavitha's reply only if she is naturally present and Rohan is also present.
+
 **KAVITHA:** Provide it without blinding everyone.
 
-Rohan lowers the phone. Sandeep laughs and sets the second lamp on the ledge. The family settles into the temporary arrangement without making a production of it.
+Rohan lowers the phone. Sandeep's lamp gives the front window a steadier light. The people who are there settle into the temporary arrangement without making a production of it.
 
 The darkness makes ordinary sounds travel farther. A gate clicks shut. Someone moves a chair. A pressure pump starts somewhere beyond the lane, then stops. The houses are still separate, each with its own evening, but for a few minutes the verandas are visible to one another.
 
@@ -5153,7 +5181,11 @@ He takes a sip of water.
 
 I laugh. His phone is on the table beside the lamp, unused. The lane carries on around us, with the same small sounds and pauses that had been there before the lights went out.
 
-A little later, the electricity returns. The fan starts with a low mechanical hum. The lights come back in the houses one by one, not all at once. The verandas become ordinary again. Kabir's bus shadow disappears. Rohan's phone screen goes dark. Meera picks up her lamp and takes it inside. Devika opens her book at the marked page. Ananya calls the children back from the doorway.
+A little later, the electricity returns. The fan starts with a low mechanical hum. The lights come back in the houses one by one, not all at once. The verandas become ordinary again.
+
+**Attendance gate:** Include the following return beats only for residents whose earlier actions were included.
+
+Kabir's bus shadow disappears. Rohan's phone screen goes dark. Meera picks up her lamp and takes it inside. Devika opens her book at the marked page. Ananya calls the children back from the doorway.
 
 Ajji lifts the empty tumbler.
 
@@ -5169,7 +5201,7 @@ The power cut has not changed anyone's plans. Nobody has become closer because t
 
 When I go inside, the lamp is still on the table. Ajji tells me to switch it off before I forget. I do.
 
-**Continuity and consequence:** This is a one-off atmospheric scene, not a recurring power-outage event or new simulation system. Residents appear only when already known to Candy and naturally present. The C2-20 callback is conditional on actual attendance; the scene must not grant that memory otherwise. No repair, emergency, new relationship flag, household duty, group event or player task is created.
+**Continuity and consequence:** This is a one-off atmospheric scene, not a recurring power-outage event or new simulation system. Every named resident is gated independently by prior acquaintance and natural presence; one family member's presence never implies another's. Child dialogue is included only when Candy has met the child and the child is naturally present. The C2-20 callback is conditional on actual attendance; the scene must not grant that memory otherwise. No repair, emergency, new relationship flag, household duty, group event or player task is created.
 
 ---
 
@@ -6924,7 +6956,7 @@ If Kiran showed me the reply to the paving report, I remember that it had been a
 
 **C2-64 power-cut callback — include only if Candy attended C2-64; otherwise omit this paragraph:**
 
-If I sat on the veranda during the brief power cut, I remember the small lights appearing across the lane and the conversations that carried between the houses. Kabir's shadow bus crossed a wall, someone put a book aside, and the evening carried on without turning the outage into an event. When the power returned, everyone went back to their own plans.
+If I sat on the veranda during the brief power cut, I remember the small lights appearing across the lane and a few voices crossing between the houses. The evening carried on without turning the outage into an event, and when the power returned, everyone went back to their own plans.
 
 If I visited Ananya for the client-room follow-up, I remember that the client tried moving the chair before waiting for a finished drawing. The route became easier to use, but the corner still needed a lighting check. Ananya left that next decision with the people who live in the room; the project was not finished just because one adjustment helped.
 
