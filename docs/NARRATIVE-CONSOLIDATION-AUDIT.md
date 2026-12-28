@@ -833,3 +833,7 @@ The rainy-route scene was revised to replace repeated safety/diagnosis caveats w
 ## C2-12 resident-presence continuity correction — 28 December 2026
 
 A follow-through audit found that C2-12's lead rule was correct but some opening descriptions and paired exchanges still implicitly placed Ananya, Meera or Devika in the square when they might not be eligible. The scene now gates each resident description and paired exchange on both acquaintance and actual presence, and explicitly keeps household-memory callbacks separate from current attendance. All resident-led discussion and outcomes are omitted when no eligible resident is present; Candy's private choice remains private. No new choice, flag, scene or attendance requirement is added.
+
+## C2-12 lead-priority clarification — 28 December 2026
+
+The scene now states its lead priority explicitly (Ananya, then Meera, then Devika) while retaining the met-and-present eligibility rule. The no-eligible-resident path omits resident-present narration as well as dialogue; it cannot inherit a group discussion or outcome.
