@@ -2474,100 +2474,63 @@ The scene ends with a document that is clearer but not final. Devika has not bec
 **Cast:** Kiran; Candy. Deepa and Kabir are not assumed to be present.  
 **Mainline role:** Establish Kiran's working boundary before the later report in C2-21. The scene is about how he thinks, not an invitation to use him as an on-demand inspector.
 
-Kiran has a folded site plan on the table. It is not a plan of the square; it is work he has brought home and is checking before sending it to a client. A ruler lies beside the paper. His phone is face down, though it vibrates once against the table.
+Kiran has a folded site plan on the table, a ruler beside it. He is checking work for a client before a site visit tomorrow. His phone vibrates once, face down.
 
 He notices Candy looking at the drawing.
 
 **KIRAN:** Not the square. This one is for a site visit tomorrow.
 
-He turns the page so Candy can see a small mark near the edge. He explains that a client has asked whether a surface change is cosmetic or whether it points to something underneath. The photograph they sent is clear enough to show the surface, but not enough to show the cause.
+He turns the page. A small mark near the edge shows where a client noticed a surface change. The photograph is clear enough to show the change, but not its cause.
 
 **KIRAN:** A photograph can tell me where to look. It can't always tell me what I'm looking at.
 
-He says people often want a quick answer because they are worried about the cost or the time involved. He understands that. But a confident guess can create a worse problem if someone treats it as an inspection.
+The client wants to know whether the change is cosmetic so they can decide whether to postpone work. Kiran understands the pressure to give a quick answer, but a confident guess could be repeated as an assurance that the surface is safe.
 
 **CANDY:** Can't you usually tell from experience?
 
 **KIRAN:** Experience helps me know what questions to ask. It doesn't make the missing information appear.
 
-He distinguishes three things that are often blurred together: noticing a concern, making a preliminary observation and carrying out a professional inspection. A neighbour can record the location and what was actually seen, then report it without testing the surface or disturbing it. The responsible person decides what qualified inspection is needed before anyone makes a reliable statement about repair.
+He separates noticing a concern, making a preliminary observation and carrying out a professional inspection. A neighbour can record where something was seen and what happened. That is not the same as testing the surface, identifying the cause or deciding what repair is needed. The responsible person must arrange whatever qualified inspection the issue requires.
 
-He has seen a friendly comment turn into a promise. Someone asks whether he can look at a problem; he offers to say what it resembles, and later hears that he has supposedly agreed to fix it.
+Kiran has learned this boundary through awkward conversations. Someone asks him to look at a problem; he offers an observation, then later hears that he supposedly agreed to fix it. He does not blame people for wanting certainty, but he has to correct the promise before it grows.
 
-**KIRAN:** I don't blame them for wanting a clear answer. I do have to correct the sentence before it becomes a promise I never made.
+He points to an arrow on the plan. It records the direction water was seen moving. It does not identify where the water began.
 
-He puts the ruler down and looks at the drawing again. He likes the part of his work where measurements and questions make a problem understandable. He does not enjoy being expected to know the answer before he has seen the site.
+**KIRAN:** If I draw the arrow too confidently, people may think I've found the source. I haven't. I've recorded what was visible.
 
-**CANDY:** So the useful thing is to report what happened, not guess at the cause.
+I study the mark.
 
-**KIRAN:** Exactly. A report helps the responsible person decide what inspection is needed. It doesn't replace that inspection.
+**CANDY:** It shows where the water was moving, not where it started.
 
-He says he likes understanding why something behaves the way it does. The part he dislikes is pretending he knows before he has checked. He would rather explain a limit than give someone a confident answer that sends them towards the wrong repair.
+Kiran nods. The surface is uneven too, but neither detail proves the cause. The useful first question is what someone actually saw, and when. The next question belongs to whoever is qualified to inspect it.
 
-He folds the drawing again. The phone vibrates a second time. He checks the message, makes a short note and puts it away.
+His phone vibrates again. The client has repeated the request for confirmation that the change is only cosmetic. Kiran reads the message, opens a reply and types that it is probably superficial. He looks at the photograph once more, then deletes the sentence.
 
-He opens the site plan once more and points to a small arrow near the edge. It marks the direction from which water was seen moving. The arrow does not say where the water began. It only records where someone noticed it.
+**KIRAN:** “Probably” is the word that gets repeated as “he said it was fine.”
 
-**KIRAN:** If I draw the arrow too confidently, people may think I have found the source. I haven't. I have recorded what was visible.
-
-I study the arrow on the plan.
-
-**CANDY:** It shows that water was seen moving towards the edge. It doesn't tell us where it began.
-
-Kiran nods. The surface is uneven too, but neither observation proves the cause. He says the first useful question is often not "what is broken?" but "what exactly did someone see, and when?"
-
-The next question belongs to the person qualified to inspect the issue. A neighbour can report a concern without becoming an investigator.
-
-Candy asks whether people find that answer frustrating.
-
-**KIRAN:** Of course. They want to know whether they can use the place safely. I want to give them an answer. I just don't want to give them one that sounds certain and turns out to be wrong.
-
-He says he has learned to explain the boundary before anyone assumes he has taken responsibility. It can feel awkward, especially when the person is asking because they trust him. He does not want to punish that trust. He wants to keep it by being accurate.
-
-The phone vibrates again. Kiran turns it over and reads the message. It is a follow-up from the client. They have asked whether he can simply confirm that the surface is cosmetic so they can decide whether to postpone the work.
-
-He reads it once more, then opens the reply field.
-
-**CANDY:** They're asking the same question again?
-
-**KIRAN:** They're trying to make a decision with the information they have. I understand why. But repeating the question doesn't give me a better photograph.
-
-He types a sentence, pauses, and deletes it. The first version says that the change is probably superficial. He looks at the photograph again, then shakes his head.
-
-**KIRAN:** "Probably" is the word that gets repeated as "he said it was fine."
-
-He starts again. He writes that the photograph shows a visible surface change, but does not establish its cause or whether any underlying issue is present. He can discuss a site visit and the scope of an inspection separately; he cannot certify the condition from the image. He reads the message aloud, not to ask Candy to approve it, but to hear whether it says more than he knows.
+He writes again: the photograph shows a visible surface change, but does not establish its cause or whether an underlying issue is present. He can discuss a site visit and the scope of an inspection separately; he cannot certify the condition from an image. He reads the reply aloud, checking that it claims no more than he knows.
 
 **CANDY:** It sounds less reassuring than the answer they wanted.
 
 **KIRAN:** It is less reassuring than a guess. It is more useful than one.
 
-He sends it. There is no dramatic relief afterwards. The message is delivered; the question remains open until someone with the right responsibility can inspect the place. Kiran puts the phone down and returns to the drawing.
-
-He explains that a professional boundary is not a way to avoid helping. It is a way to make sure the help offered is real. If he can inspect something, he will say what the inspection covers. If he can only make an observation, he will call it an observation. If the issue belongs to another specialist, he will say that too.
+He sends it. The question remains open until someone with the right responsibility can inspect the site. Kiran says a boundary is not a way to avoid helping. It makes the help accurate: he will describe an observation as an observation, explain what an inspection covers if he carries one out, and refer the issue elsewhere when it belongs to another specialist.
 
 **KIRAN:** People can decide what to do with an honest limit. They can't make a good decision with a promise I had no basis to give.
 
-He does not ask Candy to remember the wording or repeat it to anyone. It is simply how Kiran handles his work, even when a short answer would be easier.
+He does not ask Candy to remember the wording or repeat it to anyone. He closes the plan and puts it beside his work bag.
 
-He closes the plan and leaves it beside his work bag.
+I tell him I've mostly been passing through the square. I haven't noticed anything I could describe confidently.
 
-I tell him I've mostly been passing through the square. I haven't noticed anything that I could describe confidently.
-
-Kiran accepts that without asking me to monitor the place. If I do notice something later, I can describe what I saw and when; I do not need to investigate it.
-
-He says he has no wish to make the residents afraid of using the square. A visible concern should be reported and assessed, but ordinary use should continue unless the responsible person says otherwise. He does not want a loose stone to become a rumour that the whole path is unsafe.
+Kiran accepts that without asking me to monitor the place. If I notice something later, I can say what I saw and when; I do not need to investigate it. He has no wish to make residents afraid to use the square. A concern should be reported and assessed, but ordinary use should continue unless the responsible person says otherwise.
 
 **KIRAN:** The point is to be careful about what we know, not to make people afraid of what we don't.
 
-The scene establishes how he will respond later when a specific photograph is sent to him. He can explain what is visible, but he will not claim to have inspected or repaired anything until that has actually happened.
-
-Kiran returns to his site plan. The workday has not ended just because he is home, but he is beginning to put it away. He tells Candy he can ask him a question if he is genuinely curious, but he does not want the square to become a second job.
+He returns to his site plan. The workday has not ended just because he is home, but he is beginning to put it away. He tells Candy he can ask a question if he is genuinely curious; he does not want the square to become a second job.
 
 **Continuity and consequence:** This scene integrates the earlier C2-03 source material; do not schedule it separately. It creates no inspection, repair, maintenance rota or professional approval. C2-21 remains a later, distinct application of this boundary to a reported paving concern.
 
 ---
-
 ## C2-45 — The time they can actually give
 
 **First-meeting recovery:** If Candy has not met Kavitha and/or Sandeep, introduce only the unfamiliar adult before the work conversation begins. If both are unfamiliar, Kavitha says, **KAVITHA:** I'm Kavitha, Rohan and Tara's mother. Rohan mentioned you were staying with your grandparents. Sandeep adds, **SANDEEP:** I'm Sandeep. We've crossed paths, but I don't think we've properly met. Record the ordinary first-meeting memories in their existing resident acquaintance records; do not create a new romance route or persistent route flag. If Candy already knows one adult, only the other introduces themself.
