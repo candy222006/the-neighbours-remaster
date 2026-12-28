@@ -22,6 +22,7 @@ async function loadTypeScript(path) {
 
 const places = await loadTypeScript('../src/world/places.ts');
 const world = await loadTypeScript('../src/world/daily-loop.ts');
+const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
 
 test('town registry has unique stable IDs and identifies the six principal homes and enterable destinations', () => {
   const ids = places.townLocations.map(place => place.id);
@@ -109,4 +110,16 @@ test('free-roam map exposes every registered open area as a zero-time destinatio
   assert.match(handler, /selectedOpenArea\.id !== currentLocationId\(\)/);
   assert.match(handler, /state\.world = travelToPlace\(state\.world, selectedOpenArea\.id\)/);
   assert.match(handler, /save\(true\);[\s\S]*?renderDailyLife\(\)/);
+});
+
+
+test('completed neighbourhood lane clean-up becomes visible in the daily place and town-map descriptions', () => {
+  const before = places.getTownLocationDescription('lane', []);
+  const after = places.getTownLocationDescription('lane', ['ananya-lane-cleanup-complete']);
+  assert.notEqual(after, before);
+  assert.match(after, /Saturday clean-up/);
+  assert.match(after, /loose branches have been gathered/);
+  assert.equal(places.getTownLocationDescription('square', ['ananya-lane-cleanup-complete']), places.getTownLocation('square').description);
+  assert.match(main, /getTownLocationDescription\(selected\.id, state\.flags\)/);
+  assert.match(main, /getTownLocationDescription\(place\.id, state\.flags\)/);
 });

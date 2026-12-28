@@ -45,7 +45,7 @@ import { getAvailableCookingChoiceFlags, prepareCookingChoice } from './world/ki
 import { getPrivateTimeSummary, recordPrivateTimeSession, retainPrivateTimeState } from './world/private-time';
 import { getObjectiveStatus, getScheduledObjectivesForDay, retainObjectiveFlags, transitionObjective } from './world/objectives';
 import { OBJECTIVES } from './world/objective-content';
-import { townLocations } from './world/places';
+import { getTownLocationDescription, townLocations } from './world/places';
 import { getNeighbourHome, getNeighbourRoom, type NeighbourHouseId, type NeighbourHomeAction } from './world/neighbour-homes';
 import { beginNeighbourHomeVisit, neighbourHomeActionConsumesTime, neighbourHomeActionRequiresResident, getMissingNeighbourHomeActionResidents, synchronizeNeighbourHomeVisitDay, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, getNeighbourHomeVisitSnapshot, restoreNeighbourHomeVisitSnapshot, getNextNeighbourHomeVisitNumber, normalizeNeighbourHomeVisitNumbers, retainNeighbourHomeCriticalFlags, type NeighbourHomeVisit, type NeighbourHomeVisitNumbers } from './world/neighbour-home-visits';
 import { describeHomeActionOutcome, getHomePlantWaterFlag, getHomeRoom, isHomePlantWateredToday, retainHomeInspectionFlags, retainHomePlantCareFlags } from './world/home-rooms';
@@ -3535,7 +3535,7 @@ function renderTownMap(): void {
   }
   $('#map-location-name').textContent = selected.name;
   $('#map-location-type').textContent = selected.type;
-  $('#map-location-description').textContent = selected.description;
+  $('#map-location-description').textContent = getTownLocationDescription(selected.id, state.flags);
   const selectedPeople = presence.filter(person => person.locationId === selected.id);
   const selectedPresence = selectedPeople.map(person => person.name.split(' ')[0].toUpperCase() + ' · ' + (person.status === 'with-you' ? 'WITH YOU' : person.status === 'busy' ? 'BUSY' : 'AROUND'));
   const selectedOpenNow = state.mode === 'free-roam' ? isPublicPlaceOpen(selected.id, currentWorldPeriod(state.world)) : null;
@@ -3761,7 +3761,7 @@ function renderDailyLife(): void {
   heading.textContent = place.name;
   const description = document.createElement('p');
   const outdoorWeatherDetail = getOutdoorWeatherDetail(place.id, weather.condition);
-  description.textContent = place.description + (outdoorWeatherDetail ? ' ' + outdoorWeatherDetail : '');
+  description.textContent = getTownLocationDescription(place.id, state.flags) + (outdoorWeatherDetail ? ' ' + outdoorWeatherDetail : '');
   currentPlace.append(heading, description);
   const outdoorObservation = getOutdoorObservation(place.id);
   if (outdoorObservation) {
