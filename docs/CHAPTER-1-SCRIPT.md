@@ -1905,7 +1905,7 @@ The voice test contained a contradictory assertion: it rejected the guide-approv
 
 ## Speaker attribution after choice consolidation — 29 December 2026
 
-The Meera greeting, both Devika introduction exchanges and the Friday Appa call now use separate Candy-speaker response beats. NPC dialogue remains attributed to the NPC, and Candy's continuous reply is displayed as Candy rather than being embedded under the other character's speaker label. These four added response beats increase the runtime scene-key count from 262 to 266; each sits on an existing route and has explicit day/period metadata. Regression tests check the speaker, response text and unchanged destination chain.
+The Meera greeting, both Devika introduction exchanges and the Friday Appa call use separate Candy-speaker response beats. The Tuesday shopkeeper directions also have their own Shopkeeper-speaker beat after Candy's reply. NPC dialogue remains attributed to the NPC, and Candy's continuous replies are displayed as Candy rather than embedded under another character's speaker label. These five added speaker-attributed beats increase the runtime scene-key count from 262 to 267; each sits on an existing route and has explicit day/period metadata. Regression tests check the speakers, response text and destination chains.
 
 ## Tea-stall regulars voice pass — 29 December 2026
 
