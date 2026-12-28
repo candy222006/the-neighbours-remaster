@@ -46,7 +46,7 @@ export const chapterOneStory: Story = {
     text: "I say I want to be there for the ordinary parts too, not just the meals and the one outing everyone plans because I am visiting. Amma nods. 'Then do not try to make every evening special. Sit with them when nothing particular is happening. They will like that.'"
   },
   'prologue-motivation-neighbourhood': {
-    speaker: 'Candy',
+    speaker: 'Narration',
     day: 'MONDAY',
     period: 'MORNING',
     background: 'bedroom',
@@ -54,7 +54,7 @@ export const chapterOneStory: Story = {
     text: '“I remember bits of the place, but I do not know what has changed or who lives there now. I would like to find out without being shown everything in one afternoon.” Nandini smiles. “Ajja will give you directions to one shop and consider the tour complete. You will have to discover the rest yourself.”',
   },
   'prologue-motivation-rhythm': {
-    speaker: 'Candy',
+    speaker: 'Narration',
     day: 'MONDAY',
     period: 'MORNING',
     background: 'bedroom',
@@ -98,7 +98,7 @@ export const chapterOneStory: Story = {
     ]
   },
   'warm-reply': {
-    speaker: 'Candy',
+    speaker: 'Narration',
     day: 'MONDAY',
     period: 'AFTERNOON',
     background: 'veranda',
@@ -469,7 +469,7 @@ export const chapterOneStory: Story = {
     text: "sari, svalpa nadedaadidare saaku. Uru nidhanavagi parichaya agutte. The sun wasn't too strong, was it? You remembered to carry water? Good. nale marukattege hogbeku. If you’re free, you can come with me. No pressure; I have the list either way."
   },
   'tuesday-later': {
-    speaker: 'Saraswathi',
+    speaker: 'Narration',
     day: 'TUESDAY',
     period: 'MORNING',
     background: 'living-room',
@@ -1821,7 +1821,7 @@ export const chapterOneStory: Story = {
   },
 
   'friday-call-nandini': {
-    speaker: 'Nandini',
+    speaker: 'Narration',
     background: 'living-room',
     day: 'FRIDAY',
     period: 'NIGHT',
@@ -1832,7 +1832,7 @@ export const chapterOneStory: Story = {
     ]
   },
   'friday-nandini-course': {
-    speaker: 'Nandini',
+    speaker: 'Narration',
     background: 'living-room',
     day: 'FRIDAY',
     period: 'NIGHT',
@@ -1840,7 +1840,7 @@ export const chapterOneStory: Story = {
     text: `“Nothing dramatic. I found a short design course that starts tomorrow, but I have not enrolled. I keep thinking I will decide when the week is less busy, which is not exactly a decision.” She explains that work and family errands keep taking the available hours. I tell her she could try one session before deciding whether it deserves a place in her routine. “Look at you giving sensible advice from Ajji's house. Must be the atmosphere.” She does not promise to go, but she opens the course information on her phone before the call ends.`
   },
   'friday-nandini-banter': {
-    speaker: 'Nandini',
+    speaker: 'Narration',
     background: 'living-room',
     day: 'FRIDAY',
     period: 'NIGHT',
@@ -1849,7 +1849,7 @@ export const chapterOneStory: Story = {
   },
 
   'friday-call-arjun': {
-    speaker: 'Arjun',
+    speaker: 'Narration',
     background: 'living-room',
     day: 'FRIDAY',
     period: 'NIGHT',
@@ -1860,7 +1860,7 @@ export const chapterOneStory: Story = {
     ]
   },
   'friday-call-arjun-settled': {
-    speaker: 'Arjun',
+    speaker: 'Narration',
     background: 'living-room',
     day: 'FRIDAY',
     period: 'NIGHT',
@@ -1868,7 +1868,7 @@ export const chapterOneStory: Story = {
     text: `“Good. Let the place get familiar at its own speed. You don't have to come back with a list of recommendations.” He asks whether Ajja still keeps the newspaper folded on the veranda chair. I tell him yes. “Then some things are clearly under control.” He says he has been busy with work and helping Amma sort out a few things at home, but nothing dramatic. We talk for another minute about ordinary plans before he says he'll let me get back to my evening. “Message if you need anything. Not because you need a reason to call.”`
   },
   'friday-call-arjun-busy': {
-    speaker: 'Arjun',
+    speaker: 'Narration',
     background: 'living-room',
     day: 'FRIDAY',
     period: 'NIGHT',
@@ -1877,7 +1877,7 @@ export const chapterOneStory: Story = {
   },
 
   'friday-call-amma': {
-    speaker: 'Lakshmi',
+    speaker: 'Narration',
     background: 'living-room',
     day: 'FRIDAY',
     period: 'NIGHT',
@@ -1888,7 +1888,7 @@ export const chapterOneStory: Story = {
     ]
   },
   'friday-amma-her-day': {
-    speaker: 'Lakshmi',
+    speaker: 'Narration',
     background: 'living-room',
     day: 'FRIDAY',
     period: 'NIGHT',
@@ -1896,7 +1896,7 @@ export const chapterOneStory: Story = {
     text: `Amma looks briefly surprised by the question. “What I have been doing? Same things, mostly.” She tells me she has started taking a short evening walk with a neighbour when the weather allows, though she still finds reasons to skip it. She has also been trying a new recipe that Nandini keeps rating like a television judge. “Apparently the first attempt was a six. The second was a seven and a half. I told her she can cook next time.” She laughs, and for a moment the call feels less like a check-in and more like sitting at the dining table together.`
   },
   'friday-amma-room': {
-    speaker: 'Lakshmi',
+    speaker: 'Narration',
     background: 'living-room',
     day: 'FRIDAY',
     period: 'NIGHT',
@@ -1905,7 +1905,7 @@ export const chapterOneStory: Story = {
   },
 
   'friday-call-appa': {
-    speaker: 'Raghav',
+    speaker: 'Narration',
     background: 'living-room',
     day: 'FRIDAY',
     period: 'NIGHT',
@@ -2318,7 +2318,7 @@ export const chapterOneStory: Story = {
   },
 
   'friday-nandini-course-talk': {
-    speaker: 'Nandini',
+    speaker: 'Narration',
     background: 'living-room',
     day: 'FRIDAY',
     period: 'NIGHT',
@@ -2330,7 +2330,7 @@ export const chapterOneStory: Story = {
   },
 
   'friday-nandini-course-interest': {
-    speaker: 'Nandini',
+    speaker: 'Narration',
     background: 'living-room',
     day: 'FRIDAY',
     period: 'NIGHT',
@@ -2339,7 +2339,7 @@ export const chapterOneStory: Story = {
   },
 
   'friday-nandini-course-plan': {
-    speaker: 'Nandini',
+    speaker: 'Narration',
     background: 'living-room',
     day: 'FRIDAY',
     period: 'NIGHT',
@@ -2348,7 +2348,7 @@ export const chapterOneStory: Story = {
   },
 
   'friday-nandini-room-tour': {
-    speaker: 'Nandini',
+    speaker: 'Narration',
     background: 'living-room',
     day: 'FRIDAY',
     period: 'NIGHT',
@@ -2357,7 +2357,7 @@ export const chapterOneStory: Story = {
   },
 
   'friday-amma-walk': {
-    speaker: 'Lakshmi',
+    speaker: 'Narration',
     background: 'living-room',
     day: 'FRIDAY',
     period: 'NIGHT',
@@ -2366,7 +2366,7 @@ export const chapterOneStory: Story = {
   },
 
   'friday-amma-room-detail': {
-    speaker: 'Lakshmi',
+    speaker: 'Narration',
     background: 'living-room',
     day: 'FRIDAY',
     period: 'NIGHT',
