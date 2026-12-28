@@ -333,7 +333,7 @@ Merged PR #101 (`672f4c811c88f580d72bff6b0453dfe3e5114b49`) adds contextual Kann
 - [x] Notification centre with unread message/feed indicators and routes into relevant apps.
 - [x] Camera view that captures the current authored scene context as an in-game photo-memory record.
 - [x] Gallery that restores saved in-game photo moments across sessions.
-- [ ] Family message threads and richer private conversation history.
+- [x] Family message threads and persistent private conversation history (daily Amma/Akka check-ins, saved reply choices, read state and earlier-message archive are integrated in the Private Messages view).
 - [~] Dedicated family Calls app and persisted call history (PR #292 merged 28 December 2026); broader authored voice/video-call experiences remain outstanding.
 - [ ] Editable reminders and actionable player-created calendar entries.
 - [ ] More utility apps and media features only when they have meaningful interactions.
