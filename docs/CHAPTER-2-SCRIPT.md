@@ -2813,23 +2813,7 @@ She turns the page towards him and asks what he would need to know before decidi
 
 Sandeep says he can understand that. A route plan is useful until the road changes; then the person looking at the road has to tell him what the plan missed. Kavitha says the comparison is not perfect, but she lets him have it. He smiles and returns to his tea.
 
-Kavitha turns the lesson plan back towards herself. One of the photographs is slightly darker than the others, and she has marked it with a question rather than a label. She says she wants the students to describe what they can actually see before they try to name the plant or explain why it is growing there. If they begin with the answer, they may only notice details that support it.
 
-**SANDEEP:** So they have to look before they decide.
-
-**KAVITHA:** They have to look, and then say what they still don't know.
-
-He studies the photograph again. The leaves are clear, but the ground around them is mostly hidden. He asks whether that makes the example less useful.
-
-Kavitha says it makes it useful for a different question. The students can describe the leaf shape and the direction of the light, but they cannot infer the soil from a photograph that does not show it. She wants them to recognise the limit without treating the whole observation as a failure.
-
-Sandeep points to the second image. It shows a similar plant from farther away, with more of the ground visible but less detail in the leaves. He says the two photographs answer different questions. Kavitha nods and writes that in the margin. She had been thinking of choosing one image as the clearer example; now she is considering showing both and asking what each one allows the class to notice.
-
-**KAVITHA:** I don't want them to think the first picture is wrong just because it leaves something out.
-
-**SANDEEP:** Same with a route. A map can be right about the road and still leave out what the driver can see.
-
-She gives him a look that says he has returned to his favourite comparison. He accepts it with a small smile and lifts his tea before she can point out another flaw in it.
 
 Kavitha says the lesson will work better if she leaves a little room for the students to disagree about what the pictures show. She does not need every answer to arrive in the same order. She only needs to keep the discussion tied to evidence rather than letting the loudest explanation become the class answer.
 
