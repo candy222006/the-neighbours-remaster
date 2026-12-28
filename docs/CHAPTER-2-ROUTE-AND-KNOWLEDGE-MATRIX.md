@@ -1,3 +1,11 @@
+## C2-71 single-resident outcome — 29 December 2026
+
+When exactly one eligible resident is present, that person reports the matched C2-28 outcome as an agreement already reached through ordinary conversations. Do not stage the disagreement, passerby exchange or lines/actions from a second resident. The observation sentence remains neutral across attendance states.
+
+Arithmetic route estimate after the latest +1-word player-facing change: **72,040 / 72,091 / 72,242**; not a fresh parser run.
+
+---
+
 ## C2-71 attendance contract — 29 December 2026
 
 Eligible participants: Ananya, Meera, Devika and Deepa, only if already known and naturally present. Two or more use the full group review; exactly one reports the already-reached temporary decision without implying another resident is present; none means Candy-only observation with no claimed knowledge of the residents' decision. The final exit/reflection follows the same presence state.
