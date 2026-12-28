@@ -28,7 +28,7 @@ test('workspace task search includes unlocked projects and the current paid Work
     { id: 'organise', title: 'Organise files', description: 'Sort the project folder', completionFlag: 'computer-task-organise' },
     { id: 'locked', title: 'Locked task', description: 'Not yet available', completionFlag: 'computer-task-locked', requiresFlag: 'met-meera' }
   ];
-  const items = workspace.getWorkspaceTaskSearchItems(tasks, ['computer-task-organise'], { id: 'proofread', title: 'Proofread a notice', description: 'Check spelling and punctuation', payout: 80 }, 'freelance-work-completed:12');
+  const items = workspace.getWorkspaceTaskSearchItems(tasks, ['computer-task-organise', 'freelance-work-completed:12'], { id: 'proofread', title: 'Proofread a notice', description: 'Check spelling and punctuation', payout: 80 }, 'freelance-work-completed:12');
   assert.deepEqual(items.map(item => item.id), ['project-task:organise', 'work-task:proofread']);
   assert.equal(items[0].appId, 'projects');
   assert.match(items[0].detail, /Completed/);
