@@ -1,3 +1,19 @@
+## Seven-choice payoff and recovery-chain audit — 28 December 2026
+
+A second pass checked the seven major choices against their later callbacks and the relevant first-meeting/knowledge recovery paths. This was a continuity audit, not a prose-expansion pass.
+
+- **C2-01 → C2-12 → C2-14:** the opening choice is carried forward only when an eligible resident-led conversation actually occurred. A Candy-only opening or missed scene does not become resident knowledge; C2-12's four outcomes and the closing reflection remain distinct.
+- **C2-28 → C2-14:** the Sunday afternoon choice has four matched closing callbacks. The morning segment remains optional and does not gate the afternoon review.
+- **C2-43 → C2-22:** each of the four wording priorities has one corresponding written-note outcome. If C2-43 was missed, the notice remains independently understandable and does not invent a prior conversation with Devika.
+- **C2-47 → C2-14:** each of the four editorial choices has one matching memory. The passer-by image remains private; the permission possibility is not treated as consent or a promise to find the person.
+- **C2-58 → C2-26:** the four invitation memories map one-to-one to four short update lines. They do not imply that the group met, that an invitation was sent when it was left unsent, or that a recurring event exists.
+- **C2-60's C2-22 callback:** Isha refers to the noticeboard exchange only when Candy and Isha actually spoke. Merely reading the notice does not create shared knowledge.
+- **Meera's recovery chain:** C2-17, C2-59 and C2-47 provide successive public introductions; C2-61 is skipped while Meera remains unknown. Each recovery is self-contained and does not replay an introduction after the meeting flag exists.
+
+**Decision:** no contradictory choice/callback pairing or unsupported knowledge claim was found in these audited paths. No screenplay change was warranted. The selected-path duration target remains unmet; this audit does not certify runtime or full runtime integration. Chapter Two only; no systems or Chapter Three work.
+
+---
+
 ## C2-16 / C2-52 / C2-54 / C2-56 town-texture audit — 28 December 2026
 
 Reviewed the full scenes after the earlier consolidation passes. They already contain four distinct kinds of lived town interaction, so no additional customer or passer-by material was added:
