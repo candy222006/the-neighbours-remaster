@@ -1,3 +1,11 @@
+## C2-84 physical-state note and three-week wording — 29 December 2026
+
+Aligned C2-84's closing continuity note with both actual retrieval paths: drawer after attending C2-62, bag if C2-62 was missed; both lead to the shelf. Added assertions for the note. Removed remaining stale two-week references from the Chapter Two opening and C2-14 closing reflection, and expanded the chronology regression test.
+
+Current exact-head route count remains pending; historical totals are not to be repeated as current.
+
+---
+
 ## Chapter Two chronology and verification correction — 29 December 2026
 
 Corrected the master screenplay metadata to the actual authored span, Monday 15 June–Monday 6 July 2026 (three weeks), replacing the stale 15–28 June/two-week description. Added a regression assertion.
