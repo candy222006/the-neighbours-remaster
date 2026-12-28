@@ -67,7 +67,7 @@ function damageUnit(state:BattleState, target:BattleUnit, amount:number, owner:n
   let damage=amount;
   if(target.id===0&&state.armour>0){const absorbed=Math.min(state.armour,damage*.55);state.armour-=absorbed;damage-=absorbed;}
   target.hp=Math.max(0,target.hp-damage);
-  if(target.hp<=0){target.alive=false;if(owner===0){state.kills++;state.player.kills++;state.message='OPPONENT ELIMINATED';state.messageTimer=1.7;}else{const killer=state.bots.find(bot=>bot.id===owner);if(killer)killer.kills++;}else if(target.id===0){state.result='eliminated';state.ended=true;state.message='YOU WERE ELIMINATED';state.messageTimer=4;}}
+  if(target.hp<=0){target.alive=false;if(owner===0){state.kills++;state.player.kills++;state.message='OPPONENT ELIMINATED';state.messageTimer=1.7;}else if(target.id===0){state.result='eliminated';state.ended=true;state.message='YOU WERE ELIMINATED';state.messageTimer=4;}else{const killer=state.bots.find(bot=>bot.id===owner);if(killer)killer.kills++;}}
 }
 export function stepBattle(state:BattleState,input:BattleInput,deltaSeconds:number):BattleState{
   if(state.ended)return state;
