@@ -2778,13 +2778,7 @@ Sandeep says he can understand that. A route plan is useful until the road chang
 
 
 
-Kavitha turns the page back towards herself and changes the order of two examples. She says she will begin with the student's photograph rather than the textbook diagram. Sandeep looks at the leaves again.
-
-**SANDEEP:** So the lesson has changed because somebody noticed something.
-
-**KAVITHA:** A little. That's usually enough.
-
-He smiles and moves his tea away from the papers. She thanks him without looking up, still deciding where the new question belongs.
+Kavitha turns the page back towards herself and moves the student's photograph ahead of the textbook diagram. She circles the question in the margin, leaving room for the class to challenge the example rather than treating it as a finished explanation. Sandeep moves his tea away from the papers.
 
 Sandeep's phone lights again. He reads the message, types a short reply and puts it face down. He says his work has been like that all week: a quiet hour can become busy without warning, and a free evening can disappear if something needs his attention. He does not want to say yes to a meeting and then cancel at the last minute.
 
