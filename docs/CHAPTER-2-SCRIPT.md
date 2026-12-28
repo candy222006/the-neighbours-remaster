@@ -1979,27 +1979,9 @@ Tara says the first run was useful, even though it was not perfect. One moment s
 
 She says the residents can keep the current version for one more full run and listen for the same problem in context. If the same thing happens again, they can compare the two observations. If it does not, they will still have learned something about how the space is used.
 
-Tara takes her phone from her bag. She has a short recording from rehearsal, only a few seconds long. She plays it quietly enough that it does not take over the square.
+Tara takes her phone from her bag, checks that the rehearsal note is still saved, then puts it away without replaying the recording. The group has already heard both versions together and kept the one they can work with for now. She will bring that version to the next rehearsal, listen for the transition in context and make another change only if the group finds a specific problem. She does not need another round of private edits before they have played it together again.
 
-**TARA:** I kept changing this transition after everyone left. It sounded fine when I played it alone, but I couldn't tell whether it worked with the rest.
-
-She says the group has a version everyone understands now. It is not perfect, but they have stopped treating every private recording as a new candidate. The question is whether the transition gives everyone enough room when they play it together.
-
-I ask whether she still likes the transition.
-
-Tara listens once more.
-
-**TARA:** I like the idea. I'm still learning whether the timing works for everybody. Those aren't quite the same question.
-
-She says she will bring the current version to the next group rehearsal and let everyone hear it in sequence. If there is a real problem, they can compare it with the earlier version once, then choose what to practise. She does not want another week of messages where every person suggests a different change before they have heard the piece together.
-
-**TARA:** We kept our rehearsal version for now. We'll hear it again with everyone next time. No point changing it five times before we know what the group needs.
-
-She adjusts the strap on her bag and stands. The residents have one real observation to compare with the drawings. Tara has her own unfinished work to return to. Neither has to turn a first attempt into a final answer tonight.
-
-I look once more at the square. The bench is not exactly where it started. The route is still open. The chalk mark is fading. Tomorrow, people may move the bench again for reasons that have nothing to do with the trial. That will not automatically mean the arrangement has failed.
-
-Tara's recording is saved. The residents' observation is still one observation. Both can be useful without becoming a verdict.
+The residents' observation is still one observation. Tara's rehearsal decision is one current version, not a permanent answer. Both can be useful without becoming a verdict.
 
 
 **Continuity and consequence:** Tara's rehearsal decision belongs to her and her group. The scene must not make her responsible for the square or imply that her music-group members attended the trial. The selected response can be recalled in a later rehearsal conversation, but no permanent rehearsal version or neighbourhood decision is locked by Candy's advice.
