@@ -159,3 +159,13 @@ test("C2-84 Ajji's drawer remark follows the C2-62 book location", () => {
   assert.ok(closing.includes("If I missed C2-62, **AJJI:** Good. Now you'll know where to find it."));
   assert.ok(!closing.includes("**AJJI:** Good. It was taking up space in the drawer.\n"));
 });
+
+
+test("route counter uses real whitespace and scene-number escapes in attendance filters", () => {
+  const counter = readFileSync("scripts/count-chapter-two-route.mjs", "utf8");
+  assert.ok(counter.includes(String.raw`/^If C2-\d{2} was missed/`));
+  assert.ok(counter.includes(String.raw`/^If Candy has met .*?,\s*/`));
+  assert.ok(counter.includes(String.raw`/^If Candy attended C2-\d{2}(?: or C2-\d{2})?,\s*/`));
+  assert.ok(!counter.includes(String.raw`\\d`));
+  assert.ok(!counter.includes(String.raw`\\s`));
+});
