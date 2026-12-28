@@ -6625,6 +6625,10 @@ If I saw Kavitha's field notebook, I remember the pressed leaves and the questio
 
 If I heard the residents' final review, I remember that they kept the current temporary arrangement for ordinary use, with the limited C2-28 adjustment retained where applicable. It was not a permanent decision or a new duty.
 
+**C2-83 Meera photo-essay callback — include only if Candy attended C2-83; otherwise omit this paragraph:**
+
+If Meera showed me the folder of monsoon photographs, I remember that she chose to keep the essay private and unfinished for now. The title remained provisional, and she wanted more time to notice what belonged in the sequence.
+
 **C2-72 Appa call callback — include only if Candy attended C2-72; otherwise omit this paragraph:**
 
 If Appa called while I was staying with Ajja and Ajji, I remember that he was glad I had time to settle in. He missed me, but he did not ask me to shorten the visit or make a plan before I was ready.
