@@ -408,3 +408,8 @@ The previous 50,931 / 51,008 / 51,024 differential estimate is **withdrawn**. Th
 ## C2-57 family-call refinement — 28 December 2026
 
 The mainline call keeps its family-specific progression while removing a repeated explanation that Candy need not provide daily reports. Amma's occasional-update preference is stated once; Nandini's course decision and Amma's independent evening walk remain separate personal beats. The possible later visit remains tentative, with no date or planning obligation. No choice count or route gate changes.
+
+
+## C2-23 rainy-route scene refinement — 28 December 2026
+
+C2-23 now gives the Candy-only post-rain observation a more lived-in progression: a passer-by asks about the shallow water, Candy offers only the visible drier route, and he notices the changing atmosphere without turning the moment into a diagnosis or report. The repeated disclaimers have been reduced, and Candy chooses not to photograph the scene simply to turn every observation into evidence. The outcome remains a temporary personal observation; no resident dialogue, safety claim, drainage fault, repair or bench decision is created.
