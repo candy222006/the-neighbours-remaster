@@ -161,6 +161,7 @@ function countRoute(mode) {
   scenes["26"] = c58.b;
 
   let c243Index = 0;
+  let c247Index = 0;
   for (const [id, marker, pattern] of [
     ["01", "MAJOR PLAYER CHOICE — C2-01", /^\\d+\\. \\*\\*/],
     ["43", "CHOICE — What should the draft make clear first?", /^- \\*\\*/],
@@ -170,12 +171,14 @@ function countRoute(mode) {
     const selected = apply(scenes[id], marker, pattern, mode);
     scenes[id] = selected.scene;
     if (id === "43") c243Index = selected.index;
+    if (id === "47") c247Index = selected.index;
   }
 
   // Devika's selected wording emphasis is carried into Isha's later notice review.
   scenes["22"] = apply(
     scenes["22"],
     "C2-43 wording callback — use exactly one path if Candy attended C2-43; otherwise omit this block:",
+    "C2-47 outcome callback — use exactly one path if Candy attended C2-47; otherwise omit this block:",
     /^- \\*\\*/,
     mode,
     c243Index
@@ -202,6 +205,15 @@ function countRoute(mode) {
     "PROLOGUE CONTINUITY — USE ONLY THE RECORDED MOTIVATION",
     /^- /,
     mode
+  ).scene;
+
+  // Meera's selected consent decision is remembered only if Candy attended C2-47.
+  scenes["14"] = apply(
+    scenes["14"],
+    "C2-47 outcome callback — use exactly one path if Candy attended C2-47; otherwise omit this block:",
+    /^- \\*\\*/,
+    mode,
+    c247Index
   ).scene;
 
   // C2-14 remembers only the C2-12 outcome selected above.
@@ -245,7 +257,7 @@ function countRoute(mode) {
     total += words;
     perScene.push({ id: "C2-" + id, words });
   }
-  return { words: total, perScene, selected: { c228: c28.index, c212: c12.index, c243: c243Index, c258: c58.index } };
+  return { words: total, perScene, selected: { c228: c28.index, c212: c12.index, c243: c243Index, c247: c247Index, c258: c58.index } };
 }
 const results = [];
 results.push({
