@@ -6729,6 +6729,14 @@ The room has not changed in any large way. The suitcase is still in the corner. 
 
 I sit down for a few minutes and read another page. I stop when I reach the end of the section, place the bookmark between the pages and return the book to the shelf.
 
+The next page is not urgent. I can read it later, or I can leave the book alone for a few days and come back when I feel like it. I have spent a long time treating unfinished things as if they were evidence that I have failed to do something. This book does not need that kind of attention. It can wait without becoming a problem.
+
+I look at the shelf once more. The book is not hidden, but it is not being displayed for anyone either. It is simply where I can reach it. I think about how the room has remained mostly the same during the visit: the desk, the fan, the suitcase and the drawer that catches if I pull it too quickly. The book is the only thing I have moved because I wanted to, not because somebody asked me to make space.
+
+Downstairs, Ajja turns a page of his newspaper. Ajji is speaking to someone near the kitchen, her voice carrying through the hallway and then fading. The house has not stopped for my small decision. I like that. I can be part of the day without needing the day to revolve around me.
+
+I leave the room with the book on the shelf and the charger in my hand. I have not finished the story, but I know where I will find it when I want to continue.
+
 There is no decision about the next month, no promise to come back on a certain date and no reason to make the small act larger than it is. I have made room for something I want to keep reading. That is enough for this morning.
 
 I leave the book on the shelf when I go downstairs. I do not carry it around as proof that the room has become mine, and I do not put it back in the drawer to remind myself that I am only visiting. It is a book I brought with me, and I can read it whenever I want.
