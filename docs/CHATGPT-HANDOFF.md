@@ -1,3 +1,10 @@
+## Current handoff override — 28 December 2026 (Phase 3 activity consistency)
+
+- **PR #355 merged:** [Make home cooking use purchased pantry ingredients](https://github.com/candy222006/the-neighbours-remaster/pull/355), squash merge `4cfda9b129dcaedc41f480dd88c6a624e32be951`. Exact-head Verify #3011 passed on head `e11f593f5d692c420849d24f8a31afee6a038fbb`: automated tests, story/relationship validation, TypeScript and production build passed.
+- **Cooking integration:** Ravi Stores now stocks eggs, bread and semolina through the existing wallet and daily stock system. Existing omelette, upma and improvised meal choices are ingredient-gated; ingredients are atomically consumed only on confirmation. Empty pantry has a no-time/no-cost return path. Existing choice flags, journal/history and one-period cooking cost are preserved.
+- **Next implementation:** the remaining activity consistency scan found a concrete grooming gap: The Corner Barber services charge the shared wallet and record outcomes but do not consume in-game time. Make each successful barber service explicitly cost one world period, advance time only after payment succeeds, and close the shop if the new period is outside its morning/afternoon/evening opening window. Insufficient-funds or invalid purchases must not advance time. Keep repeat services possible while the shop remains open, and preserve service history/journal and save compatibility. Do not change authored barber dialogue or character art.
+- **Next after grooming:** continue the Phase 3 consistency pass across clothing, boating, shopping and rest. Focus on concrete missing player-facing time/cost/outcome integration only; no broad bug-audit detours. Keep Avi-owned narrative/art untouched and record the next concrete handoff after each job.
+
 ## Current handoff override — 28 December 2026 (Phase 3 cooking and work)
 
 - **PR #351 merged:** [Make town square visits respond to the living world](https://github.com/candy222006/the-neighbours-remaster/pull/351), squash merge `96669993066caadfc456f850469d9728181e1689`. Exact-head Verify #2993 passed.
