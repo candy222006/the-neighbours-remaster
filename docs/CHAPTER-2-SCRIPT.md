@@ -6,9 +6,9 @@
 **Primary thread:** Residents negotiate a practical, sustainable way to care for the shared square and green path.  
 **Design authority:** `GAME-DESIGN.md`, `WORLD-BIBLE.md`, `CHARACTER-BIBLE.md`, the Kannada-English voice guide and the merged long-form campaign proposal.
 
-This chapter is deliberately quieter than an arrival story. It should not manufacture a crisis to justify another three weeks. The change is that Candy now recognises routines, people recognise him, and residents begin making plans in front of him without making him the centre of those plans.
+This chapter is deliberately quieter than an arrival story. It should not manufacture a crisis simply to fill the three-week stay. The change is that Candy now recognises routines, people recognise him, and residents begin making plans in front of him without making him the centre of those plans.
 
-The chapter is a three-week slice, not a promise of two weeks packed with mandatory dialogue. The player should be able to spend days at home, visit one person repeatedly, follow a single thread, or miss several scenes and still reach a coherent ending.
+The chapter is a three-week slice, not a promise of three weeks packed with mandatory dialogue. The player should be able to spend days at home, visit one person repeatedly, follow a single thread, or miss several scenes and still reach a coherent ending.
 
 ---
 
@@ -6968,7 +6968,7 @@ If I sat on the veranda during the brief power cut, I remember the small lights 
 
 If I visited Ananya for the client-room follow-up, I remember that the client tried moving the chair before waiting for a finished drawing. The route became easier to use, but the corner still needed a lighting check. Ananya left that next decision with the people who live in the room; the project was not finished just because one adjustment helped.
 
-I do not need to turn every conversation into a lesson. Some were simply pleasant; others were awkward for a moment and then passed. Some people were busy, while others had time to sit and talk. Nobody has become a different person because I spent two weeks nearby, and I have not become responsible for keeping the town in motion.
+I do not need to turn every conversation into a lesson. Some were simply pleasant; others were awkward for a moment and then passed. Some people were busy, while others had time to sit and talk. Nobody has become a different person because I spent three weeks nearby, and I have not become responsible for keeping the town in motion.
 
 A few things remain unsettled, but that does not make the week unfinished. The people here will keep making their own decisions tomorrow, whether I am there to see them or not. The square may look slightly different next time I pass. The bakery will make another batch. Ajja will decide whether to take the lake path or the other side. Nandini will make her own decisions about what comes next. Meera will choose what to photograph. Devika will return to the work she set aside. Their lives do not wait for a chapter to end.
 
