@@ -334,6 +334,7 @@ console.log(JSON.stringify({
   file,
   requiredEntries: REQUIRED.length,
   majorChoiceCount: 7,
+  excludedOptionalSections: ["C2-04", "C2-13", "C2-41", "C2-63", "C2-28 morning"],
   assumptions: [
     "All 40 required screenplay entries attended; C2-28 afternoon only.",
     "All three eligible residents are known/present at C2-01 and C2-12, so Ananya is the lead in both scenes under the priority rule.",
