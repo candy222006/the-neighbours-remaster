@@ -3,13 +3,13 @@
 ## Current authority and scope
 - Repository source of truth: `candy222006/the-neighbours-remaster`.
 - Active PR #283, “Deepen Chapter Two's family and resident arcs”, remains open, draft and unmerged. Branch: `avi/chapter-two-mainline-expansion-1`. Current PR head: `3b5130642532d797fe16cecf885ca1b91c541379`; base: `912dd4f2667a7a6112468115667c1c9915576d23`.
-- Current `main`: `71a1afe6b9c41988bb7ac49e19528ae7b5311e52`. The story branch is **369 commits ahead and 118 behind**. Do not merge or rebase during the story pass; reconcile divergence only after the story is complete.
+- Current `main`: `1facfc930b97862317ec08a8e3d389b5c1d4a1b3`. The story branch is **386 commits ahead and 121 behind**. Do not merge or rebase during the story pass; reconcile divergence only after the story is complete.
 - Chapter Two is the only active story chapter. Do not start Chapter Three, systems work or Mira's feature review. Do not coordinate with Mira unless she communicates first.
 - Candy does not want interim builds or playtests; he will play when the game is complete and the APK is being compiled.
 
 ## Latest screenplay and verification
 - Latest route-bearing screenplay commit: `b40ef022132485af84f9d2ae258ce4d4c973d1b1`.
-- Latest handoff/status documentation commit: `3b5130642532d797fe16cecf885ca1b91c541379`.
+- Latest handoff/status documentation commit: `304d3907d376c0da0dd84587818bc45729fa21a9`.
 - Verify game run **#2808** passed on the route-bearing screenplay commit: story/relationship validation passed, **707/707 tests passed**, TypeScript check passed and Vite production build passed. Later documentation-only updates are on the current PR head; exact-current-head CI is still pending.
 - Corrected selected-path output: **56,951 shortest / 57,012 representative / 57,139 longest player-facing words**, across 40 required mainline entries and seven major choices. The parser excludes **15 first-meeting recovery blocks / 866 author-only words** and **one household-memory catalogue / 40 author-only words**.
 - The counter jointly matches C2-01/C2-12, C2-12/C2-14, C2-28/C2-14, C2-43/C2-22, C2-47/C2-14 and C2-58/C2-26 choice/callback paths; C2-60 is independent. It assumes all three eligible residents are known/present at C2-01/C2-12, so Ananya leads both. It counts one C2-57 prologue-motivation callback when that flag exists.
