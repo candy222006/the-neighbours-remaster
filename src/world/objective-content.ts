@@ -9,6 +9,7 @@ export const OBJECTIVES: ObjectiveDefinition[] = [
     source: 'phone-private:ananya',
     timing: 'SATURDAY, 20 JUNE · MORNING · THE NEIGHBOURHOOD LANE',
     nextStep: 'Go to the lane on Saturday morning and join the neighbours.',
+    locationId: 'lane',
     requiredFlags: ['met-ananya'],
     availableFromDay: 1,
     expiresAfterDay: 12,
