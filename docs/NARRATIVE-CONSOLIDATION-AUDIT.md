@@ -828,3 +828,8 @@ The family call was tightened to avoid repeating the same reassurance that Candy
 ## C2-23 rainy-route scene refinement — 28 December 2026
 
 The rainy-route scene was revised to replace repeated safety/diagnosis caveats with a more natural sequence: a passer-by asks about the water, Candy identifies only the visibly drier route, and the scene follows the weather and ordinary movement around the square. Candy chooses not to turn the moment into a photograph or report. The scene remains Candy-only and creates no technical conclusion, repair, resident agreement or player duty.
+
+
+## C2-12 resident-presence continuity correction — 28 December 2026
+
+A follow-through audit found that C2-12's lead rule was correct but some opening descriptions and paired exchanges still implicitly placed Ananya, Meera or Devika in the square when they might not be eligible. The scene now gates each resident description and paired exchange on both acquaintance and actual presence, and explicitly keeps household-memory callbacks separate from current attendance. All resident-led discussion and outcomes are omitted when no eligible resident is present; Candy's private choice remains private. No new choice, flag, scene or attendance requirement is added.
