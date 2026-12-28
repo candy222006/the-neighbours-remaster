@@ -4700,12 +4700,12 @@ There are still things nobody has settled. That does not make the week unfinishe
 
 The house is quiet. I can hear movement from the kitchen and the faint sound of the newspaper being folded. There is no ceremony to mark the date. The calendar has moved forward, and the ordinary day has begun.
 
-**MAJOR PLAYER CHOICE — C2-14**
+**CHAPTER-CLOSE ACKNOWLEDGEMENT — C2-14**
 
 - **Let the week settle before moving on.**  
   I let the date change without pretending everything is finished. The square will keep being used, and the people here will keep making small decisions. I can carry the moments that mattered without deciding what they all have to mean.
 
-The choice acknowledges the transition and completes Chapter Two. It does not award a relationship change or imply that every optional encounter happened.
+This is a single closing acknowledgement, not a branching decision or an additional major player choice. It completes Chapter Two without awarding a relationship change or implying that every optional encounter happened.
 
 **Continuity:** C2-14 is a date-boundary transition that occurs once the world moves beyond Sunday 28 June 2026. It does not consume another daily period. The shared-space reflection must follow the flags actually recorded. Personal callbacks for Meera, Devika and Ananya appear only when the relevant acquaintance and arc flags are present. Do not claim Candy attended an optional scene or witnessed an outcome that was not recorded.
 
