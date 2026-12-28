@@ -32,6 +32,9 @@ test('Week One closing narration trusts concrete details instead of explaining t
   assert.doesNotMatch(story['sunday-end'].text, /it feels like a beginning|this is the beginning/i);
   assert.match(story['saturday-end'].text, /watering rota|steel tumbler|soil/i);
   assert.match(story['sunday-end'].text, /newspaper|rain tree|curtain/i);
+  assert.match(story['sunday-end'].text, /Tomorrow the lane will start again, whether I join it or not/i);
+  assert.match(story['sunday-end'].text, /There will be more ordinary days here/i);
+  assert.doesNotMatch(story['sunday-end'].text, /without waiting for me|I leave tomorrow/i);
 });
 
 test('Sunday personal follow-ups deepen all three neighbour routes without leaving the week', () => {
