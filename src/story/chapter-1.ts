@@ -491,10 +491,7 @@ export const chapterOneStory: Story = {
     period: 'MORNING',
     background: 'shop',
     text: 'oohoo, raav avara mommaganaa? chikkavaniddaga biscuit dabbigalannee nodtidde! Still the same, ah?',
-    choices: [
-      { label: '“That still sounds like me.”', next: 'tuesday-shop-chat' },
-      { label: '“nimage innu nenapideya?” (You still remember?)', next: 'tuesday-shop-chat' }
-    ]
+    next: 'tuesday-shop-chat'
   },
   'tuesday-shop-chat': {
     speaker: 'Candy',
@@ -610,11 +607,8 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'WEDNESDAY',
     period: 'MORNING',
-    text: 'Hi. ninu hosadagi bandidiya? ee kade modalu nodida nenapilla. I don’t think we’ve met.',
-    choices: [
-      { label: '“I’m staying with Srinivasa and Saraswathi.”', next: 'wednesday-meera-work' },
-      { label: '“howdu, kelavu dinagala hinde bande.” (Yes, I arrived a few days ago.)', next: 'wednesday-meera-work' }
-    ]
+    text: 'Hi. ninu hosadagi bandidiya? ee kade modalu nodida nenapilla. I don’t think we’ve met. I tell her I’m staying with Srinivasa and Saraswathi for a few weeks. “Howdu, kelavu dinagala hinde bande.”',
+    next: 'wednesday-meera-work'
   },
   'wednesday-meera-wait': {
     speaker: 'Meera',
@@ -795,11 +789,8 @@ export const chapterOneStory: Story = {
     background: 'market-street',
     day: 'THURSDAY',
     period: 'MORNING',
-    text: 'ayyo, nanna phail! Thank you. I was wondering where I’d put it. She checks the papers quickly, then looks up. “At least the rain has not managed to reorganise my entire morning.”',
-    choices: [
-      { label: '“It looked important. I didn’t want the rain to get to it.”', next: 'thursday-devika-intro' },
-      { label: '“nimmadu anta anisitu. (I thought it was yours.)”', next: 'thursday-devika-intro' }
-    ]
+    text: 'ayyo, nanna phail! Thank you. I was wondering where I’d put it. She checks the papers quickly, then looks up. “At least the rain has not managed to reorganise my entire morning.” I tell her it looked important and I did not want the rain to get to it. “Nimmadu anta anisitu,” I add.',
+    next: 'thursday-devika-intro'
   },
   'thursday-devika-return': {
     speaker: 'Devika',
@@ -1889,11 +1880,8 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'FRIDAY',
     period: 'NIGHT',
-    text: `Appa answers from somewhere quiet. He asks whether I have settled in and whether the house needs anything repaired. I tell him Ajja seems to have a list already. “That is not surprising,” he says. He asks about the road, the journey and whether I have been able to rest. The conversation is not especially long. He has work in the morning, and I can hear him checking something on his desk. Before we hang up, he says to give his regards to Ajja and Ajji. Then, after a brief pause, he adds, “And enjoy being there. Don't turn the whole week into a list of things to finish.”`,
-    choices: [
-      { label: 'Tell him you will try to enjoy the time instead of rushing.', next: 'saturday-morning' },
-      { label: 'Tell him you’ll pass on his regards to Ajja and Ajji.', next: 'saturday-morning' }
-    ]
+    text: `Appa answers from somewhere quiet. He asks whether I have settled in and whether the house needs anything repaired. I tell him Ajja seems to have a list already. “That is not surprising,” he says. He asks about the road, the journey and whether I have been able to rest. The conversation is not especially long. He has work in the morning, and I can hear him checking something on his desk. Before we hang up, he says to give his regards to Ajja and Ajji. Then, after a brief pause, he adds, “And enjoy being there. Don't turn the whole week into a list of things to finish.” I tell him I will pass on his regards and try to enjoy the time instead of rushing. He sounds pleased with that.`,
+    next: 'saturday-morning'
   },
 
   'saturday-ananya-personal': {
