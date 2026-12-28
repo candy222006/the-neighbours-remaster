@@ -3258,7 +3258,13 @@ Ajji checks the greens, turns one bunch over and sets it back.
 
 **AJJI:** These are fresh, but I don't need this much.
 
-Leela says she can make a smaller bundle. Ajji agrees, then asks whether the leaves will keep until the following day. Leela says they will if kept wrapped in a damp cloth. Ajji nods and chooses a smaller amount.
+Leela says she can make a smaller bundle. She unties the larger one, separates the leaves that have begun to soften at the edges and checks the stems before folding the paper around the amount Ajji asked for. The movement is quick and practiced; she keeps the fresher leaves together rather than pressing everything into one tight packet.
+
+**LEELA:** I used to make the same size for everyone. Then half the people would tell me it was too much, and the other half would ask why I had made it so small.
+
+Ajji smiles. She says the quantity depends on how many people are eating and what else is already in the kitchen. Leela says she has learned to ask instead of guessing. Some customers want enough for two meals; others want only what they can finish that evening. She does not treat a smaller purchase as a complaint or a larger one as a better sale.
+
+Ajji asks whether the leaves will keep until the following day. Leela says they will if kept wrapped in a damp cloth. Ajji nods and chooses the smaller amount.
 
 I ask why she did not simply buy the first bunch.
 
