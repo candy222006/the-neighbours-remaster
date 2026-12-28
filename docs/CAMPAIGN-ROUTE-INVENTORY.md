@@ -208,3 +208,7 @@ The C2-12 resident-presence rule now covers opening descriptions, pair exchanges
 ## C2-12 lead-priority clarification — 28 December 2026
 
 Lead selection is explicitly Ananya, then Meera, then Devika among previously met residents who are actually present. The no-eligible-resident path omits resident-present narration and dialogue, preserving the private-only outcome.
+
+## C2-01 full-scene presence correction — 28 December 2026
+
+The C2-01 presence rule now gates individual descriptions and group conversation as well as the lead. If no eligible resident is both known and present, resident-present narration and dialogue are omitted and the choice cannot affect resident outcomes.
