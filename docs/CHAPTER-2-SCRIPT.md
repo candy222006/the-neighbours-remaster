@@ -4169,6 +4169,20 @@ I say nobody can promise that. Someone might dislike the game, get a call or lea
 
 He likes bringing different friends into the same room. He just does not want to spend the whole evening watching them for signs that they are bored.
 
+I tell him I sometimes wait too long before joining a conversation because I cannot tell whether people are already in the middle of something. It is easier when somebody makes the invitation ordinary, without making it sound as if my arrival will change the whole evening.
+
+Rohan thinks about that. He says he has done the opposite: he tries to make the invitation so complete that nobody has to wonder what they are walking into. He had not considered that too much explanation could make a casual evening feel like something people have to prepare for.
+
+**ROHAN:** Maybe the message only needs to say what I'm doing. People can decide whether they want to be part of it.
+
+I say that sounds easier to answer than a list of things everyone is expected to enjoy. He nods, then looks at the draft again. Even if someone comes for one round and leaves, that does not mean the invitation failed. It means they had time for one round.
+
+He says he sometimes assumes that a person who leaves early was not enjoying themselves. Then he remembers that people have other things to do, and the evening can still have been worth having. He is trying to stop treating every small change as a review of whether he hosted well.
+
+I tell him I would rather know that I can come by without having to stay until the end. Rohan says that is the kind of thing he can make clear without turning the message into a set of rules. The invitation can be open without asking anyone to account for how long they stay.
+
+He does not ask me to promise I will come. We are talking about how to invite people, not arranging a date for me. The thought seems to take some weight off the draft. He can say he wants to play, let people answer when they can and allow the evening to become whatever it becomes.
+
 The controller is still beside him. He picks it up, checks the battery and puts it down again.
 
 **ROHAN:** I still want to play something. I just don't need to turn tonight into a test run for the next group evening.
