@@ -1325,3 +1325,10 @@ Removed the immediately repeated statement that Candy and Rohan do not turn the 
 - Reduced repeated statements of the same idea: familiar walkers need not become close friends, meetings are not promised, and Ajja's walk remains worthwhile without company. His warmth and independence remain visible through action and dialogue rather than repeated explanation.
 - No new character, location, schedule, task, flag, obligation, choice or system. No change to the established Monday/Wednesday/Friday and occasional Sunday walk pattern.
 - Screenplay commit: `f0c597fa846ccf3a764d72890cc503f273200325`. Exact-head CI/parser verification pending.
+
+
+## C2-49 prototype-design consolidation — 28 December 2026
+
+- Consolidated Isha's early prototype progression so C2-49 establishes the design question and one clear test from the doorway, while C2-22 remains the later application to the actual notice.
+- Preserved the three information blocks, the *Still being decided* heading, Isha's explanation of visual hierarchy, her refusal to assume the residents' assignment, Candy's unprimed-reader feedback, and the final reminder to test with someone who has not seen the draft.
+- Removed repeated rounds of asking what should be noticed first and restating the same temporary/contact uncertainty. No new choice, assignment, cast, location, schedule, flag, task or system. Exact-head CI/parser verification pending.
