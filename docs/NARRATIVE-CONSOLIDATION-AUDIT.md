@@ -1,3 +1,11 @@
+## C2-14 Nandini course knowledge gate — 28 December 2026
+
+The closing summary no longer assumes Candy knows about Nandini's course if he missed C2-57. A new attendance-gated callback preserves the actual state from the call: she was comparing the course with her available time and had not enrolled. It does not invent a later decision.
+
+No new flag or event. Net 66-token full-attendance change; route figures are arithmetic updates, not a fresh parser run.
+
+---
+
 ## C2-14 Meera photo-essay callback — 28 December 2026
 
 Added a closing callback to *Between showers*, gated by actual attendance at C2-61. Candy may remember Meera's provisional title only if he saw the photo-essay work; it remains her title and no publication is implied. The callback is omitted if C2-61 was missed.
