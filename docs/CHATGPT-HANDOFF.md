@@ -3182,3 +3182,14 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - Re-evaluated the exact committed route-counter logic against the current screenplay snapshot: **61 required entries; 72,319 shortest / 72,370 representative / 72,521 longest**.
 - Ran both committed test assertion bodies in an in-memory harness using the exact parser, screenplay, matrix and test-file contents. Both assertion groups passed.
 - This was **not** a Node test-runner invocation and does not replace GitHub CI. No workflow runs exist for the latest head; do not report Node/CI as passed.
+
+
+## Three-week chronology map reconciliation — 29 December 2026
+
+The Chapter Two playable-order map was stale: it placed C2-57 on Sunday 21 June and closed the chapter after Sunday 28 June, while the actual screenplay schedules C2-57 for Tuesday 30 June and continues through Monday 6 July. The scene itself was correct; the map was not. There is no C2-57/C2-67 collision: C2-67 remains Sunday 21 June evening for Lake Lights Evening.
+
+The map now includes C2-65 (20 June morning), C2-67 (21 June evening), all third-week scenes C2-64 and C2-66 through C2-84 in their authored windows, C2-57 on 30 June evening, and C2-14 after C2-84 on 6 July. The obsolete C2-14 first-draft outline is explicitly labelled historical and superseded. The old 16-scene expansion paragraph now points to the current 61-entry screenplay and distinguishes screenplay content from runtime triggers.
+
+Added regression coverage: Chapter Two playable-order map matches the full three-week screenplay chronology. The exact committed route-counter source was executed in isolated V8 against screenplay blob 895ce096ad84ffd39c3c50aa0736bcdcd02b97a5 and parser blob 4d1823751fe5b95c40c0681098b1a6af5009aa7e: 72,233 shortest / 72,284 representative / 72,435 longest across 61 required entries and seven major choices. This is a full-attendance/full-cast selected-path editorial estimate, not measured playtime or proof of runtime integration. Exclusions: 24 first-meeting recovery blocks / 1,393 words, one household-memory catalogue / 40 words, and the C2-22 Candy-only fallback / 340 words; optional C2-04/C2-13/C2-41/C2-63, C2-28 morning and author/continuity text are excluded.
+
+The new regression test has been added but the Node test runner, story/relationship validation, TypeScript check, Vite build and GitHub Actions have not been run on the current head. No timed playthrough is claimed. Chapter Two only; no runtime/system changes, Chapter Three, Mira systems review, merge/rebase or APK work.
