@@ -192,3 +192,18 @@ test('the save layer records each eligible group event once per world window and
   assert.match(main, /visibility: 'participants'/);
   assert.match(main, /save\(true\)/);
 });
+
+
+test('social-memory save normalization accepts every canonical town location', async () => {
+  const memory = await loadModuleGraph('src/world/social-memory.ts');
+  const places = await loadModuleGraph('src/world/places.ts');
+  const records = places.townLocations.map((place, index) => record({
+    id: 'location-memory-' + index,
+    locationId: place.id
+  }));
+  const normalized = memory.normalizeSocialMemoryState({ version: 1, records });
+  assert.deepEqual(
+    normalized.records.map(item => item.locationId).sort(),
+    places.townLocations.map(place => place.id).sort()
+  );
+});
