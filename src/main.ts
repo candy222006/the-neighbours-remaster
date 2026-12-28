@@ -43,6 +43,7 @@ import { townLocations } from './world/places';
 import { getNeighbourHome, getNeighbourRoom, type NeighbourHouseId, type NeighbourHomeAction } from './world/neighbour-homes';
 import { beginNeighbourHomeVisit, neighbourHomeActionConsumesTime, neighbourHomeActionRequiresResident, getMissingNeighbourHomeActionResidents, synchronizeNeighbourHomeVisitDay, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, getNeighbourHomeVisitSnapshot, restoreNeighbourHomeVisitSnapshot, getNextNeighbourHomeVisitNumber, normalizeNeighbourHomeVisitNumbers, retainNeighbourHomeCriticalFlags, type NeighbourHomeVisit, type NeighbourHomeVisitNumbers } from './world/neighbour-home-visits';
 import { describeHomeActionOutcome, getHomePlantWaterFlag, getHomeRoom, isHomePlantWateredToday, retainHomeInspectionFlags, retainHomePlantCareFlags } from './world/home-rooms';
+import { getHomeHotspotTimeDetail } from './world/home-room-context';
 import { getPeriodsUntilMorning } from './world/sleep';
 import { getRoomNavigationOptions, resolveRoomNavigation } from './world/room-navigation';
 import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWardrobeState, WARDROBE_OUTFITS, type WardrobeState } from './world/wardrobe';
@@ -3761,7 +3762,8 @@ function renderHomeExploration(): void {
   const selectedInspected = selected.id !== 'bedroom-wardrobe' && selected.actions.some(action => action.id === 'inspect') && state.flags.includes(selectedInspectionFlag);
   const selectedWateredToday = isHomePlantWateredToday(state.flags, selected.id, state.world.dayIndex);
   $('#home-hotspot-name').textContent = selected.name + (selectedInspected ? ' · REMEMBERED' : '') + (selectedWateredToday ? ' · WATERED TODAY' : '');
-  $('#home-hotspot-detail').textContent = selected.detail + (selectedWateredToday ? ' You have already watered it today.' : '');
+  const timeDetail = getHomeHotspotTimeDetail(selected.id, period);
+  $('#home-hotspot-detail').textContent = selected.detail + (timeDetail ? ' ' + timeDetail : '') + (selectedWateredToday ? ' You have already watered it today.' : '');
   for (const action of selected.actions) {
     if (action.id === 'sleep' && getPeriodsUntilMorning(state.world.periodIndex) === 0) continue;
     const actionFlag = 'home-action:' + state.world.week + ':' + state.world.dayIndex + ':' + state.world.periodIndex + ':' + room.id + ':' + selected.id;
