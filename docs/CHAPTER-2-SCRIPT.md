@@ -835,7 +835,7 @@ The longer stay changes that. It does not mean Candy has become a local authorit
 
 Ajja asks what I saw. I tell him about the woman who had to turn sideways when the cyclist stopped near the bend, and the man who moved his bag so she could pass. I say I do not know whether it happens often or what either person thought.
 
-**AJJA:** That's enough to start. You can describe what happened without deciding whether it proves the bench is wrong.
+**AJJA:** Sari. That's enough to start. You can describe what happened without deciding whether it proves the bench is wrong.
 
 I ask whether he would miss the bench if it moved. He says he would, a little. He likes the shade there after his walk, but he could find another place to sit. The low wall is too exposed in the afternoon; there is another shaded stretch near the lake. He has a preference, not a demand.
 
@@ -969,7 +969,7 @@ He says he has learned to ask one or two things before giving directions. If the
 
 I order tea and mention that I am still learning the neighbourhood. I can recognise the turn towards the grandparents' lane, the tea stall and the green path, but I do not always know which route makes sense for a particular errand.
 
-**BASAVARAJ:** That's normal. Knowing the name of a road and knowing how to use it are different things.
+**BASAVARAJ:** Sari, that's normal. Knowing the name of a road and knowing how to use it are different things.
 
 He takes a folded receipt from his pocket and uses the blank back to sketch two lines. He does not draw a full map. There is the main road, the narrow lane, the market entrance and the turn where the shops begin.
 
@@ -1097,7 +1097,7 @@ She is not asking whether the person supports the temporary trial. Those are dif
 
 Meera turns the camera off.
 
-**MEERA:** I don't want the picture to answer a question nobody asked the person in it.
+**MEERA:** Ayyo, I don't want the picture to answer a question nobody asked the person in it.
 
 I ask whether she could simply photograph the space when it is empty.
 
@@ -1538,7 +1538,7 @@ He changes the bend slightly. The bus still passes, and the figure can move besi
 
 Kiran looks at the route without touching it.
 
-**KIRAN:** That's a useful version. Not a final answer. A version you can test.
+**KIRAN:** Sari, that's a useful version. Not a final answer. A version you can test.
 
 I ask Kabir to explain the route without pointing at the model. He gets stuck once, then describes where the road turns and why the open patch matters. He decides to add one small label, not a label for every building. The road name is enough for someone else to understand what he is testing.
 
@@ -1791,7 +1791,7 @@ I look at the wording. It is better than an empty box because it tells someone t
 
 **CANDY:** I'd say plainly that the residents are still deciding. A blank space looks like an error.
 
-**ISHA:** Then that's what I'll keep. No name, no phone number, no imaginary group chat.
+**ISHA:** Beda. No name, no phone number, no imaginary group chat.
 
 She pins both sizes side by side and compares them from the doorway. The larger version takes more room, but its route line and temporary status remain legible. The smaller one fits neatly but loses those details at a glance.
 
@@ -2406,7 +2406,7 @@ Before the song reaches its second verse, Ajja asks whether I remember the road 
 
 **AJJA:** The details move around. The feeling doesn't.
 
-Ajji says that is a convenient way to defend a story when the dates have gone missing. Ajja tells her she remembers the destination differently every time too. She replies that she remembers the destination perfectly; she simply refuses to pretend the bus ride was an adventure.
+Ajji says, **AJJI:** Ayyo, that is a convenient way to defend a story when the dates have gone missing. Ajja tells her she remembers the destination differently every time too. She replies that she remembers the destination perfectly; she simply refuses to pretend the bus ride was an adventure.
 
 I ask what they did when they finally arrived. Ajja says they were tired and went straight to the house. Ajji says they first had to find the bag with the food because he had packed it separately and then forgotten where he put it. He says the bag was safe. She says it was safe because she found it.
 
@@ -2461,7 +2461,7 @@ Deepa is moving two pots away from the edge of the veranda. One has a new shoot;
 
 Her phone lights with a message from the school office. A teacher has asked whether one of the children's drawings can be included in a short parent notice about the classroom activity. Deepa opens the folder and checks the permission sheet clipped inside. It allows the drawings to be displayed within the class, but says nothing about sharing them outside it.
 
-**DEEPA:** I'll ask before I say yes. The teacher only wants to show the parents what the children made, but the form still matters.
+**DEEPA:** Sari, I'll ask before I say yes. The teacher only wants to show the parents what the children made, but the form still matters.
 
 She replies that the notice can go ahead without the drawing while she checks with the family. It is a small delay, not a problem. The school can explain the activity in words; the child's work does not have to become an illustration simply because it is available.
 
@@ -2784,7 +2784,7 @@ Sandeep leans over the page when he comes back from putting his phone down. He s
 
 Kavitha looks at him.
 
-**KAVITHA:** They are leaves, not parcels.
+**KAVITHA:** Ayyo, they are leaves, not parcels.
 
 **SANDEEP:** I know. I was trying to contribute.
 
@@ -3013,7 +3013,7 @@ She turns the sleeve over so the image is no longer visible through the paper. S
 
 **CANDY:** You can keep the photograph without making it public.
 
-**MEERA:** Exactly. Keeping something and using it are different decisions.
+**MEERA:** Sari. Keeping something and using it are different decisions.
 
 She writes a small note on the sleeve so she will remember why it was set aside. She does not mark it as a failed photograph or delete it from her work. It can remain part of her private archive without becoming evidence for the residents or an image in the shared-space sequence.
 
@@ -3086,7 +3086,7 @@ Tara looks at the waveform and nods.
 
 She turns the phone so the screen faces away from me.
 
-**TARA:** All right. Listen without looking. Tell me when you think the next part should begin.
+**TARA:** Swalpa wait. Listen without looking. Tell me when you think the next part should begin.
 
 She plays the longer version. I tap the table a little too early, then stop when the next phrase arrives.
 
@@ -3252,7 +3252,7 @@ She says it lightly, as if the market is a place she visits often enough that th
 
 She taps the side of her purse.
 
-**AJJI:** I have a list. I also have eyes. The list doesn't know what the vegetables look like today.
+**AJJI:** Ayyo, I have a list. I also have eyes. The list doesn't know what the vegetables look like today.
 
 On the way, she tells me what she expects to buy, but the order changes as she remembers what is already at home. She is not asking me to carry the bag or keep track of the prices. She wants company, and she seems happy to explain the small decisions as they occur.
 
@@ -3348,7 +3348,7 @@ I notice Ananya near the edge of the market, standing just beyond the shade of a
 
 She holds one card against the daylight, then moves it beneath the awning.
 
-**ANANYA:** This is a ridiculous place to compare these.
+**ANANYA:** Ayyo, this is a ridiculous place to compare these.
 
 She says it is also the best light she has had all morning. The warmer sample looks pale in the sun and richer in the shade. The cooler one appears crisp against the white envelope, but makes the wooden cabinet in her phone photograph look darker.
 
@@ -3601,7 +3601,7 @@ The water finishes heating. We take the tea inside. Devika leaves her phone wher
 
 Before I leave, her phone lights up once. She glances at it. It is only a reminder she set for the next morning.
 
-**DEVIKA:** Tomorrow is soon enough.
+**DEVIKA:** Aaytu. Tomorrow is soon enough.
 
 She puts the phone aside and returns to her tea. The work is still there, but the evening belongs to something else now.
 
@@ -4245,7 +4245,7 @@ Rohan is sitting on the floor beside the low table. His phone is open to a messa
 
 He reads the message, deletes a line and starts again.
 
-**ROHAN:** I have written this four times. It's an invitation, not a railway timetable.
+**ROHAN:** Ayyo, I have written this four times. It's an invitation, not a railway timetable.
 
 I ask what he is trying to organise.
 
@@ -4462,7 +4462,7 @@ The three versions approach the same idea differently. One is orderly, with the 
 
 She taps the second design. The dark shape is meant to be the roofline. The small marks below it are drops, though they could also be read as punctuation. The heading sits too close to the edge.
 
-**ISHA:** I like this one. I also know it isn't behaving.
+**ISHA:** Chennagide, but I know it isn't behaving.
 
 **C2-22 knowledge callback — use exactly one path:**
 - **If Candy and Isha actually spoke during C2-22:** Isha says the noticeboard exercise made her think about what a newcomer needs to understand quickly. This assignment is deliberately different: it is not giving instructions or explaining a neighbourhood decision.
