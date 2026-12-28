@@ -1105,3 +1105,10 @@ Verify game run **#2808** passed on route-bearing screenplay commit `b40ef022132
 - Removed a repeated question-and-answer about whether the square needs a garden. Deepa had already explained that more plants could narrow the route and create care obligations; the later passage now moves directly into her distinct point about caring for plants at home versus offering one to a shared space.
 - Preserved her conditional offer, the children's waiting/play distinction, and the school permission boundary. No new plant donation, maintenance promise or resident responsibility is implied.
 - No choice, cast, location, schedule, flag, task or system changed. Exact-head verification and route recount are pending.
+
+
+## C2-59 freelance-scope repetition pass — 28 December 2026
+
+- Removed 1,165 characters of repeated explanation after the client accepted Meera's original delivery plan. The scene now establishes the scope distinction once, preserves her concern about losing future work, and moves into the separate personal-photography thread without restating the same fee/time boundary.
+- Preserved the original delivery, the client's reply, Meera's ownership of the decision and the distinction between commissioned photography and her personal monsoon essay.
+- No choice, cast, location, scene window, flag, schedule, system or Candy responsibility changed. Screenplay commit: `064cb407c6623b13315dda71213c93ba57d29f98`. Exact-head verification and route recount are pending.
