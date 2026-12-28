@@ -547,6 +547,19 @@ test('Sunday optional neighbour scenes keep Candy POV actions out of character d
   assert.match(chapterOneStory['sunday-meera-personal'].text, /I find Meera sorting/i);
 });
 
+test('Tuesday and Wednesday follow-up exchanges use narration for mixed dialogue and action', () => {
+  for (const id of [
+    'tuesday-ananya-garden-chat', 'tuesday-ananya-work-chat', 'tuesday-ananya-personal-life',
+    'tuesday-homecoming', 'tuesday-homecoming-kitchen', 'tuesday-homecoming-veranda', 'tuesday-evening-table',
+    'wednesday-meera-personal-work', 'wednesday-meera-personal-photo', 'wednesday-meera-path-walk',
+    'wednesday-homecoming', 'wednesday-homecoming-memory', 'wednesday-homecoming-gate'
+  ]) {
+    assert.equal(chapterOneStory[id].speaker, 'Narration', id + ' includes Candy POV action or multiple speakers');
+  }
+  assert.match(chapterOneStory['tuesday-homecoming'].text, /I tell her the shopkeeper remembered her usual brand/i);
+  assert.match(chapterOneStory['wednesday-meera-path-walk'].text, /We walk only as far as the bend/i);
+});
+
 test('tea-stall regulars are named and differentiated by their everyday work', () => {
   const first = chapterOneStory['tuesday-regulars'];
   const followup = chapterOneStory['tuesday-regulars-chat'];
