@@ -43,9 +43,11 @@ test('save restoration retains valid home state and current-day action limits be
   assert.match(main, /retainNeighbourHomeCriticalFlags/);
   assert.match(main, /retainHomeInspectionFlags\(rawFlags, retainNeighbourHomeCriticalFlags/);
   assert.match(restore, /const rawFlags = Array\.isArray\(candidate\.flags\)/);
-  assert.match(restore, /flag\.startsWith\('computer-notes:v1:'\) \|\| flag\.startsWith\('computer-files:v1:'\) \? 50000/);
+  assert.match(restore, /flag\.startsWith\('computer-notes:v1:'\)[\s\S]*?flag\.startsWith\('computer-spreadsheets-state:'\) \? 50000/);
   assert.ok(restore.includes("flag.startsWith('harbour-days-state:')"));
   assert.ok(restore.includes("flag.startsWith('computer-workspace-pin:')"));
+  assert.ok(restore.includes("flag.startsWith('computer-notebooks:v1:')"));
+  assert.ok(restore.includes("flag.startsWith('computer-spreadsheets-state:')"));
   assert.match(restore, /const retainedActivityFlags = retainFestivalActivityFlags\(/);
   assert.match(restore, /retainPersonalActivityFlags\(\s*rawFlags/);
   assert.match(restore, /retainDailyActivityFlags\(rawFlags, retainObjectiveFlags\(rawFlags, retainedFlags, OBJECTIVES\)\)/);
