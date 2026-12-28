@@ -110,3 +110,15 @@ test('free-roam map exposes every registered open area as a zero-time destinatio
   assert.match(handler, /state\.world = travelToPlace\(state\.world, selectedOpenArea\.id\)/);
   assert.match(handler, /save\(true\);[\s\S]*?renderDailyLife\(\)/);
 });
+
+
+test('completed neighbourhood lane clean-up becomes visible in the daily place and town-map descriptions', () => {
+  const before = places.getTownLocationDescription('lane', []);
+  const after = places.getTownLocationDescription('lane', ['ananya-lane-cleanup-complete']);
+  assert.notEqual(after, before);
+  assert.match(after, /Saturday clean-up/);
+  assert.match(after, /loose branches have been gathered/);
+  assert.equal(places.getTownLocationDescription('square', ['ananya-lane-cleanup-complete']), places.getTownLocation('square').description);
+  assert.match(main, /getTownLocationDescription\(selected\.id, state\.flags\)/);
+  assert.match(main, /getTownLocationDescription\(place\.id, state\.flags\)/);
+});
