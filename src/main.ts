@@ -3591,8 +3591,7 @@ function recordAmbientSocialMemoriesForCurrentWindow(persist = true): void {
   const day = currentWorldDay(state.world);
   const period = currentWorldPeriod(state.world);
   let changed = false;
-  const previousActivityCount = state.residentActivities.records.length;
-  const previousActivityTail = state.residentActivities.records[previousActivityCount - 1]?.id;
+  const previousActivitySnapshot = JSON.stringify(state.residentActivities.records);
   const nextResidentActivities = recordResidentActivityWindow(
     state.residentActivities,
     day,
@@ -3600,8 +3599,7 @@ function recordAmbientSocialMemoriesForCurrentWindow(persist = true): void {
     state.flags,
     state.world.dayIndex
   );
-  const activityChanged = nextResidentActivities.records.length !== previousActivityCount ||
-    nextResidentActivities.records[nextResidentActivities.records.length - 1]?.id !== previousActivityTail;
+  const activityChanged = JSON.stringify(nextResidentActivities.records) !== previousActivitySnapshot;
   state.residentActivities = nextResidentActivities;
   changed = activityChanged || changed;
   const events = resolveAmbientSocialConversationsForWindow(day, period, state.flags, state.world.dayIndex, state.socialMemories);
