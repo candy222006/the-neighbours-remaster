@@ -101,6 +101,10 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Thu 2 Jul, morning | C2-75 | Grandparents' kitchen; Candy and Ajji | Quiet shared breakfast, not a chore or cooking tutorial. |
 | Thu 2 Jul, evening | C2-72 | Grandparents' home; Candy and Raghav by phone | One-time father-son call, warm and independent of C2-57. |
 | Sat 4 Jul, evening | C2-73 | Candy's room/veranda; Candy and Nandini by phone | Nandini tests the course sample and chooses to compare another course before deciding. |
+| Wed 1 Jul, morning | C2-76 | Sahana Pharmacy; Candy and Sahana | First mainline interaction with the scheduled pharmacist; general product-label clarity and privacy, no purchase required. |
+| Thu 2 Jul, afternoon | C2-77 | Ananya's home; Candy and Ananya; children offscreen | Paper-bridge family follow-up from C2-46; Candy remains a guest. |
+| Fri 3 Jul, afternoon | C2-78 | Shetty home; Candy and Kabir; Kiran nearby | Kabir's detachable bus-stop card advances his own model without adults deciding for him. |
+| Sat 4 Jul, afternoon | C2-80 | Shetty home; Candy and Kiran | The paving report is acknowledged but not assessed; no repair or professional conclusion is invented. |
 | After Sun 5 Jul | C2-14 | First-person date-boundary transition | Close the three-week slice using only recorded knowledge, including the C2-64 outage memory only if Candy attended it. |
 
 **C2-04 optional window:** prefer Wednesday 17 June evening at the grandparents' home. Tuesday 16 June evening is already assigned to C2-56 and Friday 19 June evening to C2-48; those windows should not be displaced. Keep the plant-sharing scene optional; do not count it as a mandatory main-story scene.
@@ -594,3 +598,13 @@ C2-14 now closes Monday 6 July. Its callbacks for C2-68/C2-69/C2-70 require actu
 - **C2-75 — The spoon in the kitchen:** Thursday 2 July morning with Ajji. A one-off shared breakfast; Candy is company, not a helper or caretaker. No chore or cooking system.
 
 C2-14 has attendance-gated callbacks for all four scenes. These are story memories only; they do not create daily calls, tasks, route flags or household duties.
+
+
+## C2-76–C2-80 — pharmacy, household and report follow-through — 28 December 2026
+
+- **C2-76 — The label in small print:** Wednesday 1 July morning at Sahana Pharmacy. A first mainline conversation with the scheduled pharmacist; it shows patient product-label explanations and respect for customer privacy. Candy need not buy anything. No diagnosis, treatment advice or new service system.
+- **C2-77 — The bridge that stayed up:** Thursday 2 July afternoon at Ananya's home. A follow-up to the paper-bridge school project mentioned in C2-46. Her children remain unnamed/offscreen; Candy is a guest, not a helper or tutor.
+- **C2-78 — The stop on a separate card:** Friday 3 July afternoon at Shetty home. Kabir makes the bus stop movable so he can test it without changing the whole model. Kiran asks questions but does not decide. This remains Kabir's own project, not evidence about the real square.
+- **C2-80 — The reply to the report:** Saturday 4 July afternoon at Shetty home. Kiran receives acknowledgement that the paving concern was passed to the responsible channel. No inspection, cause, repair or timeline is claimed; Kiran does not become the coordinator.
+
+C2-14 has attendance-gated callbacks for each scene. No new task, system, purchase requirement, professional duty or family responsibility is created.
