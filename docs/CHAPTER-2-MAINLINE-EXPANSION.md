@@ -1564,3 +1564,9 @@ Verify game **#2943 passed** on screenplay commit `47808a7d1569e791ea1b930387e69
 The verified editorial batch removed **3,810 characters** of repeated narration/explanation across C2-29 (1,047), C2-25 (1,240), C2-46 (729) and C2-52 (794), preserving each scene's distinct action and character progression. C2-63 is now correctly unscheduled: every remaining Monday/Wednesday/Friday Meera-home evening is occupied by a required mainline scene. It remains optional, screenplay-only and excluded from the route count.
 
 The subsequent C2-63 no-slot correction is on screenplay commit `1f8bad82388f56cb712ba92d4bf13b42f6ee4941` and route-matrix commit `7f918f0da0ff5226e1834985de406c942a63b545`. Verify game **#2947** is running on the later handoff head `a566813002593e05f4a5a6d55d14854ebb39c05c`; do not claim that latest exact-head pass until it completes. The route count above is from #2943 before the optional-only C2-63 schedule wording correction; that correction is excluded from route totals.
+
+
+## Chronological editorial checkpoint — 28 December 2026
+
+- C2-23 and C2-24 received a 2,340-character repetition/continuity polish. Preserved the rainy route observation and drainage uncertainty; the children's game, disagreement and smaller child's walking-pace participation. No route structure, choices, cast, schedules, flags or systems changed.
+- Six-scene repetition consolidation total is now **6,150 characters** (C2-29, C2-25, C2-46, C2-52, C2-23 and C2-24). Latest screenplay commit: `f1cdd8d9e06c22479b97ede677f4b300f5afef85`. Exact-head verification and route recount pending.
