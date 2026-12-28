@@ -2446,7 +2446,8 @@ function restoreSave(raw: string): boolean {
         retainDailyActivityFlags(rawFlags, retainObjectiveFlags(rawFlags, retainedFlags, OBJECTIVES))
       ))
     );
-    const restoredFlags = retainRaviStoreStockFlags(rawFlags, retainFreelanceCompletionFlags(rawFlags, retainComputerTaskFlags(rawFlags, migrateAnanyaChapterFlags(retainHomeInspectionFlags(rawFlags, retainNeighbourHomeCriticalFlags(rawFlags, retainedActivityFlags, restoredWorld.dayIndex)), relationshipFor('ananya'))), restoredWorld.dayIndex), restoredWorld.dayIndex);
+    const restoredFlags = retainFreelanceCompletionFlags(rawFlags, retainComputerTaskFlags(rawFlags, migrateAnanyaChapterFlags(retainHomeInspectionFlags(rawFlags, retainNeighbourHomeCriticalFlags(rawFlags, retainedActivityFlags, restoredWorld.dayIndex)), relationshipFor('ananya'))), restoredWorld.dayIndex);
+    const restoredFlagsWithRaviStoreStock = retainRaviStoreStockFlags(rawFlags, restoredFlags, restoredWorld.dayIndex);
     state = {
       version: 11,
       mode: candidate.mode === 'free-roam' ? 'free-roam' : 'story',
@@ -2508,8 +2509,8 @@ function restoreSave(raw: string): boolean {
         ajja: memoriesFor('ajja'),
         ajji: memoriesFor('ajji')
       },
-      flags: restoredFlags,
-      neighbourHomeVisitNumbers: normalizeNeighbourHomeVisitNumbers(candidate.neighbourHomeVisitNumbers, restoredFlags)
+      flags: restoredFlagsWithRaviStoreStock,
+      neighbourHomeVisitNumbers: normalizeNeighbourHomeVisitNumbers(candidate.neighbourHomeVisitNumbers, restoredFlagsWithRaviStoreStock)
     };
     const savedVisit = state.mode === 'free-roam' && restoredWorld.started
       ? restoreNeighbourHomeVisitSnapshot(candidate.activeNeighbourVisit, restoredWorld.dayIndex, {
