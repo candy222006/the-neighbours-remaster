@@ -1917,6 +1917,14 @@ function renderBarberShop(): void {
     choose.disabled = state.economy.wallet < service.price;
     choose.textContent = choose.disabled ? 'NOT ENOUGH CASH' : 'CHOOSE SERVICE · ₹' + service.price;
     choose.addEventListener('click', () => {
+      if (state.mode === 'free-roam' && !isPublicPlaceOpen('barber-shop', currentWorldPeriod(state.world))) {
+        $('#barber-shop-modal').hidden = true;
+        renderDailyLife();
+        toast('The Corner Barber is closed for now.');
+        return;
+      }
+      const serviceDay = currentWorldDay(state.world);
+      const servicePeriod = currentWorldPeriod(state.world);
       const purchase = purchaseBarberService(state.economy, service.id);
       if (!purchase.ok) {
         toast(purchase.reason === 'insufficient-funds' ? 'Not enough cash for that service.' : 'That service is unavailable.');
@@ -1924,12 +1932,24 @@ function renderBarberShop(): void {
         return;
       }
       state.economy = purchase.economy;
-      state.history.push(currentWorldDay(state.world) + ' · ' + currentWorldPeriod(state.world) + ' — ' + purchase.service.resultText);
+      if (state.mode === 'free-roam') {
+        for (let period = 0; period < purchase.service.timeCost; period += 1) advanceWorldTimeWithinNeighbourHomeVisit();
+      }
+      state.history.push(serviceDay + ' · ' + servicePeriod + ' — ' + purchase.service.resultText);
       recordJournalEntry('personal', purchase.service.name + ' at The Corner Barber', purchase.service.resultText);
       save(true);
       $('#barber-shop-feedback').textContent = purchase.service.resultText;
-      renderBarberShop();
-      toast(purchase.service.name + ' recorded in your spending history.');
+      if (state.mode === 'free-roam') {
+        renderDailyLife();
+        if (!isPublicPlaceOpen('barber-shop', currentWorldPeriod(state.world))) {
+          $('#barber-shop-modal').hidden = true;
+        } else {
+          renderBarberShop();
+        }
+      } else {
+        renderBarberShop();
+      }
+      toast(purchase.service.name + ' complete · ' + purchase.service.timeCost + ' period used.');
     });
     card.append(category, title, detail, price, choose);
     menu.append(card);
