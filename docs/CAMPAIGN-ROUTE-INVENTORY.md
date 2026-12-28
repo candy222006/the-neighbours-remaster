@@ -1,20 +1,17 @@
-## Current Chapter Two status override — 29 December 2026 (clean screenplay + corrected route count)
+# Current Chapter Two verification status — 29 December 2026
 
-PR #283 remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`. The screenplay contains **61 required Chapter Two entries**, including C2-64–C2-84, plus optional C2-41/C2-63; C2-28 morning remains an optional alternate. The route counter selects one branch at each of seven major choices and matches the linked callbacks.
+PR #283 remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`. Chapter Two has **61 required screenplay entries**. Its actual authored chronology runs from Monday 15 June through Monday 6 July 2026: **three weeks**, not the two-week duration still present in older handoff prose. The master screenplay header now reflects the full window, and a regression assertion guards it.
 
-The corrected route-counter logic was executed in an isolated JavaScript runtime against the exact committed parser and cleaned screenplay. Results: **72,110 shortest / 72,161 representative / 72,312 longest**. At 240 WPM, the shortest selected-path estimate is approximately **5 h 0 min**. The representative result uses the lower median-length branch within each matched choice group; it is not a typical-playthrough estimate.
+The route counter's digit/whitespace regular expressions were corrected, and the regression test was repaired to assert the literal source patterns correctly. The previously recorded **72,110 / 72,161 / 72,312** counts came from an earlier parser/screenplay pair (`03913d1...` / `b952ce8...`). They are now **historical only**: subsequent parser, test and screenplay changes mean they must not be presented as the current exact-head result. No new exact current-head count is claimed in this checkpoint.
 
-This is a full-attendance/full-cast editorial route model: all 61 required entries attended, all three eligible residents known/present at C2-01 and C2-12, Ananya leads both, one branch selected at each of seven major choices, and matched callbacks applied. Exclusions: 23 first-meeting recovery blocks / 1,342 author-only words, one C2-12 household-memory catalogue / 40 words, the C2-22 Candy-only presence fallback / 340 words, optional C2-04/C2-13/C2-41/C2-63 and C2-28 morning. This is not a measured playthrough.
+The current test source includes guards for the attendance regexes and three-week metadata. Node tests and GitHub CI have **not** been executed on the current head. The isolated V8 count documented below belongs to its historical source hashes, not the current head. No timed playthrough is claimed.
 
-Parser blob: `03913d1da3d82a88c50924bf9de9197efaed0450`; cleaned screenplay blob used for the run: `b952ce843971d81a5582f0caae874c86426a97bd`; test blob: `333f0fc7a4acfbb6c282fa1dfb6e3f7271338914`. The parser was run in isolated V8 with the exact committed source and screenplay text; **the Node test suite and GitHub CI have not been executed on this head**. Regression tests have been added but remain unrun. A timed story-only playthrough is still required before claiming actual runtime.
-
-C2-70's Kavitha field-notebook scene gained **256 player-facing words**: she keeps a mistaken plant label visible, records uncertainty honestly and sketches rather than removes a scarce specimen. A regression assertion covers this character beat. The 695-word author-only route-history tail was removed from the screenplay file; verification history remains in this inventory.
-
-The screenplay date boundary is Monday 6 July. Runtime date-boundary integration remains Mira-owned for the later systems-integration phase; no Mira-owned runtime files were changed. The rest of the campaign still needs comparable selected-path measurement before claiming the whole-game eight-hour target.
-
-Book continuity: C2-62 explicitly moves the book from bag to drawer; C2-84 retrieves it from the drawer if C2-62 was attended or from the bag if missed, then places it on the shelf. C2-14's callback is origin-neutral. A regression test covers both states.
+Next verification gate: run `node --test tests/chapter-two-route-count.test.mjs`, run the repository's story/relationship validation, and execute the route counter against the exact current screenplay before updating any route totals. The editorial full-attendance route model is not a substitute for a timed story-only playthrough.
 
 ---
+
+## Historical exact-head route-count checkpoint — 29 December 2026
+
 
 ---
 
