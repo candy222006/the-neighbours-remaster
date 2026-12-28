@@ -1,3 +1,13 @@
+# Latest execution checkpoint — 28 December 2026 (C2-45 repeated lesson beat removed)
+
+- Live PR #283 remains **open, draft and unmerged**. The live branch before this editorial correction was `ec54b50b293b0c2df2fb83aa3bfce90b2f18f5d8`; latest `main` observed was `7b2cb480edafb9b82431925b237b6232f1d4891d`. Verify the post-edit branch head and its workflow before claiming exact-head verification.
+- Verify game **#2910 passed** on the pre-edit documentation head `ec54b50b293b0c2df2fb83aa3bfce90b2f18f5d8`: story/relationship validation, TypeScript checking and Vite production build passed. It does not verify the new C2-45 screenplay edit.
+- C2-45 had a second, redundant paraphrase of the student-observation/lesson-adjustment exchange after the scene had already established it. The repeat was consolidated into one concrete action: Kavitha moves the student's photograph ahead of the textbook diagram and leaves room for the class to question the example. The repeated Sandeep restatement was removed.
+- No character decision, choice, cast, schedule, location, route flag or runtime contract changed. No new content was added to inflate the route. The route parser must be rerun on the exact new screenplay head; do not reuse the #2902 count as current.
+- Continue **Chapter Two only**. No Chapter Three, systems work, Mira review/coordination unless she communicates first, merge or rebase.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (C2-22 / C2-37 / C2-32 / C2-50 / C2-15 / C2-16)
 
 - Live PR #283 remains **open, draft and unmerged** on `avi/chapter-two-mainline-expansion-1`. Verify the live branch head at resume; this handoff records the screenplay/parser verification commit below and the documentation-only refreshes that followed. Latest main observed: `7b2cb480edafb9b82431925b237b6232f1d4891d`. PR base SHA remains `912dd4f2667a7a6112468115667c1c9915576d23`; do not merge or rebase while the Chapter Two story pass is active.
