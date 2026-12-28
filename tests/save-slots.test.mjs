@@ -53,3 +53,49 @@ test('save restoration and save-slot previews use the same legacy calendar recon
     'restoreSave and save-slot summaries must use the same calendar recovery rule'
   );
 });
+
+test('save writes report storage failures instead of silently succeeding', async () => {
+  const { writeSaveSlot } = await loadSaveSlots();
+  const values = new Map();
+  const storage = {
+    getItem: key => values.get(key) ?? null,
+    setItem: (key, value) => values.set(key, value)
+  };
+
+  assert.equal(writeSaveSlot(storage, 'slot-a', 'active-slot', 'slot-a', 'save-data'), true);
+  assert.equal(values.get('slot-a'), 'save-data');
+  assert.equal(values.get('active-slot'), 'slot-a');
+
+  const blockedSaveStorage = {
+    getItem: () => null,
+    setItem: (key) => {
+      if (key === 'slot-a') throw new Error('quota exceeded');
+    }
+  };
+  assert.equal(writeSaveSlot(blockedSaveStorage, 'slot-a', 'active-slot', 'slot-a', 'save-data'), false);
+
+  const blockedMarkerStorage = {
+    getItem: () => null,
+    setItem: (key, value) => {
+      if (key === 'active-slot') throw new Error('storage unavailable');
+      values.set(key, value);
+    }
+  };
+  assert.equal(writeSaveSlot(blockedMarkerStorage, 'slot-b', 'active-slot', 'slot-b', 'other-save'), true);
+  assert.equal(values.get('slot-b'), 'other-save');
+});
+
+test('save-slot UI only reports success after a save payload is stored', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const saveStart = main.indexOf('function save(quiet = false): boolean');
+  const saveEnd = main.indexOf('function restoreSave', saveStart);
+  const save = main.slice(saveStart, saveEnd);
+  assert.match(save, /if \(!stored\)[\s\S]*?return false/);
+  assert.match(save, /return true/);
+
+  const saveToSlotStart = main.indexOf('function saveToSlot(id: string): void');
+  const saveToSlotEnd = main.indexOf('function loadSlot', saveToSlotStart);
+  const saveToSlot = main.slice(saveToSlotStart, saveToSlotEnd);
+  assert.match(saveToSlot, /if \(!save\(true\)\)/);
+  assert.ok(saveToSlot.indexOf('if (!save(true))') < saveToSlot.indexOf("toast('Current story saved to "));
+});
