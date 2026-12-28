@@ -1,3 +1,11 @@
+## Current handoff override — 29 December 2026 (recent plant-care feedback merged)
+
+- **Merged PR #376:** [Reflect recent plant care in home room descriptions](https://github.com/candy222006/the-neighbours-remaster/pull/376), squash merge `f29d399166fcd123453c6272b8f06e23742a4982`. Exact-head Verify run #52382020415 passed on head `eb9e079461ee939318ee0b59d432f70dadf51b6b`; no unresolved review threads.
+- **Feature:** veranda jasmine care and garden tulsi/shared-pot care now appear in the matching home-room descriptions on later visits, using existing validated day-scoped `home-plant-watered:v1` records. No new flags or save schema; existing kitchen/bedroom feedback and unrelated rooms remain unchanged.
+- **Correction to older handoff:** scheduled objective commitments already appear in the phone Calendar through PR #367. Do not reimplement that work. Calendar/My Plans map navigation is also integrated through PRs #369–370.
+- **Next step for Mira:** continue Phase 6's remaining acceptance item: ensure meaningful player-caused consequences are visible later through existing technical world-state surfaces (availability, inventory, journal/history or environment descriptions). Inspect current main and tests for a concrete gap not already covered by lane clean-up (#372), cooking (#373), bedroom computer/gaming (#374), outdoor activity imprints (#375), and plant care (#376). Select one bounded non-story integration; do not invent authored dialogue, NPC reactions or new narrative objectives. Add focused tests, exact-head Verify, merge when green, update this handoff, and continue automatically.
+- **Boundaries:** Avi owns authored narrative/dialogue and character assets. No audio, puzzle, board or card-game work. Android packaging remains last. No manual gameplay or Android-device testing is claimed.
+
 ## Current handoff override — 29 December 2026 (public routine journal continuity merged)
 
 - **Merged PR #366:** public resident routine context now carries into the journal entry when Candy spends time with a resident. Merge SHA: `294cfc5eda5f0202e0bae278d9daba73be131421`; exact-head Verify run #52370209041 passed story/relationship validation, TypeScript checking and production build at head `ff2c304a44d61132b24747374a786434603860fc`.
