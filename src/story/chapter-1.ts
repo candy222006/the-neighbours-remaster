@@ -368,8 +368,8 @@ export const chapterOneStory: Story = {
     text: "He gathers the things from the shelf without asking me to repeat the list. “nimma ajji yavaglu idee brand tagootaare. Last time she said the packet was smaller. I told her everything is getting smaller except the price.” He weighs the coriander, shakes off the loose leaves and adds a little extra. I ask whether he has been here long. “nanna tande shurumaadiddu. I was shorter than that counter when I first started helping.” He taps the wooden edge as if it were an old friend. He remembers when the shop sold fewer packaged goods and more things weighed out by hand. The shelves have changed, but the old wooden counter has not. “People come in for one thing and remember three more while they are standing here. That is why I keep a pencil behind the register.” He writes Ajji’s usual items on a small slip, folds it and puts it beside the till. “Next time, bring this. I will still ask what you forgot.”"
   },
   "tuesday-regulars-chat": {
-    speaker: "Regular 1", background: "tea-stall", day: "TUESDAY", period: "MORNING", next: "tuesday-ananya",
-    text: "“ninna ajja innu belagge paper ooduttaaraa?” the older man asks. Before I can answer, his friend cuts in: “Paper oodoodu sari, adare news keeli blood pressure eerisikollabaaradu.” They disagree about whether the road repair has actually improved traffic. The tea-stall owner sets down another glass and tells them both to move their elbows before somebody’s tea ends up on the newspaper. Their argument pauses for exactly three sips. One of them asks whether I am staying with Srinivasa and Saraswathi. When I say yes, he nods as though a piece of local information has been confirmed. “Then you will hear the same road story every morning. Your grandfather has been telling it since the first pothole.” His friend insists the pothole was smaller then. Neither can agree on the year. They ask whether I have tried the tea without sugar, then immediately tell me not to. “First learn the place,” the owner says. “After that, you can start having opinions.”"
+    speaker: "Narration", background: "tea-stall", day: "TUESDAY", period: "MORNING", next: "tuesday-ananya",
+    text: "Shankar asks, “Ninna ajja innu belagge paper ooduttaaraa?” Before I can answer, Basavaraj cuts in: “Paper oodoodu sari, adare news keeli blood pressure eerisikollabaaradu.” He has spent the morning threading his auto through traffic and is not going to let the road argument go. They disagree about whether the latest patch has actually improved the junction. Shankar remembers the old bus-stop notice board; Basavaraj says his passengers still wait in the wrong place. The tea-stall owner sets down another glass and tells them both to move their elbows before somebody’s tea ends up on the newspaper. Their argument pauses for exactly three sips. Shankar asks whether I am staying with Srinivasa and Saraswathi. When I say yes, he nods as though a piece of local information has been confirmed. “Then you will hear the same road story every morning. Your grandfather has been telling it since the first pothole.” Basavaraj insists the pothole was smaller then. Neither can agree on the year. They ask whether I have tried the tea without sugar, then immediately tell me not to. “First learn the place,” the owner says. “After that, you can start having opinions.”"
   },
   "tuesday-ananya-open": {
     speaker: "Ananya", background: "ananya-garden", day: "TUESDAY", period: "MORNING",
@@ -514,13 +514,13 @@ export const chapterOneStory: Story = {
     ]
   },
   'tuesday-regulars': {
-    speaker: 'Regular 1',
+    speaker: 'Narration',
     day: 'TUESDAY',
     period: 'MORNING',
     background: 'tea-stall',
     effect: 'steam',
     next: 'tuesday-regulars-chat',
-    text: 'The owner sets my tea down with a small nod before turning back to the regulars. “Srinivasara maneya huduganaa? ajjanige namma namaskara helappa.” The two older men return to their Kannada argument about the road. “ninna kaladalli ellavu chennaagittante!” “howdu, ninna kaladalli matra gundigalee iralilla!” Their laughter follows me as I leave.'
+    text: 'The owner sets my tea down with a small nod. Shankar, a retired bus conductor who seems to know everyone passing the junction, looks up. “Srinivasara maneya huduganaa? Ajjanige namma namaskara helappa.” Basavaraj, an auto-rickshaw driver, is already halfway through a complaint about the road. “Ninna kaladalli ellavu chennagittante!” Shankar answers without looking up. “Howdu, ninna kaladalli matra gundigalee iralilla!” Their laughter follows me as I leave.'
   },
   'tuesday-ananya': {
     speaker: 'Ananya',
