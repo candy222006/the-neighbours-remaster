@@ -2178,3 +2178,19 @@ test('free-roam wait uses the shared single-period advancement path', async () =
   assert.match(advance, /finalizeWorldTimeAdvance\(\)/);
   assert.equal((main.match(/state\.world = advanceWorldTime\(state\.world\)/g) ?? []).length, 1);
 });
+
+test('the discovered Premium Boutique has a visible map entry with its own open-hours state', async () => {
+  const [source, registry] = await Promise.all([
+    readFile(new URL('../src/main.ts', import.meta.url), 'utf8'),
+    readFile(new URL('../src/world/places.ts', import.meta.url), 'utf8')
+  ]);
+  assert.match(registry, /id: 'boutique'.*access: 'enterable'/);
+  const mapStart = source.indexOf('function renderTownMap(): void');
+  const mapEnd = source.indexOf('function renderTownLife(): void', mapStart);
+  const map = source.slice(mapStart, mapEnd);
+  assert.match(map, /const canVisitBoutique = state\.flags\.includes\('visited-boutique'\)/);
+  assert.match(map, /selected\.id === 'boutique' && canVisitBoutique/);
+  assert.match(map, /selected\.id === 'boutique'[\s\S]*?visitButton\.disabled = !canVisitBoutique \|\| closedNow/);
+  assert.match(source, /if \(selectedMapLocation === 'boutique'\)/);
+  assert.match(source, /renderBoutique\(\);\s*\$\('#boutique-modal'\)\.hidden = false/);
+});
