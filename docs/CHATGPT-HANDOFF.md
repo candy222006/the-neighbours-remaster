@@ -2408,3 +2408,10 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - This is a screenplay scheduling clarification only; no runtime event, schedule, flag, cast, choice or route count changed. Latest screenplay commit: `5ebe5a595d9f2f1df88caf78c6be624868c1c627`. Exact-head verification and route recount pending.
 - Recent editorial passes: C2-46 removed 729 repeated characters; C2-52 removed 794 repeated summary characters. Both preserve the new character/action beats and boundaries. Current route count remains pending.
 - Continue Chapter Two only. No Chapter Three, systems work, Mira coordination, merge, rebase or APK work.
+
+
+## Route-matrix sync — C2-63 optional Meera continuation — 28 December 2026
+
+- Updated `docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md` to match the corrected C2-63 Monday 22 June evening candidate. The note records Meera's verified home window, the Friday 26 June conflict with C2-21, and the rule to omit C2-63 if the higher-priority Meera arc or legacy C2-05 occupies the slot.
+- This remains screenplay-only planning. No runtime event, schedule, flag, route gate or mainline count changed. Route-matrix commit: `3cb9d1bb20b9f6f3413ecb60f9598e3071b4ed3f`.
+- Latest PR head will be rechecked after this documentation refresh; exact-head verification and parser recount remain pending for the combined screenplay edits.
