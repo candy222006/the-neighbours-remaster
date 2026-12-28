@@ -2335,45 +2335,9 @@ He still does not know who will receive comments. Devika agrees that this is a r
 
 She saves the revised version. She will send the wording to the residents who are reviewing the trial, but she does not announce it as a final agreement. The residents still own the decision. Devika's contribution is to make the options and limits understandable.
 
-A second note sits beside the tablet. It is a short question from a resident who wants to know whether someone may set a bag down beside the bench while waiting for another person. The question sounds small, but Devika says it exposes a problem in the phrase "keep the area clear."
+A second note beside the tablet raises a practical question: can someone set a bag down beside the bench while waiting for another person? Devika says the answer depends on whether the bag blocks the marked route. A broad instruction to keep the whole area clear could make people think nobody is allowed to pause; a blanket permission could ignore the person trying to pass.
 
-**DEVIKA:** If we write that too broadly, people may think nobody can stop anywhere. That isn't what the trial is for.
-
-She explains that a walking route should remain passable. That does not mean every person must keep moving, or that a person cannot pause beside the bench. The question is where the pause happens and whether it prevents someone else from passing.
-
-A second resident has suggested marking the whole area around the bench as a no-stopping zone. Devika does not like that either. It would turn a temporary layout trial into a rule that controls ordinary behaviour.
-
-**DEVIKA:** A shared place needs room for people to stop. The route needs room for people to move. Those two needs are not opposites, but the wording can make them sound like they are.
-
-She draws a small line on the page to show the walking route and a separate shaded patch where someone might wait. The sketch is not a final layout; it helps her explain the distinction. She asks Candy to read the revised sentence again.
-
-*Please keep the marked walking route clear. People may pause beside the bench when doing so does not block the route.*
-
-I read the sentence again. The distinction makes sense, but the line on the ground will need to match it. Otherwise someone could understand the words and still not know where the route is.
-
-**CANDY:** The wording works if the temporary route is visible too.
-
-**DEVIKA:** Then I will keep that as a condition for the draft. The sentence cannot do the work of the layout.
-
-Devika turns the tablet so I can see the small sketch beside the sentence. She asks me to imagine arriving at the square halfway through the afternoon, when two people are already sitting near the bench and someone else is carrying a bag along the path. The words may be clear to the people who attended the discussion, but a person who has not heard it could still wonder whether stopping is allowed.
-
-**CANDY:** They might think the whole patch is meant to stay empty.
-
-**DEVIKA:** Exactly. Then we have protected the route by making the place less useful. That would be a bad interpretation of a good intention.
-
-She draws a second line beside the first, leaving a small space near the bench. It is not a new layout proposal. It is a way to show that movement and waiting can exist beside one another. She asks whether the wording should list examples: waiting for someone, putting a bag down, sitting for a few minutes. I say a list might make people wonder what has been left out.
-
-Devika nods. She has the same concern. A long list can sound complete even when it is only illustrative. She changes the sentence back to its simpler form and adds a note for the residents reviewing the layout: the temporary route must be visible enough that people can understand where to pass without being told that every other part of the square is unavailable.
-
-A message appears on her tablet. She reads it, then turns the screen away before answering. The question is whether a person can leave a bicycle beside the wall while using the bench. Devika says she will not answer from the wording alone. The residents need to see whether the bicycle would narrow the route in the actual space. She writes the question in the margin, not as a new rule but as something to test.
-
-**DEVIKA:** If I answer too quickly, the sentence will sound more certain than the layout is. I would rather leave one question open than give somebody a confident answer that turns out to be wrong.
-
-She sets the tablet down for a moment. The draft has become clearer, but it has not become a decision. She seems more comfortable with that distinction now that it is written plainly.
-
-She does not publish the wording. The residents need to decide whether they want a marked route and how it will be maintained. Devika can explain the difference between a clear path and a no-stopping rule, but she cannot make the residents agree.
-
-The note remains beside the draft. It gives the group a more precise question to discuss, and it prevents a broad phrase from becoming an unintended prohibition.
+She adds one short note for the residents reviewing the layout: the temporary route must be visible enough for someone arriving halfway through the afternoon to understand where to pass. A bicycle left beside the wall raises the same practical question, so she records it as something to assess in the actual space rather than answering from the wording alone. The draft can clarify the principle, but the line on the ground must make it usable.
 
 The conversation turns briefly to her own evening. She has other work to finish and does not intend to spend the whole night revising a document for a trial that is still changing.
 
