@@ -457,8 +457,37 @@ test('weekly NPC schedules change by day and period and respect story unlock fla
   assert.deepEqual(world.peopleAt('SATURDAY', 'MORNING', 'square', []), []);
 });
 
+
+test('new games begin with one prologue motivation choice and converge on the existing arrival scene', () => {
+  assert.equal(story.prologue.next, 'prologue-motivation');
+  const prompt = story['prologue-motivation'];
+  assert.equal(prompt.choices.length, 3);
+  const expected = [
+    ['prologue-motivation-grandparents', 'stay-motivation-grandparents'],
+    ['prologue-motivation-neighbourhood', 'stay-motivation-neighbourhood'],
+    ['prologue-motivation-rhythm', 'stay-motivation-rhythm']
+  ];
+  for (const [target, flag] of expected) {
+    const choice = prompt.choices.find(candidate => candidate.next === target);
+    assert.ok(choice, 'missing motivation route ' + target);
+    assert.deepEqual(choice.effects, [{ flag }]);
+    assert.equal(story[target].next, 'prologue-departure');
+    assert.ok(story[target].text.length > 120);
+  }
+  assert.equal(story['prologue-departure'].next, 'arrival');
+  assert.equal(story.arrival.day, 'MONDAY');
+  assert.equal(story.arrival.period, 'AFTERNOON');
+});
+
+test('fresh story state enters the prologue while the existing arrival cutscene remains attached to town arrival', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /beatId: 'prologue'/);
+  assert.match(main, /state\.beatId !== 'arrival'.*arrival-cutscene-seen/s);
+});
+
 test('every story beat has the required content', () => {
-  assert.ok(ids.includes('arrival'), 'the opening beat must be named arrival');
+  assert.ok(ids.includes('prologue'), 'the opening beat must be named prologue');
+  assert.ok(ids.includes('arrival'), 'the town-arrival beat must remain named arrival');
   for (const [id, beat] of Object.entries(story)) {
     assert.ok(beat.speaker?.trim(), id + ' is missing a speaker');
     assert.ok(beat.text?.trim(), id + ' is missing dialogue or narration');
@@ -531,7 +560,7 @@ test('Devika’s first work conversation explores professional judgement and res
 
 test('every authored beat can be reached from the opening', () => {
   const visited = new Set();
-  const pending = ['arrival'];
+  const pending = ['prologue'];
   while (pending.length) {
     const id = pending.pop();
     if (visited.has(id)) continue;
@@ -560,7 +589,7 @@ test('all story routes terminate; the only return path is the one-shot Sunday ca
     active.delete(id);
     completed.add(id);
   }
-  visit('arrival');
+  visit('prologue');
   assert.ok(completed.has('sunday-end'));
   for (const id of ['sunday-evening', 'sunday-evening-followup', 'sunday-close-people', 'sunday-close-quiet', 'sunday-close-town']) {
     assert.ok(completed.has(id), id + ' should remain reachable on a closing route');
@@ -794,9 +823,9 @@ test('chapter one maintains a growing minimum narrative length', () => {
     return result;
   }
   const totalWords = Object.values(story).reduce((sum, beat) => sum + countWords(beat.text), 0);
-  console.log('Week One conservative floor (scene-text Unicode tokens; path includes all choice labels):', totalWords, '| path floor:', longestRoute('arrival'));
+  console.log('Week One conservative floor (scene-text Unicode tokens; path includes all choice labels):', totalWords, '| path floor:', longestRoute('prologue'));
   assert.ok(totalWords >= 19000, 'Week One needs enough authored scene text to support the 2–3 hour target');
-  assert.ok(longestRoute('arrival') >= 9500, 'the longest authored route should remain above the measured Chapter One content floor without counting explanatory translations as story text');
+  assert.ok(longestRoute('prologue') >= 9500, 'the longest authored route should remain above the measured Chapter One content floor without counting explanatory translations as story text');
 });
 
 
@@ -1653,7 +1682,7 @@ test('every Week One scene target exists and every authored scene is reachable',
   }
 
   const visited = new Set();
-  const pending = ['arrival'];
+  const pending = ['prologue'];
   while (pending.length) {
     const id = pending.pop();
     if (visited.has(id)) continue;
@@ -1665,7 +1694,7 @@ test('every Week One scene target exists and every authored scene is reachable',
   }
 
   const unreachable = Object.keys(story).filter(id => !visited.has(id));
-  assert.deepEqual(unreachable, [], 'Week One contains scenes that cannot be reached from arrival: ' + unreachable.join(', '));
+  assert.deepEqual(unreachable, [], 'Week One contains scenes that cannot be reached from the prologue: ' + unreachable.join(', '));
 });
 
 
@@ -1928,7 +1957,7 @@ test('Chapter One exposes reproducible narrative length and route metrics', () =
     return result;
   }
 
-  const routes = measure('arrival');
+  const routes = measure('prologue');
   // Structural graph audit: one-shot negative gates are respected, but positive requiresFlag eligibility is not simulated.
   const metrics = {
     beats: ids.length,
