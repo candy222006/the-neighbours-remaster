@@ -965,3 +965,7 @@ The raw screenplay file contains **82,478 words across 42 top-level C2 sections*
 - **C2-51:** Removed a repeated second round of questions about the client's room, preferred sample and whether colour can create space. The scene retains the original brief, practical diagnosis and next-visit purpose without restating the same lesson.
 - **C2-54:** Added a monsoon interruption at Kavya's bakery. She adjusts the dough's timing based on what she observes, keeps the entrance clear and does not promise a customer an exact wait or weather outcome. This is a craft-and-customer moment, not a stock system or player task.
 - No new named NPC, location, player choice, flag, schedule, job, chore, system or Candy responsibility was added. The seven major choices and existing route/knowledge gates remain unchanged. Exact-head verification for the latest screenplay edits is pending.
+
+## Meera first-meeting recovery chain — 28 December 2026
+
+C2-17 remains the first public recovery for Meera. If Candy misses it and remains unfamiliar with her, C2-61's Wednesday-evening home visit is skipped rather than implying an unearned invitation or prior relationship. C2-59 now supplies the next public-path recovery on Wednesday 24 June, using the existing `met-meera` flag and first-meeting memory. If C2-59 is also missed, C2-47 retains the next recovery, followed by the optional C2-28 morning as a later fallback. If Candy has already met Meera, C2-61 remains available on its established home schedule. No new NPC, route flag, location or scene is introduced.
