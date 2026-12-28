@@ -112,7 +112,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 
 ## 4. Resolver and schedule constraints
 
-The current character-event resolver checks existing personal arcs and character-specific Chapter Two events before shared-space, household and callback events. New screenplay scenes must not be integrated by suppressing an unfinished higher-priority arc. The current resolver order in `src/story/arcs/index.ts` is:
+The current character-event resolver checks existing personal arcs and character-specific Chapter Two events before shared-space, household and callback events. It returns the **first non-null event** for the current location/window; it does not queue every eligible event for the player. New screenplay scenes must not be integrated by suppressing an unfinished higher-priority arc. The current resolver order in `src/story/arcs/index.ts` is:
 
 1. Ananya's existing arc.
 2. Meera's existing and Chapter Two arcs.
@@ -133,7 +133,7 @@ The approved Chapter Two target is 72,000–86,400 player-facing words on a norm
 
 ## 6. Next editorial pass
 
-1. Confirm every scene's intended route status against the actual runtime selector and resolver.
+1. Finish the scene-by-scene route classification. The crosswalk above records confirmed runtime counterparts; remaining scenes still need an explicit mandatory/optional/alternate classification and a first-match resolver collision check.
 2. Resolve the C2-04 classification in all script references; it remains optional.
 3. Check that each date/period has only one mandatory location commitment and that travel assumptions do not create impossible same-period visits.
 4. Audit the 39 screenplay-designated main-story units for distinct progression and remove repeated explanations before adding new scenes.
