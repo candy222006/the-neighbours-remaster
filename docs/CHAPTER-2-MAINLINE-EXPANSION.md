@@ -1,3 +1,11 @@
+## C2-78 Kabir first-meeting recovery — 29 December 2026
+
+Added a first-meeting recovery to C2-78 for the route where Candy missed both C2-20 and optional C2-41. Kabir now introduces himself naturally before showing the movable bus-stop card and sets the existing `met-kabir` flag/first-meeting memory. If either earlier scene was attended, the introduction is omitted. No new flag or route is created.
+
+The parser excludes this author-only recovery block, so selected-path word totals do not change. Recovery exclusions increase to **19 blocks / 1,099 words**.
+
+---
+
 ## Late Chapter Two closing-scene polish — 29 December 2026
 
 Tightened C2-71 and C2-84 after reviewing the late chapter's emotional and shared-space payoffs.
