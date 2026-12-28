@@ -143,4 +143,8 @@ test("C2-71 respects one-resident and no-resident attendance paths", () => {
   assert.ok(scene.includes("Omit the disagreement, the passerby's group exchange and every line/action that implies a second resident is present."));
   assert.ok(scene.includes("If no one was present, I leave with only the visible temporary arrangement"));
   assert.ok(scene.includes("If no resident was present, I finish my walk and leave the square as it is."));
+  const playerText = scene.slice(0, scene.indexOf("**Continuity and consequence:**"));
+  assert.ok(!playerText.includes("If two or more eligible residents are present"));
+  assert.ok(playerText.includes("The residents begin with what has actually changed"));
+  assert.ok(playerText.includes("The residents settle on a simple description"));
 });
