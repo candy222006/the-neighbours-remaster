@@ -2768,7 +2768,7 @@ She listens again, then laughs.
 
 She ends the call and gives me a small, apologetic smile.
 
-**ANANYA:** One of the children has decided the school model needs another revision. Apparently the bridge has developed opinions.
+**ANANYA:** One of the children has decided the school project needs another revision. Apparently the bridge has developed opinions.
 
 The photographs remain on the table, showing a room that is not finished or transformed. It is simply becoming easier for the people who use it.
 
