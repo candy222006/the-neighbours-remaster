@@ -6,6 +6,7 @@ export const WORKSPACE_APPS = [
   { id: 'notes', title: 'Notes', detail: 'Quick private notes' },
   { id: 'notebooks', title: 'Notebooks', detail: 'Long-form notes and ideas' },
   { id: 'spreadsheets', title: 'Spreadsheets', detail: 'Tables, plans and calculations' },
+  { id: 'email', title: 'Email', detail: 'Private offline mailbox and drafts' },
   { id: 'harbour', title: 'Harbour Days', detail: 'Run a little seaside business' }
 ] as const;
 
