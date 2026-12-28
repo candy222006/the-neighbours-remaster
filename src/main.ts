@@ -2340,7 +2340,7 @@ function restoreSave(raw: string): boolean {
         retainDailyActivityFlags(rawFlags, retainObjectiveFlags(rawFlags, retainedFlags, OBJECTIVES))
       )
     );
-    const restoredFlags = retainFreelanceCompletionFlags(rawFlags, retainComputerTaskFlags(rawFlags, migrateAnanyaChapterFlags(retainHomeInspectionFlags(rawFlags, retainNeighbourHomeCriticalFlags(rawFlags, retainedActivityFlags, restoredWorld.dayIndex)), relationshipFor('ananya'))));
+    const restoredFlags = retainFreelanceCompletionFlags(rawFlags, retainComputerTaskFlags(rawFlags, migrateAnanyaChapterFlags(retainHomeInspectionFlags(rawFlags, retainNeighbourHomeCriticalFlags(rawFlags, retainedActivityFlags, restoredWorld.dayIndex)), relationshipFor('ananya'))), restoredWorld.dayIndex);
     state = {
       version: 11,
       mode: candidate.mode === 'free-roam' ? 'free-roam' : 'story',
