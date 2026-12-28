@@ -1,3 +1,12 @@
+## C2-14 Kabir model closing callback — 28 December 2026
+
+Added a C2-20-attendance-gated closing callback. If Candy saw Kabir's Wednesday model scene, he remembers that Kabir left the bus-stop question open: the bus's turning space and the place where people wait are separate questions, and the model remains Kabir's to change. If C2-20 was missed, the callback is omitted. This pays off the new C2-20 setup without claiming Kabir reached a final design.
+
+- Screenplay commit: `80b9fe74f465c02be642273c19dfc80b60b5fa38`.
+- Added **62 tokens** to the full-attendance path under the committed parser tokenizer. Arithmetic route estimate: **50,095 / 50,156 / 50,283** shortest/representative/longest. Shortest remains **21,905 words** below 72,000. Not a fresh parser execution or measured runtime.
+
+---
+
 ## C2-14 closing reflection knowledge-safety correction — 28 December 2026
 
 Removed unconditional named observations about Ajja's lake walk, Ajji's market choices and shopkeepers' familiarity from the closing reflection. Those details depended on specific scenes and could overstate what Candy knew if he missed them. Replaced them with a general reflection about residents' independent routines and work continuing beyond a conversation. Explicit choice and attendance-gated callbacks elsewhere in C2-14 remain intact.
