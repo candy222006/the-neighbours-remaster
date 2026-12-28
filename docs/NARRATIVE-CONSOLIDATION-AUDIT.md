@@ -1339,3 +1339,10 @@ Removed the immediately repeated statement that Candy and Rohan do not turn the 
 - Re-read the complete Kiran scene against C2-21. Removed 2,931 characters of repeated explanation of the same observation/inspection/repair boundary while preserving the actual progression: the site-plan example, the water-direction mark that does not identify a source, the client's repeated request for cosmetic confirmation, Kiran deleting an unsupported “probably” reply, his carefully scoped response, and Candy's statement that he has no confident square observation to report.
 - Kept Kiran's professional autonomy, the first-meeting recovery, the no-investigation/no-monitoring boundary for Candy, ordinary use of the square, and C2-21 as the later distinct application. No new cast, location, choice, schedule, flag, task, system or responsibility.
 - Screenplay commit: `92860070dc27d39b1168a8ef9e2b02b7bc62cf46`. Exact-head parser and CI verification are pending; previous route counts are not current.
+
+
+## C2-19 Ananya drawing/trial consolidation — 28 December 2026
+
+- Removed 3,995 characters of repeated explanation around the same drawing-versus-lived-use distinction and the trial's purpose. Preserved the domestic table/children context and shifting family travel plan; both approach views and their distinct first impressions; Ananya's explicit recommendation and shade trade-off; her client-room analogy; the tracing-paper test; the two practical questions; and the instruction not to stage or repeat people's movements.
+- Kept Ananya's authorship of her recommendation, the residents' decision authority, the absent/unknown Ananya fallback and the boundary that Candy does not carry or defend her proposal. No new choice, cast, location, schedule, flag, task, system or responsibility.
+- Screenplay commit: `ced1d97adad0f1e6c4b8e1f4d898d508cb6a5766`. Exact-head parser and CI verification pending.
