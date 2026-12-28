@@ -190,5 +190,19 @@ export function getHomeRoomDescription(roomId: HomeRoom['id'], flags: readonly s
     .map(choice => ({ ...choice, index: flags.lastIndexOf(choice.flag) }))
     .filter(choice => choice.index >= 0)
     .sort((left, right) => right.index - left.index)[0];
-  return latest ? room.description + ' ' + latest.detail : room.description;
+  const plantDetails: Partial<Record<HomeRoom['id'], { plantId: string; detail: string }[]>> = {
+    veranda: [
+      { plantId: 'jasmine-pot', detail: 'The jasmine pot has been watered during a recent visit, and the soil looks cared for.' }
+    ],
+    garden: [
+      { plantId: 'tulsi-plant', detail: 'The tulsi has been watered during a recent visit; the leaves look fresh against the afternoon light.' },
+      { plantId: 'garden-pots', detail: 'The row of pots has been watered during a recent visit, with the soil dark around their bases.' }
+    ]
+  };
+  const recentlyWatered = (plantDetails[roomId] ?? []).filter(plant => flags.some(flag => {
+    const match = /^home-plant-watered:v1:(\d+):([a-z-]+)$/.exec(flag);
+    return Boolean(match && match[2] === plant.plantId);
+  })).map(plant => plant.detail);
+  const details = [latest?.detail, ...recentlyWatered].filter((detail): detail is string => Boolean(detail));
+  return details.length ? room.description + ' ' + details.join(' ') : room.description;
 }
