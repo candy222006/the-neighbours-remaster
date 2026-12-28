@@ -160,14 +160,26 @@ function countRoute(mode) {
   scenes["58"] = c58.a;
   scenes["26"] = c58.b;
 
+  let c243Index = 0;
   for (const [id, marker, pattern] of [
-    ["01", "MAJOR PLAYER CHOICE — C2-01", /^\d+\. \*\*/],
-    ["43", "CHOICE — What should the draft make clear first?", /^- \*\*/],
-    ["47", "CHOICE — What should she do with the third print?", /^- \*\*/],
-    ["60", "CHOICE — How do you look at the three versions?", /^- \*\*/]
+    ["01", "MAJOR PLAYER CHOICE — C2-01", /^\\d+\\. \\*\\*/],
+    ["43", "CHOICE — What should the draft make clear first?", /^- \\*\\*/],
+    ["47", "CHOICE — What should she do with the third print?", /^- \\*\\*/],
+    ["60", "CHOICE — How do you look at the three versions?", /^- \\*\\*/]
   ]) {
-    scenes[id] = apply(scenes[id], marker, pattern, mode).scene;
+    const selected = apply(scenes[id], marker, pattern, mode);
+    scenes[id] = selected.scene;
+    if (id === "43") c243Index = selected.index;
   }
+
+  // Devika's selected wording emphasis is carried into Isha's later notice review.
+  scenes["22"] = apply(
+    scenes["22"],
+    "C2-43 wording callback — use exactly one path if Candy attended C2-43; otherwise omit this block:",
+    /^- \\*\\*/,
+    mode,
+    c243Index
+  ).scene;
 
   // Earlier mainline scenes are attended on this full-route estimate.
   for (const [id, marker] of [
@@ -218,6 +230,7 @@ function countRoute(mode) {
     "C2-22 knowledge callback — use exactly one path",
     "C2-44 callback — use exactly one path",
     "C2-48 callback — use exactly one path",
+    "C2-43 wording callback — use exactly one path if Candy attended C2-43; otherwise omit this block:",
     "C2-58 callback — display exactly one line",
     "PROLOGUE CONTINUITY — USE ONLY THE RECORDED MOTIVATION"
   ];
@@ -232,7 +245,7 @@ function countRoute(mode) {
     total += words;
     perScene.push({ id: "C2-" + id, words });
   }
-  return { words: total, perScene, selected: { c228: c28.index, c212: c12.index, c258: c58.index } };
+  return { words: total, perScene, selected: { c228: c28.index, c212: c12.index, c243: c243Index, c258: c58.index } };
 }
 const results = [];
 results.push({
