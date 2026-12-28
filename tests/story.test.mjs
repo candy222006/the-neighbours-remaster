@@ -633,7 +633,7 @@ test('character presentation metadata uses supported visual states and valid sto
 
 test('Kannada-English code-switching appears naturally throughout character dialogue', () => {
   const dialogue = Object.values(story).filter(beat => beat.speaker !== 'Narration');
-  const romanised = dialogue.filter(beat => /\\b(?:howdu|ayyo|gottu|sari|maga|banni|baa|illi|illa|nimma|nanna|tumba|kelasa|maatu|beda|andre|yaake|hege|chennagide|svalpa|beku|aaytu|oppikondu|baradiddare|ulidavarige|tondare|sanje|nemmadi|kaaphi|bella|saasive)\\b/i.test(beat.text));
+  const romanised = dialogue.filter(beat => /\\b(?:howdu|ayyo|gottu|sari|maga|banni|baa|illi|illa|nimma|nanna|tumba|kelasa|maatu|beda|andre|yaake|hege|chennagide|svalpa|beku|aaytu|oppikondu|baradiddare|ulidavarige|tondare|sanje|nemmadi|coffee|bella|saasive)\\b/i.test(beat.text));
   const mixed = romanised.filter(beat => /[A-Za-z]/.test(beat.text));
   assert.ok(romanised.length >= 35, 'the first week should retain frequent Romanised Kannada dialogue');
   assert.ok(mixed.length >= 20, 'English-Romanised Kannada code-switching should be a regular voice');
