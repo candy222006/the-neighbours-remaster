@@ -10,6 +10,7 @@ const javascript = ts.transpileModule(source, {
 const { chapterOneStory } = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
 
 const story = chapterOneStory;
+const deferredCallbackReserve = await readFile(new URL('../docs/CHAPTER-1-DEFERRED-CALLBACK-RESERVE.md', import.meta.url), 'utf8');
 const ids = Object.keys(story);
 const playerChoices = (beat) => beat.choices ?? [];
 const gateFlags = new Set(Object.values(story).flatMap(beat =>
@@ -1174,6 +1175,31 @@ test('story beats can override shared background mapping with an explicit town l
   assert.match(renderer, /townLocations\.find\(location => location\.backgrounds\.includes\(beat\.background\)\)/);
 });
 
+
+test('deferred callback prose is preserved outside the Chapter One player route', () => {
+  const deferred = [
+    'saturday-meera-callback',
+    'saturday-devika-callback',
+    'saturday-ananya-callback',
+    'saturday-tea-stall-callback',
+    'sunday-ananya-work-callback',
+    'sunday-rota-devika',
+    'sunday-listened-ananya',
+    'sunday-tools-meera',
+    'sunday-callback-ananya',
+    'sunday-callback-meera',
+    'sunday-callback-devika',
+    'sunday-ananya-routine-callback',
+    'sunday-ananya-design-callback',
+    'sunday-meera-photo-callback',
+    'sunday-meera-walk-callback',
+    'sunday-devika-boundary-callback'
+  ];
+  for (const id of deferred) {
+    assert.ok(deferredCallbackReserve.includes('`' + id + '`'), id + ' should be preserved for later interactions or the People journal');
+    assert.equal(story[id], undefined, id + ' must not remain as an unreachable runtime scene');
+  }
+});
 
 test('Saturday task selector contains only the three actual contribution tasks', () => {
   const choices = story['saturday-task-choice'].choices;
