@@ -1,3 +1,12 @@
+# Latest execution checkpoint — 29 December 2026 (C2-84 Ajji dialogue gate)
+
+- C2-84 now gates Ajji's drawer remark on C2-62 attendance. If C2-62 was missed and the book remained in the bag, she instead says, "Good. Now you'll know where to find it."
+- Added a regression assertion for both versions. The attended path's dialogue is unchanged after the route parser removes the attendance prefix; no selected-path word-count delta.
+- Screenplay commit: `57c30ef2bfcb538ff466963c291aff76989e0f33`; test commit: `03b3dc8e94757945c3570020ea055e281cd0165c`.
+- Current arithmetic estimate remains **72,040 / 72,091 / 72,242**; not a fresh parser run or measured playthrough.
+
+---
+
 # Latest execution checkpoint — 29 December 2026 (C2-71 single-resident report refinement)
 
 - Refined the one-resident C2-71 path: the present neighbour reports the already-reached C2-28 outcome; the disagreement, passerby exchange and both lines from the resident who preferred the original bench position are omitted.
