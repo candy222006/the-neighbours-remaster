@@ -132,7 +132,7 @@ For story content, "complete" additionally means the central route is coherent, 
 
 **Purpose:** make the opening seven days coherent and emotionally complete before treating it as production-ready.
 
-- [x] Fix the Sunday callback hub so all 17 optional callbacks can be explored one at a time before the player chooses a chapter close.
+- [x] Consolidate the Sunday callback hub to six earned, one-shot callbacks; defer twelve detailed callbacks and four non-task Saturday follow-ups to `docs/CHAPTER-1-DEFERRED-CALLBACK-RESERVE.md`, and keep the Saturday task selector to its three actual tasks.
 - [x] Add a voice regression guard: Candy's direct dialogue contains no casual `bro` filler and no repeated `sir`/`madam` address.
 - [ ] Read the playable runtime route in chronological order, including clean-start, stay-home, optional encounter and alternate first-meeting routes.
 - [ ] Reconcile screenplay and runtime wording where they materially diverge; runtime source is authoritative unless a deliberate canon change is recorded.
