@@ -1,3 +1,9 @@
+## C2-84 Ajji dialogue branch-state correction — 29 December 2026
+
+Found one remaining physical-state mismatch after the book bag/drawer correction: Ajji's line about the book taking up drawer space played even when C2-62 was missed and the book remained in the bag. Added an attended-C2-62 version and a bag-neutral missed-scene version. Regression assertion added; full-attendance player-facing route count unchanged.
+
+---
+
 ## C2-71 one-resident report refinement — 29 December 2026
 
 Clarified that the one-resident path reports the already-reached C2-28 outcome rather than recreating a group discussion with an absent second resident. The disagreement, passerby exchange and both original-position resident lines are omitted. The observation sentence is neutral across attendance states.
