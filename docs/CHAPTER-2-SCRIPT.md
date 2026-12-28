@@ -3402,25 +3402,7 @@ Her phone lights up with a reminder for the next call. She checks it, then slips
 
 **ANANYA:** That's usually cheaper for the client.
 
-She smiles and heads towards the next stall. The samples are still in her bag. The room has not changed, and neither has the client brief. Ananya has a better question to take into the next visit, which is more useful than choosing a colour in the wrong light.
-
-**CANDY:** Do clients usually know what they want?
-
-**ANANYA:** They know what they want to feel. They don't always know which part of the room is causing the opposite.
-
-She says that is not a criticism. People can describe what bothers them without knowing the language of circulation, glare or furniture placement. Her job is to ask questions until the problem becomes specific enough to work on.
-
-She takes out a small note for the next visit. It has three questions: which seat gets used most, when the room feels busiest, and whether the current arrangement makes anyone move something before sitting down. She has not written a shopping list or chosen a finish. She wants to see the room at both the morning and evening hours before recommending anything.
-
-**CANDY:** Which sample do you like?
-
-**ANANYA:** I like one of them. The client has to live with it.
-
-She smiles and slips the note behind the cards. A preference is useful information, she says, even when it does not settle the decision. If the warmer sample feels welcoming, she wants to understand why; if the cooler one feels too formal beside the existing furniture, that matters too.
-
-**CANDY:** Would you choose the one that makes the room look larger?
-
-**ANANYA:** Only if the room actually feels crowded. A colour can't create physical space. I need to understand how people move through it.
+She smiles and slips the samples into the side pocket of her bag, separate from the vegetables. The room remains unchanged for now; she has a clearer question for the next visit, not a decision she needs to make in the market.
 
 She checks the time and looks at the shopping bag.
 
