@@ -197,6 +197,6 @@ export function getLatestPublicResidentActivity(
   const record = getLatestResidentActivity(state, residentId, dayIndex, period);
   if (!record) return null;
   const place = getTownLocation(record.locationId);
-  if (!place || place.type === 'HOME' || place.type === "NEIGHBOUR'S HOME") return null;
+  if (!place || place.type.includes('HOME')) return null;
   return record;
 }
