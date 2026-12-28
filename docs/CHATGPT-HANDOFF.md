@@ -1,3 +1,14 @@
+# Latest execution checkpoint — 28 December 2026 (seven-choice payoff and recovery-chain audit)
+
+- Refreshed PR #283 and its branch before continuing. PR is open, draft, unmerged and currently reports `mergeable: false`; branch `avi/chapter-two-mainline-expansion-1` is at `54acdd36eeb048729d5a0cda4c5b369f246fa2b1`. No PR comments were returned.
+- Re-read the current master screenplay's seven major choices and matched callbacks: C2-01/C2-12/C2-14, C2-28/C2-14, C2-43/C2-22, C2-47/C2-14, C2-58/C2-26, plus C2-60's actual-Isha-conversation gate.
+- Checked Meera's C2-17 → C2-59 → C2-47 first-meeting recovery chain and C2-61's met-Meera home-visit gate. No unsupported meeting, consent, invitation or attendance claim was found.
+- No screenplay change was warranted. Updated the expansion plan and narrative audit with the specific checks and defer rationale.
+- No GitHub Actions runs are associated with the current head for `push` or `pull_request`. No test/build pass or measured runtime is claimed. The previous selected-path estimate is not refreshed by this documentation-only audit.
+- Chapter Two only. Continue with the remaining character-progression and chronology audit; no Chapter Three, Mira systems review, merge/rebase or APK work.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (town-texture audit)
 
 - Continued the Chapter Two full-scene audit on PR #283 after refreshing the branch. The previous head was `c4aef34d0ef487ee39b03fea40da0731905eb908`; PR remained open/draft/unmerged with no comments or exact-head workflow runs.
