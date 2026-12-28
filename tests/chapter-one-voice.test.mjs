@@ -507,6 +507,8 @@ test('Prologue and grandparents scenes distinguish spoken lines from multi-speak
   assert.equal(chapterOneStory['prologue-motivation'].speaker, 'Nandini');
   assert.equal(chapterOneStory['prologue-motivation-grandparents'].speaker, 'Narration');
   assert.equal(chapterOneStory['town-changes'].speaker, 'Narration');
+  assert.equal(chapterOneStory['neighbours'].speaker, 'Narration');
+  assert.equal(chapterOneStory['traffic-reply'].speaker, 'Srinivasa');
   assert.equal(chapterOneStory['dinner-full'].speaker, 'Narration');
   assert.equal(chapterOneStory['dinner-more'].speaker, 'Narration');
   for (const id of ['arrival-grandfather-memory', 'arrival-grandfather-house', 'arrival-grandmother-memory', 'arrival-grandmother-routine']) {
