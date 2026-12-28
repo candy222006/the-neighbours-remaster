@@ -1,6 +1,6 @@
 import type { LocationId } from '../story/types';
 import { allScheduledPeople, type WorldDay, type WorldPeriod } from './daily-loop';
-import { isKnownTownLocation } from './places';
+import { getTownLocation, isKnownTownLocation } from './places';
 
 export type ResidentActivityRecord = {
   id: string;
@@ -185,4 +185,18 @@ export function getLatestResidentActivity(
     compareWindow(record, current) < 0
   );
   return candidates[candidates.length - 1] ?? null;
+}
+
+/** Return earlier public-space activity only; private household routines stay private. */
+export function getLatestPublicResidentActivity(
+  state: ResidentActivityState,
+  residentId: string,
+  dayIndex: number,
+  period: WorldPeriod
+): ResidentActivityRecord | null {
+  const record = getLatestResidentActivity(state, residentId, dayIndex, period);
+  if (!record) return null;
+  const place = getTownLocation(record.locationId);
+  if (!place || place.type === 'HOME' || place.type === "NEIGHBOUR'S HOME") return null;
+  return record;
 }
