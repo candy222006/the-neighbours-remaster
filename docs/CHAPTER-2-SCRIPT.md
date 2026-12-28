@@ -5119,6 +5119,18 @@ Rohan lowers the phone. Sandeep's lamp gives the front window a steadier light. 
 
 The darkness makes ordinary sounds travel farther. A gate clicks shut. Someone moves a chair. A pressure pump starts somewhere beyond the lane, then stops. The houses are still separate, each with its own evening, but for a few minutes the verandas are visible to one another.
 
+A bicycle rolls slowly along the lane. The rider has a small light fixed to the handlebar, and someone near a gate lifts a hand to show that the path is clear. They exchange a few words and continue. Nobody calls a meeting or asks who has power. Each house has found a way to finish the evening.
+
+From farther down, a radio plays for a moment, then its volume drops as someone turns it down. A pressure cooker whistles in one of the houses, and a woman calls inside to ask whether the food is ready. The answer comes back that it needs a few more minutes. The ordinary sounds have not been replaced by silence; they have simply become easier to hear.
+
+I lean back and look towards the houses. The lane feels wider without the bright windows, though nothing has moved. I can see where one veranda ends and another begins, the small gaps between gates and the leaves hanging over the wall. The darkness has not made the neighbourhood unfamiliar. It has shown me a version of it that is usually covered by the light from inside.
+
+Ajja asks whether I want to move my chair closer to the lamp. I say I can see well enough.
+
+**AJJA:** I wasn't asking about the light. That chair is more comfortable.
+
+I move it a little. He shifts his own chair back to leave room near the table, then returns to watching the lane.
+
 If Candy has met Meera and she is naturally outside, she appears at the edge of her veranda with a small battery light. Her camera bag stays inside.
 
 **MEERA:** I thought about taking a picture. Then I realised I'd spend the whole evening trying to make the darkness look interesting.
