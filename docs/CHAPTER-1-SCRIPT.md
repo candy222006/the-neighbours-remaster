@@ -1934,3 +1934,7 @@ The Saturday evening family scenes retain their original living-room background,
 ## Thursday market continuity — 29 December 2026
 
 The mustard-seed shop directions are now given once: the first shopkeeper beat points Candy to the next shop, and the follow-up conversation refers back to those directions rather than pointing it out again. A regression test protects the sequence and the return to the Devika encounter.
+
+## Saturday rota narration preservation — 29 December 2026
+
+The multi-speaker narration rewrite retains Devika's original practical follow-up: she photographs the corrected rota, sends it as a draft to the residents' group, and invites day swaps before Monday. Existing regression tests continue to guard the provisional status and the Wednesday correction.
