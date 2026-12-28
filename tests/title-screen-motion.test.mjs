@@ -7,16 +7,16 @@ const styles = await readFile(new URL('../src/style.css', import.meta.url), 'utf
 const loadingAsset = await readFile(new URL('../public/assets/animated/coastal-loading.svg', import.meta.url), 'utf8');
 
 test('title screen uses the local still environment artwork rather than a rotating or animated backdrop', () => {
-  assert.match(main, /bg02_grandparents_living_room\\.png/);
-  assert.match(main, /class="title-scene-art"/);
-  assert.doesNotMatch(main, /coastal-title\\.svg/);
-  assert.doesNotMatch(styles, /\\.title-coastal-art\\s*\\{/);
-  assert.match(styles, /\\.title-scene-art/);
+  assert.ok(main.includes('bg02_grandparents_living_room.png'));
+  assert.ok(main.includes('class="title-scene-art"'));
+  assert.doesNotMatch(main, /coastal-title\.svg/);
+  assert.ok(!styles.includes('.title-coastal-art{'));
+  assert.ok(styles.includes('.title-scene-art'));
 });
 
 test('boot loading ambience remains local and reduced-motion aware', () => {
-  assert.match(main, /src="\\/assets\\/animated\\/coastal-loading\\.svg"/);
-  assert.match(loadingAsset, /<animate attributeName="d"/);
-  assert.match(loadingAsset, /radialGradient/);
-  assert.match(styles, /@media\\(prefers-reduced-motion:reduce\\)/);
+  assert.ok(main.includes('src="/assets/animated/coastal-loading.svg"'));
+  assert.ok(loadingAsset.includes('<animate attributeName="d"'));
+  assert.ok(loadingAsset.includes('radialGradient'));
+  assert.ok(styles.includes('@media(prefers-reduced-motion:reduce)'));
 });
