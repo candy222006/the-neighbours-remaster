@@ -31,7 +31,15 @@ test('off-screen resident activity materializes the whole scheduled window acros
   const scheduled = daily.allScheduledPeople('MONDAY', 'MORNING', [], 0)
     .filter(person => person.status === 'around' || person.status === 'busy');
   const state = ledger.recordResidentActivityWindow(ledger.emptyResidentActivityState(), 'MONDAY', 'MORNING', [], 0);
-  const expectedIds = [...new Set(scheduled.map(person => person.id))];
+  const grouped = new Map();
+  for (const person of scheduled) {
+    const entries = grouped.get(person.id) ?? [];
+    entries.push(person);
+    grouped.set(person.id, entries);
+  }
+  const expectedIds = [...grouped.entries()]
+    .filter(([, entries]) => new Set(entries.map(person => [person.locationId, person.status, person.activity, person.name, person.role].join('|'))).size === 1)
+    .map(([id]) => id);
   assert.deepEqual(state.records.map(record => record.residentId).sort(), expectedIds.sort());
   assert.ok(state.records.length > 0);
   assert.ok(new Set(state.records.map(record => record.locationId)).size > 1);
