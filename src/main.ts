@@ -3179,7 +3179,6 @@ function renderTownMap(): void {
   const visitButton = $<HTMLButtonElement>('#visit-location-button');
   const closedNow = selectedOpenNow === false;
   const canVisitStore = state.flags.includes('visited-provision') || state.beatId === 'tuesday-shop' || state.history.some(line => line.startsWith('Shopkeeper:'));
-  const firstStoreMapVisit = !state.flags.includes('visited-provision');
   const canVisitTeaStall = state.flags.includes('visited-tea-stall');
   const canVisitBakery = state.flags.includes('visited-bakery');
   const canVisitPharmacy = state.flags.includes('visited-pharmacy');
@@ -6829,6 +6828,7 @@ $('#visit-location-button').addEventListener('click', () => {
   }
   const canVisitStore = state.flags.includes('visited-provision') || state.beatId === 'tuesday-shop' || state.history.some(line => line.startsWith('Shopkeeper:'));
   if (!canVisitStore) { toast('You have not met Ravi uncle yet.'); return; }
+  const firstStoreMapVisit = !state.flags.includes('visited-provision');
   if (state.mode === 'free-roam') {
     if (!isPublicPlaceOpen('provision', currentWorldPeriod(state.world))) { toast('Ravi Stores is closed right now.'); return; }
     recordPublicPlaceMapEntry('provision');
