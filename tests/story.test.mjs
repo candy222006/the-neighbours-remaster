@@ -1758,7 +1758,7 @@ test('bedroom computer opens a working desktop with projects, offline browser an
   assert.match(main, /actionId === 'computer'[\s\S]*?openComputer\(\)/);
   assert.match(main, /computer-browser-read:/);
   assert.match(main, /computer-file-viewed:/);
-  assert.match(main, /import \{ COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS \} from '\.\/world\/computer'/);
+  assert.match(main, /import \{[^}]*COMPUTER_ARTICLES[^}]*COMPUTER_FILES[^}]*COMPUTER_TASKS[^}]*\} from '\.\/world\/computer'/);
 });
 
 
@@ -1899,10 +1899,12 @@ test('computer includes a persistent editable notes application', async () => {
   const css = await readFile(new URL('../src/style.css', import.meta.url), 'utf8');
   assert.match(main, /id: 'notes', title: 'NOTES'/);
   assert.match(main, /function renderComputerNotes\(/);
-  assert.match(main, /computer-note:/);
-  assert.match(main, /encodeURIComponent\(note\)/);
-  assert.match(main, /decodeURIComponent\(saved\.slice/);
-  assert.match(main, /editor\.maxLength = 1000/);
+  assert.match(main, /getComputerNotes/);
+  assert.match(main, /replaceComputerNotes/);
+  assert.match(main, /MAX_COMPUTER_NOTE_BODY_LENGTH/);
+  assert.match(main, /NEW NOTE/);
+  assert.match(main, /DELETE NOTE/);
+  assert.match(main, /editor\.maxLength = MAX_COMPUTER_NOTE_BODY_LENGTH/);
   assert.match(css, /\.computer-notes-editor/);
 });
 
