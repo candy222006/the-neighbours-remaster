@@ -398,3 +398,12 @@ After adding C2-62 and 1,635 words of unbranched scene deepening, the 28 mainlin
 This is a differential recount from the prior 40,710 / 41,016 / 41,252 baseline, not an independent fresh parser run. It assumes all 40 mainline units are attended, the full authored cast is available at C2-01/C2-12, one branch is selected at each of the seven major choices, one valid callback path is used, and only the C2-28 afternoon segment is counted. It excludes optional C2-04/C2-13/C2-41, author/continuity notes and legacy recovery alternatives. It is not a mandatory or typical route, and it does not establish actual playtime.
 
 The approved Chapter Two target remains **72,000–86,400 player-facing words**. The current differential shortest estimate is therefore about **26,584 words below the 72,000-word minimum**. Do not close the gap by promoting optional scenes, counting free-roam activities as authored story, or repeating the shared-square explanation. Continue with distinct resident/family progression and then run an independent parser plus an end-to-end editorial route read.
+
+
+## Chapter Two selected-path recount after resident-arc expansion — 28 December 2026
+
+The latest narrative pass adds **5,515 words** to the previous differential route baseline. The updated estimate is **50,931 shortest / 51,008 representative / 51,024 longest words** (approximately **3 h 32 min / 3 h 33 min / 3 h 33 min** at 240 words per minute).
+
+The additions deepen the existing mainline scenes for Ananya (C2-51), Meera (C2-59), Tara (C2-37), Deepa (C2-42), Devika (C2-53), Rohan (C2-58 and C2-26), Ravi (C2-56), and the shared-space trial (canonical C2-12). They do not add player-facing choices, NPCs, locations, schedules, jobs, chores or new systems. The trial expansion is located in the canonical runtime-anchor screenplay section, not the legacy source scene.
+
+This remains a **differential recount**, not an independent fresh parser run or measured playtime. It adds the selected-path body-word delta to the previous 45,416 / 45,493 / 45,509 baseline, preserving the prior seven-choice and callback assumptions. The 40 required screenplay route entries are counted; optional C2-04/C2-13/C2-41, author/continuity notes and legacy recovery alternatives are excluded. The 72,000-word minimum remains about **NaN words** above the shortest estimate. Chapter Two is not complete. Continue with distinct character and family progression, then run an independent route parser and an end-to-end editorial read.
