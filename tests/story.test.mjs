@@ -2153,6 +2153,12 @@ test('Chapter One exposes reproducible player-visible narrative length and route
   assert.ok(routes.count > 1n, 'the chapter should preserve meaningful route variation');
 });
 
+test('Chapter One route metrics discard flags after their final reachable gate', () => {
+  assert.ok(getRelevantGateFlags('saturday-morning').has('saturday-plan-accepted'));
+  assert.ok(!getRelevantGateFlags('sunday-evening-followup').has('saturday-plan-accepted'));
+  assert.equal(getRelevantGateFlags('sunday-end').size, 0);
+});
+
 test('Saturday closing narration does not repeat the same observation', () => {
   const text = story['saturday-end'].text;
   assert.equal((text.match(/the new plants are in place/gi) ?? []).length, 1);
