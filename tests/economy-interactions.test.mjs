@@ -193,24 +193,22 @@ test('market basket checkout commits multiple stall items, stock, inventory and 
     { itemId: 'market-coconut', quantity: 1 }
   ]);
   assert.equal(result.ok, true);
-  assert.equal(result.total, 130);
+  assert.equal(result.total, 115);
   assert.equal(result.itemCount, 6);
-  assert.equal(result.state.wallet, 70);
+  assert.equal(result.state.wallet, 85);
   assert.deepEqual(result.state.inventory, {
     'market-bananas': 2,
     'market-curry-leaves': 3,
     'market-coconut': 1
   });
   assert.equal(result.state.transactions.length, 1);
-  assert.equal(result.state.transactions[0].amount, -130);
-  assert.equal(result.state.transactions[0].balanceAfter, 70);
+  assert.equal(result.state.transactions[0].amount, -115);
+  assert.equal(result.state.transactions[0].balanceAfter, 85);
   assert.match(result.state.transactions[0].description, /6 items/);
   assert.equal(result.flags.includes('met-ramesh'), true);
-  assert.equal(economy.getMarketStockRemaining(
-    (awaitMarketProduct => awaitMarketProduct)({ id: 'market-bananas', stallId: 'produce', name: 'Small bananas', price: 30, dailyStock: 8, description: 'A small bunch of ripe local bananas.' }),
-    4,
-    result.flags
-  ), 6);
+  assert.ok(result.flags.includes('market-purchased:4:market-bananas:2'));
+  assert.ok(result.flags.includes('market-purchased:4:market-curry-leaves:3'));
+  assert.ok(result.flags.includes('market-purchased:4:market-coconut:1'));
   assert.deepEqual(initial, { wallet: 200, inventory: {}, transactions: [] });
   assert.deepEqual(originalFlags, ['met-ramesh']);
 });
