@@ -4236,15 +4236,15 @@ These three scenes already exist as mainline runtime anchors. The following scre
 
 The square is busy this afternoon. A child is balancing a paper cup on the low wall. Someone has left a folded newspaper on the bench, and one corner of the noticeboard is lifting in the breeze. Two people cross from the green path while a cyclist slows near the bend. Nobody is doing anything unusual. The place is simply being used by several people at once.
 
-The residents are gathered near the bench, but they are not standing in a formal circle. Ananya has a sketchbook open against her forearm. Meera is looking across the square without lifting her camera. Devika is reading the noticeboard, where two new sheets have been pinned above an older announcement. Their attention moves between the drawings, the path and the people passing through.
+If Ananya is both known to me and present, she has a sketchbook open against her forearm. If Meera is both known and present, she is looking across the square without lifting her camera. If Devika is both known and present, she is reading the noticeboard, where two new sheets have been pinned above an older announcement. Their attention, when they are there, moves between the drawings, the path and the people passing through.
 
-If Candy has met Ananya, she has three quick drawings ready: a wider path, a shaded bench and a noticeboard that does not block the entrance. She explains that the sketches are possibilities, not a finished plan. She wants to understand how people actually use the path before she settles on anything.
+If Candy has met Ananya and she is present, she has three quick drawings ready: a wider path, a shaded bench and a noticeboard that does not block the entrance. She explains that the sketches are possibilities, not a finished plan. She wants to understand how people actually use the path before she settles on anything.
 
-If Candy has met Meera, she is watching how people move between the tree and the path. She says the photographs can show where people pause, but they cannot explain why someone chose to stop or whether the arrangement has been agreed. She wants to document the space without turning anyone into an unasked-for subject.
+If Candy has met Meera and she is present, she is watching how people move between the tree and the path. She says the photographs can show where people pause, but they cannot explain why someone chose to stop or whether the arrangement has been agreed. She wants to document the space without turning anyone into an unasked-for subject.
 
-If Candy has met Devika, she has the slim folder she has been carrying for the residents' notes. She points out that two new sheets have been pinned above an older announcement. Before anyone treats the noticeboard or a rota as a rule, she wants the group to be clear about what residents have actually agreed to.
+If Candy has met Devika and she is present, she has the slim folder she has been carrying for the residents' notes. She points out that two new sheets have been pinned above an older announcement. Before anyone treats the noticeboard or a rota as a rule, she wants the group to be clear about what residents have actually agreed to.
 
-The lead is selected only from residents who are both already known to Candy and actually present in the square, in this priority order: Ananya, then Meera, then Devika. Other residents may contribute only when their own acquaintance and current-presence conditions are met. Never insert Ananya as a neutral fallback when she has not been met or is not present. If no eligible resident is present, keep this as a Candy-only observation; the major choice becomes an internal reflection on what he thinks matters, and it must not set a resident agreement or imply that he told anyone his view.
+The lead is selected only from residents who are both already known to Candy and actually present in the square, in this priority order: Ananya, then Meera, then Devika. Other residents may contribute only when their own acquaintance and current-presence conditions are met. Never insert Ananya as a neutral fallback when she has not been met or is not present. If no eligible resident is present, omit all resident-present narration and dialogue; keep this as a Candy-only observation. The major choice becomes an internal reflection on what he thinks matters, and it must not set a resident agreement or imply that he told anyone his view.
 
 Where Ananya and Meera are both known to Candy and both are present, Ananya tilts the sketchbook towards Meera.
 
@@ -4270,9 +4270,9 @@ Where Meera and Devika are both known and both are present, Meera asks whether t
 
 **MEERA:** Good. I would rather keep those two things separate.
 
-The conversation continues between them. Nobody is arguing for the sake of it; they are describing different parts of the same place. A clear path matters to someone carrying a bag. A shaded seat matters to someone who wants to stop. A noticeboard can make information easier to find, but it can also become intimidating if the wording sounds like a set of rules.
+If at least one eligible resident is present, the conversation continues between those residents. Nobody is arguing for the sake of it; they are describing different parts of the same place. A clear path matters to someone carrying a bag. A shaded seat matters to someone who wants to stop. A noticeboard can make information easier to find, but it can also become intimidating if the wording sounds like a set of rules.
 
-If an eligible lead resident is present, they turn towards me. The invitation is ordinary: I am asked what I have noticed, not appointed to settle the question. If no eligible resident is present, omit all resident dialogue and keep the scene as Candy's own observation; the same major choice is an internal statement of what he would pay attention to, not a recommendation delivered to the group.
+If an eligible lead resident is present, they turn towards me. The invitation is ordinary: I am asked what I have noticed, not appointed to settle the question. If no eligible resident is present, omit all resident-present narration and dialogue and keep the scene as Candy's own observation; the same major choice is an internal statement of what he would pay attention to, not a recommendation delivered to the group.
 
 If Ananya leads, she says:
 
@@ -4318,7 +4318,7 @@ The selected response changes Candy's remembered approach to the conversation, b
 
 A child retrieves the paper cup from the wall. The cyclist moves on. The newspaper remains folded on the bench. The square returns to its ordinary movement, with the question still open.
 
-**Continuity:** Lead priority is the first resident who is both met and actually present: Ananya, then Meera, then Devika. Pair dialogue requires both residents to be met and present. There is no neutral Ananya fallback. If no eligible resident is present, C2-01 is Candy-only and the existing major choice records his private perspective without setting a resident agreement or claiming he communicated it. The three responses remain the existing major player choice, not three separate scenes. No permanent layout decision or Candy responsibility is created.
+**Continuity:** Lead priority is the first resident who is both met and actually present: Ananya, then Meera, then Devika. Individual descriptions and pair dialogue require the relevant resident(s) to be both known and present. There is no neutral Ananya fallback. If no eligible resident is present, omit all resident-present narration and dialogue; C2-01 is Candy-only and the existing major choice records his private perspective without setting a resident agreement or claiming he communicated it. The three responses remain the existing major player choice, not three separate scenes. No permanent layout decision or Candy responsibility is created.
 
 ## C2-12 — The trial, seen in ordinary use
 
