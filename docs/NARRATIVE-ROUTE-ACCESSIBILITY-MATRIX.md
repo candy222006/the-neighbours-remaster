@@ -337,3 +337,8 @@ The remaining 5–6-hour target gap is approximately **31,955–46,099 words**. 
 The current parser returns **40,710 / 41,016 / 41,252 words** (shortest / representative / longest), about **2 h 50 min / 2 h 51 min / 2 h 52 min** at 240 wpm. It selects one of 28 non-menu flowing-dialogue variations, one branch at each of seven major choices and one attended callback per state; includes all 39 mainline units and C2-28 afternoon only; excludes first-meeting recovery alternatives, author/continuity notes, everyday-activity outcomes, optional C2-04/C2-13/C2-41 and integrated legacy material. It assumes every designated mainline scene is attended and full cast availability at C2-01/C2-12. This is not measured playtime or a guaranteed normal route.
 
 This supersedes the 40,045 alternative count and the older 39,333/39,657/40,012 baseline. The 5–6-hour normal-playthrough target remains at least 31,290–45,148 words away relative to the full scheduled-mainline path; missed scenes increase the gap.
+
+
+## Chapter One route-metric verification correction — 29 December 2026
+
+The previous route-metric test process exhausted Node's 4 GB heap in `tests/story.test.mjs` during Verify run #52383926022. 741 other tests completed; the test file then terminated with SIGABRT. The test memoization was corrected to retain only gate flags relevant to choices reachable from each current beat (`c5ff978dbf2d02a0cc3d2764ee034b4c2922da9b`). This addresses equivalent-state growth from historical one-shot flags. The correction has not yet received exact-head Actions verification. The 267-beat source scan remains static evidence only; shortest/representative/longest flag-valid route counts must be regenerated after the corrected test runs successfully.
