@@ -5775,6 +5775,133 @@ The tea stall remains behind me, with the newspaper folded on the table and the 
 
 ---
 
+## C2-75 — The spoon in the kitchen
+
+**Provisional window:** Thursday 2 July, morning.  
+**Location:** Grandparents' home, kitchen.  
+**Cast:** Candy and Ajji. Ajja is not assumed to be present.  
+**Mainline role:** Give Candy and Ajji a small shared domestic moment that is not an errand or a household duty. The scene shows how their relationship has room for ordinary company without making Candy responsible for the meal.
+
+The kitchen smells of roasted spices and warm batter when I come in. Ajji has a bowl on the counter and a small pan heating on the stove. She is moving between them without hurrying, checking one thing while the other waits.
+
+She looks over her shoulder.
+
+**AJJI:** You're awake early.
+
+I say I was already awake. She looks at the clock, then back at me.
+
+**AJJI:** That is not the same as being useful.
+
+I laugh and move towards the counter. She has a small bowl of chutney beside the larger one, and a spoon resting across the rim.
+
+**CANDY:** What are you making?
+
+**AJJI:** Something to eat. If I tell you the name, you'll ask how long it takes.
+
+She is preparing a simple breakfast, but she has not started cooking the batter yet. She says it needs a little more time to settle. The pan is ready, the chutney is nearly done, and she is waiting for one part of the meal to catch up with the other.
+
+I ask whether she wants help.
+
+**AJJI:** You can taste this.
+
+She moves the small bowl towards me. I take a little chutney on the spoon and try it.
+
+**CANDY:** It's good.
+
+**AJJI:** That tells me nothing.
+
+I taste it again. There is enough salt, but the roasted spice comes through a little more strongly than I expected. I tell her that.
+
+She nods, adds a small amount of coconut and mixes it through. Then she gives me another taste.
+
+**CANDY:** That's softer.
+
+**AJJI:** Good. At least you can notice something.
+
+She puts the spoon down and turns towards the stove. I watch her check the pan, lower the heat and return to the bowl. The steps are familiar to her, but I would have to stop and think about each one.
+
+**CANDY:** How do you know when the batter is ready?
+
+**AJJI:** It tells you.
+
+I look at the bowl.
+
+**CANDY:** I don't think it said anything.
+
+She smiles.
+
+**AJJI:** You have to look properly. The surface changes. The smell changes. If you only follow the clock, you can still get it wrong.
+
+She stirs the batter once, then leaves it alone. The pan is hot enough now. She pours a little in and spreads it with a practiced movement. The first one is not perfectly round, but she does not try to correct it.
+
+**CANDY:** That one looks different.
+
+**AJJI:** It will taste the same.
+
+She waits until the edge begins to lift, then turns it. The underside is lightly browned. She puts it on a plate and asks me to taste a small piece before she makes the next one.
+
+I take a bite. It is warm and soft, with a crisp edge.
+
+**CANDY:** This one is better than the first one.
+
+**AJJI:** The first one was for the pan. The second one is for us.
+
+She says it as though that explains the whole process. I ask whether she always makes a first one that she does not serve.
+
+**AJJI:** Not always. Sometimes the pan needs to remember what it's doing.
+
+I laugh. She makes another, this time a little larger. The kitchen is quiet except for the stove and the small sounds of utensils. I stay near the counter while she works, not because she needs another pair of hands, but because there is room to stand there and talk.
+
+She asks whether I have been eating properly while she is busy with other things. I say yes. She asks whether I am sure, and I tell her I have been having breakfast.
+
+**AJJI:** Breakfast at what time?
+
+I hesitate.
+
+**AJJI:** Hmm.
+
+She does not turn it into a lecture. She places the next piece on the plate and says the food will still be here when I am ready, but it is easier to enjoy if I do not wait until I am too hungry.
+
+I ask whether she minds making food when everyone eats at different times.
+
+**AJJI:** People have their own day. I don't need everyone to sit at the same minute. But I like knowing there is something ready when they come in.
+
+She says that when the house is full, the kitchen becomes noisy. When it is quiet, she can hear the pressure cooker and the birds outside. Neither version is better. The work changes with the people who are there.
+
+I tell her that I have been getting used to the house in small pieces. Sometimes I know where something is because I remember it from childhood; sometimes I have to ask.
+
+**AJJI:** That's fine. The house changes too. We move things, then forget to tell you.
+
+She points towards the shelf where the steel tumblers are kept. One has been moved to the lower row.
+
+**AJJI:** That one is there because your Ajja kept reaching for the wrong glass.
+
+I say he probably still does.
+
+**AJJI:** He does. But now he has fewer excuses.
+
+She finishes the last piece and switches off the stove. The breakfast is ready, and she carries the plate to the table. She asks me to bring the chutney, then changes her mind and carries it herself.
+
+**AJJI:** Sit down. You're making the kitchen crowded.
+
+I sit. She places the plate between us and takes the chair opposite. The first piece is still slightly uneven. She gives it to herself and leaves the better-shaped one for me.
+
+I tell her she has chosen the wrong one.
+
+**AJJI:** I know which one I like.
+
+We eat without needing to discuss the food after every bite. Ajji asks whether I want more, and I say I am fine. She does not insist. The kitchen remains warm, and the morning moves on at its own pace.
+
+When I finish, I take my plate towards the sink. Ajji tells me to leave it there; she will wash it after she has eaten. I put it down and return to the table.
+
+**AJJI:** You can sit for five minutes without finding a job.
+
+I do. She finishes her breakfast, then carries the bowl to the sink. The kitchen returns to its ordinary rhythm.
+
+**Continuity:** This is a one-off shared breakfast, not a cooking tutorial, household chore or recurring activity requirement. Ajji retains control of the meal; Candy is a guest in the kitchen, not her helper or caretaker. No task, inventory item, schedule flag or relationship milestone is created.
+
+---
+
 ## C2-14 — The next week begins
 
 **Provisional window:** Monday 6 July, date boundary after Sunday 5 July.  
