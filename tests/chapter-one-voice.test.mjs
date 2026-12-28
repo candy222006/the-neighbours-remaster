@@ -410,7 +410,7 @@ test('low-stakes neighbour replies stay visible while advancing with one CONTINU
 test('duplicate-destination dialogue prompts become speaker-attributed continuous replies', () => {
   const cases = [
     ['tuesday-shop', 'tuesday-shop-chat', 'tuesday-shop-chat', 'tuesday-shopkeeper-directions', /nanage angadi ashtu nenapilla/i],
-    ['wednesday-meera-hello', 'wednesday-meera-response', 'wednesday-meera-response', 'wednesday-meera-work', /I tell her I’m staying with Srinivasa and Saraswathi/i],
+    ['wednesday-meera-hello', 'wednesday-meera-response', 'wednesday-meera-response', 'wednesday-meera-work', /I’m staying with Srinivasa and Saraswathi/i],
     ['thursday-devika-hello', 'thursday-devika-response', 'thursday-devika-response', 'thursday-devika-intro', /I tell her it looked important/i],
     ['thursday-devika-intro', 'thursday-devika-intro-response', 'thursday-devika-intro-response', 'thursday-devika-chat', /Howdu, avara maneyallee iddiini/i],
     ['friday-call-appa', 'friday-call-appa-response', 'friday-call-appa-response', 'saturday-morning', /pass on his regards and try to enjoy the time instead of rushing/i]
@@ -446,6 +446,38 @@ test('Tuesday mixed-action scenes use narration instead of making characters nar
     assert.equal(chapterOneStory[id].speaker, 'Ananya', id + ' should remain Ananya dialogue');
     assert.doesNotMatch(chapterOneStory[id].text, /\b(?:she|her)\b/i, id + ' must not narrate Ananya in third person while her portrait speaks');
   }
+});
+
+test('Wednesday Meera encounters keep character portraits on spoken dialogue only', () => {
+  assert.equal(chapterOneStory['wednesday-meera-response'].speaker, 'Candy');
+  assert.match(chapterOneStory['wednesday-meera-response'].text, /I’m staying with Srinivasa and Saraswathi/i);
+  for (const id of [
+    'wednesday-meera-photo',
+    'wednesday-meera-close',
+    'wednesday-meera-photo-followup',
+    'wednesday-meera-client-work',
+    'wednesday-meera-photo-eye',
+    'wednesday-meera-give-space',
+    'wednesday-meera-close-extra',
+    'wednesday-evening-detail',
+    'wednesday-evening-places',
+    'wednesday-tell-meera',
+    'wednesday-evening-bakery'
+  ]) {
+    assert.equal(chapterOneStory[id].speaker, 'Narration', id + ' contains Candy POV action or multiple speakers');
+  }
+  for (const id of [
+    'wednesday-meera-wait',
+    'wednesday-meera-work',
+    'wednesday-meera-brief',
+    'wednesday-meera-brief-followup',
+    'wednesday-evening-quiet-extra',
+    'wednesday-quiet'
+  ]) {
+    assert.notEqual(chapterOneStory[id].speaker, 'Narration', id + ' should retain its actual speaking character');
+  }
+  assert.match(chapterOneStory['wednesday-meera-work'].text, /trying to finish a small set of photographs/i);
+  assert.match(chapterOneStory['wednesday-evening-quiet-extra'].text, /If you’re free, you can come with me/i);
 });
 
 test('tea-stall regulars are named and differentiated by their everyday work', () => {
