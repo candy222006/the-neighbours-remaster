@@ -4288,6 +4288,8 @@ I look across the square again. I can see the bench, the tree and the narrow tur
 
 **MAJOR PLAYER CHOICE — C2-01**
 
+If no eligible resident is present, show the three choice labels as Candy's private reflections and omit every resident-specific response line beneath them. Do not stage a voice or message from a resident who is absent.
+
 1. **Ask what people find inconvenient when they actually use the space.**  
    Candy asks the lead resident to describe the practical moments that make someone change direction or wait.  
    - Ananya: “Good. We should start with the part that makes someone change direction, not the part that looks untidy in a sketch.”  
@@ -4413,6 +4415,8 @@ The lead resident says it stays as a trial, not as a final answer. If someone fi
 The residents look at the square again. It is not suddenly more organised. The bench is still a bench, the tree still gives shade that moves, and the noticeboard still needs a better cover. What has changed is that the people discussing it have a clearer way to tell one another what they noticed without pretending that one person's experience settles the question for everyone.
 
 **MAJOR PLAYER CHOICE — C2-12**
+
+If no eligible resident is present, show the four choice labels as Candy's private reflections and omit every resident-specific response line beneath them. Do not stage a voice or message from a resident who is absent.
 
 1. **Keep the clear path as the first priority.**  
    Candy says the route should remain easy to pass, even if the exact bench position changes.  
