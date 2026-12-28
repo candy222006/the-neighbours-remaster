@@ -9,7 +9,7 @@
 
 ## Latest screenplay and verification
 - Latest route-bearing screenplay commit: `b40ef022132485af84f9d2ae258ce4d4c973d1b1`.
-- Latest handoff/status documentation commit: `304d3907d376c0da0dd84587818bc45729fa21a9`.
+- The handoff and status documents are maintained on this branch; verify the live PR head before relying on any stamped commit reference.
 - Verify game run **#2808** passed on the route-bearing screenplay commit: story/relationship validation passed, **707/707 tests passed**, TypeScript check passed and Vite production build passed. Later documentation-only updates are on the current PR head; exact-current-head CI is still pending.
 - Corrected selected-path output: **56,951 shortest / 57,012 representative / 57,139 longest player-facing words**, across 40 required mainline entries and seven major choices. The parser excludes **15 first-meeting recovery blocks / 866 author-only words** and **one household-memory catalogue / 40 author-only words**.
 - The counter jointly matches C2-01/C2-12, C2-12/C2-14, C2-28/C2-14, C2-43/C2-22, C2-47/C2-14 and C2-58/C2-26 choice/callback paths; C2-60 is independent. It assumes all three eligible residents are known/present at C2-01/C2-12, so Ananya leads both. It counts one C2-57 prologue-motivation callback when that flag exists.
