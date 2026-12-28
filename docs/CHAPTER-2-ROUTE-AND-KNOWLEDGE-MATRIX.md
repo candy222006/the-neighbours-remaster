@@ -232,6 +232,10 @@ C2-60 follows C2-22 but is not another notice-design scene. Isha returns to her 
 
 C2-61 occurs Wednesday 17 June evening at Meera's home, within her established Monday/Wednesday/Friday home availability. C2-17 now gives Candy a casual invitation to view the separate personal photo essay later that evening. The home visit is available only after Candy has met Meera; if C2-17 was missed and she remains unknown, skip the visit and use C2-59 as the next public first-meeting recovery. If C2-59 is also missed, C2-47 retains another recovery, with the optional C2-28 morning as a later fallback. If Candy has met Meera but misses C2-61, C3-02 introduces the developing project without claiming he saw the June contact sheets. If seen, C3-02 may recall the working note and Candy's observation. C2-61 is distinct from the shared-square photo record and C2-59 freelance negotiation. During runtime integration, reconcile this mainline screenplay anchor with the older optional C2-05 Meera event in the same evening-home availability; do not schedule duplicate Meera scenes in one period.
 
+## C2-63 — Optional Meera photo-essay continuation
+
+C2-63 remains screenplay-only and excluded from the 40-entry mainline route count. Its preferred candidate is Monday 22 June evening at Meera's home: Meera is scheduled there on Monday/Wednesday/Friday evenings, and no required mainline scene occupies Monday evening. The earlier Friday 26 June candidate is not used because C2-21 already occupies the player's single evening period, despite being at a different home. Do not schedule C2-63 if Meera's higher-priority existing arc or the legacy C2-05 Chapter Two event resolves in that slot; omit the optional continuation rather than displacing established content. No runtime event, schedule, flag or route gate is approved by this note.
+
 
 ## Ananya client-room continuity bridge — C2-51 to C3-03 — 28 December 2026
 
