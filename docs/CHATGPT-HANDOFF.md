@@ -2142,3 +2142,12 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - The shortest route remains 17,207 words below the approved 72,000-word minimum. Chapter Two target remains 72,000–86,400 player-facing words. No timed story-only playthrough exists, so do not claim a 5–6 hour runtime.
 - Recent C2-37 Tara collaborative-authorship and C2-24 child-led square-play expansions are included in this count. No new characters, choices, schedules, flags, tasks, systems or Candy responsibilities were added.
 - Continue Chapter Two only. Preserve existing seven-choice structure and continuity gates. Do not start Chapter Three, review systems, coordinate with Mira unless she communicates first, or merge/rebase PR #283 during this story pass.
+
+
+## Current narrative pass — 28 December 2026 (Kavya's baking craft)
+
+- Expanded C2-54 with a distinct craft beat beyond batch size and customer requests. Kavya checks the bake's centre and underside, explains how the oven and dough vary, and recalls keeping a visually finished tray for household use when its texture was not right. Her recipe is a starting point; she still uses judgement rather than relying on the timer or customer approval.
+- The addition creates no new product, named customer, business system, schedule, task, player job or Candy responsibility. Kavya remains an independent bakery owner; the scene stays in its existing Sunday-afternoon slot.
+- Latest screenplay commit: `dc3ba7732e9d9946c4c355a708eff513c6243d88`. Verify game #2619 is queued/running on that exact head; no pass is claimed yet. Verify #2618 is still running on the preceding documentation head.
+- Last confirmed route count remains 54,793 / 54,831 / 54,916 from #2614, before the Kavya addition. Refresh parser output from #2619 before publishing a new count.
+- Continue Chapter Two only. Preserve seven major choices, current scene windows and character boundaries. Do not start Chapter Three, review systems, coordinate with Mira unless she communicates first, or merge/rebase PR #283 during this story pass.
