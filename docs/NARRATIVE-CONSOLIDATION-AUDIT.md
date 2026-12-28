@@ -1250,3 +1250,10 @@ Total repetition removed in this batch: **3,810 characters** across C2-29 (1,047
 - Added a short, character-led exchange around Devika's paperback and her preference for reading without turning leisure into another deadline. The beat follows her decision to stop reviewing the client's draft and gives her evening a distinct personal texture beyond the existing balcony-plant exchange.
 - Preserved Devika's dry humour, her independent decision to acknowledge the client and review the document the next morning, and Candy's role as a guest. The client remains unnamed; no new work obligation, backstory, choice, flag, relationship milestone or schedule was introduced.
 - Screenplay commit: `8faa98c944b2173285a924b080ae467c563c7bf8`. Exact-head verification and route recount are pending.
+
+
+## C2-26 Rohan independent-interest expansion — 28 December 2026
+
+- Added a short shared viewing/play beat around the slower solo game Rohan had already kept separate from group-night options. The new interaction shows what he enjoys about optional exploration and a game he can return to at his own pace, rather than repeating the earlier hosting-anxiety discussion.
+- Preserved the existing C2-58 invitation callbacks, shared competitive/co-operative rounds, Rohan's low-pressure invitation and Candy's later reflection about routine. No game title, new NPC, group event, schedule, choice, flag or recurring play obligation was added.
+- Screenplay commit: `75875bf27dbcec8378641b4aeb70cebbd4865a83`. Exact-head verification and route recount are pending.
