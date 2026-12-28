@@ -1771,10 +1771,12 @@ test('bakery is enterable from daily life and town map with a persistent order a
   assert.match(main, /function talkToKavya\(/);
   assert.match(main, /bakery-order-pending:/);
   assert.match(main, /bakery-order-collected:/);
-  assert.match(main, /placeBakeryOrder\\(product, mode\\)/);
-  assert.match(main, /pending\\.mode === 'eat-in'/);
-  assert.match(main, /getBakeryCustomerPresence\\(currentWorldPeriod\\(state\\.world\\), state\\.world\\.dayIndex\\)/);
-  assert.match(main, /bakery-customer-presence/);
+  assert.ok(main.includes("for (const mode of ['eat-in', 'takeaway'] as const)"));
+  assert.ok(main.includes("match[3] === 'eat-in' ? 'eat-in' : 'takeaway'"));
+  assert.ok(main.includes("state.flags.push('bakery-order-pending:' + orderKey + ':' + product.id + ':' + mode)"));
+  assert.ok(main.includes("pending.mode === 'eat-in'"));
+  assert.ok(main.includes("getBakeryCustomerPresence(currentWorldPeriod(state.world), state.world.dayIndex)"));
+  assert.ok(main.includes('bakery-customer-presence'));
   assert.match(main, /recordExpense\(state\.economy, product\.price/);
   assert.match(main, /result\.activity\.id === 'visit-bakery'/);
   assert.match(main, /selectedMapLocation === 'bakery'/);
