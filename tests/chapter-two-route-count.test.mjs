@@ -214,3 +214,12 @@ test("C2-64 power-cut atmosphere remains ordinary and grounded", () => {
   assert.ok(scene.includes("That chair is more comfortable."));
   assert.ok(scene.includes("not a recurring power-outage event or new simulation system"));
 });
+
+
+test("Chapter Two metadata matches its three-week screenplay chronology", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const opening = screenplay.slice(0, screenplay.indexOf("## Chapter-level choice map"));
+  assert.ok(opening.includes("Monday 15 June–Monday 6 July 2026 (three weeks)."));
+  assert.ok(opening.includes("The chapter is a three-week slice"));
+  assert.ok(!opening.includes("two-week slice"));
+});
