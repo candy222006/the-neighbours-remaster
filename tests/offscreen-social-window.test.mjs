@@ -54,6 +54,12 @@ test('daily activities finalize their already-advanced world state exactly once 
   assert.ok(activityStart >= 0 && activityEnd > activityStart);
   assert.equal((activity.match(/finalizeWorldTimeAdvance\(\)/g) ?? []).length, 2,
     'both paid boat trips and ordinary daily activities must finalize their single returned time advance');
+  const boatStart = activity.indexOf('if (boatTrip) {');
+  const failedPurchase = activity.indexOf('if (!purchase.ok)', boatStart);
+  const boatWorldAssignment = activity.indexOf('state.world = result.state', boatStart);
+  assert.ok(boatStart >= 0 && failedPurchase > boatStart && boatWorldAssignment > failedPurchase);
+  assert.match(activity.slice(failedPurchase, boatWorldAssignment), /return;/,
+    'an unaffordable boat trip must return before assigning the advanced world state');
   assert.match(activity, /state\.world = result\.state[\s\S]*?finalizeWorldTimeAdvance\(\)[\s\S]*?save\(true\)/);
   assert.match(activity, /travelToPlace\(state\.world, firstVisitDestination\)[\s\S]*?finalizeWorldTimeAdvance\(\)[\s\S]*?save\(true\)/);
   assert.doesNotMatch(activity, /advanceWorldTime\(state\.world\)/,
