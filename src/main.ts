@@ -54,6 +54,7 @@ import { getOutdoorPlaceBackground, getOutdoorWeatherDetail, getOutdoorWeatherEf
 import { getOutdoorActivityEvent } from './world/outdoor-activity-loop';
 import { getTownSquareActivityEvent } from './world/town-square-activity-loop';
 import { getLakesideActivityEvent } from './world/lakeside-activity-loop';
+import { getLaneActivityEvent } from './world/lane-activity-loop';
 import { getOutdoorObservation, getOutdoorObservationFlag, hasOutdoorObservation, recordOutdoorObservation } from './world/outdoor-interactions';
 import { getPeriodsUntilMorning } from './world/sleep';
 import { getRoomNavigationOptions, resolveRoomNavigation } from './world/room-navigation';
@@ -3776,8 +3777,10 @@ function renderDailyLife(): void {
     cost.textContent = 'USES THIS PART OF THE DAY';
     button.append(label, detail, cost);
     button.addEventListener('click', () => {
-      const personalEvent = activity.id === 'green-walk'
-        ? getOutdoorActivityEvent({ day, period, weather: weather.condition, people: localPeople })
+      const personalEvent = activity.id === 'walk-lane'
+        ? getLaneActivityEvent({ day, period, weather: weather.condition, people: localPeople })
+        : activity.id === 'green-walk'
+          ? getOutdoorActivityEvent({ day, period, weather: weather.condition, people: localPeople })
         : activity.id === 'square-visit'
           ? getTownSquareActivityEvent({ day, period, weather: weather.condition, peoplePresent: localPeople.filter(person => person.status === 'around' || person.status === 'busy').length })
           : activity.id === 'lake-walk'

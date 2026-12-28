@@ -225,7 +225,7 @@ export function applyPersonalActivityCompletionFlags(
 
 /** Keep known personal-activity choice and completion outcomes beyond the generic save cap. */
 export function retainPersonalActivityFlags(flags: string[], retainedFlags: string[]): string[] {
-  const outcomeFlags = new Set([...['personal-green-path-waterline', 'personal-green-path-canopy', 'personal-green-path-footbridge', 'personal-lakeside-reeds', 'personal-lakeside-reflections', 'personal-lakeside-pause'], ...Object.values(activities).flatMap(event => [
+  const outcomeFlags = new Set([...['personal-green-path-waterline', 'personal-green-path-canopy', 'personal-green-path-footbridge', 'personal-lakeside-reeds', 'personal-lakeside-reflections', 'personal-lakeside-pause', 'personal-lane-doorstep-gardens', 'personal-lane-rain-tree-shade', 'personal-lane-everyday-rhythm'], ...Object.values(activities).flatMap(event => [
     ...event.choices.map(choice => choice.flag),
     ...(event.completeFlag ? [event.completeFlag] : [])
   ])]);
