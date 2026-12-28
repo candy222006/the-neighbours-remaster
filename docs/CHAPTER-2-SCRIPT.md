@@ -5556,7 +5556,13 @@ If Deepa is known and present, she adds that the open patch has been useful prec
 
 **MEERA, if present:** I can keep the photographs as a record of these dates. If something changes later, we can compare it. I won't use them to say everyone agreed.
 
-Ananya looks once more at the current arrangement, then closes her notebook. She says she is comfortable keeping the limited adjustment for now, provided the note does not imply that every concern has been settled. Devika agrees to keep the wording short and factual. The resident who preferred the original position says they can live with the temporary version while it remains easy to change.
+Ananya looks once more at the current arrangement, then closes her notebook. She says she is comfortable keeping the limited adjustment for now, provided the note does not imply that every concern has been settled. Devika agrees to keep the wording short and factual.
+
+A passerby stops near the noticeboard and asks whether the bench is staying in its current position. Devika answers that it is the temporary arrangement the residents are trying at the moment, not a permanent decision. The passerby looks towards the bench, nods and says they only wanted to know where there would be room to sit. They continue across the square without joining the conversation.
+
+Nobody treats the question as a new objection. It is simply someone using the information that has been left for them. Ananya says that is what the note is for: a person should be able to understand what is happening without needing to find one of the residents. Meera says she will not photograph the passerby or turn the exchange into evidence that the wording works for everyone. It is one ordinary question, answered once.
+
+The resident who preferred the original position says they can live with the temporary version while it remains easy to change.
 
 The agreement is not enthusiastic or unanimous in every detail. It is a practical decision that leaves room for people to disagree without reopening the whole discussion every time they meet.
 
