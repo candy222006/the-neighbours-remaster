@@ -374,9 +374,9 @@ C2-53 and C2-42 were reviewed against their existing character arcs. Both alread
 
 ## C2-62 and resident-scene expansion batch — 28 December 2026
 
-The mainline screenplay now contains **40 designated units**. C2-62 is a required, self-contained family midpoint on Wednesday 24 June night, after C2-20; it adds no player choice and requires no optional scene. Five existing mainline scenes (C2-43, C2-47, C2-55, C2-58 and C2-60) also gained 1,635 words of unbranched character-led material.
+The scene map now contains **40 entries: 37 required normal-route anchors plus three optional/alternate entries** (C2-28 morning, C2-41 alternate and C2-61 Meera photo essay). C2-62 is a required, self-contained family midpoint on Wednesday 24 June night, after C2-20; it adds no player choice and requires no optional scene. Five existing mainline scenes (C2-43, C2-47, C2-55, C2-58 and C2-60) also gained 1,635 words of unbranched character-led material.
 
-The full-section inventory increases by 3,417 words to **53,988** across the 40 units. The previous selected-path parser result of 40,710 / 41,016 / 41,252 predates this batch. Counting the 1,635 unbranched additions plus C2-62's 1,648 player-route words gives a provisional additive estimate of **43,993 shortest / 44,299 representative / 44,535 longest**. This is not a fresh parser run; the next route audit must confirm the selected-path extraction rules and the updated 40-unit sequence. The 72,000-word minimum remains unmet by approximately 28,007 words on the additive shortest estimate. Do not close the remaining gap with optional encounters, chores or repeated shared-square explanations.
+The full-section inventory increases by 3,417 words to **53,988** across all 40 scene-map entries. The prior selected-path parser result predates this batch and the later dialogue consolidation, so no current shortest/representative/longest estimate is claimed here. The next route audit must count the 37 required anchors, choose one branch at each major decision, and exclude the three optional/alternate entries. The 72,000-word minimum remains unverified and must not be closed with optional encounters, chores or repeated shared-square explanations.
 
 
 ## Writer-only dialogue variation consolidation — 28 December 2026
@@ -388,4 +388,4 @@ C2-15, C2-16, C2-17, C2-19 and C2-29 no longer contain writer-only response menu
 
 All 28 writer-only variation blocks included in the normal-route audit have been consolidated into continuous prose/dialogue across the mainline scenes. Five remaining blocks belong only to optional/legacy scenes C2-04, C2-41 and C2-61 and remain outside the normal-route word target. No routine conversational variant is a player prompt; the chapter still has seven major choices.
 
-The additive route estimate recorded above is superseded. Recalculate the 40-unit route from the current unified screenplay, counting one branch at each major choice, excluding optional scenes and continuity/author notes, and including only the intended C2-28 segment.
+The additive route estimate recorded above is superseded. Recalculate the 37-anchor normal route from the current unified screenplay, counting one branch at each major choice, excluding the three optional/alternate entries and continuity/author notes, and including only the intended C2-28 afternoon segment.
