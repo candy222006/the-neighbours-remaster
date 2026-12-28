@@ -4689,9 +4689,16 @@ The residents look at the square again. It is not suddenly more organised. The b
    - Meera: “That is all right. I can keep an eye on how the space changes without asking you to take responsibility.”  
    - Devika: “That is entirely fine. The residents can decide without assigning you a role.”
 
-The selected response records Candy's perspective. It does not turn the preference into a binding decision. The residents continue to compare what they have seen. Someone asks whether the bench can stay for another week. Someone else wants to check the noticeboard cover before the next rain. Ananya says the drawings can be adjusted. Meera says she can document the next version if the residents want a comparison. Devika says the wording must match the decision that is actually made, not the one somebody expects.
+The selected response does not become a binding decision, but it changes what the residents agree to examine next.
 
-Nobody declares the square finished. The trial has produced useful information and a few questions that remain open. The residents can choose what to keep, what to move and what to test again. Candy is not asked to maintain the chalk marks, check the bench or collect comments.
+- **If Candy kept the clear path as the first priority:** Ananya returns to the chalk line and adjusts the bench just enough to preserve the wider turn. She asks the residents to check that route while the bench is occupied, not only when it is empty. Meera offers to photograph the layout from the same entrance point after that check, so the comparison shows the space rather than anyone using it.
+- **If Candy kept the shaded sitting place as a priority:** The bench remains beneath the tree for the next part of the trial. Ananya marks the walking edge around it, then checks the turn from the entrance. Meera points out that the shade will move during the day, so the group should not treat one comfortable hour as proof that the position works at every hour.
+- **If Candy asked to compare both layouts on different days:** Ananya keeps both sketches and marks the two positions as alternatives rather than moving the bench back and forth without a reason. The residents can compare the same route in ordinary use at different periods before choosing which arrangement deserves another trial. Nobody sets a daily inspection or asks Candy to attend.
+- **If Candy stayed out of the decision:** Ananya and Meera continue discussing the practical trade-off, while Devika records the residents' own next step rather than adding Candy's preference to the note. They agree to keep the current arrangement temporary and consider the bench position separately from the noticeboard cover. The residents make the call without treating Candy's absence from the decision as a problem.
+
+The four outcomes differ in what the residents examine first, but none makes the layout permanent. Someone asks whether the noticeboard cover can be looked at before the next heavy rain. Devika says that question can be handled separately; it does not need to wait for the bench review. Ananya says the drawings can be adjusted when the residents have something specific to compare. Meera says she can document the next version if the group wants a visual record, with captions that identify it as a trial.
+
+Nobody declares the square finished. The residents have chosen a useful next step and left the parts that need more observation open. Candy is not asked to maintain the chalk marks, check the bench or collect comments.
 
 I step away while the conversation continues. A person crosses the square without stopping. Another sits beneath the tree. The place has not become a project that needs everyone to watch it. It is still part of the neighbourhood's ordinary day.
 
