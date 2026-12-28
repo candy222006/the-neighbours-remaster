@@ -1,3 +1,12 @@
+# Latest execution checkpoint — 28 December 2026 (C2-67 Lake Lights Evening)
+
+- Added C2-67, **“A lake full of small lights”** (Sunday 21 June evening), using the existing Lake Lights Evening. Candy visits with Ajja and Ajji; neighbours appear only if known and naturally present. Lamps stay away from the water and the path remains clear. It is distinct from C2-55's ordinary lake walk.
+- Moved C2-57's family call from Sunday 21 June evening to Tuesday 30 June evening. The call's content and Nandini's autonomy remain unchanged.
+- C2-14 now has an attendance-gated C2-67 callback. Screenplay commits: `3ce717331208e56595591dcbd36925d44bdb73a3` and `d7a69ef4c41d713b559264050e5e1f54f2b25795`.
+- No exact-head parser or CI result yet; no new selected-path total claimed. Continue Chapter Two's third-week expansion, then perform the exact route recount and continuity pass.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (C2-65 market and C2-66 follow-through)
 
 - Added C2-65, **“The market under the awnings”** (Saturday 20 June morning), using the existing Monsoon Welcome Market. It is distinct from C2-50's ordinary market visit. Isha/Tara's brief exchange is friendship-only and appears only if both are known and present.
