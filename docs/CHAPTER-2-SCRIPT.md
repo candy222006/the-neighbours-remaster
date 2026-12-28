@@ -3458,6 +3458,22 @@ I ask whether he ever gets tired of the requests.
 
 He says he would rather hear that the fan is too strong or the tea is too sweet. Those are things he can understand. He cannot do much with a person who sits quietly, says everything is fine and then leaves annoyed.
 
+A customer at the side wall raises a hand. Nikhil goes over, listens, then looks at the glass on the table.
+
+**CUSTOMER:** It's a little sweeter than I expected.
+
+**NIKHIL:** Would you like me to make another?
+
+The customer looks at the drink, considers it and says it is already more than half-finished. They are not asking for a replacement; they only wanted to mention it.
+
+Nikhil asks whether the problem is the sweetness or the strength. The customer says the tea itself is fine, just a little less sugar next time. Nikhil nods and repeats the preference back, making sure he has understood. He does not promise that he will recognise the customer or remember the request every time. He says they can mention it when they order, and he will make it that way.
+
+**NIKHIL:** Better to ask than guess. If I make it less sweet without checking, someone else will tell me I've ruined their tea.
+
+The customer laughs. Nikhil returns to the counter without making a show of the exchange. He has not treated the comment as a complaint to defend against or a favour that requires an apology. It is a small piece of information he can use if the customer comes back.
+
+I watch him put the glass jug back beside the cups. The conversation has taken less than a minute. The customer goes back to reading, and Nikhil continues with the work he was doing before.
+
 The woman by the window turns a page. Nikhil glances towards her table, then looks away again. He says some people come in because they want a little conversation; others only want somewhere to sit and read. He tries to stay available without making a quiet customer feel as though they have to keep responding to him.
 
 **NIKHIL:** If they need something, they can ask. If they don't, the table is doing its job.
