@@ -3989,102 +3989,80 @@ We walk a little way along the path before going our separate ways. She does not
 
 **First-meeting recovery:** If Candy has not met Isha before this scene, reuse the short introduction from C2-49 exactly once before discussing the coursework, set `met-isha` and the first-meeting memory, and do not imply that she knows him from the noticeboard scene.
 
-Isha has a laptop open on the dining table and three printed versions of the same page arranged beside it. A ruler lies across one corner. She has marked the margins in pencil, then erased the marks and drawn them again.
+Isha has spread three printed designs across the dining table. Her laptop is open beside them, but the screen has gone dark. A ruler, a pencil and a small stack of scrap paper sit near her elbow. She has placed a glass of water on the far corner, well away from the prints.
 
-**ISHA:** Don't look at the one on the left first.
+**ISHA:** Don't look at the left one first.
 
 I ask why.
 
-**ISHA:** Because that's the version I already know is wrong.
+**ISHA:** Because I already know what I don't like about it. I want to see whether the other two say anything before I tell you what they're supposed to say.
 
-She turns the other two pages towards me. They are for a college exercise: communicate a simple idea using only type, spacing and a small set of shapes. No photographs. The brief is deliberately narrow, but she has found several ways to make it difficult.
+The assignment is a one-page visual composition using only type, spacing and a few geometric shapes. No photographs, no illustration and no explanatory paragraph. Isha chose to build it around the movement of rain: the first drops, the brief pause when the roof begins to fill, and the uneven rhythm as the water runs off.
 
-One version is easy to read but feels too much like a notice. Another has a stronger visual rhythm, but the most important line disappears when the page is viewed from a little distance. The third is somewhere between them.
+The three versions approach the same idea differently. One is orderly, with the words arranged in a clean vertical line. Another uses a broad dark shape that breaks the page in two. The third has more empty space than text, with small marks gathering near the lower edge.
 
-**ISHA:** I keep fixing one thing and breaking another.
+**ISHA:** I wanted it to feel like listening from inside. You hear the rain before you look outside. Then it gets quiet for a second, and you think it has stopped. It hasn't.
+
+She taps the second design. The dark shape is meant to be the roofline. The small marks below it are drops, though they could also be read as punctuation. The heading sits too close to the edge.
+
+**ISHA:** I like this one. I also know it isn't behaving.
 
 **C2-22 knowledge callback — use exactly one path:**
-- **If Candy and Isha actually spoke during C2-22:** Isha mentions that the noticeboard exercise made her think about what a newcomer needs to understand quickly. This assignment is different: it is not meant to tell someone where to go or what happened.
-- **If Candy only read the notice while Isha was absent, or missed C2-22:** Isha does not claim a shared conversation. She simply explains the college brief and the three versions.
+- **If Candy and Isha actually spoke during C2-22:** Isha says the noticeboard exercise made her think about what a newcomer needs to understand quickly. This assignment is deliberately different: it is not giving instructions or explaining a neighbourhood decision.
+- **If Candy only read the notice while Isha was absent, or missed C2-22:** Isha simply explains the college brief and her three visual approaches. She does not claim a shared conversation.
 
 Do not use the callback merely because Candy visited the noticeboard; Isha must have been present and spoken with him.
 
-She points to the empty space at the bottom of the page.
+A message appears on her phone. A classmate has seen a small preview and asks whether the dark shape is a roof or a divider. Isha reads it, then turns the phone towards me.
 
-**ISHA:** I could fill this. It would make the layout look finished. But the page gets heavier every time I add something.
+**ISHA:** That's fair. I know what it is because I made it. They only know what's on the page.
 
-I ask what the exercise is supposed to make someone notice.
+She does not sound offended. She is more interested in the gap between what she intended and what another person saw. She says the preview was compressed on a phone, so she cannot tell whether the confusion comes from the design or the size. She makes a note to check the printed page from farther away before changing anything.
 
-**ISHA:** That's the question. The brief says the idea should be clear, but it doesn't say the page has to explain everything.
+I ask whether she wants me to choose the best version.
 
-She is not asking for a mark or a professional judgement. She wants to see whether someone who has not spent the morning staring at the layout can tell what the page is doing.
+**ISHA:** No. I want to know what you noticed before I explain it. That's different.
 
-Her phone lights up with a message from a classmate who saw a small preview earlier in the week. The classmate says the page looked interesting but they were not sure whether the heading or the open shape was meant to lead. Isha reads it twice. She does not look pleased, but she does not dismiss it either.
-
-**ISHA:** That's useful. It tells me what happened, not what I have to change.
-
-She explains that the classmate saw the preview on a phone, where the page was much smaller than the printed version. The feedback may be pointing to a hierarchy problem, or it may simply be a limitation of the preview. She wants to test the actual page before deciding.
-
-I ask whether she is going to send another version back immediately.
-
-**ISHA:** Not yet. If I change it every time someone says something, I'll end up with a page made out of everybody else's first reaction.
-
-She puts the phone face down and returns to the prints. The classmate's question joins the two tests already written in the margin: view it from the doorway and reduce it to a thumbnail. She adds a third note: ask one person who has not seen the brief what they think the page is trying to say. She does not need that person to choose a version. She only needs to hear what they understood before she explains it.
-
-**ISHA:** I want feedback I can use. I don't need somebody to take the decision away from me.
-
-She says she will ask a classmate after she has made the next adjustment, not because the assignment requires a group vote but because a second pair of eyes can reveal something she has stopped noticing. The design remains hers. The test is there to help her see it more clearly.
+She turns the prints so I can see them without leaning over the table.
 
 **CHOICE — How do you look at the three versions?**
 
 - **Describe what catches your eye first, without choosing a winner.**  
-  Candy can point to the large line, the shape, the empty space or the way the eye moves down the page. Isha asks one follow-up about whether that first impression matches the idea she intended. She writes the observation in the margin but does not change the design immediately.
+  Candy can mention the dark roofline, the scattered marks or the large quiet space. Isha asks whether that first impression matches the feeling of waiting for rain to pass. She writes down the observation, but does not treat it as an instruction.
 
-- **Ask what she wants the viewer to understand before anything else.**  
-  Isha explains the idea in one sentence. She notices that the third version communicates it more clearly, but she still likes the rhythm of the second. She decides to test whether the second can keep its personality without hiding the important line.
+- **Ask what she wants the viewer to feel before reading the words.**  
+  Isha describes the brief pause between the sound of rain and the moment it starts again. Saying it aloud makes her realise that the orderly first version feels too much like a timetable. She keeps it as a reference for spacing, not as the design she will submit.
 
-- **Ask whether the page works from the doorway.**  
-  She looks up, carries the print to the doorway and holds it at arm's length. The smaller line disappears. She laughs because she had been checking it from a few inches away. She marks the type size for another test, not a complete redesign.
+- **Ask whether the page still makes sense from the doorway.**  
+  She carries the print to the doorway and holds it at arm's length. The small marks disappear, leaving only the roofline and heading. She decides the relationship between those two elements needs another test; she does not simply enlarge everything.
 
 - **Tell her you would rather not pretend to be the judge.**  
-  Isha nods. **ISHA:** Fair. I don't need another person telling me which one is pretty.  
-  She closes the laptop for a moment and explains the brief in her own words. The next decision becomes clearer once she says what she wants the page to do.
+  Isha nods. **ISHA:** Fair. I don't need somebody to pick the prettiest one.  
+  She explains the idea in her own words, then notices that the third version has the most room for the pause she wants to show. She keeps the decision to herself.
 
-Isha looks at the three versions again. The tall shape in the second one catches the eye before the text. She had intended it as a block of negative space, but from the doorway it resembles an open door.
+Isha puts the three prints side by side again. The broad shape in the second version still catches her eye, but now she sees that it divides the page too sharply. The rain marks look like decoration beneath it instead of part of the same movement.
 
-**ISHA:** I didn't mean to make a door. But I can see why someone might read it that way.
+She takes a scrap sheet and draws only the roofline and the marks beneath it. Without the heading, the composition feels less like a poster and more like a moment. She adds a small gap between two groups of marks.
 
-She writes the word in the margin, not as an instruction to keep or remove it, but as a note about what the shape communicates. She wants to look at the page again tomorrow before deciding whether that reading helps the assignment or distracts from it.
+**ISHA:** There. That's the part I was trying to get to. Not the rain itself. The second when you think it's stopped.
 
-She opens a reduced preview on her laptop. At full size, the text and the shape seem to belong together. When she makes the page small enough to fit in the corner of the screen, the words become difficult to read and the open shape takes over.
+She looks at the clock and closes the laptop. She has spent enough of the morning moving the same elements around. The next useful step is to print the revised spacing and look at it after a break, not keep adjusting it until every version begins to look identical.
 
-**ISHA:** That's the part I need to check. If the shape is the only thing people notice, it isn't helping the idea.
+I ask whether she will show the next version to her classmate.
 
-She places a blank sheet over the shape. The heading becomes easier to follow, but the page loses the visual rhythm she liked. Then she covers the heading instead. The shape still resembles a doorway, but without the words it could mean almost anything.
+**ISHA:** Maybe. I'll ask what they think it is before I tell them. If I explain first, I'll just be testing whether they listened to me.
 
-She removes the paper and moves the print a little farther away. The exercise is not to make every element equally strong. She wants the first thing someone notices to lead them towards the idea, not compete with it.
-
-**ISHA:** I can test the order without rebuilding the whole page. Maybe the heading needs a little more room before I change the shape.
-
-She writes two small checks in the margin: read it from the doorway, then look at it as a thumbnail. She does not call either version finished. The tests are specific enough that she can return to them without starting the design again from the beginning.
-
-She places the second and third versions side by side, then moves them to the far end of the table. From the chair, the second catches the eye first. From the doorway, the third is easier to understand because its important line sits closer to the shape. The difference is not in the words; it is in how much effort the reader has to make before the words become clear.
-
-**ISHA:** I keep treating the page like something people will study. Most people will only give it a few seconds.
-
-She turns the pages around and looks at them from the other side, as if she has just walked into the room. The second version still has the stronger rhythm, but the third has a clearer order. She makes a small pencil mark beside the second version's heading and another beside the third version's spacing.
-
-**ISHA:** I don't have to save one version exactly as it is. I can keep the part that works and still change the rest.
-
-She does not begin a fourth full design. She writes down the two adjustments she wants to test and closes the folder before she can start moving every element again.
-
-She gathers the pages, but leaves the third version on the table. The noticeboard design and the coursework are separate. The first needed to be understood by people arriving late; this one needs to communicate an idea without losing its visual character.
+She gathers the prints, but leaves the scrap sheet beside the laptop. The noticeboard design and the coursework are separate. The first needed to be understood by people arriving late; this one is meant to hold a feeling without explaining it away.
 
 **ISHA:** I like doing the practical stuff. I just don't want every page I make to become a notice for somebody else.
 
-She says it lightly, without complaint. The neighbourhood notice was a real piece of work, and she is glad she could help. This assignment is hers in a different way.
+She says it lightly, without complaint. The neighbourhood notice was useful work, and she is glad she could help. This assignment belongs to her in a different way. It does not need to solve a problem for the whole street or make everyone agree on what they are seeing.
 
-Before I leave, I glance at the second version again. The open shape still looks like a door, even though she did not intend it that way. Isha notices where my eyes go and adds one more mark beside the shape. It is an observation, not a verdict or an instruction to keep the design. She leaves the final decision for another look tomorrow.
+Before I leave, she turns the scrap sheet around so the roofline is upside down. The marks beneath it now look like a row of small commas.
+
+**ISHA:** That's interesting. I might keep that version. Or I might hate it tomorrow.
+
+She puts the sheet beneath her notebook instead of throwing it away.
 
 **Continuity:** This is Isha's independent college work, not a continuation of the neighbourhood notice. If C2-22 was seen, it may inform her thinking about first impressions, but the assignments remain distinct. Isha owns the design and final submission. No new deadline or academic outcome is fixed.
 
