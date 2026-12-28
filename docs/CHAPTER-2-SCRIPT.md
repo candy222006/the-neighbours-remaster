@@ -3741,7 +3741,7 @@ I answer from the sitting room. Nandini is already beside her on the video call,
 
 **CANDY:** Temporary?
 
-**NANDINI:** You've been there nearly two weeks. I need a more official title.
+**NANDINI:** You've been there just over two weeks. I need a more official title.
 
 Amma tells her not to start. She asks whether the call is coming through clearly and adjusts the phone so both of them fit on the screen. They are at home in Bengaluru. A half-folded cloth and a steel tumbler sit on the table beside them; the evening has not stopped just because they are calling.
 
