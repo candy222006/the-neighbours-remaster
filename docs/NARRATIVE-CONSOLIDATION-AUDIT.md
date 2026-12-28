@@ -1,3 +1,11 @@
+## C2-78 Kabir first-meeting recovery — 29 December 2026
+
+Found a missed-acquaintance gap: if Candy missed both C2-20 and optional C2-41, C2-78 showed Kabir's model without explicitly introducing him or setting the existing acquaintance memory. Added a brief first-meeting recovery using existing `met-kabir`; it is omitted if either earlier scene was attended. The model progression and player-facing selected route are unchanged.
+
+The author-only recovery is excluded by the route counter. Recovery exclusions now total 19 blocks / 1,099 words.
+
+---
+
 ## Late Chapter Two closing-scene polish — 29 December 2026
 
 C2-71 had two rounds of explanation repeating the same Ananya/Meera/Devika positions and the same Deepa/Kiran boundaries. Removed the duplicated authorial passages while preserving the resident disagreement, the selected C2-28 outcome, the passerby's notice question and the limited resident decision. C2-84's post-action reflection repeated the same point about the book not deciding Candy's length of stay; condensed two paragraphs while retaining the emotional payoff and family exchange.
