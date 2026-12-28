@@ -798,3 +798,8 @@ C2-59 now includes the client's bounded reply: the original delivery proceeds on
 ## C2-62 protagonist-interest addition — 28 December 2026
 
 The close of C2-62 now briefly shows Candy returning to his room, watching a saved science explainer about gravity assists, getting absorbed in the diagram, and choosing to stop at a natural break. Ajja's brief doorway exchange is affectionate and non-intrusive. This grounds Candy's established interest in science and his tendency to lose track of time in something he actually does, rather than leaving the chapter focused almost entirely on neighbours' projects. It creates no new player choice, activity system, sleep mechanic, household duty or recurring schedule. The route matrix and long-form campaign description have been aligned; current word-count totals remain unclaimed pending a fresh parser pass.
+
+
+## C2-46 personal-rapport addition — 28 December 2026
+
+After the client-room discussion has reached its natural pause, Ananya asks whether Candy has been thinking about his own room. He mentions that he moves his laptop between the desk and bed and has not settled where everything belongs. Ananya does not offer a design service or prescribe a layout; she suggests he use the room through ordinary evenings before deciding. Their exchange lets her professional insight surface as a personal, lightly teasing conversation, and gives Candy a moment of his own beyond observing the neighbours' projects. It creates no new task, system, client work, relationship gate or required follow-up. The route matrix now records this distinction.
