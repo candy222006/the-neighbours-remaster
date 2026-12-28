@@ -63,7 +63,7 @@ import { createBattleState, stepBattle, reloadBattleWeapon, battleAliveCount, ge
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS, getComputerNotes, hasLegacyComputerNote, replaceComputerNotes, MAX_COMPUTER_NOTES, MAX_COMPUTER_NOTE_BODY_LENGTH, MAX_COMPUTER_NOTE_TITLE_LENGTH, type ComputerNote, getComputerUserFiles, replaceComputerUserFiles, MAX_COMPUTER_USER_FILES, MAX_COMPUTER_USER_FILE_NAME_LENGTH, MAX_COMPUTER_USER_FILE_CONTENT_LENGTH, type ComputerUserFile, retainComputerTaskFlags } from './world/computer';
 import { COMPUTER_WEBSITES, getComputerWebsite, getComputerWebPage, searchComputerWeb, retainComputerWebReadFlags } from './world/computer-web';
 import { LEARNING_COURSES, evaluateLearningQuiz, getLearningCourse, getLearningCourseProgress, getLearningLesson, retainLearningProgressFlags } from './world/learning';
-import { getFreelanceCompletionFlag, getFreelanceTask, retainFreelanceCompletionFlags } from './world/freelance-work';
+import { getFreelanceCompletionFlag, getFreelanceStepFlag, getFreelanceTask, getFreelanceTaskProgress, retainFreelanceCompletionFlags } from './world/freelance-work';
 import { WORKSPACE_APPS, getWorkspacePinnedAppIds, getWorkspaceTaskSearchItems, searchWorkspaceItems, toggleWorkspacePin, type WorkspaceSearchItem } from './world/computer-workspace';
 import { addComputerHandoff, getComputerHandoffs, removeComputerHandoff } from './world/computer-handoffs';
 import { getComputerNotebooks, saveComputerNotebooks, deleteComputerNotebook, MAX_COMPUTER_NOTEBOOKS, MAX_NOTEBOOK_TITLE_LENGTH, MAX_NOTEBOOK_BODY_LENGTH } from './world/computer-notebooks';
@@ -4961,7 +4961,7 @@ function renderFreelanceWork(container: HTMLElement): void {
   const heading = document.createElement('h3');
   heading.textContent = 'Small remote jobs';
   const intro = document.createElement('p');
-  intro.textContent = 'A modest noticeboard of one-off digital tasks. Choose one when you have a free part of the day; completed work is paid straight into your wallet.';
+  intro.textContent = 'A modest noticeboard of one-off digital tasks. Work through the short brief at your own pace; submit when the task is ready and payment goes straight into your wallet.';
   container.append(heading, intro);
 
   const task = getFreelanceTask(state.world.dayIndex);
@@ -4970,20 +4970,63 @@ function renderFreelanceWork(container: HTMLElement): void {
   if (!completedFlag) return;
 
   const card = document.createElement('article');
-  card.className = 'computer-content-card';
+  card.className = 'computer-content-card freelance-task-card';
   const title = document.createElement('strong');
   title.textContent = task.title;
   const detail = document.createElement('p');
   detail.textContent = task.description;
   const payment = document.createElement('p');
-  payment.textContent = 'Payment on completion · ₹' + task.payout.toLocaleString('en-IN');
+  payment.className = 'freelance-payment';
+  payment.textContent = 'Payment on submission · ₹' + task.payout.toLocaleString('en-IN');
+
+  const done = state.flags.includes(completedFlag);
+  const progress = getFreelanceTaskProgress(task, state.world.dayIndex, state.flags);
+  const progressLabel = document.createElement('p');
+  progressLabel.className = 'freelance-progress';
+  progressLabel.textContent = done
+    ? 'TASK SUBMITTED · PAYMENT RECEIVED'
+    : progress.completed + ' OF ' + progress.total + ' WORK STEPS COMPLETE';
+  const steps = document.createElement('ol');
+  steps.className = 'freelance-task-steps';
+  for (const step of task.steps) {
+    const item = document.createElement('li');
+    const copy = document.createElement('div');
+    const stepTitle = document.createElement('strong');
+    stepTitle.textContent = step.title;
+    const stepDetail = document.createElement('p');
+    stepDetail.textContent = step.detail;
+    copy.append(stepTitle, stepDetail);
+    const flag = getFreelanceStepFlag(state.world.dayIndex, task.id, step.id);
+    const stepDone = !!flag && state.flags.includes(flag);
+    const stepButton = document.createElement('button');
+    stepButton.type = 'button';
+    stepButton.className = 'freelance-step-button';
+    stepButton.textContent = stepDone ? 'DONE' : 'MARK COMPLETE';
+    stepButton.disabled = done || stepDone || !flag;
+    stepButton.addEventListener('click', () => {
+      if (!flag || state.flags.includes(flag) || state.flags.includes(completedFlag)) return;
+      state.flags.push(flag);
+      save(true);
+      renderComputerApp();
+    });
+    item.className = stepDone ? 'is-complete' : '';
+    item.append(copy, stepButton);
+    steps.append(item);
+  }
+
   const action = document.createElement('button');
   action.type = 'button';
-  const done = state.flags.includes(completedFlag);
-  action.textContent = done ? 'COMPLETED · PAYMENT RECEIVED' : 'COMPLETE TASK · USES THIS PART OF THE DAY';
-  action.disabled = done;
+  action.className = 'freelance-submit-button';
+  action.textContent = done
+    ? 'COMPLETED · PAYMENT RECEIVED'
+    : progress.isComplete
+      ? 'SUBMIT TASK · USES THIS PART OF THE DAY'
+      : 'FINISH THE WORK STEPS TO SUBMIT';
+  action.disabled = done || !progress.isComplete;
   action.addEventListener('click', () => {
     if (state.flags.includes(completedFlag)) return;
+    const currentProgress = getFreelanceTaskProgress(task, state.world.dayIndex, state.flags);
+    if (!currentProgress.isComplete) return;
     const nextEconomy = recordIncome(state.economy, task.payout, 'Remote work: ' + task.title);
     if (nextEconomy === state.economy) return;
     state.economy = nextEconomy;
@@ -4995,10 +5038,9 @@ function renderFreelanceWork(container: HTMLElement): void {
     renderStoreEconomy();
     renderComputerApp();
   });
-  card.append(title, detail, payment, action);
+  card.append(title, detail, payment, progressLabel, steps, action);
   container.append(card);
 }
-
 
 
 function renderComputerLearning(container: HTMLElement, targetId = ''): void {
