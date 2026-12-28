@@ -677,3 +677,8 @@ The raw screenplay file contains **82,478 words across 42 top-level C2 sections*
 ## C2-59 editorial checkpoint — 28 December 2026
 
 C2-59's repeated explanation of Meera's freelance-scope boundary was consolidated by 1,165 characters. The client response and original delivery remain, along with Meera's concern about future work and the distinction between commissioned photography and her personal monsoon essay. This is a repetition trim, not new story content. Latest screenplay commit: `064cb407c6623b13315dda71213c93ba57d29f98`. Exact-head verification and route recount are pending; do not reuse the preceding 54,052 / 54,113 / 54,240 count.
+
+
+## C2-21 editorial checkpoint — 28 December 2026
+
+Verify #2920 passed on `62b74c2`: 732/732 tests, story/relationship validation, TypeScript and Vite production build. Route parser at that head: 53,709 shortest / 53,770 representative / 53,897 longest. A subsequent C2-21 trim removed 279 characters of repeated photo-evidence summary and duplicate transition, preserving Kiran's report boundary and distinct consultancy example. Latest screenplay commit `be728f3714f10808c30553c4fe3c6a87a5fd7ac3` still needs exact-head verification and recount.
