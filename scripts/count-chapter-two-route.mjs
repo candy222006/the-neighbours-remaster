@@ -123,7 +123,7 @@ function stripAuthorText(id, scene) {
       recoveryContentStarted = true;
       continue;
     }
-    if (line.includes("First-meeting recovery")) {
+    if (/first-meeting recovery/i.test(line)) {
       inFirstMeetingRecovery = true;
       const closingBold = line.startsWith("**") ? line.indexOf("**", 2) : -1;
       const inlineRecoveryText = closingBold >= 0 ? line.slice(closingBold + 2).trim() : "";
