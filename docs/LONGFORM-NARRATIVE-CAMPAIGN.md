@@ -682,3 +682,8 @@ C2-59's repeated explanation of Meera's freelance-scope boundary was consolidate
 ## C2-21 editorial checkpoint — 28 December 2026
 
 Verify #2920 passed on `62b74c2`: 732/732 tests, story/relationship validation, TypeScript and Vite production build. Route parser at that head: 53,709 shortest / 53,770 representative / 53,897 longest. A subsequent C2-21 trim removed 279 characters of repeated photo-evidence summary and duplicate transition, preserving Kiran's report boundary and distinct consultancy example. Latest screenplay commit `be728f3714f10808c30553c4fe3c6a87a5fd7ac3` still needs exact-head verification and recount.
+
+
+## C2-57 family-call checkpoint — 28 December 2026
+
+Consolidated 598 characters of repeated course-decision and house-responsibility explanation. Nandini still owns her course decision; Amma's reassurance that Candy need not take charge of the grandparents' house remains. The call's emotional progression and independent family lives are preserved. Latest screenplay commit: `10f79ddf0aeb2ad049841048880db8decce6e172`; exact-head validation and route recount pending.
