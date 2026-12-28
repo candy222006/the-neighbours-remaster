@@ -1602,3 +1602,5 @@
 .market-basket-actions #market-basket-checkout{background:#64502f;color:#fff0d5}
 .market-basket-actions button:disabled{opacity:.4;cursor:not-allowed}
 @media(max-width:480px){.market-basket{align-items:flex-start;flex-direction:column}.market-basket-actions{width:100%}.market-basket-actions button{flex:1}}
+
+.daily-person-recent-activity{display:block;margin-top:6px;color:#77806d;font-size:9px;line-height:1.45;letter-spacing:.02em}
