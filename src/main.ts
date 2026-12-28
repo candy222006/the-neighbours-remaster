@@ -47,6 +47,7 @@ import type { PetId } from './world/pets/types';
 import { createHarbourState, normaliseHarbourState, restockHarbour, buyHarbourUpgrade, setHarbourPrice, openHarbourDay, getHarbourForecast, HARBOUR_UPGRADES } from './world/harbour-days';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS, getComputerNotes, hasLegacyComputerNote, replaceComputerNotes, MAX_COMPUTER_NOTES, MAX_COMPUTER_NOTE_BODY_LENGTH, MAX_COMPUTER_NOTE_TITLE_LENGTH, type ComputerNote, getComputerUserFiles, replaceComputerUserFiles, MAX_COMPUTER_USER_FILES, MAX_COMPUTER_USER_FILE_NAME_LENGTH, MAX_COMPUTER_USER_FILE_CONTENT_LENGTH, type ComputerUserFile } from './world/computer';
 import { getFreelanceCompletionFlag, getFreelanceTask } from './world/freelance-work';
+import { WORKSPACE_APPS, getWorkspacePinnedAppIds, searchWorkspaceItems, toggleWorkspacePin, type WorkspaceSearchItem } from './world/computer-workspace';
 import { BAKERY_PRODUCTS, getBakeryCustomerPresence, getBakeryProduct, getBakeryStockRemaining, recordBakeryPurchase, type BakeryProduct } from './world/bakery';
 import { PHARMACY_PRODUCTS, getPharmacyStockRemaining, recordPharmacyPurchase } from './world/pharmacy';
 import { MARKET_PRODUCTS, MARKET_STALLS, getMarketStall, getMarketStockRemaining, recordMarketPurchase } from './world/market';
@@ -222,7 +223,7 @@ const NEIGHBOUR_HOME_LOCATIONS: { homeId: NeighbourHouseId; locationId: WorldSta
 let activePhoneTab: 'home' | 'messages' | 'private' | 'calls' | 'feed' | 'contacts' | 'calendar' | 'notifications' | 'plans' | 'camera' | 'gallery' = 'home';
 let selectedPhoneCalendarDay = '';
 let selectedPhoneTarget: { tab: 'messages' | 'private' | 'feed' | 'calendar'; id: string } | null = null;
-let activeComputerApp: 'desktop' | 'projects' | 'freelance' | 'browser' | 'files' | 'notes' | 'harbour' = 'desktop';
+let activeComputerApp: 'desktop' | 'workspace' | 'projects' | 'freelance' | 'browser' | 'files' | 'notes' | 'harbour' = 'desktop';
 let activeComputerNoteId: string | null = null;
 let activeComputerFileId: string | null = null;
 let activeCutscene: CutscenePlayback | null = null;
@@ -2330,7 +2331,7 @@ function restoreSave(raw: string): boolean {
     const rawFlags = Array.isArray(candidate.flags)
       ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') ? 50000 : flag.startsWith('harbour-days-state:') ? 12000 : flag.startsWith('computer-note:') ? 12000 : flag.startsWith('phone-reminder:v1:') ? 512 : 100)))]
       : [];
-    const retainedFlags = [...rawFlags.slice(0, 500), ...rawFlags.filter(flag => flag.startsWith('phone-reminder:v1:') || flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-note:') || flag.startsWith('harbour-days-state:'))];
+    const retainedFlags = [...rawFlags.slice(0, 500), ...rawFlags.filter(flag => flag.startsWith('phone-reminder:v1:') || flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-note:') || flag.startsWith('harbour-days-state:') || flag.startsWith('computer-workspace-pin:'))];
     const retainedActivityFlags = retainFestivalActivityFlags(
       rawFlags,
       retainPersonalActivityFlags(
@@ -3916,6 +3917,7 @@ function renderComputerDesktop(): void {
   const desktop = $('#computer-desktop');
   desktop.innerHTML = '';
   const apps = [
+    { id: 'workspace', title: 'WORKSPACE', detail: 'Search and organise your computer', icon: '▦' },
     { id: 'projects', title: 'PROJECTS', detail: 'Personal work and saved tasks', icon: '▤' },
     { id: 'freelance', title: 'WORK', detail: 'Small remote paid tasks', icon: '₹' },
     { id: 'browser', title: 'BROWSER', detail: 'Offline reading and references', icon: '◎' },
@@ -3955,7 +3957,7 @@ function renderComputerDesktop(): void {
   desktop.append(games);
 }
 
-function openComputerApp(appId: 'projects' | 'freelance' | 'browser' | 'files' | 'notes' | 'harbour'): void {
+function openComputerApp(appId: 'workspace' | 'projects' | 'freelance' | 'browser' | 'files' | 'notes' | 'harbour'): void {
   activeComputerApp = appId;
   $('#computer-desktop').hidden = true;
   $('#computer-app-view').hidden = false;
@@ -3968,7 +3970,8 @@ function renderComputerApp(): void {
   const content = $('#computer-app-content');
   content.innerHTML = '';
   $('#computer-status').textContent = activeComputerApp.toUpperCase() + ' · ' + currentWorldDay(state.world) + ' · ' + currentWorldPeriod(state.world);
-  if (activeComputerApp === 'projects') renderComputerProjects(content);
+  if (activeComputerApp === 'workspace') renderComputerWorkspace(content);
+  else if (activeComputerApp === 'projects') renderComputerProjects(content);
   else if (activeComputerApp === 'freelance') renderFreelanceWork(content);
   else if (activeComputerApp === 'browser') renderComputerBrowser(content);
   else if (activeComputerApp === 'files') renderComputerFiles(content);
@@ -3976,6 +3979,146 @@ function renderComputerApp(): void {
   else if (activeComputerApp === 'harbour') renderComputerHarbour(content);
 }
 
+
+function renderComputerWorkspace(container: HTMLElement): void {
+  const heading = document.createElement('div');
+  heading.className = 'computer-workspace-heading';
+  const headingCopy = document.createElement('div');
+  const eyebrow = document.createElement('small');
+  eyebrow.textContent = 'YOUR COMPUTER · ONE PLACE TO PICK UP';
+  const title = document.createElement('h3');
+  title.textContent = 'Your workspace';
+  const intro = document.createElement('p');
+  intro.textContent = 'Find saved work, return to a tool or pick up where you left off.';
+  headingCopy.append(eyebrow, title, intro);
+  heading.append(headingCopy);
+  container.append(heading);
+
+  const searchPanel = document.createElement('section');
+  searchPanel.className = 'computer-workspace-search';
+  const searchLabel = document.createElement('label');
+  searchLabel.textContent = 'SEARCH THIS COMPUTER';
+  const search = document.createElement('input');
+  search.type = 'search';
+  search.placeholder = 'Search projects, articles, notes and files…';
+  search.setAttribute('aria-label', 'Search this computer');
+  const results = document.createElement('div');
+  results.className = 'computer-workspace-results';
+  searchPanel.append(searchLabel, search, results);
+  container.append(searchPanel);
+
+  const searchItems: WorkspaceSearchItem[] = [
+    ...COMPUTER_TASKS
+      .filter(item => !item.requiresFlag || state.flags.includes(item.requiresFlag))
+      .map(item => ({ id: 'task:' + item.id, title: item.title, detail: item.description, appId: 'projects' as const, keywords: 'project task' })),
+    ...COMPUTER_ARTICLES
+      .filter(item => !item.requiresFlag || state.flags.includes(item.requiresFlag))
+      .map(item => ({ id: 'article:' + item.id, title: item.title, detail: item.category + ' · ' + item.teaser, appId: 'browser' as const, keywords: 'article reading browser' })),
+    ...COMPUTER_FILES
+      .filter(item => !item.requiresFlag || state.flags.includes(item.requiresFlag))
+      .map(item => ({ id: 'authored-file:' + item.id, title: item.name, detail: item.kind + ' · ' + item.description, appId: 'files' as const, keywords: 'file document reference' })),
+    ...getComputerUserFiles(state.flags)
+      .map(item => ({ id: 'personal-file:' + item.id, title: item.name, detail: item.content.slice(0, 180), appId: 'files' as const, keywords: 'personal file document' })),
+    ...getComputerNotes(state.flags)
+      .map(item => ({ id: 'note:' + item.id, title: item.title, detail: item.body.slice(0, 180), appId: 'notes' as const, keywords: 'personal note writing' }))
+  ];
+
+  const showResults = (query: string): void => {
+    results.innerHTML = '';
+    if (!query.trim()) {
+      const hint = document.createElement('p');
+      hint.className = 'computer-workspace-empty';
+      hint.textContent = 'Search across available projects, offline reading, notes and documents.';
+      results.append(hint);
+      return;
+    }
+    const matches = searchWorkspaceItems(query, searchItems);
+    if (!matches.length) {
+      const empty = document.createElement('p');
+      empty.className = 'computer-workspace-empty';
+      empty.textContent = 'No matching items. Try another word.';
+      results.append(empty);
+      return;
+    }
+    for (const item of matches) {
+      const card = document.createElement('article');
+      card.className = 'computer-workspace-result';
+      const copy = document.createElement('div');
+      const title = document.createElement('strong');
+      title.textContent = item.title;
+      const detail = document.createElement('p');
+      detail.textContent = item.detail;
+      const appLabel = document.createElement('small');
+      appLabel.textContent = item.appId.toUpperCase();
+      copy.append(title, detail, appLabel);
+      const open = document.createElement('button');
+      open.type = 'button';
+      open.textContent = 'OPEN';
+      open.addEventListener('click', () => openComputerApp(item.appId));
+      card.append(copy, open);
+      results.append(card);
+    }
+  };
+  search.addEventListener('input', () => showResults(search.value));
+  showResults('');
+
+  const toolsHeading = document.createElement('h3');
+  toolsHeading.className = 'computer-workspace-section-title';
+  toolsHeading.textContent = 'Your tools';
+  container.append(toolsHeading);
+  const tools = document.createElement('div');
+  tools.className = 'computer-workspace-tools';
+  const pinned = getWorkspacePinnedAppIds(state.flags);
+  const orderedApps = [...WORKSPACE_APPS].sort((a, b) => Number(pinned.includes(b.id)) - Number(pinned.includes(a.id)));
+  for (const app of orderedApps) {
+    const card = document.createElement('article');
+    card.className = 'computer-workspace-tool' + (pinned.includes(app.id) ? ' is-pinned' : '');
+    const title = document.createElement('strong');
+    title.textContent = app.title;
+    const detail = document.createElement('p');
+    detail.textContent = app.detail;
+    const actions = document.createElement('div');
+    actions.className = 'computer-workspace-tool-actions';
+    const open = document.createElement('button');
+    open.type = 'button';
+    open.textContent = 'OPEN';
+    open.addEventListener('click', () => openComputerApp(app.id));
+    const pin = document.createElement('button');
+    pin.type = 'button';
+    pin.textContent = pinned.includes(app.id) ? 'UNPIN' : 'PIN';
+    pin.setAttribute('aria-pressed', String(pinned.includes(app.id)));
+    pin.addEventListener('click', () => {
+      state.flags = toggleWorkspacePin(state.flags, app.id);
+      save(true);
+      renderComputerApp();
+    });
+    actions.append(open, pin);
+    card.append(title, detail, actions);
+    tools.append(card);
+  }
+  container.append(tools);
+
+  const recentHeading = document.createElement('h3');
+  recentHeading.className = 'computer-workspace-section-title';
+  recentHeading.textContent = 'Recent activity';
+  container.append(recentHeading);
+  const recent = state.history.filter(entry => entry.startsWith('Computer —') || entry.startsWith('Computer browser —')).slice(-6).reverse();
+  if (!recent.length) {
+    const empty = document.createElement('p');
+    empty.className = 'computer-workspace-empty';
+    empty.textContent = 'Your computer activity will appear here as you use it.';
+    container.append(empty);
+  } else {
+    const list = document.createElement('ul');
+    list.className = 'computer-workspace-recent';
+    for (const entry of recent) {
+      const item = document.createElement('li');
+      item.textContent = entry;
+      list.append(item);
+    }
+    container.append(list);
+  }
+}
 
 function renderComputerHarbour(container: HTMLElement): void {
   const prefix = 'harbour-days-state:';
