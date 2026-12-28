@@ -1175,3 +1175,19 @@ Verify game run **#2808** passed on route-bearing screenplay commit `b40ef022132
 Verify game **#2943 passed** on screenplay commit `47808a7d1569e791ea1b930387e690ed910d776e`: story/relationship validation, **732/732 tests**, TypeScript and Vite production build passed. Parser output: **52,859 / 52,920 / 53,047** shortest/representative/longest across 40 required entries and seven major choices; exclusions are 15 first-meeting recovery blocks / 866 words, one household-memory catalogue / 40 words, and the C2-22 presence fallback / 340 words. Optional C2-41/C2-63 and author/continuity text are excluded. The later C2-63 schedule wording correction is optional-only and does not affect this count; Verify #2947 on the latest handoff head remains in progress.
 
 Total repetition removed in this batch: **3,810 characters** across C2-29 (1,047), C2-25 (1,240), C2-46 (729) and C2-52 (794). No player choice, cast, location, schedule, flag, task or system was added. C2-63 remains optional and unscheduled because all remaining Meera home evenings are occupied by required mainline scenes.
+
+
+## C2-23 / C2-24 weather and after-school repetition pass — 28 December 2026
+
+- Consolidated **2,340 characters** across two adjacent scenes. C2-23 now avoids restating the passer-by's choice after it has happened and trims the second explanation of why a photograph cannot preserve the lived moment; it keeps the rain/wet-route observation, ordinary exchange, changing water, distinction between layout and drainage diagnosis, and Candy's decision not to turn every observation into evidence.
+- C2-24 now removes a redundant beat between the children's first route adjustment and the smaller child's arrival, combines two overlapping reflections on the game, and replaces repeated bench/parcel/shoelace observations with a short continuation of the smaller child's walking-pace participation. The children retain their disagreement, agency and imperfect compromise; no child is made a representative or asked to decide the layout.
+- No choice, cast, location, schedule, flag, task, route gate or system changed. Screenplay commits: `cea1311df30e15a3bff8b2cc646dd936e5ee1f38` and `f1cdd8d9e06c22479b97ede677f4b300f5afef85`. Exact-head verification and route recount pending.
+
+## Consolidated repetition total — current editorial batch
+
+- C2-29: 1,047 characters.
+- C2-25: 1,240 characters.
+- C2-46: 729 characters.
+- C2-52: 794 characters.
+- C2-23 / C2-24: 2,340 characters.
+- **Total: 6,150 characters** removed from six scenes, without changing route structure or adding new gameplay obligations.
