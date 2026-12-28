@@ -3208,7 +3208,12 @@ function renderDailyLife(): void {
     const openNow = isPublicPlaceOpen(place.id, period);
     type.textContent = place.type + (openNow === null ? '' : ' · ' + (openNow ? 'OPEN NOW' : 'CLOSED NOW'));
     button.append(name, type);
+    button.disabled = openNow === false;
     button.addEventListener('click', () => {
+      if (isPublicPlaceOpen(place.id, currentWorldPeriod(state.world)) === false) {
+        toast('That place is closed right now.');
+        return;
+      }
       state.world = travelToPlace(state.world, place.id as WorldState['locationId']);
       save(true);
       renderDailyLife();
