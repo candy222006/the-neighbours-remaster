@@ -6212,6 +6212,111 @@ I leave the house with the same information he has: the concern was received, an
 
 ---
 
+## C2-79 — A table between errands
+
+**Provisional window:** Sunday 5 July, morning.  
+**Location:** Corner Café.  
+**Cast:** Candy; Ananya, Meera and Devika only if each is already known and naturally present. Nikhil is at work behind the counter.  
+**Mainline role:** Give the adult neighbours a brief social moment outside the shared-square discussion and their professional lives. This is not a meeting, group project or romance milestone. Each person arrives and leaves on her own schedule.
+
+The café is quiet enough that I can hear the cups being set down behind the counter. The morning crowd has thinned, leaving a few people at the window tables and one person reading near the wall.
+
+Nikhil recognises me and gives a small nod as he places a glass of water on the table.
+
+**NIKHIL:** Same table?
+
+I say yes. He leaves me to settle in and returns to the counter.
+
+I have only just opened the menu when Ananya comes in. If she is known to me, she greets me with a familiar smile and asks whether the seat opposite is free. If she is not known, she remains an unnamed customer in the background and no conversation is forced.
+
+She has a small notebook in her hand, but she does not open it. She orders a drink, then sits down with the notebook beside her.
+
+**ANANYA:** I came out before the house got busy.
+
+I ask whether the children have another engineering project.
+
+**ANANYA:** They have decided the bridge needs a road. I have told them the road is not part of the assignment.
+
+She laughs. She says they have been changing the paper bridge all week, and she has stopped trying to predict what it will look like by the end of the day. They have found a way to make it stand with the toy car on top, but now they want to see whether it can carry two cars.
+
+**ANANYA:** I think the next stage is going to involve a toll booth.
+
+She does not sound tired of it. She is amused that a small school project has taken over a corner of the house, and she likes that the children have kept changing it without asking her to provide the answer.
+
+Meera arrives a few minutes later, carrying a small envelope. If she is known to me, she sees Ananya and comes over after ordering. If she is not known, she remains an ordinary customer and no personal exchange is assumed.
+
+**MEERA:** Is this the table where people are allowed to sit without discussing a project?
+
+**ANANYA:** I think so. I haven't checked the rules.
+
+Meera places the envelope beside her cup but does not open it. She says she has been out for a short walk and stopped for something cold before going home. The envelope contains a few prints from her personal photo essay, but she is not showing them today.
+
+**ANANYA:** You're not taking pictures?
+
+**MEERA:** Not every time I leave the house. I know, shocking.
+
+She says she has been trying to leave the camera in its bag for parts of the day. She still notices things, but she does not need to turn every observation into a photograph. Some images can wait until she knows why she wants to keep them.
+
+Ananya says she has the opposite problem: she sees a room and immediately starts moving furniture in her head. Meera asks whether she ever manages to sit somewhere without redesigning it. Ananya says she can, but only if the chair is comfortable.
+
+They laugh. The conversation is easy, without the careful language they used when discussing the square.
+
+If Devika is known and naturally present, she arrives after the others have settled. She has a book tucked under one arm and orders tea before joining the table. She looks at the three of us.
+
+**DEVIKA:** I see this is a gathering with no agenda.
+
+**MEERA:** We were just discussing chairs.
+
+**DEVIKA:** That sounds dangerously close to an agenda.
+
+She sits down and places the book beside her cup. She says she had planned to read at home, but the morning was too quiet and she wanted to be somewhere with a little movement around her. She has not come to discuss the square or any work matter.
+
+Ananya asks whether the book is good.
+
+**DEVIKA:** It is. I'm deciding whether the ending is clever or simply refusing to answer a question.
+
+Meera says that is sometimes the best kind of ending. Devika replies that she would like to finish the book before deciding whether to forgive it.
+
+The conversation moves between small things. Ananya mentions the paper bridge. Meera says she has been looking at a sequence of prints and has not decided whether the title will stay. Devika says she has been reading more slowly than she expected because she keeps stopping to look up references. None of them asks the others to solve anything.
+
+I listen while they talk. They have different ways of spending a free morning. Ananya notices how a space is used. Meera notices what a moment might look like if she chose to photograph it. Devika follows a question until she is satisfied with the answer. They are not trying to make those habits fit together.
+
+At one point, Meera asks whether anyone has plans for the afternoon. Ananya says she has a few things at home, but nothing that needs a fixed time. Devika says she may finish the book if the weather stays quiet. Meera says she might go through the prints, or she might leave them alone for another day.
+
+**ANANYA:** Very organised.
+
+**MEERA:** I have a system.
+
+**DEVIKA:** Is the system written down?
+
+**MEERA:** No. That's why it works.
+
+The drinks arrive. Nikhil places them carefully, then returns to the counter. The table falls quiet for a moment while everyone takes a sip.
+
+I ask whether they have all been busy lately.
+
+Ananya says the week has been full, but not unusually so. Meera says she has had enough work to keep moving and enough empty time to think about her own photographs. Devika says she has been trying to leave a little space between work and the rest of the day.
+
+**DEVIKA:** It is easier to notice when the day has ended if I don't carry the office into every room.
+
+She closes the book and places it beside her cup. The conversation does not turn into advice. Nobody is comparing who has the better routine or asking Candy to choose which one makes more sense.
+
+A customer approaches the counter and asks for a takeaway order. Nikhil turns to help. The café becomes a little busier, and the three women begin gathering their things.
+
+Ananya leaves first. She has remembered something she wants to check at home, but she does not rush. Meera stays long enough to finish her drink, then picks up the envelope without opening it. Devika returns the book to her bag and says she may come back later if the ending deserves another chance.
+
+They do not arrange another meeting. They do not need to. The morning has been pleasant, and each of them has somewhere else to be.
+
+I remain at the table for a few minutes after they leave. The café returns to its ordinary rhythm. Someone reads by the window. Nikhil clears a cup. A scooter passes outside, its engine briefly louder than the conversation.
+
+I have spent time with people who are not asking me to help with anything. Their lives have continued around the shared-space trial, and they have not become a group that needs to meet every time they have a free morning.
+
+When I leave, the envelope is gone with Meera, the book with Devika and the notebook with Ananya. Each has taken her own unfinished thought home.
+
+**Continuity:** This is a casual social encounter, not a scheduled meeting or group project. Each named neighbour appears only if already known and naturally present; omit unavailable residents. Meera's envelope remains private. No romance milestone, new invitation, recurring gathering or shared obligation is created.
+
+---
+
 ## C2-14 — The next week begins
 
 **Provisional window:** Monday 6 July, date boundary after Sunday 5 July.  
