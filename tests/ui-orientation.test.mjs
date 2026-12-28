@@ -32,6 +32,20 @@ test('short landscape layouts keep controls clear of horizontal display cutouts'
   assert.ok(styles.includes('max(3vw,env(safe-area-inset-right))'));
   assert.ok(styles.includes('max(3vw,env(safe-area-inset-left))'));
   assert.ok(styles.includes('.bottom-bar{padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right))}'));
-  assert.ok(styles.includes('.modal{padding:max(20px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}'));
+  assert.ok(styles.includes('.modal[class]{padding:max(20px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}'));
   assert.ok(styles.includes('.cutscene-overlay{padding:max(18px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left))}'));
+});
+
+
+test('short landscape screens compact existing map, home, phone and computer panels', () => {
+  assert.ok(styles.includes('.home-room-art{min-height:min(45vh,220px)}'));
+  assert.ok(styles.includes('.town-map-art{min-height:min(42vh,210px)}'));
+  assert.ok(styles.includes('.phone-messages{min-height:0;max-height:38vh}'));
+  assert.ok(styles.includes('.phone-camera-preview{min-height:min(34vh,160px)}'));
+  assert.ok(styles.includes('.computer-desktop{min-height:0;gap:7px;padding:10px}'));
+  assert.ok(styles.includes('.computer-desktop-icon{min-height:64px;padding:8px 5px}'));
+  assert.ok(styles.includes('.computer-app-view{min-height:0;max-height:54vh;padding:12px}'));
+  assert.ok(styles.includes('.computer-mail-layout{min-height:0}'));
+  assert.ok(styles.includes('.computer-notebook-editor textarea{min-height:110px}'));
+  assert.ok(styles.includes('.computer-mail-compose textarea{min-height:100px}'));
 });
