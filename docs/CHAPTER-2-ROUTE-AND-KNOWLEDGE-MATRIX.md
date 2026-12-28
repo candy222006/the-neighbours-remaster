@@ -418,3 +418,7 @@ C2-23 now gives the Candy-only post-rain observation a more lived-in progression
 ## C2-12 resident-presence correction — 28 December 2026
 
 C2-12 now gates its opening resident observations, all three paired exchanges and every resident-led discussion beat on the relevant characters being both previously known to Candy and actually present. Household-memory callbacks remain references to prior conversations, not proof of physical attendance. If no eligible resident is present, the scene stays Candy-only from its opening through its close; the private choice cannot change a resident action or imply that Candy heard a decision. The seven-choice map and existing outcomes are unchanged.
+
+## C2-12 lead-priority clarification — 28 December 2026
+
+The C2-12 lead priority is explicitly Ananya, then Meera, then Devika, but only among residents Candy has already met who are actually present. Pair exchanges still require both residents to be known and present. The no-eligible-resident path omits all resident-present narration and remains Candy-only.
