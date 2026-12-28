@@ -1215,3 +1215,15 @@ Total repetition removed in this batch: **3,810 characters** across C2-29 (1,047
 
 - C2-29: 1,047; C2-25: 1,240; C2-46: 729; C2-52: 794; C2-23/C2-24: 2,340; C2-26: 994; C2-36: 1,641; C2-37: 650.
 - **Total: 9,435 characters** removed across nine scenes.
+
+
+## Sunday 28 June: C2-28 / C2-32 consolidation — 28 December 2026
+
+- C2-28: removed **1,251 characters** of duplicate busy-hour observations. Kept the independent morning/afternoon segments, Meera-present and Candy-only variants, missed-morning recovery, noticeboard context, the passer-by's shade-versus-clear-route perspective, the umbrella/child use of the open patch, all four major choice outcomes and the drainage/maintenance boundary. Repeated opposing-direction pass and recap paragraphs were removed where the same evidence was already established.
+- C2-32: removed **1,431 net characters** while preserving the seat/tray interaction, Ajja/Ajji's comfortable disagreement, Candy's welcome without family-time obligation, their distinct recollections of the bus journey, their different travel preferences, and the warm radio ending. Consolidation retained the dialogue beats as separate speaker turns.
+- No player choices, cast, locations, schedules, route gates, flags, tasks or systems changed. Screenplay commits: `5edb1a7b001cae2b8011822691d8ba636bf71f95`, `b70ab0cf1e77460523a1e0e34576fcf54e0b779f`, and dialogue-format correction `e9b188236c4b956740addaaf0622f4608d27cd54`. Exact-head verification and route recount pending.
+
+## Consolidated repetition total — current editorial batch
+
+- C2-29: 1,047; C2-25: 1,240; C2-46: 729; C2-52: 794; C2-23/C2-24: 2,340; C2-26: 994; C2-36: 1,641; C2-37: 650; C2-28: 1,251; C2-32: 1,431.
+- **Total: 12,117 characters** removed across eleven scenes/scene entries.
