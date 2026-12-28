@@ -1356,3 +1356,57 @@
 .phone-shared-card pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0;color:#d5ded3;font:12px/1.6 ui-monospace,monospace}
 .phone-shared-compose input,.phone-shared-compose textarea{padding:10px;border:1px solid #ffffff24;background:#101b17;color:#f2f2e8}
 @media(max-width:560px){.computer-folder-bar button{font-size:9px;padding:7px 9px}.phone-shared-card,.phone-shared-compose{padding:10px}}
+
+
+/* Last Stand: a real-time offline survival arena shared by phone and desktop. */
+.last-stand-shell{display:grid;gap:10px;color:#e8e4d5}
+.last-stand-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 15px;border:1px solid #c9b18a36;background:linear-gradient(120deg,#b99a6920,#ffffff03)}
+.last-stand-kicker{font-size:8px;font-weight:900;letter-spacing:.17em;color:#cdb68f}
+.last-stand-top h3{margin:5px 0 2px;font:26px Georgia,serif;color:#f2e7d4;letter-spacing:.04em}
+.last-stand-top p{margin:0;color:#b9c4b5;font:12px Georgia,serif}
+.last-stand-alive{display:grid;text-align:center;min-width:54px}.last-stand-alive strong{font:26px Georgia,serif;color:#f2d5a1}.last-stand-alive span{font-size:8px;letter-spacing:.15em;color:#bdc7b7}
+.last-stand-hud{display:flex;align-items:center;justify-content:space-between;gap:7px;flex-wrap:wrap;padding:8px 10px;background:#17251d;border:1px solid #81977a40;color:#d9dfd0;font-size:9px;letter-spacing:.05em}
+.last-stand-hud b{color:#f1d7a6;font-size:11px}
+.last-stand-canvas-wrap{position:relative;width:100%;overflow:hidden;border:1px solid #9fae8c88;background:#314d37;box-shadow:0 10px 28px #0005}
+.last-stand-canvas{display:block;width:100%;height:auto;aspect-ratio:8/5;touch-action:none}
+.last-stand-overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:#101b17d9;text-align:center}
+.last-stand-overlay[hidden]{display:none}
+.last-stand-overlay strong{font:clamp(24px,5vw,42px) Georgia,serif;letter-spacing:.1em;color:#f0dfbd}
+.last-stand-overlay span{font-size:9px;letter-spacing:.2em;color:#c3cdb8}
+.last-stand-overlay button,.last-stand-controls button{border:1px solid #c9ae7c99;background:linear-gradient(135deg,#786344,#4b3e2d);color:#fff0d4;padding:10px 16px;font-size:9px;font-weight:900;letter-spacing:.1em;cursor:pointer}
+.last-stand-message{min-height:17px;text-align:center;color:#dfc99e;font:12px Georgia,serif}
+.last-stand-controls{display:grid;gap:8px}
+.last-stand-mobile{display:none;align-items:center;justify-content:space-between;gap:16px}
+.last-stand-stick{position:relative;width:92px;height:92px;border:1px solid #c5d0b655;border-radius:50%;background:radial-gradient(circle,#8fa28c55,#23372d99);touch-action:none}
+.last-stand-stick span{position:absolute;left:50%;top:50%;width:34px;height:34px;margin:-17px;border:1px solid #d5dfc6aa;border-radius:50%;background:#d9e0c455;pointer-events:none}
+.last-stand-action-buttons{display:flex;align-items:center;gap:8px}
+.last-stand-controls .last-stand-fire{width:72px;height:72px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#a95f4b,#63342d);border:2px solid #dfaa88;font-size:11px}
+.last-stand-desktop-help{text-align:center;color:#aebda9;font-size:8px;letter-spacing:.1em}
+.last-stand-new{justify-self:end}
+.last-stand-shell.is-desktop .last-stand-canvas{max-height:520px}
+@media(max-width:620px) and (hover:none){.last-stand-mobile{display:flex}.last-stand-desktop-help{display:none}.last-stand-hud{font-size:8px}.last-stand-hud span{white-space:nowrap}.last-stand-shell{gap:8px}}
+@media(hover:none){.last-stand-canvas{touch-action:none}}
+
+/* Last Stand tactical radar is drawn inside the arena canvas; keep the map legible on narrow screens. */
+.last-stand-canvas-wrap{isolation:isolate}
+@media(max-width:420px){.last-stand-canvas{aspect-ratio:8/5}.last-stand-hud{gap:5px;padding:7px}.last-stand-hud span{font-size:7px}}
+
+/* Touch-first controls must remain available on Android phones in either orientation. */
+@media (hover: none) and (pointer: coarse) {
+  .last-stand-mobile { display: flex; }
+  .last-stand-desktop-help { display: none; }
+  .last-stand-controls button,
+  .last-stand-overlay button { min-width: 44px; min-height: 44px; touch-action: manipulation; }
+  .last-stand-stick { width: 100px; height: 100px; }
+}
+
+/* Keep the arena and both touch controls usable on short landscape phone screens. */
+@media (hover: none) and (pointer: coarse) and (orientation: landscape) {
+  .last-stand-top { padding: 7px 10px; }
+  .last-stand-top h3 { font-size: 21px; }
+  .last-stand-shell { gap: 6px; }
+  .last-stand-canvas-wrap { display: flex; justify-content: center; }
+  .last-stand-canvas { width: auto; height: min(42vh, 230px); max-width: 100%; }
+  .last-stand-stick { width: 76px; height: 76px; }
+  .last-stand-stick span { width: 30px; height: 30px; margin: -15px; }
+}
