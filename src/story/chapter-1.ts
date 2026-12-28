@@ -28,6 +28,58 @@ const sundayEveningChoices: Choice[] = [
  * Scene effects are deliberately lightweight CSS layers, independent of artwork.
  */
 export const chapterOneStory: Story = {
+  prologue: {
+    speaker: 'Narration',
+    day: 'MONDAY',
+    period: 'MORNING',
+    background: 'bedroom',
+    next: 'prologue-motivation',
+    text: 'The bag is open on the bed. This time I have packed for more than a weekend. Ajja asked a few weeks ago whether I would stay longer than my usual short visits. Ajji made sure I knew it was an invitation, not an obligation. We talked about it at home, and I said yes. Amma checks the side pocket and finds the charger where I left it. “Your Ajji has cleared a drawer for you,” she says. “You can unpack properly instead of living out of that bag.” I tell her she did not have to do that. “ಗೊತ್ತು. She wanted to.” The room is still moving through an ordinary morning. Nobody is treating the journey like a farewell.',
+  },
+  'prologue-motivation': {
+    speaker: 'Nandini',
+    day: 'MONDAY',
+    period: 'MORNING',
+    background: 'bedroom',
+    text: 'Nandini moves one of her papers so the bag can pass without catching the table. She looks at me for a moment. “A few weeks is long enough to learn the house again. So what are you actually looking forward to?”',
+    choices: [
+      { label: 'Having unhurried time with Ajja and Ajji.', next: 'prologue-motivation-grandparents', effects: [{ flag: 'stay-motivation-grandparents' }] },
+      { label: 'Seeing the neighbourhood as it is now.', next: 'prologue-motivation-neighbourhood', effects: [{ flag: 'stay-motivation-neighbourhood' }] },
+      { label: 'Living at a different everyday rhythm for a while.', next: 'prologue-motivation-rhythm', effects: [{ flag: 'stay-motivation-rhythm' }] }
+    ]
+  },
+  'prologue-motivation-grandparents': {
+    speaker: 'Candy',
+    day: 'MONDAY',
+    period: 'MORNING',
+    background: 'bedroom',
+    next: 'prologue-departure',
+    text: '“I want to be there for the ordinary parts too. Not just the meals and the one outing everyone plans because I am visiting.” Amma nods. “Then do not try to make every evening special. Sit with them when nothing particular is happening. They will like that.”',
+  },
+  'prologue-motivation-neighbourhood': {
+    speaker: 'Candy',
+    day: 'MONDAY',
+    period: 'MORNING',
+    background: 'bedroom',
+    next: 'prologue-departure',
+    text: '“I remember bits of the place, but I do not know what has changed or who lives there now. I would like to find out without being shown everything in one afternoon.” Nandini smiles. “Ajja will give you directions to one shop and consider the tour complete. You will have to discover the rest yourself.”',
+  },
+  'prologue-motivation-rhythm': {
+    speaker: 'Candy',
+    day: 'MONDAY',
+    period: 'MORNING',
+    background: 'bedroom',
+    next: 'prologue-departure',
+    text: '“I want a few weeks where the days do not have to be planned around a visit. I can settle in and see what each day becomes.” Amma says I should give myself time. I do not have to fill the first day or prove that I made the most of it.',
+  },
+  'prologue-departure': {
+    speaker: 'Narration',
+    day: 'MONDAY',
+    period: 'MORNING',
+    background: 'morning-lane',
+    next: 'arrival',
+    text: 'Amma checks that the water bottle is in the side pocket. “Message when you reach. Not every ten minutes. Just when you get there.” Nandini stays by the doorway, already half-turned towards her own work. “Try not to decide what the whole town is like before breakfast.” I tell her I will wait until lunch. She laughs. I get into the car. Nobody is watching as if I am leaving for the last time. The house will carry on with its morning, and I will be back after the stay. The road out of Bengaluru opens ahead of us. By the time the town grows quieter, I recognise the turn before the driver signals.',
+  },
   arrival: {
     speaker: 'Narration',
     day: 'MONDAY',
