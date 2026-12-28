@@ -818,3 +818,8 @@ The screenplay's earlier neutral-Ananya fallback conflicted with the chapter's a
 ## C2-14 Arjun sibling-message addition — 28 December 2026
 
 The date-boundary close now includes a short text exchange with Arjun about Candy having stopped a familiar mobile game. Arjun teases him, then gives a simple, non-prescriptive response: Candy does not need to replace the old habit immediately. This brings Candy's older brother into the chapter naturally, supports their established easygoing relationship, and ties the gaming thread back to C2-26 without making Arjun physically present, promising a family visit, or creating a new activity, schedule or obligation. The exchange does not consume another daily period or change the date-boundary structure.
+
+
+## C2-57 family-call consolidation — 28 December 2026
+
+The family call was tightened to avoid repeating the same reassurance that Candy does not need to report every ordinary day. Amma's invitation to share occasional updates now appears once, while the scene retains its distinct material: Nandini's independent course decision, Amma's own unplanned walk and conversation, and the family's open-ended possibility of a later visit. No visit date, recurring call schedule, player task or new choice is created.
