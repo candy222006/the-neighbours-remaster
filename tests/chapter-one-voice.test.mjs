@@ -407,7 +407,7 @@ test('low-stakes neighbour replies stay visible while advancing with one CONTINU
 
 test('duplicate-destination dialogue prompts become speaker-attributed continuous replies', () => {
   const cases = [
-    ['tuesday-shop', 'tuesday-shop-chat', 'tuesday-shop-chat', 'tuesday-shop-followup', /nanage angadi ashtu nenapilla/i],
+    ['tuesday-shop', 'tuesday-shop-chat', 'tuesday-shop-chat', 'tuesday-shopkeeper-directions', /nanage angadi ashtu nenapilla/i],
     ['wednesday-meera-hello', 'wednesday-meera-response', 'wednesday-meera-response', 'wednesday-meera-work', /I tell her I’m staying with Srinivasa and Saraswathi/i],
     ['thursday-devika-hello', 'thursday-devika-response', 'thursday-devika-response', 'thursday-devika-intro', /I tell her it looked important/i],
     ['thursday-devika-intro', 'thursday-devika-intro-response', 'thursday-devika-intro-response', 'thursday-devika-chat', /Howdu, avara maneyallee iddiini/i],
@@ -422,6 +422,11 @@ test('duplicate-destination dialogue prompts become speaker-attributed continuou
     assert.equal(reply.next, replyNext, responseId + ' should preserve the original onward destination');
     assert.match(reply.text, response, responseId + ' must retain the spoken response in the visible scene');
   }
+  const shopkeeperDirections = chapterOneStory['tuesday-shopkeeper-directions'];
+  assert.equal(shopkeeperDirections.speaker, 'Shopkeeper');
+  assert.equal(shopkeeperDirections.next, 'tuesday-shop-followup');
+  assert.match(shopkeeperDirections.text, /points down the junction/i);
+  assert.doesNotMatch(chapterOneStory['tuesday-shop-chat'].text, /chaha angadi allee ide/i);
 });
 
 test('tea-stall regulars are named and differentiated by their everyday work', () => {
