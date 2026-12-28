@@ -1,3 +1,11 @@
+## C2-71 single-resident outcome clarification — 29 December 2026
+
+Refined the one-resident variation: the matching C2-28 outcome is reported by the present neighbour as a decision already reached through ordinary resident conversations, not staged as a live group exchange. The variation explicitly omits the disagreement, passerby exchange and both lines from the resident who preferred the original bench position. The player-facing observation sentence is now neutral enough to work whether one or several eligible residents are present.
+
+Added regression assertions for the report-only treatment and omitted second-resident lines. This common player-facing wording adds **1 word** relative to the preceding C2-71 edit. Updated arithmetic route estimate: **72,040 / 72,091 / 72,242**. Not a fresh parser run, Node/CI result or measured playthrough.
+
+---
+
 ## C2-71 resident-presence gate — 29 December 2026
 
 Corrected the final shared-square scene so the player-facing version matches the residents actually available. The eligible group is explicitly Ananya, Meera, Devika and Deepa, each only if already known and naturally present. Two or more present residents use the existing full discussion. Exactly one present resident reports the limited decision already reached through ordinary conversations; the disagreement and all lines/actions implying a second resident are omitted. With no eligible resident, Candy sees only the visible temporary arrangement and does not claim to know the decision.
