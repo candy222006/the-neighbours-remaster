@@ -2406,7 +2406,7 @@ Before the song reaches its second verse, Ajja asks whether I remember the road 
 
 **AJJA:** The details move around. The feeling doesn't.
 
-Ajji says, **AJJI:** Ayyo, that is a convenient way to defend a story when the dates have gone missing. Ajja tells her she remembers the destination differently every time too. She replies that she remembers the destination perfectly; she simply refuses to pretend the bus ride was an adventure.
+**AJJI:** Ayyo, that is a convenient way to defend a story when the dates have gone missing. Ajja tells her she remembers the destination differently every time too. She replies that she remembers the destination perfectly; she simply refuses to pretend the bus ride was an adventure.
 
 I ask what they did when they finally arrived. Ajja says they were tired and went straight to the house. Ajji says they first had to find the bag with the food because he had packed it separately and then forgotten where he put it. He says the bag was safe. She says it was safe because she found it.
 
