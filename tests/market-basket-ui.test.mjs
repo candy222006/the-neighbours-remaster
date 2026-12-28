@@ -12,7 +12,7 @@ test('market supports one basket across both stalls and a single checkout action
   assert.match(main, /id="market-basket-checkout"/);
   assert.match(renderMarket, /marketBasket\[product\.id\]/);
   assert.match(renderMarket, /activeMarketStall = stall\.id/);
-  assert.match(renderMarket, /purchaseMarketBasket\(state\.economy, state\.flags, state\.world\.dayIndex, basketLines\)/);
+  assert.match(renderMarket, /purchaseMarketBasket\(state\.economy, state\.flags, state\.world\.dayIndex, pricePeriod, basketLines\)/);
   assert.match(renderMarket, /state\.economy = result\.state/);
   assert.match(renderMarket, /state\.flags = result\.flags/);
   assert.match(renderMarket, /recordJournalEntry\('activity', 'Market basket/);
