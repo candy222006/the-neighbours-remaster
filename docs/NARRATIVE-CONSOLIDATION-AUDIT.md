@@ -936,3 +936,8 @@ Verify game run **#2681** passed on screenplay/parser commit `2f4a831ea95f8ed1fd
 ## C2-60 mother-daughter progression — 28 December 2026
 
 C2-60 now includes Deepa, who is scheduled at Shetty home on Saturday morning. She gives Isha a non-designer first impression of the independent coursework and then leaves the decision with Isha. This replaces the unnamed classmate preview message with an existing household relationship and gives Deepa a second, family-facing dimension beyond C2-42. If C2-42 was missed, C2-60 can supply Deepa's first-meeting recovery using the existing `met-deepa-shetty` memory. No new NPC, choice, flag, deadline or academic outcome is introduced.
+
+
+## Deepa's school-administrator role — C2-42 — 28 December 2026
+
+C2-42 now grounds Deepa's school work in her established role as a school administrator rather than implying that she is the classroom teacher. The student drawings come from a teacher-led classroom exercise and reach Deepa through the school office. She checks the permission sheet before allowing any work to be used outside the class, and the parent notice can proceed without the image while permission is confirmed. Deepa's square perspective remains her own observation; the children's drawings are neither a public survey nor a vote. No new named NPC, school location, event or task is created.
