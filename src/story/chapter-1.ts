@@ -1248,7 +1248,7 @@ export const chapterOneStory: Story = {
     day: 'SATURDAY',
     period: 'EVENING',
     next: 'saturday-evening-home',
-    text: 'I step out for a moment before dinner. When I pass the shared corner, the new plants are in place, and the last conversations have drifted back towards the houses. A glove is still on the wall; someone has left a steel tumbler beside the bench. Devika folds the watering rota into her bag, and Meera checks one last photograph before she leaves. The smell of damp soil carries down the lane.'
+    text: 'I step out for a moment before dinner. When I pass the shared corner, the new plants are in place, and the last conversations have drifted back towards the houses. A glove is still on the wall; someone has left a steel tumbler beside the bench. Devika folds the draft watering rota into her bag, and Meera checks one last photograph before she leaves. The smell of damp soil carries down the lane.'
   },
   'sunday-morning': {
     speaker: 'Saraswathi',
@@ -1525,7 +1525,7 @@ export const chapterOneStory: Story = {
     "day": "SATURDAY",
     "period": "MORNING",
     "next": "saturday-tea",
-    "text": "'That’s readable. Thank you.' She checks the names once more and passes the sheet to Ananya. 'I’ll take a photograph of this and send it to the residents’ group.' Ananya adds one small correction. 'mangalavaara alla, budhavaara. Tuesday I have school pickup.' The list is fixed before anyone has time to forget."
+    "text": "'That’s readable. Thank you.' She checks the names once more and passes the sheet to Ananya. 'I’ll photograph this and send it to the residents’ group as a draft. If anyone needs to swap a day, they can say so before Monday.' Ananya adds one small correction. 'mangalavaara alla, budhavaara. Tuesday I have school pickup.' Devika changes the day and circles it. The draft is clear enough to share, but nobody treats it as a permanent schedule."
   },
   "saturday-team-listen": {
     "speaker": "Narration",
