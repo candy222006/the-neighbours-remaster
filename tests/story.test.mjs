@@ -1681,6 +1681,14 @@ test('weekly NPC schedules use known places, non-overlapping time slots and beli
   }
 });
 
+test('Friday Appa call choices respond to what he actually says', () => {
+  const call = story['friday-call-appa'];
+  assert.match(call.text, /give his regards to Ajja and Ajji/i);
+  assert.ok(call.choices.some(choice => /pass on his regards to Ajja and Ajji/i.test(choice.label)));
+  assert.ok(call.choices.some(choice => /enjoy the time instead of rushing/i.test(choice.label)));
+  assert.doesNotMatch(call.choices.map(choice => choice.label).join(' '), /ask him to call Ajja himself/i);
+});
+
 test('Friday family video calls give Lakshmi and Nandini distinct optional follow-up scenes', () => {
   const routes = [
     ['friday-nandini-course', 'friday-nandini-course-talk'],
