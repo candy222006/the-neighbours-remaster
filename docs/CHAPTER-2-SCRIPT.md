@@ -2339,6 +2339,36 @@ She says she will come to the trial if her schedule allows, but she does not wan
 The school folder stays on the table. Deepa has work to finish, and she returns to it. The two pots remain on the veranda, where she can care for them herself.
 
 
+Deepa says she has seen people try to solve the shade problem by moving the bench, but that only changes where the sun reaches it. The tree is not going to move, and she does not want anyone to cut branches just to make one seat more comfortable. She has watched the shadow move across the ground for several mornings. The useful question is not where the bench looks best at one moment; it is where people can sit without narrowing the path when the shade changes.
+
+She takes a small scrap of paper and draws the veranda as a rough rectangle. One side is the wall, one is the open edge, and the two pots are small circles. She marks where the light falls now, then adds an arrow for where it will move later. The drawing is not a plan for the square. It is a way of explaining why a fixed arrangement can feel different after an hour.
+
+**DEEPA:** If I put a pot here, it looks lovely in the morning. By afternoon, somebody has to walk around it. Then the plant becomes the problem, even though it was meant to make the place nicer.
+
+I ask whether she would prefer no plants in the square at all.
+
+**DEEPA:** I wouldn't say that. I like plants. I just don't want to volunteer everybody's time because I like them.
+
+She says she can enjoy looking after the pots at home because she chooses when to water them and where to put them. A shared space is different. If a plant is placed there, someone has to notice when it dries out, someone has to carry water, and someone has to decide what happens if it grows wider than expected. Those tasks may sound small, but they still belong to a person.
+
+She has seen arrangements begin with enthusiasm and fade when the person who started them becomes busy. Nobody means to abandon the work. The trouble begins when everyone assumes somebody else will notice.
+
+**DEEPA:** I can bring a cutting if someone asks. I can't promise to look after a whole row of plants outside my house.
+
+She says this without defensiveness. She is not withdrawing from the neighbourhood; she is being honest about the amount of time she can give. She would rather offer one small thing she can actually do than agree to a bigger arrangement and disappoint people later.
+
+I ask whether the children would like more room to play.
+
+**DEEPA:** They would. But they don't all play the same game. Kabir wants to build things. Other children want to run. Sometimes they want to sit and draw. If we mark every part of the ground for one purpose, we make it harder for them to change their minds.
+
+She folds the paper and puts it beside the school folder. She has not drawn a final layout or asked me to carry the idea to the residents. The observation is hers, and she can decide whether to mention it when the others discuss the trial.
+
+A small sound comes from inside the house. Deepa glances towards the doorway, then checks the time. She has a few things to finish before the next part of the day. She moves the pots back from the edge and leaves enough room for someone to pass with the folder.
+
+**DEEPA:** That's the sort of space I mean. Not empty because nobody is allowed to use it. Empty enough that people can use it differently.
+
+She picks up the tumbler and carries it inside. The paper remains on the table for a moment before she slips it into the folder. She has not taken responsibility for the square. She has made one practical concern easier to explain: shade matters, but so do the path, the changing light and the people who would have to maintain anything placed there.
+
 **Continuity and consequence:** Deepa's perspective is part of the mainline route. It does not create a gardening rota, assign her maintenance of the square or guarantee that a plant will be donated. Any later reference to a cutting requires a separate explicit offer and acceptance. Kabir's model and the children's use of the square remain distinct from adult layout decisions.
 
 ---
@@ -3319,6 +3349,38 @@ Before I leave, her phone lights up once more. She glances at it, sees no new me
 She returns to the notebook, not to the client's message. The work is still there, but it can wait until the time she chose for it.
 
 
+Devika says the message is not the problem by itself. The problem is that it arrived after she had already decided when to finish the review. If she opens the document now, she may spend another hour trying to answer a question that cannot be answered properly until she checks the surrounding clauses.
+
+**DEVIKA:** I can be responsive without being permanently available. Those are different things.
+
+She shows me the sentence she has highlighted, keeping the client's name and document details turned away. The requested change looks small when read alone. In the paragraph above it, however, the same phrase has a defined meaning. If she changes the sentence without checking the rest of the document, the wording could become inconsistent.
+
+I ask whether the client knows that.
+
+**DEVIKA:** They may not. That's why they're asking me. It doesn't mean I have to answer before I've checked it.
+
+She explains that professional work often looks like a series of small questions from the outside. A person sees one sentence and wants to know whether it can be changed. The answer may depend on a definition several pages earlier, or on a promise made in another section. A quick yes can create more work later, especially if the client assumes the change has been reviewed in context.
+
+She writes a short acknowledgement on a blank page: she has received the message and will review the point in the morning. She reads it once, removes a phrase that sounds overly apologetic, and sends it. It is not a legal opinion or a final answer. It tells the client when they can expect a considered response.
+
+**DEVIKA:** That's enough for tonight. They know I haven't ignored them. I know I haven't agreed to something I haven't checked.
+
+She closes the laptop, but leaves the notebook open. There is one line on the page for tomorrow's work. She writes the client's name in the margin, then underlines the time she plans to review the document. She does not put the message at the top of the list simply because it arrived last.
+
+I ask whether it is difficult to stop thinking about a document once she has opened it.
+
+**DEVIKA:** Sometimes. Especially when I know exactly where the question is. But if I keep working because I don't want to stop, I start making tired decisions and calling them efficient.
+
+She says she has learned to distinguish a real deadline from the feeling that a message should be answered immediately. Some work genuinely cannot wait. Some work can wait until she has the full context and a clear head. Treating every request as urgent makes it harder to recognise the difference.
+
+The room feels quieter once the screen goes dark. Devika asks whether I have eaten. I say I have. She offers tea, and I accept. She does not turn the evening into a work discussion again.
+
+Before I leave, her phone lights up once more. She glances at it, sees no new message and leaves it where it is.
+
+**DEVIKA:** Tomorrow is soon enough.
+
+She returns to the notebook, not to the client's message. The work is still there, but it can wait until the time she chose for it. The boundary is not a wall between her and other people. It is a way to give them an answer she can stand behind.
+
 **Continuity:** This is a personal work-boundary scene, separate from Devika's shared-space wording in C2-43. Do not make Candy responsible for managing her client, create a new client character, imply a legal emergency or grant Devika authority over the neighbourhood agreement. Devika independently decides to acknowledge the message and review the document tomorrow; Candy's conversational response changes tone only and creates no hidden player choice or professional obligation.
 
 ---
@@ -3550,6 +3612,36 @@ I leave without buying anything. Ravi simply says to come by whenever I need som
 
 I say I will. Outside, the lane looks the same as it did when I entered, but I know one more person who belongs to its ordinary rhythm.
 
+
+He asks whether I remember the old shopkeeper who used to give me a small packet of biscuits when I came with Ajji. I say I remember the biscuits more clearly than the person. Ravi laughs and says that is a fair division of memory.
+
+**RAVI:** Your grandmother used to tell me not to give you too many. Then she would buy another packet for the house.
+
+He does not present it as a secret or a special favour. It was an ordinary negotiation between a grandparent and a shopkeeper who saw the family often. He remembers that Ajja usually checked the list before asking for anything. If he had forgotten one item, he would come back later rather than make Ajji carry everything at once.
+
+I ask whether he still sees them regularly.
+
+**RAVI:** Not every day. Sometimes your grandfather comes in the morning. Sometimes I see your grandmother when she is walking back from the market. People have their own routines. You notice them when they cross yours.
+
+He says the store has changed in small ways. Some shelves have moved, and the counter is not the same one I might remember. The people who come in have changed too. Children who once came with their parents now stop on their own. A few old customers have moved away. Others still buy the same things, although the brands on the shelves are different.
+
+Ravi points towards the narrow aisle near the back. He says it used to be easier to see the whole shop from the counter, but the newer shelves have made the space more useful. He had to learn where people pause and where they need room to turn. A store is not only a collection of products; it is the path people take to reach them.
+
+I tell him I remember the store feeling smaller.
+
+**RAVI:** You were smaller.
+
+He says it with a smile. He does not claim that the shop has stayed exactly as it was. I remember a child's view of the shelves, the counter and the jars. He remembers a family coming in and leaving with what they needed. Both memories can be true without being the same.
+
+A customer asks for something from the top shelf. Ravi reaches for it, checks the label and hands it over. He returns to the conversation without making the customer wait for an explanation of the past.
+
+**RAVI:** Your grandparents don't need me to tell them where everything is. They know the shop better than I do in some ways. But it's nice when you come in. Makes the place feel connected to the same lane, even though the years have gone by.
+
+He asks whether I am settling in. I say I am getting used to being here for ordinary days rather than a short visit. Ravi nods and says that is how a place becomes familiar: not through one big outing, but by knowing which shop is open when you need something and who is usually behind the counter.
+
+He does not ask me to bring a message to Ajja or promise that he will visit the house. If he sees them, he will ask how they are. If they come to the store, he will serve them. That is enough.
+
+I buy a small packet of biscuits. Ravi puts it in a paper bag and tells me not to let it get crushed on the way home. The purchase is ordinary. It does not repay an old kindness or create a new obligation. I leave with the packet and a clearer memory of the person behind the counter.
 
 **Continuity:** Ravi is the established Ravi Stores owner already referenced by the provision-store activity. Do not invent a new shop, new business system or a close childhood friendship. Ravi's recognition comes from his long familiarity with the grandparents, not from Candy remembering every visit. No errand or household shopping duty is created.
 
@@ -3903,6 +3995,44 @@ Before Candy leaves, Rohan checks the draft one last time. He has either sent a 
 **ROHAN:** If it happens, it happens. If it doesn't, I'll still see people.
 
 He says it more to himself than to me. Then he puts the phone away and asks whether Candy wants to come by again sometime. The question is open; there is no date attached.
+
+He reads the draft aloud. It sounds less like an invitation and more like a list of conditions. He stops halfway through, looks at the phone and deletes the last two lines.
+
+**ROHAN:** I keep thinking if I don't plan enough, people will arrive and have nothing to do. Then I plan so much that it sounds like they have to follow a programme.
+
+I ask whether the previous game night went badly.
+
+**ROHAN:** No. That's why I'm doing this again. It was fun. But I kept checking whether everyone was enjoying the same game, whether the food was enough, whether somebody wanted to change teams. I was playing and hosting and checking the clock at the same time.
+
+He says that after everyone left, he remembered the parts he had not enjoyed: pausing a game to explain a rule again, trying to choose something that would suit everybody, and worrying that a quiet person might be bored. He had treated each pause as something he needed to fix. Later, one of his friends told him the evening had been relaxed. Rohan had not noticed because he was busy monitoring it.
+
+**ROHAN:** I think I was the only person who thought it needed managing.
+
+He puts the phone down and leans back against the sofa. He says he wants to invite the same loose group again, but he does not want to promise a particular game or a perfect evening. People can arrive, choose something, change their minds and leave when they need to. If nobody wants to play the same thing, they can sit and talk. That should not count as a failed plan.
+
+I ask whether he is worried that people will think he has not organised anything.
+
+**ROHAN:** Maybe. But if I have to entertain everybody, I don't get to enjoy having them over.
+
+He picks up the controller and turns it over in his hands. The console is still off. He says the message only needs to tell people when he is thinking of having the evening and that they can bring a game if they want. The rest can be decided once they are there.
+
+He types a shorter version. It gives a day and a broad start time, says there will be something to play, and leaves the rest open. He does not list a backup plan or ask everyone to confirm what they intend to do. He reads it once, then once more.
+
+**ROHAN:** That's better. It sounds like I actually want them to come, not like I'm assigning them a slot.
+
+He does not send it while I am watching. He says he will check the day with the people he wants to invite, then send the message when he knows it works. The invitation is not a test of whether anyone likes him. It is a way to make room for an evening that might be enjoyable.
+
+I ask what happens if only two people can come.
+
+**ROHAN:** Then two people come. We can still play something. If nobody can, I'll do something else. It doesn't mean I need to keep moving the date until everybody is free.
+
+He looks at the screen again. There is a temptation to add one more sentence about bringing snacks, but he leaves it out. People can ask if they need to know anything. He does not need to anticipate every possible question before sending a simple invitation.
+
+The controller is still beside him. He switches the console on and opens a game, but does not start a match immediately. He says he might practise for a little while, though he is not trying to become better before the next evening. He just wants to play.
+
+**ROHAN:** I forgot that I can use the console when nobody's coming over.
+
+He laughs at the thought, then chooses a game. The draft remains saved on his phone. The next step is his: check the date, send the invitation, and let the people who receive it decide whether they can come. He does not need Candy to approve the wording or take responsibility for making the evening work.
 
 **Continuity:** This is the earlier invitation decision. C2-26 is the later follow-up, where Rohan plays with Candy without turning the visit into a hosted event. If C2-58 was seen, C2-26 may reflect the chosen invitation approach; if it was missed, C2-26 stands alone. No weekly game-night schedule, attendance obligation or group-management duty is created. The four invitation outcomes are mutually exclusive narrative memories: `r2-invite-one-game`, `r2-invite-delegate`, `r2-invite-open-time` or `r2-invite-unsent`.
 
