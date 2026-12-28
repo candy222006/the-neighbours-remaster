@@ -2568,26 +2568,27 @@ function load(): boolean {
     const storedActive = localStorage.getItem(ACTIVE_SLOT_KEY);
     if (isValidSlotId(storedActive)) activeSlotId = storedActive;
     copyForwardSaveSlots(localStorage, slotIds, SLOT_KEY_PREFIX, PREVIOUS_SLOT_KEY_PREFIXES);
-    const legacy = LEGACY_SAVE_KEYS.map(key => localStorage.getItem(key)).find((value): value is string => !!value);
-    if (legacy && !localStorage.getItem(slotStorageKey('slot-1'))) {
-      localStorage.setItem(slotStorageKey('slot-1'), legacy);
-    }
-    let raw = localStorage.getItem(slotStorageKey(activeSlotId));
 
-    if (!raw) {
-      for (const id of slotIds) {
-        const candidate = localStorage.getItem(slotStorageKey(id));
-        if (candidate) {
-          activeSlotId = id;
-          raw = candidate;
-          break;
-        }
+    const orderedSlotIds = [activeSlotId, ...slotIds.filter(id => id !== activeSlotId)];
+    for (const id of orderedSlotIds) {
+      const candidate = localStorage.getItem(slotStorageKey(id));
+      if (candidate && restoreSave(candidate)) {
+        activeSlotId = id;
+        save(true);
+        return true;
       }
     }
-    if (!raw || !restoreSave(raw)) return false;
-    localStorage.setItem(ACTIVE_SLOT_KEY, activeSlotId);
-    save(true);
-    return true;
+
+    // A malformed newer legacy key must not hide an older valid legacy save.
+    for (const key of LEGACY_SAVE_KEYS) {
+      const candidate = localStorage.getItem(key);
+      if (candidate && restoreSave(candidate)) {
+        activeSlotId = 'slot-1';
+        save(true);
+        return true;
+      }
+    }
+    return false;
   } catch {
     return false;
   }
