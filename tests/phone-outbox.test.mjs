@@ -103,5 +103,24 @@ test('private family and neighbour threads expose local composers without adding
   assert.match(main, /This note does not create an automatic reply or story effect/);
   assert.match(main, /createPlayerPhoneMessage\(state\.flags, recipientId, recipientName/);
   assert.match(main, /label\.htmlFor = draft\.id/);
-  assert.match(main, /state\.history\.push\('Phone — sent a private message to '/);
+  assert.match(main, /state\.history\.push\(mode === 'comment'/);
+});
+
+
+test('player comments stay attached to their original social post', async () => {
+  const outbox = await loadModule('../src/world/phone-outbox.ts');
+  const comment = outbox.createPlayerPhoneMessage([], 'social-post-ananya-plants', 'Ananya Rao', 'The jasmine looks lovely.', 5, 'AFTERNOON');
+  assert.ok(comment);
+  assert.equal(outbox.getPlayerPhoneMessages(comment.flags, 'social-post-ananya-plants')[0].body, 'The jasmine looks lovely.');
+  assert.equal(outbox.getPlayerPhoneMessages(comment.flags, 'social-post-meera-light').length, 0);
+});
+
+test('neighbourhood posts have local comment composers without changing like or read state', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /appendPlayerPhoneMessages\(card, 'social-post-' \+ post\.id, 'YOUR COMMENTS'\)/);
+  assert.match(main, /appendPlayerPhoneComposer\(card, 'social-post-' \+ post\.id, post\.author, 'comment'\)/);
+  assert.match(main, /Comments do not create automatic replies or relationship changes/);
+  assert.match(main, /Neighbourhood feed — commented on /);
+  assert.match(main, /phone-liked:' \+ post\.id/);
+  assert.match(main, /phone-feed-seen:' \+ post\.id/);
 });
