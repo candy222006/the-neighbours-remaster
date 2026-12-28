@@ -1,3 +1,11 @@
+## Chapter Two chronology and verification correction — 29 December 2026
+
+Corrected the master screenplay metadata to the actual authored span, Monday 15 June–Monday 6 July 2026 (three weeks), replacing the stale 15–28 June/two-week description. Added a regression assertion.
+
+The route counter's attendance regexes and their regression test are now corrected. Earlier 72,110 / 72,161 / 72,312 totals were produced against older parser and screenplay hashes and are historical only. No current-head exact route count is claimed; Node tests, story validation and CI remain pending.
+
+---
+
 ## C2-14 screenplay cleanup and exact route recount — 29 December 2026
 
 Removed 695 words of author-only route-count and historical verification notes from the screenplay after the closing continuity note. These records belong in the route inventory, not the player-facing script. The corrected parser was executed against the cleaned exact screenplay and returned **72,110 shortest / 72,161 representative / 72,312 longest**. The route count is unchanged because the removed tail was already inside the C2-14 continuity exclusion. Isolated V8 execution only; Node tests/CI remain unrun.
