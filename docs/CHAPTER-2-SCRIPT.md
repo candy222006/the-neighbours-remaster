@@ -5165,6 +5165,14 @@ If I spoke with Amma and Nandini on the call, I remember that Nandini was compar
 
 If I visited the Shetty home while Kabir was building his model, I remember that he left the bus-stop question open. He could test the turning space, but he had not decided where people should wait. It was his model, and he could change it.
 
+**C2-65 Monsoon Welcome Market callback — include only if Candy attended C2-65; otherwise omit this paragraph:**
+
+If I walked through the Monsoon Welcome Market, I remember the stalls under the awnings and how the town felt busier without becoming unfamiliar. Isha and Tara were still arguing about notebooks, and the vendors carried on greeting the next people who arrived.
+
+**C2-66 first follow-through callback — include only if Candy attended C2-66; otherwise omit this paragraph:**
+
+If I returned to the square after the Sunday review, I remember that the residents had begun only the small next step they chose. It was still a trial. The first ordinary afternoon gave them something to observe, not a final answer.
+
 **C2-64 power-cut callback — include only if Candy attended C2-64; otherwise omit this paragraph:**
 
 If I sat on the veranda during the brief power cut, I remember the small lights appearing across the lane and the conversations that carried between the houses. Kabir's shadow bus crossed a wall, someone put a book aside, and the evening carried on without turning the outage into an event. When the power returned, everyone went back to their own plans.
