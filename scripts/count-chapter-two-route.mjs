@@ -60,10 +60,20 @@ function branchGroup(scene, marker, itemPattern) {
       scene.slice(position, index + 1 < starts.length ? starts[index + 1] : end))
   };
 }
+function stripBranchLabels(lines) {
+  return lines.map((line) => line
+    .replace(/^- \*\*[^*]+\*\*:\s*/, "")
+    .replace(/^- If [\x60][^\x60]+[\x60]:\s*/, "")
+    .replace(/^- [\x60][^\x60]+[\x60]:\s*/, "")
+  ).filter(Boolean);
+}
 function branchIndex(groups, mode) {
   const scores = groups[0].branches.map((_, index) => ({
     index,
-    words: groups.reduce((sum, group) => sum + wordCount(group.branches[index].join("\n")), 0)
+    words: groups.reduce((sum, group) => {
+      const lines = group.stripLabels ? stripBranchLabels(group.branches[index]) : group.branches[index];
+      return sum + wordCount(lines.join("\n"));
+    }, 0)
   })).sort((a, b) => a.words - b.words);
   if (mode === "shortest") return scores[0].index;
   if (mode === "longest") return scores.at(-1).index;
