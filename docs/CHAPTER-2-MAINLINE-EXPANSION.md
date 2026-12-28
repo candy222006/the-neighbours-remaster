@@ -1,3 +1,11 @@
+## C2-41 optional Shetty-route first-meeting recovery — 28 December 2026
+
+Added explicit first-meeting recovery for Deepa and Kabir to the optional Sunday-morning Shetty-home route. If C2-42 or C2-20 was missed, the unfamiliar resident introduces themself and the existing `met-deepa-shetty` / `met-kabir` flag plus first-meeting memory is set only for that person. Known residents do not repeat their introduction. This keeps the optional route self-contained without implying Candy attended either earlier scene.
+
+C2-41 remains optional and excluded from the normal-route word target. No new flag, cast, schedule, choice or system.
+
+---
+
 ## Meera first-meeting recovery flag consistency — 28 December 2026
 
 Clarified the C2-47 and C2-28 Meera recovery text to name the existing `met-meera` flag and first-meeting memory explicitly, matching C2-17 and C2-59. No new flag or introduction was created. This is an authoring-clarity correction; the parser excludes the recovery blocks, so selected-route word totals do not change.
