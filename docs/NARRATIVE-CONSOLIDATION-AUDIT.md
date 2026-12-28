@@ -1,3 +1,11 @@
+## C2-20 Kabir model progression — 28 December 2026
+
+Added a short setup for the unresolved bus-stop question: Kabir tests two possible positions and realises the bus's turning space and the place where people wait are separate questions. Kiran asks rather than decides. This strengthens the mandatory model beat and creates a clear progression into optional C2-41 without making C2-41 mandatory or duplicating its later decision.
+
+No new choice, NPC, location, schedule, flag, task or system. Added 134 common tokens; route figures are arithmetic updates, not a fresh parser run.
+
+---
+
 ## C2-61 Meera photo-essay progression — 28 December 2026
 
 Integrated a distinct part of archived C2-63 into C2-61: Meera tests the bus-shelter print in two sequence positions, records that the prints were taken on different days, and adopts *Between showers* as a provisional working title. This advances her editorial process without taking authorship away from her or implying publication. C2-63 is now source-only and not a separate Chapter Two visit; its useful selection/title beat is already in C2-61.
