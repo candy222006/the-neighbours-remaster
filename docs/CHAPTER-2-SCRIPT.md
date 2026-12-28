@@ -2281,13 +2281,21 @@ Before the song reaches its second verse, Ajja asks whether I remember the road.
 
 Ajja says they were tired when they arrived and went straight to the house. Ajji says they first had to find the food bag he had packed separately and then forgotten. He says it was safe; she says it was safe because she found it.
 
-Their versions do not quite match, but neither tries to prove the other wrong. Ajja remembers the road and the song; Ajji remembers the bag, the delay and getting everyone where they needed to be. **AJJI:** He remembers the part that sounds good when he tells it. I remember what we had to do. **AJJA:** We were both on the bus. We just paid attention to different things.
+Their versions do not quite match, but neither tries to prove the other wrong. Ajja remembers the road and the song; Ajji remembers the bag, the delay and getting everyone where they needed to be.
+
+**AJJI:** He remembers the part that sounds good when he tells it. I remember what we had to do.
+
+**AJJA:** We were both on the bus. We just paid attention to different things.
 
 She gives him a look that says she is not conceding the argument, but she does not continue it. The song has moved on. Ajja taps the arm of his chair once, quietly keeping time.
 
 I ask whether they still travel together when they can.
 
-Ajji says they still travel together, though they do not always choose the same kind of day. Ajja likes early starts and seeing how far they can go before lunch; she prefers knowing where they will stop and whether they can sit comfortably. Sometimes they take the longer route for him; sometimes they return early because she has had enough of the heat. **AJJA:** We don't have to enjoy every minute in the same way. They used to mistake different preferences for disagreement about the whole trip. Now one can continue while the other turns back. Ajji teases him for calling a long route "just a little farther"; he says she is ready to leave before finding her sandals. Their smiles make the familiar argument feel safe.
+Ajji says they still travel together, though they do not always choose the same kind of day. Ajja likes early starts and seeing how far they can go before lunch; she prefers knowing where they will stop and whether they can sit comfortably. Sometimes they take the longer route for him; sometimes they return early because she has had enough of the heat.
+
+**AJJA:** We don't have to enjoy every minute in the same way.
+
+He says that when they were younger, they sometimes mistook different preferences for disagreement about the whole trip. Now one can continue while the other turns back. Ajji teases him for calling a long route "just a little farther"; he says she is ready to leave before finding her sandals. Their smiles make the familiar argument feel safe.
 
 I look at the seat near the wall. It works for both of them tonight; tomorrow they may want it somewhere else. They have made the adjustment they need without turning it into a permanent agreement.
 
