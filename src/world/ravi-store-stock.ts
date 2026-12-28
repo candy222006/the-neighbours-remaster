@@ -4,7 +4,10 @@ export const RAVI_STORE_STOCK_ITEM_IDS = [
   'mixture',
   'soap',
   'tea-powder',
-  'notebook'
+  'notebook',
+  'eggs',
+  'bread',
+  'rava'
 ] as const;
 
 export type RaviStoreStockItemId = typeof RAVI_STORE_STOCK_ITEM_IDS[number];
