@@ -1528,7 +1528,7 @@ Ajja folds the newspaper.
 
 **AJJA:** We asked you to come because we wanted you here. Not because we needed you to fill a space.
 
-He says the house has been running for years. Ajji knows what she wants to finish before dinner; he knows when he wants to read or go out. If I join them, they enjoy it. If I stay upstairs, they carry on. Neither choice needs an explanation.
+He says the house has been running for years. Ajji knows what she wants to finish before dinner; he knows when he wants to read or go out. Their routines do not need to change just because I am staying longer.
 
 **AJJA:** A short visit makes everyone plan. A longer stay gives us time to stop planning so much.
 
