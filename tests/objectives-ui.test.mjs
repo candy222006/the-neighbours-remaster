@@ -71,6 +71,19 @@ test('Ananya invitation stays consistent from phone reply through My Plans, cale
   const completedFlags = [...accepted.flags];
   personal.applyPersonalActivityCompletionFlags(completedFlags, event, event.choices[0]);
   assert.equal(objectiveEngine.getObjectiveStatus(definition, { flags: completedFlags, dayIndex: 12 }), 'completed');
+  const laneState = {
+    ...daily.DEFAULT_WORLD_STATE,
+    started: true,
+    locationId: 'lane',
+    dayIndex: 12,
+    periodIndex: 0
+  };
+  assert.equal(daily.performDailyActivity(laneState, definition.id, completedFlags), null, 'completed lane activity cannot be repeated');
+  const declined = objectiveEngine.transitionObjective(definition, { flags: initialFlags, dayIndex: 12 }, 'decline');
+  assert.equal(declined.status, 'declined');
+  assert.equal(daily.performDailyActivity(laneState, definition.id, declined.flags), null, 'declined invitation never unlocks the activity');
+  assert.equal(objectiveEngine.getObjectiveStatus(definition, { flags: accepted.flags, dayIndex: 13 }), 'missed', 'an undecided invitation expires after its date');
+  assert.equal(daily.performDailyActivity({ ...laneState, dayIndex: 13 }, definition.id, accepted.flags), null, 'the activity cannot be repeated after its scheduled day');
 
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   const plansStart = main.indexOf('function renderPhonePlans(): void');
@@ -84,8 +97,7 @@ test('Ananya invitation stays consistent from phone reply through My Plans, cale
   const calendarStart = main.indexOf('function getScheduledObjectivesForDate');
   const calendarEnd = main.indexOf('function recordJournalEntry', calendarStart);
   const calendar = main.slice(calendarStart, calendarEnd);
-  assert.match(calendar, /definition\.scheduledDayIndex === dayIndex/);
-  assert.match(calendar, /status === 'active' \|\| status === 'completed'/);
+  assert.match(calendar, /getScheduledObjectivesForDay\(OBJECTIVES, dayIndex/);
 
   const activityStart = main.indexOf('function openPersonalActivity');
   const activityEnd = main.indexOf('function openCharacterArc', activityStart);
@@ -106,4 +118,9 @@ test('save restoration preserves objective lifecycle flags and My Plans derives 
   const plansStart = main.indexOf('function renderPhonePlans(): void');
   const plansEnd = main.indexOf('function renderPhoneContacts(): void', plansStart);
   assert.match(main.slice(plansStart, plansEnd), /getObjectiveStatus\(definition, \{ flags: state\.flags, dayIndex: getObjectiveDayIndex\(\) \}\)/);
+});
+
+
+test('calendar scheduled plans use the shared day-and-status resolver', () => {
+  assert.match(main, /getScheduledObjectivesForDay\(OBJECTIVES, dayIndex, \{ flags: state\.flags, dayIndex: currentDayIndex \}\)/);
 });

@@ -34,7 +34,7 @@ import { BOAT_TRIPS, purchaseBoatTrip } from './world/boating';
 import { getTownPresence } from './story/routines';
 import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople, currentWorldDay, currentWorldPeriod, isPublicPlaceOpen, normalizeWorldState, peopleAt, performDailyActivity, reconcileWorldCalendar, retainDailyActivityFlags, travelToPlace, WORLD_DAYS } from './world/daily-loop';
 import { applyPersonalActivityCompletionFlags, getPersonalActivityEvent, retainPersonalActivityFlags } from './world/personal-activities';
-import { getObjectiveStatus, retainObjectiveFlags, transitionObjective } from './world/objectives';
+import { getObjectiveStatus, getScheduledObjectivesForDay, retainObjectiveFlags, transitionObjective } from './world/objectives';
 import { OBJECTIVES } from './world/objective-content';
 import { townLocations } from './world/places';
 import { getNeighbourHome, getNeighbourRoom, type NeighbourHouseId, type NeighbourHomeAction } from './world/neighbour-homes';
@@ -2500,11 +2500,7 @@ function getCalendarDayIndex(date: Date): number {
 function getScheduledObjectivesForDate(date: Date) {
   const dayIndex = getCalendarDayIndex(date);
   const currentDayIndex = getObjectiveDayIndex();
-  return OBJECTIVES.filter(definition => definition.scheduledDayIndex === dayIndex)
-    .filter(definition => {
-      const status = getObjectiveStatus(definition, { flags: state.flags, dayIndex: currentDayIndex });
-      return status === 'active' || status === 'completed';
-    });
+  return getScheduledObjectivesForDay(OBJECTIVES, dayIndex, { flags: state.flags, dayIndex: currentDayIndex });
 }
 
 function recordJournalEntry(category: JournalCategory, title: string, body: string, sourceId?: string): void {
