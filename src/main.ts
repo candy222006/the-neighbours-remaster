@@ -3230,10 +3230,11 @@ function renderTownMap(): void {
   const canVisitMarket = state.flags.includes('visited-market');
   const canVisitCafe = state.flags.includes('visited-cafe');
   const canVisitClothingStore = state.flags.includes('visited-clothing-store');
+  const canVisitBoutique = state.flags.includes('visited-boutique');
   const canVisitBarberShop = state.flags.includes('visited-barber-shop');
   const canVisitBoathouse = state.flags.includes('visited-boathouse');
   const canVisitOpenArea = selected.access === 'open-area' && state.mode === 'free-roam';
-  visitButton.hidden = selected.id !== 'provision' && !(selected.id === 'tea' && canVisitTeaStall) && !(selected.id === 'bakery' && canVisitBakery) && !(selected.id === 'pharmacy' && canVisitPharmacy) && !(selected.id === 'market' && canVisitMarket) && !(selected.id === 'cafe' && canVisitCafe) && !(selected.id === 'clothing-store' && canVisitClothingStore) && !(selected.id === 'barber-shop' && canVisitBarberShop) && !(selected.id === 'boathouse' && canVisitBoathouse) && !canVisitOpenArea && !selectedHome;
+  visitButton.hidden = selected.id !== 'provision' && !(selected.id === 'tea' && canVisitTeaStall) && !(selected.id === 'bakery' && canVisitBakery) && !(selected.id === 'pharmacy' && canVisitPharmacy) && !(selected.id === 'market' && canVisitMarket) && !(selected.id === 'cafe' && canVisitCafe) && !(selected.id === 'clothing-store' && canVisitClothingStore) && !(selected.id === 'boutique' && canVisitBoutique) && !(selected.id === 'barber-shop' && canVisitBarberShop) && !(selected.id === 'boathouse' && canVisitBoathouse) && !canVisitOpenArea && !selectedHome;
   if (selectedHome) {
     const available = canVisitNeighbourHome(selectedHome);
     visitButton.disabled = !available;
@@ -3260,6 +3261,9 @@ function renderTownMap(): void {
   } else if (selected.id === 'clothing-store') {
     visitButton.disabled = !canVisitClothingStore || closedNow;
     visitButton.textContent = closedNow ? 'CLOSED RIGHT NOW · COME BACK LATER' : 'ENTER MITRA GARMENTS  →';
+  } else if (selected.id === 'boutique') {
+    visitButton.disabled = !canVisitBoutique || closedNow;
+    visitButton.textContent = closedNow ? 'CLOSED RIGHT NOW · COME BACK LATER' : 'ENTER THE PREMIUM BOUTIQUE  →';
   } else if (selected.id === 'barber-shop') {
     visitButton.disabled = !canVisitBarberShop || closedNow;
     visitButton.textContent = closedNow ? 'CLOSED RIGHT NOW · COME BACK LATER' : 'ENTER THE CORNER BARBER  →';
