@@ -519,6 +519,17 @@ test('Prologue and grandparents scenes distinguish spoken lines from multi-speak
   assert.match(chapterOneStory['arrival-grandmother-help'].text, /I will give you at least one day/i);
 });
 
+test('Sunday family and closing scenes separate spoken replies from shared narration', () => {
+  for (const id of ['sunday-family', 'sunday-home', 'sunday-close-quiet', 'sunday-close-town']) {
+    assert.notEqual(chapterOneStory[id].speaker, 'Narration', id + ' should remain a direct character reply');
+  }
+  for (const id of ['sunday-home-kitchen', 'sunday-home-radio', 'sunday-relationship-ananya', 'sunday-relationship-meera', 'sunday-relationship-devika', 'sunday-close-people']) {
+    assert.equal(chapterOneStory[id].speaker, 'Narration', id + ' contains actions or more than one speaker');
+  }
+  assert.match(chapterOneStory['sunday-relationship-ananya'].text, /I ask Ajja about Ananya/i);
+  assert.match(chapterOneStory['sunday-home-kitchen'].text, /I ask whether Sunday lunch is always this elaborate/i);
+});
+
 test('tea-stall regulars are named and differentiated by their everyday work', () => {
   const first = chapterOneStory['tuesday-regulars'];
   const followup = chapterOneStory['tuesday-regulars-chat'];
