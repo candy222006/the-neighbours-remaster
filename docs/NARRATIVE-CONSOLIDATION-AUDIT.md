@@ -858,3 +858,8 @@ The final dialogue scan found two resident lines immediately following individua
 
 C2-14's square reflection now keeps each remembered next step inside the outcome Candy actually witnessed. A clear-path choice recalls the residents' intention to examine the route with the bench occupied, not an already completed improvement. The shaded-seat and compare-both outcomes are described as temporary review directions. A private C2-12 observation cannot be mistaken for a resident decision, and missing C2-12 gives Candy no knowledge of the residents' next step. This corrects a possible knowledge leak without changing any choice or resident outcome.
 
+
+
+## C2-01 to C2-12 cross-scene knowledge correction — 28 December 2026
+
+The C2-12 opening previously said that the first conversation shaped the later resident discussion based on Candy's C2-01 choice, without distinguishing a resident-led conversation from the Candy-only path. That could let an internal choice made with no eligible resident present influence what the residents later remembered or recorded. The screenplay now carries C2-01's point forward only when an eligible resident was present and actually heard Candy. If C2-01 was Candy-only or missed, the C2-12 trial and notes are explicitly independent resident developments; Candy can observe them but cannot treat them as a response to his private choice. The seven major choices, scene order and resident outcomes are unchanged. No new flag, NPC, schedule or runtime behavior is proposed; the route/knowledge matrix and campaign inventory record the same boundary.
