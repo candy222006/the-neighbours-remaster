@@ -1876,7 +1876,7 @@ export const chapterOneStory: Story = {
     text: `Appa answers from somewhere quiet. He asks whether I have settled in and whether the house needs anything repaired. I tell him Ajja seems to have a list already. “That is not surprising,” he says. He asks about the road, the journey and whether I have been able to rest. The conversation is not especially long. He has work in the morning, and I can hear him checking something on his desk. Before we hang up, he says to give his regards to Ajja and Ajji. Then, after a brief pause, he adds, “And enjoy being there. Don't turn the whole week into a list of things to finish.”`,
     choices: [
       { label: 'Tell him you will try to enjoy the time instead of rushing.', next: 'saturday-morning' },
-      { label: 'Ask him to call Ajja himself when he has time.', next: 'saturday-morning' }
+      { label: 'Tell him you’ll pass on his regards to Ajja and Ajji.', next: 'saturday-morning' }
     ]
   },
 
