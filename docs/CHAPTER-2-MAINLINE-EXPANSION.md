@@ -1,5 +1,17 @@
 
 
+## C2-76–C2-80 — supporting destination, family and report follow-through — 28 December 2026
+
+Added four more distinct beats:
+
+- **C2-76:** Sahana's first mainline interaction at the existing pharmacy. Her character is established through careful product-label explanations and customer privacy, without turning the scene into medical advice or a required purchase.
+- **C2-77:** Ananya's children continue the paper-bridge project introduced in C2-46. Ananya lets them experiment; Candy remains a guest and does not become a helper or tutor.
+- **C2-78:** Kabir makes his bus stop a separate movable card, advancing the model-town question without adult takeover or a claim about the real square.
+- **C2-80:** Kiran receives an acknowledgement that the paving report reached the responsible channel. No assessment, repair or safety conclusion is invented, and Kiran does not become a coordinator.
+
+The four scenes add supporting-local, family, child-led and professional-boundary progression. C2-14 callbacks are attendance-gated. No new gameplay system or player duty.
+
+
 ## C2-72–C2-75 — family and supporting-local expansion — 28 December 2026
 
 Added four distinct scenes to give the third week more than a shared-space aftermath:
