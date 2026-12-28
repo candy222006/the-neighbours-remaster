@@ -868,3 +868,8 @@ The C2-12 opening previously said that the first conversation shaped the later r
 ## C2-12 optional-scene collision note — 28 December 2026
 
 The route audit confirms that the optional `c2-kabir-bridge` / legacy C2-07 Shetty-home callback is available on Saturday afternoons from week three onward, overlapping the C2-12 mainline square review on Saturday 27 June afternoon. C2-12 must retain the period; the optional callback cannot displace or suppress it. Keep the callback missable unless a separate schedule-valid window is verified. This is a production/scheduling constraint, not a new scene, move, runtime change or mandatory second visit.
+
+
+## C2-37 Tara collaborative-authorship expansion — 28 December 2026
+
+Added a distinct beat to Tara's post-trial conversation: she recognises that the group can reveal musical possibilities she cannot hear alone, and that a first version is a clear starting point rather than a finished answer. She keeps responsibility for communicating the idea clearly while listening to how the others play it. This deepens her existing collaboration arc without introducing new named NPCs, a new rehearsal event, a player choice, flag, schedule, system or Candy obligation. Tara and Isha remain friendship-only.
