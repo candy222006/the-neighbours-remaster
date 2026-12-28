@@ -33,6 +33,10 @@ test("Chapter Two route counter covers the required route and seven major choice
     for (const optionalId of ["C2-04", "C2-13", "C2-41", "C2-63"]) {
       assert.ok(!requiredIds.includes(optionalId), optionalId + " must remain outside the required route");
     }
+    assert.ok(state.shortest.exclusions.firstMeetingRecoveryBlocks >= 10);
+    assert.ok(state.shortest.exclusions.firstMeetingRecoveryWords > 300);
+    assert.equal(state.shortest.exclusions.householdMemoryCatalogues, 1);
+    assert.ok(state.shortest.exclusions.householdMemoryWords > 80);
     for (const route of ["shortest", "representative", "longest"]) {
       for (const [key, count] of [["c201", 3], ["c212", 4], ["c228", 4], ["c243", 4], ["c247", 4], ["c258", 4], ["c260", 4], ["c257Prologue", 3]]) {
         assert.ok(Number.isInteger(state[route].selected[key]), key + " must have a selected branch index");
