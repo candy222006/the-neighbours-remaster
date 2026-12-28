@@ -1,6 +1,6 @@
 import type { LocationId } from '../story/types';
 
-export type PublicPlaceId = Extract<LocationId, 'provision' | 'tea' | 'bakery' | 'pharmacy' | 'market' | 'cafe' | 'clothing-store' | 'boutique' | 'barber-shop' | 'boathouse'>;
+export type PublicPlaceId = Extract<LocationId, 'provision' | 'tea' | 'bakery' | 'pharmacy' | 'market' | 'cafe' | 'clothing-store' | 'boutique' | 'barber-shop' | 'boathouse' | 'mall'>;
 
 const VISIT_COUNT_PREFIX = 'public-place-visits:';
 const LAST_VISIT_PREFIX = 'public-place-last-visit:';
