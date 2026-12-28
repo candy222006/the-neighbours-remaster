@@ -35,7 +35,7 @@ test('grandparents home navigation follows reciprocal connected doorways', () =>
 });
 
 test('every room hotspot has a unique ID, usable screen position and at least one action', () => {
-  const allowedActions = new Set(['inspect', 'computer', 'phone', 'rest', 'cook', 'listen', 'sit', 'water', 'private-time', 'sleep']);
+  const allowedActions = new Set(['inspect', 'computer', 'phone', 'rest', 'cook', 'listen', 'sit', 'water', 'display-photo', 'private-time', 'sleep']);
   for (const room of rooms.HOME_ROOMS) {
     const ids = room.hotspots.map(hotspot => hotspot.id);
     assert.equal(new Set(ids).size, ids.length, 'duplicate hotspot in ' + room.id);
@@ -66,6 +66,7 @@ test('new household spaces offer distinct, non-story interactions', () => {
   assert.ok(entrance.hotspots.some(hotspot => hotspot.id === 'front-door'));
   assert.ok(dining.hotspots.some(hotspot => hotspot.actions.some(action => action.id === 'sit')));
   assert.ok(garden.hotspots.some(hotspot => hotspot.id === 'tulsi-plant'));
+  assert.ok(rooms.getHomeRoom('living-room').hotspots.find(hotspot => hotspot.id === 'family-photograph').actions.some(action => action.id === 'display-photo'));
   assert.ok([entrance, dining, garden].every(room => room.hotspots.every(hotspot => hotspot.actions.every(action => action.id !== 'computer' && action.id !== 'phone'))));
 });
 

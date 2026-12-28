@@ -43,6 +43,7 @@ import { townLocations } from './world/places';
 import { getNeighbourHome, getNeighbourRoom, type NeighbourHouseId, type NeighbourHomeAction } from './world/neighbour-homes';
 import { beginNeighbourHomeVisit, neighbourHomeActionConsumesTime, neighbourHomeActionRequiresResident, getMissingNeighbourHomeActionResidents, synchronizeNeighbourHomeVisitDay, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, getNeighbourHomeVisitSnapshot, restoreNeighbourHomeVisitSnapshot, getNextNeighbourHomeVisitNumber, normalizeNeighbourHomeVisitNumbers, retainNeighbourHomeCriticalFlags, type NeighbourHomeVisit, type NeighbourHomeVisitNumbers } from './world/neighbour-home-visits';
 import { describeHomeActionOutcome, getHomePlantWaterFlag, getHomeRoom, isHomePlantWateredToday, retainHomeInspectionFlags, retainHomePlantCareFlags } from './world/home-rooms';
+import { getHomeKeepsake, getLatestPhonePhoto, isSameHomeKeepsakePhoto, replaceHomeKeepsake, retainHomeKeepsakeFlags } from './world/home-keepsakes';
 import { getHomeHotspotTimeDetail } from './world/home-room-context';
 import { getPeriodsUntilMorning } from './world/sleep';
 import { getRoomNavigationOptions, resolveRoomNavigation } from './world/room-navigation';
@@ -2438,7 +2439,7 @@ function restoreSave(raw: string): boolean {
 
     const restoredWorld = reconcileWorldCalendar(normalizeWorldState(candidate.world));
     const rawFlags = Array.isArray(candidate.flags)
-      ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-notebooks:v1:') || flag.startsWith('computer-spreadsheets-state:') || flag.startsWith('computer-email-state:') || flag.startsWith('computer-device-handoffs:v1:') ? 50000 : flag.startsWith('harbour-days-state:') ? 12000 : flag.startsWith('computer-note:') ? 12000 : flag.startsWith('phone-reminder:v1:') ? 512 : flag.startsWith('private-time-state:v1:') ? 4096 : 100)))]
+      ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-notebooks:v1:') || flag.startsWith('computer-spreadsheets-state:') || flag.startsWith('computer-email-state:') || flag.startsWith('computer-device-handoffs:v1:') ? 50000 : flag.startsWith('home-keepsake:v1:') || flag.startsWith('phone-photo:') ? 2000 : flag.startsWith('harbour-days-state:') ? 12000 : flag.startsWith('computer-note:') ? 12000 : flag.startsWith('phone-reminder:v1:') ? 512 : flag.startsWith('private-time-state:v1:') ? 4096 : 100)))]
       : [];
     const retainedFlags = retainLearningProgressFlags(rawFlags, retainComputerWebReadFlags(rawFlags, [...rawFlags.slice(0, 500), ...rawFlags.filter(flag => flag.startsWith('phone-reminder:v1:') || flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-notebooks:v1:') || flag.startsWith('computer-spreadsheets-state:') || flag.startsWith('computer-email-state:') || flag.startsWith('computer-device-handoffs:v1:') || flag.startsWith('computer-note:') || flag.startsWith('harbour-days-state:') || flag.startsWith('computer-workspace-pin:'))]));
     const retainedActivityFlags = retainFestivalActivityFlags(
@@ -2448,7 +2449,7 @@ function restoreSave(raw: string): boolean {
         retainDailyActivityFlags(rawFlags, retainObjectiveFlags(rawFlags, retainedFlags, OBJECTIVES))
       ))
     );
-    const restoredFlags = retainHomePlantCareFlags(rawFlags, retainFreelanceCompletionFlags(rawFlags, retainComputerTaskFlags(rawFlags, migrateAnanyaChapterFlags(retainHomeInspectionFlags(rawFlags, retainNeighbourHomeCriticalFlags(rawFlags, retainedActivityFlags, restoredWorld.dayIndex)), relationshipFor('ananya'))), restoredWorld.dayIndex), restoredWorld.dayIndex);
+    const restoredFlags = retainHomeKeepsakeFlags(rawFlags, retainHomePlantCareFlags(rawFlags, retainFreelanceCompletionFlags(rawFlags, retainComputerTaskFlags(rawFlags, migrateAnanyaChapterFlags(retainHomeInspectionFlags(rawFlags, retainNeighbourHomeCriticalFlags(rawFlags, retainedActivityFlags, restoredWorld.dayIndex)), relationshipFor('ananya'))), restoredWorld.dayIndex), restoredWorld.dayIndex));
     const restoredFlagsWithRaviStoreStock = retainRaviStoreStockFlags(rawFlags, restoredFlags, restoredWorld.dayIndex);
     const restoredFlagsWithTeaStallStock = retainTeaStallStockFlags(rawFlags, restoredFlagsWithRaviStoreStock, restoredWorld.dayIndex);
     state = {
@@ -3725,8 +3726,9 @@ function renderHomeExploration(): void {
     const inspectionFlag = 'home-inspected:' + room.id + ':' + hotspot.id;
     const inspected = hotspot.id !== 'bedroom-wardrobe' && hotspot.actions.some(action => action.id === 'inspect') && state.flags.includes(inspectionFlag);
     const wateredToday = isHomePlantWateredToday(state.flags, hotspot.id, state.world.dayIndex);
-    button.textContent = hotspot.name + (inspected ? ' · REMEMBERED' : '') + (wateredToday ? ' · WATERED TODAY' : '');
-    button.setAttribute('aria-label', hotspot.name + (inspected ? ', remembered from a previous visit' : '') + (wateredToday ? ', watered today' : ''));
+    const keepsake = getHomeKeepsake(state.flags, hotspot.id);
+    button.textContent = hotspot.name + (inspected ? ' · REMEMBERED' : '') + (wateredToday ? ' · WATERED TODAY' : '') + (keepsake ? ' · KEEPSAKE DISPLAYED' : '');
+    button.setAttribute('aria-label', hotspot.name + (inspected ? ', remembered from a previous visit' : '') + (wateredToday ? ', watered today' : '') + (keepsake ? ', keepsake displayed' : ''));
     button.setAttribute('aria-pressed', String(hotspot.id === selectedHomeHotspot));
     button.addEventListener('click', () => {
       selectedHomeHotspot = hotspot.id;
@@ -3761,20 +3763,40 @@ function renderHomeExploration(): void {
   const selectedInspectionFlag = 'home-inspected:' + room.id + ':' + selected.id;
   const selectedInspected = selected.id !== 'bedroom-wardrobe' && selected.actions.some(action => action.id === 'inspect') && state.flags.includes(selectedInspectionFlag);
   const selectedWateredToday = isHomePlantWateredToday(state.flags, selected.id, state.world.dayIndex);
-  $('#home-hotspot-name').textContent = selected.name + (selectedInspected ? ' · REMEMBERED' : '') + (selectedWateredToday ? ' · WATERED TODAY' : '');
+  const selectedKeepsake = getHomeKeepsake(state.flags, selected.id);
+  $('#home-hotspot-name').textContent = selected.name + (selectedInspected ? ' · REMEMBERED' : '') + (selectedWateredToday ? ' · WATERED TODAY' : '') + (selectedKeepsake ? ' · KEEPSAKE DISPLAYED' : '');
   const timeDetail = getHomeHotspotTimeDetail(selected.id, period);
-  $('#home-hotspot-detail').textContent = selected.detail + (timeDetail ? ' ' + timeDetail : '') + (selectedWateredToday ? ' You have already watered it today.' : '');
+  const keepsakeDetail = selectedKeepsake ? ' A photo of ' + selectedKeepsake.title + ' now sits on the cabinet beside the family photograph. ' + selectedKeepsake.caption : '';
+  $('#home-hotspot-detail').textContent = selected.detail + (timeDetail ? ' ' + timeDetail : '') + keepsakeDetail + (selectedWateredToday ? ' You have already watered it today.' : '');
+  if (selectedKeepsake) {
+    const card = document.createElement('article');
+    card.className = 'phone-gallery-card home-keepsake-card';
+    const image = document.createElement('div');
+    image.className = 'phone-gallery-image scene-art scene-' + selectedKeepsake.background;
+    image.setAttribute('aria-label', 'Displayed photograph: ' + selectedKeepsake.title);
+    const title = document.createElement('strong');
+    title.textContent = selectedKeepsake.title;
+    const caption = document.createElement('p');
+    caption.textContent = selectedKeepsake.caption;
+    card.append(image, title, caption);
+    actions.append(card);
+  }
   for (const action of selected.actions) {
     if (action.id === 'sleep' && getPeriodsUntilMorning(state.world.periodIndex) === 0) continue;
     const actionFlag = 'home-action:' + state.world.week + ':' + state.world.dayIndex + ':' + state.world.periodIndex + ':' + room.id + ':' + selected.id;
+    const latestPhoto = action.id === 'display-photo' ? getLatestPhonePhoto(state.flags) : null;
+    const alreadyDisplayed = action.id === 'display-photo' && !!selectedKeepsake && !!latestPhoto && isSameHomeKeepsakePhoto(selectedKeepsake, latestPhoto);
     const alreadyDone = action.id === 'water'
       ? isHomePlantWateredToday(state.flags, selected.id, state.world.dayIndex)
-      : action.id !== 'inspect' && state.flags.includes(actionFlag);
+      : action.id === 'display-photo' ? alreadyDisplayed : action.id !== 'inspect' && state.flags.includes(actionFlag);
     const button = document.createElement('button');
     button.type = 'button';
-    button.textContent = action.label + (alreadyDone ? (action.id === 'water' ? ' · WATERED TODAY' : ' · DONE THIS PERIOD') : '');
-    button.disabled = alreadyDone;
-    if (alreadyDone) button.title = action.id === 'water' ? 'This plant has already been watered today.' : 'You have already spent a little time here this part of the day.';
+    button.textContent = action.id === 'display-photo'
+      ? !latestPhoto ? 'TAKE A PHOTO FIRST' : alreadyDisplayed ? 'PHOTO ALREADY DISPLAYED' : selectedKeepsake ? 'REPLACE DISPLAYED PHOTO' : action.label
+      : action.label + (alreadyDone ? (action.id === 'water' ? ' · WATERED TODAY' : ' · DONE THIS PERIOD') : '');
+    button.disabled = alreadyDone || (action.id === 'display-photo' && !latestPhoto);
+    if (action.id === 'display-photo' && !latestPhoto) button.title = 'Save a photo with your phone camera first.';
+    else if (alreadyDone) button.title = action.id === 'water' ? 'This plant has already been watered today.' : action.id === 'display-photo' ? 'This photo is already on display.' : 'You have already spent a little time here this part of the day.';
     button.addEventListener('click', () => performHomeAction(action.id, selected, button));
     actions.append(button);
   }
@@ -4029,6 +4051,20 @@ function closeWardrobe(): void {
 
 function performHomeAction(actionId: HomeHotspot['actions'][number]['id'], hotspot: HomeHotspot, trigger?: HTMLButtonElement): void {
   const room = getHomeRoom(selectedHomeRoom);
+  if (actionId === 'display-photo') {
+    const photo = getLatestPhonePhoto(state.flags);
+    if (!photo) { toast('Save a photo with your phone camera first.'); return; }
+    const current = getHomeKeepsake(state.flags, hotspot.id);
+    if (current && isSameHomeKeepsakePhoto(current, photo)) { toast('This photo is already on display.'); return; }
+    state.flags = replaceHomeKeepsake(state.flags, hotspot.id, photo);
+    const response = 'You place a photo of ' + photo.title + ' on the cabinet beside the family photograph. ' + photo.caption;
+    state.history.push(currentWorldDay(state.world) + ' · ' + currentWorldPeriod(state.world) + ' — ' + response);
+    recordJournalEntry('personal', 'Keepsake displayed · ' + photo.title, response, 'home-keepsake:' + hotspot.id + ':' + photo.id);
+    save(true);
+    renderHomeExploration();
+    toast('Photo placed beside the family photograph.');
+    return;
+  }
   if (actionId === 'inspect' && hotspot.id === 'bedroom-wardrobe') {
     if (trigger) openWardrobe(trigger);
     return;
