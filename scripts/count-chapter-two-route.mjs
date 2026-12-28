@@ -150,6 +150,7 @@ function stripAuthorText(id, scene, exclusions) {
       if (text) result.push(text);
       continue;
     }
+    if (line.startsWith("**Attendance gate:**")) continue;
     if (line.startsWith("**Author-only fallback:**")) continue;
     if (/^(If (?:Candy|I) missed|If C2-\d{2} was missed|If (?:he|I) missed|If both were missed|If either girl is not known|If no eligible resident is present)/i.test(line)) continue;
     const fullAttendancePrefixes = [
