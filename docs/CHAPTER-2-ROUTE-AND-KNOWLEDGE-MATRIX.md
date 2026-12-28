@@ -426,3 +426,8 @@ The C2-12 lead priority is explicitly Ananya, then Meera, then Devika, but only 
 ## C2-01 full-scene presence correction — 28 December 2026
 
 The C2-01 presence gate now covers individual resident descriptions and the opening group conversation as well as lead selection and paired dialogue. Each named resident must be both known to Candy and actually present. If no eligible resident is present, all resident-present narration and dialogue are omitted and the choice remains Candy's private perspective.
+
+## C2-12 temporary-trial wording boundary — 28 December 2026
+
+C2-12's resident discussion records whether anyone asks to pause the temporary trial; it must not imply that residents have performed a safety assessment or professionally checked the layout. Continued observation is not a safety certification, repair approval or permanent decision. Keep the separate qualified-inspection boundary in Kiran's scenes intact.
+
