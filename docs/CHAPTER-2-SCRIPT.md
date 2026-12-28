@@ -2903,9 +2903,7 @@ We move towards the fruit stalls. Ajji pauses at a display of guavas. She presse
 
 **AJJI:** If I buy the ones that need another day, I have to remember them tomorrow. I would rather buy what we can eat now.
 
-She asks whether I want anything. The question is casual. She is not testing whether I remember a childhood favourite.
-
-Ajji asks whether I want anything from the market. I say I can carry the bag, but she tells me to walk beside her instead of trying to take everything. At the first stall she chooses something familiar, then pauses at another display and asks the vendor which variety is easiest to eat today. She does not turn the choice into a challenge. If I want to try it, we can bring a small amount home; if not, she has already found what she came for.
+She asks whether I want anything. Ajji asks whether I want anything from the market. I say I can carry the bag, but she tells me to walk beside her instead of trying to take everything. At the first stall she chooses something familiar, then pauses at another display and asks the vendor which variety is easiest to eat today. She does not turn the choice into a challenge. If I want to try it, we can bring a small amount home; if not, she has already found what she came for.
 
 At the next stall, Ajji notices that the price of a familiar item has changed. She asks Ramesh whether the quality is different or whether the price has simply gone up. He says the supply has been uneven. She considers it, buys a smaller quantity and says she will see how it lasts.
 
