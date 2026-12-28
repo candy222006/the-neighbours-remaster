@@ -1,3 +1,9 @@
+## C2-61 title knowledge gate — 28 December 2026
+
+The provisional *Between showers* title is now explicitly attendance-gated for any later callback: only a Candy who attended C2-61 may be assumed to know it. If he missed the visit, Meera must introduce it as new rather than imply he saw the prints. No Chapter Three scene was edited.
+
+---
+
 ## C2-41 missed-introduction recovery — 28 December 2026
 
 The optional C2-41 Shetty-home route now introduces Deepa and/or Kabir only if Candy has not met them, using their existing `met-deepa-shetty` and `met-kabir` flags and first-meeting memories. If C2-42 or C2-20 was missed, the scene remains self-contained without inventing prior knowledge. Known residents do not repeat introductions.
