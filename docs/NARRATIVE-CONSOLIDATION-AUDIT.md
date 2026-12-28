@@ -1,5 +1,10 @@
 
 
+## C2-83 Meera photo-essay pause — 28 December 2026
+
+Added a distinct personal-project beat: Meera chooses to keep the monsoon essay private and unfinished for now, not from fear of feedback but because she wants more time to notice what belongs in it. The scene preserves her authorship and does not create a publication plan, client delivery or romance milestone. C2-61 knowledge is gated and C2-14 callback is attendance-gated.
+
+
 ## C2-81–C2-82 closing character beats — 28 December 2026
 
 C2-81 gives Sandeep a distinct professional moment based on responsible schedule adjustment, not another route tutorial. C2-82 provides a quiet family pause with Ajja and Ajji without promising a visit or ending the stay. Neither creates a player task, duty or new system; both C2-14 callbacks are attendance-gated.
