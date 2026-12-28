@@ -29,10 +29,11 @@ test('observations use compact persistent flags and remain idempotent', () => {
   const flag = interactions.getOutdoorObservationFlag('green-path');
   assert.equal(flag, 'outdoor-observation:v1:green-path');
   assert.equal(interactions.hasOutdoorObservation(flags, 'green-path'), false);
-  flags.push(flag);
-  flags.push(flag);
+  assert.equal(interactions.recordOutdoorObservation(flags, 'green-path'), true);
+  assert.equal(interactions.recordOutdoorObservation(flags, 'green-path'), false);
   assert.equal(interactions.hasOutdoorObservation(flags, 'green-path'), true);
-  assert.equal(flags.filter(item => item === flag).length, 2);
+  assert.equal(flags.filter(item => item === flag).length, 1);
+  assert.equal(interactions.recordOutdoorObservation(flags, 'home'), false);
   assert.equal(interactions.hasOutdoorObservation(flags, 'square'), false);
 });
 
