@@ -2074,3 +2074,11 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - GitHub Actions Verify run #52180714573 is running on this exact head. At the latest check, story/relationship validation was in progress; type-check/build had not started.
 - The original stacked PR #267 was closed as superseded, with a link to #268. Its source branch remains available.
 - **Next step:** wait for exact-head Verify; inspect any failure and fix it on this candidate. Merge only if the exact head passes and the PR is clean/mergeable. No playthrough/device/APK claim.
+
+
+## Current handoff override — 28 December 2026 (Mira Phase 3 staff availability and Green Path loop)
+
+- **Merged PR #349:** schedule-gated staff interactions for pharmacy, bakery, café and market vendors. Merged to main as `98af61c2c6b5f0f4996440dd2833c1adf6c5c4b4` after exact-head Verify passed. Staff status is displayed and unavailable/busy staff questions are guarded; existing purchase and order flows are unchanged.
+- **Merged PR #350:** repeatable Green Path outdoor activity loop. Merged to main as `242d600ec9f762155adf1f70a84204f1153e1fbf` after exact-head Verify run #52347061122 (run #2990) passed. The loop offers three distinct optional choices (water channel, tree canopy, footbridge), contextualizes the outing by daypart/weather and residents actually around, and uses existing personal-activity presentation/history/journal/time/save paths. Its three choice flags are retained by the existing personal-activity save retention path.
+- **Verification boundary:** automated exact-head CI passed. No manual browser playthrough, Android-device test, APK or release claim.
+- **Next step for Mira:** continue Phase 3 feature development with the next genuinely distinct outdoor/public-place activity loop or economy interaction. Inspect existing town-square, lane, lakeside, shop, bakery, café and market flows first; avoid duplicating the Green Path loop, generic walk activities, boathouse birdwatching, existing stock/order/eat-in/takeaway/customer-presence/opening-hours/staff-schedule/weather/observation/crowd systems. Keep narrative/dialogue and assets within Avi's ownership. Implement a coherent vertical slice, add focused tests, verify exact head and merge when green, then update this handoff with the next concrete task.
