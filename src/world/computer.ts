@@ -187,12 +187,16 @@ export type ComputerUserFile = {
   id: string;
   name: string;
   content: string;
+  folder?: string;
   updatedAt: number;
 };
 
 export const MAX_COMPUTER_USER_FILES = 8;
 export const MAX_COMPUTER_USER_FILE_NAME_LENGTH = 80;
 export const MAX_COMPUTER_USER_FILE_CONTENT_LENGTH = 1200;
+export const MAX_COMPUTER_USER_FOLDER_LENGTH = 32;
+export const MAX_COMPUTER_USER_FOLDERS = 12;
+export const DEFAULT_COMPUTER_USER_FOLDER = 'Unfiled';
 const COMPUTER_USER_FILES_FLAG = 'computer-files:v1:';
 
 function normalizeComputerUserFiles(value: unknown): ComputerUserFile[] {
@@ -208,12 +212,14 @@ function normalizeComputerUserFiles(value: unknown): ComputerUserFile[] {
     if (typeof file.name !== 'string' || typeof file.content !== 'string') continue;
     const name = file.name.trim().slice(0, MAX_COMPUTER_USER_FILE_NAME_LENGTH);
     const content = file.content.slice(0, MAX_COMPUTER_USER_FILE_CONTENT_LENGTH);
+    const folder = typeof file.folder === 'string' && file.folder.trim() ? file.folder.trim().slice(0, MAX_COMPUTER_USER_FOLDER_LENGTH) : DEFAULT_COMPUTER_USER_FOLDER;
     if (!name || !content.trim()) continue;
     seen.add(id);
     files.push({
       id,
       name,
       content,
+      folder,
       updatedAt: typeof file.updatedAt === 'number' && Number.isFinite(file.updatedAt) ? file.updatedAt : 0
     });
     if (files.length >= MAX_COMPUTER_USER_FILES) break;
@@ -236,6 +242,8 @@ export function getComputerUserFiles(flags: string[]): ComputerUserFile[] {
 export function replaceComputerUserFiles(flags: string[], files: ComputerUserFile[]): string[] {
   const next = flags.filter(flag => !flag.startsWith(COMPUTER_USER_FILES_FLAG));
   const normalized = normalizeComputerUserFiles(files);
+  const folders = new Set(normalized.map(file => file.folder ?? DEFAULT_COMPUTER_USER_FOLDER));
+  if (folders.size > MAX_COMPUTER_USER_FOLDERS) return flags;
   if (normalized.length) next.push(COMPUTER_USER_FILES_FLAG + encodeComputerNotes(normalized));
   return next;
 }
