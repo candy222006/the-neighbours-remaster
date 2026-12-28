@@ -1926,3 +1926,7 @@ The Saturday work-site conversations that contain several neighbours speaking no
 ## Family-scene speaker attribution — 29 December 2026
 
 The Saturday evening family conversations and Sunday lakeside family exchanges now use Candy's first-person narration where Ajja, Ajji and other family members share the dialogue. This prevents a single family member's speaker label from appearing over a multi-person exchange. Seven family group beats are covered by a regression test alongside the seven Saturday neighbourhood group beats.
+
+## Saturday evening metadata safeguard — 29 December 2026
+
+The Saturday evening family scenes retain their original living-room background, Saturday/EVENING clock metadata and Sunday handoffs after the multi-speaker narration rewrite. A regression test now checks all four scenes, the home-to-reflection transition, both optional reflection destinations and their Sunday return.
