@@ -65,7 +65,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Thu 18 Jun, evening | C2-43 | Devika's home; Devika | Plain-language agreement limits; no rota or assumed consent. |
 | Fri 19 Jun, morning | C2-19 | Ananya's home; Ananya | Two viable layout options and a clear professional recommendation. |
 | Fri 19 Jun, afternoon | C2-55 | Lake path; Ajja | Candy joins an established walk without creating an obligation. |
-| Fri 19 Jun, evening | C2-48 | Nayak home; Tara | Tara's rehearsal process and a focused feedback request. |
+| Fri 19 Jun, evening | C2-48 | Nayak home; Tara | Tara tests how an outside listener hears the transition, keeps her competitive spark, and decides to take one precise question to rehearsal. |
 | Sat 20 Jun, afternoon | C2-01 | Town square; eligible met residents | Existing shared-space opening anchor. |
 | Sat 20 Jun, evening | C2-58 | Nayak home; Rohan | Earlier choice about a future group invitation; C2-26 later shows a more relaxed game with Candy. |
 | Sun 21 Jun, morning | C2-45 | Nayak home; Kavitha and Sandeep | Family availability and a written note; neither speaks for absent residents. |
@@ -472,3 +472,8 @@ Kavya's scene now includes a small craft-focused beat about checking the centre 
 Verify game #2619 passed on screenplay commit `dc3ba7732e9d9946c4c355a708eff513c6243d88`. The route parser reports **55,159 shortest / 55,197 representative / 55,282 longest** player-facing words under full-attendance/full-cast selected-path assumptions. The C2-54 Kavya craft addition is included. The parser still covers 40 required mainline entries and seven major choices, excludes optional C2-41/C2-63 and the C2-28 morning segment, and includes the known-Isha state at C2-22. These are selected-path estimates, not a typical playthrough or measured runtime.
 
 The shortest path remains **16,841 words below** the 72,000-word lower target. No timed story-only playthrough has been performed; no runtime claim is made. Exact-head Verify #2622 also passed on the later documentation head `337a60b45e1f0398b4366b8ecac45a4064aa8e09`, including story/relationship validation and type-check/build.
+
+
+## C2-48 rehearsal-scene consolidation — 28 December 2026
+
+C2-48 has been consolidated after a line-by-line read found that the same rehearsal problem and the same decision were being explained twice. The scene now moves once through Tara's two recordings, a brief listener test with Candy, her recognition that she was treating feedback as a competition, and her decision to bring both versions to rehearsal with one specific question. This keeps her authorship and independent decision intact while giving her a little more of the quick-witted, competitive personality established in the character bible. C2-37 remains the later report of what the group actually heard and tried. No new choice, flag, character, location, schedule, rehearsal outcome or Candy obligation is added. The earlier 396-word C2-48 expansion note above is historical and is superseded by this consolidation.
