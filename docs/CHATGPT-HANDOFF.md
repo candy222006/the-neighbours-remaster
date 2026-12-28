@@ -2091,3 +2091,12 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 
 - Additional C2-61 expansion: 499 words deepen Meera's independent photo-essay process. The new beat distinguishes a sequence built around a shared feeling from a false chronological account, and lets Candy offer one modest observation without taking over her editorial choices.
 - No new NPCs, locations, schedules, choices, flags, tasks, systems or Candy responsibilities were added. Latest screenplay commit: `66f03b1e50cd03843cf2f50ae0234e411a642e24`; exact-head Verify has not yet appeared for this commit. The previous exact screenplay head `c2acfb695ef2be063bca64cd836db1339f601bec` had Verify #2570 in progress at the time of this note.
+
+## Chapter Two story expansion and route-counter work — 28 December 2026
+
+- Added **1,821 words** across eight existing mainline scenes: C2-17 (Meera's photographic craft), C2-29 (Candy's quiet first-week pause), C2-36 (the lived experience of using the temporary layout), C2-47 (Meera's private/public image boundary), C2-52 (Nikhil's attentive but non-intrusive hospitality), C2-53 (Devika's professional judgement), C2-58 (Rohan and Candy's friendship conversation), and C2-60 (Isha's independent design voice).
+- These are scene-body additions, not new scenes or route branches. No new NPCs, locations, schedules, major choices, flags, tasks, systems, jobs, or Candy responsibilities.
+- Added `scripts/count-chapter-two-route.mjs` and `tests/chapter-two-route-count.test.mjs`. The counter models all 40 required screenplay entries, one selected branch at each of the seven major choices, paired outcomes/callbacks, the C2-28 afternoon segment only, and full-cast attendance at C2-01/C2-12. It reports both states for Isha's C2-22 callback. Optional C2-41/C2-63 and first-meeting recovery paths are excluded.
+- Do not publish a new route-length number until the parser test passes and its output has been independently checked. The 72,000–86,400 player-facing-word target remains unverified and is not yet met.
+- Latest screenplay commit: `0c05c1ccd63a4772b48a94594f69d62992a54ae9`; parser/test commits followed, with latest branch head `a4e615b962768d6c1546ab4d6e9a6b6f94ac63ee`. Exact-head Verify #2595 was queued when this note was written; no pass is claimed yet.
+- PR #283 remains open, draft and unmerged.
