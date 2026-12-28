@@ -863,3 +863,8 @@ C2-14's square reflection now keeps each remembered next step inside the outcome
 ## C2-01 to C2-12 cross-scene knowledge correction — 28 December 2026
 
 The C2-12 opening previously said that the first conversation shaped the later resident discussion based on Candy's C2-01 choice, without distinguishing a resident-led conversation from the Candy-only path. That could let an internal choice made with no eligible resident present influence what the residents later remembered or recorded. The screenplay now carries C2-01's point forward only when an eligible resident was present and actually heard Candy. If C2-01 was Candy-only or missed, the C2-12 trial and notes are explicitly independent resident developments; Candy can observe them but cannot treat them as a response to his private choice. The seven major choices, scene order and resident outcomes are unchanged. No new flag, NPC, schedule or runtime behavior is proposed; the route/knowledge matrix and campaign inventory record the same boundary.
+
+
+## C2-12 optional-scene collision note — 28 December 2026
+
+The route audit confirms that the optional `c2-kabir-bridge` / legacy C2-07 Shetty-home callback is available on Saturday afternoons from week three onward, overlapping the C2-12 mainline square review on Saturday 27 June afternoon. C2-12 must retain the period; the optional callback cannot displace or suppress it. Keep the callback missable unless a separate schedule-valid window is verified. This is a production/scheduling constraint, not a new scene, move, runtime change or mandatory second visit.
