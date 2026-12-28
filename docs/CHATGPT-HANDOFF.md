@@ -1,3 +1,15 @@
+# Latest execution checkpoint — 28 December 2026 (C2-26 Rohan expansion)
+
+- PR #283 remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`. Refresh live head and workflow state before making exact-head claims; do not merge/rebase during this story pass.
+- C2-14 closing-reflection audit is recorded; screenplay commit `bc876a44043adaa83b9dd68a76e79417b40f3eb5`.
+- C2-48 was compared against C2-37 and deferred because both already use the same rehearsal-transition test and Tara's decision to stop revising alone.
+- C2-53 now has a personal-reading beat after Devika closes her work; screenplay commit `8faa98c944b2173285a924b080ae467c563c7bf8`.
+- C2-26 now has a distinct solo-game exploration beat showing Rohan's independent gaming taste and his preference for optional discovery. It does not create a new game title, group event or recurring play obligation. Screenplay commit `75875bf27dbcec8378641b4aeb70cebbd4865a83`.
+- Narrative audit and expansion plan record both additions. Exact-head route recount/CI are pending; the previous 51,823 / 51,884 / 52,011 parser count is stale.
+- Continue Chapter Two only. No Chapter Three, gameplay systems, Mira review/coordination unless she communicates first, merge/rebase or APK packaging.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (C2-53 Devika personal-evening expansion)
 
 - PR #283 remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`; refresh live head and CI before making status claims. Do not merge or rebase during the active Chapter Two story pass.
