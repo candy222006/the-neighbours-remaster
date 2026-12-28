@@ -125,7 +125,7 @@ The phone should have a home screen and a consistent app shell. Apps open as in-
 First functional app set:
 1. Messages — private neighbour threads and group conversations, plus family Amma/Akka check-in threads with saved replies, read state and an earlier-message archive, are implemented.
 2. Neighbourhood feed — authored posts and persistent reactions are implemented; richer comments/time-based updates remain outstanding.
-3. Contacts — discovered people and contact actions are implemented.
+3. Contacts — discovered neighbours and all four immediate family members are listed; Amma/Akka route to their existing private threads and all four family members route to the existing Calls actions.
 4. Gallery — saved in-game photo memories are implemented.
 5. Calls — the dedicated phone Calls app offers direct calls to Amma, Appa, Akka and Arjun with persisted newest-first history (PRs #292, #294 and #295); broader authored voice/video-call experiences remain outstanding.
 6. Calendar — in-game dates, authored events, weather, schedule information and editable player reminders are implemented.
