@@ -1,3 +1,13 @@
+# Latest execution checkpoint — 28 December 2026 (mainline chronology and schedule audit)
+
+- Compared all 40 required Chapter Two screenplay entries against `src/world/daily-loop.ts` on current main `c9f2d021b12c2bac2d4a476654a45d1b0b026df0` (blob `3c2251f3ca820b4c228ce4b013359fd44861afed`). Named-resident story windows align with the authored day/period/location schedule; the shared-square Saturday-afternoon anchors align with the eligible residents' presence.
+- Confirmed C2-28 morning and afternoon remain independent segments. C2-62 is a family-at-home night coda, not a claim that the grandparents are available for a free-roam visit during their wind-down period.
+- No schedule or screenplay correction was warranted. Updated expansion plan and narrative audit. No system/schedule implementation files changed.
+- PR #283 remains open/draft/unmerged, with `mergeable: false`; current head before this documentation batch was `73ca4cedc25ebb8449d06a44504287c38a3c5498`. No PR comments. No exact-head push or pull_request workflow run; no test/build or measured-runtime claim.
+- Continue Chapter Two character-progression/chronology audit. No Chapter Three, Mira systems review, merge/rebase or APK work.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (seven-choice payoff and recovery-chain audit)
 
 - Refreshed PR #283 and its branch before continuing. PR is open, draft, unmerged and currently reports `mergeable: false`; branch `avi/chapter-two-mainline-expansion-1` is at `54acdd36eeb048729d5a0cda4c5b369f246fa2b1`. No PR comments were returned.
