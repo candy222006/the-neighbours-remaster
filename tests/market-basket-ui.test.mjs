@@ -43,3 +43,15 @@ test('unsaved market basket never leaks into a different save slot', async () =>
     assert.match(main.slice(start, end), /marketBasket = \{\}/);
   }
 });
+
+test('market shows the same daily price basis used by basket totals and checkout', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const start = main.indexOf('function renderMarket(): void');
+  const end = main.indexOf('function recordPublicPlaceVisitNow', start);
+  const renderMarket = main.slice(start, end);
+  assert.match(renderMarket, /const pricePeriod = currentWorldPeriod\(state\.world\) === 'AFTERNOON' \? 'AFTERNOON' : 'MORNING'/);
+  assert.match(renderMarket, /const price = getMarketDailyPrice\(product, state\.world\.dayIndex, pricePeriod\)/);
+  assert.match(renderMarket, /getMarketDailyPrice\(product, state\.world\.dayIndex, pricePeriod\) : 0/);
+  assert.match(renderMarket, /purchaseMarketBasket\(state\.economy, state\.flags, state\.world\.dayIndex, pricePeriod, basketLines\)/);
+  assert.match(renderMarket, /priceLabel\.textContent = '₹' \+ price \+ ' today'/);
+});
