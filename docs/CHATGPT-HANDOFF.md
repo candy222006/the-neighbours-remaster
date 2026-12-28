@@ -2631,3 +2631,11 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - Preserved the slower solo-game exploration, Candy's reflection on leaving a habitual mobile game, Rohan's independent enjoyment and the low-pressure future invitation. No route, choice, cast, schedule, flag, task or system changed.
 - Screenplay commit: `d7f0c857e5f351110a61bfd0b9b5f9d4460324e8`. Exact-head CI/parser verification pending.
 - Continue Chapter Two only; no Chapter Three, Mira systems review, merge, rebase or APK work.
+
+
+## Latest screenplay checkpoint — 28 December 2026 (C2-22)
+
+- Consolidated C2-22's Isha-present notice-design sequence. Kept the reader-distance diagnosis, Candy's two practical observations, Isha's route-line/contact-wording revision, the two-size comparison and her choice of the larger version.
+- Removed repeated explanations of the same design and contact-route boundary. Isha still owns the design; Devika remains a written contributor only; Candy-only fallback remains intact.
+- No new choice, cast, location, schedule, flag, task, system, contact route, review date, rota or repair duty. Screenplay commit: `5cf6a234bfbc20d45f02424f8085b70a97290d11`. Exact-head CI/parser verification pending.
+- Continue Chapter Two only. Do not begin Chapter Three, review Mira-owned systems, merge/rebase or compile APK.
