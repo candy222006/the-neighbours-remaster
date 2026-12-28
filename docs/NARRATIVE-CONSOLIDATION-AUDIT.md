@@ -1161,3 +1161,10 @@ Verify game run **#2808** passed on route-bearing screenplay commit `b40ef022132
 - Consolidated 1,240 characters of repeated explanation around Kavitha and Sandeep's absence from the discussion. Their note itself already says it is neither approval nor opposition; the scene now states the implication once and moves on to the passer-by's practical questions.
 - Preserved the blank review-date status, unsettled contact route, absence of a coordinator, ordinary neighbour-to-neighbour follow-up, and Candy's boundary against becoming the trial's messenger.
 - No choice, cast, location, schedule, flag, route or system changed. Screenplay commit: `47808a7d1569e791ea1b930387e690ed910d776e`. Exact-head verification and route recount pending.
+
+
+## C2-63 schedule correction — no valid Chapter Two slot — 28 December 2026
+
+- Corrected the earlier Monday 22 June suggestion after the full chronological schedule check exposed C2-44 at Shetty home in that same evening period. The other Monday/Wednesday/Friday Meera-home evenings are also occupied by required mainline scenes: C2-29 (15 June), C2-61 (17 June), C2-48 (19 June), C2-20 (24 June) and C2-21 (26 June).
+- C2-63 therefore has no approved Chapter Two window. It remains optional, screenplay-only, unscheduled and excluded from the 40-entry route count until a genuinely free future period is identified. Do not displace a mainline scene, higher-priority Meera arc or legacy C2-05.
+- No runtime event, schedule, flag or route gate changed. Screenplay commit: `1f8bad82388f56cb712ba92d4bf13b42f6ee4941`; route-matrix commit: `7f918f0da0ff5226e1834985de406c942a63b545`. Exact-head verification and route recount pending.
