@@ -35,7 +35,7 @@ test('invalid workbook data and payload overflow are rejected atomically', () =>
   assert.equal(invalid.saved, false);
   assert.deepEqual(invalid.flags, ['keep']);
   const huge = Array.from({ length: sheets.MAX_SPREADSHEETS }, (_, index) => ({
-    ...blank, id: 'sheet-' + index, cells: Object.fromEntries(Array.from({ length: 96 }, (_, cell) => ['A' + (cell % 12 + 1), '🌿'.repeat(45)]))
+    ...blank, id: 'sheet-' + index, cells: Object.fromEntries(Array.from({ length: 96 }, (_, cell) => ['ABCDEFGH'[Math.floor(cell / 12)] + (cell % 12 + 1), '🌿'.repeat(45)]))
   }));
   assert.equal(sheets.saveSpreadsheets([], huge).saved, false);
   assert.deepEqual(sheets.getSpreadsheets(['computer-spreadsheets-state:bad']), []);
