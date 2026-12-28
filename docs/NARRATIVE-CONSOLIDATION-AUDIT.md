@@ -1,3 +1,9 @@
+## C2-45 exact-head verification — 28 December 2026
+
+Verify game #2863 passed on screenplay head `30a97290f12775ac4fde173c0bc35e4a924b1fad`: **717/717 tests**, story/relationship validation, TypeScript checking and Vite production build succeeded. Route parser: **54,900 shortest / 54,961 representative / 55,088 longest** across 40 required entries and seven major choices. This is a selected-path estimate, not measured runtime. The 72,000–86,400 target remains unmet; shortest is 17,100 words below the lower bound. Do not pad to close the gap.
+
+---
+
 ## C2-45 editorial pass — 28 December 2026
 
 C2-45 was reviewed for repetition. The second extended explanation of Kavitha's classroom approach repeated the earlier exchange about observing the student's plant example, changing the lesson question and allowing students to disagree. It was shortened to a brief exchange: Kavitha changes the order of two examples; Sandeep notices that the lesson has shifted because a student noticed something; she replies that a small adjustment can be enough. This preserves their warm domestic chemistry and distinct professional perspectives without repeating the teaching explanation.
