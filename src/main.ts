@@ -34,6 +34,7 @@ import { getTeaStallStockRemaining, recordTeaStallPurchase, retainTeaStallStockF
 import { MITRA_GARMENTS_CATALOGUE, PREMIUM_BOUTIQUE_CATALOGUE, purchaseClothingOutfit, purchaseBoutiqueOutfit } from './world/clothing-store';
 import { BARBER_SERVICES, purchaseBarberService } from './world/barber-shop';
 import { BOAT_TRIPS, purchaseBoatTrip } from './world/boating';
+import { MALL_EXPERIENCES, purchaseMallExperience } from './world/mall';
 import { getScheduledResidentAvailability } from './world/resident-autonomy';
 import { getTownPresence } from './story/routines';
 import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople, currentWorldDay, currentWorldPeriod, isPublicPlaceOpen, normalizeWorldState, peopleAt, performDailyActivity, reconcileWorldCalendar, retainDailyActivityFlags, travelToPlace, WORLD_DAYS } from './world/daily-loop';
@@ -198,6 +199,7 @@ app.innerHTML = `
     <div class="modal boutique-modal" id="boutique-modal" hidden><section class="boutique-interior" role="dialog" aria-modal="true" aria-labelledby="boutique-title"><header class="boutique-header"><div><span class="map-eyebrow">THE PREMIUM BOUTIQUE · CURATED CLOTHING</span><h2 id="boutique-title">A quieter kind of quality</h2><p>A small, carefully edited collection. Considered fabrics, clean tailoring and thoughtful finishing — without loud labels or unnecessary fuss.</p></div><button type="button" data-close="boutique-modal" aria-label="Leave the boutique">×</button></header><div class="boutique-welcome"><span class="boutique-mark" aria-hidden="true">✦</span><p>Take your time. Each set is complete, and the fabric and fit notes are listed before you decide.</p></div><div class="boutique-rack"><span class="map-eyebrow">THE CURRENT EDIT · THREE COMPLETE SETS</span><div id="boutique-menu" class="boutique-menu"></div></div><div class="boutique-wallet"><span>YOUR WALLET</span><strong id="boutique-wallet">₹500</strong><small>Outfits are saved to your wardrobe. Purchases never change stats or relationships.</small></div><footer class="boutique-footer"><span>CURATED · UNHURRIED · OPEN MORNING TO EVENING</span><button type="button" data-close="boutique-modal">BACK TO TOWN</button></footer></section></div>
     <div class="modal barber-shop-modal" id="barber-shop-modal" hidden><section class="barber-shop-interior" role="dialog" aria-modal="true" aria-labelledby="barber-shop-title"><header class="barber-shop-header"><div><span class="map-eyebrow">THE CORNER BARBER · GROOMING SERVICES</span><h2 id="barber-shop-title">A little time for yourself</h2><p>A clean mirror catches the daylight. The barber sets a comb beside the chair and invites you to look through the simple service menu.</p></div><button type="button" data-close="barber-shop-modal" aria-label="Leave the barber shop">×</button></header><div class="barber-shop-welcome"><div class="barber-shop-mark" aria-hidden="true">✂</div><div><strong>“No rush. Tell me what you’d like today.”</strong><p>Choose a service below. Each service is charged at the displayed price and recorded in your spending history.</p></div></div><div class="barber-shop-services"><span class="map-eyebrow">GROOMING MENU</span><div id="barber-shop-menu" class="barber-shop-menu"></div></div><p id="barber-shop-feedback" class="barber-shop-feedback" aria-live="polite">The barber is ready when you are.</p><div class="barber-shop-wallet"><span>YOUR WALLET</span><strong id="barber-shop-wallet">₹500</strong></div><footer class="barber-shop-footer"><span>FIRST-PERSON BUILD · NO HAIRSTYLE PREVIEW YET</span><button type="button" data-close="barber-shop-modal">BACK TO TOWN</button></footer></section></div>
     <div class="modal boathouse-modal" id="boathouse-modal" hidden><section class="boathouse-interior" role="dialog" aria-modal="true" aria-labelledby="boathouse-title"><header class="boathouse-header"><div><span class="map-eyebrow">LAKESIDE BOATHOUSE · ROWBOAT LANDING</span><h2 id="boathouse-title">A slower way across the water</h2><p>A few wooden rowboats rest against the landing. Beyond them, reeds move in the breeze and the low green ridge sits quietly across the lake.</p></div><button type="button" data-close="boathouse-modal" aria-label="Leave the boathouse">×</button></header><div class="boathouse-scene"><div class="boathouse-water" aria-hidden="true"><span></span><span></span><span></span></div><div class="boathouse-note"><strong>Choose a rowboat outing from your daily activities.</strong><p>Each trip uses one in-game period and charges the fare shown. The landing operates in the morning and afternoon.</p></div></div><div class="boathouse-fares"><span>QUIET OUTINGS · NO RUSH</span><div><strong>Shoreline loop</strong><span>₹80</span></div><div><strong>Reed-bed birdwatching drift</strong><span>₹100</span></div><div><strong>Longer lake circuit</strong><span>₹140</span></div></div><footer class="boathouse-footer"><span>KEEP TO THE SHELTERED WATER · LEAVE THE BIRDS UNDISTURBED</span><button type="button" data-close="boathouse-modal">BACK TO THE DAY</button></footer></section></div>
+    <div class="modal mall-modal" id="mall-modal" hidden><section class="mall-interior" role="dialog" aria-modal="true" aria-labelledby="mall-title"><header class="mall-header"><div><span class="map-eyebrow">GREENWAY MALL · TOWN CENTRE</span><h2 id="mall-title">A small change of scenery</h2><p>A compact two-level centre, open from morning through evening, with a bright atrium, a modest cinema and a small arcade. Individual activities keep their own schedules, so the matinee and workshops do not run late.</p></div><button type="button" data-close="mall-modal" aria-label="Leave Greenway Mall">×</button></header><div class="mall-attractions"><article><span class="mall-attraction-label">LEVEL 1 · CINEMA</span><h3>Greenway Screens</h3><p>A small, comfortable cinema with a simple matinee schedule.</p><strong>₹150 · MORNING / AFTERNOON</strong></article><article><span class="mall-attraction-label">LEVEL 2 · ARCADE</span><h3>Game Corner</h3><p>A handful of arcade machines for a quick, light-hearted break.</p><strong>₹80 · AFTERNOON / EVENING</strong></article><article><span class="mall-attraction-label">LEVEL 1 · BOOKS & PAPER</span><h3>Paper Lantern Bookshop</h3><p>Paperback fiction, travel writing, notebooks and a quiet chair by the window.</p><strong>FREE · MORNING TO EVENING</strong></article><article><span class="mall-attraction-label">LEVEL 2 · PHOTO BOOTH</span><h3>Little Moments</h3><p>Choose a backdrop and take home a small printed photo strip.</p><strong>₹60 · MORNING TO EVENING</strong></article><article><span class="mall-attraction-label">LEVEL 2 · ACTIVITY STUDIO</span><h3>Make &amp; Mend</h3><p>Beginner-friendly craft sessions with simple materials and a keepsake to take home.</p><strong>₹120 · MORNING / AFTERNOON</strong></article><article><span class="mall-attraction-label">LEVEL 2 · MINI BOWLING</span><h3>Pinwheel Lanes</h3><p>A short, relaxed bowling game in a compact two-lane corner.</p><strong>₹100 · AFTERNOON / EVENING</strong></article><article><span class="mall-attraction-label">ROOFTOP · OPEN AIR</span><h3>Sky Garden</h3><p>A small planted terrace with shaded seats and a view over the low rooftops.</p><strong>FREE · AFTERNOON / EVENING</strong></article></div><div class="mall-atrium-note"><strong>The atrium is open to everyone.</strong><p>Browse the window displays for free, or choose a cinema or arcade activity from the daily activities panel. Each activity uses one in-game period.</p></div><footer class="mall-footer"><span>COMPACT TOWN CENTRE · MORNING TO EVENING</span><button type="button" data-close="mall-modal">BACK TO THE DAY</button></footer></section></div>
     <div class="modal pharmacy-modal" id="pharmacy-modal" hidden><section class="pharmacy-interior" role="dialog" aria-modal="true" aria-labelledby="pharmacy-title"><header class="pharmacy-header"><div><span class="map-eyebrow">SAHANA PHARMACY · EVERYDAY ESSENTIALS</span><h2 id="pharmacy-title">A tidy little neighbourhood pharmacy</h2><p>Labels face forward on the shelves. Sahana is sorting a delivery behind the counter and looks up as you come in.</p></div><button type="button" data-close="pharmacy-modal" aria-label="Leave the pharmacy">×</button></header><div class="pharmacy-layout"><div class="pharmacy-shelves"><span class="pharmacy-shelf-label">PRODUCTS & EVERYDAY SUPPLIES</span><div id="pharmacy-menu" class="pharmacy-menu"></div></div><aside class="pharmacy-counter"><div class="pharmacist-profile"><div class="pharmacist-avatar">S</div><div><strong>Sahana</strong><span>Pharmacist · helpful with product information</span></div></div><small class="business-staff-status" id="pharmacy-staff-status"></small><p id="pharmacy-detail-text">You can browse the shelves or ask Sahana a general question about the products here.</p><div id="pharmacy-questions" class="pharmacy-questions"><button type="button" data-pharmacy-question="first-aid">Where are the first-aid supplies?</button><button type="button" data-pharmacy-question="sunscreen">How should I compare sunscreen labels?</button><button type="button" data-pharmacy-question="thermometer">Do you have a household thermometer?</button></div></aside></div><div class="pharmacy-wallet"><span>YOUR WALLET</span><strong id="pharmacy-wallet">₹500</strong><span id="pharmacy-bag-note">Purchased essentials are added to your bag.</span></div><footer class="store-footer"><span>GENERAL PRODUCT INFORMATION · FOLLOW LABEL DIRECTIONS</span><button type="button" data-close="pharmacy-modal">BACK TO TOWN MAP</button></footer></section></div>
     <div class="modal market-modal" id="market-modal" hidden><section class="market-interior" role="dialog" aria-modal="true" aria-labelledby="market-title"><header class="market-header"><div><span class="map-eyebrow">MORNING MARKET · OPEN-AIR STALLS</span><h2 id="market-title">The market is already awake</h2><p>Canvas awnings move in the breeze. Crates are stacked beside the stalls, and the air smells of wet leaves and fresh produce.</p></div><button type="button" data-close="market-modal" aria-label="Leave the market">×</button></header><section class="market-ambient-social" id="market-ambient-social" hidden aria-label="A conversation nearby" aria-live="polite"><span class="map-eyebrow">A CONVERSATION NEARBY</span><p id="market-ambient-social-text"></p><button type="button" id="market-ambient-social-join" hidden>JOIN THE CONVERSATION</button></section><nav class="market-stall-tabs" id="market-stall-tabs" aria-label="Market stalls"></nav><div class="market-layout"><aside class="market-vendor-card"><div class="market-vendor-avatar" id="market-vendor-avatar">R</div><strong id="market-vendor-name">Ramesh</strong><span id="market-vendor-role">Produce seller</span><small class="business-staff-status" id="market-vendor-status"></small><p id="market-vendor-greeting"></p><button type="button" id="market-ask-vendor">ASK WHAT’S FRESH TODAY</button><p class="market-vendor-answer" id="market-vendor-answer"></p></aside><section class="market-products-area"><span class="map-eyebrow">ON THE STALL TODAY</span><div id="market-products" class="market-products"></div></section></div><div class="market-wallet"><span>YOUR WALLET</span><strong id="market-wallet">₹500</strong><span>Purchases are added to your bag.</span></div><footer class="store-footer"><span>LOCAL PRODUCE · MORNING DELIVERIES</span><button type="button" data-close="market-modal">BACK TO TOWN MAP</button></footer></section></div>
     <div class="modal cafe-modal" id="cafe-modal" hidden><section class="cafe-interior" role="dialog" aria-modal="true" aria-labelledby="cafe-title"><header class="cafe-header"><div><span class="map-eyebrow">THE CORNER CAFÉ · COFFEE & LIGHT FOOD</span><h2 id="cafe-title">A quiet table by the window</h2><p id="cafe-header-description">The front windows are open. Cups clink softly near the counter, and the afternoon light settles across the tables.</p></div><button type="button" data-close="cafe-modal" aria-label="Leave the cafe">×</button></header><div class="cafe-layout"><section class="cafe-menu-area"><span class="map-eyebrow">SHORT MENU · MADE TO ORDER</span><section id="cafe-customer-panel" class="cafe-customer-panel" aria-live="polite"><strong id="cafe-customer-label">A QUIET MORNING</strong><p id="cafe-customer-description"></p></section><div id="cafe-menu" class="cafe-menu"></div></section><aside class="cafe-counter"><div class="cafe-owner"><div class="cafe-owner-avatar">N</div><div><strong>Nikhil</strong><span>Café owner · knows the quieter corners</span></div></div><small class="business-staff-status" id="cafe-staff-status"></small><button type="button" id="cafe-talk-button">ASK NIKHIL ABOUT THE CAFÉ</button><div class="cafe-detail"><span class="map-eyebrow">YOUR ORDER & TABLE</span><p id="cafe-detail-text">Choose something from the menu, then settle into one of the tables.</p><button type="button" id="cafe-collect-button" hidden>COLLECT YOUR ORDER</button></div><div class="cafe-seating"><span class="map-eyebrow">CHOOSE A SEAT</span><div id="cafe-seat-options"></div></div></aside></div><div class="cafe-wallet"><span>YOUR WALLET</span><strong id="cafe-wallet">₹500</strong><span>Orders are served here.</span></div><footer class="store-footer"><span>A QUIET PLACE TO PAUSE</span><button type="button" data-close="cafe-modal">BACK TO TOWN MAP</button></footer></section></div>
@@ -1793,7 +1795,16 @@ function recordPublicPlaceActivityVisit(activityId: string): void {
     'visit-cafe': 'cafe',
     'visit-boutique': 'boutique',
     'visit-barber-shop': 'barber-shop',
-    'visit-boathouse': 'boathouse'
+    'visit-boathouse': 'boathouse',
+    'visit-mall': 'mall',
+    'mall-matinee': 'mall',
+    'mall-arcade-session': 'mall',
+    'mall-atrium-browse': 'mall',
+    'mall-bookshop-browse': 'mall',
+    'mall-rooftop-garden': 'mall',
+    'mall-photo-booth': 'mall',
+    'mall-craft-workshop': 'mall',
+    'mall-mini-bowling': 'mall'
   };
   const placeId = placeByActivity[activityId];
   if (placeId) recordPublicPlaceVisitNow(placeId);
@@ -3269,8 +3280,9 @@ function renderTownMap(): void {
   const canVisitBoutique = state.flags.includes('visited-boutique');
   const canVisitBarberShop = state.flags.includes('visited-barber-shop');
   const canVisitBoathouse = state.flags.includes('visited-boathouse');
+  const canVisitMall = state.flags.includes('visited-mall');
   const canVisitOpenArea = selected.access === 'open-area' && state.mode === 'free-roam';
-  visitButton.hidden = selected.id !== 'provision' && !(selected.id === 'tea' && canVisitTeaStall) && !(selected.id === 'bakery' && canVisitBakery) && !(selected.id === 'pharmacy' && canVisitPharmacy) && !(selected.id === 'market' && canVisitMarket) && !(selected.id === 'cafe' && canVisitCafe) && !(selected.id === 'clothing-store' && canVisitClothingStore) && !(selected.id === 'boutique' && canVisitBoutique) && !(selected.id === 'barber-shop' && canVisitBarberShop) && !(selected.id === 'boathouse' && canVisitBoathouse) && !canVisitOpenArea && !selectedHome;
+  visitButton.hidden = selected.id !== 'provision' && !(selected.id === 'tea' && canVisitTeaStall) && !(selected.id === 'bakery' && canVisitBakery) && !(selected.id === 'pharmacy' && canVisitPharmacy) && !(selected.id === 'market' && canVisitMarket) && !(selected.id === 'cafe' && canVisitCafe) && !(selected.id === 'clothing-store' && canVisitClothingStore) && !(selected.id === 'boutique' && canVisitBoutique) && !(selected.id === 'barber-shop' && canVisitBarberShop) && !(selected.id === 'boathouse' && canVisitBoathouse) && !(selected.id === 'mall' && canVisitMall) && !canVisitOpenArea && !selectedHome;
   if (selectedHome) {
     const available = canVisitNeighbourHome(selectedHome);
     visitButton.disabled = !available;
@@ -3306,6 +3318,9 @@ function renderTownMap(): void {
   } else if (selected.id === 'boathouse') {
     visitButton.disabled = !canVisitBoathouse || closedNow;
     visitButton.textContent = closedNow ? 'BOATHOUSE CLOSED · COME BACK LATER' : 'VISIT LAKESIDE BOATHOUSE  →';
+  } else if (selected.id === 'mall') {
+    visitButton.disabled = !canVisitMall || closedNow;
+    visitButton.textContent = closedNow ? 'GREENWAY MALL IS CLOSED · COME BACK LATER' : 'ENTER GREENWAY MALL  →';
   } else {
     visitButton.disabled = !canVisitStore || closedNow;
     visitButton.textContent = closedNow ? 'CLOSED RIGHT NOW · COME BACK LATER' : canVisitStore ? 'ENTER RAVI STORES  →' : 'VISIT AFTER YOUR FIRST INTRODUCTION';
@@ -3581,6 +3596,21 @@ function renderDailyLife(): void {
         toast(purchase.trip.resultText);
         return;
       }
+      const mallExperience = MALL_EXPERIENCES.find(item => item.activityId === result.activity.id);
+      if (mallExperience) {
+        const purchase = purchaseMallExperience(state.economy, mallExperience.id);
+        if (!purchase.ok) { toast(purchase.reason === 'insufficient-funds' ? 'Not enough cash for that mall experience.' : 'That experience is unavailable.'); return; }
+        recordPublicPlaceActivityVisit(result.activity.id);
+        state.world = result.state;
+        state.economy = purchase.economy;
+        state.history.push(day + ' · ' + period + ' — ' + result.activity.label + '. ' + purchase.experience.resultText);
+        recordJournalEntry('activity', purchase.experience.name + ' at Greenway Mall', purchase.experience.resultText);
+        finalizeWorldTimeAdvance();
+        save(true);
+        renderDailyLife();
+        toast(purchase.experience.resultText);
+        return;
+      }
       const firstStoreVisit = !state.flags.includes('visited-provision');
       const firstTeaStallVisit = !state.flags.includes('visited-tea-stall');
       state.history.push(day + ' · ' + period + ' — ' + result.activity.label + '. ' + result.activity.description);
@@ -3597,6 +3627,7 @@ function renderDailyLife(): void {
       if (result.activity.id === 'visit-boutique' && !state.flags.includes('visited-boutique')) state.flags.push('visited-boutique');
       if (result.activity.id === 'visit-barber-shop' && !state.flags.includes('visited-barber-shop')) state.flags.push('visited-barber-shop');
       if (result.activity.id === 'visit-boathouse' && !state.flags.includes('visited-boathouse')) state.flags.push('visited-boathouse');
+      if (result.activity.id === 'visit-mall' && !state.flags.includes('visited-mall')) state.flags.push('visited-mall');
       const firstVisitDestinations = {
         'visit-bakery': 'bakery',
         'visit-pharmacy': 'pharmacy',
@@ -3605,7 +3636,8 @@ function renderDailyLife(): void {
         'visit-clothing-store': 'clothing-store',
         'visit-boutique': 'boutique',
         'visit-barber-shop': 'barber-shop',
-        'visit-boathouse': 'boathouse'
+        'visit-boathouse': 'boathouse',
+        'visit-mall': 'mall'
       } as const;
       const firstVisitDestination = firstVisitDestinations[result.activity.id as keyof typeof firstVisitDestinations];
       if (firstVisitDestination) state.world = travelToPlace(state.world, firstVisitDestination);
@@ -3649,6 +3681,9 @@ function renderDailyLife(): void {
       }
       else if (result.activity.id === 'visit-boathouse') {
         $('#boathouse-modal').hidden = false;
+      }
+      else if (result.activity.id === 'visit-mall') {
+        $('#mall-modal').hidden = false;
       }
     });
     activities.append(button);
@@ -6828,6 +6863,19 @@ $('#visit-location-button').addEventListener('click', () => {
     $('#town-map-modal').hidden = true;
     renderBarberShop();
     $('#barber-shop-modal').hidden = false;
+    return;
+  }
+  if (selectedMapLocation === 'mall') {
+    if (!state.flags.includes('visited-mall')) { toast('You have not discovered Greenway Mall yet.'); return; }
+    if (state.mode === 'free-roam') {
+      if (!isPublicPlaceOpen('mall', currentWorldPeriod(state.world))) { toast('Greenway Mall is closed right now.'); return; }
+      recordPublicPlaceMapEntry('mall');
+      state.world = travelToPlace(state.world, 'mall');
+      save(true);
+      renderDailyLife();
+    }
+    $('#town-map-modal').hidden = true;
+    $('#mall-modal').hidden = false;
     return;
   }
   if (selectedMapLocation === 'clothing-store') {
