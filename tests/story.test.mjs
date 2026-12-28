@@ -2058,22 +2058,40 @@ test('Wednesday town-square route returns naturally to the green path before Mee
 });
 
 
-test('Week One story transitions never move backwards in the calendar', () => {
+test('Week One story transitions never move backwards along a player-visible, flag-valid route', () => {
   const days = ['MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY', 'FRIDAY', 'SATURDAY', 'SUNDAY'];
   const periods = ['MORNING', 'AFTERNOON', 'EVENING', 'NIGHT'];
   const moment = beat => days.indexOf(beat.day) * periods.length + periods.indexOf(beat.period);
+  const pending = [{ id: 'prologue', flags: [] }];
+  const visited = new Set();
 
-  for (const [id, beat] of Object.entries(story)) {
-    assert.ok(days.includes(beat.day), id + ' must declare its Week One day');
-    assert.ok(periods.includes(beat.period), id + ' must declare its time period');
-    const targets = [beat.next, ...(beat.choices ?? []).map(choice => choice.next)].filter(Boolean);
-    for (const targetId of targets) {
-      const target = story[targetId];
-      assert.ok(target, id + ' points to missing scene ' + targetId);
+  while (pending.length) {
+    const current = pending.pop();
+    const beat = story[current.id];
+    assert.ok(beat, 'route points to missing scene ' + current.id);
+    assert.ok(days.includes(beat.day), current.id + ' must declare its Week One day');
+    assert.ok(periods.includes(beat.period), current.id + ' must declare its time period');
+    const flags = addGateFlags(current.flags, beat.enterFlags ?? []);
+    const key = current.id + '|' + [...flags].sort().join(',');
+    if (visited.has(key)) continue;
+    visited.add(key);
+
+    const choices = availablePlayerChoices(beat, flags);
+    const routes = choices.length
+      ? choices.map(choice => ({
+          id: choice.next,
+          flags: addGateFlags(flags, (choice.effects ?? []).map(effect => effect.flag))
+        }))
+      : beat.next ? [{ id: beat.next, flags: [...flags] }] : [];
+
+    for (const route of routes) {
+      const target = story[route.id];
+      assert.ok(target, current.id + ' points to missing scene ' + route.id);
       assert.ok(
         moment(target) >= moment(beat),
-        id + ' (' + beat.day + ' ' + beat.period + ') must not lead backwards to ' + targetId + ' (' + target.day + ' ' + target.period + ')'
+        current.id + ' (' + beat.day + ' ' + beat.period + ') must not lead backwards to ' + route.id + ' (' + target.day + ' ' + target.period + ')'
       );
+      pending.push({ id: route.id, flags: [...route.flags] });
     }
   }
 });
