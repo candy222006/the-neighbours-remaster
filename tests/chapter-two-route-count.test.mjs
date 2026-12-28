@@ -271,3 +271,28 @@ test("C2-79 does not force a partial or unacquainted neighbour gathering", () =>
   assert.ok(scene.includes("When I leave, I carry no new obligation with me."));
   assert.ok(!scene.includes("When I leave, the envelope is gone with Meera"));
 });
+
+
+test("Chapter Two playable-order map matches the full three-week screenplay chronology", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const map = screenplay.slice(
+    screenplay.indexOf("## 2. Playable-order scene map"),
+    screenplay.indexOf("## 3. Script")
+  );
+  const rows = [
+    "| Sat 20 Jun, morning | C2-65 — The market under the awnings",
+    "| Sun 21 Jun, evening | C2-67 — A lake full of small lights",
+    "| Mon 29 Jun, afternoon | C2-66 — The first follow-through",
+    "| Mon 29 Jun, evening | C2-64 — The lane without lights",
+    "| Tue 30 Jun, morning | C2-74 — The people who wait",
+    "| Tue 30 Jun, evening | C2-57 — A call that isn't a report",
+    "| Wed 1 Jul, morning | C2-76 — The label in small print",
+    "| Sun 5 Jul, afternoon | C2-71 — What the trial leaves behind",
+    "| Mon 6 Jul, morning | C2-84 — The book on the shelf",
+    "| Mon 6 Jul, later morning | C2-14 — The next week begins"
+  ];
+  for (const row of rows) assert.ok(map.includes(row), `missing chronology row: ${row}`);
+  assert.ok(!map.includes("| Sun 21 Jun, evening | C2-57"));
+  assert.ok(!map.includes("\\n| Sat 20 Jun, afternoon"));
+  assert.ok(map.indexOf("C2-84 — The book on the shelf") < map.indexOf("C2-14 — The next week begins"));
+});
