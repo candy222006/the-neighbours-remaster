@@ -1,3 +1,13 @@
+# Latest execution checkpoint — 28 December 2026 (town-texture audit)
+
+- Continued the Chapter Two full-scene audit on PR #283 after refreshing the branch. The previous head was `c4aef34d0ef487ee39b03fea40da0731905eb908`; PR remained open/draft/unmerged with no comments or exact-head workflow runs.
+- Audited C2-16, C2-52, C2-54 and C2-56 in full. No new prose was warranted: the existing Basavaraj route exercise, Nikhil café exchange, Kavya bakery sequence and Ravi family/store recognition each have distinct concrete progression. Avoided adding generic customer interactions.
+- Updated the expansion plan, narrative audit and handoff. No screenplay or runtime changes.
+- Selected-path recount and exact-head CI remain pending. No current route count, runtime or test pass is claimed.
+- Chapter Two only; no Chapter Three, Mira systems review, merge/rebase or APK work.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (C2-32 / C2-50 / C2-60 audit)
 
 - Refreshed PR #283 before continuing. It remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`; pre-audit head `2e33b71895c8988ebe2c43a8ba578d755eeccbb7`. No PR comments or exact-head workflow runs were present.
