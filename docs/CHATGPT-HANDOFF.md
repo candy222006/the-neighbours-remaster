@@ -1,5 +1,14 @@
 # Latest execution handoff — 28 December 2026
 
+## Latest continuation checkpoint — 28 December 2026
+
+- Live PR #283 was re-fetched before editing. It was open, draft and unmerged on branch `avi/chapter-two-mainline-expansion-1`; verified pre-edit head `4ad00c067c668c9699dc49c59d48bd3095706274`.
+- Verify game run **#2823** completed successfully for that exact PR head: story/relationship validation passed; **708/708 tests passed**; TypeScript check and Vite production build passed. The build's large-chunk warning is non-fatal.
+- Screenplay-only voice refinement committed as **`8f80f50de6f4372d7e1263dd999f280658383d20`**: C2-55, Ajja's lake-walk scene. Replaced repeated polished generalisations about routine and familiarity with one specific retirement detail (he initially kept the old workday walking hour, then shifted it) and a more ordinary exchange about familiar walkers. No new character, choice, location, schedule, flag, task, system or Candy obligation.
+- The 56,951 / 57,012 / 57,139 selected-path count is the last documented parser result before this 39-word C2-55 edit. Do not treat it as an exact count for `8f80f50`; rerun the route parser and exact-head verification before publishing a refreshed number.
+- **Next:** continue the chronological Chapter Two voice/continuity pass, then refresh the selected-path count and verification. Chapter Two only; do not start Chapter Three, review systems, coordinate with Mira unless she communicates first, merge or rebase.
+
+
 ## Current authority and scope
 - Repository source of truth: `candy222006/the-neighbours-remaster`.
 - Active PR #283, “Deepen Chapter Two's family and resident arcs”, remains open, draft and unmerged. Branch: `avi/chapter-two-mainline-expansion-1`. Current PR head: `3b5130642532d797fe16cecf885ca1b91c541379`; base: `912dd4f2667a7a6112468115667c1c9915576d23`.
