@@ -61,7 +61,7 @@ test('lane outing choices leave distinct memories in the later town-map descript
     'ananya-lane-cleanup-complete',
     ...getLaneActivityFlags()
   ]);
-  assert.match(combined, /little green corners/);
+  assert.match(combined, /small green corners/);
   assert.match(combined, /rain tree/);
   assert.match(combined, /shaded bend/);
   assert.match(combined, /Saturday clean-up/);
