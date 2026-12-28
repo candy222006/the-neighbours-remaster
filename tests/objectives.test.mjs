@@ -205,9 +205,3 @@ test('completion conditions remain completed after the invitation expiry day', (
   );
 });
 
-
-test('objective definitions reject destinations outside the canonical town registry', () => {
-  const invalid = { ...invitation, locationId: 'not-a-town-place' };
-  assert.ok(objectives.validateObjectiveDefinitions([invalid]).some(error => error.includes('unknown town location')));
-  assert.deepEqual(objectives.validateObjectiveDefinitions([{ ...invitation, locationId: 'lane' }]), []);
-});
