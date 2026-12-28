@@ -391,7 +391,7 @@ function renderPhoneHome(): void {
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'phone-home-app';
-    const badgeLabel = app.count > 0 ? ', ' + app.count + ' new' : '';
+    const badgeLabel = app.count > 0 ? ', ' + app.count + ' items' : '';
     button.setAttribute('aria-label', app.title + ': ' + app.detail + badgeLabel);
     const icon = document.createElement('span');
     icon.className = 'phone-home-app-icon';
