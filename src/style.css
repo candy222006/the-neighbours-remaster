@@ -1131,3 +1131,16 @@
 .boathouse-footer button{min-height:38px;padding:9px 12px;border:1px solid #476d56;background:#476d56;color:#f6f4e8;font-size:9px;font-weight:900;letter-spacing:.08em}
 @media(max-width:700px){.boathouse-scene{grid-template-columns:1fr;min-height:0}.boathouse-water{min-height:90px}.boathouse-footer{align-items:flex-start;flex-direction:column}.boathouse-footer button{width:100%}}
 @media(max-height:520px) and (min-width:701px){.boathouse-interior{max-height:96%;padding:12px 16px}.boathouse-scene{min-height:105px;margin:8px 0;padding:9px}.boathouse-water{min-height:80px}.boathouse-fares{padding:8px 12px}.boathouse-fares>div{padding:5px 0}.boathouse-footer{margin-top:7px}}
+
+
+/* Dedicated phone Calls app */
+.phone-calls-content{display:grid;gap:14px}
+.phone-call-contacts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.phone-call-contact{display:grid;gap:8px}
+.phone-call-contact p{margin:0;color:#c9bdad;font-size:12px}
+.phone-calls-heading{margin:8px 0 0;color:#d8b58d;font-size:11px;letter-spacing:.12em}
+.phone-call-record{display:grid;gap:6px;padding:12px;border:1px solid #ffffff20;background:#ffffff07}
+.phone-call-record small{color:#b8a58e;font-size:10px;letter-spacing:.08em}
+.phone-call-record strong{color:#f0d2a9;font:16px Georgia,serif}
+.phone-call-record p{margin:0;color:#e3dbce;font:13px/1.5 Georgia,serif}
+@media(max-width:650px){.phone-call-contacts{grid-template-columns:1fr}}
