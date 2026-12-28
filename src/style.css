@@ -1144,3 +1144,24 @@
 .phone-call-record strong{color:#f0d2a9;font:16px Georgia,serif}
 .phone-call-record p{margin:0;color:#e3dbce;font:13px/1.5 Georgia,serif}
 @media(max-width:650px){.phone-call-contacts{grid-template-columns:1fr}}
+
+
+/* Player-created calendar reminders */
+.phone-reminders-section{display:grid;gap:10px;margin-top:18px;padding-top:14px;border-top:1px solid #ffffff22}
+.phone-reminders-section h4{margin:0;color:#e9d7b8;font:17px Georgia,serif}
+.phone-reminders-section>p{margin:0;color:#c1c8ba;font:12px/1.5 Georgia,serif}
+.phone-reminder-form{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(135px,1fr) minmax(110px,.8fr);gap:9px;padding:12px;border:1px solid #d5b58a44;background:#ffffff08}
+.phone-reminder-form>label{display:grid;gap:6px;color:#d5b58a;font-size:8px;font-weight:900;letter-spacing:.12em}
+.phone-reminder-form input,.phone-reminder-form select{width:100%;min-width:0;min-height:38px;padding:8px;border:1px solid #ffffff30;background:#151b18;color:#f0eadf;font:12px Georgia,serif}
+.phone-reminder-form input::placeholder{color:#a9ad9f}
+.phone-reminder-form-actions{display:flex;grid-column:1/-1;gap:8px}
+.phone-reminder-form-actions button,.phone-reminder-actions button{min-height:34px;padding:8px 11px;border:1px solid #d5b58a66;background:#d5b58a12;color:#f0d7b5;font-size:8px;font-weight:900;letter-spacing:.08em}
+.phone-reminder-card{display:grid;gap:8px;padding:12px;border:1px solid #ffffff20;background:#ffffff07}
+.phone-reminder-card>strong{color:#f0d2a9;font:16px Georgia,serif}
+.phone-reminder-card>small{color:#b8a58e;font-size:9px;font-weight:800;letter-spacing:.08em}
+.phone-reminder-card.is-complete{opacity:.65}
+.phone-reminder-card.is-complete>strong{text-decoration:line-through}
+.phone-reminder-actions{display:flex;flex-wrap:wrap;gap:7px}
+.phone-reminder-actions button{min-height:30px;padding:6px 9px}
+.phone-calendar-reminders{border-color:#d5b58a66;background:#d5b58a0c}
+@media(max-width:540px){.phone-reminder-form{grid-template-columns:1fr 1fr}.phone-reminder-form>label:first-child{grid-column:1/-1}.phone-reminder-form-actions{flex-wrap:wrap}.phone-reminder-form-actions button{flex:1}}
