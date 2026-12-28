@@ -83,9 +83,9 @@ export function retainHomeKeepsakeFlags(flags: readonly string[], retainedFlags:
     const keepsake = parseKeepsakeFlag(flag);
     if (!keepsake) continue;
     latestByHotspot.set(keepsake.hotspotId, flag);
-    const sourcePhotoFlag = flags.find(candidate => candidate.startsWith('phone-photo:' + keepsake.id + ':'));
-    const sourcePhoto = sourcePhotoFlag ? parsePhotoFlag(sourcePhotoFlag) : null;
-    if (sourcePhoto && isSameHomeKeepsakePhoto(keepsake, sourcePhoto)) displayedPhotoFlags.add(sourcePhotoFlag!);
+    // Rebuild the backing gallery entry from the keepsake itself, even if an older save truncated the original photo flag.
+    displayedPhotoFlags.add('phone-photo:' + keepsake.id + ':' + keepsake.background + ':' +
+      encodeURIComponent(keepsake.title) + ':' + encodeURIComponent(keepsake.caption));
   }
   const nonKeepsakeFlags = retainedFlags.filter(flag => !flag.startsWith('home-keepsake:v1:'));
   return [...new Set([...nonKeepsakeFlags, ...displayedPhotoFlags, ...latestByHotspot.values()])];
