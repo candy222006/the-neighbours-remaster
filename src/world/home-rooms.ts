@@ -170,13 +170,23 @@ export function retainHomePlantCareFlags(flags: string[], retainedFlags: string[
 /** Reflect the latest player-made kitchen routine without adding another save field. */
 export function getHomeRoomDescription(roomId: HomeRoom['id'], flags: readonly string[] = []): string {
   const room = getHomeRoom(roomId);
-  if (roomId !== 'kitchen') return room.description;
-  const cookingChoices = [
-    { flag: 'personal-cooking-omelette', detail: 'Earlier, you made a simple omelette and toast here; the counter has been wiped down and the kitchen still feels comfortably lived-in.' },
-    { flag: 'personal-cooking-upma', detail: 'Earlier, you prepared a small batch of upma here. A familiar trace of toasted spices still lingers near the counter.' },
-    { flag: 'personal-cooking-improvised', detail: 'Earlier, you improvised a meal with what was already available and left the counter a little tidier.' }
-  ];
-  const latest = cookingChoices
+  const roomRoutines = roomId === 'kitchen'
+    ? [
+        { flag: 'personal-cooking-omelette', detail: 'Earlier, you made a simple omelette and toast here; the counter has been wiped down and the kitchen still feels comfortably lived-in.' },
+        { flag: 'personal-cooking-upma', detail: 'Earlier, you prepared a small batch of upma here. A familiar trace of toasted spices still lingers near the counter.' },
+        { flag: 'personal-cooking-improvised', detail: 'Earlier, you improvised a meal with what was already available and left the counter a little tidier.' }
+      ]
+    : roomId === 'bedroom'
+      ? [
+          { flag: 'personal-computer-project', detail: 'Earlier, you moved a personal computer project forward at the desk. It feels easy to pick up that thread again.' },
+          { flag: 'personal-computer-learning', detail: 'Earlier, you followed a long-form technology or science video and left a few ideas to think about.' },
+          { flag: 'personal-computer-organised', detail: 'Earlier, you sorted the files, bookmarks and desktop; the workspace is easier to return to.' },
+          { flag: 'personal-gaming-balanced', detail: 'Earlier, you played a couple of matches and stopped while you were still enjoying them.' },
+          { flag: 'personal-gaming-explored', detail: 'Earlier, you tried an unfamiliar game or mode and left a few new things to explore next time.' },
+          { flag: 'personal-gaming-long-session', detail: 'Earlier, you settled into a longer casual gaming session before saving and shutting down.' }
+        ]
+      : [];
+  const latest = roomRoutines
     .map(choice => ({ ...choice, index: flags.lastIndexOf(choice.flag) }))
     .filter(choice => choice.index >= 0)
     .sort((left, right) => right.index - left.index)[0];
