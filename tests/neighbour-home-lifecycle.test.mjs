@@ -206,3 +206,21 @@ test('neighbour-home actions that need a resident are visibly unavailable until 
   assert.match(render, /button\.disabled = alreadyDone \|\| Boolean\(unavailableReason\)/);
   assert.match(render, /button\.title = unavailableReason/);
 });
+
+
+test('grandparents home shows persistent inspection memories in room hotspots', () => {
+  const renderStart = main.indexOf('function renderHomeExploration(): void');
+  const renderEnd = main.indexOf('function performNeighbourHomeAction', renderStart);
+  const render = main.slice(renderStart, renderEnd);
+  assert.match(render, /const inspectionFlag = 'home-inspected:' \+ room\.id \+ ':' \+ hotspot\.id/);
+  assert.match(render, /hotspot\.id !== 'bedroom-wardrobe'[\s\S]*?state\.flags\.includes\(inspectionFlag\)/);
+  assert.match(render, /hotspot\.name \+ \(inspected \? ' · REMEMBERED' : ''\)/);
+  assert.match(render, /remembered from a previous visit/);
+  assert.match(render, /selected\.name \+ \(selectedInspected \? ' · REMEMBERED' : ''\)/);
+
+  const actionStart = main.indexOf('function performHomeAction(');
+  const actionEnd = main.indexOf('function stopBattleArena()', actionStart);
+  const action = main.slice(actionStart, actionEnd);
+  assert.match(action, /const flag = 'home-inspected:' \+ room\.id \+ ':' \+ hotspot\.id/);
+  assert.match(action, /state\.flags\.push\(flag\)/);
+});
