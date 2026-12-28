@@ -48,6 +48,7 @@ import { createHarbourState, normaliseHarbourState, restockHarbour, buyHarbourUp
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS, getComputerNotes, hasLegacyComputerNote, replaceComputerNotes, MAX_COMPUTER_NOTES, MAX_COMPUTER_NOTE_BODY_LENGTH, MAX_COMPUTER_NOTE_TITLE_LENGTH, type ComputerNote, getComputerUserFiles, replaceComputerUserFiles, MAX_COMPUTER_USER_FILES, MAX_COMPUTER_USER_FILE_NAME_LENGTH, MAX_COMPUTER_USER_FILE_CONTENT_LENGTH, type ComputerUserFile, retainComputerTaskFlags } from './world/computer';
 import { getFreelanceCompletionFlag, getFreelanceTask, retainFreelanceCompletionFlags } from './world/freelance-work';
 import { WORKSPACE_APPS, getWorkspacePinnedAppIds, getWorkspaceTaskSearchItems, searchWorkspaceItems, toggleWorkspacePin, type WorkspaceSearchItem } from './world/computer-workspace';
+import { addComputerHandoff, getComputerHandoffs, removeComputerHandoff } from './world/computer-handoffs';
 import { getComputerNotebooks, saveComputerNotebooks, deleteComputerNotebook, MAX_COMPUTER_NOTEBOOKS, MAX_NOTEBOOK_TITLE_LENGTH, MAX_NOTEBOOK_BODY_LENGTH } from './world/computer-notebooks';
 import { getSpreadsheets, saveSpreadsheets, createSpreadsheetId, getCellDisplay, columnLabel, MAX_SPREADSHEETS, MAX_SHEET_TITLE, MAX_CELL_INPUT, SHEET_COLUMNS, SHEET_ROWS, type Spreadsheet } from './world/computer-spreadsheets';
 import { createComputerEmailId, deleteComputerEmail, getComputerEmails, MAX_EMAIL_ADDRESS, MAX_EMAIL_BODY, MAX_EMAIL_SUBJECT, moveComputerEmail, saveComputerEmails, updateComputerEmail, type ComputerEmail, type MailFolder } from './world/computer-email';
@@ -174,7 +175,7 @@ app.innerHTML = `
     <div class="modal market-modal" id="market-modal" hidden><section class="market-interior" role="dialog" aria-modal="true" aria-labelledby="market-title"><header class="market-header"><div><span class="map-eyebrow">MORNING MARKET · OPEN-AIR STALLS</span><h2 id="market-title">The market is already awake</h2><p>Canvas awnings move in the breeze. Crates are stacked beside the stalls, and the air smells of wet leaves and fresh produce.</p></div><button type="button" data-close="market-modal" aria-label="Leave the market">×</button></header><section class="market-ambient-social" id="market-ambient-social" hidden aria-label="A conversation nearby" aria-live="polite"><span class="map-eyebrow">A CONVERSATION NEARBY</span><p id="market-ambient-social-text"></p><button type="button" id="market-ambient-social-join" hidden>JOIN THE CONVERSATION</button></section><nav class="market-stall-tabs" id="market-stall-tabs" aria-label="Market stalls"></nav><div class="market-layout"><aside class="market-vendor-card"><div class="market-vendor-avatar" id="market-vendor-avatar">R</div><strong id="market-vendor-name">Ramesh</strong><span id="market-vendor-role">Produce seller</span><p id="market-vendor-greeting"></p><button type="button" id="market-ask-vendor">ASK WHAT’S FRESH TODAY</button><p class="market-vendor-answer" id="market-vendor-answer"></p></aside><section class="market-products-area"><span class="map-eyebrow">ON THE STALL TODAY</span><div id="market-products" class="market-products"></div></section></div><div class="market-wallet"><span>YOUR WALLET</span><strong id="market-wallet">₹500</strong><span>Purchases are added to your bag.</span></div><footer class="store-footer"><span>LOCAL PRODUCE · MORNING DELIVERIES</span><button type="button" data-close="market-modal">BACK TO TOWN MAP</button></footer></section></div>
     <div class="modal cafe-modal" id="cafe-modal" hidden><section class="cafe-interior" role="dialog" aria-modal="true" aria-labelledby="cafe-title"><header class="cafe-header"><div><span class="map-eyebrow">THE CORNER CAFÉ · COFFEE & LIGHT FOOD</span><h2 id="cafe-title">A quiet table by the window</h2><p id="cafe-header-description">The front windows are open. Cups clink softly near the counter, and the afternoon light settles across the tables.</p></div><button type="button" data-close="cafe-modal" aria-label="Leave the cafe">×</button></header><div class="cafe-layout"><section class="cafe-menu-area"><span class="map-eyebrow">SHORT MENU · MADE TO ORDER</span><section id="cafe-customer-panel" class="cafe-customer-panel" aria-live="polite"><strong id="cafe-customer-label">A QUIET MORNING</strong><p id="cafe-customer-description"></p></section><div id="cafe-menu" class="cafe-menu"></div></section><aside class="cafe-counter"><div class="cafe-owner"><div class="cafe-owner-avatar">N</div><div><strong>Nikhil</strong><span>Café owner · knows the quieter corners</span></div></div><button type="button" id="cafe-talk-button">ASK NIKHIL ABOUT THE CAFÉ</button><div class="cafe-detail"><span class="map-eyebrow">YOUR ORDER & TABLE</span><p id="cafe-detail-text">Choose something from the menu, then settle into one of the tables.</p><button type="button" id="cafe-collect-button" hidden>COLLECT YOUR ORDER</button></div><div class="cafe-seating"><span class="map-eyebrow">CHOOSE A SEAT</span><div id="cafe-seat-options"></div></div></aside></div><div class="cafe-wallet"><span>YOUR WALLET</span><strong id="cafe-wallet">₹500</strong><span>Orders are served here.</span></div><footer class="store-footer"><span>A QUIET PLACE TO PAUSE</span><button type="button" data-close="cafe-modal">BACK TO TOWN MAP</button></footer></section></div>
     <div class="modal inventory-modal" id="inventory-modal" hidden><div class="modal-card inventory-card" role="dialog" aria-modal="true" aria-labelledby="inventory-title"><header><div><span class="map-eyebrow">PERSONAL BELONGINGS</span><h2 id="inventory-title">My bag</h2></div><button data-close="inventory-modal" aria-label="Close inventory">×</button></header><section class="inventory-balance"><span>WALLET BALANCE</span><strong id="inventory-wallet">₹500</strong></section><section class="inventory-section"><h3>WHAT I'M CARRYING</h3><div id="inventory-items" class="inventory-items"><p class="inventory-empty">Your bag is empty. Nothing wrong with travelling light.</p></div></section><section class="inventory-section"><h3>RECENT TRANSACTIONS</h3><div id="inventory-transactions" class="inventory-transactions"><p class="inventory-empty">No purchases or income recorded yet.</p></div></section><footer class="inventory-footer"><span>YOUR BELONGINGS ARE SAVED WITH YOUR STORY</span><button type="button" data-close="inventory-modal">CLOSE BAG</button></footer></div></div>
-    <div class="modal phone-modal" id="phone-modal" hidden><div class="modal-card phone-card" role="dialog" aria-modal="true" aria-labelledby="phone-title"><header><div><span class="map-eyebrow">PERSONAL DEVICE · LANE NETWORK</span><h2 id="phone-title">Phone</h2></div><button data-close="phone-modal" aria-label="Close phone">×</button></header><nav class="phone-app-tabs" id="phone-app-tabs" aria-label="Phone apps"></nav><div class="phone-app-content"><section class="phone-app-view" id="phone-home-view" hidden><div id="phone-home-content" class="phone-home-content"></div></section><section class="phone-app-view" id="phone-messages-view"><div class="phone-thread"><div class="phone-thread-heading"><div class="group-avatar">L</div><div><strong>Lane Residents</strong><span>Neighbourhood group</span></div><span class="group-status">GROUP</span></div><div class="phone-messages" id="phone-messages" aria-live="polite"><p class="phone-empty">No messages yet. The neighbourhood is quiet for now.</p></div></div></section><section class="phone-app-view" id="phone-private-view" hidden><div id="phone-private-threads" class="phone-private-threads"></div></section><section class="phone-app-view" id="phone-calls-view" hidden><div id="phone-calls-content" class="phone-calls-content"></div></section><section class="phone-app-view" id="phone-feed-view" hidden><div id="phone-feed-posts" class="phone-feed-posts"></div></section><section class="phone-app-view" id="phone-contacts-view" hidden><div id="phone-contact-list" class="phone-contact-directory"></div><p class="phone-privacy-note">Your family is always here. Neighbours appear after you have exchanged a few words; private numbers are shared only when the story establishes an exchange.</p></section><section class="phone-app-view" id="phone-calendar-view" hidden><div id="phone-calendar-content" class="phone-calendar-content"></div></section><section class="phone-app-view" id="phone-notifications-view" hidden><div id="phone-notifications-content" class="phone-notifications-content"></div></section><section class="phone-app-view" id="phone-plans-view" hidden><div id="phone-plans-content" class="phone-plans-content"></div></section><section class="phone-app-view" id="phone-camera-view" hidden><div id="phone-camera-content" class="phone-camera-content"></div></section><section class="phone-app-view" id="phone-gallery-view" hidden><div id="phone-gallery-content" class="phone-gallery-content"></div></section></div><footer class="phone-footer"><span id="phone-footer-note">GROUP MESSAGES APPEAR AS YOUR STORY UNFOLDS</span><button type="button" data-close="phone-modal">CLOSE PHONE</button></footer></div></div>
+    <div class="modal phone-modal" id="phone-modal" hidden><div class="modal-card phone-card" role="dialog" aria-modal="true" aria-labelledby="phone-title"><header><div><span class="map-eyebrow">PERSONAL DEVICE · LANE NETWORK</span><h2 id="phone-title">Phone</h2></div><button data-close="phone-modal" aria-label="Close phone">×</button></header><nav class="phone-app-tabs" id="phone-app-tabs" aria-label="Phone apps"></nav><div class="phone-app-content"><section class="phone-app-view" id="phone-home-view" hidden><div id="phone-home-content" class="phone-home-content"></div></section><section class="phone-app-view" id="phone-messages-view"><div class="phone-thread"><div class="phone-thread-heading"><div class="group-avatar">L</div><div><strong>Lane Residents</strong><span>Neighbourhood group</span></div><span class="group-status">GROUP</span></div><div class="phone-messages" id="phone-messages" aria-live="polite"><p class="phone-empty">No messages yet. The neighbourhood is quiet for now.</p></div></div></section><section class="phone-app-view" id="phone-private-view" hidden><div id="phone-private-threads" class="phone-private-threads"></div></section><section class="phone-app-view" id="phone-calls-view" hidden><div id="phone-calls-content" class="phone-calls-content"></div></section><section class="phone-app-view" id="phone-feed-view" hidden><div id="phone-feed-posts" class="phone-feed-posts"></div></section><section class="phone-app-view" id="phone-contacts-view" hidden><div id="phone-contact-list" class="phone-contact-directory"></div><p class="phone-privacy-note">Your family is always here. Neighbours appear after you have exchanged a few words; private numbers are shared only when the story establishes an exchange.</p></section><section class="phone-app-view" id="phone-calendar-view" hidden><div id="phone-calendar-content" class="phone-calendar-content"></div></section><section class="phone-app-view" id="phone-notifications-view" hidden><div id="phone-notifications-content" class="phone-notifications-content"></div></section><section class="phone-app-view" id="phone-plans-view" hidden><div id="phone-plans-content" class="phone-plans-content"></div></section><section class="phone-app-view" id="phone-camera-view" hidden><div id="phone-camera-content" class="phone-camera-content"></div></section><section class="phone-app-view" id="phone-gallery-view" hidden><div id="phone-gallery-content" class="phone-gallery-content"></div></section><section class="phone-app-view" id="phone-shared-view" hidden><div id="phone-shared-content" class="phone-shared-content"></div></section></div><footer class="phone-footer"><span id="phone-footer-note">GROUP MESSAGES APPEAR AS YOUR STORY UNFOLDS</span><button type="button" data-close="phone-modal">CLOSE PHONE</button></footer></div></div>
     <div class="modal town-life-modal" id="town-life-modal" hidden><div class="modal-card town-life-card" role="dialog" aria-modal="true" aria-labelledby="town-life-title"><header><div><span class="map-eyebrow">CHAPTER ONE · AUTHORED ROUTINES</span><h2 id="town-life-title">Who’s around</h2></div><button data-close="town-life-modal" aria-label="Close town life">×</button></header><p class="small-note">A small view of the neighbours’ established plans for this story moment. It shows authored availability, not live tracking.</p><div id="town-life-presence" class="town-life-presence"></div><footer class="phone-footer"><span>THE TOWN KEEPS ITS OWN RHYTHM</span><button type="button" data-close="town-life-modal">BACK TO STORY</button></footer></div></div>
     <div class="modal" id="history-modal" hidden><div class="modal-card"><header><h2>Dialogue history</h2><button data-close="history-modal">×</button></header><div id="history-content"></div></div></div>
     <div class="modal" id="people-modal" hidden><div class="modal-card"><header><h2>People I've met</h2><button data-close="people-modal">×</button></header><p class="small-note">A few faces are becoming familiar. The rest takes time.</p><div id="people-content"></div></div></div>
@@ -223,7 +224,8 @@ const NEIGHBOUR_HOME_LOCATIONS: { homeId: NeighbourHouseId; locationId: WorldSta
   { homeId: 'shetty-home', locationId: 'shetty-home', residentIds: ['kiran-shetty', 'deepa-shetty', 'isha-shetty', 'kabir-shetty'] },
   { homeId: 'nayak-home', locationId: 'nayak-home', residentIds: ['sandeep-nayak', 'kavitha-nayak', 'rohan-nayak', 'tara-nayak'] }
 ];
-let activePhoneTab: 'home' | 'messages' | 'private' | 'calls' | 'feed' | 'contacts' | 'calendar' | 'notifications' | 'plans' | 'camera' | 'gallery' = 'home';
+let activePhoneTab: 'home' | 'messages' | 'private' | 'calls' | 'feed' | 'contacts' | 'calendar' | 'notifications' | 'plans' | 'camera' | 'gallery' | 'shared' = 'home';
+let activeComputerFolder = 'All files';
 let selectedPhoneCalendarDay = '';
 let selectedPhoneTarget: { tab: 'messages' | 'private' | 'feed' | 'calendar'; id: string } | null = null;
 let activeComputerApp: 'desktop' | 'workspace' | 'projects' | 'freelance' | 'browser' | 'files' | 'notes' | 'notebooks' | 'spreadsheets' | 'email' | 'harbour' = 'desktop';
@@ -350,7 +352,8 @@ function renderPhoneTabs(): void {
     { id: 'notifications', label: 'ALERTS' },
     { id: 'plans', label: 'MY PLANS' },
     { id: 'camera', label: 'CAMERA' },
-    { id: 'gallery', label: 'GALLERY' }
+    { id: 'gallery', label: 'GALLERY' },
+    { id: 'shared', label: 'SHARED' }
   ] as const;
   for (const tab of definitions) {
     const button = document.createElement('button');
@@ -401,7 +404,8 @@ function renderPhoneHome(): void {
     { id: 'notifications', title: 'Alerts', detail: 'Messages and story updates', icon: '!', count: indicators.notifications },
     { id: 'plans', title: 'My Plans', detail: 'Invitations and commitments', icon: '✓', count: 0 },
     { id: 'camera', title: 'Camera', detail: 'Save a moment from today', icon: '◎', count: 0 },
-    { id: 'gallery', title: 'Gallery', detail: 'Your saved photo memories', icon: '▧', count: 0 }
+    { id: 'gallery', title: 'Gallery', detail: 'Your saved photo memories', icon: '▧', count: 0 },
+    { id: 'shared', title: 'Shared', detail: 'Files between your devices', icon: '⇄', count: getComputerHandoffs(state.flags).filter(item => item.direction === 'to-phone').length }
   ] as const;
   const grid = document.createElement('div');
   grid.className = 'phone-home-app-grid';
@@ -449,6 +453,7 @@ function renderPhone(): void {
   $('#phone-plans-view').hidden = activePhoneTab !== 'plans';
   $('#phone-camera-view').hidden = activePhoneTab !== 'camera';
   $('#phone-gallery-view').hidden = activePhoneTab !== 'gallery';
+  $('#phone-shared-view').hidden = activePhoneTab !== 'shared';
   const footer = $('#phone-footer-note');
 
   if (activePhoneTab === 'home') {
@@ -511,9 +516,12 @@ function renderPhone(): void {
   } else if (activePhoneTab === 'camera') {
     footer.textContent = 'CAMERA · SAVE A MOMENT FROM THE CURRENT PLACE';
     renderPhoneCamera();
-  } else {
+  } else if (activePhoneTab === 'gallery') {
     footer.textContent = 'GALLERY · MOMENTS YOU HAVE SAVED';
     renderPhoneGallery();
+  } else {
+    footer.textContent = 'SHARED FILES · COMPUTER ↔ PHONE';
+    renderPhoneShared();
   }
   if (selectedPhoneTarget?.tab === activePhoneTab) {
     const target = [...document.querySelectorAll<HTMLElement>('[data-phone-target]')]
@@ -944,6 +952,70 @@ function capturePhonePhoto(): void {
   renderPhone();
   toast('Photo saved to your gallery.');
 }
+function renderPhoneShared(): void {
+  const container = $('#phone-shared-content');
+  container.innerHTML = '';
+  const heading = document.createElement('h3');
+  heading.textContent = 'Shared with your phone';
+  const intro = document.createElement('p');
+  intro.textContent = 'Move a private document from your computer to your phone, or send a short note back to the computer. Transfers stay inside this save.';
+  container.append(heading, intro);
+  const incoming = getComputerHandoffs(state.flags).filter(item => item.direction === 'to-phone');
+  if (!incoming.length) {
+    const empty = document.createElement('p');
+    empty.className = 'phone-empty';
+    empty.textContent = 'Nothing has been shared to your phone yet. Send a document from the computer’s Files app.';
+    container.append(empty);
+  }
+  for (const item of incoming) {
+    const card = document.createElement('article');
+    card.className = 'phone-shared-card';
+    const title = document.createElement('strong');
+    title.textContent = item.title;
+    const body = document.createElement('pre');
+    body.textContent = item.body;
+    const remove = document.createElement('button');
+    remove.type = 'button';
+    remove.textContent = 'REMOVE FROM PHONE';
+    remove.addEventListener('click', () => {
+      state.flags = removeComputerHandoff(state.flags, item.id);
+      save(true);
+      renderPhoneShared();
+    });
+    card.append(title, body, remove);
+    container.append(card);
+  }
+  const form = document.createElement('form');
+  form.className = 'phone-shared-compose';
+  const formTitle = document.createElement('h4');
+  formTitle.textContent = 'Send a note to your computer';
+  const titleInput = document.createElement('input');
+  titleInput.maxLength = 80;
+  titleInput.required = true;
+  titleInput.placeholder = 'Note title';
+  titleInput.setAttribute('aria-label', 'Note title');
+  const bodyInput = document.createElement('textarea');
+  bodyInput.maxLength = 2000;
+  bodyInput.required = true;
+  bodyInput.rows = 4;
+  bodyInput.placeholder = 'Write something to pick up on your computer…';
+  bodyInput.setAttribute('aria-label', 'Note content');
+  const send = document.createElement('button');
+  send.type = 'submit';
+  send.textContent = 'SEND TO COMPUTER';
+  form.append(formTitle, titleInput, bodyInput, send);
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const next = addComputerHandoff(state.flags, 'to-computer', titleInput.value, bodyInput.value, 'phone-' + Date.now().toString(36), Date.now());
+    if (!next) { toast('Shared space is full. Remove an old item first.'); return; }
+    state.flags = next;
+    save(true);
+    renderPhoneShared();
+    toast('Note sent to your computer.');
+  });
+  container.append(form);
+}
+
 function renderPhoneGallery(): void {
   const container = $('#phone-gallery-content');
   container.innerHTML = '';
@@ -2340,9 +2412,9 @@ function restoreSave(raw: string): boolean {
 
     const restoredWorld = reconcileWorldCalendar(normalizeWorldState(candidate.world));
     const rawFlags = Array.isArray(candidate.flags)
-      ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-notebooks:v1:') || flag.startsWith('computer-spreadsheets-state:') || flag.startsWith('computer-email-state:') ? 50000 : flag.startsWith('harbour-days-state:') ? 12000 : flag.startsWith('computer-note:') ? 12000 : flag.startsWith('phone-reminder:v1:') ? 512 : 100)))]
+      ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-notebooks:v1:') || flag.startsWith('computer-spreadsheets-state:') || flag.startsWith('computer-email-state:') || flag.startsWith('computer-device-handoffs:v1:') ? 50000 : flag.startsWith('harbour-days-state:') ? 12000 : flag.startsWith('computer-note:') ? 12000 : flag.startsWith('phone-reminder:v1:') ? 512 : 100)))]
       : [];
-    const retainedFlags = [...rawFlags.slice(0, 500), ...rawFlags.filter(flag => flag.startsWith('phone-reminder:v1:') || flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-notebooks:v1:') || flag.startsWith('computer-spreadsheets-state:') || flag.startsWith('computer-email-state:') || flag.startsWith('computer-note:') || flag.startsWith('harbour-days-state:') || flag.startsWith('computer-workspace-pin:'))];
+    const retainedFlags = [...rawFlags.slice(0, 500), ...rawFlags.filter(flag => flag.startsWith('phone-reminder:v1:') || flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-notebooks:v1:') || flag.startsWith('computer-spreadsheets-state:') || flag.startsWith('computer-email-state:') || flag.startsWith('computer-device-handoffs:v1:') || flag.startsWith('computer-note:') || flag.startsWith('harbour-days-state:') || flag.startsWith('computer-workspace-pin:'))];
     const retainedActivityFlags = retainFestivalActivityFlags(
       rawFlags,
       retainPersonalActivityFlags(
@@ -5230,6 +5302,20 @@ function renderComputerFiles(container: HTMLElement): void {
   intro.textContent = 'Documents stored on this computer. Story files appear as you meet people; your own documents stay private and editable.';
   container.append(heading, intro);
   const userFiles = getComputerUserFiles(state.flags);
+  const folders = ['All files', ...new Set(userFiles.map(file => file.folder ?? 'Unfiled'))];
+  const folderBar = document.createElement('nav');
+  folderBar.className = 'computer-folder-bar';
+  folderBar.setAttribute('aria-label', 'Personal file folders');
+  for (const folder of folders) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = folder;
+    button.className = activeComputerFolder === folder ? 'is-current' : '';
+    button.setAttribute('aria-pressed', String(activeComputerFolder === folder));
+    button.addEventListener('click', () => { activeComputerFolder = folder; renderComputerApp(); });
+    folderBar.append(button);
+  }
+  container.append(folderBar);
   if (activeComputerFileId !== null) {
     renderComputerUserFileEditor(container, userFiles);
     return;
@@ -5259,13 +5345,35 @@ function renderComputerFiles(container: HTMLElement): void {
     card.append(title, kind, detail, open);
     container.append(card);
   }
-  for (const file of userFiles) {
+  const inbound = getComputerHandoffs(state.flags).filter(item => item.direction === 'to-computer');
+  if (inbound.length) {
+    const inboundHeading = document.createElement('h4');
+    inboundHeading.textContent = 'From your phone';
+    container.append(inboundHeading);
+    for (const handoff of inbound) {
+      const card = document.createElement('article');
+      card.className = 'computer-content-card';
+      const title = document.createElement('strong'); title.textContent = handoff.title;
+      const preview = document.createElement('p'); preview.textContent = handoff.body.slice(0, 180);
+      const importButton = document.createElement('button'); importButton.type = 'button'; importButton.textContent = 'SAVE AS FILE';
+      importButton.disabled = userFiles.length >= MAX_COMPUTER_USER_FILES;
+      importButton.addEventListener('click', () => {
+        const nextFiles = [...getComputerUserFiles(state.flags), { id: 'file-' + Date.now().toString(36), name: handoff.title.slice(0, MAX_COMPUTER_USER_FILE_NAME_LENGTH), content: handoff.body.slice(0, MAX_COMPUTER_USER_FILE_CONTENT_LENGTH), folder: 'Unfiled', updatedAt: Date.now() }];
+        if (nextFiles.length > MAX_COMPUTER_USER_FILES) { toast('Your personal file collection is full.'); return; }
+        state.flags = replaceComputerUserFiles(state.flags, nextFiles);
+        state.flags = removeComputerHandoff(state.flags, handoff.id);
+        save(true); renderComputerApp(); toast('Saved from your phone.');
+      });
+      card.append(title, preview, importButton); container.append(card);
+    }
+  }
+  for (const file of userFiles.filter(item => activeComputerFolder === 'All files' || (item.folder ?? 'Unfiled') === activeComputerFolder)) {
     const card = document.createElement('article');
     card.className = 'computer-content-card';
     const title = document.createElement('strong');
     title.textContent = file.name;
     const kind = document.createElement('small');
-    kind.textContent = 'PERSONAL DOCUMENT';
+    kind.textContent = 'PERSONAL DOCUMENT · ' + (file.folder ?? 'Unfiled');
     const preview = document.createElement('p');
     preview.textContent = file.content.slice(0, 180) + (file.content.length > 180 ? '…' : '');
     const edit = document.createElement('button');
@@ -5275,7 +5383,17 @@ function renderComputerFiles(container: HTMLElement): void {
       activeComputerFileId = file.id;
       renderComputerApp();
     });
-    card.append(title, kind, preview, edit);
+    const share = document.createElement('button');
+    share.type = 'button';
+    share.textContent = 'SEND TO PHONE';
+    share.addEventListener('click', () => {
+      const next = addComputerHandoff(state.flags, 'to-phone', file.name, file.content, 'computer-' + Date.now().toString(36), Date.now());
+      if (!next) { toast('Shared space is full. Remove an old item from the phone first.'); return; }
+      state.flags = next;
+      save(true);
+      toast('File sent to your phone.');
+    });
+    card.append(title, kind, preview, edit, share);
     container.append(card);
   }
 }
@@ -5296,6 +5414,12 @@ function renderComputerUserFileEditor(container: HTMLElement, files: ComputerUse
   name.maxLength = MAX_COMPUTER_USER_FILE_NAME_LENGTH;
   name.placeholder = 'File name';
   name.value = existing?.name ?? '';
+  const folderInput = document.createElement('input');
+  folderInput.type = 'text';
+  folderInput.maxLength = 32;
+  folderInput.placeholder = 'Folder name (e.g. Projects)';
+  folderInput.value = existing?.folder ?? 'Unfiled';
+  folderInput.setAttribute('aria-label', 'Folder name');
   const editor = document.createElement('textarea');
   editor.className = 'computer-file-editor';
   editor.maxLength = MAX_COMPUTER_USER_FILE_CONTENT_LENGTH;
@@ -5316,7 +5440,11 @@ function renderComputerUserFileEditor(container: HTMLElement, files: ComputerUse
     let id = existing?.id ?? 'file-' + now.toString(36);
     let suffix = 1;
     while (!existing && files.some(file => file.id === id)) id = 'file-' + now.toString(36) + '-' + suffix++;
-    const updated: ComputerUserFile = { id, name: fileName, content, updatedAt: now };
+    const folder = folderInput.value.trim() || 'Unfiled';
+    const folderNames = new Set(files.filter(file => file.id !== existing?.id).map(file => file.folder ?? 'Unfiled'));
+    folderNames.add(folder);
+    if (folderNames.size > 12) { toast('You can use up to 12 folders.'); folderInput.focus(); return; }
+    const updated: ComputerUserFile = { id, name: fileName, content, folder, updatedAt: now };
     const next = existing
       ? files.map(file => file.id === existing.id ? updated : file)
       : [...files, updated];
@@ -5352,7 +5480,7 @@ function renderComputerUserFileEditor(container: HTMLElement, files: ComputerUse
     });
     actions.append(deleteButton);
   }
-  container.append(editorTitle, name, editor, actions);
+  container.append(editorTitle, name, folderInput, editor, actions);
 }
 function renderComputerFile(container: HTMLElement, file: typeof COMPUTER_FILES[number]): void {
   container.innerHTML = '';
