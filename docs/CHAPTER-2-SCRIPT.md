@@ -2119,6 +2119,20 @@ She admits that she had gone into rehearsal hoping the group would choose the ve
 
 Then they played it. The opening still sounded like the part she had built, while the revised transition gave everyone else a clearer place to enter. She says it was irritating how well it worked.
 
+She says there was another part of the rehearsal she had not expected to enjoy. Once they stopped comparing the recordings and played the whole section, she could hear details that had been invisible when she listened alone. One player left a little more space before the next phrase. Another held a note longer than she had in her recording. Neither change was written into her version, but both made the transition feel less like a join between two pieces and more like one shared movement.
+
+**TARA:** I used to think I had to know exactly what I wanted before I brought something to the group. Otherwise I was wasting their time.
+
+She says she still wants to arrive with an idea that is clear enough for people to try. She does not want the rehearsal to become a room where everyone guesses what she means. But she is beginning to see that a first version is not supposed to contain every answer. It gives the others something specific to respond to. Their suggestions can change the shape without erasing the work that came before.
+
+I ask whether it is difficult to hear a part she wrote played differently from the way she imagined it.
+
+**TARA:** Sometimes. Especially when I know exactly where I wanted the sound to land. But then somebody plays it another way and I hear a possibility I didn't make room for.
+
+She turns the folded sheet over and looks at the pencil marks on the back. They are not corrections so much as reminders: listen to the entrance, leave room after the phrase, don't rush the next part. She says she wants to bring those reminders to the next rehearsal, but not as instructions for everyone else. They are things she wants to pay attention to herself.
+
+The group does not need her to arrive with a finished answer. It needs her to explain the idea clearly enough that they can play it together, then listen to what happens. She seems more comfortable with that distinction now. The arrangement is still hers to shape, but it does not have to remain untouched to remain recognisably her work.
+
 **TARA:** I wanted the whole thing to be mine because I'd spent time on it. But the group has to play it, not just listen to me explain it.
 
 I tell her that keeping the part that works and changing the part that doesn't is still a decision she helped make. She nods. She does not have to defend every note to prove she contributed something.
