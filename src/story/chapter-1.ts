@@ -1553,7 +1553,7 @@ export const chapterOneStory: Story = {
     "day": "SATURDAY",
     "period": "MORNING",
     "next": "saturday-team-choice",
-    "text": "Devika looks at the handwritten list. 'The plants are the easy part. Who is watering them next week?' Ananya raises a muddy glove. 'I can do Monday and Wednesday. Not every day, though.' Meera offers Friday if the light is good. Devika gives her a look. 'niiru haakooke belaku beekilla.' 'It helps morale,' Meera replies. A nearby resident volunteers for Tuesday. The rota fills in through small negotiations rather than one person taking charge."
+    "text": "Devika looks at the handwritten list. 'The plants are the easy part. Who is watering them next week?' Ananya raises a muddy glove. 'I can do Monday and Wednesday. Not every day, though.' Meera offers Friday if the light is good. Devika gives her a look. 'Neeru haakoke belaku bekilla.' 'It helps morale,' Meera replies. A nearby resident volunteers for Tuesday. The rota fills in through small negotiations rather than one person taking charge."
   },
   "saturday-team-choice": {
     "speaker": "Narration",
@@ -2047,7 +2047,7 @@ export const chapterOneStory: Story = {
     background: 'tea-stall',
     day: 'SUNDAY',
     period: 'AFTERNOON',
-    text: `Devika has a book open beside a glass of water. She notices me, gives a small nod and marks her page with a receipt. “ivattu kelasada maatee beeda,” she says before I can ask. “I am reading something that has absolutely nothing to do with agreements.” The tea-stall owner sets down a fresh cup and asks whether she wants the usual. She nods. “This is my attempt at having a routine that does not involve a deadline.” She tells me she likes coming here when the stall is quiet because nobody expects her to solve anything. We talk about the book for a little while, then about how difficult it can be to keep a day free once other people know you are available. She does not offer a life lesson. She simply turns the page when she is ready.`,
+    text: `Devika has a book open beside a glass of water. She notices me, gives a small nod and marks her page with a receipt. “Ivattu kelasa maatu beda,” she says before I can ask. “I am reading something that has absolutely nothing to do with agreements.” The tea-stall owner sets down a fresh cup and asks whether she wants the usual. She nods. “This is my attempt at having a routine that does not involve a deadline.” She tells me she likes coming here when the stall is quiet because nobody expects her to solve anything. We talk about the book for a little while, then about how difficult it can be to keep a day free once other people know you are available. She does not offer a life lesson. She simply turns the page when she is ready.`,
     choices: [
       { label: 'Ask what she is reading, then let her return to it.', next: 'sunday-evening', effects: [{ character: 'devika', changes: { familiarity: 1 }, memory: 'Candy shared a quiet Sunday tea break with Devika outside their usual practical conversations.' }] },
       { label: 'Wish her a peaceful afternoon and leave her to read.', next: 'sunday-evening', effects: [{ character: 'devika', changes: { respect: 1 }, memory: 'Candy respected Devika’s quiet time and did not turn it into another appointment.' }] },
