@@ -6472,7 +6472,7 @@ The café is quiet enough that I can hear the cups being set down behind the cou
 
 He places a glass of water on the table. I choose a seat and settle in; he returns to the counter.
 
-I have only just opened the menu when Ananya comes in. If she is known to me, she greets me with a familiar smile and asks whether the seat opposite is free. If she is not known, she remains an unnamed customer in the background and no conversation is forced.
+I have only just opened the menu when Ananya comes in. On this full-gathering path she is already known to me, and she greets me with a familiar smile before asking whether the seat opposite is free.
 
 She has a small notebook in her hand, but she does not open it. She orders a drink, then sits down with the notebook beside her.
 
@@ -6488,7 +6488,7 @@ She laughs. She says they have been changing the paper bridge all week, and she 
 
 She does not sound tired of it. She is amused that a small school project has taken over a corner of the house, and she likes that the children have kept changing it without asking her to provide the answer.
 
-Meera arrives a few minutes later, carrying a small envelope. If she is known to me, she sees Ananya and comes over after ordering. If she is not known, she remains an ordinary customer and no personal exchange is assumed.
+Meera arrives a few minutes later, carrying a small envelope. She sees Ananya and comes over after ordering.
 
 **MEERA:** Is this the table where people are allowed to sit without discussing a project?
 
@@ -6506,7 +6506,7 @@ Ananya says she has the opposite problem: she sees a room and immediately starts
 
 They laugh. The conversation is easy, without the careful language they used when discussing the square.
 
-If Devika is known and naturally present, she arrives after the others have settled. She has a book tucked under one arm and orders tea before joining the table. She looks at the three of us.
+Devika arrives after the others have settled. She has a book tucked under one arm and orders tea before joining the table. She looks at the three of us.
 
 **DEVIKA:** I see this is a gathering with no agenda.
 
