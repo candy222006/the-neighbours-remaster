@@ -2019,3 +2019,11 @@ Verify game #3326 failed during story validation: **602/603 tests passed**. The 
 - Moved C2-81 to Friday 3 July evening. C2-77 remains Friday morning at Ananya's home and C2-78 remains Friday afternoon at the Shetty home, so the three scenes now align with their respective residents' availability.
 - Updated the route matrix and chronology regression test; no scene content, character, choice, flag or schedule entry was added.
 - Screenplay commit: `19bf090317bb340ed04cf3f2c723cb6eba264b1f`; matrix commit: `99d0350ca176c50e2b09e44ff6e69c010cac120c`; test commit: `598cef8da56e941d8d1ee34f28d9a0dca272ac51`. Exact-head CI is pending.
+
+
+## Remaining one-off resident-presence windows — 29 December 2026
+
+- The schedule audit distinguishes ordinary recurring availability from one-off authored story presence. Four scenes require explicit date-bound presence support when the later integration phase begins: C2-66 (eligible Ananya/Meera/Devika at the square, Monday 29 June afternoon), C2-71 (eligible residents at the square, Sunday 5 July afternoon), C2-74 (Shankar at Old Junction tea stall, Tuesday 30 June morning) and C2-79 (Ananya/Meera/Devika at Corner Café, Sunday 5 July morning).
+- These are not recurring weekly routines and must not be silently treated as if the current weekly schedule already supplies them. Keep each scene's acquaintance/attendance gates; if a required person is not present in the eventual one-off window, use the authored fallback.
+- No daily-loop schedule integration was started during the story-only pass. The one-off presence entries are deliberately deferred until both Chapter One and Chapter Two pass their story gates, consistent with the no-gameplay-integration boundary.
+- The ordinary schedule mismatches found in C2-68, C2-77, C2-78 and C2-81 have been corrected in the screenplay/route matrix to their existing resident windows. C2-68 is Saturday morning; C2-77 Friday morning; C2-78 Saturday afternoon; C2-81 Friday evening.
