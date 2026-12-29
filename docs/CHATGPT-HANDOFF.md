@@ -3389,3 +3389,8 @@ The 22 June noticeboard scene had described the temporary trial as active even t
 ## C2-22 notice chronology checkpoint — 29 December 2026
 
 The Thursday 25 June noticeboard scene also treated the shared-space trial as already underway, despite C2-12's Saturday 27 June trial date. C2-22 now labels the notice as a proposed trial planned for 27 June, keeps the route test in future tense, and aligns both Isha-present and Candy-only versions. Regression assertion and narrative audit added. Latest screenplay/test head: `263ce55d75ed5a3fbea75f07fa125eeb80565d22`. Exact-head CI remains pending. No route, choice, flag, schedule or runtime change.
+
+
+## C2-36 day-before-trial checkpoint — 29 December 2026
+
+C2-36 (Friday 26 June) now states that the residents will try the temporary arrangement tomorrow, Saturday 27 June; its notice and passer-by exchange no longer imply the trial is already active. Added a regression assertion and synchronized the narrative audit. Latest screenplay/test head: `dcc070804ecaba255c1fc81f8e6d88e6392f3dbe`. Exact-head CI remains pending. No route, choice, flag, schedule or runtime change.
