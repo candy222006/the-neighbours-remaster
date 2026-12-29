@@ -1,3 +1,13 @@
+## Chapter Two exact-head audit checkpoint — 29 December 2026
+
+- Exact PR #283 head `94cb9ed5e3e6ade5e8b4d0b7dfb9ba61b1c8f99d`; Verify game **#3229 passed** with **582/582 tests**, story/relationship validation, TypeScript checking and production build.
+- The committed parser covers 61 required screenplay entries and seven major choices. Exact selected-path output: **72,352 shortest / 72,403 representative / 72,554 longest**. Full-attendance assumptions and all exclusions are recorded in `CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md`; it excludes 26 first-meeting recovery blocks / 1,533 words, one household-memory catalogue / 40 words and the C2-22 Candy-only fallback / 340 words, as well as optional material and author/continuity text. This is an editorial count, not measured playtime.
+- Static reconciliation: the screenplay has 63 scene headings (61 required plus optional C2-41/C2-63); the dated route matrix has 63 rows (61 required plus the C2-28 morning alternative and C2-41 alternate). C2-63 remains optional and unscheduled.
+- C2-46 is correctly identified in the screenplay, route matrix and audit as Ananya's client-room follow-through from C2-51, not a shared-square scene. Its C2-14 memory is attendance-gated; C2-77 and C2-79 handle missed C2-46 knowledge without implying Candy heard the offscreen call.
+- PR remains open/draft/unmerged. No merge/rebase, runtime integration, Chapter Three or APK work. Continue the final chronological voice, continuity and route-accessibility read before declaring Chapter Two complete.
+
+---
+
 ## C2-14 three-week closing language — 29 December 2026
 
 Corrected the final reflection's remaining singular-week references. The close now says the three weeks are not unfinished merely because some decisions remain open, and the acknowledgement label refers to letting the three weeks settle. The old-game reflection now refers to the stay rather than “this week.” Added route-count test assertions. No choice, route, flag, schedule or runtime event changed.
