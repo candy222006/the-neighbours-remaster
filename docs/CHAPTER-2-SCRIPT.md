@@ -5490,7 +5490,7 @@ She grins and takes the sheet towards her room. The group will play it again whe
 
 **Provisional window:** Saturday 4 July, morning.
 
-**First-meeting recovery:** If Candy has not met Kavitha, she introduces herself before showing the notebook: **KAVITHA:** I'm Kavitha, Rohan and Tara's mother. I don't think we've properly met. Set the existing met-kavitha-nayak flag and first-meeting memory. Do not repeat the introduction if C2-45 was attended.  
+**First-meeting recovery:** If Candy has not met Kavitha, she introduces herself before showing the notebook: **KAVITHA:** I'm Kavitha, Rohan and Tara's mother. I don't think we've properly met. Record the ordinary first-meeting memory in her existing `kavitha-nayak` resident acquaintance record; do not create a `met-kavitha-nayak` flag or any new persistent route flag. Do not repeat the introduction if C2-45 was attended.  
 **Location:** Nayak home, veranda.  
 **Cast:** Kavitha; Candy. Sandeep, Rohan and Tara are not assumed present.  
 **Mainline role:** Give Kavitha a personal moment beyond family scheduling and teaching logistics. Her interest in biology is shown through a private field notebook, not a lesson or a task for Candy.
@@ -5583,7 +5583,7 @@ She gathers the pencil and the loose sheets. I offer to move the glass, but she 
 
 She carries the notebook inside. The conversation has not become a biology lesson, and I have not been given anything to collect or complete. It has simply shown me something she keeps for herself: a record of details that interest her, even when nobody has asked her to teach them.
 
-**Continuity:** This is Kavitha's personal field-notebook interest, separate from C2-45's family availability conversation. If Candy has not met her, she introduces herself briefly and uses the existing met-kavitha-nayak memory; do not repeat the introduction if C2-45 was attended. No new hobby system, collection mechanic, school assignment or task is created.
+**Continuity:** This is Kavitha's personal field-notebook interest, separate from C2-45's family availability conversation. If Candy has not met her, she introduces herself briefly and uses the existing `kavitha-nayak` resident acquaintance record; do not repeat the introduction if C2-45 was attended. No new hobby system, collection mechanic, school assignment or task is created.
 
 ---
 
