@@ -170,6 +170,9 @@ test("C2-14 date boundary follows the final Monday-morning scene", () => {
 
 test("runtime C2-14 waits until after C2-84 on Monday 6 July", async () => {
   const source = readFileSync("src/story/chapter-two-close.ts", "utf8");
+  const main = readFileSync("src/main.ts", "utf8");
+  assert.ok(main.includes("getChapterTwoCloseEvent(state.world.dayIndex, state.flags, state.world.periodIndex)"),
+    "the runtime must pass the current period so a missed final-morning scene closes in the afternoon");
   const javascript = ts.transpileModule(source, {
     compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
   }).outputText;
