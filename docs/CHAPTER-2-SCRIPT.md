@@ -4204,7 +4204,7 @@ We walk a little way along the path before going our separate ways. She leaves t
 
 **First-meeting recovery:** If Candy has not met Isha before this scene, reuse the short introduction from C2-49 exactly once before discussing the coursework, set `met-isha` and the first-meeting memory, and do not imply that she knows him from the noticeboard scene.
 
-**Deepa first-meeting recovery:** If Candy has not met Deepa because C2-42 was missed, she introduces herself briefly as Isha and Kabir's mother before joining the conversation. Set the existing `met-deepa-shetty` flag and first-meeting memory. If Candy already knows her, use a familiar greeting and do not replay the introduction.
+**Deepa first-meeting recovery:** If Candy has not met Deepa because C2-42 was missed, she introduces herself by name before joining the conversation: **DEEPA:** I'm Deepa, Isha and Kabir's mother. Set the existing `met-deepa-shetty` flag and first-meeting memory. If Candy already knows her, use a familiar greeting and do not replay the introduction.
 
 Isha has spread three printed designs across the dining table. Her laptop is open beside them, but the screen has gone dark. A ruler, a pencil and a small stack of scrap paper sit near her elbow. She has placed a glass of water on the far corner, well away from the prints.
 
