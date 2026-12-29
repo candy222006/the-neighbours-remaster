@@ -288,6 +288,7 @@ test("mainline public-place scenes preserve existing discovery flags and first i
   const pharmacy = sceneById(screenplay, "76");
   assert.ok(pharmacy.includes("This is Candy's first mainline conversation with Sahana"));
   assert.ok(pharmacy.includes("location discovery alone does not mean they have spoken"));
+  assert.ok(!pharmacy.includes("First-meeting recovery"));
   assert.ok(pharmacy.includes("**SAHANA:** Good morning. I'm Sahana. Looking for something?"));
   assert.ok(pharmacy.includes("sets the existing `visited-pharmacy` flag if absent"));
   const cafeReturn = sceneById(screenplay, "79");
