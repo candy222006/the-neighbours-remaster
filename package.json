@@ -14,7 +14,8 @@
     "assets:manifest": "node scripts/asset-pipeline.mjs manifest",
     "assets:check": "node scripts/asset-pipeline.mjs check",
     "assets:webp": "node scripts/asset-pipeline.mjs webp",
-    "test:asset-pipeline": "node --test tests/asset-pipeline.test.mjs"
+    "test:asset-pipeline": "node --test tests/asset-pipeline.test.mjs",
+    "verify:production-bundle": "node scripts/check-production-bundle.mjs"
   },
   "devDependencies": {
     "typescript": "~5.9.3",

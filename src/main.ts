@@ -7980,6 +7980,7 @@ if (import.meta.env.DEV) {
   installDevDrawer({
     enterSandbox: () => {
       if (devSandboxActive || !$('#title-screen').hidden) return false;
+      activeCutscene?.skip();
       clearAutoSkipTimer();
       if (isTyping) finishDialogueText();
       devOriginalState = JSON.parse(JSON.stringify(state)) as SaveData;

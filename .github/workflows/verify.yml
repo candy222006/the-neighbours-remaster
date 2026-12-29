@@ -26,3 +26,5 @@ jobs:
         run: npm test
       - name: Type-check and build
         run: npm run build
+      - name: Verify development tooling is absent from production bundle
+        run: npm run verify:production-bundle
