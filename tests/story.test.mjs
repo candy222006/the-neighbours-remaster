@@ -710,7 +710,7 @@ test('character presentation metadata uses supported visual states and valid sto
   const poses = ['standing', 'seated', 'working', 'holding-camera', 'leaning'];
   for (const [id, presentation] of Object.entries(characterPresentations)) {
     assert.ok(story[id], 'presentation references missing beat ' + id);
-    assert.ok(['Ananya', 'Meera', 'Devika', 'Saraswathi', 'Srinivasa', 'Shopkeeper', 'Tea-stall owner', 'Regular 1'].includes(story[id].speaker), id + ' assigns a portrait to a non-character beat');
+    assert.ok(['Ananya', 'Meera', 'Devika', 'Saraswathi', 'Srinivasa', 'Shopkeeper', 'Tea-stall owner'].includes(story[id].speaker), id + ' assigns a portrait to a non-character beat');
     if (presentation.expression) assert.ok(expressions.includes(presentation.expression), id + ' has an unsupported expression');
     if (presentation.pose) assert.ok(poses.includes(presentation.pose), id + ' has an unsupported pose');
   }
