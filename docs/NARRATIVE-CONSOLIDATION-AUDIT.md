@@ -1,12 +1,12 @@
 # Latest PR #371 editorial checkpoint — 29 December 2026
 
-- PR #371 remains **open, draft and unmerged** on `avi/chapter-one-dialogue-flow-roman-kannada`. Latest source/test head: `1c258ce1306319494245cf741f9ce2d203c02295`; later commits on the branch update documentation only.
-- Verify game **#3427 passed on the exact source/test head**: **910/910 tests**, story/relationship validation, TypeScript and Vite production build. [Run #3427](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52568279952).
+- PR #371 remains **open, draft and unmerged** on `avi/chapter-one-dialogue-flow-roman-kannada`. Latest source/test head: `dc794aa50197801016e2430cbf89a839cc5238b5`; later commits on the branch update documentation only.
+- Verify game **#3436 passed on the exact source/test head**: **910/910 tests**, story/relationship validation, TypeScript and Vite production build. [Run #3436](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52569288240).
 - Runtime inventory: **273 unique scenes**, **76 choice-bearing beats**, **213 options**. The screenplay runtime index contains all 273 scene IDs. Static graph scan: **401 literal destinations, zero unresolved**, every scene has day/period metadata, and no backward calendar transitions.
-- Exact selected-path parser output: **23,828 all-branch player-visible words**, **5,886 shortest** and **12,308 longest** flag-valid route words, and **2,291,396,029,688,070,144,000** complete flag-valid routes. These are source-derived counts, not measured playtime.
-- The chronological editorial read covers all seven days. Final continuity corrections: Meera's Wednesday personal-photo branch now shows the photograph before Candy reacts and acknowledges the optional second-walk invitation; Devika's Sunday book prompt no longer pre-answers the player's question; the Friday noticeboard note no longer assumes Candy has already met Ananya.
+- Exact selected-path parser output: **23,829 all-branch player-visible words**, **5,887 shortest** and **12,309 longest** flag-valid route words, and **2,291,396,029,688,070,144,000** complete flag-valid routes. These are source-derived counts, not measured playtime.
+- The chronological editorial read covers all seven days. Final continuity corrections: Meera's Wednesday personal-photo branch now shows the photograph before Candy reacts and acknowledges the optional second-walk invitation; Devika's Sunday book prompt no longer pre-answers the player's question; the Friday noticeboard note no longer assumes Candy has already met Ananya; Saturday dinner now describes only the parts Candy missed, whether he attended or stayed home.
 - Romanised Kannada, speaker attribution, first-person narration, missed introductions, callbacks and scene transitions are covered by the passing suite. A fluent native-speaker review and timed story-only playthrough remain outstanding; no measured playtime or manual Android playability is claimed.
-- Chapter Two PR #283 remains open/draft/unmerged at `c011f771c3ce9524c4e9f5d41f9c407c9f64f9fa`; Verify game #3416 passed on that exact head.
+- Chapter Two PR #283 remains open/draft/unmerged at `c011f771c3ce9524c4e9f5d41f9c407c9f64f9fa`; Verify game #3416 passed on that exact head. The cross-chapter Devika prerequisite now correctly points to Chapter One's mandatory Thursday 11 June market-folder introduction.
 - Version 1 story scope remains Chapters One and Two only. No Chapter Three, free-roam integration, rebase or merge is authorised during the story gate.
 
 ---
