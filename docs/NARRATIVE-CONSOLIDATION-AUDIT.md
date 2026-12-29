@@ -1978,3 +1978,12 @@ Verify game #3322 failed in the story-validation step: 603 tests ran, 600 passed
 ## C2-36 canonical wording assertion correction — 29 December 2026
 
 Verify game #3326 failed during story validation: **602/603 tests passed**. The only failure was the C2-36 day-before-trial regression assertion. The canonical screenplay already says, “I say the residents are trying a temporary arrangement tomorrow.” The assertion had omitted the opening “I say”, so it was checking wording the scene did not contain. Updated the assertion to match the authored sentence; the scene itself was not changed. Exact-head verification on the correction commit is pending. No route, choice, flag, schedule, runtime or word-count change.
+
+
+## C2-66 individual-resident attendance correction — 29 December 2026
+
+- The final scene-by-scene review found that C2-66's early follow-through exchange included Ananya, Meera and Devika dialogue before the explicit two-or-more-resident group gate. A single-resident or Candy-only route could therefore imply that an absent resident had spoken.
+- Rewrote that passage so each named contribution is individually gated by the resident being already known and actually present. Removed two repeated lines; the measured response remains available to whichever resident or residents are present. The existing full-group, single-resident and Candy-only paths remain distinct.
+- Added regression assertions for all three individual dialogue gates and for removal of the unconditional group attribution.
+- No choice, scene, flag, schedule, runtime event, resident decision or player responsibility was added. The change is screenplay/test-only; route count is expected to remain unchanged but must be refreshed after exact-head verification.
+- Latest screenplay/test commits: `f827ebee956a029a9fe9af0b0acdbef42296d5b9` and `b78da24ee8a5ca0ad12b2ba495b9f4e47ec394aa`. Exact-head Verify game is pending; do not claim a pass until it completes.
