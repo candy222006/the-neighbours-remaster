@@ -241,7 +241,7 @@ test('Ananya and Devika retain natural Kannada in their quieter Week One exchang
 test('Srinivasa keeps reflective advice grounded in everyday neighbourhood details', () => {
   assert.match(chapterOneStory.neighbours.text, /Give it a few days\. You'll start recognising people without trying\./);
   assert.match(chapterOneStory['tuesday-homecoming-veranda'].text, /Come by a few more times\. Then you'll know which stall you like better\./);
-  assert.match(chapterOneStory['wednesday-homecoming'].text, /somewhere nearby to walk when you need a bit of air/);
+  assert.match(chapterOneStory['wednesday-homecoming'].text, /most people still give directions by the tea stall or the old bus stop/i);
   assert.match(chapterOneStory['wednesday-homecoming-gate'].text, /hinge will start sticking even more/);
   assert.match(chapterOneStory['thursday-homecoming-neighbour'].text, /doesn't have to be available every minute/);
   assert.match(chapterOneStory['saturday-evening-home'].text, /Remembering to water them next week/);
