@@ -922,6 +922,6 @@ test('Chapter One screenplay tea-stall voices and Kannada spelling match the run
   const storyEnd = screenplay.indexOf('## Runtime story expansion addendum', storyStart);
   assert.ok(storyStart >= 0 && storyEnd > storyStart, 'the player-facing screenplay body must be bounded');
   const playerStory = screenplay.slice(storyStart, storyEnd);
-  assert.doesNotMatch(playerStory, /\\b(?:naanu|neenu|aaytu|aayta|aaytaa|hoogoona|beeda|saasive|kaanuttide)\\b/i);
-  assert.doesNotMatch(playerStory, /[\\u0C80-\\u0CFF]/);
+  assert.doesNotMatch(playerStory, /\b(?:naanu|neenu|aaytu|aayta|aaytaa|hoogoona|beeda|saasive|kaanuttide)\b/i);
+  assert.doesNotMatch(playerStory, /[\u0C80-\u0CFF]/);
 });
