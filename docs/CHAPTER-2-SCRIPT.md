@@ -6783,9 +6783,7 @@ She moves one print to the side and places another in its position. The images a
 
 She says the working title, *Between showers*, still feels right on some days and too neat on others. It suggests a gap between two events, but the photographs are not all about waiting for the next shower. Some are about what remains after the rain has moved away.
 
-If Candy attended C2-61, Meera refers to the earlier print arrangement and the provisional title.
-
-If Candy missed C2-61, Meera explains that she has been collecting photographs from the monsoon and has been trying to find a sequence that feels honest. Do not assume Candy has seen the earlier prints or knows the title.
+**C2-61 attendance gate:** This scene is available only after Candy has met Meera and completed C2-61's existing photo-essay introduction (`met-meera` and `c2-meera-photo-essay-complete`). If C2-61 was missed or either prerequisite is absent, omit C2-83 and its C2-14 callback. Do not use this scene as a missed-C2-61 recovery; Chapter Three can introduce Meera's current project without claiming Candy saw the June prints.
 
 I look at the photographs without touching them. The one beneath the tree seems empty at first, but there is a small reflection in the wet ground. Meera notices where I am looking.
 
