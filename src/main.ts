@@ -1,4 +1,5 @@
 import './style.css';
+import { installDevDrawer } from './dev/dev-drawer';
 import { animateSceneEntrance } from './animation/scene-motion';
 import { animateRoomTransition } from './animation/room-transition';
 import { EMPTY_CUTSCENE_STATE } from './animation/cutscene';
@@ -263,6 +264,9 @@ app.innerHTML = `
 
 const $ = <T extends HTMLElement>(selector: string) => document.querySelector<T>(selector)!;
 let state: SaveData = freshState();
+let devSandboxActive = false;
+let devOriginalState: SaveData | null = null;
+let devOriginalNeighbourVisit: NeighbourHomeVisit | null = null;
 type SaveSlotMode = 'load' | 'save' | 'new';
 type TextSpeed = 'slow' | 'normal' | 'fast' | 'instant';
 let activeSlotId = 'slot-1';
@@ -2761,6 +2765,7 @@ function startDialogueText(text: string, beatId: string): void {
 }
 
 function save(quiet = false): boolean {
+  if (devSandboxActive) return true;
   try {
     state.version = 12;
     state.savedAt = Date.now();
@@ -7970,6 +7975,96 @@ setupMenuCharacterStages();
 
 loadUserSettings();
 if (load()) $('#continue-button').hidden = false;
+
+if (import.meta.env.DEV) {
+  installDevDrawer({
+    enterSandbox: () => {
+      if (devSandboxActive || !$('#title-screen').hidden) return false;
+      clearAutoSkipTimer();
+      if (isTyping) finishDialogueText();
+      devOriginalState = JSON.parse(JSON.stringify(state)) as SaveData;
+      devOriginalNeighbourVisit = activeNeighbourVisit;
+      state = JSON.parse(JSON.stringify(state)) as SaveData;
+      activeNeighbourVisit = null;
+      devSandboxActive = true;
+      $('#title-screen').hidden = true;
+      if (state.mode === 'free-roam') showDailyLife();
+      else {
+        $('#daily-life-screen').hidden = true;
+        $('#dialogue-wrap').hidden = false;
+        render();
+      }
+      return true;
+    },
+    leaveSandbox: () => {
+      if (!devSandboxActive || !devOriginalState) return;
+      state = devOriginalState;
+      activeNeighbourVisit = devOriginalNeighbourVisit;
+      devOriginalState = null;
+      devOriginalNeighbourVisit = null;
+      if (state.mode === 'free-roam') showDailyLife();
+      else {
+        $('#daily-life-screen').hidden = true;
+        $('#dialogue-wrap').hidden = false;
+        render();
+      }
+      devSandboxActive = false;
+    },
+    getSnapshot: () => ({
+      mode: state.mode,
+      sceneId: state.beatId,
+      sceneIds: Object.keys(story),
+      dayIndex: state.world.dayIndex,
+      week: state.world.week,
+      periodIndex: state.world.periodIndex,
+      day: currentWorldDay(state.world),
+      period: currentWorldPeriod(state.world),
+      flags: [...state.flags],
+      relationships: JSON.parse(JSON.stringify(state.relationships)) as Record<string, Record<string, number>>
+    }),
+    jumpToScene: (sceneId) => {
+      if (!story[sceneId] || !devSandboxActive) return false;
+      state.mode = 'story';
+      state.beatId = sceneId;
+      activeNeighbourVisit = null;
+      $('#title-screen').hidden = true;
+      $('#daily-life-screen').hidden = true;
+      $('#dialogue-wrap').hidden = false;
+      render();
+      return true;
+    },
+    setWorldTime: (dayIndex, periodIndex) => {
+      if (!devSandboxActive) return;
+      const safeDayIndex = Math.max(0, Math.min(365, Math.floor(Number.isFinite(dayIndex) ? dayIndex : 0)));
+      state.mode = 'free-roam';
+      state.world = {
+        ...state.world,
+        dayIndex: safeDayIndex,
+        week: Math.floor(safeDayIndex / 7) + 1,
+        periodIndex: Math.max(0, Math.min(3, Math.floor(Number.isFinite(periodIndex) ? periodIndex : 0))),
+        locationId: 'home',
+        started: true
+      };
+      activeNeighbourVisit = null;
+      showDailyLife();
+    },
+    setRelationship: (character, stat, value) => {
+      if (!devSandboxActive || !state.relationships[character as CharacterKey]) return;
+      state.relationships[character as CharacterKey][stat as keyof RelationshipStats] = Math.max(0, Math.min(10, Number.isFinite(value) ? value : 0));
+      if (state.mode === 'story') render();
+    },
+    setFlag: (flag, enabled) => {
+      if (!devSandboxActive || !flag.trim()) return;
+      const normalized = flag.trim();
+      state.flags = enabled
+        ? [...new Set([...state.flags, normalized])]
+        : state.flags.filter(item => item !== normalized);
+      if (state.mode === 'story') render();
+      else renderDailyLife();
+    }
+  });
+}
+
 
 const dismissBootScreen = (): void => {
   window.setTimeout(() => document.getElementById('boot-screen')?.classList.add('is-ready'), 420);
