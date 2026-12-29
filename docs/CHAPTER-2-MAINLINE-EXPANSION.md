@@ -2282,3 +2282,16 @@ Regression tests now cover the corrected chronology, date-relative family dialog
 The final third-week first-meeting pass found that C2-77 was a private Ananya home visit without an explicit acquaintance prerequisite. Added the existing `met-ananya` gate: if Candy has not met her, her established first-meeting recovery keeps priority and C2-77 plus its C2-14 callback are omitted. If he has met her but missed C2-46, the existing two-line paper-bridge context recovery remains available. No new flag or introduction was added.
 
 Exact-source route parser rerun after this author-only continuity change remains **72,234 / 72,285 / 72,436** across 61 required entries. Isolated V8 only; Node test runner, GitHub CI, typecheck, build, story validation and timed playthrough remain unrun.
+
+
+## Exact route recount and callback-gate verification — 29 December 2026
+
+The committed route counter was executed in isolated V8 against the current screenplay blob `32fdb9b9626cab179e62f8bb899a44f9d1e830f5` and parser blob `7015a35831fe7a62a896585996c822946033cf78` at source checkpoint `673bf33e2380d1c4f340a51411c5c62b3abc9a48`:
+
+- **72,237 shortest / 72,288 representative / 72,439 longest** across 61 required entries and seven major choices. The shortest selected path clears the 72,000-word five-hour editorial floor by 237 words at 240 WPM. It remains a screenplay estimate, not measured playtime or proof that all entries are integrated into runtime.
+- The 61 required entries are distinct from optional C2-41 and C2-63. All required entries have provisional windows, locations, cast and mainline roles, and all 61 appear in the playable-order map.
+- All 21 third-week scenes C2-64–C2-84 have one attendance-gated C2-14 callback. C2-64 independently gates each neighbour's presence; C2-71 supports two-resident, one-resident and no-resident outcomes; C2-79 does not force a partial or unacquainted neighbour gathering.
+- Corrected C2-14's C2-46 client-room callback gate so it sits immediately above the memory paragraph. Updated regression extraction to identify exact level-two scene headings instead of relying on numeric scene order or matching historical subheadings. Stale expectations were aligned with current Nikhil, Ananya, resident-review and Ajji wording; no player-facing story prose was rewritten.
+- A custom in-memory harness executed all 25 Chapter Two route-test assertion bodies against the exact source files: **25/25 passed**. The subprocess result in the first test was supplied from the independently executed parser. This is not an actual Node test-runner invocation; `npm test`, build, CI and timed playthrough remain unverified.
+
+Continue the Chapter Two-only quality and route-accessibility pass. Do not begin Chapter Three or gameplay integration until Chapter Two passes its official verification gates.
