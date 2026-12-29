@@ -778,8 +778,11 @@ test('mixed Chapter One exchanges keep action in Candy POV narration and preserv
   assert.match(chapterOneStory['arrival-kitchen-offer'].text, /glances towards the stairs/i);
   assert.ok(chapterOneStory['arrival-coffee-question'].text.includes("you haven't told us what you've been doing lately."));
   assert.ok(chapterOneStory['wednesday-ask'].text.includes('hasiru dari hididu hogu.'));
-  assert.match(chapterOneStory['wednesday-meera-brief'].text, /I tell her I am staying for a few weeks/);
-  assert.match(chapterOneStory['wednesday-meera-close'].text, /She repeats my name/);
+  assert.match(chapterOneStory['wednesday-meera-brief'].text, /Evening hottige ee dari innu chennagirutte/i);
+  assert.doesNotMatch(chapterOneStory['wednesday-meera-brief'].text, /few weeks|run into each other again/i);
+  assert.doesNotMatch(chapterOneStory['wednesday-meera-brief-followup'].text, /No worries|keep you standing here/i);
+  assert.doesNotMatch(chapterOneStory['wednesday-meera-close'].text, /repeats my name|Candy/i);
+  assert.match(chapterOneStory['wednesday-meera-close'].text, /nanu hogbeku/i);
   assert.doesNotMatch(chapterOneStory['wednesday-meera-close-extra'].text, /kelavu vara|few more weeks|run into each other again/i);
   assert.match(chapterOneStory['wednesday-meera-close-extra'].text, /watch that muddy turn near the stream/i);
 });
