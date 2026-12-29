@@ -5630,13 +5630,7 @@ The square has had another week to settle around the temporary arrangement. The 
 
 I approach the noticeboard. The temporary arrangement is visible from the path, whether anyone is there to discuss it or not. If Ananya is known and present, she has the two layout sketches folded in her notebook. If Meera is known and present, she has a small set of photographs from different days, all framed around the space rather than the people using it. If Devika is known and present, she has the latest wording of the temporary note. The material that is present is useful, but none of it provides a finished answer.
 
-**Author-only fallback:** If C2-28 was missed, the residents explain the current arrangement from what they can see and use. If C2-66 was missed, omit the callback to the first follow-through. Do not claim Candy attended either earlier scene.
-
-**ANANYA, if present:** We've had enough ordinary days to see what this position does. Not enough to say it works for every situation, but enough to know what we should keep watching.
-
-**MEERA, if present:** The photographs show a few different hours. They don't tell us how everyone felt, but they help us compare the same places.
-
-**DEVIKA, if present:** And the note should stay as careful as the decision. We can say what we're keeping for now without calling it permanent.
+**Author-only gate:** If C2-66 was missed, omit any callback to the first follow-through. Do not claim Candy attended C2-28 or C2-66 unless the corresponding attendance flags are present.
 
 The first thing to consider is what has actually changed, not what anyone hoped would happen. Someone used the bench while another person passed behind them. The route remained open, though a person carrying a large bag moved closer to the tree. The notice was easier to find from one approach than the other. The open patch was used differently at different times, and nobody needed to assign it a single purpose.
 
@@ -5658,6 +5652,14 @@ The paving report remains separate from the layout review. The visible uneven ed
 The noticeboard cover remains a separate practical question. The rain has shown why it would be useful, but nobody has volunteered to build, buy or maintain one. The note does not assign the work to anyone, a drawing does not become a work order, and photographs are not treated as evidence of consent.
 
 **If at least two eligible residents are present — use the full group path:**
+
+**If Candy attended C2-28:** The residents acknowledge the observation passed on after Sunday's visit, but compare it with their own experience before deciding what to keep. The comment is not treated as a decision or instruction.
+
+**ANANYA, if present:** We've had enough ordinary days to see what this position does. Not enough to say it works for every situation, but enough to know what we should keep watching.
+
+**MEERA, if present:** The photographs show a few different hours. They don't tell us how everyone felt, but they help us compare the same places.
+
+**DEVIKA, if present:** And the note should stay as careful as the decision. We can say what we're keeping for now without calling it permanent.
 
 If Deepa is known and present, she says the open patch has been useful because it has not been given a fixed purpose.
 
@@ -5695,6 +5697,8 @@ The resident looks at the current arrangement and reports the selected C2-28 out
 - **Notice improved:** The resident says the bench stayed where it was and the notice is now easier to read from the green-path approach.
 - **Open patch preserved:** The resident says the open area remains unassigned and continues to serve people passing through or stopping briefly.
 - **Waited for more observations:** The resident says the arrangement stayed unchanged during the extra week and remains temporary.
+
+If Candy attended C2-28, the resident acknowledges the observation he passed on and explains that it was one view, compared with the residents' own experience before the decision was reached.
 
 **[present resident]:** We've decided to keep the current arrangement for now. It's still temporary, and we'll revisit it only if ordinary use gives us a specific reason.
 
