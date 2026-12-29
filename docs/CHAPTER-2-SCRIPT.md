@@ -2131,7 +2131,7 @@ A man standing near the board reads the heading twice. He looks towards the benc
 
 I say that is how I understand it. The note describes what the residents are observing, not a final decision. He nods and says he sometimes sits there after walking back from the market. The shade reaches the bench at a useful time, but he has also had to move his bag when people pass close behind him.
 
-**MAN:** If they're still comparing things, what would you pay attention to first?
+**MAN:** If they're still comparing things, what do you think the residents should try next?
 
 I tell him I can offer one observation, not settle the layout. There is no formal contact route and no expectation that I keep collecting comments.
 

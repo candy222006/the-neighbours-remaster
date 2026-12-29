@@ -426,7 +426,7 @@ test("C2-28 relays Candy's observation without giving him decision authority", (
   const c266 = sceneById(screenplay, "66");
   const c271 = sceneById(screenplay, "71");
   const c214 = sceneById(screenplay, "14");
-  assert.ok(c228.includes("If they're still comparing things, what would you pay attention to first?"));
+  assert.ok(c228.includes("If they're still comparing things, what do you think the residents should try next?"));
   assert.ok(c228.includes("I give him my answer. He listens, then says he will pass it along when he next speaks with the residents."));
   assert.ok(c228.includes("There is no formal contact route and no expectation that I keep collecting comments."));
   assert.ok(c266.includes("The residents considered the one observation passed on after his visit alongside the notes they were already comparing."));
