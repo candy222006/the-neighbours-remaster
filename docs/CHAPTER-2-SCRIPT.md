@@ -5268,9 +5268,7 @@ When I go inside, the lamp is still on the table. Ajji tells me to switch it off
 **Cast:** Candy; residents who are already known and actually present. No resident is forced into the scene to explain the outcome.  
 **Mainline role:** Show the first ordinary consequence of the limited next step selected during C2-28. The residents begin that step without treating it as a final layout decision. If Candy missed C2-28, the scene supplies only the current visible state and does not claim he heard the earlier discussion.
 
-The square looks different in one small way.
-
-It takes me a moment to notice what has changed. The noticeboard is still near the entrance, the tree still throws shade across the open patch, and the bench is still the same bench. But one of the temporary details has been carried forward from yesterday's review.
+The square is familiar, but I take a moment to notice how the temporary arrangement is being used today. The noticeboard is still near the entrance, the tree still throws shade across the open patch, and the bench is still the same bench. I cannot tell from the arrangement alone what the residents discussed or whether they decided to change anything.
 
 **If Candy attended C2-28:** The residents considered the one observation passed on after his visit alongside the notes they were already comparing. It was one view, not an instruction; the residents chose the limited next step themselves.
 
