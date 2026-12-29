@@ -3321,3 +3321,13 @@ Exact-source route parser rerun after this author-only continuity change remains
 - Corrected the missed-C2-42 path: Deepa now introduces herself by name before saying she is Isha and Kabir's mother. The previous wording identified her only through her children.
 - Existing `met-deepa-shetty` state and first-meeting memory are unchanged; no new route, scene, schedule or flag.
 - Added an exact-line regression test. Verify game **#3228 passed** on exact head `ff9a0aed0f795d4f449efcd4529e2e1bd135fdf1`: **582/582 tests**, story/relationship validation, TypeScript and production build all passed. The selected-path parser remains 72,352 / 72,403 / 72,554 words (shortest / representative / longest); this is an editorial estimate, not measured playtime. Non-blocking bundle-size and Node/punycode deprecation warnings remain.
+
+
+## C2-12 single-resident and C2-16 first-meeting continuity — 29 December 2026
+
+- The older level-three C2-01 and C2-12 runtime-source drafts are now explicitly marked as superseded by the expanded mainline C2-01/C2-12 sections later in the screenplay. They retain their historical source text but are not separate route visits or duplicate runtime events.
+- C2-12 now works when exactly one eligible resident is present: the present lead carries the observation, no second resident or group agreement is invented, and the four outcomes remain resident-led and reversible. A regression test protects the single-resident wording.
+- C2-16 now gives Basavaraj a clear spoken introduction before the route conversation. C2-74's existing Shankar-led first-meeting recovery remains for players who missed C2-16; no new persistent flag is added. A regression test protects both sides.
+- Exact-head Verify game **#3248 passed** on `3318560e927dd5cbb82a4b1d7081ce587921401a`: **584/584 tests**, story/relationship validation, TypeScript checking and Vite production build all succeeded.
+- The route-counter assertions passed in CI, but no new exact shortest/representative/longest route figure is published in this checkpoint; do not repeat the previous count as a fresh recount. These are editorial estimates, not measured playtime.
+- PR #283 remains open, draft and unmerged. No rebase, merge, runtime integration or APK work. Continue the Chapter Two-only story and continuity audit; do not start Chapter Three.
