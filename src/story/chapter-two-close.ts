@@ -69,12 +69,13 @@ function personalCallbacks(flags: string[]): string[] {
  */
 export function getChapterTwoCloseEvent(
   dayIndex: number,
-  flags: string[]
+  flags: string[],
+  periodIndex = 0
 ): PersonalActivityEvent | null {
   // World day index 0 is Monday 8 June 2026. C2-84 is Monday 6 July
   // (index 28), and C2-14 follows it later that morning. If C2-84 is missed,
   // close only after its morning window has passed, on index 29 or later.
-  const finalMorningPassed = dayIndex > 28;
+  const finalMorningPassed = dayIndex > 28 || (dayIndex === 28 && periodIndex > 0);
   const finalSceneCompleted = dayIndex === 28 && has(flags, 'c2-84-complete');
   if ((!finalMorningPassed && !finalSceneCompleted) || has(flags, 'chapter-two-complete')) return null;
 
