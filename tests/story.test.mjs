@@ -97,6 +97,25 @@ test('Each neighbour has a distinct optional Sunday personal follow-up', () => {
   }
 });
 
+
+test('Sunday callback hub returns without assigning Ajji’s or Ajja’s response to the wrong speaker', () => {
+  const followup = story['sunday-evening-followup'];
+  assert.equal(followup.speaker, 'Narration');
+  assert.equal(followup.choices, story['sunday-evening'].choices);
+  assert.match(followup.text, /conversation settles back into the easy quiet of the veranda/i);
+  assert.doesNotMatch(followup.text, /Ajja|Ajji|he says|she says/i);
+  for (const id of [
+    'sunday-relationship-ananya',
+    'sunday-relationship-meera',
+    'sunday-relationship-devika',
+    'sunday-community-callback',
+    'sunday-grandfather-memory-callback',
+    'sunday-grandmother-memory-callback'
+  ]) {
+    assert.equal(story[id].next, 'sunday-evening-followup', id + ' should return to the neutral callback hub');
+  }
+});
+
 test('Sunday callbacks are limited to earned neighbour, community and family memories', () => {
   const expected = [
     ['met-ananya', 'sunday-relationship-ananya'],
