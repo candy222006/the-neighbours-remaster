@@ -175,7 +175,7 @@ test("C2-71 uses distinct group, single-resident and Candy-only paths", () => {
   const groupPath = scene.slice(groupStart, singleStart);
   const singlePath = scene.slice(singleStart, noneStart);
   const noResidentPath = scene.slice(noneStart, continuityStart);
-  const outcome = scene.slice(scene.indexOf("**C2-28 outcome — use exactly one path:**"), scene.indexOf("The paving report remains separate"));
+  const outcome = scene.slice(scene.indexOf("**If Candy attended C2-28 — use exactly one matching outcome:**"), scene.indexOf("The paving report remains separate"));
 
   assert.ok(!beforeGroup.includes("The residents acknowledge the observation passed on after Sunday's visit"));
   assert.ok(!beforeGroup.includes("**ANANYA, if present:**"));
@@ -185,6 +185,8 @@ test("C2-71 uses distinct group, single-resident and Candy-only paths", () => {
   assert.ok(groupPath.includes("The residents settle on a simple description"));
   assert.ok(groupPath.includes("One of the residents answers that it is the temporary arrangement"));
   assert.ok(groupPath.includes("**ANANYA, if present:**"));
+  assert.ok(singlePath.includes("**If Candy attended C2-28:** The resident reports the selected C2-28 outcome"));
+  assert.ok(singlePath.includes("**If Candy missed C2-28:** The resident explains that the original temporary arrangement has continued"));
   assert.ok(singlePath.includes("Use exactly one line belonging to the sole resident who is present"));
   assert.ok(singlePath.includes("**ANANYA:** The current arrangement has had enough ordinary use"));
   assert.ok(singlePath.includes("**MEERA:** The photographs show different hours"));
@@ -195,7 +197,8 @@ test("C2-71 uses distinct group, single-resident and Candy-only paths", () => {
   assert.ok(!singlePath.includes("A brief disagreement follows"));
   assert.ok(!singlePath.includes("One resident asks whether the note should mention"));
   assert.ok(!singlePath.includes("The residents agree."));
-  assert.ok(noResidentPath.includes("without knowing what the residents decided"));
+  assert.ok(noResidentPath.includes("without knowing what the residents decided at this review"));
+  assert.ok(noResidentPath.includes("If I missed C2-28, I see only the temporary arrangement as it stands"));
   assert.ok(groupPath.includes("The residents leave separately; one heads towards the market lane while another pauses beneath the tree before going home."));
   assert.ok(singlePath.includes("The resident leaves on their own. I finish my walk and leave the square as it is."));
   assert.ok(noResidentPath.includes("I do not invent a decision, resident dialogue or a passerby exchange."));
@@ -203,7 +206,8 @@ test("C2-71 uses distinct group, single-resident and Candy-only paths", () => {
   assert.ok(!noResidentPath.includes("The residents settle on a simple description"));
   assert.ok(!scene.includes("If residents were present, the conversation ends because people have other things to do."));
   assert.ok(scene.includes("If C2-66 was missed, omit any callback to the first follow-through."));
-  assert.ok(scene.includes("If C2-28 was missed, explain the current decision only on a resident-present path and do not claim Candy attended the earlier review."));
+  assert.ok(scene.includes("If he missed C2-28, do not assign one of those outcomes; use the missed-review fallback and describe only the current temporary arrangement."));
+  assert.ok(scene.includes("If Candy missed C2-28:** No C2-28 outcome exists on this route."));
 });
 
 
@@ -654,6 +658,19 @@ test("C2-66 opening does not assume a visible change or knowledge of the missed 
   assert.ok(!opening.includes("carried forward from yesterday's review"));
 });
 
+test("C2-66 follow-through stays neutral across all C2-28 outcomes and the missed-review route", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene = sceneById(screenplay, "66");
+  assert.ok(scene.includes("If Candy attended C2-28:** I ask whether this is what they expected to see after Sunday's review."));
+  assert.ok(scene.includes("If Candy missed C2-28:** I ask what they have noticed about the temporary arrangement since the trial began."));
+  assert.ok(scene.includes("The current temporary arrangement is usable for now"));
+  assert.ok(!scene.includes("earlier bench position"));
+  assert.ok(!scene.includes("small shift has made the turn easier"));
+  assert.ok(!scene.includes("the first change has shown"));
+  assert.ok(!scene.includes("One adjustment has been tried"));
+  assert.ok(scene.includes("If Candy missed C2-28, show the temporary arrangement from C2-12 without assigning one of the four outcomes"));
+});
+
 test("C2-66 group follow-through is gated and has a self-contained single-resident path", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const scene = sceneById(screenplay, "66");
@@ -662,12 +679,17 @@ test("C2-66 group follow-through is gated and has a self-contained single-reside
   assert.ok(scene.includes("**Exactly one eligible resident present:**"));
   assert.ok(scene.includes("Use only the sentence belonging to the person actually present."));
   assert.ok(scene.includes("**No eligible resident present:** Keep the scene Candy-only."));
-  assert.ok(scene.includes("If Ananya is present, she asks whether the bench needs to move again today."));
+  assert.ok(scene.includes("If Ananya is present, she asks whether another change is needed today."));
+  assert.ok(scene.includes("If Candy missed C2-28 — author-only fallback"));
+  assert.ok(!scene.includes("the first step is in place"));
+  assert.ok(!scene.includes("earlier bench position"));
+  assert.ok(!scene.includes("small shift has made the turn easier"));
+  assert.ok(!scene.includes("One adjustment has been tried"));
   assert.ok(scene.includes("If none of the named residents is eligible, the scene remains Candy-only"));
   assert.ok(scene.includes("If Devika is present, she raises whether the notice should say how long the arrangement will remain"));
-  assert.ok(scene.includes("If Ananya is known to Candy and present, she says one afternoon is not enough"));
+  assert.ok(scene.includes("If Ananya is known to Candy and present, she says the observations so far are not enough"));
   assert.ok(scene.includes("If Meera is known to Candy and present, she says a photograph can preserve one arrangement"));
-  assert.ok(scene.includes("If Devika is known to Candy and present, she says the note should describe the limited change"));
+  assert.ok(scene.includes("If Devika is known to Candy and present, she says the note should describe the current arrangement"));
   assert.ok(!scene.includes("Ananya says they know what they want to keep trying, not what the final layout should be."));
   const groupEnd = scene.indexOf("**Exactly one eligible resident present:**");
   assert.ok(groupEnd > 0);

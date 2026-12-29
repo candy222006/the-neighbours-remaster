@@ -5279,7 +5279,7 @@ The square is familiar, but I take a moment to notice how the temporary arrangem
 - **If the residents chose to preserve the open patch:** The open patch remains free of furniture or new markings. A small note on the board says the space is being left available for passing, pausing and play. Nobody has assigned it a single purpose.
 - **If the residents chose to wait for more observations:** The arrangement is unchanged. The temporary notice remains in place, and there is no new instruction. Waiting has not been converted into a failure or an obligation to watch the square every day.
 
-**Author-only fallback:** If Candy missed C2-28, omit the four outcome-specific paragraphs and show only the current visible arrangement and a neutral notice that the temporary trial is continuing. Do not name the choice or describe the residents' discussion as something Candy witnessed.
+**If Candy missed C2-28 — author-only fallback:** Omit all four outcome-specific paragraphs. The temporary arrangement from C2-12 remains in use, with no additional C2-28 change attributed to the residents. Show only the visible state and a neutral notice that the temporary trial is continuing. Do not assign one of the four C2-28 outcomes, imply a review decision, or describe a discussion Candy did not witness. Any resident discussion later in this scene is a current conversation, not a report of C2-28.
 
 I walk through the square once, then return by the other side. The space is not empty. A person crosses with a shopping bag. Someone sits beneath the tree, looking towards the road. A child slows near the open patch, then continues after an adult calls from the path. Nobody is repeating a movement for the sake of a test.
 
@@ -5307,9 +5307,14 @@ I look towards the noticeboard again. It is easier to understand what is being t
 
 The difference matters to the people talking about it. A temporary arrangement can be useful without becoming a promise that the residents will keep it forever. A notice can explain what is being tried without making the people who wrote it responsible for every future problem. The square has ordinary users who were not part of the discussion, and their needs may change from one day to the next.
 
-If an eligible resident is present, I ask whether this is what they expected to see after the review. The present resident or residents answer in measured terms: the first step is in place, but they want to see it in ordinary use before deciding whether it deserves another adjustment. They do not ask me to monitor the square or report back.
+If one or more eligible residents are present, use the matching opener:
 
-If Ananya is known to Candy and present, she says one afternoon is not enough to understand every hour of the day. The morning may be different, and the shade will move again when the weather changes. She does not want people to start standing near the bench with notebooks just to prove that the trial is being observed.
+- **If Candy attended C2-28:** I ask whether this is what they expected to see after Sunday's review. The present resident or residents say the selected next step is in place, but they want to see it in ordinary use before deciding whether another adjustment is needed.
+- **If Candy missed C2-28:** I ask what they have noticed about the temporary arrangement since the trial began. The present resident or residents describe its current use without referring to a review Candy missed or claiming that a C2-28 outcome was selected.
+
+They do not ask me to monitor the square or report back.
+
+If Ananya is known to Candy and present, she says the observations so far are not enough to understand every hour of the day. The morning may be different, and the shade will move again when the weather changes. She does not want people to start standing near the bench with notebooks just to prove that the trial is being observed.
 
 **ANANYA:** If someone notices a problem, they'll say so. We don't need to turn the square into an experiment every time somebody walks through it.
 
@@ -5317,21 +5322,21 @@ If Meera is known to Candy and present, she says a photograph can preserve one a
 
 **MEERA:** I can show where the bench was. I can't show what every person needed from it.
 
-If Devika is known to Candy and present, she says the note should describe the limited change and leave the rest open. If the residents decide to adjust something later, they can write that then. Candy is not asked to collect observations, and nobody assigns him a return visit.
+If Devika is known to Candy and present, she says the note should describe the current arrangement and leave the rest open. If the residents decide to adjust something later, they can write that then. Candy is not asked to collect observations, and nobody assigns him a return visit.
 
 **Author-only presence gate:** The following full discussion is used only when at least two of the named residents are both known to Candy and actually present. It must not play with only one resident. If exactly one is present, omit the group discussion and use the single-resident version below. If none is present, omit all resident dialogue and discussion; retain only Candy's observation of the visible arrangement.
 
-**Two or more eligible residents present:** One resident says they still prefer the earlier bench position because it caught the shade at a better time. They do not say the new position is unusable; they simply miss the old patch of shade. Another resident says the small shift has made the turn easier when two people approach from opposite sides. Both observations can be true without cancelling each other.
+**Two or more eligible residents present:** One resident says the current arrangement is easier to understand at a quieter hour. Another says the busy period still asks people to make small adjustments. Neither observation cancels the other; the arrangement can be usable without working identically for every person or every hour.
 
-If Ananya is present, she asks whether the bench needs to move again today. The residents who are present do not think it does. The current position is usable, and another adjustment would only make it harder to understand what this first change has shown. Those present agree to leave it where it is for the next few ordinary days rather than keep moving it in response to each passing observation.
+If Ananya is present, she asks whether another change is needed today. The residents who are present do not think one is. The current temporary arrangement is usable for now, and another adjustment would make it harder to understand what ordinary use has shown. Those present agree to leave it as it is for the next few ordinary days rather than keep changing it in response to each passing observation.
 
-If Devika is present, she reads the note once more. She removes a phrase that sounds like the residents have approved a final layout and replaces it with a shorter description of the temporary arrangement. The wording does not promise that the bench will remain there permanently or that every concern has been addressed.
+If Devika is present, she reads the note once more. She removes a phrase that sounds like the residents have approved a final layout and replaces it with a shorter description of the temporary arrangement. The wording does not promise that the current arrangement will remain permanently or that every concern has been addressed.
 
 **DEVIKA:** If someone reads this tomorrow, they should know what is happening today. They shouldn't think we've made a rule for the whole season.
 
 If Meera is present, she says she will keep her photographs private unless she decides there is a reason to show them. She does not want people to feel watched while using the square. If Ananya is also present, she agrees that the trial should remain part of ordinary life, not become an event that people have to perform for.
 
-The resident who preferred the earlier shade looks at the bench again, then nods. They have not changed their preference, but they can accept leaving the current position in place for now. Nobody asks Candy to choose between them.
+The resident who would prefer a different approach looks over the square once more, then nods. They have not changed their preference, but they can accept leaving the current temporary arrangement in place for now. Nobody asks Candy to choose between them.
 
 **DEVIKA, if present:** That's enough for now. We don't need to write a conclusion before we've had time to use it.
 
@@ -5349,17 +5354,17 @@ Candy says that sounds easier. If Devika is present, she adds that the temporary
 
 The conversation ends without a vote. The people who have work return to it; the others continue through the square. The next step is small enough that nobody needs to rearrange their week around it.
 
-A resident asks whether anyone needs to come back tomorrow specifically to see how the bench is being used. Those present agree that no special visit is needed; if someone is already passing through, they will see the square as part of their day. If a specific concern comes up, they can talk about it then. Nobody needs to stand around waiting for something to go wrong.
+A resident asks whether anyone needs to come back tomorrow specifically to see how the temporary arrangement is being used. Those present agree that no special visit is needed; if someone is already passing through, they will see the square as part of their day. If a specific concern comes up, they can talk about it then. Nobody needs to stand around waiting for something to go wrong.
 
 If Meera is present, she says she may take another photograph if she happens to be there, but she is not promising a daily record. If Devika is present, she agrees that the note can remain in place without someone being assigned to check it. The decision is allowed to sit quietly beside the rest of the neighbourhood's routines.
 
-**Exactly one eligible resident present:** Only the one resident's own observation is used. Ananya may say the current position is usable for now, but she does not want to keep shifting it without a specific reason. Meera may say that any photograph she takes records this afternoon only and cannot tell them what everyone thinks. Devika may say the notice should describe what is happening now without making it sound permanent. Kiran may say the paving report remains separate from the layout discussion and is not an inspection. Deepa may say the open patch should remain available for different uses rather than being assigned to one group. Use only the sentence belonging to the person actually present. They do not claim another resident is there, agree on a new group decision or ask Candy to monitor the square.
+**Exactly one eligible resident present:** Only the one resident's own observation is used. Ananya may say the current arrangement is usable for now, but she does not want to keep adjusting it without a specific reason. Meera may say that any photograph she takes records this afternoon only and cannot tell them what everyone thinks. Devika may say the notice should describe what is happening now without making it sound permanent. Kiran may say the paving report remains separate from the layout discussion and is not an inspection. Deepa may say the open patch should remain available for different uses rather than being assigned to one group. Use only the sentence belonging to the person actually present. They do not claim another resident is there, agree on a new group decision or ask Candy to monitor the square.
 
 **No eligible resident present:** Keep the scene Candy-only. He sees the temporary arrangement and the ordinary use around it, but no resident dialogue, group discussion or decision is shown. The visible state does not tell him who agreed to it or what anyone privately thinks.
 
-I leave by the green path. Behind me, the bench, notice and open patch remain part of the same ordinary place. One adjustment has been tried, but the square has not become a finished project.
+I leave by the green path. Behind me, the bench, notice and open patch remain part of the same ordinary place. The temporary arrangement is still being used; I do not know what the residents may decide next.
 
-**Continuity and consequence:** This is the first follow-through to C2-28, not a second major choice or a new trial. Use only the matching C2-28 outcome. If C2-28 was missed, show the current temporary state without claiming Candy knows the residents' chosen next step. No permanent layout, repair, inspection, maintenance rota, new flag or player responsibility is created.
+**Continuity and consequence:** This is the first follow-through to C2-28, not a second major choice or a new trial. If Candy attended C2-28, use only the matching outcome. If he missed C2-28, show the temporary arrangement from C2-12 without assigning one of the four outcomes; any resident discussion in this scene is a present-tense conversation and must not be framed as a report of the missed review. Use only residents who are already known and actually present. No permanent layout, repair, inspection, maintenance rota, new flag or player responsibility is created.
 
 ---
 
@@ -5631,12 +5636,14 @@ The different hours can be compared without turning every observation into a rul
 
 A person arrives from the lane, reads the note and walks towards the shop. Another person sits beneath the tree without looking at the notice at all. Nobody stops either person or asks them to demonstrate how the space works. The ordinary moments show what happens when nobody is thinking about the trial.
 
-**C2-28 outcome — use exactly one path:**
+**If Candy attended C2-28 — use exactly one matching outcome:**
 
 - **If the bench was moved slightly:** The bench has shifted slightly. The change opens room near the turn, though the seat receives less shade at this hour.
 - **If the notice was improved:** The bench remains in its original position. The notice is easier to read from the green-path approach.
 - **If the open patch was preserved:** The open area remains free of furniture and permanent markings. People pass through, pause and play there at different times.
 - **If the residents waited for more observations:** The arrangement remains unchanged after the extra week of observation. No physical adjustment was made.
+
+**If Candy missed C2-28:** No C2-28 outcome exists on this route. Do not select or describe one of the four outcomes. The original temporary arrangement from C2-12 has continued in ordinary use without an additional C2-28 change. Any resident decision described in this scene comes from the current review or ordinary use after the trial, not from a review Candy missed.
 
 The paving report remains separate from the layout review. The visible uneven edge was reported without a cause being invented. No inspection or repair is declared complete. A surface concern belongs with the appropriate responsible channel rather than a discussion about where the bench belongs.
 
@@ -5646,7 +5653,7 @@ The noticeboard cover remains a separate practical question. The rain has shown 
 
 **If Candy attended C2-28:** The residents acknowledge the observation passed on after Sunday's visit, but compare it with their own experience before deciding what to keep. The comment is not treated as a decision or instruction.
 
-**ANANYA, if present:** We've had enough ordinary days to see what this position does. Not enough to say it works for every situation, but enough to know what we should keep watching.
+**ANANYA, if present:** We've had enough ordinary days to see how the current arrangement is being used. Not enough to say it works for every situation, but enough to know what we should keep watching.
 
 **MEERA, if present:** The photographs show a few different hours. They don't tell us how everyone felt, but they help us compare the same places.
 
@@ -5654,9 +5661,9 @@ The noticeboard cover remains a separate practical question. The rain has shown 
 
 If Deepa is known and present, she says the open patch has been useful because it has not been given a fixed purpose.
 
-A brief disagreement follows about how long the temporary arrangement should remain in place. One resident would prefer to stop discussing it and leave the bench alone. Another thinks the first week after a change is not enough to understand how it behaves in different weather. They listen to each other without pretending the difference has disappeared.
+A brief disagreement follows about how long the temporary arrangement should remain in place. One resident would prefer to stop revisiting the arrangement and let people use it. Another thinks the time so far is not enough to understand how it behaves in different weather. They listen to each other without pretending the difference has disappeared.
 
-The resident who wants to stop adjusting it says that people need to be able to use the square without wondering whether the bench will move again tomorrow. The other says that a little more time does not mean the residents have to keep changing things; it only means they should not call the first result permanent.
+The resident who wants to stop revisiting it says that people need to be able to use the square without wondering whether something will be changed again tomorrow. The other says that a little more time does not mean the residents have to keep changing things; it only means they should not call the first result permanent.
 
 **ANANYA, if present:** I don't want us to keep adjusting it every time one person notices something new. But I also don't want to call it finished because we are tired of looking at it.
 
@@ -5664,19 +5671,19 @@ The resident who wants to stop adjusting it says that people need to be able to 
 
 **MEERA, if present:** I can keep the photographs as a record of these dates. If something changes later, we can compare it. I won't use them to say everyone agreed.
 
-The residents look once more at the current arrangement. They are comfortable keeping the limited adjustment for now, provided the note does not imply that every concern has been settled. The wording stays short and factual.
+The residents look once more at the current arrangement. They are comfortable keeping the current temporary arrangement in place for now, provided the note does not imply that every concern has been settled. The wording stays short and factual.
 
 A passerby stops near the noticeboard and asks whether the bench is staying in its current position. One of the residents answers that it is the temporary arrangement they are trying at the moment, not a permanent decision. The passerby looks towards the bench, nods and says they only wanted to know where there would be room to sit. They continue across the square without joining the conversation.
 
 Nobody treats the question as a new objection. It is simply someone using the information that has been left for them. The answer is simple: the note should help a person understand what is happening without needing to find one of the residents. Nobody photographs the passerby or turns the exchange into evidence that the wording works for everyone.
 
-One resident asks whether the note should mention that the bench can be moved back. Another says the note should not try to predict every possible change. It only needs to describe what is in place now and make clear that it is temporary. If a specific problem appears, the residents can discuss it then.
+One resident asks whether the note should mention that the arrangement can still be changed. Another says the note should not try to predict every possible change. It only needs to describe what is in place now and make clear that it is temporary. If a specific problem appears, the residents can discuss it then.
 
 The residents agree. They do not want the wording to become a list of hypothetical problems that makes the square sound harder to use than it is. The arrangement can remain simple while the residents stay honest about what they have not decided. A plain note is a better record than a photograph with a long explanation attached.
 
-The resident who preferred the original position says they can live with the temporary version while it remains easy to change.
+The resident who preferred a different approach says they can live with the current temporary arrangement while it remains easy to change.
 
-The residents settle on a simple description: the current temporary arrangement will remain in place for ordinary use. The one limited adjustment from the C2-28 review is retained where applicable. No new committee, maintenance rota, payment agreement or permanent layout is created. If a specific concern appears, residents can raise it through their usual conversations and the appropriate responsible person can decide what to do.
+The residents settle on a simple description: the current temporary arrangement will remain in place for ordinary use. **If Candy attended C2-28:** The limited next step selected after that review remains in place where applicable. **If Candy missed C2-28:** No additional C2-28 adjustment is claimed; the residents are keeping the original temporary arrangement as it stands for now. No new committee, maintenance rota, payment agreement or permanent layout is created. If a specific concern appears, residents can raise it through their usual conversations and the appropriate responsible person can decide what to do.
 
 Nobody asks Candy to approve the wording. The resident who has been speaking thanks me, then turns back to the others.
 
@@ -5684,12 +5691,14 @@ The residents leave separately; one heads towards the market lane while another 
 
 **If exactly one eligible resident is present — use only this single-resident path:**
 
-The resident looks at the current arrangement and reports the selected C2-28 outcome without staging a group discussion. Use only the matching detail:
+**If Candy attended C2-28:** The resident reports the selected C2-28 outcome without staging a group discussion. Use only the matching detail:
 
 - **Bench moved:** The resident notes that the small shift opened room near the turn but reduced the shade over the seat at this hour.
 - **Notice improved:** The resident says the bench stayed where it was and the notice is now easier to read from the green-path approach.
 - **Open patch preserved:** The resident says the open area remains unassigned and continues to serve people passing through or stopping briefly.
 - **Waited for more observations:** The resident says the arrangement stayed unchanged during the extra week and remains temporary.
+
+**If Candy missed C2-28:** The resident explains that the original temporary arrangement has continued without an additional C2-28 change, and that the residents are keeping it temporary for now. Do not assign one of the four outcome labels or imply Candy attended the earlier review.
 
 If Candy attended C2-28, the resident acknowledges the observation he passed on and explains that it was one view, compared with the residents' own experience before the decision was reached.
 
@@ -5708,13 +5717,13 @@ The resident leaves on their own. I finish my walk and leave the square as it is
 
 **If no eligible resident is present — use only the Candy-only path:**
 
-I look at the visible arrangement without knowing what the residents decided. The bench, notice and open patch show the selected C2-28 outcome, but I cannot tell whether the residents have agreed to keep it or what they may discuss later. I do not invent a decision, resident dialogue or a passerby exchange.
+I look at the visible arrangement without knowing what the residents decided at this review. If I attended C2-28, I can recognise the limited next step that followed Sunday's review, but I cannot tell whether the residents have agreed to keep it or what they may discuss later. If I missed C2-28, I see only the temporary arrangement as it stands; I do not know whether the residents have agreed to keep it or what they may discuss later. I do not invent a decision, resident dialogue or a passerby exchange.
 
 I look around the square. The bench is still a place to sit. The path is still a way through. The open patch is still open. The notice tells people what is being tried without pretending the residents have solved every future problem.
 
 I walk towards the green path. The place has not become perfect, and it does not need to. If I heard the residents' explanation, I understand what they are keeping for now and what remains open. If no one was present, I leave with only the visible temporary arrangement and no claim about the decision behind it.
 
-**Continuity and consequence:** Use exactly one C2-28 outcome. C2-71 is the resident-led conclusion to the temporary trial, not a new major player choice. Only already-known, naturally present Ananya, Meera, Devika and Deepa are eligible; no other resident is assumed. Use the explicit group path only when at least two eligible residents are present, the single-resident report only when exactly one is present, and the Candy-only path when none is present. If C2-28 was missed, explain the current decision only on a resident-present path and do not claim Candy attended the earlier review. If C2-66 was missed, omit any callback to that follow-through. No path creates permanent construction, professional inspection, a maintenance duty, payment agreement or recurring meeting.
+**Continuity and consequence:** If Candy attended C2-28, use exactly one of its four outcomes. If he missed C2-28, do not assign one of those outcomes; use the missed-review fallback and describe only the current temporary arrangement. C2-71 is the resident-led conclusion to the temporary trial, not a new major player choice. Only already-known, naturally present Ananya, Meera, Devika and Deepa are eligible; no other resident is assumed. Use the explicit group path only when at least two eligible residents are present, the single-resident report only when exactly one is present, and the Candy-only path when none is present. If C2-66 was missed, omit any callback to that follow-through. No path creates permanent construction, professional inspection, a maintenance duty, payment agreement or recurring meeting.
 
 ---
 
