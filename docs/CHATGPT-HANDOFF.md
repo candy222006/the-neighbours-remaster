@@ -2449,3 +2449,10 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - Commits: story `c254a9d2eba37e1e0dacd0c326d720f938d59c78`; regression `370b200b6d8026874606c13bbe6fe2ba89c053ef`; audit `b92e2690f3461af818bd187f10f0b788a39fe75c`.
 - Latest head: `b92e2690f3461af818bd187f10f0b788a39fe75c` after audit documentation update. Static scan: 267 unique scene keys, no missing destinations, no Kannada Unicode, no same-destination choice menus. No Actions run is attached to the current head; this is not a test/build pass.
 - Next: continue the attended-route read-through and runtime/screenplay reconciliation, then fresh flag-aware route recount and exact-head verification. Chapter One remains the only active chapter until its gates pass.
+
+
+## Friday family-call branch differentiation — 29 December 2026
+
+A focused read-through of all four Friday call routes found that Arjun's two responses overlapped: the “settling in” response repeated his work/deadline and household-cupboard update from the separate “what have you been busy with?” response. The settled-in branch now stays with Candy's slower routine and Arjun's reassurance that a longer stay need not become a checklist; the busy branch retains the concrete work/deadline and cupboard update. Both still end the call and continue to Saturday morning. A regression checks the distinct subjects and unchanged destinations. Source commit: `a09496173acba42d14823241f439104442f08c96`; test commit: `e7a1a58518379d36e8eb61defd9bea1098440f0b`.
+
+The rest of the Friday family-call chain was checked for first-session/course continuity, route endings and speaker attribution. Nandini's course remains undecided; no enrolment or attendance is assumed. Amma's two branches retain separate conversations about her evening walk and the familiar guest room; Appa's call retains its distinct practical check-in. This is an editorial/source review, not a test or build result.
