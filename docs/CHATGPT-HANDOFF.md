@@ -3481,3 +3481,11 @@ C2-69 is also a one-off return-home follow-through: Tara is at the Nayak home Tu
 - The C2-78 Saturday-window verification attempt found a stale ordering in the screenplay progression table and a C2-81 test expecting `Nayak home` instead of the authored `Nayak home, dining area`.
 - Reordered the progression table to match the route matrix and corrected the location assertion. No story content changed in this cleanup.
 - Screenplay chronology commit: `121e07ef04f54d85af2ff6f88869157414b74b01`; test commit: `46fdd8de9e67227966cee89d0fe1ec754abc38ff`; audit commit: `5cd75fdadf3b2f33be4aeb1104a114e007ba46e7`. Exact-head CI is pending.
+
+
+## C2-68 distinct-window correction — 29 December 2026
+
+- C2-68 and C2-70 both occupied Saturday 4 July morning. Moved C2-68 to Thursday 2 July afternoon, another valid Isha Shetty-home window supported by the existing print-test event resolver. C2-70 remains Saturday morning, so required scenes no longer share a period.
+- C2-68 still requires `met-isha` and `isha-arc-3-complete`; no first-meeting fallback is allowed. Screenplay progression, route matrix and regression tests updated.
+- Screenplay commit: `b3387df832ee8f226e0f518fe6a49a629404a32d`; progression commit: `40be7a67e8d32252625477461084a6873c7e0d8a`; matrix commit: `9726b320ed144a1073948ce8574304c9d9483f6a`; test commit: `155a0b01d3ed2f30494e56ea060a9b3e153c2420`; audit commit: `1887aba2f4572294a93d72c50bda86da24432856`.
+- Exact-head CI is pending. Continue Chapter Two story/route review only; no free-roam or gameplay integration.
