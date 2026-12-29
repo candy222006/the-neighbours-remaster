@@ -1,13 +1,14 @@
-## Exact-head Chapter Two route and continuity status — 29 December 2026
+## Latest Chapter Two verification checkpoint — 30 December 2026
 
-- PR #283 remains **open, draft and unmerged**; exact current head is `c00cf710fa206dda89b6687b2d834f72295e6b0b`, based on `main` at `912dd4f2667a7a6112468115667c1c9915576d23`. Do not rebase or merge during story completion.
-- Verify game **#3468 passed on that exact head**: **609/609 tests**, story/relationship validation, TypeScript and Vite production build all passed. [Run #3468](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52587092392).
-- Selected-path parser output: **71,829 shortest / 71,902 representative / 72,022 longest** player-facing words across 61 required entries and seven major choices, under full-attendance/full-cast assumptions. The shortest path is 171 words below the nominal 72,000-word editorial floor. Do not pad mechanically; this is an editorial estimate, not measured playtime.
-- The parser selects one coherent full-attendance route and excludes mutually exclusive attendance/fallback variants, author-only recovery/continuity text and optional material. The representative route is a lower-median branch selection, not a typical-playthrough prediction.
-- Screenplay structure remains **63 top-level scene headings = 61 required entries + optional C2-41 and C2-63**. The dated route matrix has 63 rows = 61 required entries + the C2-28 morning alternative and C2-41 alternate; C2-63 remains optional and unscheduled. The canonical three-week chronology is Monday 15 June–Monday 6 July 2026.
-- The chronological editorial read across all 61 required entries is complete. The C2-14 closing-callback audit corrected two unearned optional-attendance implications. The cross-chapter Devika prerequisite now accurately points to Chapter One's mandatory Thursday 11 June 2026 market-folder introduction, which sets `met-devika`; C2-43's Thursday 18 June visit remains gated by that flag. The former Wednesday 17 June tea-stall fallback reference was stale and has been removed.
-- Chapter One PR #371's current source/test head `67168c7da5e9e7a153323d3d16562f8e05f15cf8` passed Verify game #3452.
-- No timed story-only playthrough, runtime integration, Android-device test or APK build is claimed. Chapter Two remains the only active writing scope; no merge/rebase, Chapter Three, gameplay integration or APK work.
+PR #283 remains **open, draft and unmerged** on `avi/chapter-two-mainline-expansion-1`, based on `main` at `912dd4f2667a7a6112468115667c1c9915576d23`. The latest story/parser/test source head remains `5c50f6f1309aa105d4c9d1ed650e0f6ac44fd24f`; the most recent fully verified documentation-only branch head before this synchronization was `0bf27545bbda180a7efb77dd6b2fa89718d3be8d`. Verify game **#3494 passed on that exact head**: **613/613 tests**, story/relationship validation, TypeScript and Vite production build all passed. [Run #3494](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52598018936).
+
+The exact selected-path parser reports **71,868 shortest / 71,941 representative / 72,061 longest** player-facing words across 61 required entries and seven major choices, under full-attendance/full-cast assumptions. The shortest path is **132 words below** the 72,000-word editorial floor. Do not pad mechanically; these are selected-path editorial estimates, not measured runtime or a typical-playthrough prediction.
+
+The screenplay has **63 top-level headings**: 61 required entries plus optional C2-41 and C2-63. The route matrix has **63 dated rows**: 61 required entries plus the C2-28 morning alternative and C2-41 alternate; C2-63 remains optional and unscheduled. Canonical chronology is Monday 15 June–Monday 6 July 2026. The latest chronological cross-check corrected the C2-37 route-matrix location to **Town square**, matching the screenplay.
+
+Chapter One PR #371 remains open, draft and unmerged at source/test head `67168c7da5e9e7a153323d3d16562f8e05f15cf8`; Verify game **#3452 passed** on that exact head. No timed story-only playthrough, runtime integration, Android-device test or APK build is claimed. Do not rebase or merge, begin Chapter Three or start gameplay integration during this story pass.
+
+---
 
 ---
 
