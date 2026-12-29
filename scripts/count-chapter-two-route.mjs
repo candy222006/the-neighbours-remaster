@@ -145,6 +145,16 @@ function stripAuthorText(id, scene, exclusions) {
       if (text) result.push(text);
       continue;
     }
+    if (line.startsWith("**If two or more eligible residents led the scene:**")) {
+      const text = line.replace("**If two or more eligible residents led the scene:**", "").trim();
+      if (text) result.push(text);
+      continue;
+    }
+    if (line.startsWith("**If Deepa is present:**")) {
+      const text = line.replace("**If Deepa is present:**", "").trim();
+      if (text) result.push(text);
+      continue;
+    }
     if (line.startsWith("**If an eligible resident was present:**")) {
       const text = line.replace("**If an eligible resident was present:**", "").trim();
       if (text) result.push(text);
@@ -195,11 +205,94 @@ function stripAuthorText(id, scene, exclusions) {
   }
   return result;
 }
+function removeAttendanceAlternative(scene, startMarker, endMarker, id) {
+  const startMatches = scene.map((line, index) => line.includes(startMarker) ? index : -1).filter((index) => index >= 0);
+  if (startMatches.length !== 1) {
+    throw new Error("C2-" + id + " expected one attendance alternative marker '" + startMarker + "'; found " + startMatches.length + ".");
+  }
+  const start = startMatches[0];
+  const endMatches = scene.map((line, index) => index > start && line.includes(endMarker) ? index : -1).filter((index) => index >= 0);
+  if (endMatches.length !== 1) {
+    throw new Error("C2-" + id + " expected one attendance alternative boundary '" + endMarker + "'; found " + endMatches.length + ".");
+  }
+  return [...scene.slice(0, start), ...scene.slice(endMatches[0])];
+}
+function removeAttendanceLabel(scene, marker, id) {
+  const matches = scene.filter((line) => line.includes(marker));
+  if (matches.length !== 1) {
+    throw new Error("C2-" + id + " expected one attendance label '" + marker + "'; found " + matches.length + ".");
+  }
+  return scene.filter((line) => !line.includes(marker));
+}
+function selectFullAttendancePath(scenes) {
+  // The count represents one full-attendance playthrough, not every possible
+  // attendance variant. Keep group dialogue and remove mutually exclusive
+  // single-resident/Candy-only alternatives before counting player-facing text.
+  scenes["01"] = removeAttendanceAlternative(
+    scenes["01"],
+    "**If exactly one eligible resident led the scene:**",
+    "**Continuity:**",
+    "01"
+  );
+  scenes["12"] = removeAttendanceAlternative(
+    scenes["12"],
+    "**If no eligible resident was present:**",
+    "**Continuity:**",
+    "12"
+  );
+  scenes["60"] = removeAttendanceAlternative(
+    scenes["60"],
+    "**If Deepa is not actually present:**",
+    "Isha turns the prints so I can see them without leaning over the table.",
+    "60"
+  );
+  scenes["60"] = removeAttendanceAlternative(
+    scenes["60"],
+    "**If Deepa is absent:**",
+    "Isha puts the three prints side by side again.",
+    "60"
+  );
+  scenes["60"] = removeAttendanceLabel(
+    scenes["60"],
+    "**Deepa-present path — use only if Deepa is actually present:**",
+    "60"
+  );
+  scenes["66"] = removeAttendanceAlternative(
+    scenes["66"],
+    "**Exactly one eligible resident present:**",
+    "I leave by the green path.",
+    "66"
+  );
+  scenes["66"] = removeAttendanceLabel(
+    scenes["66"],
+    "**Author-only presence gate:**",
+    "66"
+  );
+  scenes["66"] = removeAttendanceLabel(
+    scenes["66"],
+    "**Two or more eligible residents present:**",
+    "66"
+  );
+  scenes["71"] = removeAttendanceAlternative(
+    scenes["71"],
+    "**If exactly one eligible resident is present — use only this single-resident path:**",
+    "**Continuity and consequence:**",
+    "71"
+  );
+  scenes["71"] = removeAttendanceLabel(
+    scenes["71"],
+    "**If at least two eligible residents are present — use the full group path:**",
+    "71"
+  );
+  return scenes;
+}
+
 function countRoute(mode) {
   const scenes = Object.fromEntries(REQUIRED.map((id) => [id, section(id)]));
   const afternoon = scenes["28"].findIndex((line) => line.includes("### Afternoon segment"));
   if (afternoon < 0) throw new Error("C2-28 afternoon segment not found.");
   scenes["28"] = scenes["28"].slice(afternoon);
+  selectFullAttendancePath(scenes);
 
   // The full-attendance route uses Isha's present version. The self-contained
   // Candy-only fallback remains available when she is unknown or absent.
@@ -435,7 +528,7 @@ console.log(JSON.stringify({
   majorChoiceCount: 7,
   excludedOptionalSections: ["C2-04", "C2-13", "C2-41", "C2-63", "C2-28 morning"],
   assumptions: [
-    "All 61 required screenplay entries attended; C2-28 afternoon only. Full-attendance character appearances are included where residents are known and present.",
+    "All 61 required screenplay entries attended; C2-28 afternoon only. Full-attendance character appearances are included where residents are known and present. C2-01 group path, C2-12 resident-present path, C2-60 Deepa-present path, C2-66 two-or-more-resident path and C2-71 group path are selected; their mutually exclusive single-resident/Candy-only alternatives are excluded.",
     "All three eligible residents are known/present at C2-01 and C2-12, so Ananya is the lead in both scenes under the priority rule.",
     "One branch selected at each of seven major choices; C2-01/C2-12, C2-28/C2-14, C2-43/C2-22, C2-47/C2-14 and C2-58/C2-26 callbacks are jointly optimised and matched.",
     "Representative uses the lower median-length branch within each matched choice group; it is not a typical-playthrough estimate.",
