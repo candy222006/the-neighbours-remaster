@@ -1861,7 +1861,7 @@ export const chapterOneStory: Story = {
     day: 'FRIDAY',
     period: 'NIGHT',
     next: 'friday-nandini-course-talk',
-    text: `“Nothing dramatic. The first session is tomorrow, and I still have not enrolled. I keep wondering whether I will stick with it after the first weekend or let it become another thing I meant to do. Work gets busy, and I do not want to pay for something I will barely use.” I tell her she could try one session before deciding whether it deserves a place in her routine. “Look at you giving sensible advice from Ajji's house. Must be the atmosphere.” She does not promise to go, but she opens the course information on her phone before the call ends.`
+    text: `“Nothing dramatic. The first session is tomorrow, and I still have not enrolled. I keep wondering whether I will stick with it after the first weekend or let it become another thing I meant to do. Work gets busy, and I do not want to pay for something I will barely use.” I tell her that sounds like a practical concern, not just nerves. She laughs and says she has been trying to decide whether she can commit before she even knows what the class is like. She opens the course information again, but does not make a decision before the call ends.`
   },
   'friday-nandini-banter': {
     speaker: 'Narration',
@@ -2346,7 +2346,7 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'FRIDAY',
     period: 'NIGHT',
-    text: `She turns the phone towards the course page on her laptop. It is a short weekend course, a practical one she is considering because she wants to learn something outside the things she already does every day. “I saved the brochure, sent it to three people, and then behaved as if sending the brochure counted as deciding.” I ask what made her interested in it. She says she misses having something that is hers simply because she enjoys it. Work is fine, family things are fine, but most of her week is organised around what needs doing. “I don't want to make it sound tragic. It is just easy to postpone the things that are only for yourself.” A notification appears. She glances at it, then puts the phone face down.`,
+    text: `She adjusts the phone so the laptop screen comes into view. The course page shows a short weekend course, a practical one she is considering because she wants to learn something outside the things she already does every day. “I saved the brochure, sent it to three people, and then behaved as if sending the brochure counted as deciding.” I ask what made her interested in it. She says she misses having something that is hers simply because she enjoys it. Work is fine, family things are fine, but most of her week is organised around what needs doing. “I don't want to make it sound tragic. It is just easy to postpone the things that are only for yourself.” A notification appears. She glances at it, then puts the phone face down.`,
     choices: [
       { label: 'Ask her to tell you what she hopes to learn.', next: 'friday-nandini-course-interest', effects: [{ flag: 'nandini-course-interest-talk' }] },
       { label: 'Tell her one session is enough to decide whether she likes it.', next: 'friday-nandini-course-plan', effects: [{ flag: 'nandini-course-first-step' }] }
