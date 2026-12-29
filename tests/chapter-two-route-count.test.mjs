@@ -477,11 +477,7 @@ test("C2-57 family call describes the actual length of Candy's stay", () => {
 
 test("Chapter Two third-week windows respect established character availability", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
-  const scene = id => {
-    const start = screenplay.indexOf(`## C2-${id} —`);
-    const next = screenplay.indexOf("\n## C2-", start + 5);
-    return screenplay.slice(start, next < 0 ? undefined : next);
-  };
+  const scene = id => sceneById(screenplay, id);
   assert.ok(scene("57").includes("**Provisional window:** Tuesday 30 June, evening."));
   assert.ok(scene("57").includes("You've been there just over two weeks."));
   assert.ok(scene("64").includes("**Provisional window:** Wednesday 1 July, night."));
