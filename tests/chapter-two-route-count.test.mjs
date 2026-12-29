@@ -519,6 +519,9 @@ test("C2-01 single-resident path never invents absent neighbours or group agreem
   assert.ok(scene.includes("**If exactly one eligible resident led the scene:**"));
   assert.ok(scene.includes("The resident does not refer to absent neighbours as if they had spoken, agreed or compared views."));
   assert.ok(scene.includes("This is an agreement among those present only; it does not stand in for an absent resident's view."));
+  assert.ok(scene.includes("If no resident is present, Candy privately identifies those as the kinds of moments he would pay attention to"));
+  assert.ok(scene.includes("he privately considers a reversible trial as one possible approach without communicating a proposal"));
+  assert.ok(scene.includes("he privately acknowledges that he is still learning the square and has no recommendation to communicate"));
   assert.ok(!scene.includes("If an eligible resident led the scene: The residents continue talking after the choice."));
   assert.ok(!scene.includes("Someone asks whether the bench needs to move immediately; the group agrees"));
 });
