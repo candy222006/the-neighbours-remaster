@@ -2793,8 +2793,14 @@ function renderDailyLife(): void {
   const activities = $('#daily-activities');
   activities.innerHTML = '';
   const localPeople = peopleAt(day, period, state.world.locationId, state.flags, state.world.dayIndex);
-  const arcCandidate = getCharacterArcEvent(day, period, state.world.locationId, state.flags, state.relationships, state.world.week);
-  const arcCharacterPresent = arcCandidate && localPeople.some(person => person.id === arcCandidate.character && person.status === 'around');
+  const arcFlags = localPeople.some(person => person.id === 'meera' && person.status === 'around')
+    ? [...state.flags, '__meera-present']
+    : state.flags;
+  const arcCandidate = getCharacterArcEvent(day, period, state.world.locationId, arcFlags, state.relationships, state.world.week);
+  const arcCharacterPresent = arcCandidate && (
+    arcCandidate.requiresCharacterPresence === false ||
+    localPeople.some(person => person.id === arcCandidate.character && person.status === 'around')
+  );
   const c2KabirCastPresent = arcCandidate?.id !== 'c2-20-kabir-model' ||
     localPeople.some(person => person.id === 'kiran-shetty' && person.status === 'around');
   const characterArc = arcCandidate && arcCharacterPresent && c2KabirCastPresent ? arcCandidate : null;
@@ -3801,7 +3807,7 @@ function openCharacterArc(event: CharacterArcEvent): void {
           const outcomeMemory = 'Ananya Chapter One outcome: ' + (event.ending ?? 'cordial') + '. Key choices are preserved in the chapter flags.';
           if (!state.memories.ananya.includes(outcomeMemory)) state.memories.ananya.push(outcomeMemory);
         }
-        if (state.mode === 'free-roam' && !preserveWindowForKabirRecovery) advanceWorldTimeWithinNeighbourHomeVisit();
+        if (state.mode === 'free-roam' && event.advancesTime !== false && !preserveWindowForKabirRecovery) advanceWorldTimeWithinNeighbourHomeVisit();
         $('#character-arc-modal').hidden = true;
         save(true);
         if (state.mode === 'free-roam') renderDailyLife();
