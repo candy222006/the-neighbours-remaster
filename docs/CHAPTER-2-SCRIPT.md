@@ -5367,9 +5367,9 @@ I leave by the green path. Behind me, the bench, notice and open patch remain pa
 
 ## C2-68 — The version she sent
 
-**Provisional window:** Saturday 4 July, morning.
+**Provisional window:** Thursday 2 July, afternoon.
 
-**Availability gate:** This is the conditional mainline follow-through for Isha's college composition. It uses her established Saturday-morning Shetty-home window and is available only after Candy has met Isha and her existing three-stage arc is complete (`met-isha` and `isha-arc-3-complete`). If either prerequisite is absent, leave the scene unplayed and let Isha's existing introduction/arc retain priority; do not force a first meeting or interrupt an unfinished arc.  
+**Availability gate:** This is the conditional mainline follow-through for Isha's college composition. It uses her established Thursday-afternoon Shetty-home window and is available only after Candy has met Isha and her existing three-stage arc is complete (`met-isha` and `isha-arc-3-complete`). If either prerequisite is absent, leave the scene unplayed and let Isha's existing introduction/arc retain priority; do not force a first meeting or interrupt an unfinished arc.  
 **Location:** Shetty home.  
 **Cast:** Isha; Candy. Deepa is not assumed to be present.  
 **Mainline role:** Pay off Isha's independent coursework from C2-60 with a decision she makes herself. This is not another notice-design exercise, and Candy is not asked to approve or edit the work.
@@ -5444,7 +5444,7 @@ Isha gathers the remaining prints and places them in a folder. The page is not c
 
 She closes the folder. There is no deadline announcement or dramatic sense of completion. The work has moved forward because she made a decision, not because somebody else told her which version to choose.
 
-**Continuity and availability:** This scene follows C2-60's personal coursework when that conversation was attended. If C2-60 was missed, Isha gives only the brief context needed to understand the current composition; she does not assume Candy saw the three earlier prints. The existing `isha-arc-3-complete` prerequisite protects the earlier Isha arc from being displaced; this scene uses the same Saturday-morning Shetty-home window as the existing print-test event, not a later afternoon window. Isha owns the design and submission. No grade, deadline, portfolio decision, new character or academic system is created.
+**Continuity and availability:** This scene follows C2-60's personal coursework when that conversation was attended. If C2-60 was missed, Isha gives only the brief context needed to understand the current composition; she does not assume Candy saw the three earlier prints. The existing `isha-arc-3-complete` prerequisite protects the earlier Isha arc from being displaced; this scene uses the existing Thursday-afternoon Shetty-home window, which is also a valid window for the print-test callback, not a later afternoon window. Isha owns the design and submission. No grade, deadline, portfolio decision, new character or academic system is created.
 
 ---
 
