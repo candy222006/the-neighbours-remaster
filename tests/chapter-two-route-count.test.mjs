@@ -484,3 +484,17 @@ test("C2-60 introduces Deepa by her own name when C2-42 was missed", () => {
   assert.ok(scene.includes("**DEEPA:** I'm Deepa, Isha and Kabir's mother."));
   assert.ok(!scene.includes("I'm Isha and Kabir's mother."));
 });
+
+
+test("C2-12 single-resident route does not invent a second resident or a group decision", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene = sceneById(screenplay, "12");
+  assert.ok(scene.includes("the present resident can identify what they would examine next without implying that absent residents have agreed"));
+  assert.ok(scene.includes("The lead suggests keeping the bench where it is for a few more days"));
+  assert.ok(scene.includes("If more than one resident is present, they may briefly disagree"));
+  assert.ok(scene.includes("If only one resident is present, she can keep the two questions separate"));
+  assert.ok(!scene.includes("One resident suggests keeping the bench"));
+  assert.ok(!scene.includes("Another asks whether the noticeboard cover"));
+  assert.ok(!scene.includes("The group agrees that these are two different questions"));
+  assert.ok(!scene.includes("The residents look at the square again"));
+});
