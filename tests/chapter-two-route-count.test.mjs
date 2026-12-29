@@ -374,7 +374,7 @@ test("Chapter Two playable-order map matches the full three-week screenplay chro
     "| Fri 3 Jul, morning | C2-81 — The route he won't rush",
     "| Fri 3 Jul, afternoon | C2-78 — The stop on a separate card",
     "| Sat 4 Jul, morning | C2-70 — The names in the notebook",
-    "| Sat 4 Jul, afternoon | C2-68 — The version she sent",
+    "| Sat 4 Jul, morning | C2-68 — The version she sent",
     "| Sat 4 Jul, evening | C2-73 — The sample lesson",
     "| Sun 5 Jul, morning | C2-79 — A table between errands",
     "| Sun 5 Jul, afternoon | C2-71 — What the trial leaves behind",
@@ -436,6 +436,16 @@ test("route counter excludes all continuity heading variants", () => {
   assert.ok(counter.includes("Continuity[^:]*"));
 });
 
+
+test("C2-68 uses Isha's existing Saturday-morning window and respects her arc prerequisite", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene = sceneById(screenplay, "68");
+  assert.ok(scene.includes("**Provisional window:** Saturday 4 July, morning."));
+  assert.ok(scene.includes("`met-isha` and `isha-arc-3-complete`"));
+  assert.ok(scene.includes("If either prerequisite is absent, leave the scene unplayed"));
+  assert.ok(!scene.includes("First-meeting recovery"));
+  assert.ok(!scene.includes("Saturday afternoon"));
+});
 
 test("C2-77 requires an established acquaintance before Ananya's home visit", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
