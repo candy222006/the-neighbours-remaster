@@ -2354,3 +2354,13 @@ Custom in-memory harness: **27/27**. Route estimate unchanged at **72,222 / 72,2
 - Exact-head Verify game **#3248 passed** on `3318560e927dd5cbb82a4b1d7081ce587921401a`: **584/584 tests**, story/relationship validation, TypeScript checking and Vite production build all succeeded.
 - The route-counter assertions passed in CI, but no new exact shortest/representative/longest route figure is published in this checkpoint; do not repeat the previous count as a fresh recount. These are editorial estimates, not measured playtime.
 - PR #283 remains open, draft and unmerged. No rebase, merge, runtime integration or APK work. Continue the Chapter Two-only story and continuity audit; do not start Chapter Three.
+
+
+## C2-01/C2-66 resident-presence audit and exact-head verification — 29 December 2026
+
+- **C2-01 opening:** The canonical expanded scene now has distinct multi-resident, exactly-one-resident and Candy-only paths. A single available neighbour speaks only from their own observation; absent neighbours are not implied to have compared views, spoken or agreed. The three major-choice outcomes remain unchanged and the private Candy-only path does not set a resident agreement.
+- **C2-66 follow-through:** The full discussion is limited to two or more named residents who are already known and actually present. The one-resident path uses only that person's own observation; the no-resident path remains Candy-only. Every named speaker's dialogue is gated by actual presence, including Kiran and Deepa.
+- Regression tests cover both single-resident cases and the C2-66 no-resident fallback.
+- Exact-head Verify game **#3258 passed** on `d089253a84d9d2c52d551806ae612d53dfadab20`: **586/586 tests**, story/relationship validation, TypeScript checking and Vite production build all succeeded.
+- Fresh full-attendance Chapter Two route-parser output on that exact head: **72,793 shortest / 72,832 representative / 72,979 longest player-facing words** across 61 required entries and seven major choices. At 240 WPM, the shortest estimate is about **5 h 03 min**. This is a selected-path editorial estimate, not measured playtime or proof of runtime integration. The representative path remains a lower-median branch selection, not a typical-playthrough estimate.
+- PR #283 remains open, draft and unmerged. No rebase, merge, runtime integration or APK work. Chapter Two story/continuity/route-accessibility review continues; Chapter Three remains out of scope.
