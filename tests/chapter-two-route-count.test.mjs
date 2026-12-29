@@ -577,6 +577,11 @@ test("C2-66 group follow-through is gated and has a self-contained single-reside
   assert.ok(scene.includes("If Ananya is present, she asks whether the bench needs to move again today."));
   assert.ok(scene.includes("If none of the named residents is eligible, the scene remains Candy-only"));
   assert.ok(scene.includes("If Devika is present, she raises whether the notice should say how long the arrangement will remain"));
+  const groupEnd = scene.indexOf("**Exactly one eligible resident present:**");
+  assert.ok(groupEnd > 0);
+  const groupPath = scene.slice(0, groupEnd);
+  assert.ok(groupPath.includes("The conversation ends without a vote."));
+  assert.ok(!groupPath.includes("I leave by the green path."));
   assert.ok(!scene.includes("Ananya asks whether the bench needs to move again today. Nobody thinks it does."));
 });
 
@@ -692,6 +697,7 @@ test("full-attendance route counter removes conditional attendance instructions"
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   for (const marker of [
     "pre-choice single-resident alternative not found",
+    'scenes["66"] = removeAttendanceAlternative',
     'scenes["71"] = removeAttendanceAlternative',
     "is both known(?: to me| to Candy)? and present",
     "is (?:also )?present",

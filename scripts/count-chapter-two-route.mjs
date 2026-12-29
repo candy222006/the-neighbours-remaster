@@ -284,7 +284,7 @@ function selectFullAttendancePath(scenes) {
   scenes["66"] = removeAttendanceAlternative(
     scenes["66"],
     "**Exactly one eligible resident present:**",
-    "I leave by the green path.",
+    "**Continuity:**",
     "66"
   );
   scenes["66"] = removeAttendanceLabel(
