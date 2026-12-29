@@ -94,10 +94,14 @@ test('every authored Week One scene is reachable from the prologue and every rou
 
 
 test('afternoon lane scenes use an afternoon-specific environment treatment', () => {
-  for (const id of ['friday-noticeboard', 'friday-notice-read', 'sunday-neighbour-walk']) {
+  for (const id of ['friday-noticeboard', 'friday-notice-read', 'friday-neighbour-note', 'sunday-neighbour-walk']) {
     assert.equal(chapterOneStory[id].period, 'AFTERNOON', id + ' remains an afternoon scene');
     assert.equal(chapterOneStory[id].background, 'afternoon-lane', id + ' should not use the morning lane palette');
   }
+  assert.match(chapterOneStory['friday-noticeboard'].text, /I take in the main details/i);
+  assert.doesNotMatch(chapterOneStory['friday-noticeboard'].text, /I read the notice twice/i);
+  assert.match(chapterOneStory['friday-notice-read'].text, /A few residents want to clear the overgrown edge/i);
+  assert.match(chapterOneStory['friday-neighbour-note'].text, /Ananya has written a list of plants/i);
 });
 
 test('every Chapter One scene carries explicit day and period metadata', () => {
