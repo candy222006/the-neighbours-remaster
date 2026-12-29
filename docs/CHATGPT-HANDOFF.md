@@ -1,3 +1,17 @@
+## Latest Chapter Two exact-head checkpoint — 29 December 2026
+
+PR #283 remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`, exact branch head `c00cf710fa206dda89b6687b2d834f72295e6b0b`, based on `main` at `912dd4f2667a7a6112468115667c1c9915576d23`. Verify game **#3468 passed on this exact head**: **609/609 tests**, story/relationship validation, TypeScript and Vite production build all passed. [Run #3468](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52587092392).
+
+The exact selected-path parser reports **71,829 shortest / 71,902 representative / 72,022 longest** player-facing words across 61 required entries and seven major choices, under full-attendance/full-cast assumptions. The shortest route is 171 words below the 72,000-word editorial floor. Do not pad mechanically; this is an editorial route estimate, not measured playtime or a typical-playthrough prediction.
+
+Structure remains 63 screenplay headings: 61 required entries plus optional C2-41 and C2-63. The route matrix has 63 dated rows, including the optional C2-28 morning segment and C2-41 alternate; C2-63 remains optional and unscheduled. Chronology is Monday 15 June–Monday 6 July 2026. The 63 matrix rows represent 61 required scene IDs plus two optional/alternate rows.
+
+The final chronological review found and corrected a stale Devika first-meeting fallback in both C2-43 and the C2-06 summary. Chapter One's mandatory Thursday 11 June 2026 market-folder encounter introduces Devika and sets `met-devika`; both folder-return choices converge on `thursday-devika-intro`. C2-43 remains gated by that existing flag. The obsolete Wednesday 17 June tea-stall fallback is not part of the current Chapter One runtime. Regression coverage, narrative audit and handoff now reflect the actual route.
+
+Chapter One PR #371 remains open/draft/unmerged at source/test head `67168c7da5e9e7a153323d3d16562f8e05f15cf8`; Verify game **#3452 passed** on that exact head. No timed story-only playthrough, runtime integration, Android-device test or APK build is claimed. Do not rebase or merge, begin Chapter Three or start gameplay integration during the current story pass.
+
+---
+
 ## Chapter Two resolver and date-boundary review — 29 December 2026
 
 - Completed a read-only review of the integrated character-arc resolver, resident schedule windows, C2-01/C2-12 shared-space events, C2-13 callback families, C2-14 close helper and focused tests. No runtime or gameplay-system source was changed.
