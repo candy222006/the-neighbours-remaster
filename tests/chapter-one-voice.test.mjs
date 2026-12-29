@@ -687,7 +687,7 @@ test('Romanised Kannada meaning is carried by context rather than parenthetical 
   for (const id of ['wednesday-ask', 'friday-noticeboard', 'saturday-ananya', 'saturday-devika', 'sunday-close-people']) {
     assert.doesNotMatch(chapterOneStory[id].text, /\([^)]{3,120}\)/, id + ' should not append a parenthetical translation');
   }
-  assert.match(chapterOneStory['wednesday-ask'].text, /I follow the green path/i);
+  assert.match(chapterOneStory['wednesday-ask-followup'].text, /I follow the green path/i);
   assert.match(chapterOneStory['friday-noticeboard'].text, /residents will share the work/i);
   assert.match(chapterOneStory['saturday-ananya'].text, /look twice at the labels/i);
   assert.match(chapterOneStory['saturday-devika'].text, /compare the names and addresses/i);
