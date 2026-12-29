@@ -1005,9 +1005,10 @@ test('Tuesday Ananya introduction answers her name question in both reply option
   const introduction = story['tuesday-ananya'];
   assert.match(introduction.text, /ninna hesaru/i);
   assert.equal(introduction.choices.length, 2);
-  for (const choice of introduction.choices) {
-    assert.match(choice.label, /\bCandy\b/i, 'Ananya should hear Candy’s name before using it');
-  }
+  assert.match(introduction.choices[0].label, /\bCandy\b/i, 'Ananya should hear Candy’s name before using it');
+  assert.match(introduction.choices[1].label, /your name and that you remember her/i);
+  assert.equal(introduction.choices[1].next, 'tuesday-ananya-brief');
+  assert.match(story['tuesday-ananya-brief'].text, /You remember me from before/i);
 });
 
 test('Friday Ananya work conversation keeps its continuity flag without a separate Sunday menu', () => {
