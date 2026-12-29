@@ -685,7 +685,7 @@ test('Friday Arjun call choices keep the reassurance and work-update branches di
 
 test('Romanised Kannada meaning is carried by context rather than parenthetical translations', () => {
   for (const id of ['wednesday-ask', 'friday-noticeboard', 'saturday-ananya', 'saturday-devika', 'sunday-close-people']) {
-    assert.doesNotMatch(chapterOneStory[id].text, /\\([^)]{3,120}\\)/, id + ' should not append a parenthetical translation');
+    assert.doesNotMatch(chapterOneStory[id].text, /\([^)]{3,120}\)/, id + ' should not append a parenthetical translation');
   }
   assert.match(chapterOneStory['wednesday-ask'].text, /I follow the green path/i);
   assert.match(chapterOneStory['friday-noticeboard'].text, /residents will share the work/i);
