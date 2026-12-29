@@ -778,6 +778,7 @@ test('mixed Chapter One exchanges keep action in Candy POV narration and preserv
     'thursday-market-chat',
     'friday-garden-ananya',
     'friday-ananya-work',
+    'friday-gloves',
     'tuesday-evening-veranda'
   ]) {
     assert.equal(chapterOneStory[id].speaker, 'Narration', id + ' contains Candy POV action or multiple speakers');
