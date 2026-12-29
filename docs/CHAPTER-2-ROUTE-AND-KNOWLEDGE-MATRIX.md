@@ -1,3 +1,14 @@
+## C2-84 final-scene runtime integration — 30 December 2026
+
+- Added C2-84, **The book on the shelf**, as a scheduled personal story moment at the grandparents' home on Monday 6 July morning (world day index 28, morning period). It preserves the C2-62 attended/missed book location and includes Ajja's childhood-book callback only when the existing c2-62-complete flag is present.
+- Completion records c2-84-complete and c2-84-book-shelved without advancing time. The scene is offered as a story moment in the daily activity list and can be missed by leaving the morning window.
+- Corrected C2-14's date-boundary resolver: it now follows C2-84 when attended, or appears after the final morning window if C2-84 was missed. The current world period is passed into the resolver so the close cannot pre-empt the morning scene. C2-14's book-shelf callback appears only when c2-84-complete exists.
+- Verify game **#3583 passed** on exact runtime/test head `83bfd707f18ce76a4bff3dd575e951fd88109dac`: **615/615 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3583](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52614028743).
+- Verify game **#3584 passed** on documentation head `69a1c279c35f0985142808793b9af62935340114`: **615/615 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3584](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52614067567).
+- This completes the final scene and its date-boundary handoff only. The other **57 required mainline entries** remain screenplay-only and still need controlled runtime integration; no full Chapter Two playthrough or measured runtime is claimed.
+
+---
+
 ## C2-74 missed-C2-16 dialogue order corrected — 30 December 2026
 
 The missed-C2-16 path now places Shankar's introduction of Basavaraj before Basavaraj's ordinary greeting. The attended-C2-16 path keeps the familiar greeting. Basavaraj still introduces Shankar in the following exchange, so neither first-meeting state invents prior acquaintance or duplicates an introduction. The regression test checks the actual dialogue order, not merely the presence of the lines. No new flag, runtime behaviour, schedule or route is introduced.
