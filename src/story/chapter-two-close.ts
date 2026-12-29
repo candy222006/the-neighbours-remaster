@@ -65,7 +65,8 @@ function personalCallbacks(flags: string[]): string[] {
 
 /**
  * C2-14 is a date-boundary transition, not an NPC event. It is returned once
- * the world moves beyond Sunday 28 June 2026 and never consumes another period.
+ * after C2-84 completes on Monday 6 July 2026, or after its morning window
+ * has passed if the player misses it. The transition never consumes another period.
  */
 export function getChapterTwoCloseEvent(
   dayIndex: number,
@@ -74,7 +75,7 @@ export function getChapterTwoCloseEvent(
 ): PersonalActivityEvent | null {
   // World day index 0 is Monday 8 June 2026. C2-84 is Monday 6 July
   // (index 28), and C2-14 follows it later that morning. If C2-84 is missed,
-  // close only after its morning window has passed, on index 29 or later.
+  // close after the morning period ends, not before the player can attend it.
   const finalMorningPassed = dayIndex > 28 || (dayIndex === 28 && periodIndex > 0);
   const finalSceneCompleted = dayIndex === 28 && has(flags, 'c2-84-complete');
   if ((!finalMorningPassed && !finalSceneCompleted) || has(flags, 'chapter-two-complete')) return null;
