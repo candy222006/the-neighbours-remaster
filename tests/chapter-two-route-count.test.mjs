@@ -330,6 +330,10 @@ test("C2-74 introduces Basavaraj when Candy missed the first tea-stall scene", (
 
 test("mainline public-place scenes preserve existing discovery flags and first introductions", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
+  assert.ok(matrix.includes("Nikhil's introduction uses `cafe-talked-to-nikhil`, not `visited-cafe`"));
+  assert.ok(matrix.includes("C2-76 always lets Sahana introduce herself; `visited-pharmacy` records location discovery only"));
+  assert.ok(!matrix.includes("the first-meeting self-introduction is conditional on the discovery flag"));
   const market = sceneById(screenplay, "50");
   assert.ok(market.includes("set the existing `visited-market` flag if absent"));
   const cafe = sceneById(screenplay, "52");
