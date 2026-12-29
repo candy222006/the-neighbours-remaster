@@ -1865,7 +1865,7 @@ export const chapterOneStory: Story = {
     day: 'FRIDAY',
     period: 'NIGHT',
     next: 'saturday-morning',
-    text: `“Good. Let the place get familiar at its own speed. You don't have to come back with a list of recommendations.” He asks whether Ajja still keeps the newspaper folded on the veranda chair. I tell him yes. “Then some things are clearly under control.” He says he has been busy with work and helping Amma sort out a few things at home, but nothing dramatic. We talk for another minute about ordinary plans before he says he'll let me get back to my evening. “Message if you need anything. Not because you need a reason to call.”`
+    text: `“Good. Let the place get familiar at its own speed. You don't have to come back with a list of recommendations.” He asks whether I have found a comfortable corner to sit when the house gets busy. I tell him the veranda is usually quiet, unless Ajja has the radio on. “That sounds about right.” He says he is glad I have a few weeks there this time instead of rushing through a visit. We talk for another minute about ordinary plans before he says he'll let me get back to my evening. “Message if you need anything. Not because you need a reason to call.”`
   },
   'friday-call-arjun-busy': {
     speaker: 'Narration',
