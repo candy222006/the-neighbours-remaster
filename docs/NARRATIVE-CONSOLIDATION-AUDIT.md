@@ -1864,3 +1864,8 @@ The free-roam handler audit showed `talkToNikhil` sets the existing `cafe-talked
 The current game has no separate Sahana conversation handler or meeting flag. C2-76 therefore always lets Sahana introduce herself; `visited-pharmacy` only records location discovery and cannot suppress her introduction. Kavya remains gated by the existing `bakery-talked-to-kavya` conversation flag. No new meeting flags are created.
 
 The updated in-memory harness remains **27/27**, including a regression assertion that discovering the pharmacy does not imply Candy has met Sahana. Route counts remain **72,222 / 72,273 / 72,424**. Official Node tests, CI and build remain unverified.
+
+
+## C2-60 Deepa identity correction — 29 December 2026
+
+Corrected the missed-C2-42 recovery line: Deepa now introduces herself as Deepa before identifying herself as Isha and Kabir's mother. This removes a first-meeting identity error without changing the scene's purpose, relationship state, attendance gate or route. Added a regression test for the exact line.
