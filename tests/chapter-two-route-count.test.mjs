@@ -418,3 +418,20 @@ test("C2-77 requires an established acquaintance before Ananya's home visit", ()
   assert.ok(scene.includes("omit C2-77 and its C2-14 callback"));
   assert.ok(scene.includes("If Candy missed C2-46 but has met Ananya"));
 });
+
+
+test("C2-28 relays Candy's observation without giving him decision authority", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const c228 = sceneById(screenplay, "28");
+  const c266 = sceneById(screenplay, "66");
+  const c271 = sceneById(screenplay, "71");
+  const c214 = sceneById(screenplay, "14");
+  assert.ok(c228.includes("If they're still comparing things, what would you pay attention to first?"));
+  assert.ok(c228.includes("He says he can pass it along when he next speaks with the residents; they can decide whether it is useful."));
+  assert.ok(c228.includes("I give him the one observation I chose."));
+  assert.ok(c228.includes("There is no formal contact route and no expectation that I keep collecting comments."));
+  assert.ok(c266.includes("The residents considered the one observation passed on after his visit alongside the notes they were already comparing."));
+  assert.ok(c266.includes("If Candy missed C2-28, omit the four outcome-specific paragraphs"));
+  assert.ok(c271.includes("The residents acknowledge the observation passed on after Sunday's visit"));
+  assert.ok(c214.includes("The man who spoke with me passed my observation along; the residents considered it but made their own choice."));
+});

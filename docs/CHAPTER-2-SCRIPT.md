@@ -18,7 +18,7 @@ Keep seven player-facing dialogue-choice moments across this three-week chapter,
 
 - **C2-01 — A place people use differently:** the opening perspective choice. It establishes how Candy contributes to the residents' first conversation without making him responsible for the square.
 - **C2-12 — A week on the ground:** the central reversible trial outcome. It shapes what residents try next while preserving their ownership of the space.
-- **C2-28 — Two hours, two different squares:** Candy's contribution to the residents' limited next step after comparing the quiet and busy periods. The outcome stays reversible and does not make him the organiser.
+- **C2-28 — Two hours, two different squares:** Candy shares one observation after comparing the quiet and busy periods. An unnamed local user passes it to the residents as one view; they make their own limited next-step decision.
 - **C2-43 — What an agreement can actually promise:** Candy's response to Devika's wording and exception boundary. Devika retains authorship and the residents retain authority over what they agree to.
 - **C2-47 — The photograph that stays in the folder:** Candy's response to Meera's consent dilemma. A subject's refusal remains valid; no choice can override consent.
 - **C2-58 — The invitation he keeps rewriting:** Candy helps Rohan choose how to frame his invitation. Preserve the four mutually exclusive invitation outcomes and their later conditional callback.
@@ -2072,7 +2072,7 @@ The residents' observation is still one observation. Tara's rehearsal decision i
 
 **Provisional window:** Sunday 28 June, with two independent segments: morning on the green path, then afternoon at the town square if the player visits.  
 **Location:** Green path in the morning; town square in the afternoon.  
-**Cast:** Meera may be present on the green path if her first-meeting recovery or prior introduction makes her available; the afternoon observation is Candy's.  
+**Cast:** Meera may be present on the green path if her first-meeting recovery or prior introduction makes her available. In the afternoon, Candy observes independently; an unnamed local user already in the square may ask for his view and pass it on as one observation, not a decision or formal contact route.  
 **Mainline role:** Bring the trial observations together across two different periods and choose one limited next step. This absorbs the busy-hour and revision candidates C2-38 and C2-39. The two segments must use separate triggers and safe resume behaviour; never hold one scene open across a world-period advance.
 
 ### Morning segment — The quiet view
@@ -2127,7 +2127,11 @@ A man standing near the board reads the heading twice. He looks towards the benc
 
 **MAN:** So they're still trying it?
 
-I say that is how I understand it. The note describes what the residents are observing, not a final decision. He nods and says he sometimes sits there after walking back from the market. The shade reaches the bench at a useful time, but he has also had to move his bag when people pass close behind him. He does not ask me to decide which matters more. He reads the note once more and walks towards the shop lane.
+I say that is how I understand it. The note describes what the residents are observing, not a final decision. He nods and says he sometimes sits there after walking back from the market. The shade reaches the bench at a useful time, but he has also had to move his bag when people pass close behind him.
+
+**MAN:** If they're still comparing things, what would you pay attention to first?
+
+I tell him I can offer one observation, not settle the layout. He says he can pass it along when he next speaks with the residents; they can decide whether it is useful. There is no formal contact route and no expectation that I keep collecting comments.
 
 A little later, a woman arrives with a folded umbrella while a child rides a small bicycle in a slow loop around the open patch. The child turns before reaching the bench, then pauses near the tree. The woman waits without calling across the square; when the child starts again, she moves towards the path. The patch gives the bicycle room to turn and lets the woman wait without standing in the walking line. A few minutes later, both have moved on.
 
@@ -2147,9 +2151,11 @@ The shade remains useful, the open patch is usable, and the route still asks peo
 - **Make no further change until the residents have more observations.**  
   Waiting is also a decision. The current arrangement remains temporary, and nobody is assigned to monitor it. The residents can continue using the space without treating every small movement as a new test.
 
-If Candy chooses to wait for more observations, the residents still review the notes and decide what information would help them later. The scene does not make Candy the organiser or the person responsible for collecting observations.
+If I chose to wait for more observations, I tell him that is the view I would pass along too. The residents can decide whether they need more ordinary use before changing anything; I am not responsible for gathering it.
 
-The next step is written in plain language. It records the selected limited action, not a permanent instruction. The surface concern remains separate and still needs the appropriate inspection route. The trial has not solved drainage or created a maintenance duty.
+I give him the one observation I chose. He listens, then says he will pass it along when he next speaks with the residents. He does not promise that they will follow it; they will compare it with their own notes and decide for themselves.
+
+After the residents compare the observation with their own notes, the next step is written in plain language. It records the limited action they choose, not a permanent instruction. The surface concern remains separate and still needs the appropriate inspection route. The trial has not solved drainage or created a maintenance duty.
 
 **Conditional outcome — use only the paragraph matching Candy's C2-28 choice; never combine these outcomes:**
 - **Bench moved:** The note records a small, reversible bench adjustment and another look at the walking route. The seat may lose a little shade, but the turn has more room.
@@ -2164,7 +2170,7 @@ Whichever limited step is selected, nobody orders permanent furniture, calls a c
 - The player may take the green-path morning segment or the optional Shetty-home C2-41 route with Deepa and Kabir. Do not require both in the same period.
 - The afternoon segment can run after either morning route or if the morning was missed. If the morning segment was missed, the noticeboard note supplies a neutral summary without claiming Candy witnessed it.
 - If Meera is unavailable, the morning remains a Candy-only comparison. Do not spawn her outside her scheduled window.
-- The selected afternoon choice is the resident's provisional next step, not a permanent layout flag or a repair status.
+- The selected afternoon choice is Candy's one observation, relayed informally by the unnamed local user. The residents decide whether it is useful and choose their own provisional next step; it is not a permanent layout flag or a repair status.
 - C2-38 and C2-39 are absorbed here. They must not create extra encounters or repeat the same bench discussion.
 
 ---
@@ -5247,6 +5253,8 @@ The square looks different in one small way.
 
 It takes me a moment to notice what has changed. The noticeboard is still near the entrance, the tree still throws shade across the open patch, and the bench is still the same bench. But one of the temporary details has been carried forward from yesterday's review.
 
+**If Candy attended C2-28:** The residents considered the one observation passed on after his visit alongside the notes they were already comparing. It was one view, not an instruction; the residents chose the limited next step themselves.
+
 **C2-28 outcome — use exactly one path:**
 
 - **If the residents chose to move the bench slightly:** The bench has been shifted by a small amount, enough to open the turn near the entrance. The chalk mark remains faintly visible beside its earlier position. The seat now catches less shade at this hour, and the residents have not decided whether the trade-off is worth keeping.
@@ -5254,7 +5262,7 @@ It takes me a moment to notice what has changed. The noticeboard is still near t
 - **If the residents chose to preserve the open patch:** The open patch remains free of furniture or new markings. A small note on the board says the space is being left available for passing, pausing and play. Nobody has assigned it a single purpose.
 - **If the residents chose to wait for more observations:** The arrangement is unchanged. The temporary notice remains in place, and there is no new instruction. Waiting has not been converted into a failure or an obligation to watch the square every day.
 
-**Author-only fallback:** If Candy missed C2-28, show only the current visible arrangement and a neutral notice that the temporary trial is continuing. Do not name the choice or describe the residents' discussion as something Candy witnessed.
+**Author-only fallback:** If Candy missed C2-28, omit the four outcome-specific paragraphs and show only the current visible arrangement and a neutral notice that the temporary trial is continuing. Do not name the choice or describe the residents' discussion as something Candy witnessed.
 
 I walk through the square once, then return by the other side. The space is not empty. A person crosses with a shopping bag. Someone sits beneath the tree, looking towards the road. A child slows near the open patch, then continues after an adult calls from the path. Nobody is repeating a movement for the sake of a test.
 
@@ -5611,6 +5619,8 @@ The first thing to consider is what has actually changed, not what anyone hoped 
 The different hours can be compared without turning every observation into a rule. The bench is useful when someone wants to sit, but its shade changes as the afternoon moves on. The open patch gives children room to pause or play, but it is also part of the way people cross the square. The notice is easier to read from one approach, though it cannot explain the condition of the paving or answer questions about a future repair.
 
 A person arrives from the lane, reads the note and walks towards the shop. Another person sits beneath the tree without looking at the notice at all. Nobody stops either person or asks them to demonstrate how the space works. The ordinary moments show what happens when nobody is thinking about the trial.
+
+**If Candy attended C2-28:** The residents acknowledge the observation passed on after Sunday's visit, but they compare it with their own experience before deciding what to keep. The comment is not treated as a decision or instruction.
 
 **C2-28 outcome — use exactly one path:**
 
@@ -6872,6 +6882,9 @@ I think about the square. If I completed C2-12 with at least one eligible reside
 If I attended the first conversation but missed the later trial, I do not pretend to know which arrangement the residents kept. I remember being present for the beginning and absent from the later decision. If I missed both conversations, the neighbourhood carried on without me, as it should. I do not know every discussion or decision. I only know the square is still part of everyone's ordinary day.
 
 **C2-28 outcome callback — use exactly one path if Candy attended the Sunday review; otherwise omit this block:**
+
+The man who spoke with me passed my observation along; the residents considered it but made their own choice.
+
 - **If the residents chose to move the bench slightly:** I remember that the next step was a small, reversible adjustment and another look at the walking route. The seat might lose a little shade, but the residents wanted to see what changed before deciding anything further.
 - **If the residents chose to improve the notice:** The bench stayed where it was. The next step was to make the temporary arrangement easier to understand from the green-path approach, without confusing a visibility problem with a layout problem.
 - **If the residents chose to preserve the open patch:** They left that part of the square unassigned. It could remain useful for passing, pausing or play without being filled just to make the plan look complete.
