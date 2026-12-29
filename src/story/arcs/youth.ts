@@ -596,7 +596,7 @@ export function getRohanChapterTwoEvent(
 
   const opening = has(flags, 'met-rohan')
     ? ''
-    : 'Rohan looks up from the controller. “I’m Rohan. You’re staying with your grandparents, right? I don’t think we have properly met.” I introduce myself. He repeats the short introduction from the earlier invitation conversation without assuming I saw that draft.';
+    : 'Rohan looks up from the controller. “I’m Rohan. You’re staying with your grandparents, right? I don’t think we have properly met.” I introduce myself. He gives me the same brief introduction he would give someone joining the game, without assuming I saw any earlier message draft.';
   const inviteCallback = has(flags, 'r2-invite-one-game')
     ? '“I kept the invitation to one game. It feels less like I’m trying to plan everybody’s evening.”'
     : has(flags, 'r2-invite-delegate')
