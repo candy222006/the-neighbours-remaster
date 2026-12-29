@@ -971,3 +971,12 @@ The C2-71 opening now describes only facts that hold across all four C2-28 outco
 ## C2-66 opening correction verification — 30 December 2026
 
 The neutral C2-66 opening and its regression test passed Verify game **#3477** on exact screenplay/test/matrix head c0ef511974647f3d506fa471f5598e783b495ca1: **610/610 tests**, story/relationship validation, TypeScript checking and Vite production build succeeded. The exact selected-path parser reports **71,835 shortest / 71,908 representative / 72,028 longest** words. These are full-attendance editorial route estimates, not measured runtime. The subsequent audit and handoff changes are documentation-only.
+
+
+## C2-66 / C2-71 outcome-neutral openings — exact-head verification — 30 December 2026
+
+- C2-66's opening no longer asserts a visible change or tells Candy that a review occurred; this remains accurate when residents chose to wait and when Candy missed C2-28.
+- C2-71's opening now describes only state shared by all four C2-28 outcomes. It no longer implies the notice was replaced or the bench shifted on paths where no physical or notice change was selected.
+- Regression coverage protects both openings. No choice, route, flag, schedule, runtime event or character responsibility changed.
+- Verify game **#3480 passed** on exact branch head `62ff634a634c4fca10ba2aec9c9349174fcbe8fd`: **611/611 tests**, story/relationship validation, TypeScript checking and Vite production build succeeded. [Run #3480](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52589792103).
+- Exact selected-path parser output: **71,836 shortest / 71,909 representative / 72,029 longest** across 61 required entries and seven major choices under full-attendance/full-cast assumptions. This is an editorial route estimate, not measured playtime or a typical-route prediction.
