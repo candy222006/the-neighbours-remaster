@@ -1443,7 +1443,7 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'SUNDAY',
     period: 'EVENING',
-    text: 'hagadre, ee vaara hegittu? uru svalpa familiar ayta? Slowly ellavu parichaya aagtideya?',
+    text: 'hagadre, ee vaara hegittu? uru svalpa familiar ayta? Did anything surprise you?',
     choices: sundayEveningChoices
   },
   'sunday-evening-followup': {
