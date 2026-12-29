@@ -96,8 +96,9 @@ test("late Chapter Two first-meeting recovery handles missed prior encounters", 
   }
   assert.ok(screenplay.includes("Set the existing `met-kiran-shetty` flag and first-meeting memory."));
   assert.ok(screenplay.includes("Set the existing `met-kabir` flag and first-meeting memory."));
-  assert.ok(screenplay.includes("If I have visited Corner Café before, Nikhil recognises me"));
-  assert.ok(screenplay.includes("If I have not visited Corner Café before, use the first-meeting introduction above; do not imply he recognises me"));
+  assert.ok(screenplay.includes("If `visited-cafe` is already present, omit the introduction and use the familiar greeting **NIKHIL:** Same table?"));
+  assert.ok(!sceneById(screenplay, "79").includes("If I have visited Corner Café before"));
+  assert.ok(!sceneById(screenplay, "79").includes("If I have not visited Corner Café before"));
   assert.ok(screenplay.includes("**NIKHIL:** I'm Nikhil. I run the café. Would you like the table by the window?"));
 });
 
