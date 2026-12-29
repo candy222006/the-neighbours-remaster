@@ -553,13 +553,14 @@ console.log(JSON.stringify({
   majorChoiceCount: 7,
   excludedOptionalSections: ["C2-04", "C2-13", "C2-41", "C2-63", "C2-28 morning"],
   assumptions: [
-    "All 61 required screenplay entries attended; C2-28 afternoon only. Full-attendance character appearances are included where residents are known and present. C2-01 group path, C2-12 resident-present path, C2-60 Deepa-present path, C2-66 two-or-more-resident path and C2-71 group path are selected; their mutually exclusive single-resident/Candy-only alternatives are excluded.",
+    "All 61 required screenplay entries attended; C2-28 afternoon only. This is a maximum full-attendance model: all named eligible speakers in the C2-66 and C2-71 group paths are assumed known and naturally present. C2-01 group path, C2-12 resident-present path, C2-60 Deepa-present path, C2-66 two-or-more-resident path and C2-71 group path are selected; their mutually exclusive single-resident/Candy-only alternatives are excluded.",
     "All three eligible residents are known/present at C2-01 and C2-12, so Ananya is the lead in both scenes under the priority rule.",
     "One branch selected at each of seven major choices; C2-01/C2-12, C2-28/C2-14, C2-43/C2-22, C2-47/C2-14 and C2-58/C2-26 callbacks are jointly optimised and matched.",
     "Representative uses the lower median-length branch within each matched choice group; it is not a typical-playthrough estimate.",
     "The C2-12 household-memory callback catalogue and the C2-22 Candy-only presence fallback are excluded from the full-attendance route; C2-04/C2-13 optional material is not counted.",
     "C2-57 includes exactly one recorded prologue-motivation dialogue callback when that flag exists; if absent, the line is omitted.",
     "C2-80 is counted only on the full-attendance route where the existing c2-kiran-repair-complete household event was completed in an earlier available Shetty-home window; if that event is still pending, C2-80 and its C2-14 callback are omitted.",
+    "First-meeting recovery alternatives are excluded because this selected route assumes the relevant acquaintance flags were established in Chapter One or earlier required Chapter Two introduction scenes. C2-83 is included only because C2-61 and its photo-essay completion are already present in this all-entries-attended route.",
     "Author/continuity notes, first-meeting recovery alternatives, optional C2-04/C2-13/C2-41/C2-63, C2-28 morning and missed-scene paths are excluded."
   ],
   results

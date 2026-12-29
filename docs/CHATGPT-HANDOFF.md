@@ -3347,7 +3347,7 @@ Exact-source route parser rerun after this author-only continuity change remains
 
 - Chapter Two PR #283 branch head: `b2d56cda551c32d182cea53e351ceede3906484e`. PR remains open, draft, unmerged and based on `main`; no rebase or merge.
 - Latest exact-head Verify game **#3291** passed on exact head `332c88d6b55d7ff8912d6bc67887c14fc264205a`: story/relationship validation, **594/594 tests**, TypeScript checking and Vite production build all succeeded. Existing large-bundle warning is non-fatal.
-- Corrected full-attendance route parser: **72,091 shortest / 72,151 representative / 72,286 longest** player-facing words across 61 required entries and seven major choices. Mutually exclusive single-resident/Candy-only variants are excluded; this is an editorial estimate, not measured playtime.
+- Final audited full-attendance route parser: **71,709 shortest / 71,782 representative / 71,902 longest** player-facing words across 61 required entries and seven major choices. Mutually exclusive single-resident/Candy-only variants are excluded. The model assumes maximum group attendance, prior acquaintance flags, C2-61 completion before C2-83, and the separate Kiran household event before C2-80. The shortest path is 291 words below the nominal 72,000-word floor (about 4 h 59 min at 240 WPM); no filler was added. This is an editorial estimate, not measured playtime.
 - Latest continuity work: C2-60 Deepa-presence gating; C2-71 explicit group/single/Candy-only paths with named single-resident dialogue; C2-79 full-trio attendance wording aligned with its gate. No new flags, scenes, major choices or systems.
 - Continue the Chapter Two story, continuity and route-accessibility audit. Version 1 remains Chapters One and Two only. Do not begin free-roam integration, Chapter Three, Mira systems review, merge/rebase or APK work until both chapter gates are complete.
 
@@ -3360,3 +3360,8 @@ All 63 dated route-matrix rows match the screenplay scene metadata and the 2026 
 ## C2-80 conditional prerequisite — 29 December 2026
 
 The full-attendance count includes C2-80 only if the existing Kiran household event has already set `c2-kiran-repair-complete` in an earlier valid Shetty-home window. If still pending, that event runs first and C2-80 plus its C2-14 callback are omitted. The route matrix, parser assumptions and regression test are aligned. Latest exact-head Verify #3291 passed with 594/594 tests and a successful production build.
+
+
+## Final route-count audit — 29 December 2026
+
+The final full-attendance selected-path count is **71,709 / 71,782 / 71,902**. It is 291 words below the nominal 72,000-word lower threshold, approximately 4 h 59 min at 240 WPM; no filler was added. The parser now selects one attendance path per scene, excludes author-only labels and missed-scene alternatives, and states its maximum-attendance and prerequisite assumptions. Verify game #3298 passed with 596/596 tests and a successful production build. Continue Chapter Two story/continuity/quality work only; do not begin integration or Chapter Three.

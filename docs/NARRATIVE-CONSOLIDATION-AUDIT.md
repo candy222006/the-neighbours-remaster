@@ -1932,3 +1932,11 @@ Corrected the missed-C2-42 recovery line: Deepa now introduces herself as Deepa 
 - C2-80 does not suppress that event: if it is pending at C2-80's scheduled window, the household event takes priority and C2-80 plus its C2-14 callback are omitted.
 - The full-attendance route parser now documents that C2-80 is counted only when the prerequisite event completed in an earlier valid window. The route matrix row and regression test match this rule.
 - Verify game #3291 passed on exact head `332c88d6b55d7ff8912d6bc67887c14fc264205a`: **594/594 tests**, story/relationship validation, TypeScript and production build.
+
+
+## Final full-attendance route count — 29 December 2026
+
+- Final audited route count: **71,709 shortest / 71,782 representative / 71,902 longest** across 61 required entries and seven major choices. This replaces the earlier provisional 72,091 and 71,733 figures after removing all identified mutually exclusive attendance paths and remaining author-only attendance labels.
+- Explicit assumptions: maximum attendance in C2-66/C2-71 group paths; Chapter One and earlier Chapter Two acquaintance flags already established; first-meeting recovery alternatives excluded; C2-83 only after C2-61 photo-essay completion; C2-80 only after the separate `c2-kiran-repair-complete` household event.
+- The shortest path is 291 words below the nominal 72,000-word floor (about 4 h 59 min at 240 WPM). No filler was added to hit the threshold; the count remains an editorial estimate, not measured runtime.
+- Verify game #3298 passed on exact head `87b5bd8708dc3165e8a68808c4ddd57649c0368c`: **596/596 tests**, story/relationship validation, TypeScript and production build.

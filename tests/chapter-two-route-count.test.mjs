@@ -721,3 +721,13 @@ test("full-attendance count removes conditional speaker-label and narration note
   assert.ok(!screenplay.includes("she may add: **DEVIKA:**"));
   assert.ok(screenplay.includes("**DEVIKA, if present:** That's enough for now."));
 });
+
+
+test("full-attendance route assumptions disclose conditional prerequisites", () => {
+  const counter = readFileSync("scripts/count-chapter-two-route.mjs", "utf8");
+  assert.ok(counter.includes("maximum full-attendance model"));
+  assert.ok(counter.includes("all named eligible speakers in the C2-66 and C2-71 group paths are assumed known and naturally present"));
+  assert.ok(counter.includes("First-meeting recovery alternatives are excluded because this selected route assumes the relevant acquaintance flags were established"));
+  assert.ok(counter.includes("C2-83 is included only because C2-61 and its photo-essay completion are already present"));
+  assert.ok(counter.includes("c2-kiran-repair-complete household event was completed"));
+});

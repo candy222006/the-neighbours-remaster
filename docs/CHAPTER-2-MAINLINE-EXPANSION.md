@@ -1,6 +1,6 @@
 ## Chapter Two chronological route reconciliation — 29 December 2026
 
-A fresh comparison of the current screenplay headings and dated route matrix confirms 63 screenplay headings: 61 required entries plus optional C2-41 and C2-63. The route matrix has 63 dated rows: 61 required entries plus the optional C2-28 morning observation and C2-41 alternate. C2-63 remains optional and unscheduled. The corrected 61-entry full-attendance route parser and all seven major choices pass exact-head Verify game #3291: **594/594 tests**. Current selected-path counts are **72,091 / 72,151 / 72,286** (shortest/representative/longest), with mutually exclusive attendance alternatives excluded. This is not measured runtime. C2-46 remains Ananya's client-room follow-through from C2-51, not a shared-square scene. The earlier “62 mainline visit rows” wording was inaccurate and is corrected below.
+A fresh comparison of the current screenplay headings and dated route matrix confirms 63 screenplay headings: 61 required entries plus optional C2-41 and C2-63. The route matrix has 63 dated rows: 61 required entries plus the optional C2-28 morning observation and C2-41 alternate. C2-63 remains optional and unscheduled. The corrected 61-entry full-attendance route parser and all seven major choices pass exact-head Verify game #3291: **594/594 tests**. Current audited selected-path counts are **71,709 / 71,782 / 71,902** (shortest/representative/longest), with mutually exclusive attendance alternatives excluded. This is not measured runtime. C2-46 remains Ananya's client-room follow-through from C2-51, not a shared-square scene. The earlier “62 mainline visit rows” wording was inaccurate and is corrected below.
 
 ---
 
@@ -2385,3 +2385,8 @@ The route matrix's 63 dated rows were compared with each screenplay scene's own 
 ## C2-80 conditional availability audit — 29 December 2026
 
 The full-attendance route model now records C2-80's existing prerequisite: `c2-kiran-repair-complete` must be set by the separate Kiran household event in an earlier valid Shetty-home window. If that event is still pending, it takes priority and C2-80 plus its C2-14 callback are omitted. The route matrix and parser assumptions now match the screenplay. Verify game #3291 passed on exact head `332c88d6b55d7ff8912d6bc67887c14fc264205a` with **594/594 tests** and a successful production build.
+
+
+## Final full-attendance count and qualifications — 29 December 2026
+
+The audited route count is **71,709 / 71,782 / 71,902** (shortest/representative/longest). It assumes all 61 required entries are attended, all eligible speakers are present on the C2-66/C2-71 group paths, relevant acquaintance flags are already set, C2-83 follows completion of C2-61, and C2-80 follows the separate Kiran household event. The shortest path is 291 words below the nominal 72,000-word floor (about 4 h 59 min at 240 WPM); no filler was added. Exact-head Verify #3298 passed with **596/596 tests** and a successful production build. This is an editorial word-count estimate, not measured playtime.
