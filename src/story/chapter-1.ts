@@ -1001,7 +1001,7 @@ export const chapterOneStory: Story = {
     background: 'afternoon-lane',
     day: 'FRIDAY',
     period: 'AFTERNOON',
-    text: "At the neighbourhood corner, someone has pinned a fresh notice beneath the shade tree. Saturday morning: a small clean-up and planting activity, followed by tea. Residents are asked to bring gloves if they have them. A handwritten note at the bottom says, “bandare saaku. kelasa hanchikolloona.” I read the notice twice. The invitation is simple: anyone who can make it is welcome, and the residents will share the work. There is no long list of instructions, only a time, a few practical requests and a phone number for anyone who needs to borrow tools. Someone has drawn a small leaf in the corner. A woman stops beside me and asks whether I am coming. I say I am not sure yet. She nods and tells me that people usually arrive late, so I should not worry about being exactly on time. Then she points to the line about gloves. “If you do not have any, there are extra pairs. Just do not take the ones with the holes.”",
+    text: "At the neighbourhood corner, someone has pinned a fresh notice beneath the shade tree. Saturday morning: a small clean-up and planting activity, followed by tea. Residents are asked to bring gloves if they have them. A handwritten note at the bottom says, “bandare saaku. kelasa hanchikolloona.” I take in the main details. The invitation is simple: anyone who can make it is welcome, and the residents will share the work. There is no long list of instructions, only a time, a few practical requests and a phone number for anyone who needs to borrow tools. Someone has drawn a small leaf in the corner. A woman stops beside me and asks whether I am coming. I say I am not sure yet. She nods and tells me that people usually arrive late, so I should not worry about being exactly on time. Then she points to the line about gloves. “If you do not have any, there are extra pairs. Just do not take the ones with the holes.”",
     choices: [
       { label: 'Read the details and consider joining.', next: 'friday-notice-read' },
       { label: 'Take a quick look and head home.', next: 'friday-home' }
@@ -1502,7 +1502,7 @@ export const chapterOneStory: Story = {
   },
   "friday-neighbour-note": {
     "speaker": "Narration",
-    "background": "morning-lane",
+    "background": "afternoon-lane",
     "day": "FRIDAY",
     "period": "AFTERNOON",
     "next": "friday-home",
