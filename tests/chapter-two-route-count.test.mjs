@@ -332,7 +332,7 @@ test("mainline public-place scenes preserve existing discovery flags and first i
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
   assert.ok(matrix.includes("Nikhil's introduction uses the existing `cafe-talked-to-nikhil` conversation flag, not `visited-cafe`"));
-  assert.ok(matrix.includes("C2-76 always lets Sahana introduce herself; `visited-pharmacy` records location discovery only"));
+  assert.ok(matrix.includes("There is no separate Sahana conversation handler or meeting flag, so she always introduces herself; location discovery does not imply they have met."));
   assert.ok(!matrix.includes("the first-meeting self-introduction is conditional on the discovery flag"));
   const market = sceneById(screenplay, "50");
   assert.ok(market.includes("set the existing `visited-market` flag if absent"));
