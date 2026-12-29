@@ -955,6 +955,12 @@ The customer asks whether the main road is not slower.
 
 The customer thanks him and leaves. Basavaraj has not declared one road better. He has asked what the person needs to do after reaching the destination.
 
+He turns back towards the counter, then notices me waiting to order.
+
+**BASAVARAJ:** I'm Basavaraj. I drive an auto around town. I stop here for tea between trips.
+
+I order tea and mention that I am still learning the neighbourhood. I recognise the turn towards my grandparents' lane, the tea stall and the green path, but I do not always know which route makes sense for a particular errand.
+
 A woman with a small parcel tucked beneath one arm arrives a few minutes later. She asks for the quickest walking route to Sahana Pharmacy. She has time, she says, but would rather avoid squeezing through the busiest part of the market.
 
 Basavaraj asks whether she minds taking the wider road. She says she does not. He points out the turn towards the pharmacy and mentions that the lane would be fine at a quieter hour, but the pavement on the main road gives her more room to carry the parcel.
