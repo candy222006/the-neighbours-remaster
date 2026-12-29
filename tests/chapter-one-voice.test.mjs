@@ -247,7 +247,7 @@ test('Srinivasa keeps reflective advice grounded in everyday neighbourhood detai
   assert.match(chapterOneStory.neighbours.text, /Time beku, aste/i);
   assert.match(chapterOneStory['tuesday-homecoming-veranda'].text, /Come by a few more times\. Then you'll know which stall you like better\./);
   assert.match(chapterOneStory['wednesday-homecoming'].text, /most people still give directions by the tea stall or the old bus stop/i);
-  assert.match(chapterOneStory['wednesday-homecoming-gate'].text, /hinge will start sticking even more/);
+  assert.match(chapterOneStory['wednesday-homecoming-gate'].text, /if it starts sticking/i);
   assert.match(chapterOneStory['thursday-homecoming-neighbour'].text, /doesn't have to be available every minute/);
   assert.match(chapterOneStory['saturday-evening-home'].text, /Remembering to water them next week/);
   assert.match(chapterOneStory['saturday-evening-home-reflection'].text, /all the times they had to get used to one another/);
