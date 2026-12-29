@@ -2118,3 +2118,8 @@ C2-69 has since moved to Wednesday 1 July afternoon at Nayak home, matching Tara
 ## C2-84 player-facing retrieval correction — 29 December 2026
 
 The previous neutral-retrieval paragraph still described the missed-C2-62 book as being in the bag only in author-facing prose, while the player-facing body and drawer detail implied a drawer origin. Split the retrieval into separate attended/missed paragraphs, removed the author-only explanation from the scene body, and made the shelf-access sentence valid for either origin. Regression coverage now asserts both explicit retrieval states and absence of the old instruction text. No new scene, choice, flag, schedule or responsibility was added.
+
+
+## C2-43 Devika introduction prerequisite — 29 December 2026
+
+The final chronological reread found one stale fallback sentence still embedded in C2-43 even though the route matrix and earlier handoff notes had already been corrected. Replaced it with the actual Chapter One prerequisite: the mandatory Thursday 11 June 2026 market-folder encounter, where both folder-return choices converge on `thursday-devika-intro` and set `met-devika`. C2-43 remains gated by that existing flag; no tea-stall fallback, new scene, flag or route is introduced. Added a regression assertion that checks the Chapter One runtime entry and rejects the obsolete fallback wording.
