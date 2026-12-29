@@ -1147,7 +1147,7 @@ As she puts the camera away, Meera mentions that she has another set of photogra
 
 **Provisional window:** Friday 19 June, morning.  
 **Location:** Ananya's home and garden, where she is scheduled for a break between client calls.  
-**Cast:** Ananya, if already introduced; otherwise Candy examines the two-view drawing without an attributed conversation.  
+**Cast:** Ananya, only if Candy has already met her and she is present. If either condition is false, skip this private home scene; do not stage a Candy-only visit or expose her drawings.  
 **Mainline role:** Let Ananya present two viable options with visible trade-offs, then test whether the drawing helps a person arriving from either approach understand the space. Show her professional confidence without making her preference a decision the residents must accept.
 
 Ananya has two sheets on the table. Neither is marked final. One keeps the bench closer to the tree, where the shade reaches it earlier. The other moves it farther from the walking line, but leaves the seat exposed for part of the afternoon.
@@ -1224,7 +1224,7 @@ Her phone vibrates again. She replies, closes the sketchbook and gathers her thi
 
 She has chosen to take the break. Now she is returning to her own day.
 
-If Ananya is absent because Candy has not yet met her, the two drawings can be presented as alternatives with their stated trade-offs. Candy can compare the entrance and green-path views and identify what remains uncertain. No personal recommendation is attributed to Ananya, and no meeting flag is set. Her first-meeting recovery remains available through the appropriate Chapter One route.
+If Candy has not met Ananya, or if she is not present in the scheduled window, do not stage this home visit or show him the drawings. Leave C2-19 unplayed and preserve her existing first-meeting recovery; do not set `met-ananya` or imply that Candy has seen private work. There is no Candy-only fallback inside her home.
 
 The drawings stay in their sleeve. They are ready to be tested, not ready to be obeyed.
 
