@@ -163,7 +163,7 @@ export const chapterOneStory: Story = {
     speaker: 'Narration',
     day: 'MONDAY',
     period: 'AFTERNOON',
-    background: 'living-room',
+    background: 'bedroom',
     next: 'arrival-unpack',
     text: 'I take a quick look at the guest room before bringing my bag up. The bed has fresh sheets, and the desk has been moved closer to the window. Someone has made the room ready without making it feel like a hotel.'
   },
@@ -177,7 +177,7 @@ export const chapterOneStory: Story = {
   },
   "arrival-unpack": {
     "speaker": "Narration",
-    "background": "living-room",
+    "background": "bedroom",
     "day": "MONDAY",
     "period": "AFTERNOON",
     "next": "arrival-window",
@@ -185,7 +185,7 @@ export const chapterOneStory: Story = {
   },
   "arrival-window": {
     "speaker": "Narration",
-    "background": "living-room",
+    "background": "bedroom",
     "day": "MONDAY",
     "period": "AFTERNOON",
     "next": "arrival-kitchen",
