@@ -577,6 +577,10 @@ test("C2-66 group follow-through is gated and has a self-contained single-reside
   assert.ok(scene.includes("If Ananya is present, she asks whether the bench needs to move again today."));
   assert.ok(scene.includes("If none of the named residents is eligible, the scene remains Candy-only"));
   assert.ok(scene.includes("If Devika is present, she raises whether the notice should say how long the arrangement will remain"));
+  assert.ok(scene.includes("If Ananya is known to Candy and present, she says one afternoon is not enough"));
+  assert.ok(scene.includes("If Meera is known to Candy and present, she says a photograph can preserve one arrangement"));
+  assert.ok(scene.includes("If Devika is known to Candy and present, she says the note should describe the limited change"));
+  assert.ok(!scene.includes("Ananya says they know what they want to keep trying, not what the final layout should be."));
   const groupEnd = scene.indexOf("**Exactly one eligible resident present:**");
   assert.ok(groupEnd > 0);
   const groupPath = scene.slice(0, groupEnd);
