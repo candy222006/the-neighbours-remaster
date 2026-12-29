@@ -3461,3 +3461,11 @@ Verify game #3326 failed on `39fa9279a56fbbfe31ca5a5c4e78525085ceb665`: **602/60
 - Verify runs #3340 and #3345 failed because the screenplay progression table and third-week regression test still expected the old C2-68/C2-77/C2-81 windows after the authored scenes and route matrix had been corrected.
 - Synchronized the screenplay progression table, route-matrix ordering and tests: C2-77 Friday 3 July morning; C2-78 Friday afternoon; C2-81 Friday evening; C2-68 Saturday 4 July morning. The C2-68 test now checks the real Isha prerequisites instead of expecting an impossible first-meeting recovery.
 - Latest test commit: `e330fcd14c2e096cb4c2d3744488049419f31861`; audit commit: `93d09337144e0490cf9040bdef6a6dba6c5c9684`. Exact-head CI is pending; no pass claimed.
+
+
+## C2-78 Kabir Saturday-afternoon window correction — 29 December 2026
+
+- C2-78 was Friday 3 July afternoon, but Kabir's existing Shetty-home schedule is Saturday afternoon. Moved the scene to Saturday 4 July afternoon.
+- Updated the screenplay progression table, route matrix and chronology regression list. C2-68/C2-70 remain Saturday morning; C2-78 is afternoon; C2-73 is evening.
+- Screenplay commits: `dad04bb8bd3d9a3bd04bd55711d7c4998b732c13` and `222f658b71539f0d92e4899a8fb7e2a603e9af67`; matrix commit: `ae2804a5503266681b84ef4870a5a5011123b673`; test commit: `01c96c1e512065b0c8e686bfe82f69e0077c6ad4`; audit commit: `becb2fda360aade9a4c9d89db1db79780bdd45ec`.
+- Exact-head CI is pending. Continue story-only schedule and continuity review; do not start free-roam or gameplay integration.
