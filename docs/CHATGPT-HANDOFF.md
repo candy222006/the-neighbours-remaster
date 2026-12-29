@@ -3489,3 +3489,11 @@ C2-69 is also a one-off return-home follow-through: Tara is at the Nayak home Tu
 - C2-68 still requires `met-isha` and `isha-arc-3-complete`; no first-meeting fallback is allowed. Screenplay progression, route matrix and regression tests updated.
 - Screenplay commit: `b3387df832ee8f226e0f518fe6a49a629404a32d`; progression commit: `40be7a67e8d32252625477461084a6873c7e0d8a`; matrix commit: `9726b320ed144a1073948ce8574304c9d9483f6a`; test commit: `155a0b01d3ed2f30494e56ea060a9b3e153c2420`; audit commit: `1887aba2f4572294a93d72c50bda86da24432856`.
 - Exact-head CI is pending. Continue Chapter Two story/route review only; no free-roam or gameplay integration.
+
+
+## C2-78 Kabir first-meeting priority correction — 29 December 2026
+
+- The existing resolver gives `kabir-first-meeting` priority when `met-kabir` is absent, then exposes C2-78 once the existing flag is set in the same Saturday-afternoon window. Removed C2-78's duplicate embedded introduction and documented the priority handoff.
+- If C2-20 and optional C2-41 were both missed, first meeting runs first; C2-78 follows without repeating the introduction or creating a second flag. Matrix and regression tests updated.
+- Screenplay commit: `57109f986946c6cfd12e542cbe25322a46488366`; matrix commit: `531783b7ea9b57b450abc7956e0bbe722c8fb677`; test commit: `087b3ef76fba59c838a5dfd24e4f23ee42a5570f`; audit commit: `7f1c4a34b8490228f2ee6c6e9dbb7cc733c4ff69`.
+- Exact-head CI is pending. Keep Chapter Two story/route review as the only active priority.
