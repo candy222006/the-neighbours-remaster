@@ -308,10 +308,10 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Wed 1 Jul, night | C2-64 | Grandparents' veranda and lane; Candy, Ajja, Ajji; known neighbours only when naturally present | Brief neighbourhood power cut creates an ordinary shared moment across verandas. No emergency, new duty or recurring event. |
 | Thu 2 Jul, evening | C2-72 | Grandparents' home; Candy and Raghav by phone | One-time father-son call, warm and independent of C2-57. |
 | Fri 3 Jul, morning | C2-77 | Ananya's home; Candy and Ananya; children offscreen | Paper-bridge family follow-up from C2-46; Candy remains a guest. |
-| Fri 3 Jul, afternoon | C2-78 | Shetty home; Candy and Kabir | Kabir's detachable bus-stop card advances his own model without an adult deciding for him. |
 | Fri 3 Jul, evening | C2-81 | Nayak home; Sandeep and Candy | Sandeep adjusts a delayed delivery schedule responsibly; no unsafe pressure or player task. |
 | Sat 4 Jul, morning | C2-70 | Nayak home, veranda; Kavitha and Candy | Kavitha's personal field notebook reveals her interest in biology outside teaching and family logistics. |
 | Sat 4 Jul, morning | C2-68 | Shetty home; Isha and Candy, after `isha-arc-3-complete` | Conditional mainline follow-through in Isha's existing Saturday-morning window; she chooses the composition version she wants to continue. |
+| Sat 4 Jul, afternoon | C2-78 | Shetty home; Candy and Kabir | Kabir's detachable bus-stop card advances his own model without an adult deciding for him. |
 | Sat 4 Jul, evening | C2-73 | Candy's room/veranda; Candy and Nandini by phone | Nandini tests the course sample and chooses to compare another course before deciding. |
 | Sun 5 Jul, morning | C2-79 | Corner Café; Candy and known/present Ananya, Meera and Devika | Casual social moment; requires a one-off café presence window for the three neighbours, not a recurring group meeting. |
 | Sun 5 Jul, afternoon | C2-71 | Town square; eligible known residents and Candy | Resident review after another week; requires a one-off square presence window for eligible residents, not a recurring meeting. |
