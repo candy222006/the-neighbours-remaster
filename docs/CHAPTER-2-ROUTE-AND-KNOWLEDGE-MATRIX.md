@@ -311,7 +311,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Fri 3 Jul, morning | C2-81 | Nayak home; Sandeep and Candy | Sandeep adjusts a delayed delivery schedule responsibly; no unsafe pressure or player task. |
 | Fri 3 Jul, afternoon | C2-78 | Shetty home; Candy and Kabir; Kiran nearby | Kabir's detachable bus-stop card advances his own model without adults deciding for him. |
 | Sat 4 Jul, morning | C2-70 | Nayak home, veranda; Kavitha and Candy | Kavitha's personal field notebook reveals her interest in biology outside teaching and family logistics. |
-| Sat 4 Jul, afternoon | C2-68 | Shetty home; Isha and Candy | Isha follows through on her own college composition and chooses the version she wants to continue. |
+| Sat 4 Jul, morning | C2-68 | Shetty home; Isha and Candy, after `isha-arc-3-complete` | Conditional mainline follow-through in Isha's existing Saturday-morning window; she chooses the composition version she wants to continue. |
 | Sat 4 Jul, evening | C2-73 | Candy's room/veranda; Candy and Nandini by phone | Nandini tests the course sample and chooses to compare another course before deciding. |
 | Sun 5 Jul, morning | C2-79 | Corner Café; Candy and known/present Ananya, Meera and Devika | Casual social moment outside the square project; each neighbour retains her own plans. |
 | Sun 5 Jul, afternoon | C2-71 | Town square; eligible known residents and Candy | Residents review the temporary arrangement after another week and retain a limited provisional state; no new player choice or duty. |
