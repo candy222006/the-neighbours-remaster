@@ -88,7 +88,7 @@ test("late Chapter Two first-meeting recovery handles missed prior encounters", 
     "If Candy has not met Kiran because C2-44 and C2-20 were both missed",
     "If Candy has not met Kiran because C2-44, C2-20 and C2-21 were all missed",
     "If Candy has not met Sandeep because C2-45 was missed",
-    "If the existing `visited-cafe` flag is absent, Nikhil introduces himself as the owner of Corner Café",
+    "If the existing `cafe-talked-to-nikhil` flag is absent, Nikhil introduces himself as the owner of Corner Café",
     "If Candy has not met Kabir because C2-20 and optional C2-41 were both missed"
   ];
   for (const text of requiredRecoveryText) {
@@ -96,7 +96,7 @@ test("late Chapter Two first-meeting recovery handles missed prior encounters", 
   }
   assert.ok(screenplay.includes("Set the existing `met-kiran-shetty` flag and first-meeting memory."));
   assert.ok(screenplay.includes("Set the existing `met-kabir` flag and first-meeting memory."));
-  assert.ok(screenplay.includes("If `visited-cafe` is already present, omit the introduction and use the familiar greeting **NIKHIL:** Same table?"));
+  assert.ok(screenplay.includes("If `cafe-talked-to-nikhil` is already present, omit the introduction and use the familiar greeting **NIKHIL:** Same table?"));
   assert.ok(!sceneById(screenplay, "79").includes("If I have visited Corner Café before"));
   assert.ok(!sceneById(screenplay, "79").includes("If I have not visited Corner Café before"));
   assert.ok(screenplay.includes("**NIKHIL:** I'm Nikhil. I run the café. Would you like the table by the window?"));
@@ -272,9 +272,10 @@ test("mainline public-place scenes preserve existing discovery flags and first i
   const market = sceneById(screenplay, "50");
   assert.ok(market.includes("set the existing `visited-market` flag if absent"));
   const cafe = sceneById(screenplay, "52");
-  assert.ok(cafe.includes("If the existing `visited-cafe` flag is absent, Nikhil introduces himself"));
+  assert.ok(cafe.includes("If the existing `cafe-talked-to-nikhil` flag is absent, Nikhil introduces himself"));
   assert.ok(cafe.includes("I'm Nikhil, by the way. I run the café."));
   assert.ok(cafe.includes("sets the existing `visited-cafe` flag if absent"));
+  assert.ok(cafe.includes("sets the existing `cafe-talked-to-nikhil` flag"));
   const bakery = sceneById(screenplay, "54");
   assert.ok(bakery.includes("If the existing `bakery-talked-to-kavya` flag is absent"));
   assert.ok(bakery.includes("I'm Kavya, by the way. I run this bakery."));
@@ -285,10 +286,13 @@ test("mainline public-place scenes preserve existing discovery flags and first i
   const festivalMarket = sceneById(screenplay, "65");
   assert.ok(festivalMarket.includes("sets the existing `visited-market` flag"));
   const pharmacy = sceneById(screenplay, "76");
-  assert.ok(pharmacy.includes("If the existing `visited-pharmacy` flag is absent"));
+  assert.ok(pharmacy.includes("This is Candy's first mainline conversation with Sahana"));
+  assert.ok(pharmacy.includes("location discovery alone does not mean they have spoken"));
+  assert.ok(pharmacy.includes("**SAHANA:** Good morning. I'm Sahana. Looking for something?"));
   assert.ok(pharmacy.includes("sets the existing `visited-pharmacy` flag if absent"));
   const cafeReturn = sceneById(screenplay, "79");
   assert.ok(cafeReturn.includes("If `visited-cafe` is absent, the scene itself counts as the first café discovery"));
+  assert.ok(cafeReturn.includes("If the existing `cafe-talked-to-nikhil` flag is absent, Nikhil introduces himself"));
 });
 
 test("Kavitha's first meeting uses her existing resident record without a new flag", () => {
