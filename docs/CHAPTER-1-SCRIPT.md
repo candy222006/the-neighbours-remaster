@@ -2257,3 +2257,26 @@ The route count matches the previously recorded source metric; the word totals r
 A check against the current `main` renderer confirms that `src/main.ts` applies the beat's background as the `.scene-<background>` class and imports only `src/style.css` for the scene presentation. The current stylesheet has dedicated scene classes for the established backgrounds but does not define `.scene-arrival`, `.scene-market-street` or `.scene-meera-studio`. Those beats therefore fall back to the generic scene-art treatment rather than receiving a dedicated environment design.
 
 This is a known visual-integration dependency, not a reason to falsify the story's locations by changing their background IDs. Per the project execution order, keep environment-art production and renderer integration parked until both Version 1 chapters pass their story gates. Avi owns the eventual bespoke environment art; the technical integration can then be handed to Mira with the approved asset package and acceptance criteria.
+
+## Missed-introduction and Sunday visit gate correction — 29 December 2026
+
+The final missed-encounter review found that some recovery paths could set a neighbour's meeting flag without clearly establishing how Candy learned her name, and the Sunday “someone I know” walk offered named visits even when the relevant introduction had never happened. The following corrections are now in the runtime:
+
+- Friday's optional garden route introduces Ananya by having Ajji greet her by name before Candy speaks with her.
+- Saturday's gathering arrival has Ajja point out and name Ananya, Meera and Devika as he explains what each is doing. Candy recognises the faces he met earlier and can place the others.
+- Sunday's optional visits to Ananya, Meera and Devika now require their respective `met-*` flags. They are follow-up visits, not first-meeting shortcuts. If a neighbour was missed throughout Week One, the established Week Two recovery event remains the first proper introduction.
+- Regression tests cover the Friday introduction, Saturday's three-name recovery and Sunday visit gating.
+
+Updated flag-aware route metrics after these corrections:
+
+- All player-visible branch text and choice labels/responses: **23,380 words**.
+- Shortest complete route: **5,758 words**.
+- Longest complete route: **11,855 words**.
+- Complete flag-valid route count: **2,771,105,551,496,626,176,000**.
+- Memoized route states: **1,928**.
+
+These remain source-derived calculations, not measured playtime or CI results. The exact-head automated test, TypeScript and production-build gates remain unverified.
+
+- Friday/Saturday introduction source: `6c6b4abeb605cb442b7d195af2593985859366e7`; clarification: `2a09a905005b3aa2901258242f893b186a5028d9`.
+- Introduction regression: `21bb9ae15b5078f8943ab25705d1ba23f1a8c3b1`.
+- Sunday visit gate source: `994e704adf00ff04e522ecffbaf99f389a84e5d1`; regression: `c85d76740cd0ce1888c108fdf566cd9a5c98556c`.
