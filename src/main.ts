@@ -2680,6 +2680,15 @@ function renderDailyLife(): void {
     state.flags.push('c2-60-missed');
     save(true);
   }
+  if (
+    state.mode === 'free-roam' &&
+    (state.world.dayIndex > 20 || (state.world.dayIndex === 20 && state.world.periodIndex > 1)) &&
+    !state.flags.includes('c2-28-complete') &&
+    !state.flags.includes('c2-28-missed')
+  ) {
+    state.flags.push('c2-28-missed');
+    save(true);
+  }
   const chapterTwoClose = getChapterTwoCloseEvent(state.world.dayIndex, state.flags, state.world.periodIndex);
   if (chapterTwoClose) {
     openPersonalActivity(chapterTwoClose, false);
