@@ -632,3 +632,38 @@ test("route counter selects one coherent full-attendance path", () => {
   assert.ok(counter.includes("C2-01 group path, C2-12 resident-present path"));
   assert.ok(counter.includes("C2-66 two-or-more-resident path and C2-71 group path"));
 });
+
+
+test("Chapter Two dated route matrix matches every screenplay date and weekday", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8").split(/\r?\n/);
+  const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8").split(/\r?\n/);
+  const rows = matrix.map((line) => {
+    const match = line.match(/^\| (Mon|Tue|Wed|Thu|Fri|Sat|Sun) (\d{1,2}) (Jun|Jul),.*\| C2-(\d{2})(?: morning segment| afternoon segment)? \|/);
+    return match ? { weekday: match[1], day: Number(match[2]), month: match[3], id: match[4] } : null;
+  }).filter(Boolean);
+  assert.equal(rows.length, 63);
+
+  const shortDays = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+  const fullDays = {
+    Monday: "Mon", Tuesday: "Tue", Wednesday: "Wed", Thursday: "Thu",
+    Friday: "Fri", Saturday: "Sat", Sunday: "Sun"
+  };
+  const monthIndex = { Jun: 5, Jul: 6 };
+  for (const row of rows) {
+    const start = screenplay.findIndex((line) => line.startsWith("## C2-" + row.id + " —"));
+    assert.ok(start >= 0, "missing screenplay scene C2-" + row.id);
+    const next = screenplay.findIndex((line, index) => index > start && /^## /.test(line));
+    const scene = screenplay.slice(start, next < 0 ? screenplay.length : next);
+    const dateLine = scene.find((line) => /^\*\*(Provisional window|Setting):/.test(line));
+    assert.ok(dateLine, "missing dated scene metadata for C2-" + row.id);
+    const date = dateLine.match(/(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday) (\d{1,2}) (June|July)/);
+    assert.ok(date, "unparseable scene date for C2-" + row.id + ": " + dateLine);
+    const sceneWeekday = fullDays[date[1]];
+    const sceneMonth = date[3] === "June" ? 5 : 6;
+    assert.equal(row.weekday, sceneWeekday, "route-matrix weekday differs from C2-" + row.id);
+    assert.equal(row.day, Number(date[2]), "route-matrix day differs from C2-" + row.id);
+    assert.equal(row.month, sceneMonth === 5 ? "Jun" : "Jul", "route-matrix month differs from C2-" + row.id);
+    const actualWeekday = shortDays[new Date(Date.UTC(2026, monthIndex[row.month], row.day)).getUTCDay()];
+    assert.equal(row.weekday, actualWeekday, "weekday does not match the 2026 calendar for C2-" + row.id);
+  }
+});
