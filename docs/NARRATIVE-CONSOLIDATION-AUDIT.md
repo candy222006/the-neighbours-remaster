@@ -1908,3 +1908,11 @@ Corrected the missed-C2-42 recovery line: Deepa now introduces herself as Deepa 
 - Aligned C2-79's prose with its full-trio attendance rule so a missing or unacquainted neighbour does not produce an accidental partial gathering.
 - Regression coverage protects these conditions. Exact-head Verify game #3284 passed on `b2d56cda551c32d182cea53e351ceede3906484e`: **591/591 tests**, story/relationship validation, TypeScript and production build.
 - Route parser: **73,245 shortest / 73,305 representative / 73,440 longest** across 61 required entries and seven major choices. Selected-path editorial estimates, not measured runtime. No new flags, scenes, systems or responsibilities.
+
+
+## Full-attendance route parser audit and C2-46 chronology check — 29 December 2026
+
+- The earlier full-attendance parser included mutually exclusive attendance variants in C2-01, C2-60, C2-66 and C2-71. The parser now explicitly selects the group/full-attendance path for C2-01 and C2-71, the resident-present path for C2-12, Deepa-present for C2-60, and two-or-more-known-residents for C2-66. Single-resident and Candy-only alternatives are excluded from this one-route estimate rather than counted as extra prose.
+- Corrected selected-path count on exact head `f4f2f9cc636079ccd6d3143d79d14d2d37f03652`: **72,091 shortest / 72,151 representative / 72,286 longest** across 61 required entries and seven major choices. Verify game #3287 passed with **592/592 tests**, story/relationship validation, TypeScript and production build. The count is an editorial route estimate, not measured runtime.
+- C2-46 was rechecked chronologically against C2-51, C2-77, C2-79 and C2-14. C2-51 seeds Ananya's client-room brief; C2-46 follows with the reversible chair adjustment, unresolved lighting question, offscreen paper-bridge call and separate personal exchange about Candy's room. C2-77 has an acquaintance gate and a missed-C2-46 knowledge recovery. C2-79 has a missed-both-C2-46-and-C2-77 recovery. C2-14's client-room memory appears only when C2-46 was attended. The route matrix and screenplay consistently keep this client-room arc separate from C2-19's shared-square drawings.
+- No story scene, choice, flag, schedule or route was added in this audit. Chapter Two remains the only active chapter.

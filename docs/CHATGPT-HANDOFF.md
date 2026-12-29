@@ -3346,7 +3346,7 @@ Exact-source route parser rerun after this author-only continuity change remains
 ## Current exact-head checkpoint — 29 December 2026
 
 - Chapter Two PR #283 branch head: `b2d56cda551c32d182cea53e351ceede3906484e`. PR remains open, draft, unmerged and based on `main`; no rebase or merge.
-- Latest exact-head Verify game **#3284** passed: story/relationship validation, **591/591 tests**, TypeScript checking and Vite production build all succeeded. Existing large-bundle warning is non-fatal.
-- Route parser: **73,245 shortest / 73,305 representative / 73,440 longest** player-facing words across 61 required entries and seven major choices. These are full-attendance selected-path estimates, not measured playtime.
+- Latest exact-head Verify game **#3287** passed on exact head `f4f2f9cc636079ccd6d3143d79d14d2d37f03652`: story/relationship validation, **592/592 tests**, TypeScript checking and Vite production build all succeeded. Existing large-bundle warning is non-fatal.
+- Corrected full-attendance route parser: **72,091 shortest / 72,151 representative / 72,286 longest** player-facing words across 61 required entries and seven major choices. Mutually exclusive single-resident/Candy-only variants are excluded; this is an editorial estimate, not measured playtime.
 - Latest continuity work: C2-60 Deepa-presence gating; C2-71 explicit group/single/Candy-only paths with named single-resident dialogue; C2-79 full-trio attendance wording aligned with its gate. No new flags, scenes, major choices or systems.
 - Continue the Chapter Two story, continuity and route-accessibility audit. Version 1 remains Chapters One and Two only. Do not begin free-roam integration, Chapter Three, Mira systems review, merge/rebase or APK work until both chapter gates are complete.
