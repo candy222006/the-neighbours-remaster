@@ -6783,8 +6783,6 @@ She moves one print to the side and places another in its position. The images a
 
 She says the working title, *Between showers*, still feels right on some days and too neat on others. It suggests a gap between two events, but the photographs are not all about waiting for the next shower. Some are about what remains after the rain has moved away.
 
-**C2-61 attendance gate:** This scene is available only after Candy has met Meera and completed C2-61's existing photo-essay introduction (`met-meera` and `c2-meera-photo-essay-complete`). If C2-61 was missed or either prerequisite is absent, omit C2-83 and its C2-14 callback. Do not use this scene as a missed-C2-61 recovery; Chapter Three can introduce Meera's current project without claiming Candy saw the June prints.
-
 I look at the photographs without touching them. The one beneath the tree seems empty at first, but there is a small reflection in the wet ground. Meera notices where I am looking.
 
 **MEERA:** That's the one I keep moving.
@@ -6825,7 +6823,7 @@ She closes the folder and puts it away.
 
 There is no publication plan, client delivery or request for approval. The essay is still hers, and the next step can wait until she knows what she wants to see.
 
-**Continuity and availability:** This is a personal-project follow-up, not a publication decision or romance milestone. It uses Meera's established Monday/Wednesday/Friday-evening home window and is available only after Candy has met Meera and completed C2-61's existing photo-essay introduction (`met-meera` and `c2-meera-photo-essay-complete`). If either prerequisite is absent, let the existing first-meeting or photo-essay event take priority; omit C2-83 and its C2-14 callback rather than forcing an unacquainted home visit or repeating the introduction. The title remains provisional and Meera-owned. Candy is not an editor or client; no deadline, public release or new flag is created.
+**Continuity and availability:** This is a personal-project follow-up, not a publication decision or romance milestone. It uses Meera's established Monday/Wednesday/Friday-evening home window and is available only after Candy has met Meera and completed C2-61's existing photo-essay introduction (`met-meera` and `c2-meera-photo-essay-complete`). There is no missed-C2-61 recovery within C2-83; if C2-61 was missed or either prerequisite is absent, let the existing first-meeting or photo-essay event take priority and omit C2-83 and its C2-14 callback rather than forcing an unacquainted home visit or repeating the introduction. The title remains provisional and Meera-owned. Candy is not an editor or client; no deadline, public release or new flag is created.
 
 ---
 
