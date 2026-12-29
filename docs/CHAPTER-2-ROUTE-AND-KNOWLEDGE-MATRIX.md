@@ -12,15 +12,17 @@ C2-83 is available only after Candy has met Meera and completed C2-61's existing
 
 ## Latest Chapter Two verification checkpoint — 30 December 2026
 
-PR #283 remains **open, draft and unmerged** on `avi/chapter-two-mainline-expansion-1`, based on `main` at `912dd4f2667a7a6112468115667c1c9915576d23`. The current Chapter Two source/test head is `c7ab6a2e539103e345d5f229dd09e0f38aab3949`; Verify game **#3535 passed on that exact head** with **613/613 tests**, story/relationship validation, TypeScript checking and Vite production build. [Run #3535](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52607694146).
+PR #283 remains **open, draft and unmerged** on `avi/chapter-two-mainline-expansion-1`, based on `main` at `912dd4f2667a7a6112468115667c1c9915576d23`. The latest source/test head is `98255d69a6803e8c9b9c380b1920304f5ae19ddf`; Verify game **#3549 passed on that exact head** with **613/613 tests**, story/relationship validation, TypeScript checking and Vite production build. [Run #3549](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52609555901).
 
-The exact selected-path parser reports **71,904 shortest / 71,983 representative / 72,097 longest** player-facing words across 61 required entries and seven major choices, under full-attendance/full-cast assumptions. The shortest path is **96 words below** the 72,000-word editorial floor. Do not pad mechanically; these are selected-path editorial estimates, not measured runtime or a typical-playthrough prediction.
+The exact selected-path route output from that run is **71,899 shortest / 71,978 representative / 72,092 longest** player-facing words across 61 required entries and seven major choices, under full-attendance/full-cast assumptions. The shortest path is **101 words below** the 72,000-word editorial floor. This is an editorial route estimate, not measured runtime or a typical-playthrough prediction. Do not pad mechanically.
 
 The screenplay has **63 top-level headings**: 61 required entries plus optional C2-41 and C2-63. The route matrix has **63 dated rows**: 61 required entries plus the C2-28 morning alternative and C2-41 alternate; C2-63 remains optional and unscheduled. Canonical chronology is Monday 15 June–Monday 6 July 2026.
 
-The public-place meeting-state rules are aligned across screenplay and supporting documents: Nikhil's introduction uses `cafe-talked-to-nikhil`, not `visited-cafe`; Sahana always introduces herself because the current game has no separate Sahana conversation handler or meeting flag, while `visited-pharmacy` records location discovery only. The mainline expansion, narrative audit and handoff summaries have been corrected, and regression assertions now protect those cross-document rules.
+The C2-74 missed-C2-16 first-meeting recovery is author-only and excluded from the selected-path count. When Candy missed C2-16, Shankar introduces Basavaraj before Basavaraj's ordinary greeting; the already-met path retains the familiar greeting. The regression test checks this order without adding player-facing words or runtime flags.
 
-Chapter One PR #371 remains open, draft and unmerged at source/test head `67168c7da5e9e7a153323d3d16562f8e05f15cf8`; Verify game **#3452 passed** on that exact head. No timed story-only playthrough, runtime integration, Android-device test or APK build is claimed. No rebase or merge, Chapter Three or gameplay integration during this story pass.
+Chapter One PR #371 remains open, draft and unmerged at source/test head `67168c7da5e9e7a153323d3d16562f8e05f15cf8`; Verify game **#3452 passed** on that exact head. No timed story-only playthrough, manual playtest, Android-device test, runtime integration or APK build is claimed. No rebase or merge, Chapter Three or gameplay integration during this story pass.
+
+---
 
 ---
 ---
