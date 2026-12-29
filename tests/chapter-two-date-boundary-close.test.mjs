@@ -66,7 +66,28 @@ test('C2-20 replaces the duplicate Kabir arc slot and preserves first meetings',
   assert.doesNotMatch(alreadyMet.text, /I’m Kiran\. Where is it trying to go/);
   assert.ok(!alreadyMet.choices[0].effects.some(effect => effect.flag === 'met-kabir'));
   assert.ok(!alreadyMet.choices[0].effects.some(effect => effect.flag === 'met-kiran-shetty'));
-  assert.equal(youth.getKabirArcEvent('WEDNESDAY', 'EVENING', 'shetty-home', ['c2-20-missed']), null);
+  assert.equal(youth.getKabirArcEvent('SATURDAY', 'AFTERNOON', 'shetty-home', ['c2-20-missed'], 3), null,
+    'the old first-meeting event must not run in the earlier week-three window');
+  const recoveredIntroduction = youth.getKabirArcEvent(
+    'SATURDAY', 'AFTERNOON', 'shetty-home', ['c2-20-missed'], 4
+  );
+  assert.ok(recoveredIntroduction);
+  assert.equal(recoveredIntroduction.id, 'kabir-first-meeting');
+
+  const recovery = youth.getKabirMainlineEvent(
+    'SATURDAY', 'AFTERNOON', 'shetty-home', ['c2-20-missed', 'met-kabir'], 4
+  );
+  assert.ok(recovery);
+  assert.equal(recovery.id, 'c2-78-kabir-stop-card');
+  assert.equal(recovery.completeFlag, 'c2-78-complete');
+  assert.match(recovery.text, /He explains that he has been trying to fit a bus stop/);
+  assert.doesNotMatch(recovery.text, /He remembers the earlier question/);
+
+  const attendedContext = youth.getKabirMainlineEvent(
+    'SATURDAY', 'AFTERNOON', 'shetty-home', ['c2-20-complete', 'met-kabir'], 4
+  );
+  assert.ok(attendedContext);
+  assert.match(attendedContext.text, /He remembers the earlier question about keeping the bus turn open/);
 
   const daily = await loadModuleGraph('src/world/daily-loop.ts');
   const scheduled = daily.peopleAt('WEDNESDAY', 'EVENING', 'shetty-home', [], 16);
