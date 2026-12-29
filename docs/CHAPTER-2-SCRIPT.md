@@ -6318,7 +6318,7 @@ I leave with the sound of another paper fold behind me. The house is busy in its
 
 **Provisional window:** Friday 3 July, afternoon.  
 **Location:** Shetty home.  
-**Cast:** Kabir and Candy; Kiran may be nearby but does not take over the model.  
+**Cast:** Kabir and Candy. No other resident is required for this visit.  
 **Mainline role:** Give Kabir a small, child-led continuation of his model-town idea. He finds a way to test the stop without making the whole road depend on one fixed answer.
 
 **First-meeting recovery:** If Candy has not met Kabir because C2-20 and optional C2-41 were both missed, Kabir introduces himself before showing the card: **KABIR:** I'm Kabir. I live here with my family. I don't think we've properly met. Set the existing `met-kabir` flag and first-meeting memory. Do not replay the introduction if either earlier scene was attended.
@@ -6349,19 +6349,13 @@ Kabir thinks about that, then moves the card again. This time he places it besid
 
 **KABIR:** It can go here for now. If I change the road, I can move it.
 
-Kiran is passing through the room and pauses near the table. He looks at the model without touching it.
+Kabir turns the bus around and tries the approach from the other side. The stop still works, but the bus has to pass the figure before it reaches the sign.
 
-**KIRAN:** What happens when the bus comes from the other side?
+**CANDY:** What happens if the people wait on this side?
 
-Kabir turns the bus around and tries the approach. The stop still works, but the bus has to pass the figure before it reaches the sign.
+Kabir moves the figure. The road remains clear.
 
-**KABIR:** Maybe the people wait on this side.
-
-He moves the figure. The road remains clear.
-
-Kiran nods.
-
-**KIRAN:** You can test that. You don't have to decide both sides at once.
+**CANDY:** You can test that without deciding both sides at once.
 
 Kabir turns the card over and draws a small arrow on the back. He says the sign can face whichever direction the bus comes from. The waiting place does not have to be exactly beside the sign.
 
@@ -6385,7 +6379,7 @@ He pauses, then looks at the figure again.
 
 He is pleased with the bus getting through, but he has not decided that the stop is finished. He places the card beside the model rather than attaching it.
 
-Kiran asks whether he wants to leave the town on the table until dinner. Kabir says yes, but he wants the bus kept away from the edge so nobody knocks it down. Kiran moves his own work bag from the chair and leaves the model where Kabir can see it.
+Kabir looks at the time and says he wants to leave the town on the table until dinner. He moves the bus away from the edge so nobody knocks it down, then leaves the model where he can see it.
 
 I ask if I can look at the stop again.
 
@@ -6397,7 +6391,7 @@ I look without touching. The small card is simple, and the sign is slightly croo
 
 He says it as though that is the best part. The model can change because he is still thinking about it. Nobody has asked him to finish it for the adults.
 
-**Continuity:** This is Kabir's own model-town project, not a design of the real square or a child-sized version of the residents' trial. Kiran asks questions but does not decide. If C2-20 and optional C2-41 were both missed, use the first-meeting recovery and existing `met-kabir` memory before the model conversation; otherwise do not replay the introduction. If C2-20 was missed, Kabir supplies enough context to make the current model understandable without claiming Candy saw an earlier version. No task, deadline or adult responsibility is created.
+**Continuity:** This is Kabir's own model-town project, not a design of the real square or a child-sized version of the residents' trial. Kabir tests the stop from both directions and keeps the loose card movable; Candy can ask a question but does not decide the layout. If C2-20 and optional C2-41 were both missed, use the first-meeting recovery and existing `met-kabir` memory before the model conversation; otherwise do not replay the introduction. If C2-20 was missed, Kabir supplies enough context to make the current model understandable without claiming Candy saw an earlier version. No task, deadline or adult responsibility is created.
 
 ---
 
