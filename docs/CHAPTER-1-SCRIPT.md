@@ -112,7 +112,7 @@ The first-pass M01–M05 outline is a compact design sketch. The playable Monday
 |---|---|---|
 | M01 — The turn into the lane | `arrival` → `gate` → `grandmother` → `warm-reply` or `tease-reply` → `grandfather` → `road-reply` or `traffic-reply`. | The drive and lane arrival are narrated without a player-facing look/time/ask choice. The first interactive choices begin with how Candy greets Ajji and responds to Ajja's question about the journey. |
 | M02 — At the gate | `gate`, `grandmother`, `grandfather` and their reply scenes. | The first-pass welcome is expanded into two short exchanges. Candy can greet Ajji warmly or tease her, then respond to Ajja about the road/traffic. These choices change the tone of the welcome without changing the route. |
-| M03 — The guest room | `inside` → `room` → `settle-room` or `coffee-first` → `arrival-unpack` → `arrival-window`. | The current choice is whether to freshen up before coffee or have coffee first. The room is described through unpacking and noticing its changed details; the first-pass interactive family-photo inspection and `inspected_family_photo` flag are not implemented in this scene. Do not claim Candy inspected or remembered that photograph on Monday. |
+| M03 — The guest room | `inside` → `room` → `settle-room` → `arrival-unpack` → `arrival-window`, or `coffee-first` → `arrival-coffee-first` → `arrival-unpack` → `arrival-window`. | The current choice is whether to freshen up before coffee or have coffee first. The room is described through unpacking and noticing its changed details; the first-pass interactive family-photo inspection and `inspected_family_photo` flag are not implemented in this scene. Do not claim Candy inspected or remembered that photograph on Monday. |
 | M04 — First look outside | `arrival-kitchen` → help/rest or the optional grandmother-memory branch; `arrival-coffee-chat` → family/town/quiet or the optional grandfather-memory branch; then `veranda-evening` → town-changes/neighbours/quiet. | The first-pass single veranda conversation is split into an afternoon kitchen/coffee sequence and a separate evening veranda choice. The runtime does not introduce Ananya as a visible figure across the road on Monday. The deeper family-memory branches are optional and set `asked-ajjis-house-changes` or `asked-ajjas-house-memory`; the matching Sunday callback options require those flags. |
 | M05 — Dinner at home | `dinner` → `dinner-full` or `dinner-more` → `day-end`. | Dinner is an ordinary meal exchange about appetite and household habits. The first-pass question about a residents' activity and `heard_about_gathering` flag are not in the Monday runtime. The Saturday activity is encountered later through the Tuesday passing notice and Friday's interactive noticeboard. |
 | End of Monday | `day-end` → Tuesday breakfast. | The runtime closes the day with the house settling and practical care from Ajji, rather than the first-pass generic closing paragraph. The route remains a quiet arrival day; it does not imply Candy has already met neighbours or learned the Saturday plan. |
@@ -2200,3 +2200,11 @@ A fresh source-level rerun of the existing voice safeguards on the current runti
 - Runtime source under review: `d633c2fb4ac379bf7c085989b98954371fdd3302`.
 - Voice regression source: `80075bac69640d5343a3dc72a0c822fd93be706b`.
 - Exact-head CI remains pending.
+
+## Monday coffee-first route completion — 29 December 2026
+
+The guest-room choice labelled “modalu coffee, amele room!” previously acknowledged the player's preference but advanced directly to the guest-room scene without showing the coffee. It now routes through `arrival-coffee-first`, a short first-person beat that shows Ajji serving the cup and Candy finishing it before he takes his bag upstairs. The freshen-up-first route remains unchanged. The Monday runtime crosswalk above now records both sequences.
+
+- Runtime source commit: `e20fd324b9d41575882e1e7ab05323d03aaefa20`.
+- Regression commit: `5684bf7235a1548f9e38f873b27dbfd6b56a0e1c`.
+- Exact-head automated execution remains pending.
