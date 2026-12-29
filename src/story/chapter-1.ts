@@ -1073,7 +1073,7 @@ export const chapterOneStory: Story = {
       { label: 'Join Ajja and Ajji early, as you said you would.', next: 'saturday-arrival-accepted', requiresFlag: 'saturday-plan-accepted' },
       { label: 'Make your decision now and join them.', next: 'saturday-arrival-undecided', requiresFlag: 'saturday-plan-undecided' },
       { label: 'Change your mind and join them after all.', next: 'saturday-arrival-reconsidered', requiresFlag: 'saturday-plan-declined' },
-      { label: 'Help Ajji pack the supplies first.', next: 'saturday-supplies' },
+      { label: 'Help Ajji pack the supplies, then join them.', next: 'saturday-supplies' },
       { label: 'Stay home and enjoy a quiet morning.', next: 'saturday-home' }
     ]
   },
@@ -1221,7 +1221,7 @@ export const chapterOneStory: Story = {
     background: 'town-square',
     day: 'SATURDAY',
     period: 'MORNING',
-    text: "'ee hesarugalannu sariyagi antisu. illadiddare yaradaru tulasige badanekaayi anta hesaridtaare.' Ananya checks the list while I sort the small pots. The warning makes me look twice at the labels before I stick them down. 'ninna ajji helidru ninu sahaya maadtiiya anta. Thanks for coming.'",
+    text: "'ee hesarugalannu sariyagi antisu. illadiddare yaradaru tulasige badanekaayi anta hesaridtaare.' Ananya checks the list while I sort the small pots. The warning makes me look twice at the labels before I stick them down. 'ninna ajji helidru, ninu belagge barabahudu anta. Thanks for coming.'",
     choices: [
       { label: 'Continue the task with Ananya.', next: 'saturday-team' },
       { label: 'Stay for a more personal conversation.', next: 'saturday-ananya-personal' }
