@@ -2312,3 +2312,10 @@ These flags are already present in the game; no new flags or systems are added. 
 The author-only C2-79 greeting alternatives were removed from player-facing text. The exact route counter now returns **72,222 / 72,273 / 72,424** (shortest/representative/longest) across 61 required entries and seven major choices. This supersedes the previous 72,237 / 72,288 / 72,439 estimate, which included conditional author instructions in the count. The shortest path clears the 72,000-word editorial floor by 222 words at 240 WPM; it is not measured playtime.
 
 Custom in-memory harness: **26/26** test assertion bodies passed. Official Node tests, GitHub Actions, build and timed playthrough remain outstanding. Continue Chapter Two-only story quality and route-accessibility review.
+
+
+## C2-70 first-meeting data-model correction — 29 December 2026
+
+C2-70 no longer instructs the game to set a nonexistent `met-kavitha-nayak` flag. Kavitha's first-meeting memory uses her existing `kavitha-nayak` resident-acquaintance record, matching C2-45's handling for the Nayak parents. No new persistent route flag is introduced. A regression assertion protects the rule.
+
+The exact route count remains **72,222 shortest / 72,273 representative / 72,424 longest**. The custom in-memory Chapter Two assertion harness now passes **27/27**; this is not an actual Node test-runner invocation, CI run or build.
