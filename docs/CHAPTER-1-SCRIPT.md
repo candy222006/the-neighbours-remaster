@@ -2060,7 +2060,7 @@ The day-by-day crosswalk above explains the main route and major branch behaviou
 | `wednesday-square-return` | MORNING | Narration | wednesday-meera |
 | `wednesday-meera-photo-followup` | MORNING | Narration | wednesday-meera-client-work |
 | `wednesday-meera-client-work` | MORNING | Narration | wednesday-meera-personal-work or wednesday-meera-close |
-| `wednesday-meera-photo-eye` | MORNING | Narration | wednesday-meera-personal-photo |
+| `wednesday-meera-photo-eye` | MORNING | Narration | wednesday-meera-personal-photo, wednesday-meera-path-walk or wednesday-meera-close |
 | `wednesday-meera-give-space` | MORNING | Narration | wednesday-meera-close |
 | `wednesday-meera-brief-followup` | MORNING | Meera | wednesday-meera-close |
 | `wednesday-meera-close-extra` | MORNING | Narration | wednesday-afternoon |
@@ -2073,9 +2073,10 @@ The day-by-day crosswalk above explains the main route and major branch behaviou
 | `wednesday-meera-brief` | MORNING | Meera | wednesday-meera-brief-followup |
 | `wednesday-tell-meera` | EVENING | Narration | wednesday-evening-bakery |
 | `wednesday-quiet` | EVENING | Saraswathi | wednesday-end |
-| `wednesday-meera-personal-work` | MORNING | Narration | wednesday-meera-path-walk |
-| `wednesday-meera-personal-photo` | MORNING | Narration | wednesday-meera-path-walk |
-| `wednesday-meera-path-walk` | MORNING | Narration | wednesday-meera-close-extra |
+| `wednesday-meera-personal-work` | MORNING | Narration | wednesday-meera-personal-photo or wednesday-meera-path-walk |
+| `wednesday-meera-personal-photo` | MORNING | Narration | wednesday-meera-photo-reaction or wednesday-meera-close |
+| `wednesday-meera-photo-reaction` | MORNING | Narration | wednesday-meera-path-walk |
+| `wednesday-meera-path-walk` | MORNING | Narration | wednesday-meera-close-extra or wednesday-meera-close |
 
 ### Thursday — additional executable nodes
 
