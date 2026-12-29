@@ -485,6 +485,15 @@ test("C2-60 introduces Deepa by her own name when C2-42 was missed", () => {
   assert.ok(!scene.includes("I'm Isha and Kabir's mother."));
 });
 
+test("C2-60 stages Deepa's entrance and feedback only when she is actually present", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene = sceneById(screenplay, "60");
+  assert.ok(scene.includes("**Deepa-present path — use only if Deepa is actually present:**"));
+  assert.ok(scene.includes("**If Deepa is not actually present:** Omit the entire Deepa-present path above"));
+  assert.ok(scene.includes("do not imply that Deepa saw or commented on the prints"));
+  assert.ok(scene.includes("including her entrance, tray, dialogue and first-meeting recovery"));
+});
+
 
 test("C2-12 single-resident route does not invent a second resident or a group decision", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
