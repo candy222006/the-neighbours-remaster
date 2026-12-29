@@ -879,3 +879,14 @@ The C2-79 first-meeting instructions are author-only and no longer sit as condit
 C2-70 previously named a `met-kavitha-nayak` flag that does not exist in the current game. This was corrected to use Kavitha's existing `kavitha-nayak` resident-acquaintance record, matching C2-45's first-meeting handling for Kavitha and Sandeep. No new `met-*` flag or persistent route flag is created. The regression test asserts the existing record is used and the nonexistent flag is not set.
 
 Exact route counter remains **72,222 shortest / 72,273 representative / 72,424 longest**. Custom in-memory harness now passes **27/27** Chapter Two test assertion bodies. This remains separate from the still-unrun Node test runner, CI and build.
+
+
+## Conversation-state refinement — 29 December 2026
+
+A final check of the live free-roam handlers refined the first-meeting conditions:
+
+- `talkToNikhil` sets the existing `cafe-talked-to-nikhil` flag. C2-52 and C2-79 now use that conversation flag—not `visited-cafe`—to decide whether Nikhil introduces himself. Both scenes still set `visited-cafe` if absent and set `cafe-talked-to-nikhil` after the conversation. Visiting the café without speaking to him no longer counts as having met him.
+- There is no separate Sahana conversation handler/flag in the current game. C2-76 always lets Sahana introduce herself; `visited-pharmacy` is only a location-discovery flag and is set if absent. The script no longer treats discovering the pharmacy as proof that Candy has met her.
+- Kavya continues to use the existing `bakery-talked-to-kavya` conversation flag. No new meeting flags are introduced.
+
+Route count remains **72,222 / 72,273 / 72,424**. The in-memory regression harness remains at **27/27** after adding an assertion that pharmacy discovery cannot suppress Sahana's introduction. Actual Node tests, CI and build remain outstanding.
