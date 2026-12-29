@@ -448,6 +448,16 @@ test("C2-77 requires an established acquaintance before Ananya's home visit", ()
 });
 
 
+test("C2-78 does not place Kiran at the Shetty home outside his scheduled window", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene = sceneById(screenplay, "78");
+  assert.ok(scene.includes("**Provisional window:** Friday 3 July, afternoon."));
+  assert.ok(scene.includes("**Cast:** Kabir and Candy. No other resident is required for this visit."));
+  assert.ok(!/\\bKiran\\b|\\bKIRAN\\b/.test(scene));
+  assert.ok(scene.includes("Kabir turns the bus around and tries the approach from the other side."));
+  assert.ok(scene.includes("Kabir looks at the time and says he wants to leave the town on the table until dinner."));
+});
+
 test("C2-28 relays Candy's observation without giving him decision authority", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const c228 = sceneById(screenplay, "28");
