@@ -1,3 +1,13 @@
+## Current Chapter Two execution checkpoint — 29 December 2026
+
+- PR #283: open, draft, unmerged. Exact head `94cb9ed5e3e6ade5e8b4d0b7dfb9ba61b1c8f99d`; base `main` at `912dd4f2667a7a6112468115667c1c9915576d23`. GitHub reports diverged (1,049 ahead / 246 behind); do not rebase or merge during story completion.
+- Verify game #3229 passed on the exact head: 582/582 tests, story/relationship validation, TypeScript and Vite production build. Non-blocking warnings: 802.88 kB minified main JS chunk (500 kB advisory) and Node/punycode deprecations.
+- Route parser: 61 required entries, seven major choices; 72,352 / 72,403 / 72,554 words (shortest / representative / longest) under full-attendance/full-cast assumptions. Exclusions: 26 first-meeting recovery blocks / 1,533 words, one C2-12 household-memory catalogue / 40 words, one C2-22 Candy-only fallback / 340 words, optional C2-04/C2-13/C2-41/C2-63 and C2-28 morning, plus author/continuity text. The representative branch is a lower median-length selection, not a typical route. This is not measured playtime or runtime integration proof.
+- Structure reconciliation: 63 screenplay headings = 61 required + optional C2-41/C2-63. 63 dated route rows = 61 required + optional C2-28 morning + C2-41 alternate; C2-63 remains unscheduled. C2-46 is Ananya's client-room scene, distinct from C2-19's shared-square work, with an attendance-gated C2-14 callback.
+- Next: complete the chronological editorial read and inspect choice/relationship consequences and all first-meeting/missed-scene recovery paths. Keep Chapter Two as the only active writing scope. No merge, rebase, integration, APK or Chapter Three.
+
+---
+
 ## C2-14 three-week closing language — 29 December 2026
 
 Corrected the final reflection's remaining singular-week references. The close now says the three weeks are not unfinished merely because some decisions remain open, and the acknowledgement label refers to letting the three weeks settle. The old-game reflection now refers to the stay rather than “this week.” Added route-count test assertions. No choice, route, flag, schedule or runtime event changed.
