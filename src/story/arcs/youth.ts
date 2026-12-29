@@ -139,7 +139,7 @@ export function getKabirMainlineEvent(
       choices: [{
         label: 'Continue.',
         response: 'Kabir keeps the stop loose so he can move it again. The model remains his to change.',
-        effects: []
+        effects: [{ flag: 'kabir-arc-2-complete' }]
       }]
     };
   }
