@@ -7,9 +7,9 @@ const styles = await readFile(new URL('../src/style.css', import.meta.url), 'utf
 const loadingAsset = await readFile(new URL('../public/assets/animated/coastal-loading.svg', import.meta.url), 'utf8');
 
 test('title screen does not reference the missing environment artwork or a rotating backdrop', () => {
-  assert.doesNotMatch(main, /bg02_grandparents_living_room\\.png/);
+  assert.doesNotMatch(main, /bg02_grandparents_living_room[.]png/);
   assert.doesNotMatch(main, /class="title-scene-art"/);
-  assert.doesNotMatch(main, /coastal-title\\.svg/);
+  assert.doesNotMatch(main, /coastal-title[.]svg/);
   assert.ok(!styles.includes('.title-coastal-art{'));
   assert.ok(!styles.includes('.title-scene-art'));
 });
