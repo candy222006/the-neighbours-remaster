@@ -18,6 +18,8 @@ jobs:
           node-version: 22
       - name: Install dependencies
         run: npm install
+      - name: Lint runtime story graph
+        run: npm run lint:story-graph
       - name: Validate story and relationships
         run: npm test
       - name: Type-check and build

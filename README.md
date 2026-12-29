@@ -71,6 +71,7 @@ The environmental artwork phase is deliberately deferred until the non-art game 
 - [World bible](docs/WORLD-BIBLE.md)
 - [Character bible](docs/CHARACTER-BIBLE.md)
 - [Development roadmap](docs/DEVELOPMENT-ROADMAP.md)
+- [Development workflow](docs/DEVELOPMENT-WORKFLOW.md)
 - [Narrative expansion tracker](docs/NARRATIVE-EXPANSION-TRACKER.md)
 - [Technical decisions](docs/TECHNICAL-DECISIONS.md)
 - [Art bible](art-bible/README.md)

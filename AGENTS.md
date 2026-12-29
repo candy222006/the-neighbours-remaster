@@ -34,6 +34,13 @@ If any document conflicts with current code or another document, do not silently
 
 ## Working and collaboration rules
 
+- Follow [`docs/DEVELOPMENT-WORKFLOW.md`](docs/DEVELOPMENT-WORKFLOW.md): one bounded task per implementation pass/commit; write a 4–5 point plan before editing more than two files; after three genuine failed attempts on the same blocker, stop and document the exact evidence in the active handoff.
+- Keep the active handoff at 50 lines or fewer; move historical snapshots into a dated archive. Record exact branch/head/PR and exact-head verification.
+- Use the development-only reversible Dev Drawer for temporary inspection; it must not persist sandbox edits or exist in production builds.
+- Run `npm run lint:story-graph` with story tests. Resolve broken destinations and unreachable/orphaned scenes, accounting for externally-entered resolver scenes.
+- Keep Android WebView smoke testing separate from browser CI. Do not claim it has run until an actual Android wrapper/device is tested.
+- Runtime assets must have a current generated manifest; optimise approved runtime images to WebP only after visual comparison, never bulk-convert art-bible sources.
+
 - The user is the creative director but expects the assistant to make sensible implementation decisions independently. Avoid repeatedly asking for approval on small details.
 - Do not restart or replace the project when the task is to continue it. Reconcile with current code and preserve working systems.
 - Prefer coherent, tested systems and meaningful gameplay over shallow placeholder screens or inflated feature counts.
