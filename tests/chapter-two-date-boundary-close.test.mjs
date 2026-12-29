@@ -42,6 +42,65 @@ test('C2-14 follows C2-84 or the final Monday-morning window, and only once', as
   assert.equal(close.getChapterTwoCloseEvent(28, ['chapter-two-complete'], 1), null);
 });
 
+test('C2-43 is the four-choice Devika mainline scene and replaces C2-06/C2-11 duplicates', async () => {
+  const devika = await loadModuleGraph('src/story/arcs/devika.ts');
+  assert.equal(devika.getDevikaMainlineEvent('THURSDAY', 'EVENING', 'devika-home', [], 2), null);
+  assert.equal(devika.getDevikaMainlineEvent('WEDNESDAY', 'EVENING', 'devika-home', ['met-devika'], 2), null);
+  assert.equal(devika.getDevikaMainlineEvent('THURSDAY', 'EVENING', 'devika-home', ['met-devika', 'c2-43-missed'], 2), null);
+
+  const event = devika.getDevikaMainlineEvent('THURSDAY', 'EVENING', 'devika-home', ['met-devika'], 2);
+  assert.ok(event);
+  assert.equal(event.id, 'c2-43-devika-agreement-boundary');
+  assert.equal(event.completeFlag, 'c2-43-complete');
+  assert.equal(event.choices.length, 4);
+  assert.deepEqual(event.choices.map(choice => choice.label), [
+    'Keep the exception visible rather than hiding it in a footnote.',
+    'Separate the current trial from any future maintenance agreement.',
+    'Keep the document short enough that people will actually read it.',
+    'Ask whether a task-based arrangement would be easier to swap.'
+  ]);
+  for (const choice of event.choices) {
+    assert.ok(choice.effects.some(effect => effect.flag === 'c2-devika-agreement-complete'));
+    assert.ok(choice.effects.some(effect => effect.flag === 'c2-devika-exception-complete'));
+  }
+  assert.match(event.text, /plant-watering sheet/);
+  assert.match(event.text, /No resident is expected to carry out repairs/);
+
+  assert.equal(
+    devika.getDevikaChapterTwoEvent('TUESDAY', 'EVENING', 'devika-home', ['met-devika'], 2),
+    null,
+    'the superseded C2-06 Tuesday slot must not replay'
+  );
+  assert.equal(
+    devika.getDevikaExceptionEvent('THURSDAY', 'EVENING', 'devika-home',
+      ['met-devika', 'c2-devika-agreement-complete', 'c2-devika-exception-complete'], 3),
+    null,
+    'the superseded C2-11 exception scene must not replay'
+  );
+
+  const daily = await loadModuleGraph('src/world/daily-loop.ts');
+  const scheduled = daily.peopleAt('THURSDAY', 'EVENING', 'devika-home', ['met-devika'], 10);
+  assert.ok(scheduled.some(person => person.id === 'devika' && person.status === 'around'));
+
+  const arcs = await loadModuleGraph('src/story/arcs/index.ts');
+  const zero = { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 };
+  const relationships = Object.fromEntries([
+    'ananya', 'meera', 'devika', 'isha-shetty', 'kabir-shetty', 'kiran-shetty',
+    'deepa-shetty', 'rohan-nayak', 'tara-nayak', 'sandeep-nayak',
+    'kavitha-nayak', 'lakshmi', 'raghav', 'nandini', 'arjun', 'ajja', 'ajji'
+  ].map(key => [key, zero]));
+  const resolved = arcs.getCharacterArcEvent(
+    'THURSDAY', 'EVENING', 'devika-home', ['met-devika'], relationships, 2
+  );
+  assert.ok(resolved);
+  assert.equal(resolved.id, 'c2-43-devika-agreement-boundary');
+
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /state\.world\.dayIndex > 10/);
+  assert.match(main, /state\.flags\.push\('c2-43-missed'\)/);
+  assert.match(main, /state\.flags\.push\('c2-devika-exception-complete'\)/);
+});
+
 test('C2-20 replaces the duplicate Kabir arc slot and preserves first meetings', async () => {
   const youth = await loadModuleGraph('src/story/arcs/youth.ts');
   assert.equal(youth.getKabirMainlineEvent('TUESDAY', 'EVENING', 'shetty-home', [], 3), null);
