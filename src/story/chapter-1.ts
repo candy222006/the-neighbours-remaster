@@ -398,7 +398,7 @@ export const chapterOneStory: Story = {
   },
   "tuesday-ananya-brief": {
     speaker: "Ananya", background: "ananya-garden", day: "TUESDAY", period: "MORNING",
-    text: "'Candy, okay. Nice to meet you properly. I’m in the middle of a small garden emergency, so forgive me if I’m not very sociable today. ee gidagalige timing sense illa.'",
+    text: "'Candy, okay. You remember me from before? Nice to meet you properly. I’m in the middle of a small garden emergency, so forgive me if I’m not very sociable today. ee gidagalige timing sense illa.'",
     choices: [
       { label: 'Ask what happened to the plants.', next: 'tuesday-ananya-garden-chat' },
       { label: 'Ask whether she works from home often.', next: 'tuesday-ananya-work-chat' },
@@ -555,7 +555,7 @@ export const chapterOneStory: Story = {
     text: 'Hi! ninu Srinivasa uncle avara mommaga alva? I’m Ananya. ninna hesaru?',
     choices: [
       { label: '“Yeah. Candy. Still getting used to the place.”', next: 'tuesday-ananya-open', effects: [{ character: 'ananya', changes: { familiarity: 1 }, memory: 'Their first proper introduction in the neighbourhood.', flag: 'met-ananya' }] },
-      { label: '“howdu, nanu Candy. nimmannu hinde nodida nenapide.” (Yes, I’m Candy. I think I’ve seen you before.)', next: 'tuesday-ananya-brief', effects: [{ character: 'ananya', changes: { familiarity: 2 }, memory: 'Candy recognises Ananya from an earlier visit.', flag: 'met-ananya' }] }
+      { label: 'Tell her your name and that you remember her from an earlier visit.', next: 'tuesday-ananya-brief', effects: [{ character: 'ananya', changes: { familiarity: 2 }, memory: 'Candy recognises Ananya from an earlier visit.', flag: 'met-ananya' }] }
     ]
   },
   'tuesday-ananya-bye': {
