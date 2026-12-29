@@ -443,18 +443,18 @@ test("Chapter Two route matrix matches the screenplay chronology and closing sce
   const matrixEnd = matrix.indexOf("**C2-04 optional window:**", matrixStart);
   const sequence = matrix.slice(matrixStart, matrixEnd);
   assert.ok(!sequence.includes("\\n|"), "route rows must use real line breaks");
-  const matrixRows = [...sequence.matchAll(/^\\| ((?:Mon|Tue|Wed|Thu|Fri|Sat|Sun) \\d{1,2} (?:Jun|Jul), [^|]+) \\| (C2-\\d{2})/gm)]
+  const matrixRows = [...sequence.matchAll(/^\| ((?:Mon|Tue|Wed|Thu|Fri|Sat|Sun) \d{1,2} (?:Jun|Jul), [^|]+) \| (C2-\d{2})/gm)]
     .filter(match => match[2] !== "C2-41")
     .map(match => ({ when: match[1].trim(), id: match[2] }));
   const scriptStart = screenplay.indexOf("### Additional mainline progression — consolidated windows");
   const scriptEnd = screenplay.indexOf("## 3. Script", scriptStart);
   const scriptSequence = screenplay.slice(scriptStart, scriptEnd);
-  const scriptRows = [...scriptSequence.matchAll(/^\\| ((?:Mon|Tue|Wed|Thu|Fri|Sat|Sun) \\d{1,2} (?:Jun|Jul), [^|]+) \\| (C2-\\d{2})/gm)]
+  const scriptRows = [...scriptSequence.matchAll(/^\| ((?:Mon|Tue|Wed|Thu|Fri|Sat|Sun) \d{1,2} (?:Jun|Jul), [^|]+) \| (C2-\d{2})/gm)]
     .map(match => ({ when: match[1].trim(), id: match[2] }));
   assert.equal(matrixRows.length, 62);
   assert.equal(scriptRows.length, 62);
   assert.deepEqual(matrixRows, scriptRows);
-  const datedRows = [...sequence.matchAll(/^\\| (?:Mon|Tue|Wed|Thu|Fri|Sat|Sun) (\\d{1,2}) (Jun|Jul), ([^|]+) \\|/gm)];
+  const datedRows = [...sequence.matchAll(/^\| (?:Mon|Tue|Wed|Thu|Fri|Sat|Sun) (\d{1,2}) (Jun|Jul), ([^|]+) \|/gm)];
   const keys = datedRows.map(match => {
     const day = Number(match[1]) + (match[2] === "Jul" ? 30 : 0);
     const period = match[3].trim();
