@@ -662,7 +662,7 @@ test("C2-66 follow-through stays neutral across all C2-28 outcomes and the misse
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const scene = sceneById(screenplay, "66");
   assert.ok(scene.includes("If Candy attended C2-28:** I ask whether this is what they expected to see after Sunday's review."));
-  assert.ok(scene.includes("If Candy missed C2-28:** I ask what they have noticed about the temporary arrangement since the trial began."));
+  assert.ok(scene.includes("If Candy missed C2-28, use this alternate question: I ask what they have noticed about the temporary arrangement since the trial began."));
   assert.ok(scene.includes("The current temporary arrangement is usable for now"));
   assert.ok(!scene.includes("earlier bench position"));
   assert.ok(!scene.includes("small shift has made the turn easier"));
