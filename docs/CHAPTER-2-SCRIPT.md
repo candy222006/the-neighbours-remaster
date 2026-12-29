@@ -2480,6 +2480,8 @@ The scene ends with a document that is clearer but not final. Devika has not bec
 
 **Continuity and consequence:** This scene integrates the earlier C2-06 and C2-11 source material; do not schedule those short scenes as separate encounters. The exception concerns a possible future voluntary arrangement, not an existing rota. Devika has no authority to approve the layout, collect money, assign tasks or promise maintenance.
 
+**Attendance and first-meeting gate:** This scene is available only after Devika has been introduced (`met-devika`). For a player who missed her earlier introduction, Chapter One's Wednesday 17 June evening tea-stall recovery is the intended fallback before this Thursday evening visit. If that recovery is also missed, keep C2-43 gated; do not force a home visit or imply familiarity.
+
 ---
 
 ## C2-44 — A professional answer has edges
