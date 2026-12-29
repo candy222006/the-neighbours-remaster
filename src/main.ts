@@ -2745,9 +2745,10 @@ function renderDailyLife(): void {
   activities.innerHTML = '';
   const localPeople = peopleAt(day, period, state.world.locationId, state.flags, state.world.dayIndex);
   const arcCandidate = getCharacterArcEvent(day, period, state.world.locationId, state.flags, state.relationships, state.world.week);
-  const characterArc = arcCandidate && localPeople.some(person => person.id === arcCandidate.character && person.status === 'around')
-    ? arcCandidate
-    : null;
+  const arcCharacterPresent = arcCandidate && localPeople.some(person => person.id === arcCandidate.character && person.status === 'around');
+  const c2KabirCastPresent = arcCandidate?.id !== 'c2-20-kabir-model' ||
+    localPeople.some(person => person.id === 'kiran-shetty' && person.status === 'around');
+  const characterArc = arcCandidate && arcCharacterPresent && c2KabirCastPresent ? arcCandidate : null;
   const availableActivities = activitiesAt(state.world.locationId, period, state.flags, day, state.world.dayIndex)
     .filter(activity => activity.id !== 'ananya-garden' || localPeople.some(person => person.id === 'ananya' && person.status === 'around'));
   if (!availableActivities.length) {
