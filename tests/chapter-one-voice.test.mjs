@@ -829,6 +829,13 @@ test('Friday personal and family-call room scenes use the bedroom environment', 
   assert.match(chapterOneStory['friday-amma-room-detail'].text, /desk, the cupboard and the window/i);
 });
 
+test('Sunday quiet-rest scene uses the upstairs bedroom environment', () => {
+  const rest = chapterOneStory['sunday-home-rest'];
+  assert.equal(rest.background, 'bedroom');
+  assert.match(rest.text, /quiet room upstairs/i);
+  assert.match(rest.text, /fan turns above me/i);
+});
+
 test('Sunday town close lets the Romanised Kannada line stand without an immediate English translation', () => {
   const text = chapterOneStory['sunday-close-town'].text;
   assert.match(text, /ondu uru andre angadigala patti matra alla/i);
