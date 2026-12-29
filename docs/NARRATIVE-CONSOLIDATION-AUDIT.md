@@ -2142,3 +2142,8 @@ The final chronological reread found one stale fallback sentence still embedded 
 ## C2-06 summary consistency — 29 December 2026
 
 The high-level screenplay summary also contained an obsolete note describing the tea stall as a Devika first-meeting recovery. Updated it to match Chapter One's mandatory Thursday 11 June market-folder introduction and the existing `met-devika` flag. Regression coverage now rejects both the stale C2-43 scene fallback and the stale C2-06 summary wording.
+
+
+## C2-66 neutral opening across all C2-28 outcomes — 30 December 2026
+
+The C2-66 opening no longer claims that the square visibly changed or that Candy knows a review happened. This keeps the opening accurate when the residents chose to wait without making a physical or notice change, and when Candy missed C2-28. The selected outcome remains described only in its matching conditional path; no choice, route, flag, schedule or runtime behavior changed. A regression test protects the neutral opening.
