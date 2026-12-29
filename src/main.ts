@@ -2621,7 +2621,7 @@ function renderDailyLife(): void {
   $('#daily-weather-label').textContent = weather.label.toUpperCase() + ' · ' + weather.temperature + '°C';
   $('#daily-weather-detail').textContent = weather.description;
   recordAmbientSocialMemoriesForCurrentWindow();
-  const chapterTwoClose = getChapterTwoCloseEvent(state.world.dayIndex, state.flags);
+  const chapterTwoClose = getChapterTwoCloseEvent(state.world.dayIndex, state.flags, state.world.periodIndex);
   if (chapterTwoClose) {
     openPersonalActivity(chapterTwoClose, false);
     return;
