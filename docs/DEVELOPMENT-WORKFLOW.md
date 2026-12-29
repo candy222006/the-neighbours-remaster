@@ -56,7 +56,8 @@ When Android integration is authorised after both story gates:
 
 ## 7. Asset manifest and WebP pipeline
 
-- Runtime assets live under `public/assets`; `art-bible` remains reference/authoring material unless a file is explicitly promoted.
+- The manifest includes `public/assets` plus files explicitly imported by runtime source (currently the three character portraits in `art-bible/characters`). The rest of `art-bible` remains reference/authoring material.
+- Missing runtime imports fail validation unless they are explicitly recorded in `scripts/asset-deferred-references.json` with a reason. The current still title-environment reference is intentionally deferred; do not substitute unrelated animated art.
 - Keep a generated asset manifest with path, file type and byte size. Regenerate it when runtime assets change; CI should detect a stale manifest.
 - New photographic/illustrated raster assets should use WebP when visual quality and transparency requirements permit. Keep SVG for vector art and PNG only where alpha fidelity or source requirements justify it.
 - Optimise only approved runtime assets. Never bulk-convert or overwrite source/reference art. Preserve originals in the art-bible/source workflow and compare visual quality before promoting an optimised file.

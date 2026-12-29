@@ -6,23 +6,28 @@ import { fileURLToPath } from 'node:url';
 const repositoryRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const runtimeAssetRoot = path.join(repositoryRoot, 'public', 'assets');
 const manifestPath = path.join(runtimeAssetRoot, 'asset-manifest.json');
+const deferredConfigPath = path.join(repositoryRoot, 'scripts', 'asset-deferred-references.json');
 
-export async function buildAssetManifest(assetsRoot) {
-  const assets = [];
+export async function buildAssetManifest(assetsRoot, repoRoot = assetsRoot, runtimeFiles = [], deferredReferences = []) {
+  const byPath = new Map();
+  async function add(fullPath) {
+    const info = await stat(fullPath);
+    if (!info.isFile()) return;
+    const relative = path.relative(repoRoot, fullPath).split(path.sep).join('/');
+    byPath.set(relative, { path: relative, format: path.extname(fullPath).slice(1).toLowerCase(), bytes: info.size });
+  }
   async function walk(directory) {
     for (const entry of await readdir(directory, { withFileTypes: true })) {
       const fullPath = path.join(directory, entry.name);
       if (entry.isDirectory()) await walk(fullPath);
-      else if (entry.isFile() && fullPath !== path.join(assetsRoot, 'asset-manifest.json')) {
-        const info = await stat(fullPath);
-        const relative = path.relative(assetsRoot, fullPath).split(path.sep).join('/');
-        assets.push({ path: relative, format: path.extname(entry.name).slice(1).toLowerCase(), bytes: info.size });
-      }
+      else if (entry.isFile() && fullPath !== path.join(assetsRoot, 'asset-manifest.json')) await add(fullPath);
     }
   }
   await walk(assetsRoot);
-  assets.sort((a, b) => a.path.localeCompare(b.path));
-  return { schemaVersion: 1, assets };
+  for (const fullPath of runtimeFiles) await add(fullPath);
+  const assets = [...byPath.values()].sort((a, b) => a.path.localeCompare(b.path));
+  const deferred = [...deferredReferences].sort((a, b) => (a.source + a.reference).localeCompare(b.source + b.reference));
+  return { schemaVersion: 1, assets, deferredReferences: deferred };
 }
 
 export function resolveRuntimeAssetPath(assetsRoot, relativePath) {
@@ -58,17 +63,65 @@ export async function convertRuntimeAssetToWebp(assetsRoot, inputPath, outputPat
   return output;
 }
 
+async function listTypeScriptFiles(directory) {
+  const entries = await readdir(directory, { withFileTypes: true });
+  const files = [];
+  for (const entry of entries) {
+    const full = path.join(directory, entry.name);
+    if (entry.isDirectory()) files.push(...await listTypeScriptFiles(full));
+    else if (entry.isFile() && /\.tsx?$/.test(entry.name)) files.push(full);
+  }
+  return files;
+}
+
+async function collectRuntimeReferences() {
+  const allowlist = JSON.parse(await readFile(deferredConfigPath, 'utf8')).references ?? [];
+  const usedDeferred = new Set();
+  const runtimeFiles = new Set();
+  const deferredReferences = [];
+  const sourceFiles = await listTypeScriptFiles(path.join(repositoryRoot, 'src'));
+  const pattern = /new URL\(\s*(['"`])([^'"`]+)\1\s*,\s*import\.meta\.url\s*\)/g;
+  for (const sourceFile of sourceFiles) {
+    const sourceText = await readFile(sourceFile, 'utf8');
+    for (const match of sourceText.matchAll(pattern)) {
+      const reference = match[2];
+      const fullPath = path.resolve(path.dirname(sourceFile), reference);
+      if (fullPath === repositoryRoot || !fullPath.startsWith(repositoryRoot + path.sep)) {
+        throw new Error('Runtime asset reference escapes the repository: ' + path.relative(repositoryRoot, sourceFile) + ' -> ' + reference);
+      }
+      const info = await stat(fullPath).catch(() => null);
+      if (info?.isFile()) {
+        runtimeFiles.add(fullPath);
+        continue;
+      }
+      const source = path.relative(repositoryRoot, sourceFile).split(path.sep).join('/');
+      const index = allowlist.findIndex(item => item.source === source && item.reference === reference);
+      if (index < 0) throw new Error('Missing runtime asset reference is not allowlisted: ' + source + ' -> ' + reference);
+      usedDeferred.add(index);
+      deferredReferences.push({ source, reference, reason: allowlist[index].reason });
+    }
+  }
+  const stale = allowlist.filter((_, index) => !usedDeferred.has(index));
+  if (stale.length) throw new Error('Remove stale deferred asset entries; no matching missing runtime reference remains: ' + stale.map(x => x.source + ' -> ' + x.reference).join(', '));
+  return { runtimeFiles: [...runtimeFiles], deferredReferences };
+}
+
+async function createCurrentManifest() {
+  const references = await collectRuntimeReferences();
+  return buildAssetManifest(runtimeAssetRoot, repositoryRoot, references.runtimeFiles, references.deferredReferences);
+}
+
 async function run() {
   const [command, ...args] = process.argv.slice(2);
   if (command === 'manifest') {
     await mkdir(runtimeAssetRoot, { recursive: true });
-    const manifest = await buildAssetManifest(runtimeAssetRoot);
+    const manifest = await createCurrentManifest();
     await writeFile(manifestPath, JSON.stringify(manifest, null, 2) + '\n');
-    process.stdout.write('Wrote ' + manifest.assets.length + ' runtime assets to public/assets/asset-manifest.json\n');
+    process.stdout.write('Wrote ' + manifest.assets.length + ' runtime assets and ' + manifest.deferredReferences.length + ' explicitly deferred reference(s).\n');
     return;
   }
   if (command === 'check') {
-    const expected = JSON.stringify(await buildAssetManifest(runtimeAssetRoot), null, 2) + '\n';
+    const expected = JSON.stringify(await createCurrentManifest(), null, 2) + '\n';
     const actual = await readFile(manifestPath, 'utf8').catch(() => '');
     if (actual !== expected) throw new Error('Runtime asset manifest is missing or stale. Run npm run assets:manifest and commit the updated manifest.');
     process.stdout.write('Runtime asset manifest is current.\n');

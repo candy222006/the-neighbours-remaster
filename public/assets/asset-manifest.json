@@ -1,20 +1,18 @@
 {
   "schemaVersion": 1,
   "assets": [
+    { "path": "art-bible/characters/ananya.png", "format": "png", "bytes": 2260084 },
+    { "path": "art-bible/characters/devika.png", "format": "png", "bytes": 2395067 },
+    { "path": "art-bible/characters/meera.png", "format": "png", "bytes": 2124688 },
+    { "path": "public/assets/animated/coastal-loading.svg", "format": "svg", "bytes": 2069 },
+    { "path": "public/assets/animated/coastal-title.svg", "format": "svg", "bytes": 3451 },
+    { "path": "public/assets/branding/the-neighbours-animated-logo.svg", "format": "svg", "bytes": 3086 }
+  ],
+  "deferredReferences": [
     {
-      "path": "animated/coastal-loading.svg",
-      "format": "svg",
-      "bytes": 2069
-    },
-    {
-      "path": "animated/coastal-title.svg",
-      "format": "svg",
-      "bytes": 3451
-    },
-    {
-      "path": "branding/the-neighbours-animated-logo.svg",
-      "format": "svg",
-      "bytes": 3086
+      "source": "src/main.ts",
+      "reference": "../art-bible/bg02_grandparents_living_room.png",
+      "reason": "Approved static title-environment artwork is deferred to the visual integration phase. Preserve the authored still-image reference; do not substitute unrelated loading or animated art."
     }
   ]
 }

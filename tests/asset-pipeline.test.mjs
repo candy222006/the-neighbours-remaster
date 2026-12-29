@@ -35,3 +35,27 @@ test('WebP conversion accepts raster runtime assets and never targets the source
   assert.throws(() => resolveWebpTarget(root, 'vector.svg'), /Only approved PNG\/JPG/);
   assert.throws(() => resolveWebpTarget(root, 'portrait.png', 'portrait.png'), /\.webp extension/);
 });
+
+test('manifest includes imported runtime art and explicitly records approved deferred references', async () => {
+  const root = await mkdtemp(path.join(os.tmpdir(), 'neighbours-runtime-assets-'));
+  try {
+    const assets = path.join(root, 'public', 'assets');
+    const portrait = path.join(root, 'art-bible', 'characters', 'meera.png');
+    await mkdir(assets, { recursive: true });
+    await mkdir(path.dirname(portrait), { recursive: true });
+    await writeFile(path.join(assets, 'coastal-title.svg'), '<svg/>');
+    await writeFile(portrait, 'portrait-bytes');
+    const manifest = await buildAssetManifest(assets, root, [portrait], [
+      { source: 'src/main.ts', reference: '../art-bible/deferred.png', reason: 'approved art pending' }
+    ]);
+    assert.deepEqual(manifest.assets.map(item => item.path), [
+      'art-bible/characters/meera.png',
+      'public/assets/coastal-title.svg'
+    ]);
+    assert.deepEqual(manifest.deferredReferences, [
+      { source: 'src/main.ts', reference: '../art-bible/deferred.png', reason: 'approved art pending' }
+    ]);
+  } finally {
+    await rm(root, { recursive: true, force: true });
+  }
+});
