@@ -606,9 +606,9 @@ export function getRohanChapterTwoEvent(
         : has(flags, 'r2-invite-unsent')
           ? '“I left the message unsent. I still want to see them; I just don’t need to force a plan tonight.”'
           : '';
-  const missedContext = has(flags, 'c2-58-complete')
-    ? ''
-    : 'He had a list of games, a time for each one and a backup in case somebody did not like the first. Two people arrived late, one person wanted to leave early, and he started trying to rearrange everything while they were supposed to be playing.';
+  const missedContext = has(flags, 'c2-58-missed')
+    ? 'He had a list of games, a time for each one and a backup in case somebody did not like the first. Two people arrived late, one person wanted to leave early, and he started trying to rearrange everything while they were supposed to be playing.'
+    : '';
   const introductionEffects = has(flags, 'met-rohan')
     ? []
     : effect(key, { familiarity: 1, respect: 1 }, 'Candy met Rohan during the shared game at the Nayak home.', 'met-rohan');
