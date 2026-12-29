@@ -2047,3 +2047,10 @@ Verify game #3326 failed during story validation: **602/603 tests passed**. The 
 ## One-off resident-presence window inventory update — 29 December 2026
 
 The date-bound integration list also includes C2-69: Tara is at the Nayak home Tuesday 30 June night after her established Tuesday-evening café window. This is a one-off return-home follow-through, not a recurring Tuesday-night schedule. The route-matrix row now records that distinction. The deferred one-off presence inventory is therefore C2-66, C2-69, C2-71, C2-74 and C2-79; no recurring weekly schedule was changed.
+
+
+## C2-78 final chronology ordering and C2-81 test assertion — 29 December 2026
+
+- The first C2-78 Saturday-window verification attempt exposed two stale test/documentation details: the screenplay progression table still placed the Saturday-afternoon row before Friday evening, and the C2-81 schedule test expected a broader location label than the actual authored `Nayak home, dining area`.
+- Reordered the screenplay progression table to match the route matrix (Friday C2-77 morning, C2-81 evening; Saturday C2-70/C2-68 morning, C2-78 afternoon, C2-73 evening) and corrected the C2-81 location assertion. The authored scenes themselves were not changed by this cleanup.
+- Screenplay chronology commit: `121e07ef04f54d85af2ff6f88869157414b74b01`; test commit: `46fdd8de9e67227966cee89d0fe1ec754abc38ff`. Exact-head CI is pending.
