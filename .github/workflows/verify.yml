@@ -20,6 +20,8 @@ jobs:
         run: npm install
       - name: Lint runtime story graph
         run: npm run lint:story-graph
+      - name: Check runtime asset manifest
+        run: npm run assets:check
       - name: Validate story and relationships
         run: npm test
       - name: Type-check and build

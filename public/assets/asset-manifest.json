@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "path": "animated/coastal-loading.svg",
+      "format": "svg",
+      "bytes": 2069
+    },
+    {
+      "path": "animated/coastal-title.svg",
+      "format": "svg",
+      "bytes": 3451
+    },
+    {
+      "path": "branding/the-neighbours-animated-logo.svg",
+      "format": "svg",
+      "bytes": 3086
+    }
+  ]
+}

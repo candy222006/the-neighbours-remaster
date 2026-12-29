@@ -10,7 +10,11 @@
     "typecheck": "tsc -b --pretty",
     "test": "node --test",
     "lint:story-graph": "node scripts/lint-story-graph.mjs",
-    "test:dev-drawer": "node --test tests/dev-drawer.test.mjs"
+    "test:dev-drawer": "node --test tests/dev-drawer.test.mjs",
+    "assets:manifest": "node scripts/asset-pipeline.mjs manifest",
+    "assets:check": "node scripts/asset-pipeline.mjs check",
+    "assets:webp": "node scripts/asset-pipeline.mjs webp",
+    "test:asset-pipeline": "node --test tests/asset-pipeline.test.mjs"
   },
   "devDependencies": {
     "typescript": "~5.9.3",
