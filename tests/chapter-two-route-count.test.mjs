@@ -449,8 +449,8 @@ test("C2-69 defers to Tara's existing first-meeting event", () => {
   const scene = sceneById(screenplay, "69");
   assert.ok(scene.includes("**First-meeting priority:**"));
   assert.ok(scene.includes("`tara-first-meeting` event at Nayak home"));
-  assert.ok(scene.includes("C2-69 runs only after that event sets `met-tara`"));
-  assert.ok(scene.includes("omit C2-69 rather than force a duplicate introduction"));
+  assert.ok(scene.includes("Once it sets `met-tara`, C2-69 can follow in the same window"));
+  assert.ok(scene.includes("do not duplicate the introduction or create a second flag"));
   assert.ok(!scene.includes("**First-meeting recovery:**"));
 });
 
