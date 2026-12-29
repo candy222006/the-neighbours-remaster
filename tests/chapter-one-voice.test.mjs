@@ -813,7 +813,7 @@ test('Sunday night closing scene uses the living-room environment described by i
 });
 
 test('guest-room arrival beats use the bedroom environment', () => {
-  for (const id of ['settle-room', 'arrival-unpack', 'arrival-window']) {
+  for (const id of ['settle-room', 'arrival-unpack', 'arrival-window', 'arrival-grandmother-routine']) {
     assert.equal(chapterOneStory[id].background, 'bedroom', id + ' takes place in Candy’s guest room');
   }
   assert.match(chapterOneStory['settle-room'].text, /guest room/i);
