@@ -1953,3 +1953,8 @@ Corrected the missed-C2-42 recovery line: Deepa now introduces herself as Deepa 
 ## C2-01 / C2-12 resident-attendance wording audit — 29 December 2026
 
 The final screenplay read found that the shared-space opening and trial still contained a few named actions/dialogue that could be read as unconditional despite their general attendance rules. C2-01 now explicitly gates Meera's photography contribution and Devika's notice-wording contribution, removes the unconditional Ananya attribution from the closing bench exchange, and makes the one-resident/no-resident comparison rule explicit. C2-12 now states that each resident's actions and dialogue require actual presence and prior acquaintance; absent viewpoints are not reassigned, one-resident paths remain self-contained, and no-resident paths contain no resident decision or unsupported Kiran handoff. Regression assertions were added for both scenes. These are screenplay/authoring corrections only; no route, choice, flag, schedule, runtime or word-count change is intended. Exact-head CI is pending.
+
+
+## C2-25 pre-trial chronology correction — 29 December 2026
+
+The Monday 22 June noticeboard scene was describing the temporary trial as already active, even though the main trial scene C2-12 is scheduled for Saturday 27 June and C2-01 explicitly leaves it at the proposal/discussion stage. C2-25 now consistently describes the trial as proposed and not yet started; the signed note, notice wording, passer-by exchange and closing narration no longer imply that the marked route or bench arrangement is already in use. Added a regression assertion tying the pre-trial wording to the later C2-12 date. No route, choice, flag, schedule or runtime change. Exact-head CI remains pending.
