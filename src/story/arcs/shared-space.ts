@@ -262,10 +262,10 @@ export function getC228MainlineEvent(
           'Meera says she can record the physical arrangement later, but she does not want to use a photograph as a substitute for watching how people move. She also does not want the camera to turn an ordinary passer-by into evidence for a decision they never agreed to.',
           'I ask whether she thinks the residents should choose the bench position today.',
           '“They can choose a next step. They don’t have to pretend it answers every question.”'
-        ].join('\\n\\n')
+        ].join('\n\n')
       : [
           'I make the same comparison on my own. The square looks clear from the entrance. From the green path, the tree and bench overlap. Neither view is false, but each leaves something out.'
-        ].join('\\n\\n');
+        ].join('\n\n');
     const meeraEffects: ChoiceEffect[] = meeraPresent
       ? [
           ...(!metMeera ? effect('meera', { familiarity: 1, respect: 1 }, 'Candy met Meera during the quiet green-path walk and heard her distinguish an empty photograph from a space being used.', 'met-meera') : []),
@@ -286,7 +286,7 @@ export function getC228MainlineEvent(
         meeraIntroduction,
         meeraConversation,
         'I leave the path before the day gets busy. The morning segment ends here. I can go home, visit another place or spend the rest of the morning however I like.'
-      ].filter(Boolean).join('\\n\\n'),
+      ].filter(Boolean).join('\n\n'),
       choices: [{
         label: 'Finish the morning walk.',
         response: 'I leave the green path and let the quiet view stay a small observation, not a conclusion about the trial.',
@@ -331,7 +331,7 @@ export function getC228MainlineEvent(
         'I can offer one observation, not settle the layout. There is no formal contact route and no expectation that I keep collecting comments.',
         'A little later, a woman arrives with a folded umbrella while a child rides a small bicycle in a slow loop around the open patch. The child turns before reaching the bench, then pauses near the tree. The woman waits without calling across the square; when the child starts again, she moves towards the path. The patch gives the bicycle room to turn and lets the woman wait without standing in the walking line. A few minutes later, both have moved on.',
         'The shade remains useful, the open patch is usable, and the route still asks people to make small adjustments. One afternoon cannot settle whether the bench should move, the notice should change position or the arrangement should simply remain in place longer. It can show why those questions should stay separate.'
-      ].join('\\n\\n'),
+      ].join('\n\n'),
       choices: [
         {
           label: 'Move the bench slightly and observe the route again.',
