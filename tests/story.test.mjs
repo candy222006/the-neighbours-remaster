@@ -2522,5 +2522,5 @@ test('Chapter One choice inventory reflects the consolidated shared menus', () =
   const optionCount = choiceBeats.reduce((total, beat) => total + beat.choices.length, 0);
   assert.equal(Object.keys(story).length, 272);
   assert.equal(choiceBeats.length, 76);
-  assert.equal(optionCount, 197);
+  assert.equal(optionCount, 213);
 });
