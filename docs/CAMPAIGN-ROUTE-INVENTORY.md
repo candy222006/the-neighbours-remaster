@@ -357,3 +357,8 @@ The earlier Saturday-afternoon Kabir first meeting is separate from C2-07. If it
 ## C2-84 player-facing book retrieval — 29 December 2026
 
 The C2-84 body now contains separate attendance-conditioned retrieval paragraphs: drawer after attended C2-62, bag after missed C2-62. Both paths move the book to the shelf. Removed the author-only explanation that previously carried the bag/drawer distinction without staging the actual player-facing location. The existing route structure and seven major choices are unchanged; exact-head parser output is pending.
+
+
+## C2-43 plant-watering / maintenance scope — 30 December 2026
+
+C2-43's exception discussion now refers specifically to a possible future voluntary maintenance arrangement. It distinguishes this from Chapter One's provisional plant-watering sheet, which covers volunteered watering days only and does not assign repairs or wider square upkeep. No route or choice changes.
