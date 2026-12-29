@@ -1,12 +1,14 @@
-## C2-84 final-scene runtime integration — 30 December 2026
+## C2-20 / C2-62 / C2-78 / C2-84 runtime integration — 30 December 2026
 
-- Added C2-84, **The book on the shelf**, as a scheduled personal story moment at the grandparents' home on Monday 6 July morning (world day index 28, morning period). It preserves the C2-62 attended/missed book location and includes Ajja's childhood-book callback only when the existing c2-62-complete flag is present.
-- Completion records c2-84-complete and c2-84-book-shelved without advancing time. The scene is offered as a story moment in the daily activity list and can be missed by leaving the morning window.
-- Corrected C2-14's date-boundary resolver: it now follows C2-84 when attended, or appears after the final morning window if C2-84 was missed. The current world period is passed into the resolver so the close cannot pre-empt the morning scene. C2-14's book-shelf callback appears only when c2-84-complete exists.
-- Verify game **#3583 passed** on exact runtime/test head `83bfd707f18ce76a4bff3dd575e951fd88109dac`: **615/615 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3583](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52614028743).
-- Verify game **#3584 passed** on documentation head `69a1c279c35f0985142808793b9af62935340114`: **615/615 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3584](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52614067567).
-- The final C2-84 attendance callback is also covered. Verify game **#3589 passed** on latest source/test head `2a1646a4c5aa2a3e146ab1e663f969d6905ed744`: **615/615 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3589](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52614272198). Verify game **#3590 passed** on documentation head `02221d6538843ed8bef2fcbcb93f6e0de6bfeea3`: **615/615 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3590](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52614441008).
-- This completes the final scene and its date-boundary handoff only. The other **57 required mainline entries** remain screenplay-only and still need controlled runtime integration; no full Chapter Two playthrough or measured runtime is claimed.
+- C2-20, **The road in Kabir's model**, is available at the Shetty home on Wednesday 24 June evening. It requires Kabir and Kiran to be around, introduces either when needed, records their existing meeting flags and closes the superseded Kabir arc-two stage. If missed, a one-time C2-20-missed state suppresses the stale Kabir arc until the C2-78 recovery.
+- C2-62, **The house after the last light**, is available at the grandparents' home on Wednesday 24 June night only after C2-20 was attended. It records the book's move from the bag to the drawer and does not consume another time period. If C2-20 was missed, C2-62 is omitted rather than inventing the Kabir visit.
+- C2-78, **The stop on a separate card**, is available at the Shetty home on Saturday 4 July afternoon. If C2-20 and the optional earlier introduction were missed, the existing Kabir first-meeting event runs first and preserves the same afternoon window; C2-78 then follows. Its earlier-scene callback appears only when C2-20 was attended. It closes the superseded Kabir arc-two stage on both paths.
+- C2-84, **The book on the shelf**, is available at the grandparents' home on Monday 6 July morning. It reads the C2-62 attended/missed book location and only includes the childhood-book callback when C2-62 completion is recorded. Completion records c2-84-complete and c2-84-book-shelved without advancing time.
+- C2-14 follows C2-84 when attended, or appears after the final morning window if C2-84 was missed. Its book-shelf callback is attendance-gated.
+- Verify game **#3618 passed** on exact source/test head `e53c3b525437818bda19a4ed191cd604e4e7318c`: **617/617 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3618](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52616230601).
+- Verify game **#3620 passed** on documentation head `8a70bedb93d684366b960a5f01f2da97cd7fdc79`: **617/617 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3620](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52616394846).
+- Seven of the 61 required mainline entries are now connected to the runtime. The other **54 remain screenplay-only**; this is not full Chapter Two route integration or a timed playthrough.
+
 
 ---
 
@@ -22,7 +24,7 @@ C2-83 is available only after Candy has met Meera and completed C2-61's existing
 
 ---
 
-## Latest Chapter Two verification checkpoint — 30 December 2026
+## Expanded screenplay route-count checkpoint — 30 December 2026
 
 PR #283 remains **open, draft and unmerged** on `avi/chapter-two-mainline-expansion-1`, based on `main` at `912dd4f2667a7a6112468115667c1c9915576d23`. The latest story/test head is `499f4958caa6a05925ed0a366b5ce750fd48ff5e`; Verify game **#3564 passed on that exact head** with **614/614 tests**, story/relationship validation, TypeScript checking and Vite production build. [Run #3564](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52611448159).
 
