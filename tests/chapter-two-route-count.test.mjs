@@ -602,8 +602,20 @@ test("C2-63 remains unscheduled because every remaining Meera home evening is oc
     "C2-83 or its higher-priority Meera prerequisite event (Wednesday 1 July)",
     "C2-81 (Friday 3 July)"
   ]) {
-    assert.ok(scene.includes(occupiedWindow), "C2-63 schedule audit must include " + occupiedWindow);
-    assert.ok(matrix.includes(occupiedWindow), "route matrix must include " + occupiedWindow);
+    assert.ok(scene.includes(occupiedWindow), "C2-63 screenplay audit must include " + occupiedWindow);
+  }
+  for (const occupiedWindow of [
+    "C2-29 (15 June)",
+    "C2-61 (17 June)",
+    "C2-48 (19 June)",
+    "C2-44 (22 June)",
+    "C2-20 (24 June)",
+    "C2-21 (26 June)",
+    "C2-80 or its higher-priority Kiran household event (Monday 29 June)",
+    "C2-83 or its higher-priority Meera prerequisite event (Wednesday 1 July)",
+    "C2-81 (Friday 3 July)"
+  ]) {
+    assert.ok(matrix.includes(occupiedWindow), "C2-63 route-matrix audit must include " + occupiedWindow);
   }
   assert.ok(scene.includes("C2-63 optional, screenplay-only and unscheduled"));
   assert.ok(matrix.includes("Keep C2-63 unscheduled"));
