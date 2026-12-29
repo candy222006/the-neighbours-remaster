@@ -84,8 +84,108 @@ export function getIshaArcEvent(day: WorldDay, period: WorldPeriod, locationId: 
   return null;
 }
 
+export function getKabirMainlineEvent(
+  day: WorldDay,
+  period: WorldPeriod,
+  locationId: LocationId,
+  flags: string[],
+  week: number
+): CharacterArcEvent | null {
+  const key: YouthKey = 'kabir-shetty';
+  if (
+    week !== 3 ||
+    day !== 'WEDNESDAY' ||
+    period !== 'EVENING' ||
+    locationId !== 'shetty-home' ||
+    has(flags, 'c2-20-complete') ||
+    has(flags, 'c2-20-missed')
+  ) return null;
+
+  const metKabir = has(flags, 'met-kabir');
+  const metKiran = has(flags, 'met-kiran-shetty');
+  const opening = [
+    metKabir ? '' : 'Kabir looks up and gives his name. “I’m Kabir. This is my town.”',
+    metKiran ? '' : 'Kiran gives his name before turning back to the model. “I’m Kiran. Where is it trying to go?”'
+  ].filter(Boolean).join(' ');
+  const effects: ChoiceEffect[] = [
+    { flag: 'kabir-arc-2-complete' },
+    ...(!metKabir ? [{
+      character: key,
+      changes: { familiarity: 1, respect: 1 },
+      memory: 'Candy met Kabir through his cardboard town and heard him explain the road he was testing.',
+      flag: 'met-kabir'
+    }] : []),
+    ...(!metKiran ? [{
+      character: 'kiran-shetty' as CharacterKey,
+      changes: { familiarity: 1 },
+      memory: 'Candy met Kiran while he asked careful questions about Kabir’s model town.',
+      flag: 'met-kiran-shetty'
+    }] : [])
+  ];
+
+  return {
+    id: 'c2-20-kabir-model',
+    character: key,
+    speaker: 'Kabir',
+    title: 'The road in Kabir’s model',
+    locationId: 'shetty-home',
+    completeFlag: 'c2-20-complete',
+    text: [
+      opening,
+      'Kabir has arranged cardboard pieces across the floor. A folded rectangle is a road. A small paper bus keeps getting stuck beside a tree made from green card. Two buildings sit close together at the far end, forcing the road into a sharp turn. A strip of tape holds one corner of the model together; pencil marks show where Kabir has already moved things.',
+      'He pushes the bus along the road. Its front edge catches against the tree. He tries again with a sharper turn, but one wheel slips off the cardboard.',
+      '“This is the road. The bus comes here. It has to turn.”',
+      'Kiran is nearby, finishing a short note on his phone. He looks over.',
+      '“Where is it trying to go?”',
+      'Kabir points to the two buildings. The road reaches one, but the turn towards the other is too narrow. If he widens it, the tree and the open patch beside it will have to move.',
+      'Kiran crouches beside the model without touching it. “What do you want the road to do?”',
+      '“Let the bus turn. And people should still be able to walk there.”',
+      '“Does the bus need the whole width, or is the turn itself the problem?”',
+      'Kabir moves the tree. The bus gets through, but the open patch becomes smaller. He moves the tree back and changes the bend instead. The bus still catches.',
+      'I ask whether he wants Kiran to help draw the road.',
+      '“I can draw it. I want to know if it makes sense.”',
+      'Kiran says he can ask questions, but Kabir is building the town and gets to decide what belongs in it. He asks whether the bus is meant to represent a large vehicle or an ordinary bus.',
+      '“A normal bus. Not a giant one.”',
+      '“Then test it with the bus you have. Don’t make the road wide enough for something you haven’t put in the model.”',
+      'Kabir checks the narrowest point with a ruler, compares it with the paper bus and shifts the bend a little. The bus passes more easily, but the road now takes space from the open patch.',
+      '“It works for the bus, but I don’t like the whole thing now.”',
+      'He restores the tree and tries a smaller adjustment. Then he folds a simple paper figure and places it beside the road. The bus can turn, but the figure has to stand at the edge.',
+      '“The bus can turn now. But the person has to stand here.”',
+      'Kiran asks whether the figure is waiting or walking. Kabir says it is walking to one of the buildings. He moves it to the open patch and tries the bus again. This time the figure can step aside without standing in the road.',
+      'Kabir adjusts the bend once more. The bus passes, and the figure has room to move.',
+      '“It works now. I might change it again later.”',
+      'Kiran looks at the route without touching it. “Sari. That’s a useful version. Not a final answer. A version you can test.”',
+      'I ask Kabir to explain the route without pointing at the model. He gets stuck once, then describes the turn and why the open patch matters. He decides to add one small label for the road rather than naming every building.',
+      '“I can see where the bus is going now. The turn makes more sense,” I say.',
+      'Kabir smiles, but does not treat that as a reason to stop. He says he may look at it again tomorrow. I tell him he can change it if he thinks of something better.',
+      'He asks whether I think the town needs a bigger bus stop. I say I have not seen enough of his model—or the real stop—to know. Kabir admits he has not decided where the bus should stop either.',
+      '“A model can show you a question. It can’t prove what a real road will be like,” Kiran says.',
+      'Kabir looks at the open patch. Sometimes he imagines people waiting there; sometimes he uses it as room for the bus to stop without blocking the road. Other times he leaves it empty so he can move the pieces around.',
+      'He takes a blank piece of card and lays it beside the road. He moves the bus towards it, then places the paper figure where someone might wait. The figure ends up inside the bus’s turning space. He shifts the card closer to one building; the bus can stop there, but the road becomes narrow again. He leaves the card blank.',
+      '“I know where the bus can go. I don’t know where people should stand before it comes.”',
+      'Kiran does not answer for him. He asks whether everyone needs to wait in the same place. Kabir shakes his head, then moves the figure back to the open patch. The question is still there, but he has made it smaller: the stop and the waiting space do not have to be the same thing.',
+      '“Does it need a name before you know what it’s for?” Kiran asks.',
+      'Kabir shakes his head. If he labels it “bus stop”, he will feel he has to make it look like one. If he calls it a “park”, he will have to fill it with something. He likes that the patch can stay open.',
+      'I ask whether leaving it blank makes the model look unfinished.',
+      'Kabir studies it. “The road is unfinished because the bus still catches sometimes. The empty place is blank on purpose. That’s different.”',
+      'Kiran smiles. He says a drawing can show an empty space without explaining it away. It may be undecided, or it may be left open deliberately; the person making it should know which.',
+      'Kabir places the paper figure at the edge of the patch and moves the bus along the road. The figure can cross without standing in front of it. He tries the movement from the other side too.',
+      '“It can wait here. But it doesn’t have to wait here every time.”',
+      'He takes a spare cardboard building and holds it above the model, considering where it might go. It could change the road again, so he leaves it beside the town instead of gluing it down.',
+      'Kiran checks the time and returns to his work. Before leaving, he tells Kabir that someone else can understand what he is testing now. He does not call it finished or offer to redraw it.',
+      'When Kiran has gone, Kabir holds the bus above the road and checks the turn from another angle. The model remains his. He has found a version he can explain, while keeping enough loose pieces to change his mind.'
+    ].filter(Boolean).join('\n\n'),
+    choices: [{
+      label: 'Continue.',
+      response: 'Kabir keeps the model as his own. Kiran’s questions have helped him test the route, but the decisions remain Kabir’s.',
+      effects
+    }]
+  };
+}
+
 export function getKabirArcEvent(day: WorldDay, period: WorldPeriod, locationId: LocationId, flags: string[]): CharacterArcEvent | null {
   const key: YouthKey = 'kabir-shetty';
+  if (has(flags, 'c2-20-missed')) return null;
   if (!has(flags, 'met-kabir')) {
     if (day !== 'SATURDAY' || period !== 'AFTERNOON' || locationId !== 'shetty-home') return null;
     return event('kabir-first-meeting', key, 'Kabir', 'The town made of cardboard', 'shetty-home', 'met-kabir',
