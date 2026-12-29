@@ -42,7 +42,7 @@ const storyJs = ts.transpileModule(storySource, {
 }).outputText;
 const { chapterOneStory } = await import('data:text/javascript;base64,' + Buffer.from(storyJs).toString('base64'));
 
-test('Sunday neighbour visits remain available even when no earlier meeting flags are present', async () => {
+test('Sunday neighbour visits require an established introduction and never create one themselves', async () => {
   const progression = await loadModule('src/story/progression.ts');
   const choices = chapterOneStory['sunday-neighbour-walk'].choices;
   const state = {
@@ -50,15 +50,17 @@ test('Sunday neighbour visits remain available even when no earlier meeting flag
     memories: { ananya: [], meera: [], devika: [] },
     flags: []
   };
-  const available = progression.getAvailableChoices(choices, state);
-  assert.deepEqual(
-    available.map(choice => choice.next),
-    ['sunday-ananya-personal', 'sunday-meera-personal', 'sunday-devika-personal', 'sunday-evening', 'sunday-family-video-call']
-  );
-  for (const choice of available.slice(0, 3)) progression.applyChoiceEffects(state, choice.effects);
-  assert.ok(state.flags.includes('met-ananya'));
-  assert.ok(state.flags.includes('met-meera'));
-  assert.ok(state.flags.includes('met-devika'));
+  const unknown = progression.getAvailableChoices(choices, state);
+  assert.deepEqual(unknown.map(choice => choice.next), ['sunday-evening', 'sunday-family-video-call']);
+
+  state.flags.push('met-ananya', 'met-meera', 'met-devika');
+  const known = progression.getAvailableChoices(choices, state);
+  assert.deepEqual(known.map(choice => choice.next), [
+    'sunday-ananya-personal', 'sunday-meera-personal', 'sunday-devika-personal',
+    'sunday-evening', 'sunday-family-video-call'
+  ]);
+  for (const choice of known.slice(0, 3)) progression.applyChoiceEffects(state, choice.effects);
+  assert.deepEqual(state.flags, ['met-ananya', 'met-meera', 'met-devika']);
   assert.equal(state.memories.ananya.length, 1);
   assert.equal(state.memories.meera.length, 1);
   assert.equal(state.memories.devika.length, 1);
