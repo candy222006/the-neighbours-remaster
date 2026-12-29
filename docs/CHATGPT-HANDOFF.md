@@ -1,11 +1,13 @@
 ## Current Chapter Two execution checkpoint — 29 December 2026
 
-- PR #283 remains **open, draft and unmerged** at exact head `9519a70cbd0de8135f1272894a2bd904e32ecd3c`; base `main` is `912dd4f2667a7a6112468115667c1c9915576d23`. GitHub reports the branch is diverged; do not rebase or merge during story completion.
-- Verify game **#3413 passed on that exact head**: **608/608 tests**, story/relationship validation, TypeScript and Vite production build. [Run #3413](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52565940369).
+- PR #283 remains **open, draft and unmerged** at exact head `4e9a4f16c2fb07139931c433e8d1df15ef02be94`; base `main` is `912dd4f2667a7a6112468115667c1c9915576d23`. GitHub reports the branch is diverged; do not rebase or merge during story completion.
+- Verify game **#3437 passed on that exact head**: **608/608 tests**, story/relationship validation, TypeScript and Vite production build. [Run #3437](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52569531535).
 - Exact selected-path parser output: **71,815 / 71,888 / 72,008** shortest/representative/longest player-facing words, 61 required entries and seven major choices, full-attendance/full-cast assumptions. Shortest is 185 words below the nominal 72,000-word editorial floor. Do not pad mechanically. The representative path is a lower-median branch selection, not a typical-playthrough prediction. This is not measured playtime.
 - Structure: 63 screenplay headings = 61 required + optional C2-41/C2-63. 63 dated matrix rows = 61 required + C2-28 morning alternative/C2-41 alternate; C2-63 remains unscheduled. Chronology is Monday 15 June–Monday 6 July 2026.
-- The chronological editorial read across all 61 required entries is complete. The closing callback audit also corrected two optional-attendance implications in C2-14. No new route-blocking contradiction was found. Keep further edits tied to concrete defects rather than endless micro-polish.
-- Next: reconcile scene-to-runtime counterparts and resolver collisions read-only; do not change Mira-owned systems. Timed story-only playthrough remains outstanding. No runtime integration, Android-device test, APK, Chapter Three, merge or rebase.
+- The chronological editorial read across all 61 required entries is complete. The closing callback audit corrected two optional-attendance implications in C2-14. The cross-chapter Devika prerequisite is now accurately documented: Chapter One's mandatory Thursday 11 June 2026 market-folder encounter sets `met-devika`; C2-43's Thursday 18 June home visit remains gated by that flag. The former reference to a Wednesday 17 June tea-stall fallback was stale and has been removed.
+- Chapter One PR #371 remains open/draft/unmerged. Its latest source/test head `dc794aa50197801016e2430cbf89a839cc5238b5` passed Verify game #3436 (**910/910 tests**); the latest documentation-only head `4701f2797c9c31aa6b05796cbfb86d5915d479cd` passed Verify game #3440.
+- Timed story-only playthrough remains outstanding. No runtime integration, Android-device test, APK, Chapter Three, merge or rebase.
+
 ---
 
 ## C2-14 three-week closing language — 29 December 2026
