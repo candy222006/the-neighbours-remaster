@@ -155,6 +155,12 @@ function stripAuthorText(id, scene, exclusions) {
       if (text) result.push(text);
       continue;
     }
+    if (line.startsWith("**If Candy attended C2-28:**")) {
+      const text = line.replace("**If Candy attended C2-28:**", "").trim();
+      if (text) result.push(text);
+      continue;
+    }
+    if (line.startsWith("If the flag is absent on an older save")) continue;
     if (line.startsWith("**If an eligible resident was present:**")) {
       const text = line.replace("**If an eligible resident was present:**", "").trim();
       if (text) result.push(text);
@@ -173,9 +179,20 @@ function stripAuthorText(id, scene, exclusions) {
       /^If at least one eligible resident is present,\s*/,
       /^If an eligible resident is present,\s*/
     ];
-    const attendancePrefix = fullAttendancePrefixes.find((pattern) => pattern.test(line));
-    if (attendancePrefix) {
-      const playerText = line.replace(attendancePrefix, "").trim();
+    let playerText = line;
+    for (const pattern of fullAttendancePrefixes) playerText = playerText.replace(pattern, "");
+    playerText = playerText
+      .replace(/If (?:Ananya|Meera|Devika|Deepa|Kiran) is both known(?: to me| to Candy)? and present[:,]\s*/g, "")
+      .replace(/If (?:Ananya|Meera|Devika|Deepa|Kiran) is (?:also )?present[:,]\s*/g, "")
+      .replace(/If (?:Ananya|Meera|Devika|Deepa|Kiran) and (?:Ananya|Meera|Devika|Deepa|Kiran) are both present,\s*/g, "")
+      .replace(/If two or more eligible residents are present,\s*/g, "")
+      .replace(/If an eligible lead resident is present,\s*/g, "")
+      .replace(/If an eligible resident was present,\s*/g, "")
+      .replace(/If C2-01 was a resident-led conversation,\s*/g, "")
+      .replace(/These individual observations are omitted for any resident who is absent or not yet known\.?/g, "")
+      .replace(/do not stage a pair exchange unless both named speakers are present\.?/gi, "")
+      .trim();
+    if (playerText !== line) {
       if (playerText) result.push(playerText);
       continue;
     }
@@ -234,6 +251,13 @@ function selectFullAttendancePath(scenes) {
     "**Continuity:**",
     "01"
   );
+  const c01PresenceDialogue = scenes["01"].findIndex((line) =>
+    line.startsWith("If two or more eligible residents are present, their conversation continues")
+  );
+  if (c01PresenceDialogue < 0) throw new Error("C2-01 full-attendance group dialogue not found.");
+  const c01SingleResidentClause = scenes["01"][c01PresenceDialogue].indexOf(" If exactly one eligible resident is present,");
+  if (c01SingleResidentClause < 0) throw new Error("C2-01 pre-choice single-resident alternative not found.");
+  scenes["01"][c01PresenceDialogue] = scenes["01"][c01PresenceDialogue].slice(0, c01SingleResidentClause).trim();
   scenes["12"] = removeAttendanceAlternative(
     scenes["12"],
     "**If no eligible resident was present:**",
@@ -284,6 +308,11 @@ function selectFullAttendancePath(scenes) {
     "**If at least two eligible residents are present — use the full group path:**",
     "71"
   );
+  const c271Exit = scenes["71"].findIndex((line) =>
+    line.startsWith("If residents were present, the conversation ends because people have other things to do.")
+  );
+  if (c271Exit < 0) throw new Error("C2-71 attendance-specific exit paragraph not found.");
+  scenes["71"][c271Exit] = "The residents leave separately; one heads towards the market lane while another pauses beneath the tree before going home. Nobody stays behind to watch it.";
   return scenes;
 }
 

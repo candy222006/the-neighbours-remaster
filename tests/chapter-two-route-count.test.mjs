@@ -681,3 +681,23 @@ test("C2-80 full-attendance count assumes its existing Shetty household prerequi
   assert.ok(counter.includes("C2-80 is counted only on the full-attendance route where the existing c2-kiran-repair-complete household event was completed"));
   assert.match(matrix, /C2-80.*c2-kiran-repair-complete/);
 });
+
+
+test("full-attendance route counter removes conditional attendance instructions", () => {
+  const counter = readFileSync("scripts/count-chapter-two-route.mjs", "utf8");
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  for (const marker of [
+    "pre-choice single-resident alternative not found",
+    "attendance-specific exit paragraph not found",
+    "is both known(?: to me| to Candy)? and present",
+    "is (?:also )?present",
+    "are both present",
+    "If an eligible lead resident is present",
+    "If an eligible resident was present",
+    "If C2-01 was a resident-led conversation",
+    "These individual observations are omitted for any resident",
+    "do not stage a pair exchange unless both named speakers are present"
+  ]) assert.ok(counter.includes(marker), "missing attendance-instruction cleanup: " + marker);
+  assert.ok(screenplay.includes("Later that afternoon, I walk into the town square on my own."));
+  assert.ok(!screenplay.includes("If I visit the town square later that afternoon"));
+});

@@ -2117,7 +2117,7 @@ I leave the path before the day gets busy. The morning segment ends here. The ga
 
 ### Afternoon segment — The busy view
 
-If I visit the town square later that afternoon, the scene begins independently. It does not assume I stayed on the green path or followed Meera. The square is busier now. A person is reading the noticeboard. Someone else is waiting near the tree. Two people approach from opposite directions and slow down as they reach the bench.
+Later that afternoon, I walk into the town square on my own. I have not stayed on the green path or followed Meera. The square is busier now. A person is reading the noticeboard. Someone else is waiting near the tree. Two people approach from opposite directions and slow down as they reach the bench.
 
 The temporary arrangement has not stopped them passing. It has made one of them step closer to the edge than they expected. A person turns back to retrieve something left beside the bench, and the route changes again.
 
