@@ -3305,3 +3305,9 @@ Exact-source route parser rerun after this author-only continuity change remains
 - Non-blocking build warnings remain: the main JS chunk is about 803 kB (Vite's 500 kB advisory), with current Node/punycode deprecation warnings from the toolchain. Build succeeds.
 - PR #283 remains open, draft and unmerged. Its base is `912dd4f` while current `main` is `d7bab6e`; GitHub reports `dirty`. Do not rebase or merge until Chapter Two's story, continuity, route-accessibility and verification gates pass. PR #371 remains open/draft/clean and has not been merged.
 - Next: continue the Chapter Two-only scene-by-scene quality and missed-scene/knowledge audit. Do not begin free-roam integration, APK work, or Chapters Three through Seven.
+
+
+### C2-60 Deepa first-meeting recovery correction — 29 December 2026
+- Corrected the missed-C2-42 path: Deepa now introduces herself by name before saying she is Isha and Kabir's mother. The previous wording identified her only through her children.
+- Existing `met-deepa-shetty` state and first-meeting memory are unchanged; no new route, scene, schedule or flag.
+- Added an exact-line regression test. Exact-head test/build/CI refresh is pending.
