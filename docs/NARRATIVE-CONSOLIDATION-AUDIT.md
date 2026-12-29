@@ -2027,3 +2027,10 @@ Verify game #3326 failed during story validation: **602/603 tests passed**. The 
 - These are not recurring weekly routines and must not be silently treated as if the current weekly schedule already supplies them. Keep each scene's acquaintance/attendance gates; if a required person is not present in the eventual one-off window, use the authored fallback.
 - No daily-loop schedule integration was started during the story-only pass. The one-off presence entries are deliberately deferred until both Chapter One and Chapter Two pass their story gates, consistent with the no-gameplay-integration boundary.
 - The ordinary schedule mismatches found in C2-68, C2-77, C2-78 and C2-81 have been corrected in the screenplay/route matrix to their existing resident windows. C2-68 is Saturday morning; C2-77 Friday morning; C2-78 Saturday afternoon; C2-81 Friday evening.
+
+
+## Corrected third-week chronology regression assertions — 29 December 2026
+
+- Verify runs #3340 and #3345 exposed stale chronology assertions after the C2-68, C2-77 and C2-81 window corrections. The authored scenes and route-matrix rows had been updated, but the screenplay's own consolidated progression table and the third-week test still contained the former windows.
+- Synchronized the screenplay progression table, route-matrix chronology order and regression expectations: C2-77 Friday 3 July morning; C2-78 Friday afternoon; C2-81 Friday evening; C2-68 Saturday 4 July morning. Removed the obsolete C2-68 first-meeting expectation and asserted its actual prerequisites.
+- This was a documentation/test synchronization failure, not a new story-source defect. Latest test commit: `e330fcd14c2e096cb4c2d3744488049419f31861`. Exact-head verification remains pending.
