@@ -2181,3 +2181,8 @@ The neutral C2-66 opening and its regression test passed Verify game **#3477** o
 ## C2-84 attendance-gated closing callback — 30 December 2026
 
 C2-14's book-on-shelf reflection is now explicitly conditional on Candy having attended C2-84. The date-boundary transition still occurs after Sunday 5 July and does not require the player to visit every optional or scheduled scene; if C2-84 was missed, the closing narration no longer claims the book was moved. Added a regression assertion and synchronized the route matrix, audit and handoff. No choice, flag, schedule, runtime event, relationship or chapter-close timing changed.
+
+
+## C2-14 C2-66 callback knowledge gates — 30 December 2026
+
+The C2-66 closing callback now distinguishes whether Candy attended C2-28 and whether eligible residents were present at C2-66. If he attended C2-28, it recalls the visible limited next step without claiming resident dialogue when nobody was present. If he missed C2-28, it recalls only the original temporary arrangement and any current conversation actually heard; it does not invent a missed decision. The C2-84 book-shelf callback is also gated on C2-84 attendance. Regression coverage protects both conditions. No chapter-close timing, player choice, route flag, schedule or runtime event changed.

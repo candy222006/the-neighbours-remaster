@@ -6976,7 +6976,13 @@ If I walked through the Monsoon Welcome Market, I remember the stalls under the 
 
 **C2-66 first follow-through callback — include only if Candy attended C2-66; otherwise omit this paragraph:**
 
-If I returned to the square after the Sunday review, I remember that the residents had begun only the small next step they chose. It was still a trial. The first ordinary afternoon gave them something to observe, not a final answer.
+**If Candy attended C2-28:**
+
+I remember the visible state of the limited next step the residents selected after Sunday's review. Any eligible residents who were present discussed its first ordinary use; if none were present, I saw only the arrangement and did not learn what they thought. It was still a trial. The first ordinary afternoon gave them something to observe, not a final answer.
+
+**Author-only fallback:**
+
+If Candy missed C2-28, use this alternate callback: I remember the original temporary arrangement continuing without an additional change from that review. Any residents present discussed current use rather than a choice I had missed; if none were present, I saw only the visible arrangement and did not know what the residents had decided.
 
 **C2-68 Isha coursework callback — include only if Candy attended C2-68; otherwise omit this paragraph:**
 
@@ -7089,4 +7095,4 @@ I put the phone down before the conversation turns into another round of teasing
 
 This is a single closing acknowledgement, not a branching decision or an additional major player choice. It completes Chapter Two without awarding a relationship change or implying that every optional encounter happened.
 
-**Continuity:** C2-14 is a date-boundary transition that occurs once the world moves beyond Sunday 5 July 2026. It does not consume another daily period. The shared-space reflection must follow the flags actually recorded. The C2-84 book-shelf callback appears only when C2-84 attendance is recorded; if Candy missed C2-84, omit that paragraph and do not claim the book was moved onto the shelf. Personal callbacks for Meera, Devika and Ananya appear only when the relevant acquaintance and arc flags are present. Do not claim Candy attended an optional scene or witnessed an outcome that was not recorded.
+**Continuity:** C2-14 is a date-boundary transition that occurs once the world moves beyond Sunday 5 July 2026. It does not consume another daily period. The shared-space reflection must follow the flags actually recorded. The C2-66 callback requires actual C2-66 attendance and uses the matching C2-28 attended/missed version; do not claim Candy heard resident discussion when no eligible resident was present. The C2-84 book-shelf callback appears only when C2-84 attendance is recorded; if Candy missed C2-84, omit that paragraph and do not claim the book was moved onto the shelf. Personal callbacks for Meera, Devika and Ananya appear only when the relevant acquaintance and arc flags are present. Do not claim Candy attended an optional scene or witnessed an outcome that was not recorded.

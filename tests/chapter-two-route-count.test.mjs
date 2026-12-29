@@ -121,9 +121,9 @@ test("C2-84 book payoff follows either C2-62 attendance state", () => {
   assert.ok(closing.includes("If I missed C2-62, it is in the bag where I left it after arriving."));
   assert.ok(!closing.includes("The body uses neutral 'where I left it' wording"));
   assert.ok(!closing.includes("omit that memory; the book remains in the bag."));
-  assert.ok(dateBoundary.includes("**C2-84 book-shelf callback:**"));
+  assert.ok(dateBoundary.includes("**C2-84 book-shelf callback — include only if Candy attended C2-84; otherwise omit this paragraph:**"));
   assert.ok(dateBoundary.includes("The book is on the shelf now."));
-  assert.ok(!dateBoundary.includes("include only if Candy attended C2-84"));
+  assert.ok(dateBoundary.includes("if Candy missed C2-84, omit that paragraph and do not claim the book was moved onto the shelf"));
 });
 
 
@@ -144,6 +144,20 @@ test("C2-79 does not assume Candy saw Ananya's earlier paper-bridge scenes", () 
   assert.ok(scene.includes("**ANANYA:** A paper bridge for a school project."));
 });
 
+
+test("C2-14 C2-66 callback respects the C2-28 route and resident presence", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const closing = sceneById(screenplay, "14");
+  const start = closing.indexOf("**C2-66 first follow-through callback");
+  const end = closing.indexOf("**C2-68 Isha coursework callback");
+  const callback = closing.slice(start, end);
+  assert.ok(callback.includes("**If Candy attended C2-28:**"));
+  assert.ok(callback.includes("visible state of the limited next step the residents selected"));
+  assert.ok(callback.includes("if none were present, I saw only the arrangement and did not learn what they thought"));
+  assert.ok(callback.includes("If Candy missed C2-28, use this alternate callback"));
+  assert.ok(callback.includes("original temporary arrangement continuing without an additional change"));
+  assert.ok(!callback.includes("the residents had begun only the small next step they chose"));
+});
 
 test("C2-14 date boundary follows the final Monday-morning scene", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
@@ -378,7 +392,7 @@ test("C2-14 callbacks do not invent optional resident attendance", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const closing = sceneById(screenplay, "14");
   const market = closing.slice(closing.indexOf("**C2-65 Monsoon Welcome Market callback"), closing.indexOf("**C2-66 first follow-through callback"));
-  const cafe = closing.slice(closing.indexOf("**C2-79 Corner Café callback"), closing.indexOf("**C2-84 book-shelf callback"));
+  const cafe = closing.slice(closing.indexOf("**C2-79 Corner Café callback"), closing.indexOf("**C2-84 book-shelf callback — include only if Candy attended C2-84"));
   assert.ok(market.includes("People browsed, vendors served the next customers"));
   assert.ok(!market.includes("Isha"));
   assert.ok(!market.includes("Tara"));
