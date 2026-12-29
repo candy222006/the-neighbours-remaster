@@ -478,7 +478,7 @@ export const chapterOneStory: Story = {
   },
   "wednesday-evening-places": {
     speaker: "Narration", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-evening-bakery",
-    text: "Ajja listens while I describe the route I took and the small details that stayed with me. “Belagge bere, sanje bere,” he says. The main road is busiest before lunch, while the quieter lanes fill with children later in the day. I tell him it is easier to imagine how the town fits together after seeing a little of it myself. He nods and lets the conversation drift back towards the practical errands of the week."
+    text: "Ajja listens while I describe the route I took and the small details that stayed with me. “Belagge bere, sanje bere,” he says, explaining that the main road is busiest before lunch while the quieter lanes fill with children later in the day. I tell him it is easier to imagine how the town fits together after seeing a little of it myself. He nods and lets the conversation drift back towards the practical errands of the week."
   },
   "wednesday-evening-quiet-extra": {
     speaker: "Saraswathi", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-quiet",
