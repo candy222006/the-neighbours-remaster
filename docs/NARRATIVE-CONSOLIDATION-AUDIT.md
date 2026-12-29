@@ -2074,7 +2074,7 @@ C2-69 has since moved to Wednesday 1 July afternoon at Nayak home, matching Tara
 
 ## C2-69 Tara first-meeting priority correction — 29 December 2026
 
-- The existing Tara first-meeting event is the authority for setting `met-tara`; the Chapter Two follow-through must not recreate that introduction inside its own scene. C2-69 now runs only after the existing first-meeting event has occurred. If `met-tara` is absent, the first-meeting event retains priority and C2-69 plus its C2-14 callback are omitted.
+- The existing Tara first-meeting event is the authority for setting `met-tara`; the Chapter Two follow-through must not recreate that introduction inside its own scene. If `met-tara` is absent, the first-meeting event runs first in the same Wednesday-afternoon window; once it sets the flag, C2-69 follows. If the flag remains absent, omit C2-69 and its C2-14 callback.
 - C2-69 now uses Wednesday 1 July afternoon, matching Tara's established Nayak-home window. The existing first-meeting event runs first in that same window if needed; C2-69 follows only after `met-tara` is set.
 - Screenplay commit: `4e6752a23f1894ede519a10b960c3c6054277b5f`; matrix commit: `eff2ed49f35d92800cd310f8c88f25f4aa9c3900`; test commit: `f795b9282c1a2ef033c2895b3c4b5c87947ebeee`. Exact-head CI is pending.
 
