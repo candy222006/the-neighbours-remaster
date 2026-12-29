@@ -693,7 +693,7 @@ export const chapterOneStory: Story = {
     day: 'WEDNESDAY',
     period: 'MORNING',
     next: 'wednesday-meera-close-extra',
-    text: "She checks the time on her phone. 'nanu hogbeku. photo kalisabeku.' The conversation ends naturally, without either of us trying to stretch it."
+    text: "She checks the time on her phone. 'sari, nanu hogbeku.' The conversation ends naturally, without either of us trying to stretch it."
   },
   'wednesday-meera-missed': {
     speaker: 'Narration',
