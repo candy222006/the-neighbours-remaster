@@ -3269,3 +3269,13 @@ Exact-source route parser rerun after this author-only continuity change remains
 - Custom in-memory harness: **27/27** Chapter Two test assertion bodies passed. This is not a Node test-runner, `npm test`, build or CI result.
 - Static callback-marker audit: 34 markers, zero dangling. C2-70 screenplay no longer contains the nonexistent `met-kavitha-nayak` token; first meeting uses the existing `kavitha-nayak` acquaintance record.
 - PR #283 remains open/draft/unmerged on `main`; no CI run is associated with the source head. Official verification remains outstanding.
+
+
+## Conversation-state refinement checkpoint — 29 December 2026
+
+- Branch before this handoff update: `4e26fa5cb2f2d83b49ce1e0b80eb7b670410be57`.
+- Verified current free-roam `talkToNikhil` handler: it sets existing `cafe-talked-to-nikhil`. C2-52 and C2-79 now gate Nikhil's first introduction on this conversation flag, not `visited-cafe`. Both scenes set `visited-cafe` if absent and set `cafe-talked-to-nikhil` after the conversation. A café visit without speaking to Nikhil no longer implies they have met.
+- Current game has no Sahana conversation handler/meeting flag. C2-76 always includes her self-introduction; `visited-pharmacy` only records location discovery and does not suppress the introduction. Regression test asserts there is no first-meeting block that confuses the two.
+- Kavya continues to use existing `bakery-talked-to-kavya`. No new meeting flags are created.
+- Exact route counts unchanged: **72,222 shortest / 72,273 representative / 72,424 longest**. Custom in-memory harness remains **27/27** after the final regression assertion. This is not an actual Node test-runner invocation; `npm test`, CI, build and timed playthrough remain outstanding.
+- Previous handoff notes that used `visited-cafe` as Nikhil's meeting proxy and `visited-pharmacy` as Sahana's meeting proxy are superseded by this refinement.
