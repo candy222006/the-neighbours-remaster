@@ -2231,3 +2231,11 @@ These remain static source checks, not executed automated tests, a manual playth
 - Guest-room regression: `dd7dd75df00c2af25e18136718c0ea5ce9ded3dd`.
 - Coffee-first route source: `e20fd324b9d41575882e1e7ab05323d03aaefa20`.
 - Coffee-first regression: `5684bf7235a1548f9e38f873b27dbfd6b56a0e1c`.
+
+## Additional room-staging reconciliation — 29 December 2026
+
+The Friday personal-time and family-call scenes that visibly show Candy's guest room now use the `bedroom` background: `friday-personal-evening`, `friday-personal-notebook`, `friday-amma-room` and `friday-amma-room-detail`. The Sunday stay-home rest scene `sunday-home-rest` also now uses `bedroom`, matching its upstairs-room, fan and curtain description. Added regression assertions for the Friday and Sunday staging. A follow-up heuristic scan found no other clear bedroom/veranda mismatch; the remaining guest-room references are spoken or remembered while the characters are in the living room or on the veranda.
+
+- Friday source: `1da78ceaec844d627c49bfd9e3e44c1c2c94a880`; Friday regression: `d3641276d4481d069de7df7923bc1e906241f3e7`.
+- Sunday source: `435d06d7b7e6adca59391ccbd1b29bf352a227b3`; Sunday regression: `95868a46c1af3dbd60dcc9552a6203a1f66eb2de`.
+- These remain source-reviewed changes, not CI-verified results.
