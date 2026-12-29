@@ -1929,7 +1929,7 @@ export const chapterOneStory: Story = {
   },
   'friday-amma-room': {
     speaker: 'Narration',
-    background: 'living-room',
+    background: 'bedroom',
     day: 'FRIDAY',
     period: 'NIGHT',
     next: 'friday-amma-room-detail',
@@ -2215,7 +2215,7 @@ export const chapterOneStory: Story = {
 
   'friday-personal-evening': {
     speaker: 'Narration',
-    background: 'living-room',
+    background: 'bedroom',
     day: 'FRIDAY',
     period: 'NIGHT',
     text: `I put my phone down and let the evening become quiet. The room is familiar enough now that I know where the light switch is without looking. My bag is unpacked, but a few things are still sitting on the desk where I left them. The week has been full of small introductions. I do not want to spend every free minute trying to remember names or plan the next outing. There is a notebook in the drawer and a little time before I should sleep.`,
@@ -2227,7 +2227,7 @@ export const chapterOneStory: Story = {
 
   'friday-personal-notebook': {
     speaker: 'Narration',
-    background: 'living-room',
+    background: 'bedroom',
     day: 'FRIDAY',
     period: 'NIGHT',
     next: 'saturday-morning',
@@ -2399,7 +2399,7 @@ export const chapterOneStory: Story = {
 
   'friday-amma-room-detail': {
     speaker: 'Narration',
-    background: 'living-room',
+    background: 'bedroom',
     day: 'FRIDAY',
     period: 'NIGHT',
     next: 'saturday-morning',
