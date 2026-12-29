@@ -309,6 +309,30 @@ test('Meera talks about photographs through specific moments, not polished maxim
 });
 
 
+test('Meera’s personal-photo and return-walk choices receive matching responses', () => {
+  const clientRoute = chapterOneStory['wednesday-meera-personal-work'].choices;
+  assert.deepEqual(clientRoute.map(choice => choice.next), [
+    'wednesday-meera-personal-photo',
+    'wednesday-meera-path-walk'
+  ]);
+  assert.ok(clientRoute[0].effects?.some(effect => effect.flag === 'meera-shared-personal-photo'));
+
+  const photoEyeRoute = chapterOneStory['wednesday-meera-photo-eye'].choices;
+  assert.equal(photoEyeRoute[0].next, 'wednesday-meera-personal-photo');
+  assert.ok(photoEyeRoute[0].effects?.some(effect => effect.flag === 'meera-shared-personal-photo'));
+
+  const personalPhoto = chapterOneStory['wednesday-meera-personal-photo'];
+  assert.match(personalPhoto.text, /She scrolls to a photograph of a rain-darkened wall/);
+  assert.match(personalPhoto.text, /I do print some of my own photographs/);
+  assert.equal(personalPhoto.choices[0].next, 'wednesday-meera-photo-reaction');
+
+  const reaction = chapterOneStory['wednesday-meera-photo-reaction'];
+  assert.match(reaction.text, /That is the part I nearly cropped out/);
+  assert.equal(reaction.next, 'wednesday-meera-path-walk');
+  assert.equal(chapterOneStory['wednesday-meera-path-walk'].choices[0].next, 'wednesday-meera-close-extra');
+  assert.match(chapterOneStory['wednesday-meera-close-extra'].text, /Maybe\. If I get a morning without a deadline, I can let you know/);
+});
+
 test('Ananya speaks about family time and design through ordinary practical details', () => {
   assert.match(chapterOneStory['saturday-ananya-personal'].text, /They'll move one anyway\. I might as well let them choose which/);
   assert.match(chapterOneStory['saturday-team-maintenance-ananya'].text, /leave enough room for people to pass/);
