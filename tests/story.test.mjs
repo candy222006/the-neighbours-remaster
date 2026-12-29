@@ -2210,6 +2210,23 @@ test('Wednesday town-square route returns naturally to the green path before Mee
 });
 
 
+
+test('Wednesday homecoming does not repeat the green-path conversation already offered that evening', () => {
+  const eveningWalk = story['wednesday-evening-places'].text;
+  const eveningMeera = story['wednesday-evening-detail'].text;
+  const homecoming = story['wednesday-homecoming'];
+  assert.match(eveningWalk, /green strip behind the houses/i);
+  assert.match(eveningMeera, /route back towards the main road/i);
+  assert.match(homecoming.text, /morning outing helped me get my bearings/i);
+  assert.match(homecoming.text, /old path she used to walk/i);
+  assert.match(homecoming.text, /back gate has started catching/i);
+  assert.doesNotMatch(homecoming.text, /path bending towards the flowering hedge|traffic fades behind the trees|noticed how people use the path at different times/i);
+  assert.deepEqual(homecoming.choices.map(choice => choice.next), [
+    'wednesday-homecoming-memory',
+    'wednesday-homecoming-gate'
+  ]);
+});
+
 test('Wednesday homecoming does not promise an unimplemented next-day gate repair', () => {
   const choice = story['wednesday-homecoming'].choices.find(option =>
     option.next === 'wednesday-homecoming-gate'
