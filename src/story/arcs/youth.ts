@@ -537,7 +537,7 @@ export function getRohanMainlineInviteEvent(
     '“One of them. Maybe two. The rest are there because I thought someone else might prefer them.”',
     'He looks at the screen again. The draft is not wrong; it is simply trying to answer every possible question before anyone has asked one.',
     'He asks what I would change. I look at the message again. It can tell people what he wants to play without making him responsible for every minute of the evening.'
-  ].filter(Boolean).join('\\n\\n');
+  ].filter(Boolean).join('\n\n');
 
   const introductionEffects = has(flags, 'met-rohan')
     ? []
@@ -646,7 +646,7 @@ export function getRohanChapterTwoEvent(
       '“But I won’t. It was close.”',
       'For the next game he chooses a short co-operative level. One character holds a switch while the other crosses a moving platform. He explains the timing once and leaves the controller in my hands. I press too early; the platform moves before his character reaches it, and both of us fall.',
       'He waits for the level to restart instead of taking over. The evening stays ordinary. Rohan is playing too, not hosting an event.'
-    ].filter(Boolean).join('\\n\\n'),
+    ].filter(Boolean).join('\n\n'),
     choices: [{
       label: 'Play another round with him.',
       response: 'We restart the level. This time I wait for the platform, and Rohan waits for me. It is only a game, and that is enough.',
