@@ -574,7 +574,7 @@ test("C2-19 never stages a private Ananya home visit before acquaintance", () =>
   const scene = sceneById(screenplay, "19");
   assert.ok(scene.includes("only if Candy has already met her and she is present"));
   assert.ok(scene.includes("skip this private home scene"));
-  assert.ok(scene.includes("do not show him the drawings"));
+  assert.ok(scene.includes("do not stage this home visit or show him the drawings"));
   assert.ok(scene.includes("There is no Candy-only fallback inside her home."));
   assert.ok(!scene.includes("Candy examines the two-view drawing without an attributed conversation"));
   assert.ok(!scene.includes("the two drawings can be presented as alternatives"));
