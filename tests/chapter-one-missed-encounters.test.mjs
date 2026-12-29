@@ -82,6 +82,22 @@ test('attending Saturday’s shared gathering records all three main neighbours 
   assert.ok(flags.includes('met-devika'));
 });
 
+test('Friday Ananya recovery introduces her name when the Tuesday meeting was missed', () => {
+  const beat = chapterOneStory['friday-garden-ananya'];
+  assert.ok(beat.enterFlags.includes('met-ananya'));
+  assert.match(beat.text, /Ajji greets her by name—Ananya/i);
+});
+
+test('Saturday gathering recovery names all three neighbours for a player who missed earlier meetings', () => {
+  const arrival = chapterOneStory['saturday-arrival'];
+  assert.ok(arrival.enterFlags.includes('met-ananya'));
+  assert.ok(arrival.enterFlags.includes('met-meera'));
+  assert.ok(arrival.enterFlags.includes('met-devika'));
+  assert.match(arrival.text, /Ajja points out the three people organising the work/i);
+  for (const name of ['Ananya', 'Meera', 'Devika']) assert.match(arrival.text, new RegExp(name));
+  assert.match(arrival.text, /I recognise the faces I have met earlier in the week and can place the others now/i);
+});
+
 test('Meera’s later arc can begin after her first proper meeting happens on Sunday', async () => {
   const meera = await loadModule('src/story/arcs/meera.ts');
   const stats = { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 };
