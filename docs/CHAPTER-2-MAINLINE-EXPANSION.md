@@ -1,6 +1,6 @@
 ## Chapter Two chronological route reconciliation — 29 December 2026
 
-A fresh comparison of the current screenplay headings and dated route matrix confirms 63 screenplay headings: 61 required entries plus optional C2-41 and C2-63. The route matrix has 63 dated rows: 61 required entries plus the optional C2-28 morning observation and C2-41 alternate. C2-63 remains optional and unscheduled. The corrected 61-entry full-attendance route parser and all seven major choices pass exact-head Verify game #3287: **592/592 tests**. Current selected-path counts are **72,091 / 72,151 / 72,286** (shortest/representative/longest), with mutually exclusive attendance alternatives excluded. This is not measured runtime. C2-46 remains Ananya's client-room follow-through from C2-51, not a shared-square scene. The earlier “62 mainline visit rows” wording was inaccurate and is corrected below.
+A fresh comparison of the current screenplay headings and dated route matrix confirms 63 screenplay headings: 61 required entries plus optional C2-41 and C2-63. The route matrix has 63 dated rows: 61 required entries plus the optional C2-28 morning observation and C2-41 alternate. C2-63 remains optional and unscheduled. The corrected 61-entry full-attendance route parser and all seven major choices pass exact-head Verify game #3289: **593/593 tests**. Current selected-path counts are **72,091 / 72,151 / 72,286** (shortest/representative/longest), with mutually exclusive attendance alternatives excluded. This is not measured runtime. C2-46 remains Ananya's client-room follow-through from C2-51, not a shared-square scene. The earlier “62 mainline visit rows” wording was inaccurate and is corrected below.
 
 ---
 
@@ -2375,3 +2375,8 @@ Custom in-memory harness: **27/27**. Route estimate unchanged at **72,222 / 72,2
 - Exact-head Verify game **#3284 passed** on `b2d56cda551c32d182cea53e351ceede3906484e`: story/relationship validation, **591/591 tests**, TypeScript checking and Vite production build all succeeded. The existing large-bundle warning is non-fatal.
 - Exact route parser: **73,245 shortest / 73,305 representative / 73,440 longest** player-facing words across 61 required entries and seven major choices. These are full-attendance selected-path editorial estimates, not measured playtime.
 - PR #283 remains open, draft and unmerged. No rebase, merge, gameplay integration, Chapter Three or APK work.
+
+
+## Schedule/chronology regression gate — 29 December 2026
+
+The route matrix's 63 dated rows were compared with each screenplay scene's own provisional-window/setting metadata and the 2026 calendar. All 63 rows match; all 61 required entries have matching scene dates and correct weekdays. Added an automated regression test for this comparison. Exact-head Verify game #3289 passed on `d4789c5bcab9a7eaffa162b1faa6518bf4790433` with **593/593 tests**, story/relationship validation, TypeScript and production build. No schedule correction was required.

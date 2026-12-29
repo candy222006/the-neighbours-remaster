@@ -1,6 +1,6 @@
 ## Exact-head Chapter Two route and continuity status — 29 December 2026
 
-- PR #283 remains open, draft and unmerged at latest exact-head parser/test commit `f4f2f9cc636079ccd6d3143d79d14d2d37f03652`. Verify game **#3287 passed**: **592/592 tests**, story/relationship validation, TypeScript checking and production build succeeded.
+- PR #283 remains open, draft and unmerged at latest exact-head parser/test commit `d4789c5bcab9a7eaffa162b1faa6518bf4790433`. Verify game **#3289 passed**: **593/593 tests**, story/relationship validation, TypeScript checking and production build succeeded.
 - Corrected full-attendance selected-path count: **72,091 shortest / 72,151 representative / 72,286 longest** player-facing words across 61 required entries and seven major choices. This supersedes the earlier 72,793–73,440 estimates, which counted mutually exclusive attendance variants together.
 - The parser now selects one coherent full-attendance route: C2-01 group path, C2-12 resident-present path, C2-60 Deepa-present path, C2-66 two-or-more-resident path and C2-71 group path. It excludes their mutually exclusive single-resident/Candy-only alternatives, plus optional scenes and C2-28 morning. The representative route uses the lower median-length branch within each matched choice group; it is not a typical-playthrough estimate.
 - At 240 WPM, the shortest editorial count is approximately **5 hours**. This remains a selected-path word-count estimate, not measured runtime; a timed story-only playthrough and runtime integration have not been verified.
@@ -927,3 +927,11 @@ Corrected the missed-C2-42 path so Deepa introduces herself by her own name befo
 - C2-79's named exchange requires Ananya, Meera and Devika all to be already known and naturally present. If any one is unknown or unavailable, omit the entire named-neighbour exchange rather than staging a partial group. The café discovery and Nikhil conversation use their existing `visited-cafe` and `cafe-talked-to-nikhil` flags independently.
 - No new persistent flags or route gates were introduced.
 - Verify game #3284 passed on exact head `b2d56cda551c32d182cea53e351ceede3906484e`: **591/591 tests**, story/relationship validation, TypeScript and production build passed. Corrected full-attendance parser: **72,091 / 72,151 / 72,286** (shortest/representative/longest), 61 required entries and seven major choices. Mutually exclusive attendance variants are excluded; this is not measured playtime.
+
+
+## Schedule regression verification — 29 December 2026
+
+- Added a regression test that compares every dated route-matrix row with its screenplay scene metadata and the 2026 calendar weekday.
+- All **63 dated matrix rows** match their corresponding scene dates and correct weekdays; all **61 required entries** have parseable matching metadata. C2-28's morning and afternoon segments share the same Sunday date, while C2-41 remains the optional alternate.
+- Verify game **#3289 passed** on exact head `d4789c5bcab9a7eaffa162b1faa6518bf4790433`: **593/593 tests**, story/relationship validation, TypeScript and Vite production build succeeded.
+- No scene dates or schedule windows needed changing. This is a regression guard for future chronology edits.

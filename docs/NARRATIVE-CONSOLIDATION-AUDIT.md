@@ -1916,3 +1916,11 @@ Corrected the missed-C2-42 recovery line: Deepa now introduces herself as Deepa 
 - Corrected selected-path count on exact head `f4f2f9cc636079ccd6d3143d79d14d2d37f03652`: **72,091 shortest / 72,151 representative / 72,286 longest** across 61 required entries and seven major choices. Verify game #3287 passed with **592/592 tests**, story/relationship validation, TypeScript and production build. The count is an editorial route estimate, not measured runtime.
 - C2-46 was rechecked chronologically against C2-51, C2-77, C2-79 and C2-14. C2-51 seeds Ananya's client-room brief; C2-46 follows with the reversible chair adjustment, unresolved lighting question, offscreen paper-bridge call and separate personal exchange about Candy's room. C2-77 has an acquaintance gate and a missed-C2-46 knowledge recovery. C2-79 has a missed-both-C2-46-and-C2-77 recovery. C2-14's client-room memory appears only when C2-46 was attended. The route matrix and screenplay consistently keep this client-room arc separate from C2-19's shared-square drawings.
 - No story scene, choice, flag, schedule or route was added in this audit. Chapter Two remains the only active chapter.
+
+
+## Chapter Two chronology and schedule regression — 29 December 2026
+
+- Compared all 61 required scene dates with their route-matrix entries and verified the weekday against the 2026 calendar. All dates, weekdays and row matches are consistent; the 63 matrix rows include the two independently reachable C2-28 segments and the C2-41 alternate.
+- C2-46's professional progression was checked against C2-51, its later family follow-through in C2-77, the missed-scene context in C2-79 and its attendance-gated C2-14 callback. No knowledge leak or duplicate square-design arc was found.
+- Added an automated route-matrix/screenplay/calendar regression test. Verify game #3289 passed on exact head `d4789c5bcab9a7eaffa162b1faa6518bf4790433`: **593/593 tests**, story/relationship validation, TypeScript and Vite production build succeeded.
+- No date or story-text changes were needed in this pass. Chapter Two remains the only active story chapter.
