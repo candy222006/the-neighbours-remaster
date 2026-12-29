@@ -5450,9 +5450,9 @@ She closes the folder. There is no deadline announcement or dramatic sense of co
 
 ## C2-69 — The version the group kept
 
-**Provisional window:** Tuesday 30 June, night.
+**Provisional window:** Wednesday 1 July, afternoon.
 
-**First-meeting priority:** If Candy has not met Tara, her existing `tara-first-meeting` event at Nayak home takes priority in its valid weekday-afternoon window. C2-69 runs only after that event sets `met-tara`; if the first meeting has not occurred by this one-off Tuesday-night window, omit C2-69 rather than force a duplicate introduction. If C2-48 or C2-37 was attended, no first-meeting event is needed.  
+**First-meeting priority:** If Candy has not met Tara, her existing `tara-first-meeting` event at Nayak home takes priority in this Wednesday-afternoon window. Once it sets `met-tara`, C2-69 can follow in the same window; do not duplicate the introduction or create a second flag. If C2-48 or C2-37 was attended, no first-meeting event is needed.  
 **Location:** Nayak home.  
 **Cast:** Tara; Candy. Other music-group members are not physically present.  
 **Mainline role:** Complete the next step Tara chose in C2-48 and C2-37. Show her accepting a group solution without losing her own competitive spark or making Candy responsible for her confidence.
@@ -5509,7 +5509,7 @@ She folds the sheet again, more carefully this time. The revised marks remain vi
 
 She grins and takes the sheet towards her room. The group will play it again when they next meet. For now, Tara has accepted a shared version without pretending she never preferred her own.
 
-**Continuity and availability:** This is a follow-up to Tara's own rehearsal process, not a neighbourhood-square decision. If C2-48 or C2-37 was missed but Candy has met Tara, she supplies only the brief context needed to understand that the group has been testing a transition. C2-69 requires the existing `met-tara` acquaintance flag; if the first meeting has not occurred, let the existing first-meeting event take priority and omit C2-69 plus its C2-14 callback. Tuesday night at Nayak home is a one-off return-home window after Tara's existing Tuesday-evening café window, not a recurring night schedule, and avoids her Monday/Wednesday/Thursday-afternoon Chapter Two message window. No group member is physically present, no final performance is scheduled and no permanent music arrangement is locked.
+**Continuity and availability:** This is a follow-up to Tara's own rehearsal process, not a neighbourhood-square decision. If C2-48 or C2-37 was missed but Candy has met Tara, she supplies only the brief context needed to understand that the group has been testing a transition. C2-69 requires the existing `met-tara` acquaintance flag and uses Tara's established Wednesday-afternoon Nayak-home window, which also supports her existing Chapter Two rehearsal-message event. If the first meeting has not occurred, let `tara-first-meeting` run first in the same window, then allow C2-69; if the flag remains absent, omit C2-69 and its C2-14 callback. No one-off night schedule is needed. No group member is physically present, no final performance is scheduled and no permanent music arrangement is locked.
 
 ---
 
