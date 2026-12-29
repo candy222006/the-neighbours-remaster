@@ -442,7 +442,7 @@ test("Chapter Two route matrix is chronological and matches the closing scene wi
   const end = matrix.indexOf("**C2-04 optional window:**", start);
   const sequence = matrix.slice(start, end);
   assert.ok(!sequence.includes("\\n|"), "route rows must use real line breaks");
-  const rows = [...sequence.matchAll(/^\\| (?:Mon|Tue|Wed|Thu|Fri|Sat|Sun) (\\d{1,2}) (Jun|Jul), ([^|]+) \\|/gm)];
+  const rows = [...sequence.matchAll(/^\| (?:Mon|Tue|Wed|Thu|Fri|Sat|Sun) (\d{1,2}) (Jun|Jul), ([^|]+) \|/gm)];
   const keys = rows.map(match => {
     const day = Number(match[1]) + (match[2] === "Jul" ? 30 : 0);
     const period = match[3].trim();
