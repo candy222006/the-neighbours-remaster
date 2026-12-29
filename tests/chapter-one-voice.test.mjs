@@ -4,6 +4,7 @@ import { readFile } from 'node:fs/promises';
 import ts from 'typescript';
 
 const source = await readFile(new URL('../src/story/chapter-1.ts', import.meta.url), 'utf8');
+const screenplay = await readFile(new URL('../docs/CHAPTER-1-SCRIPT.md', import.meta.url), 'utf8');
 const javascript = ts.transpileModule(source, {
   compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
 }).outputText;
@@ -896,4 +897,24 @@ test('important Romanised Kannada meaning is clear from nearby English', () => {
 test('Chapter One keeps repeated without-constructions under control', () => {
   assert.ok((source.match(/\bwithout\b/gi) ?? []).length <= 30,
     'avoid leaning on repeated without-phrasing when a direct sentence is clearer');
+});
+
+
+test('Chapter One screenplay tea-stall voices and Kannada spelling match the runtime guide', () => {
+  const teaStart = screenplay.indexOf('## T04 — Tea stall (optional)');
+  const teaEnd = screenplay.indexOf('## T05 — Ananya near the gate', teaStart);
+  assert.ok(teaStart >= 0 && teaEnd > teaStart, 'the T04 tea-stall section must be present and bounded');
+  const tea = screenplay.slice(teaStart, teaEnd);
+  assert.doesNotMatch(tea, /\\bRegular [12]\\b/);
+  assert.match(tea, /Shankar, a retired bus conductor/i);
+  assert.match(tea, /Basavaraj, an auto-rickshaw driver/i);
+  assert.match(tea, /\\*\\*Shankar:\\*\\*/);
+  assert.match(tea, /\\*\\*Basavaraj:\\*\\*/);
+
+  const callbackStart = screenplay.indexOf('[FUTURE CALLBACK PROPOSAL');
+  const callbackEnd = screenplay.indexOf('## U05 — Closing image', callbackStart);
+  assert.ok(callbackStart >= 0 && callbackEnd > callbackStart, 'the proposal block must be present and bounded');
+  const callback = screenplay.slice(callbackStart, callbackEnd);
+  assert.match(callback, /kaleyoke aytu/i);
+  assert.doesNotMatch(callback, /\\baaytu\\b/i);
 });
