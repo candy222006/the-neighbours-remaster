@@ -1,12 +1,13 @@
 # Latest PR #371 editorial checkpoint — 29 December 2026
 
-- Editorial commit: fe4f3818f906cf09cc1f9bc99393e463048cf2cd.
-- Scene inventory: 271 → 272.
-- Choice inventory: 74 decision beats / 205 options → 71 decision beats / 197 options.
-- The reduction is from consolidating the duplicate Tuesday Ananya follow-up and three Sunday at-home family-call prompts, plus removing one Meera option whose destination did not answer its question. Meaningful personality, activity and relationship choices remain.
-- Repetitive "without" constructions in Chapter One source: 58 → 27. Key Romanised Kannada lines now carry nearby English meaning.
-- Removed-effect audit: existing Ananya, Devika, Saturday task, tea-stall and Sunday missed-introduction flags/effects are retained. The shared Sunday call keeps the four existing family memories. No save-schema or persistence code changed, and the living arrangement passage was left untouched.
-- PR #371 remains open and draft. Do not merge, rebase or mark ready. Exact-head tests, build and GitHub Actions are still pending; do not infer a pass from the earlier successful workflow on a different head.
+- Current PR #371 head: `1c258ce1306319494245cf741f9ce2d203c02295` on `avi/chapter-one-dialogue-flow-roman-kannada`. PR remains **open, draft and unmerged**.
+- Verify game **#3426 passed** on source/test head `85f01d1304793c69c8daed15cc3b3bef57b31458`: **910/910 tests**, story/relationship validation, TypeScript and Vite production build all passed. [Run #3426](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52568161933). The current head adds only two small wording refinements; exact-head verification for `1c258ce` is pending.
+- Runtime inventory: **273 unique scenes**, **76 choice-bearing beats**, **213 options**. The screenplay runtime index contains all 273 scene IDs. Static graph scan: **401 literal destinations, zero unresolved**, every scene has day/period metadata, and no backward calendar transitions.
+- Latest verified route metrics at `85f01d1`: **23,826 all-branch player-visible words**, **5,886 shortest** and **12,306 longest** flag-valid route words, and **2,291,396,029,688,070,144,000** complete flag-valid routes. These are source-derived counts, not measured playtime. The later two wording refinements may shift the word totals slightly.
+- The chronological editorial read now covers all seven days. Corrections from the latest pass: Meera's personal-photo route now shows the photograph before Candy reacts and answers his invitation to walk again; Devika's Sunday book choice no longer pre-answers the player's question; the Friday noticeboard note no longer assumes Candy has already met Ananya. Focused regression tests cover these cases.
+- Romanised Kannada, speaker attribution, first-person narration, missed introductions, callbacks and scene transitions are covered by the passing test suite. A fluent native-speaker review and timed story-only playthrough remain outstanding; no measured playtime or manual Android playability is claimed.
+- Chapter Two PR #283 remains open/draft/unmerged at `c011f771c3ce9524c4e9f5d41f9c407c9f64f9fa`; Verify game #3416 passed on that exact head.
+- Version 1 story scope remains Chapters One and Two only. No Chapter Three, free-roam integration, rebase or merge is authorised during the story gate.
 
 ---
 
