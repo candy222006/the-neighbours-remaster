@@ -712,6 +712,108 @@ export function getTaraChapterTwoEvent(
 }
 
 
+export function getIshaMainlineDesignEvent(
+  day: WorldDay,
+  period: WorldPeriod,
+  locationId: LocationId,
+  flags: string[],
+  week: number
+): CharacterArcEvent | null {
+  const key: YouthKey = 'isha-shetty';
+  if (
+    week !== 3 ||
+    day !== 'SATURDAY' ||
+    period !== 'MORNING' ||
+    locationId !== 'shetty-home' ||
+    has(flags, 'c2-60-complete') ||
+    has(flags, 'c2-60-missed')
+  ) return null;
+
+  const ishaOpening = has(flags, 'met-isha')
+    ? ''
+    : 'Isha looks up from the prints. “I’m Isha. I live here with my parents. You’re staying with your grandparents, right? I don’t think we’ve properly met.” I introduce myself. She moves the ruler aside and makes room at the table.';
+  const noticeCallback = has(flags, 'c2-22-isha-spoke')
+    ? 'Isha says the noticeboard exercise made her think about what a newcomer needs to understand quickly. This assignment is deliberately different: it is not giving instructions or explaining a neighbourhood decision.'
+    : 'Isha explains that this is a college assignment, not a neighbourhood notice. The page has to communicate an idea using type, spacing and a few geometric shapes, without photographs, illustration or an explanatory paragraph.';
+  const deepaOpening = has(flags, 'met-deepa-shetty')
+    ? 'A quiet movement comes from the veranda. Deepa comes in with a small tray and pauses when she sees the prints. “Is this the college work you were telling me about?” Isha says it is the assignment and she is still deciding what it is.'
+    : 'A quiet movement comes from the veranda. Deepa comes in with a small tray and pauses when she sees the prints. “I’m Deepa, Isha and Kabir’s mother.” I introduce myself. She says she has finished watering the pots for now and is carrying a glass back towards the kitchen. “Is this the college work you were telling me about?” Isha says it is the assignment and she is still deciding what it is.';
+  const text = [
+    ishaOpening,
+    'Isha has spread three printed designs across the dining table. Her laptop is open beside them, but the screen has gone dark. A ruler, a pencil and a small stack of scrap paper sit near her elbow. She has placed a glass of water on the far corner, well away from the prints.',
+    '“Don’t look at the left one first.”',
+    'I ask why.',
+    '“Because I already know what I don’t like about it. I want to see whether the other two say anything before I tell you what they’re supposed to say.”',
+    noticeCallback,
+    'The assignment is a one-page visual composition using only type, spacing and a few geometric shapes. Isha chose to build it around the movement of rain: the first drops, the brief pause when the roof begins to fill, and the uneven rhythm as the water runs off.',
+    'The three versions approach the same idea differently. One is orderly, with the words arranged in a clean vertical line. Another uses a broad dark shape that breaks the page in two. The third has more empty space than text, with small marks gathering near the lower edge.',
+    '“I wanted it to feel like listening from inside. You hear the rain before you look outside. Then it gets quiet for a second, and you think it has stopped. It hasn’t.”',
+    'She taps the second design. The dark shape is meant to be the roofline. The small marks below it are drops, though they could also be read as punctuation. The heading sits too close to the edge.',
+    '“Chennagide, but I know it isn’t behaving.”',
+    'A quiet movement comes from the veranda. Deepa comes in with a small tray and pauses when she sees the prints. She has finished watering the pots for now and is carrying a glass back towards the kitchen.',
+    deepaOpening,
+    '“Look. But don’t ask what it’s meant to be yet.”',
+    'Deepa studies the second print, then the third. She points to the broad dark shape.',
+    '“I read that as a roof. The little marks underneath look like rain, but they are close together. I don’t know whether that’s the feeling you wanted.”',
+    'Isha does not defend the design. She turns the print a few degrees and looks at the space between the marks.',
+    '“That’s useful. I know what it is because I made it. You only know what’s on the page.”',
+    'Deepa sets the tray down away from the paper.',
+    '“Then I won’t ask you to explain it. I can tell you what I see. You decide whether it helps.”',
+    'Isha nods. She says the preview she sent to a classmate raised a similar question, but she wants to check the actual print before changing anything. The confusion might come from the design, the small preview or the distance. She makes a note to look at the page from farther away rather than changing the marks immediately.',
+    'Isha turns the prints so I can see them without leaning over the table.',
+    'I ask whether she wants me to choose the best version.',
+    '“No. I want to know what you noticed before I explain it. That’s different.”',
+    'She asks how I would look at the three versions. I can describe the first impression, ask about the feeling she wants the viewer to have, check the page from the doorway, or decline to pretend I am the judge. The decision about what to submit remains hers.'
+  ].filter(Boolean).join('\\n\\n');
+
+  const ishaIntroductionEffects = has(flags, 'met-isha')
+    ? []
+    : effect(key, { familiarity: 1, respect: 1 }, 'Candy met Isha at the Shetty home while she was working on her independent visual-communication coursework.', 'met-isha');
+  const deepaIntroductionEffects: ChoiceEffect[] = has(flags, 'met-deepa-shetty')
+    ? []
+    : [{
+        character: 'deepa-shetty',
+        changes: { familiarity: 1, respect: 1 },
+        memory: 'Candy met Deepa at the Shetty home when she came in to look at Isha’s coursework.',
+        flag: 'met-deepa-shetty'
+      }];
+  const sharedIntroductions = [...ishaIntroductionEffects, ...deepaIntroductionEffects];
+  const deepaResponse = ' Deepa looks at the third version once more. “I like that one because I can see the pause. But I don’t know what you are trying to say, and I don’t need to. That’s your part.” Isha smiles and keeps the final decision to herself.';
+  const choices: CharacterArcChoice[] = [
+    {
+      label: 'Describe what catches your eye first, without choosing a winner.',
+      response: 'I mention the dark roofline, the scattered marks and the large quiet space, without ranking the designs. Isha asks whether that first impression matches the feeling of waiting for rain to pass. She writes down the observation, but does not treat it as an instruction.' + deepaResponse,
+      effects: [...sharedIntroductions, ...effect(key, { familiarity: 1, respect: 1 }, 'Candy described his first impression of Isha’s three coursework designs without choosing a winner.', 'c2-60-first-impression')]
+    },
+    {
+      label: 'Ask what she wants the viewer to feel before reading the words.',
+      response: 'Isha describes the brief pause between the sound of rain and the moment it starts again. Saying it aloud makes her realise that the orderly first version feels too much like a timetable. She keeps it as a reference for spacing, not as the design she will submit.' + deepaResponse,
+      effects: [...sharedIntroductions, ...effect(key, { trust: 1, respect: 1 }, 'Candy asked Isha what she wanted the viewer to feel before reading the words.', 'c2-60-emotion')]
+    },
+    {
+      label: 'Ask whether the page still makes sense from the doorway.',
+      response: 'She carries the print to the doorway and holds it at arm’s length. The small marks disappear, leaving only the roofline and heading. She decides the relationship between those two elements needs another test; she does not simply enlarge everything.' + deepaResponse,
+      effects: [...sharedIntroductions, ...effect(key, { familiarity: 1, respect: 1 }, 'Candy asked Isha to test whether the page still made sense from the doorway.', 'c2-60-doorway')]
+    },
+    {
+      label: 'Tell her you would rather not pretend to be the judge.',
+      response: 'Isha nods. “Fair. I don’t need somebody to pick the prettiest one.” She explains the idea in her own words, then notices that the third version has the most room for the pause she wants to show. She keeps the decision to herself.' + deepaResponse,
+      effects: [...sharedIntroductions, ...effect(key, { trust: 1, respect: 1 }, 'Candy declined to judge Isha’s coursework and left the final design decision with her.', 'c2-60-no-judgment')]
+    }
+  ];
+
+  return {
+    id: 'c2-60-isha-coursework',
+    character: key,
+    speaker: 'Isha',
+    title: 'A page that belongs to her',
+    locationId: 'shetty-home',
+    completeFlag: 'c2-60-complete',
+    text,
+    choices
+  };
+}
+
 export function getIshaChapterTwoEvent(
   day: WorldDay,
   period: WorldPeriod,
