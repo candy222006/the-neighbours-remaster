@@ -782,3 +782,11 @@ test('mixed Chapter One exchanges keep action in Candy POV narration and preserv
   assert.doesNotMatch(chapterOneStory['wednesday-meera-close-extra'].text, /kelavu vara|few more weeks|run into each other again/i);
   assert.match(chapterOneStory['wednesday-meera-close-extra'].text, /watch that muddy turn near the stream/i);
 });
+
+
+test('Sunday town close lets the Romanised Kannada line stand without an immediate English translation', () => {
+  const text = chapterOneStory['sunday-close-town'].text;
+  assert.match(text, /ondu uru andre angadigala patti matra alla/i);
+  assert.match(text, /Svalpa samaya kodu/i);
+  assert.doesNotMatch(text, /A town is more than a list of shops/i);
+});
