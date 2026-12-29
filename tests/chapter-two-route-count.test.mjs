@@ -587,6 +587,28 @@ test("C2-28 relays Candy's observation without giving him decision authority", (
 });
 
 
+test("C2-63 remains unscheduled because every remaining Meera home evening is occupied", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
+  const scene = sceneById(screenplay, "63");
+  for (const occupiedWindow of [
+    "C2-29 (Monday 15 June)",
+    "C2-61 (Wednesday 17 June)",
+    "C2-48 (Friday 19 June)",
+    "C2-44 (Monday 22 June)",
+    "C2-20 (Wednesday 24 June)",
+    "C2-21 (Friday 26 June)",
+    "C2-80 or its higher-priority Kiran household event (Monday 29 June)",
+    "C2-83 or its higher-priority Meera prerequisite event (Wednesday 1 July)",
+    "C2-81 (Friday 3 July)"
+  ]) {
+    assert.ok(scene.includes(occupiedWindow), "C2-63 schedule audit must include " + occupiedWindow);
+    assert.ok(matrix.includes(occupiedWindow), "route matrix must include " + occupiedWindow);
+  }
+  assert.ok(scene.includes("C2-63 optional, screenplay-only and unscheduled"));
+  assert.ok(matrix.includes("Keep C2-63 unscheduled"));
+});
+
 test("Chapter Two route matrix matches the screenplay chronology and closing scene window", () => {
   const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
