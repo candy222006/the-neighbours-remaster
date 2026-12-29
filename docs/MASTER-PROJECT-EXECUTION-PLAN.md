@@ -357,3 +357,40 @@ The first handoff after this plan is accepted is not a new feature. It is a shor
 ---
 
 **End of draft.** This plan is intended to reduce coordination overhead and turn the existing work into a sequence of finished, verifiable player-facing milestones.
+
+
+## 12. Visual quality and ownership override — 29 December 2026
+
+Candy's two supplied game-menu references establish a higher presentation target. They are references for composition, polish, character presence and animation only; do not copy their characters, logos, artwork, UI identity or proprietary assets.
+
+**The current title/loading screenshots are not accepted as the final quality level.** They show a web-page-like menu treatment and broken image placeholders. HTML/CSS may remain implementation technology, but the rendered game viewport must read as a deliberately art-directed commercial game, not a responsive website or dashboard.
+
+### Main-menu quality target
+- Canonical composition is landscape 16:9, then adapted deliberately to narrow landscape Android screens. Portrait browser screenshots are not the design target.
+- Use a full-bleed, original, richly detailed coastal-Karnataka environment with believable materials, props, lighting, depth and atmosphere.
+- Feature one established adult character as a major visual focal point, integrated into the environment at deliberate scale. A row of small profile cards is not a substitute.
+- The character should have genuine Live2D-style 2D animation or an equivalent properly authored layered rig/frame system: subtle breathing, natural blinking, small head/eye movement and hair/accessory response where the source art supports it. A flattened portrait wobble, procedural stickers or CSS scale loop is not completed character animation.
+- The menu controls should feel designed into the game composition, with a distinctive readable panel/group and clear hierarchy. Avoid generic web cards, dashboard tabs, oversized landing-page buttons and browser-like headers.
+- The title, character, environment and menu must form one coherent composition. Loading/boot presentation must share that visual identity.
+- Broken-image icons, missing logos, blank placeholders and unresolved asset paths are release-blocking visual defects. Do not conceal missing art with arbitrary stock images or more CSS decoration.
+- Preserve actual menu actions and save safety. Do not add fake Gallery/Extra/Wiki/online actions merely because a reference game has them.
+
+### Visual acceptance gate
+1. Review the complete menu in a true 16:9 game viewport and a narrow landscape-phone viewport.
+2. Verify every image, font and animation asset loads from the built/deployed runtime path, with no broken images or asset errors.
+3. Review focal character, face, silhouette, environment detail, typography, hierarchy, contrast and safe areas at actual game scale.
+4. Verify genuine authored animation and reduced-motion/low-performance fallbacks. A still image or whole-image wobble does not satisfy the rig requirement.
+5. Verify all existing menu actions, save/continue conditions, touch/focus states and offline loading.
+6. Include before/after screenshots and a short animation proof in the implementation PR. Automated tests are necessary but do not replace visual review.
+
+### Revised sequence after story completion
+Add a **title/loading visual proof** after Chapter One, Chapter Two and controlled story integration, before scaling the grandparents' home environment slice. Avi creates the original environment key art, featured-character source layers/expressions, animation source material, title/logo artwork and manifest. Mira integrates only the approved package into the existing runtime: local asset loading, composition, existing menu-state wiring, authored animation playback, responsive landscape handling, reduced-motion fallback and performance checks. Start with one character proof; OpenBone remains a candidate only until a real rig is rendered and mobile performance measured.
+
+### Immediate assignments and workload limit
+**Avi:** continue Chapter One on PR #371, then Chapter Two on PR #283. After both pass and are integrated, produce the title/loading art package and first character animation source to the quality gate above, then continue environment production. Avi owns all creative direction and visual assets.
+
+**Mira:** one small immediate technical task only — inspect the existing title/loading asset references and the build/deployment output implicated by the broken-image placeholders in Candy's screenshots. Identify and fix only a concrete path, bundling or deployment-root defect in existing local assets. Preserve current menu design and behaviour. Do not redesign UI, create/source artwork, start a renderer project or add an animation dependency. Add a focused regression check, run exact-head verification and report the cause and evidence. If no repository-side defect is reproducible, report the finding and stop. Then return to the story-first hold: no feature expansion or environment integration while Avi completes Chapters One and Two.
+
+After story integration and Avi's art handoff, Mira owns technical integration of the approved title/loading package. Then she takes the technical side of the grandparents' home spatial vertical slice. She is not being assigned visual production or an oversized parallel feature list.
+
+This override updates the menu quality standard and the immediate technical assignment; it does not change Version 1's Chapter One → Chapter Two story boundary or revive 3D free-roam.
