@@ -160,7 +160,7 @@ Historical checkpoint only: the then-current author-only recovery exclusions wer
 
 ## C2-78 acquaintance recovery — 29 December 2026
 
-If Candy missed both C2-20 and optional C2-41, C2-78 now introduces Kabir before the movable bus-stop card scene and sets the existing `met-kabir` flag/first-meeting memory. If either earlier scene was attended, no repeat introduction occurs. The recovery block is author-only and excluded from selected-path word counts.
+If Candy missed both C2-20 and optional C2-41, the existing `kabir-first-meeting` event runs first in C2-78's Saturday-afternoon window. Once it sets `met-kabir`, C2-78 follows in the same window without repeating the introduction or creating another flag. If either earlier scene was attended, no first-meeting event is needed. This priority note is author-only and excluded from selected-path word counts.
 
 ---
 
