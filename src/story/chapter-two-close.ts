@@ -80,8 +80,11 @@ export function getChapterTwoCloseEvent(
   if ((!finalMorningPassed && !finalSceneCompleted) || has(flags, 'chapter-two-complete')) return null;
 
   const notes = personalCallbacks(flags);
+  const opening = dayIndex === 28
+    ? 'Monday, 6 July. The date has moved on, but the neighbourhood has not turned into something else overnight. The three weeks were made of small things: doors opening, plans changing, people disagreeing and then carrying on with their day.'
+    : 'The final morning has passed. The date has moved on, but the neighbourhood has not turned into something else overnight. The three weeks were made of small things: doors opening, plans changing, people disagreeing and then carrying on with their day.';
   const text = [
-    'Monday, 6 July. The date has moved on, but the neighbourhood has not turned into something else overnight. The three weeks were made of small things: doors opening, plans changing, people disagreeing and then carrying on with their day.',
+    opening,
     sharedSpaceReflection(flags),
     ...notes,
     'There are still things nobody has settled. That does not make the week unfinished. The people here will keep making their own decisions tomorrow, whether I am there to see them or not.'
