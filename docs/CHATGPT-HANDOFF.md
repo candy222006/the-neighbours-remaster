@@ -1,10 +1,13 @@
 ## Latest Chapter Two handoff — 30 December 2026
 
-- PR #283 remains open, draft and unmerged. Latest source/test head: `2a1646a4c5aa2a3e146ab1e663f969d6905ed744` (Verify #3589 passed, 615/615); latest documented route matrix head: `02221d6538843ed8bef2fcbcb93f6e0de6bfeea3` (Verify #3590 passed, 615/615). A newer documentation-only PR-body/checkpoint update may follow; verify exact head before claiming it passed.
-- C2-84 is now integrated as the final personal scene. C2-14 waits for C2-84 or the end of its morning window and conditionally recalls the book only if C2-84 was attended.
-- The authored route remains 61 required entries and seven major choices, with the same 71,899 / 71,978 / 72,092 shortest/representative/longest editorial estimate. **57 required entries are still screenplay-only.** This is not full runtime integration.
+- PR #283 remains open, draft and unmerged. Latest source/test head `e53c3b525437818bda19a4ed191cd604e4e7318c` passed Verify game **#3618** with **617/617 tests**, story/relationship validation, TypeScript checking and Vite production build. [Run #3618](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52616230601).
+- The latest fully verified documentation head `8a70bedb93d684366b960a5f01f2da97cd7fdc79` passed Verify game **#3620** with **617/617 tests**, story/relationship validation, TypeScript checking and Vite production build. [Run #3620](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52616394846).
+- C2-20, C2-62, C2-78 and C2-84 are now connected to the runtime. C2-20's missed-window route is recovered at C2-78, including the same-afternoon first-meeting handoff; C2-62 is gated on C2-20 and supplies the book-location state used by C2-84; C2-14 follows C2-84 or the final morning window if it was missed.
+- Seven of the 61 required Chapter Two mainline entries are now connected to runtime. **54 required entries remain screenplay-only.** Do not describe the full 61-entry chapter as playable or complete.
+- The selected-path editorial estimate remains **71,899 / 71,978 / 72,092** shortest/representative/longest across 61 required entries and seven major choices. These are editorial counts, not measured runtime.
 - Chapter One PR #371 remains open/draft/unmerged at source/test head `67168c7da5e9e7a153323d3d16562f8e05f15cf8`; Verify #3452 passed on that exact head. Timed story-only playthrough and fluent native-speaker review remain outstanding.
-- Do not merge/rebase, start Chapter Three or unrelated gameplay integration, or build an APK during the current story-completion pass.
+- Do not merge/rebase, start Chapter Three or unrelated gameplay integration, or build an APK during the current story-completion pass. The full timed Chapter Two playthrough remains outstanding.
+
 
 ---
 
