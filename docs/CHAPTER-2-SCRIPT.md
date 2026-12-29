@@ -6316,7 +6316,7 @@ I leave with the sound of another paper fold behind me. The house is busy in its
 
 ## C2-78 — The stop on a separate card
 
-**Provisional window:** Friday 3 July, afternoon.  
+**Provisional window:** Saturday 4 July, afternoon.  
 **Location:** Shetty home.  
 **Cast:** Kabir and Candy. No other resident is required for this visit.  
 **Mainline role:** Give Kabir a small, child-led continuation of his model-town idea. He finds a way to test the stop without making the whole road depend on one fixed answer.
