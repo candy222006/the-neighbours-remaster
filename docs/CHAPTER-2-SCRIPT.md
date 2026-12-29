@@ -1050,7 +1050,7 @@ The town is beginning to feel less like a map I have to memorise and more like a
 
 **Provisional window:** Wednesday 17 June, morning.  
 **Location:** Green path, where Meera is scheduled to look for local details and natural light.  
-**Cast:** Meera when the first-meeting recovery or an earlier introduction makes her present; otherwise Candy alone.  
+**Cast:** Meera. Use the already-known greeting if Candy has met her; otherwise use the first-meeting recovery. If Meera is not actually present in the scheduled window, do not run this as a Candy-only scene; leave it unplayed and retain C2-59 as the next public first-meeting recovery.  
 **Mainline role:** Establish what a photograph can document, what it cannot prove, and why consent is separate from support for the shared-space trial. Keep the scene reachable if Candy missed Meera's first Chapter One introduction. The later editorial choice belongs to C2-47; do not resolve the final selection here.
 
 The green path is cooler than the lane. The trees hold the morning shade close to the ground, and a narrow line of rainwater runs through the channel beside the wall. A bicycle leans near the bend.
