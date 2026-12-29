@@ -789,3 +789,10 @@ The latest available Chapter One Verify attempt (#52383926022) failed when `test
 
 The live VN renderer displays a named speaker's portrait and name above the full beat text. A beat containing Candy's actions, several speakers, or third-person stage directions therefore must not be attributed to a single character as though that character were speaking the whole paragraph. The current editorial pass has corrected this mismatch across the prologue and grandparents' opening scenes, Tuesday and Wednesday introductions/follow-ups, Thursday market and Devika scenes, Friday/Saturday family and gathering beats, and Sunday family/neighbour callbacks. Named speakers are retained for direct dialogue-only beats; mixed exchanges use first-person narration with spoken lines attributed in context. Route destinations, meaningful choices, relationship effects, callback flags and missed-encounter recovery were preserved. Regression coverage was added in `tests/chapter-one-voice.test.mjs`. Exact-head CI remains pending; no compile or test pass is claimed.
 
+
+
+## Monday veranda duplicate-branch correction — 29 December 2026
+
+A focused editorial comparison found that the Monday evening choices “Ask what has changed in the neighbourhood” and “Ask about the people living nearby” led to two verbatim-identical narration scenes. The second branch now explores how neighbours help one another in practical, low-pressure ways and how newcomers become part of the lane, while the first retains the broader introduction to the area's changes and households. Both remain optional, converge on dinner and preserve the player's original choice. A regression test asserts that the branches are distinct and retain their intended subjects. Source commit: `c254a9d2eba37e1e0dacd0c326d720f938d59c78`; test commit: `370b200b6d8026874606c13bbe6fe2ba89c053ef`.
+
+The latest static inventory still finds 267 unique scene keys, no missing `next` destinations, no Kannada Unicode and no duplicate-destination choice menus. These are source scans only. The new regression and full suite have not yet run because no Actions workflow is attached to the current head.
