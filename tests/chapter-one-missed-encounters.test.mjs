@@ -473,10 +473,11 @@ test('Saturday stay-home routes do not send Candy back to the shared corner at e
 test('Saturday shared dinner conversation is route-neutral after the gathering recap', () => {
   const home = chapterOneStory['saturday-evening-home'].text;
   assert.match(home, /Ajja and Ajji fill in the morning's details/);
-  assert.match(home, /whether the morning made the neighbourhood feel more familiar/);
-  assert.match(home, /quieter than the shared corner/i);
-  assert.doesNotMatch(home, /quieter than the square/i);
-  assert.match(home, /it seems to have, though I'm still learning where I fit/i);
+  assert.match(home, /whether the lane feels a little more familiar now/);
+  assert.match(home, /By evening, dinner is simple/i);
+  assert.doesNotMatch(home, /step into a quieter house than the shared corner|quieter than the square/i);
+  assert.match(home, /I say it does, though I'm still learning where I fit/i);
+  assert.match(home, /the gathering was one busy morning/i);
   assert.doesNotMatch(home, /She asks how the gathering went|where to stand and when to speak/i);
 });
 
