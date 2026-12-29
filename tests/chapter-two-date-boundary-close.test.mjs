@@ -96,6 +96,19 @@ test('C2-20 replaces the duplicate Kabir arc slot and preserves first meetings',
   assert.ok(scheduled.some(person => person.id === 'kabir-shetty' && person.status === 'around'));
   assert.ok(scheduled.some(person => person.id === 'kiran-shetty' && person.status === 'around'));
 
+  const arcs = await loadModuleGraph('src/story/arcs/index.ts');
+  const zero = { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 };
+  const relationships = Object.fromEntries([
+    'ananya', 'meera', 'devika', 'isha-shetty', 'kabir-shetty', 'kiran-shetty',
+    'deepa-shetty', 'rohan-nayak', 'tara-nayak', 'sandeep-nayak',
+    'kavitha-nayak', 'lakshmi', 'raghav', 'nandini', 'arjun', 'ajja', 'ajji'
+  ].map(key => [key, zero]));
+  const resolved = arcs.getCharacterArcEvent(
+    'WEDNESDAY', 'EVENING', 'shetty-home', [], relationships, 3
+  );
+  assert.ok(resolved);
+  assert.equal(resolved.id, 'c2-20-kabir-model');
+
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   const resolver = await readFile(new URL('../src/story/arcs/index.ts', import.meta.url), 'utf8');
   assert.match(resolver, /getKabirMainlineEvent\(day, period, locationId, flags, week\)/);
