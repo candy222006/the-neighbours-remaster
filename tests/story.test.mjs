@@ -78,7 +78,7 @@ test('Sunday personal follow-ups deepen all three neighbour routes without leavi
     assert.deepEqual(story[scene].choices.map(choice => choice.next), targets);
     for (const target of targets) {
       assert.equal(story[target].next, 'sunday-evening-followup');
-      assert.ok(story[target].text.length > 300);
+      assert.ok(story[target].text.trim().split(/\s+/).length > 40, target + ' should remain a substantial optional follow-up');
     }
   }
 });
@@ -977,10 +977,9 @@ test('Tuesday ordered tea is visibly served before the regulars conversation', (
 });
 
 test('Tuesday Ananya introduction answers her name question in both reply options', () => {
+  const introduction = story['tuesday-ananya'];
   assert.match(introduction.text, /I’m Ananya/i);
   assert.doesNotMatch(story['tuesday-ananya-open'].text, /I’m Ananya/i, 'Ananya should not introduce herself twice in the same exchange');
-
-  const introduction = story['tuesday-ananya'];
   assert.match(introduction.text, /ninna hesaru/i);
   assert.equal(introduction.choices.length, 2);
   assert.match(introduction.choices[0].label, /\bCandy\b/i, 'Ananya should hear Candy’s name before using it');
@@ -1015,7 +1014,7 @@ test('Saturday contains a shared ensemble sequence with distinct neighbour voice
     'saturday-chat-devika'
   ]) {
     assert.equal(story[id].speaker, 'Narration', id + ' contains multiple neighbours speaking');
-    assert.match(story[id].text, /\\bI\\b/, id + ' should retain Candy’s first-person viewpoint');
+    assert.match(story[id].text, /\bI\b/, id + ' should retain Candy’s first-person viewpoint');
   }
   assert.match(story['saturday-team-ananya'].text, /roots will sit in water/i);
   assert.match(story['saturday-team-ananya'].text, /light was good ten minutes ago/i);
@@ -1364,9 +1363,9 @@ test('Friday plans are remembered and acknowledged when Saturday morning begins'
   }).outputText.replace("import type { CharacterKey, Choice, ChoiceEffect, RelationshipStats } from './types';", '');
   const progression = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
   const scenarios = [
-    { decision: 'friday-prepare', flag: 'saturday-plan-accepted', callback: 'saturday-arrival-accepted' },
-    { decision: 'friday-undecided', flag: 'saturday-plan-undecided', callback: 'saturday-arrival-undecided' },
-    { decision: 'friday-decline', flag: 'saturday-plan-declined', callback: 'saturday-arrival-reconsidered' }
+    { decision: 'friday-prepare', flag: 'saturday-plan-accepted', callback: 'saturday-arrival-accepted', acknowledgement: /You said yesterday that you might come, so I kept the spare gloves/i },
+    { decision: 'friday-undecided', flag: 'saturday-plan-undecided', callback: 'saturday-arrival-undecided', acknowledgement: /I tell her I feel like going now/i },
+    { decision: 'friday-decline', flag: 'saturday-plan-declined', callback: 'saturday-arrival-reconsidered', acknowledgement: /I thought I would rather get out of the house after all/i }
   ];
   for (const scenario of scenarios) {
     const choice = story['friday-home'].choices.find(candidate => candidate.next === scenario.decision);
@@ -1378,7 +1377,7 @@ test('Friday plans are remembered and acknowledged when Saturday morning begins'
     const callbacks = available.filter(candidate => candidate.next.startsWith('saturday-arrival-'));
     assert.deepEqual(callbacks.map(candidate => candidate.next), [scenario.callback]);
     assert.equal(story[scenario.callback].next, 'saturday-arrival');
-    assert.ok(story[scenario.callback].text.length > 250, scenario.callback + ' should acknowledge the earlier decision in a substantive scene');
+    assert.match(story[scenario.callback].text, scenario.acknowledgement, scenario.callback + ' should acknowledge the earlier decision');
   }
   const noDecision = progression.getAvailableChoices(story['saturday-morning'].choices, { flags: [] });
   assert.equal(noDecision.filter(candidate => candidate.next.startsWith('saturday-arrival-')).length, 0);
@@ -1793,13 +1792,13 @@ test('weekly NPC schedules use known places, non-overlapping time slots and beli
   }
 });
 
-test('Friday Appa call carries both closing points into a speaker-attributed response', () => {
+test('Friday Appa call carries both closing points into a first-person narration response', () => {
   const call = story['friday-call-appa'];
   const reply = story['friday-call-appa-response'];
   assert.match(call.text, /give his regards to Ajja and Ajji/i);
   assert.equal(call.next, 'friday-call-appa-response');
   assert.equal(call.choices, undefined, 'the two old replies led to the same scene and had no distinct consequence');
-  assert.equal(reply.speaker, 'Candy');
+  assert.equal(reply.speaker, 'Narration');
   assert.match(reply.text, /pass on his regards and try to enjoy the time instead of rushing/i);
   assert.equal(reply.next, 'saturday-morning');
 });
