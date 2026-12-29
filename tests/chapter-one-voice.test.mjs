@@ -566,7 +566,9 @@ test('Prologue, Tuesday and Friday family exchanges use narration for mixed dial
   assert.match(chapterOneStory['warm-reply'].text, /I give her a quick hug/i);
   assert.match(chapterOneStory['tuesday-later'].text, /I decide to stretch my legs/i);
   assert.match(chapterOneStory['friday-call-nandini'].text, /I tap the video-call icon/i);
-  assert.match(chapterOneStory['friday-nandini-course'].text, /I tell her she could try one session/i);
+  assert.match(chapterOneStory['friday-nandini-course'].text, /that sounds like a practical concern, not just nerves/i);
+  assert.doesNotMatch(chapterOneStory['friday-nandini-course'].text, /try one session before deciding/i);
+  assert.match(chapterOneStory['friday-nandini-course-plan'].text, /One session\. That sounds manageable/i);
   assert.match(chapterOneStory['friday-call-amma'].text, /I start a video call/i);
   assert.match(chapterOneStory['friday-call-appa'].text, /I tell him Ajja seems to have a list already/i);
 });
