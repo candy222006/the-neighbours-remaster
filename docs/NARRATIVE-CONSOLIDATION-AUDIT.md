@@ -1,3 +1,15 @@
+# Latest PR #371 editorial checkpoint — 29 December 2026
+
+- Editorial commit: fe4f3818f906cf09cc1f9bc99393e463048cf2cd.
+- Scene inventory: 271 → 272.
+- Choice inventory: 74 decision beats / 205 options → 71 decision beats / 197 options.
+- The reduction is from consolidating the duplicate Tuesday Ananya follow-up and three Sunday at-home family-call prompts, plus removing one Meera option whose destination did not answer its question. Meaningful personality, activity and relationship choices remain.
+- Repetitive "without" constructions in Chapter One source: 58 → 27. Key Romanised Kannada lines now carry nearby English meaning.
+- Removed-effect audit: existing Ananya, Devika, Saturday task, tea-stall and Sunday missed-introduction flags/effects are retained. The shared Sunday call keeps the four existing family memories. No save-schema or persistence code changed, and the living arrangement passage was left untouched.
+- PR #371 remains open and draft. Do not merge, rebase or mark ready. Exact-head tests, build and GitHub Actions are still pending; do not infer a pass from the earlier successful workflow on a different head.
+
+---
+
 ## Chapter Three consolidation and schedule reconciliation — 27 December 2026
 
 Chapter Three's master screenplay now contains approximately **17,628 words** by mechanical count. The 13 designated main-story scene sections contain approximately **11,000 words** by the same count. These are all-branch screenplay counts including choice text and stage directions, not a player-facing shortest-route count or playtime result.
