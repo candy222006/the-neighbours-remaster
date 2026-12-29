@@ -872,3 +872,20 @@ test("C2-36 remains the day-before preparation scene for the 27 June trial", () 
   assert.ok(preparation.includes("tomorrow's temporary trial"));
   assert.ok(preparation.includes("The Saturday trial proceeds whether Candy attends or not."));
 });
+
+
+test("C2-43 uses Chapter One's real Devika introduction and no obsolete tea-stall fallback", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const chapterOne = readFileSync("src/story/chapter-1.ts", "utf8");
+  const scene = sceneById(screenplay, "43");
+  const introStart = chapterOne.indexOf("'thursday-devika-intro': {");
+  assert.ok(introStart >= 0, "Chapter One must contain Devika's market introduction");
+  const intro = chapterOne.slice(introStart, chapterOne.indexOf("\n  },", introStart));
+  assert.ok(intro.includes("enterFlags: ['met-devika']"));
+  assert.ok(intro.includes("day: 'THURSDAY'"));
+  assert.ok(intro.includes("period: 'MORNING'"));
+  assert.ok(scene.includes("Chapter One's mandatory Thursday 11 June 2026 market-folder encounter"));
+  assert.ok(scene.includes("Both folder-return choices converge on `thursday-devika-intro`"));
+  assert.ok(scene.includes("This Thursday 18 June home visit remains gated by `met-devika`"));
+  assert.ok(!scene.includes("Wednesday 17 June evening tea-stall recovery"));
+});
