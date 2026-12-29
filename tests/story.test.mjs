@@ -2232,6 +2232,7 @@ test('Wednesday evening does not repeat the same settling-in advice in consecuti
   assert.match(earlier.text, /Uru nidhanavagi parichaya agutte/i);
   assert.equal(earlier.next, 'wednesday-quiet');
   assert.match(followup.text, /Coffee beka/i);
+  assert.match(followup.text, /I just made some/i);
   assert.doesNotMatch(followup.text, /nidhanavagi uru parichaya agutte/i);
 });
 
