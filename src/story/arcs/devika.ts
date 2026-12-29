@@ -201,6 +201,94 @@ export function getDevikaArcEvent(
 }
 
 
+export function getDevikaMainlineEvent(
+  day: WorldDay,
+  period: WorldPeriod,
+  locationId: LocationId,
+  flags: string[],
+  week: number
+): DevikaArcEvent | null {
+  const has = (flag: string) => flags.includes(flag);
+  if (
+    week !== 2 ||
+    day !== 'THURSDAY' ||
+    period !== 'EVENING' ||
+    locationId !== 'devika-home' ||
+    !has('met-devika') ||
+    has('c2-43-complete') ||
+    has('c2-43-missed')
+  ) return null;
+
+  const text = [
+    'Devika has a draft open on her tablet. It is shorter than the first version, with three headings: access, upkeep and decisions. A second page contains a few notes from a conversation with residents who are trying to understand what the temporary layout means for them.',
+    '“I have tried to keep the document to things residents can actually agree to. It does not decide who is allowed to sit on a bench. It says what is being tried, how a concern can be raised and when the residents might look at the arrangement again.”',
+    'She scrolls down. There is a sentence about contributions. She has crossed out a line that made the shared-space arrangement sound compulsory.',
+    '“If people agree to share a small cost, the agreement should say what happens when someone cannot contribute that month. It should not pretend that everyone has the same income or the same availability.”',
+    'She says she is not trying to turn a temporary layout trial into a legal document. She wants the wording to be plain enough that a resident can understand what is being asked without needing to interpret a hidden obligation.',
+    'She reads one sentence aloud: “Residents will keep the square clear and make sure the shared area is maintained.”',
+    '“It sounds reasonable. But what does it ask someone to do? Does it mean not leaving things in the walking route? Does it mean every household has to take a turn? Does it mean a person who notices a loose paving stone is expected to repair it?”',
+    'She replaces it with a narrower sentence: “Please keep the marked walking route clear. If you notice a maintenance concern, report it through the agreed channel. No resident is expected to carry out repairs.”',
+    'She pauses at the last phrase.',
+    '“I want to keep that sentence. Not because I think people are careless. Because people are often generous, and a vague request can make generosity feel like a duty.”',
+    'She has also written a note about exceptions. A resident has asked whether a household that is away for a week could be excused from any future shared maintenance task. Another resident wondered whether that would make a later arrangement unfair to people who remain nearby.',
+    'Devika says the residents have not agreed to a general maintenance rota. The plant-watering sheet from the planting morning is a separate, limited arrangement: it covers the volunteered watering days, not repairs or wider upkeep of the square. The residents are discussing a temporary layout and a possible way to raise concerns; they have not accepted a broader maintenance schedule.',
+    '“An exception is not a loophole if the arrangement was never compulsory.”',
+    'She wants to avoid writing rules for a system that does not exist. At the same time, she does not want to dismiss the underlying concern. If the residents later agree to a small shared task, they will need to decide what happens when someone is away or unable to help.',
+    'She asks what the draft should make clear first. I look at the page again. The wording should protect people from being quietly assigned a responsibility, but it should also be useful to someone who arrives halfway through the afternoon and needs to know where to walk.',
+    'She listens without turning the conversation into a legal lecture. The residents have not agreed to maintain the square as a group. The current trial is about a temporary layout, a clear walking route and a way to raise concerns. The paper should not turn that into a promise to repair anything.',
+    'She scrolls back to the first page. The draft now says what is being tested, what residents can do if they notice a concern, and what has not been agreed. It does not name a coordinator, promise a contact response time or set a review date that the residents have not chosen.',
+    'She asks me to read the document as if I have missed every earlier conversation. I understand that the bench position is temporary, the walking route should remain clear, and residents have not agreed to maintain the square as a group.',
+    'I still do not know who will receive comments. Devika agrees that this is a real gap. She will not fill it with her own name just because she wrote the draft.',
+    '“A document can say what is known. It should also be honest about what is still undecided.”',
+    'She saves the revised version. She will send the wording to the residents who are reviewing the trial, but she does not announce it as a final agreement. The residents still own the decision. Devika’s contribution is to make the options and limits understandable.',
+    'A second note beside the tablet raises a practical question: can someone set a bag down beside the bench while waiting for another person? Devika says the answer depends on whether the bag blocks the marked route. A broad instruction to keep the whole area clear could make people think nobody is allowed to pause; a blanket permission could ignore the person trying to pass.',
+    'She adds one short note for the residents reviewing the layout: the temporary route must be visible enough for someone arriving halfway through the afternoon to understand where to pass. A bicycle left beside the wall raises the same practical question, so she records it as something to assess in the actual space rather than answering from the wording alone. The draft can clarify the principle, but the line on the ground must make it usable.',
+    'The conversation turns briefly to her own evening. She has other work to finish and does not intend to spend the whole night revising a document for a trial that is still changing.',
+    '“Are you satisfied enough to let the residents read it?”',
+    '“Satisfied enough to let people read it. Not so satisfied that I think it cannot change.”',
+    'She closes the tablet and asks whether I want tea. The draft can wait until the next conversation.',
+    'The scene ends with a document that is clearer but not final. Devika has not become the neighbourhood’s lawyer, secretary or permanent coordinator. She has made the current question easier to discuss.'
+  ].join('\\n\\n');
+
+  const sharedFlags: ChoiceEffect[] = [
+    { flag: 'c2-devika-agreement-complete' },
+    { flag: 'c2-devika-exception-complete' }
+  ];
+  const options: CharacterArcChoice[] = [
+    {
+      label: 'Keep the exception visible rather than hiding it in a footnote.',
+      response: '“If people cannot contribute every time, they should know that before they agree. The exception should be part of the explanation, not something people have to ask permission to use.” Devika adds a plain sentence that any future voluntary arrangement needs a way for people to say they are unavailable without being treated as unreliable.',
+      effects: [...effect({ trust: 1, respect: 1 }, 'Candy asked Devika to keep exceptions visible and explain that future voluntary contributions can be declined.', 'c2-devika-clear'), ...sharedFlags]
+    },
+    {
+      label: 'Separate the current trial from any future maintenance agreement.',
+      response: '“They are testing the layout now. The plant-watering sheet does not mean they have agreed to a maintenance rota.” Devika moves the contribution paragraph into a separate section marked as not part of the current trial.',
+      effects: [...effect({ familiarity: 1, respect: 1 }, 'Candy asked Devika to separate the current layout trial from any future maintenance agreement.', 'c2-devika-sequence'), ...sharedFlags]
+    },
+    {
+      label: 'Keep the document short enough that people will actually read it.',
+      response: '“Brevity is useful only if it does not conceal a real obligation.” Devika removes repeated wording but keeps the sentence that protects people from being assigned repairs.',
+      effects: [...effect({ familiarity: 1, respect: 1 }, 'Candy supported concise wording that keeps real obligations explicit.', 'c2-devika-plain'), ...sharedFlags]
+    },
+    {
+      label: 'Ask whether a task-based arrangement would be easier to swap.',
+      response: '“That could work later. But we should not design a rota before the residents decide they want one.” Devika writes the idea in a separate note for a future discussion, not in the current trial notice.',
+      effects: [...effect({ trust: 1, respect: 1 }, 'Candy suggested a task-based arrangement as a possible future option, without treating it as an agreed rota.', 'c2-devika-task-swap'), ...sharedFlags]
+    }
+  ];
+
+  return {
+    id: 'c2-43-devika-agreement-boundary',
+    character: 'devika',
+    speaker: 'Devika',
+    title: 'What an agreement can actually promise',
+    locationId: 'devika-home',
+    completeFlag: 'c2-43-complete',
+    text,
+    choices: options
+  };
+}
+
 export function getDevikaChapterTwoEvent(
   day: WorldDay,
   period: WorldPeriod,
