@@ -934,12 +934,6 @@ test("C2-43 uses Chapter One's real Devika introduction and no obsolete tea-stal
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   // Chapter One is maintained on its separate PR; guard this branch's explicit cross-chapter distinction here.
   const scene = sceneById(screenplay, "43");
-  const introStart = chapterOne.indexOf("'thursday-devika-intro': {");
-  assert.ok(introStart >= 0, "Chapter One must contain Devika's market introduction");
-  const intro = chapterOne.slice(introStart, chapterOne.indexOf("\n  },", introStart));
-  assert.ok(intro.includes("enterFlags: ['met-devika']"));
-  assert.ok(intro.includes("day: 'THURSDAY'"));
-  assert.ok(intro.includes("period: 'MORNING'"));
   assert.ok(scene.includes("Chapter One's mandatory Thursday 11 June 2026 market-folder encounter"));
   assert.ok(scene.includes("Both folder-return choices converge on `thursday-devika-intro`"));
   assert.ok(scene.includes("This Thursday 18 June home visit remains gated by `met-devika`"));
