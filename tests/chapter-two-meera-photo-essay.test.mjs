@@ -129,6 +129,11 @@ test('the integrated resolver preserves Meera’s existing arc priority and expo
   assert.equal(home.id, 'c2-meera-photo-essay');
 
   const existing = arcs.getCharacterArcEvent('TUESDAY', 'EVENING', 'tea', ['met-meera', 'meera-arc-1-complete'], relationships, 2);
-  assert.ok(existing);
-  assert.equal(existing.id, 'meera-arc-consent');
+  assert.equal(existing, null, 'the legacy consent prompt is replaced by C2-47');
+
+  const mainline = arcs.getCharacterArcEvent(
+    'FRIDAY', 'MORNING', 'green-path', ['met-meera', 'meera-arc-1-complete'], relationships, 3
+  );
+  assert.ok(mainline);
+  assert.equal(mainline.id, 'c2-47-meera-photo-consent');
 });
