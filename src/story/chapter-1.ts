@@ -577,7 +577,7 @@ export const chapterOneStory: Story = {
     day: 'WEDNESDAY',
     period: 'MORNING',
     next: 'wednesday-path',
-    text: 'hasiru dari hididu hogu. kereya kade hoguva modalu ondu chikka dari barutte. alli shanti agirutte. (Take the green path. There’s a small lane before the route towards the lake. It’s quiet there.)'
+    text: 'hasiru dari hididu hogu. kereya kade hoguva modalu ondu chikka dari barutte. alli shanti agirutte. I follow the green path. A small lane branches off before the route towards the lake, and it is quiet there.'
   },
   'wednesday-path': {
     speaker: 'Narration',
@@ -977,7 +977,7 @@ export const chapterOneStory: Story = {
     background: 'afternoon-lane',
     day: 'FRIDAY',
     period: 'AFTERNOON',
-    text: "At the neighbourhood corner, someone has pinned a fresh notice beneath the shade tree. Saturday morning: a small clean-up and planting activity, followed by tea. Residents are asked to bring gloves if they have them. A handwritten note at the bottom says, “bandare saaku. kelasa hanchikolloona.” (Just come if you can. We’ll share the work.) I read the notice twice. There is no long list of instructions, only a time, a few practical requests and a phone number for anyone who needs to borrow tools. Someone has drawn a small leaf in the corner. A woman stops beside me and asks whether I am coming. I say I am not sure yet. She nods and tells me that people usually arrive late, so I should not worry about being exactly on time. Then she points to the line about gloves. “If you do not have any, there are extra pairs. Just do not take the ones with the holes.”",
+    text: "At the neighbourhood corner, someone has pinned a fresh notice beneath the shade tree. Saturday morning: a small clean-up and planting activity, followed by tea. Residents are asked to bring gloves if they have them. A handwritten note at the bottom says, “bandare saaku. kelasa hanchikolloona.” I read the notice twice. The invitation is simple: come if you can, and the residents will share the work. There is no long list of instructions, only a time, a few practical requests and a phone number for anyone who needs to borrow tools. Someone has drawn a small leaf in the corner. A woman stops beside me and asks whether I am coming. I say I am not sure yet. She nods and tells me that people usually arrive late, so I should not worry about being exactly on time. Then she points to the line about gloves. “If you do not have any, there are extra pairs. Just do not take the ones with the holes.”",
     choices: [
       { label: 'Read the details and consider joining.', next: 'friday-notice-read' },
       { label: 'Take a quick look and head home.', next: 'friday-home' }
@@ -1197,7 +1197,7 @@ export const chapterOneStory: Story = {
     background: 'town-square',
     day: 'SATURDAY',
     period: 'MORNING',
-    text: "'ee hesarugalannu sariyagi antisu. illadiddare yaradaru tulasige badanekaayi anta hesaridtaare.' (Stick these labels on properly. Otherwise someone will call a tulsi plant an aubergine.) Ananya checks the list while I sort the small pots. 'ninna ajji helidru ninu sahaya maadtiiya anta. Thanks for coming.'",
+    text: "'ee hesarugalannu sariyagi antisu. illadiddare yaradaru tulasige badanekaayi anta hesaridtaare.' Ananya checks the list while I sort the small pots. The warning makes me look twice at the labels before I stick them down. 'ninna ajji helidru ninu sahaya maadtiiya anta. Thanks for coming.'",
     choices: [
       { label: 'Continue the task with Ananya.', next: 'saturday-team' },
       { label: 'Stay for a more personal conversation.', next: 'saturday-ananya-personal' }
@@ -1219,7 +1219,7 @@ export const chapterOneStory: Story = {
     background: 'town-square',
     day: 'SATURDAY',
     period: 'MORNING',
-    text: "'ee hesarugalanna omme check maadtiya? eradu manegala address onde tara kanstide.' (Could you check these names once? Two house addresses look similar.) Devika hands me the sheet. 'Nothing complicated. Just making sure the plants go to the people who asked for them.'",
+    text: "'ee hesarugalanna omme check maadtiya? eradu manegala address onde tara kanstide.' Devika hands me the sheet. I compare the names and addresses before passing the page back. 'Nothing complicated. Just making sure the plants go to the people who asked for them.'",
     choices: [
       { label: 'Continue the task with Devika.', next: 'saturday-team' },
       { label: 'Stay for a more personal conversation.', next: 'saturday-devika-personal' }
@@ -1450,7 +1450,7 @@ export const chapterOneStory: Story = {
     day: 'SUNDAY',
     period: 'EVENING',
     next: 'sunday-end',
-    text: "'adu olleyadu. ellarannuu onde dinadalli tilkollooke agalla. nidhanavagi agutte.' Ajji smiles and asks whether I want coffee. (That’s good. You can’t get to know everyone in one day. It happens gradually.)"
+    text: "'adu olleyadu. ellarannuu onde dinadalli tilkollooke agalla. nidhanavagi agutte.' Ajji says there is no need to get to know everyone in one day; it happens gradually. She smiles and asks whether I want coffee."
   },
   'sunday-close-quiet': {
     speaker: "Srinivasa",
