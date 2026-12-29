@@ -40,6 +40,29 @@ test('C2-14 follows C2-84 or the final Monday-morning window, and only once', as
   assert.equal(close.getChapterTwoCloseEvent(28, ['chapter-two-complete'], 1), null);
 });
 
+test('C2-84 is a non-time-consuming final scene with the correct book location', async () => {
+  const finalScene = await loadModuleGraph('src/story/chapter-two-final-scene.ts');
+  assert.equal(finalScene.getChapterTwoFinalSceneEvent(27, 0, 'home', []), null);
+  assert.equal(finalScene.getChapterTwoFinalSceneEvent(28, 1, 'home', []), null);
+  assert.equal(finalScene.getChapterTwoFinalSceneEvent(28, 0, 'market', []), null);
+
+  const missedMidpoint = finalScene.getChapterTwoFinalSceneEvent(28, 0, 'home', []);
+  assert.ok(missedMidpoint);
+  assert.equal(missedMidpoint.completeFlag, 'c2-84-complete');
+  assert.match(missedMidpoint.text, /the bag where I left it after arriving/);
+  assert.doesNotMatch(missedMidpoint.text, /Ajja’s story about how I used to bring the book packed/);
+
+  const attendedMidpoint = finalScene.getChapterTwoFinalSceneEvent(28, 0, 'home', ['c2-62-complete']);
+  assert.ok(attendedMidpoint);
+  assert.match(attendedMidpoint.text, /the drawer where I put it after the family conversation/);
+  assert.match(attendedMidpoint.text, /Ajja’s story about how I used to bring the book packed/);
+
+  assert.equal(finalScene.getChapterTwoFinalSceneEvent(28, 0, 'home', ['c2-84-complete']), null);
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /getChapterTwoFinalSceneEvent\(/);
+  assert.match(main, /openPersonalActivity\(chapterTwoFinalScene, false\)/);
+});
+
 test('the close reflects the shared-space trial only when Candy completed it', async () => {
   const close = await loadModuleGraph('src/story/chapter-two-close.ts');
   const attended = close.getChapterTwoCloseEvent(28, ['c2-shared-space-2-complete', 'c2-trial-shade'], 1);
