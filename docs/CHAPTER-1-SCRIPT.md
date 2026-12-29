@@ -1945,7 +1945,7 @@ A fresh source scan finds only three menus with multiple choices sharing a desti
 
 ## Current Chapter One source-level word count — 29 December 2026
 
-The latest independent source calculation at head d132432dd836492576f201e8cc16fc3999fa96ee reports **23,368 all-branch player-visible words**, **5,721 words on the shortest flag-valid route (91 beats)** and **11,881 words on the longest flag-valid route**. The graph contains 2,771,278,344,478,457,856,000 complete flag-valid routes. These are static source measurements using the same visible-choice, flag, entry-flag, choice-effect and fallback rules as the route-metrics test; they are not executed test output or measured playtime. The older 23,866 / 9,338 figures are superseded.
+The latest independent source calculation at head ee9343c30e118aca94a046bb85ff251c3aee9cc5 reports **23,368 all-branch player-visible words**, **5,721 words on the shortest flag-valid route (91 beats)** and **11,881 words on the longest flag-valid route**. The graph contains 2,771,278,344,478,457,856,000 complete flag-valid routes. These are static source measurements using the same visible-choice, flag, entry-flag, choice-effect and fallback rules as the route-metrics test; they are not executed test output or measured playtime. The older 23,866 / 9,338 figures are superseded.
 
 
 ## Route-metric verification correction — 29 December 2026
