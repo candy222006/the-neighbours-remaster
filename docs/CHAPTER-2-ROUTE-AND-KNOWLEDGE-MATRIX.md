@@ -918,3 +918,12 @@ Route count remains **72,222 / 72,273 / 72,424**. The in-memory regression harne
 ## C2-60 Deepa first-meeting recovery clarification — 29 December 2026
 
 Corrected the missed-C2-42 path so Deepa introduces herself by her own name before joining Isha's coursework conversation: “I'm Deepa, Isha and Kabir's mother.” The previous wording incorrectly identified her only by her relationship to the children. The existing `met-deepa-shetty` flag and first-meeting memory remain unchanged; no new route, scene, schedule or flag was added. Regression coverage asserts the exact introduction.
+
+
+## C2-60 / C2-71 / C2-79 attendance and knowledge gates — 29 December 2026
+
+- C2-60's Deepa first-meeting recovery sets the existing `met-deepa-shetty` flag and first-meeting memory only if Deepa is actually present. If absent, omit her entrance, tray, dialogue and recovery; Isha's own scene and player choice continue without claiming Deepa saw the work.
+- C2-71 uses three mutually exclusive presence paths: two-or-more known/present residents (full discussion), exactly one known/present resident (one named resident reports the already-reached temporary decision), or no eligible resident (Candy-only observation). C2-28 outcome descriptions remain visible-state descriptions. The C2-28 observation callback is not used on the no-resident path.
+- C2-79's named exchange requires Ananya, Meera and Devika all to be already known and naturally present. If any one is unknown or unavailable, omit the entire named-neighbour exchange rather than staging a partial group. The café discovery and Nikhil conversation use their existing `visited-cafe` and `cafe-talked-to-nikhil` flags independently.
+- No new persistent flags or route gates were introduced.
+- Verify game #3284 passed on exact head `b2d56cda551c32d182cea53e351ceede3906484e`: **591/591 tests**, story/relationship validation, TypeScript and production build passed. Route parser: **73,245 / 73,305 / 73,440** (shortest/representative/longest), 61 required entries and seven major choices; selected-path estimate, not measured playtime.

@@ -3341,3 +3341,12 @@ Exact-source route parser rerun after this author-only continuity change remains
 - Exact-head Verify game **#3258 passed** on `d089253a84d9d2c52d551806ae612d53dfadab20`: **586/586 tests**, story/relationship validation, TypeScript checking and Vite production build all succeeded.
 - Fresh full-attendance Chapter Two route-parser output on that exact head: **72,793 shortest / 72,832 representative / 72,979 longest player-facing words** across 61 required entries and seven major choices. At 240 WPM, the shortest estimate is about **5 h 03 min**. This is a selected-path editorial estimate, not measured playtime or proof of runtime integration. The representative path remains a lower-median branch selection, not a typical-playthrough estimate.
 - PR #283 remains open, draft and unmerged. No rebase, merge, runtime integration or APK work. Chapter Two story/continuity/route-accessibility review continues; Chapter Three remains out of scope.
+
+
+## Current exact-head checkpoint — 29 December 2026
+
+- Chapter Two PR #283 branch head: `b2d56cda551c32d182cea53e351ceede3906484e`. PR remains open, draft, unmerged and based on `main`; no rebase or merge.
+- Latest exact-head Verify game **#3284** passed: story/relationship validation, **591/591 tests**, TypeScript checking and Vite production build all succeeded. Existing large-bundle warning is non-fatal.
+- Route parser: **73,245 shortest / 73,305 representative / 73,440 longest** player-facing words across 61 required entries and seven major choices. These are full-attendance selected-path estimates, not measured playtime.
+- Latest continuity work: C2-60 Deepa-presence gating; C2-71 explicit group/single/Candy-only paths with named single-resident dialogue; C2-79 full-trio attendance wording aligned with its gate. No new flags, scenes, major choices or systems.
+- Continue the Chapter Two story, continuity and route-accessibility audit. Version 1 remains Chapters One and Two only. Do not begin free-roam integration, Chapter Three, Mira systems review, merge/rebase or APK work until both chapter gates are complete.

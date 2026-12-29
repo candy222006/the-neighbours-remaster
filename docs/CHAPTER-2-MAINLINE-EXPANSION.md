@@ -2364,3 +2364,14 @@ Custom in-memory harness: **27/27**. Route estimate unchanged at **72,222 / 72,2
 - Exact-head Verify game **#3258 passed** on `d089253a84d9d2c52d551806ae612d53dfadab20`: **586/586 tests**, story/relationship validation, TypeScript checking and Vite production build all succeeded.
 - Fresh full-attendance Chapter Two route-parser output on that exact head: **72,793 shortest / 72,832 representative / 72,979 longest player-facing words** across 61 required entries and seven major choices. At 240 WPM, the shortest estimate is about **5 h 03 min**. This is a selected-path editorial estimate, not measured playtime or proof of runtime integration. The representative path remains a lower-median branch selection, not a typical-playthrough estimate.
 - PR #283 remains open, draft and unmerged. No rebase, merge, runtime integration or APK work. Chapter Two story/continuity/route-accessibility review continues; Chapter Three remains out of scope.
+
+
+## C2-60 / C2-71 / C2-79 attendance-path closure — 29 December 2026
+
+- **C2-60:** Deepa's entrance, first-meeting recovery and feedback now occur only on the path where she is actually present. Isha's choice remains available whether Deepa is present or absent; the absent path does not claim Deepa saw or commented on the coursework.
+- **C2-71:** The ending now has explicit group (two or more eligible residents), single-resident and Candy-only paths. The single-resident path has named dialogue for Ananya, Meera, Devika or Deepa; the no-resident path observes only the visible arrangement and does not claim Candy heard a decision. The C2-28 observation callback is restricted to resident-present paths, and the four C2-28 outcome descriptions state visible changes rather than unconditional group decisions.
+- **C2-79:** The all-three-known-and-present gate now matches the player-facing exchange. If any one of Ananya, Meera or Devika is unknown or unavailable, the named-neighbour exchange is omitted; the café visit and Nikhil exchange remain. No partial or unacquainted gathering is implied.
+- No new scene, major choice, resident, location, flag, schedule, system, romance milestone or Candy responsibility was added.
+- Exact-head Verify game **#3284 passed** on `b2d56cda551c32d182cea53e351ceede3906484e`: story/relationship validation, **591/591 tests**, TypeScript checking and Vite production build all succeeded. The existing large-bundle warning is non-fatal.
+- Exact route parser: **73,245 shortest / 73,305 representative / 73,440 longest** player-facing words across 61 required entries and seven major choices. These are full-attendance selected-path editorial estimates, not measured playtime.
+- PR #283 remains open, draft and unmerged. No rebase, merge, gameplay integration, Chapter Three or APK work.
