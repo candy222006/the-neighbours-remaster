@@ -693,3 +693,8 @@ Verify #2920 passed on `62b74c2`: 732/732 tests, story/relationship validation, 
 ## C2-57 family-call checkpoint — 28 December 2026
 
 Consolidated 598 characters of repeated course-decision and house-responsibility explanation. Nandini still owns her course decision; Amma's reassurance that Candy need not take charge of the grandparents' house remains. The call's emotional progression and independent family lives are preserved. Latest screenplay commit: `10f79ddf0aeb2ad049841048880db8decce6e172`; exact-head validation and route recount pending.
+
+
+### C2-43 plant-watering / maintenance continuity — 30 December 2026
+
+Clarified that Chapter One's provisional watering sheet covers volunteered plant-watering days only. It is separate from the general maintenance rota that residents have not agreed to in C2-43, and it does not assign repairs or wider upkeep of the square. C2-43's exception discussion concerns a possible future voluntary maintenance arrangement. Regression coverage added; no choice, route, flag or schedule changed.
