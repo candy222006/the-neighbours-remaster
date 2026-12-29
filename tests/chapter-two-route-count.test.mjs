@@ -522,3 +522,17 @@ test("C2-01 single-resident path never invents absent neighbours or group agreem
   assert.ok(!scene.includes("If an eligible resident led the scene: The residents continue talking after the choice."));
   assert.ok(!scene.includes("Someone asks whether the bench needs to move immediately; the group agrees"));
 });
+
+
+test("C2-66 group follow-through is gated and has a self-contained single-resident path", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene = sceneById(screenplay, "66");
+  assert.ok(scene.includes("The following full discussion is used only when at least two of the named residents are both known to Candy and actually present."));
+  assert.ok(scene.includes("If exactly one is present, omit the group discussion and use the single-resident version below."));
+  assert.ok(scene.includes("**Exactly one eligible resident present:**"));
+  assert.ok(scene.includes("Use only the sentence belonging to the person actually present."));
+  assert.ok(scene.includes("**No eligible resident present:** Keep the scene Candy-only."));
+  assert.ok(scene.includes("If Ananya is present, she asks whether the bench needs to move again today."));
+  assert.ok(scene.includes("If Devika is present, she raises whether the notice should say how long the arrangement will remain"));
+  assert.ok(!scene.includes("Ananya asks whether the bench needs to move again today. Nobody thinks it does."));
+});
