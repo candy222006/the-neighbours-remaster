@@ -1,6 +1,6 @@
 # Chapter Two — The Shape of Ordinary Days
 
-**Status:** Script draft for production review; partially implemented and not locked canon. The shared-space opening/trial, two optional Shetty-household scenes, Ajji's veranda callback, Meera's photo-essay scene, Devika's plain-language agreement, Kabir's model-town scene and Rohan's second game-night scene now have runtime implementations; C2-13's independent callbacks and the C2-14 date-boundary close are now implemented and merged.  
+**Status:** Expanded Chapter Two screenplay under story review; not locked canon and not yet integrated as a complete 61-entry runtime route. Existing runtime anchors and legacy optional events remain in the game, but the expanded screenplay's later scenes, runtime route/attendance handling and C2-84-before-C2-14 close ordering still require the later controlled integration phase. PR #283 remains open, draft and unmerged. This story-only branch makes no runtime or APK claim.  
 **Campaign window:** Monday 15 June–Monday 6 July 2026 (three weeks).  
 **Perspective:** First-person Candy POV.  
 **Primary thread:** Residents negotiate a practical, sustainable way to care for the shared square and green path.  
