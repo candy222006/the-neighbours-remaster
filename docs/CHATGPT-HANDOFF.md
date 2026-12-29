@@ -5,12 +5,12 @@
 ## Current exact-head story checkpoint — 29 December 2026
 
 ### Chapter One
-- PR #371 remains **open, draft and unmerged** on `avi/chapter-one-dialogue-flow-roman-kannada`. Latest source/test checkpoint: `1c258ce1306319494245cf741f9ce2d203c02295`; the most recent documentation refresh is separate.
-- Verify game **#3426 passed** on source/test head `85f01d1304793c69c8daed15cc3b3bef57b31458`: **910/910 tests**, story/relationship validation, TypeScript and Vite production build. [Run #3426](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52568161933). The current source checkpoint adds two wording-only refinements after that pass; a new exact-head run is required before claiming the latest head verified.
+- PR #371 remains **open, draft and unmerged** on `avi/chapter-one-dialogue-flow-roman-kannada`. Latest source/test head: `1c258ce1306319494245cf741f9ce2d203c02295`; subsequent commits on the branch are documentation-only.
+- Verify game **#3427 passed on the exact source/test head**: **910/910 tests**, story/relationship validation, TypeScript and Vite production build. [Run #3427](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52568279952).
 - Runtime inventory: **273 unique scenes**, **76 choice-bearing beats**, **213 options**. All 273 runtime IDs appear in the screenplay crosswalk. Static graph scan: **401 literal destinations, zero unresolved**, all scenes have day/period metadata, no backward calendar transitions.
-- Latest verified route metrics at `85f01d1`: **23,826 all-branch player-visible words**, **5,886 shortest** and **12,306 longest** flag-valid route words, and **2,291,396,029,688,070,144,000** complete flag-valid routes. These are source-derived counts, not measured playtime; the two later wording refinements may shift totals slightly.
-- The chronological editorial read covers all seven days. Recent corrections: Meera's personal-photo branch now shows the photograph before Candy reacts and acknowledges the optional second-walk invitation; Devika's Sunday book prompt no longer pre-answers the player's question; the Friday noticeboard note no longer assumes Candy has already met Ananya. Focused regression coverage was added.
-- Romanised Kannada, speaker attribution, first-person narration, missed introductions, callbacks and scene transitions are covered by the passing suite. A fluent native-speaker review and timed story-only playthrough remain outstanding. No measured runtime or manual Android playability is claimed.
+- Exact selected-path parser output: **23,828 all-branch player-visible words**, **5,886 shortest** and **12,308 longest** flag-valid route words, and **2,291,396,029,688,070,144,000** complete flag-valid routes. These are source-derived counts, not measured playtime.
+- The chronological editorial read covers all seven days. Recent corrections: Meera's personal-photo branch now shows the photograph before Candy reacts and acknowledges the optional second-walk invitation; Devika's Sunday book prompt no longer pre-answers the player's question; the Friday noticeboard note no longer assumes Candy has already met Ananya. Focused regression coverage is included.
+- Romanised Kannada, speaker attribution, first-person narration, missed introductions, callbacks and scene transitions are covered by the passing suite. A fluent native-speaker review and timed story-only playthrough remain outstanding.
 
 ### Chapter Two
 - PR #283 remains **open, draft and unmerged** at exact head `c011f771c3ce9524c4e9f5d41f9c407c9f64f9fa`.
