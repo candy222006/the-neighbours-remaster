@@ -104,6 +104,66 @@ test('C2-43 is the four-choice Devika mainline scene and replaces C2-06/C2-11 du
   assert.match(main, /state\.flags\.push\('c2-devika-exception-complete'\)/);
 });
 
+test('C2-47 is the four-choice Meera consent scene with first-meeting and later callbacks', async () => {
+  const meera = await loadModuleGraph('src/story/arcs/meera.ts');
+  assert.equal(meera.getMeeraMainlineConsentEvent('FRIDAY', 'MORNING', 'green-path', [], 3), null);
+  assert.equal(meera.getMeeraMainlineConsentEvent('THURSDAY', 'MORNING', 'green-path', ['met-meera'], 3), null);
+  assert.equal(meera.getMeeraMainlineConsentEvent('FRIDAY', 'MORNING', 'green-path', ['c2-47-missed'], 3), null);
+
+  const firstMeeting = meera.getMeeraMainlineConsentEvent('FRIDAY', 'MORNING', 'green-path', [], 3);
+  assert.ok(firstMeeting);
+  assert.equal(firstMeeting.id, 'c2-47-meera-photo-consent');
+  assert.equal(firstMeeting.completeFlag, 'c2-47-complete');
+  assert.equal(firstMeeting.choices.length, 4);
+  assert.match(firstMeeting.text, /I’m Meera/);
+  assert.ok(firstMeeting.choices.every(choice => choice.effects.some(effect => effect.flag === 'met-meera')));
+  assert.ok(firstMeeting.choices.every(choice => choice.effects.some(effect => effect.flag === 'meera-arc-2-complete')));
+  assert.ok(firstMeeting.choices.every(choice => choice.effects.some(effect => effect.flag === 'c2-47-consent-respected')));
+
+  const knownMeera = meera.getMeeraMainlineConsentEvent('FRIDAY', 'MORNING', 'green-path', [
+    'met-meera', 'c2-17-complete', 'c2-49-complete'
+  ], 3);
+  assert.ok(knownMeera);
+  assert.doesNotMatch(knownMeera.text, /I’m Meera/);
+  assert.match(knownMeera.text, /earlier conversation about waiting before taking a photograph/);
+  assert.match(knownMeera.text, /Isha’s rough page layout/);
+
+  const oldConsent = meera.getMeeraArcEvent(
+    'THURSDAY', 'EVENING', 'tea',
+    ['met-meera', 'meera-arc-1-complete', 'meera-arc-2-complete'],
+    { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 }, 3
+  );
+  assert.equal(oldConsent, null, 'C2-47 must replace the duplicate legacy consent encounter');
+
+  const later = meera.getMeeraArcEvent(
+    'MONDAY', 'MORNING', 'green-path',
+    ['met-meera', 'meera-arc-1-complete', 'meera-arc-2-complete', 'c2-47-crop-review'],
+    { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 }, 4
+  );
+  assert.ok(later);
+  assert.match(later.text, /prepared a non-identifying crop/);
+
+  const daily = await loadModuleGraph('src/world/daily-loop.ts');
+  const scheduled = daily.peopleAt('FRIDAY', 'MORNING', 'green-path', [], 18);
+  assert.ok(scheduled.some(person => person.id === 'meera' && person.status === 'around'));
+
+  const arcs = await loadModuleGraph('src/story/arcs/index.ts');
+  const zero = { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 };
+  const relationships = Object.fromEntries([
+    'ananya', 'meera', 'devika', 'isha-shetty', 'kabir-shetty', 'kiran-shetty',
+    'deepa-shetty', 'rohan-nayak', 'tara-nayak', 'sandeep-nayak',
+    'kavitha-nayak', 'lakshmi', 'raghav', 'nandini', 'arjun', 'ajja', 'ajji'
+  ].map(key => [key, zero]));
+  const resolved = arcs.getCharacterArcEvent('FRIDAY', 'MORNING', 'green-path', [], relationships, 3);
+  assert.ok(resolved);
+  assert.equal(resolved.id, 'c2-47-meera-photo-consent');
+
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /state\.world\.dayIndex > 18/);
+  assert.match(main, /state\.flags\.push\('c2-47-missed'\)/);
+  assert.match(main, /state\.flags\.push\('meera-arc-2-complete'\)/);
+});
+
 test('C2-20 replaces the duplicate Kabir arc slot and preserves first meetings', async () => {
   const youth = await loadModuleGraph('src/story/arcs/youth.ts');
   assert.equal(youth.getKabirMainlineEvent('TUESDAY', 'EVENING', 'shetty-home', [], 3), null);
