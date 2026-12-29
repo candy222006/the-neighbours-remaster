@@ -2623,6 +2623,14 @@ function renderDailyLife(): void {
   $('#daily-weather-label').textContent = weather.label.toUpperCase() + ' · ' + weather.temperature + '°C';
   $('#daily-weather-detail').textContent = weather.description;
   recordAmbientSocialMemoriesForCurrentWindow();
+  if (
+    (state.world.dayIndex > 16 || (state.world.dayIndex === 16 && state.world.periodIndex > 2)) &&
+    !state.flags.includes('c2-20-complete') &&
+    !state.flags.includes('c2-20-missed')
+  ) {
+    state.flags.push('c2-20-missed');
+    save(true);
+  }
   const chapterTwoClose = getChapterTwoCloseEvent(state.world.dayIndex, state.flags, state.world.periodIndex);
   if (chapterTwoClose) {
     openPersonalActivity(chapterTwoClose, false);
