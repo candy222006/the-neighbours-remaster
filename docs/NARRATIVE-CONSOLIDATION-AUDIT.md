@@ -2123,3 +2123,8 @@ The previous neutral-retrieval paragraph still described the missed-C2-62 book a
 ## C2-43 Devika introduction prerequisite — 29 December 2026
 
 The final chronological reread found one stale fallback sentence still embedded in C2-43 even though the route matrix and earlier handoff notes had already been corrected. Replaced it with the actual Chapter One prerequisite: the mandatory Thursday 11 June 2026 market-folder encounter, where both folder-return choices converge on `thursday-devika-intro` and set `met-devika`. C2-43 remains gated by that existing flag; no tea-stall fallback, new scene, flag or route is introduced. Added a regression assertion that checks the Chapter One runtime entry and rejects the obsolete fallback wording.
+
+
+## C2-06 summary consistency — 29 December 2026
+
+The high-level screenplay summary also contained an obsolete note describing the tea stall as a Devika first-meeting recovery. Updated it to match Chapter One's mandatory Thursday 11 June market-folder introduction and the existing `met-devika` flag. Regression coverage now rejects both the stale C2-43 scene fallback and the stale C2-06 summary wording.
