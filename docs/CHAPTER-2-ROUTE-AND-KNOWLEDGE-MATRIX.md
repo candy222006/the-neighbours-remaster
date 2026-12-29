@@ -1,6 +1,6 @@
 ## Exact-head Chapter Two route and continuity status — 29 December 2026
 
-- PR #283 remains **open, draft and unmerged** at exact head `4e9a4f16c2fb07139931c433e8d1df15ef02be94`; base `main` is `912dd4f2667a7a6112468115667c1c9915576d23`. Do not rebase or merge during story completion.
+- PR #283 remains **open, draft and unmerged**; latest source/test head is `4e9a4f16c2fb07139931c433e8d1df15ef02be94`, and subsequent branch commits update documentation only. Base `main` is `912dd4f2667a7a6112468115667c1c9915576d23`. Do not rebase or merge during story completion.
 - Verify game **#3437 passed on that exact head**: **608/608 tests**, story/relationship validation, TypeScript and Vite production build all passed. [Run #3437](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52569531535).
 - Selected-path parser output: **71,815 shortest / 71,888 representative / 72,008 longest** player-facing words across 61 required entries and seven major choices, under full-attendance/full-cast assumptions. The shortest path is 185 words below the nominal 72,000-word editorial floor. Do not pad mechanically; only add material if a genuine narrative gap is found. At 240 WPM, this remains an editorial estimate, not measured playtime.
 - The parser selects one coherent full-attendance route and excludes mutually exclusive attendance/fallback variants, author-only recovery/continuity text and optional material. The representative route is a lower-median branch selection, not a typical-playthrough prediction.
