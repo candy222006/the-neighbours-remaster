@@ -752,3 +752,14 @@ test("C2-01 keeps named contributions and closing actions inside actual attendan
   assert.ok(scene.includes("The available resident indicates that the bench is still available."));
   assert.ok(!scene.includes("Ananya says of course."));
 });
+
+
+test("C2-12 keeps the reversible trial inside actual resident attendance", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene = sceneById(screenplay, "12");
+  assert.ok(scene.includes("Include each named resident's actions and dialogue only when that resident is actually present and already met."));
+  assert.ok(scene.includes("never transfer an absent person's viewpoint to someone else."));
+  assert.ok(scene.includes("With one core resident present, keep only that resident's self-contained observations and responses"));
+  assert.ok(scene.includes("With no core resident present, remove all resident decisions and use only Candy's observation"));
+  assert.ok(scene.includes("Do not imply that a resident has passed on Kiran's safety note unless that handoff is established."));
+});
