@@ -308,11 +308,6 @@ function selectFullAttendancePath(scenes) {
     "**If at least two eligible residents are present — use the full group path:**",
     "71"
   );
-  const c271Exit = scenes["71"].findIndex((line) =>
-    line.startsWith("If residents were present, the conversation ends because people have other things to do.")
-  );
-  if (c271Exit < 0) throw new Error("C2-71 attendance-specific exit paragraph not found.");
-  scenes["71"][c271Exit] = "The residents leave separately; one heads towards the market lane while another pauses beneath the tree before going home. Nobody stays behind to watch it.";
   return scenes;
 }
 

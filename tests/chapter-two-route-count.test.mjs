@@ -179,8 +179,12 @@ test("C2-71 uses distinct group, single-resident and Candy-only paths", () => {
   assert.ok(!singlePath.includes("One resident asks whether the note should mention"));
   assert.ok(!singlePath.includes("The residents agree."));
   assert.ok(noResidentPath.includes("without knowing what the residents decided"));
+  assert.ok(groupPath.includes("The residents leave separately; one heads towards the market lane while another pauses beneath the tree before going home."));
+  assert.ok(singlePath.includes("The resident leaves on their own. I finish my walk and leave the square as it is."));
   assert.ok(noResidentPath.includes("I do not invent a decision, resident dialogue or a passerby exchange."));
+  assert.ok(noResidentPath.includes("I walk towards the green path."));
   assert.ok(!noResidentPath.includes("The residents settle on a simple description"));
+  assert.ok(!scene.includes("If residents were present, the conversation ends because people have other things to do."));
   assert.ok(scene.includes("If C2-66 was missed, omit any callback to the first follow-through."));
   assert.ok(scene.includes("If C2-28 was missed, explain the current decision only on a resident-present path and do not claim Candy attended the earlier review."));
 });

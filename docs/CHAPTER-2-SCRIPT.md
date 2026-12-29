@@ -5687,6 +5687,8 @@ The residents settle on a simple description: the current temporary arrangement 
 
 Nobody asks Candy to approve the wording. The resident who has been speaking thanks me and returns to the conversation if others are present.
 
+The residents leave separately; one heads towards the market lane while another pauses beneath the tree before going home. Nobody stays behind to watch it.
+
 **If exactly one eligible resident is present — use only this single-resident path:**
 
 The resident looks at the current arrangement and reports the selected C2-28 outcome without staging a group discussion. Use only the matching detail:
@@ -5709,13 +5711,13 @@ A passerby asks whether the bench is staying in its current position. The one pr
 
 The resident does not ask Candy to approve the wording or take responsibility for the square. This is a brief report of a decision already reached through ordinary resident conversations, not a new choice made with Candy.
 
+The resident leaves on their own. I finish my walk and leave the square as it is. Nobody stays behind to watch it.
+
 **If no eligible resident is present — use only the Candy-only path:**
 
 I look at the visible arrangement without knowing what the residents decided. The bench, notice and open patch show the selected C2-28 outcome, but I cannot tell whether the residents have agreed to keep it or what they may discuss later. I do not invent a decision, resident dialogue or a passerby exchange.
 
 I look around the square. The bench is still a place to sit. The path is still a way through. The open patch is still open. The notice tells people what is being tried without pretending the residents have solved every future problem.
-
-If residents were present, the conversation ends because people have other things to do. If several residents were present, they leave separately; one heads towards the market lane while another pauses beneath the tree before going home. If I spoke with one resident, that person leaves on their own. If no resident was present, I finish my walk and leave the square as it is. Nobody stays behind to watch it.
 
 I walk towards the green path. The place has not become perfect, and it does not need to. If I heard the residents' explanation, I understand what they are keeping for now and what remains open. If no one was present, I leave with only the visible temporary arrangement and no claim about the decision behind it.
 
