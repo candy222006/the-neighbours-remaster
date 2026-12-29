@@ -795,7 +795,7 @@ test("C2-36 remains the day-before preparation scene for the 27 June trial", () 
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const preparation = sceneById(screenplay, "36");
   assert.ok(preparation.includes("It says the layout will be tried tomorrow, not finalised."));
-  assert.ok(preparation.includes("The residents are trying a temporary arrangement tomorrow."));
+  assert.ok(preparation.includes("I say the residents are trying a temporary arrangement tomorrow."));
   assert.ok(preparation.includes("tomorrow's temporary trial"));
   assert.ok(preparation.includes("The Saturday trial proceeds whether Candy attends or not."));
 });
