@@ -639,7 +639,7 @@ Shankar, a retired bus conductor, and Basavaraj, an auto-rickshaw driver, are ta
 **Shankar:** "Avanu matte ade maatu shuru maadiddane."  
 *(He's started on the same thing again.)*
 
-**Basavaraj:** "Neenu kelodanne nilisu."  
+**Basavaraj:** "Ninu kelodanne nilisu."  
 *(Then stop listening to him.)*
 
 They laugh. The owner notices Candy waiting.
@@ -672,7 +672,7 @@ The owner gives a small nod toward them.
 
 **Tea-stall owner:** "They're asking if you're from Srinivasa's house."
 
-**Candy:** "Howdu, avara mommaga naanu." (Yes, I'm their grandson.)
+**Candy:** "Howdu, avara mommaga nanu." (Yes, I'm their grandson.)
 
 **Shankar:** "Adbhuta. Manege namma namaskaara helappa." (Good. Give our regards to the family.)
 
@@ -708,7 +708,7 @@ Candy approaches the gate. Ananya looks up.
 
 [PORTRAIT: Ananya — friendly, slightly occupied]
 
-**Ananya:** "Hi! Neenu Srinivasa uncle avara mommaga alva?" (Hi! You're Srinivasa uncle's grandson, right?)
+**Ananya:** "Hi! Ninu Srinivasa uncle avara mommaga alva?" (Hi! You're Srinivasa uncle's grandson, right?)
 
 **Candy:** "Yeah. Candy."
 
@@ -716,7 +716,7 @@ Candy approaches the gate. Ananya looks up.
 
 **Candy:** "It's what everyone calls me."
 
-**Ananya:** "Naanu Ananya. Sariyaagi parichaya aagirallilla. Hinde omme nodida nenapu—aga neenu tumba chikkavanidde." (I'm Ananya. We haven't properly met. I think I saw you once when you were much younger.)
+**Ananya:** "Nanu Ananya. Sariyaagi parichaya aagirallilla. Hinde omme nodida nenapu—aga ninu tumba chikkavanidde." (I'm Ananya. We haven't properly met. I think I saw you once when you were much younger.)
 
 **Candy:** "That was probably a while ago."
 
@@ -726,7 +726,7 @@ Candy approaches the gate. Ananya looks up.
 
 She shifts the parcel to her other hand. Her phone lights up.
 
-**Ananya:** "Sorry, swalpa kelasadalli iddini. Neenu aaraamagi hondikolluttiddiya?" (Sorry, I'm in the middle of something. Are you settling in all right?)
+**Ananya:** "Sorry, swalpa kelasadalli iddini. Ninu aaraamagi hondikolluttiddiya?" (Sorry, I'm in the middle of something. Are you settling in all right?)
 
 [CHOICE]
 1. **"Still getting used to the place."**
@@ -990,7 +990,7 @@ If Candy is with Srinivasa:
 If Candy is alone:
 **Candy:** "Hello. I'm Candy. I live with Srinivasa and Saraswathi Rao for a while."
 
-**Devika:** "Oh, swaagata. Naanu Devika. Ille naalku mane munde iruttene." (Oh, welcome. I'm Devika. I live a few houses down.)
+**Devika:** "Oh, swaagata. Nanu Devika. Ille naalku mane munde iruttene." (Oh, welcome. I'm Devika. I live a few houses down.)
 
 **Candy:** "Nice to meet you."
 
@@ -1002,13 +1002,13 @@ If Candy is alone:
 2. **"It's been good so far."**
    - **Devika:** "Good. Your grandparents are well known here."
 3. **Ask what she does.**
-   - **Devika:** "Naanu legal consulting maaduttene. Salahe, documents review—odoke yaarigu aase baradashtu paperwork irutte." (I work in legal consulting: advice, document reviews, and too much paperwork.)
+   - **Devika:** "Nanu legal consulting maaduttene. Salahe, documents review—odoke yaarigu aase baradashtu paperwork irutte." (I work in legal consulting: advice, document reviews, and too much paperwork.)
    - **Candy:** "Sounds relaxing."
    - **Devika:** "It is not."
 
 Her phone vibrates with a reminder.
 
-**Devika:** "Naanu iga kelasakke hintirugabeku. Parichayavaagi santoshavaayitu. Matte sigona." (I need to get back to work. It was nice meeting you. See you again.)
+**Devika:** "Nanu iga kelasakke hintirugabeku. Parichayavaagi santoshavaayitu. Matte sigona." (I need to get back to work. It was nice meeting you. See you again.)
 
 **Candy:** "You too."
 
@@ -1070,7 +1070,7 @@ If market skipped:
 
 [BG] Overcast light. The house is quiet. A newspaper rests on the table; a few plants need watering.
 
-**Saraswathi:** "Naanu hindugade swalpa kelasa nodkond barteeni. Chaha bekidre ide, haakiko." (I'll be at the back for a bit. Tea is there if you want some; help yourself.)
+**Saraswathi:** "Nanu hindugade swalpa kelasa nodkond barteeni. Chaha bekidre ide, haakiko." (I'll be at the back for a bit. Tea is there if you want some; help yourself.)
 
 **Candy:** "All right."
 
@@ -1223,7 +1223,7 @@ The three neighbours greet each other naturally before turning to Candy.
    - [FLAG] gathering_contribution = path
 2. **Help with the plants.**
    - Ananya is arranging small plants near the edge.
-   - **Ananya:** "Ee gida swalpa hididukoltiya? Naanu mannu haaktini." (Could you hold this plant while I add the soil?)
+   - **Ananya:** "Ee gida swalpa hididukoltiya? Nanu mannu haaktini." (Could you hold this plant while I add the soil?)
    - **Candy:** "Like this?"
    - **Ananya:** "Howdu, haage. Mannanna tumba ottabeda." (Yes, just like that. Don't press the soil too hard.)
    - [FLAG] gathering_contribution = planting
