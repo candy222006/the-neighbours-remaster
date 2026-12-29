@@ -1,3 +1,13 @@
+## C2-28 agency and route-map reconciliation — 29 December 2026
+
+- C2-28 now gives Candy a clear, informal way to pass one observation to the residents through the unnamed local user already present. The comment is one neighbour's view; residents compare it with their own notes and choose the next step. C2-66/C2-71/C2-14 preserve attended/missed knowledge. No new named NPC, formal contact route, ongoing duty or runtime state was added.
+- Reconciled the 63-row route matrix against the canonical screenplay chronology: all 62 mainline visit rows match exactly, with optional C2-41 kept separate. Corrected eight stale date/time entries and moved C2-14 to Monday 6 July, later morning. Added a regression comparison.
+- C2-43 explicitly retains the `met-devika` gate, with Chapter One PR #371's Wednesday 17 June evening recovery as the intended prior introduction. The C2-28 question now matches the four recommendation options.
+- Exact-head Verify #3221 passed on `ebe68a041b4b34c98414416f01ee348321fa9249`: **581/581 tests**, story/relationship validation, TypeScript and Vite production build. Route count: **72,352 shortest / 72,403 representative / 72,554 longest**. This is a selected-path editorial estimate, not measured playtime. Non-blocking bundle-size and Node/punycode deprecation warnings remain.
+- Feature-branch pushes now trigger the verification workflow. Chapter Two remains the only active story scope; no runtime integration, APK work or later-chapter work began.
+
+---
+
 ## C2-14 three-week closing language — 29 December 2026
 
 Corrected the final reflection's remaining singular-week references. The close now says the three weeks are not unfinished merely because some decisions remain open, and the acknowledgement label refers to letting the three weeks settle. The old-game reflection now refers to the stay rather than “this week.” Added route-count test assertions. No choice, route, flag, schedule or runtime event changed.
@@ -38,7 +48,7 @@ Adjusted Candy's reference to Arjun's Chapter One advice: he now remembers Arjun
 
 Aligned C2-84's closing continuity note with both actual retrieval paths: drawer after attending C2-62, bag if C2-62 was missed; both lead to the shelf. Added assertions for the note. Removed remaining stale two-week references from the Chapter Two opening and C2-14 closing reflection, and expanded the chronology regression test.
 
-Current exact-head route count remains pending; historical totals are not to be repeated as current.
+This earlier checkpoint's route count was pending; the newer C2-28 agency and route-map reconciliation at the top records the exact-head result.
 
 ---
 
