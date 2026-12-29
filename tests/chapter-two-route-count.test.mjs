@@ -731,3 +731,12 @@ test("full-attendance route assumptions disclose conditional prerequisites", () 
   assert.ok(counter.includes("C2-83 is included only because C2-61 and its photo-essay completion are already present"));
   assert.ok(counter.includes("c2-kiran-repair-complete household event was completed"));
 });
+
+test("C2-23 and C2-36 cast notes account for their unnamed passer-by dialogue", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  for (const id of ["23", "36"]) {
+    const scene = sceneById(screenplay, id);
+    assert.ok(scene.includes("**Cast:** Candy; one unnamed passer-by appears briefly; no named resident is required."));
+    assert.ok(scene.includes("**PASSER-BY:**"));
+  }
+});
