@@ -559,3 +559,12 @@ test("C2-16 is continuous first-meeting dialogue, not a player-choice gate", () 
   assert.ok(!/\\bCHOICE\\b/.test(scene));
   assert.ok(scene.includes("it must not unlock or block destinations"));
 });
+
+test("C2-17 never substitutes a Candy-only visit for Meera's first-meeting scene", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene = sceneById(screenplay, "17");
+  assert.ok(scene.includes("Use the already-known greeting if Candy has met her"));
+  assert.ok(scene.includes("otherwise use the first-meeting recovery"));
+  assert.ok(scene.includes("do not run this as a Candy-only scene"));
+  assert.ok(scene.includes("C2-59 as the next public first-meeting recovery"));
+});
