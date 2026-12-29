@@ -291,6 +291,15 @@ test("mainline public-place scenes preserve existing discovery flags and first i
   assert.ok(cafeReturn.includes("If `visited-cafe` is absent, the scene itself counts as the first café discovery"));
 });
 
+test("Kavitha's first meeting uses her existing resident record without a new flag", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const kavitha = sceneById(screenplay, "70");
+  assert.ok(kavitha.includes("Record the ordinary first-meeting memory in her existing `kavitha-nayak` resident acquaintance record"));
+  assert.ok(kavitha.includes("do not create a `met-kavitha-nayak` flag"));
+  assert.ok(!kavitha.includes("Set the existing met-kavitha-nayak flag"));
+  assert.ok(kavitha.includes("uses the existing `kavitha-nayak` resident acquaintance record"));
+});
+
 test("C2-76 introduces the scheduled pharmacist by name", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const scene = sceneById(screenplay, "76");
