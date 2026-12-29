@@ -1,3 +1,9 @@
+## C2-74 missed-C2-16 dialogue order corrected — 30 December 2026
+
+The missed-C2-16 path now places Shankar's introduction of Basavaraj before Basavaraj's ordinary greeting. The attended-C2-16 path keeps the familiar greeting. Basavaraj still introduces Shankar in the following exchange, so neither first-meeting state invents prior acquaintance or duplicates an introduction. The regression test checks the actual dialogue order, not merely the presence of the lines. No new flag, runtime behaviour, schedule or route is introduced.
+
+---
+
 ## C2-83 missed-C2-61 fallback removed — 30 December 2026
 
 C2-83 is available only after Candy has met Meera and completed C2-61's existing photo-essay introduction (`met-meera` and `c2-meera-photo-essay-complete`). The earlier missed-C2-61 branch inside C2-83 was unreachable under that gate and contradicted the explicit availability rule. It has been removed. If C2-61 is missed, omit C2-83 and its C2-14 callback; Chapter Three may introduce Meera's current project without claiming Candy saw the June prints. No new flag or runtime behaviour is introduced.
