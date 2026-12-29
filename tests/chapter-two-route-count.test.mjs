@@ -3,6 +3,14 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { spawnSync } from "node:child_process";
 
+function sceneById(screenplay, id) {
+  const lines = screenplay.split(/\r?\n/);
+  const start = lines.findIndex((line) => line.startsWith("## C2-" + id + " —"));
+  if (start < 0) throw new Error("Missing scene heading C2-" + id + ".");
+  const next = lines.findIndex((line, index) => index > start && /^## /.test(line));
+  return lines.slice(start, next < 0 ? lines.length : next).join("\n");
+}
+
 test("Chapter Two route counter covers the required route and seven major choices", () => {
   const result = spawnSync(
     process.execPath,
@@ -61,7 +69,7 @@ test("C2-46 client-room callback is attendance-gated and kept distinct from the 
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const parser = readFileSync("scripts/count-chapter-two-route.mjs", "utf8");
   const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
-  const closing = screenplay.slice(screenplay.indexOf("## C2-14 —"));
+  const closing = sceneById(screenplay, "14");
   assert.ok(closing.includes("**C2-46 client-room callback — include only if Candy attended C2-46; otherwise omit the following paragraph:**\n\nIf I visited Ananya for the client-room follow-up"));
   assert.ok(parser.includes('branchGroup(scenes["66"]'));
   assert.ok(parser.includes('branchGroup(scenes["71"]'));
@@ -89,16 +97,16 @@ test("late Chapter Two first-meeting recovery handles missed prior encounters", 
   assert.ok(screenplay.includes("Set the existing `met-kiran-shetty` flag and first-meeting memory."));
   assert.ok(screenplay.includes("Set the existing `met-kabir` flag and first-meeting memory."));
   assert.ok(screenplay.includes("If I attended C2-52, Nikhil recognises me"));
-  assert.ok(screenplay.includes("If I missed C2-52, he uses the first-meeting introduction above"));
+  assert.ok(screenplay.includes("If I missed C2-52, use the first-meeting introduction above; do not imply he recognises me"));
   assert.ok(screenplay.includes("**NIKHIL:** I'm Nikhil. I run the café. Would you like the table by the window?"));
 });
 
 
 test("C2-84 book payoff follows either C2-62 attendance state", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
-  const midpoint = screenplay.slice(screenplay.indexOf("## C2-62 —"), screenplay.indexOf("## C2-64 —"));
-  const closing = screenplay.slice(screenplay.indexOf("## C2-84 —"), screenplay.indexOf("## C2-14 —"));
-  const dateBoundary = screenplay.slice(screenplay.indexOf("## C2-14 —"));
+  const midpoint = sceneById(screenplay, "62");
+  const closing = sceneById(screenplay, "84");
+  const dateBoundary = sceneById(screenplay, "14");
   assert.ok(midpoint.includes("the book is still inside the bag."));
   assert.ok(midpoint.includes("taking the book out of the bag and putting it in the drawer"));
   assert.ok(closing.includes("The book is still where I left it."));
@@ -110,8 +118,8 @@ test("C2-84 book payoff follows either C2-62 attendance state", () => {
 
 test("C2-77 does not assume Candy heard the C2-46 paper-bridge call", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
-  const scene = screenplay.slice(screenplay.indexOf("## C2-77 —"), screenplay.indexOf("## C2-78 —"));
-  assert.ok(scene.includes("If Candy missed C2-46, replace the two-line bridge callback with:"));
+  const scene = sceneById(screenplay, "77");
+  assert.ok(scene.includes("If Candy missed C2-46 but has met Ananya, replace the two-line bridge callback with:"));
   assert.ok(scene.includes("**CANDY:** What are they testing today?"));
   assert.ok(scene.includes("**ANANYA:** How many coins the paper bridge can hold before the middle gives way."));
 });
@@ -119,7 +127,7 @@ test("C2-77 does not assume Candy heard the C2-46 paper-bridge call", () => {
 
 test("C2-79 does not assume Candy saw Ananya's earlier paper-bridge scenes", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
-  const scene = screenplay.slice(screenplay.indexOf("## C2-79 —"), screenplay.indexOf("## C2-80 —"));
+  const scene = sceneById(screenplay, "79");
   assert.ok(scene.includes("If Candy missed both C2-46 and C2-77, replace the question about another engineering project with:"));
   assert.ok(scene.includes("**CANDY:** What have they been building?"));
   assert.ok(scene.includes("**ANANYA:** A paper bridge for a school project."));
@@ -128,7 +136,7 @@ test("C2-79 does not assume Candy saw Ananya's earlier paper-bridge scenes", () 
 
 test("C2-14 date boundary follows the final Monday-morning scene", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
-  const closing = screenplay.slice(screenplay.indexOf("## C2-14 —"));
+  const closing = sceneById(screenplay, "14");
   assert.ok(closing.includes("Monday 6 July, later morning, after C2-84"));
   assert.ok(closing.includes("C2-84 book-shelf callback"));
 });
@@ -136,13 +144,13 @@ test("C2-14 date boundary follows the final Monday-morning scene", () => {
 
 test("C2-71 respects one-resident and no-resident attendance paths", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
-  const scene = screenplay.slice(screenplay.indexOf("## C2-71 —"), screenplay.indexOf("## C2-72 —"));
+  const scene = sceneById(screenplay, "71");
   assert.ok(scene.includes("If two or more eligible residents are present"));
-  assert.ok(scene.includes("If exactly one eligible resident is present, replace the group-decision passage"));
+  assert.ok(scene.includes("If exactly one eligible resident is present, keep only that person's individually gated observations and replace the group-decision passage"));
   assert.ok(scene.includes("**[present resident]:** We've agreed to keep the current arrangement for now."));
   assert.ok(scene.includes("Use the matching C2-28 outcome as that person's report of what the residents previously agreed, not as a live group exchange."));
   assert.ok(scene.includes("both lines from the resident who preferred the original position"));
-  assert.ok(scene.includes("Omit the disagreement, the passerby's group exchange and every line/action that implies a second resident is present."));
+  assert.ok(scene.includes("Omit the disagreement, the passerby's group exchange, both lines from the resident who preferred the original position, and every other line/action that implies a second resident is present."));
   assert.ok(scene.includes("If no one was present, I leave with only the visible temporary arrangement"));
   assert.ok(scene.includes("If no resident was present, I finish my walk and leave the square as it is."));
   const playerText = scene.slice(0, scene.indexOf("**Continuity and consequence:**"));
@@ -158,10 +166,10 @@ test("C2-71 respects one-resident and no-resident attendance paths", () => {
 
 test("C2-84 Ajji's drawer remark follows the C2-62 book location", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
-  const closing = screenplay.slice(screenplay.indexOf("## C2-84 —"), screenplay.indexOf("## C2-14 —"));
+  const closing = sceneById(screenplay, "84");
   assert.ok(closing.includes("If I attended C2-62, **AJJI:** Good. It was taking up space in the drawer."));
   assert.ok(closing.includes("If I missed C2-62, **AJJI:** Good. Now you'll know where to find it."));
-  assert.ok(!closing.includes("**AJJI:** Good. It was taking up space in the drawer.\n"));
+  assert.ok(!/^\*\*AJJI:\*\* Good\. It was taking up space in the drawer\./m.test(closing));
   assert.ok(closing.includes("If Candy attended C2-62, the childhood book memory may be recalled and the book is retrieved from the drawer"));
   assert.ok(closing.includes("If he missed C2-62, omit the memory callback and retrieve the book from the bag"));
   assert.ok(closing.includes("In either path, he moves it onto the shelf."));
@@ -178,7 +186,7 @@ test("route counter uses real whitespace and scene-number escapes in attendance 
 
 test("Kavitha's field notebook preserves a correction rather than pretending certainty", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
-  const scene = screenplay.slice(screenplay.indexOf("## C2-70 —"), screenplay.indexOf("## C2-71 —"));
+  const scene = sceneById(screenplay, "70");
   assert.ok(scene.includes("A tidy page can still be wrong."));
   assert.ok(scene.includes("Sometimes the best thing to collect is a note."));
   assert.ok(scene.includes("she sketches it and leaves it where it is"));
@@ -187,7 +195,7 @@ test("Kavitha's field notebook preserves a correction rather than pretending cer
 
 test("C2-14 screenplay ends before author-only route-count history", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
-  const closing = screenplay.slice(screenplay.indexOf("## C2-14 —"));
+  const closing = sceneById(screenplay, "14");
   assert.ok(closing.includes("**Continuity:** C2-14 is a date-boundary transition"));
   assert.ok(!closing.includes("## Current 61-entry route-count checkpoint"));
   assert.ok(!closing.includes("## Historical 40-entry Chapter Two route-count baseline"));
@@ -197,13 +205,13 @@ test("C2-14 screenplay ends before author-only route-count history", () => {
 
 test("C2-64 gates every neighbour independently during the power cut", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
-  const scene = screenplay.slice(screenplay.indexOf("## C2-64 —"), screenplay.indexOf("## C2-65 —"));
+  const scene = sceneById(screenplay, "64");
   for (const name of ["Deepa", "Kiran", "Kabir", "Kavitha", "Sandeep", "Rohan", "Tara"]) {
     assert.ok(scene.includes(`Include ${name}'s`) || scene.includes(`Include ${name}'s response`), `missing independent attendance gate for ${name}`);
   }
   assert.ok(scene.includes("one family member's presence never implies another's"));
   assert.ok(!scene.includes("If Candy attended C2-20"));
-  const closing = screenplay.slice(screenplay.indexOf("## C2-14 —"));
+  const closing = sceneById(screenplay, "14");
   assert.ok(closing.includes("a few voices crossing between the houses"));
   assert.ok(!closing.includes("Kabir's shadow bus crossed a wall"));
 });
@@ -216,7 +224,7 @@ test("route counter excludes author-only attendance gate notes", () => {
 
 test("C2-64 power-cut atmosphere remains ordinary and grounded", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
-  const scene = screenplay.slice(screenplay.indexOf("## C2-64 —"), screenplay.indexOf("## C2-65 —"));
+  const scene = sceneById(screenplay, "64");
   assert.ok(scene.includes("A bicycle rolls slowly along the lane."));
   assert.ok(scene.includes("That chair is more comfortable."));
   assert.ok(scene.includes("not a recurring power-outage event or new simulation system"));
@@ -226,7 +234,7 @@ test("C2-64 power-cut atmosphere remains ordinary and grounded", () => {
 test("Chapter Two metadata and closing reflection match its three-week chronology", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const opening = screenplay.slice(0, screenplay.indexOf("## Chapter-level choice map"));
-  const closing = screenplay.slice(screenplay.indexOf("## C2-14 —"));
+  const closing = sceneById(screenplay, "14");
   assert.ok(opening.includes("Monday 15 June–Monday 6 July 2026 (three weeks)."));
   assert.ok(opening.includes("The chapter is a three-week slice, not a promise of three weeks"));
   assert.ok(!opening.includes("two-week"));
@@ -240,7 +248,7 @@ test("Chapter Two metadata and closing reflection match its three-week chronolog
 
 test("C2-72's Arjun callback matches his Chapter One slower-pace advice", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
-  const scene = screenplay.slice(screenplay.indexOf("## C2-72 —"), screenplay.indexOf("## C2-73 —"));
+  const scene = sceneById(screenplay, "72");
   assert.ok(scene.includes("Arjun told me to enjoy the slower pace while I have it"));
   assert.ok(!scene.includes("Arjun made the same point"));
 });
@@ -248,7 +256,7 @@ test("C2-72's Arjun callback matches his Chapter One slower-pace advice", () => 
 
 test("C2-74 introduces Basavaraj when Candy missed the first tea-stall scene", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
-  const scene = screenplay.slice(screenplay.indexOf("## C2-74 —"), screenplay.indexOf("## C2-75 —"));
+  const scene = sceneById(screenplay, "74");
   assert.ok(scene.includes("If Candy missed C2-16, Shankar introduces Basavaraj"));
   assert.ok(scene.includes("**SHANKAR:** This is Basavaraj. He drives an auto around town."));
   assert.ok(scene.includes("**BASAVARAJ:** I'm Basavaraj. We haven't properly met."));
@@ -260,14 +268,14 @@ test("C2-74 introduces Basavaraj when Candy missed the first tea-stall scene", (
 
 test("C2-76 introduces the scheduled pharmacist by name", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
-  const scene = screenplay.slice(screenplay.indexOf("## C2-76 —"), screenplay.indexOf("## C2-77 —"));
+  const scene = sceneById(screenplay, "76");
   assert.ok(scene.includes("**SAHANA:** Good morning. I'm Sahana. Looking for something?"));
 });
 
 
 test("C2-79 does not force a partial or unacquainted neighbour gathering", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
-  const scene = screenplay.slice(screenplay.indexOf("## C2-79 —"), screenplay.indexOf("## C2-80 —"));
+  const scene = sceneById(screenplay, "79");
   assert.ok(scene.includes("Use the full neighbour exchange from Ananya's arrival through the three departures only if all three women are already known and naturally present"));
   assert.ok(scene.includes("If any one is unknown or unavailable, omit the named-neighbour exchange rather than forcing a partial group."));
   assert.ok(scene.includes("The morning has been pleasant. Nothing has been arranged, and nothing needs to be."));
@@ -323,7 +331,7 @@ test("Chapter Two playable-order map matches the full three-week screenplay chro
 
 test("C2-57 family call describes the actual length of Candy's stay", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
-  const scene = screenplay.slice(screenplay.indexOf("## C2-57 —"), screenplay.indexOf("## C2-58 —"));
+  const scene = sceneById(screenplay, "57");
   assert.ok(scene.includes("**Provisional window:** Tuesday 30 June, evening."));
   assert.ok(scene.includes("**NANDINI:** You've been there just over two weeks."));
   assert.ok(!scene.includes("You've been there nearly two weeks."));
