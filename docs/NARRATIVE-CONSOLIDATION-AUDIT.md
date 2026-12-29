@@ -1995,3 +1995,11 @@ Verify game #3326 failed during story validation: **602/603 tests passed**. The 
 - Removed Kiran from the scene and kept the model-town continuation self-contained between Kabir and Candy. Kabir now tests the bus from the opposite direction himself and decides where to leave the model. No event, character, route, choice or schedule was added or moved.
 - Added a regression test that checks the authored Friday-afternoon window and confirms Kiran is not inserted into the scene.
 - Screenplay commit: `215e66e13680e4f42111b8c2dbf7bd3c34ba1050`; test commit: `ecbc0f2938d04098c3aa2d256dbf710e024fc07b`. Exact-head CI is pending.
+
+
+## C2-68 Isha schedule and prerequisite correction — 29 December 2026
+
+- Compared the screenplay and route matrix against the live Isha event resolver and weekly resident schedule. C2-68 was dated Saturday 4 July afternoon, but Isha's existing Shetty-home availability and `c2-isha-print-test` event use Saturday morning (as well as Tuesday/Thursday afternoons for recovery). The afternoon screenplay slot was unreachable.
+- Moved the authored C2-68 window and chronology row to Saturday 4 July morning. Removed an impossible first-meeting fallback: the existing event requires `met-isha` and `isha-arc-3-complete`, so the scene cannot truthfully introduce an unknown Isha. The scene is now explicitly conditional on those existing prerequisites and does not displace an unfinished Isha arc.
+- Added regression coverage for the Saturday-morning window, prerequisites and absence of the contradictory first-meeting/afternoon wording. No new flag, schedule entry, event, choice or character system was added.
+- Screenplay commit: `91e7b230aabeff2c54c96ff7492e70bbfa2823fd`; route-matrix commit: `a94f5810a5265805bee4557873d8b0e9004dca2a`; test commit: `9543cc5e9a6ea65f5b095b0392272fd73328f13e`. Exact-head CI is pending.
