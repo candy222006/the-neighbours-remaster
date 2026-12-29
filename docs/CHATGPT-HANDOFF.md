@@ -1,3 +1,12 @@
+## Chapter One screenplay language reconciliation — 29 December 2026
+
+- Reconciled the archival `docs/CHAPTER-1-SCRIPT.md` with the player-facing runtime convention: all **54 remaining Kannada-script dialogue lines** were transliterated into Romanised Kannada while their existing English meaning glosses were retained. The screenplay now contains **zero Kannada Unicode characters**, matching the already-romanised runtime source.
+- This is an authoring-document consistency correction only; no runtime scene, choice, flag, route or dialogue wording in `src/story/chapter-1.ts` changed.
+- Verify game **#3449 passed on exact head** `e1b5b0ba4d6dcfe240ff25e2fb0fac2784726420`: **910/910 tests**, story/relationship validation, TypeScript and Vite production build. [Run #3449](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52574276275).
+- PR #371 remains open, draft and unmerged. This closes the screenplay/runtime script-alphabet mismatch; it does not replace a fluent native-speaker review or timed story-only playthrough.
+
+---
+
 # Current story execution and Version 1 scope — 29 December 2026
 
 **Version 1's authored story is exactly Chapter One and Chapter Two. Chapters Three–Seven are future-expansion material, not Version 1 scope.** Finish Chapter One, then Chapter Two; only after both pass story, continuity, route-accessibility and verification gates should work return to free-roam and other Version 1 activities/systems. Do not resume point-and-click integration or begin Chapter Three before then.
