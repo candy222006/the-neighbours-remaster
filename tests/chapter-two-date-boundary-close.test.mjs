@@ -65,6 +65,9 @@ test('C2-43 is the four-choice Devika mainline scene and replaces C2-06/C2-11 du
   }
   assert.match(event.text, /plant-watering sheet/);
   assert.match(event.text, /No resident is expected to carry out repairs/);
+  assert.doesNotMatch(event.text, /She closes the tablet/);
+  assert.match(event.choices[0].response, /She closes the tablet/,
+    'the shared scene ending must follow the selected choice rather than precede it');
 
   assert.equal(
     devika.getDevikaChapterTwoEvent('TUESDAY', 'EVENING', 'devika-home', ['met-devika'], 2),
