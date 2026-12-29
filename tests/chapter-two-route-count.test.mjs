@@ -492,6 +492,8 @@ test("C2-60 stages Deepa's entrance and feedback only when she is actually prese
   assert.ok(scene.includes("**If Deepa is not actually present:** Omit the entire Deepa-present path above"));
   assert.ok(scene.includes("do not imply that Deepa saw or commented on the prints"));
   assert.ok(scene.includes("including her entrance, tray, dialogue and first-meeting recovery"));
+  assert.ok(scene.indexOf("**If Deepa is not actually present:**") < scene.indexOf("**CHOICE — How do you look at the three versions?**"));
+  assert.ok(scene.indexOf("**CHOICE — How do you look at the three versions?**") < scene.indexOf("**If Deepa is present:** She looks at the third version once more."));
 });
 
 
