@@ -734,7 +734,7 @@ export function getIshaMainlineDesignEvent(
     : 'Isha looks up from the prints. “I’m Isha. I live here with my parents. You’re staying with your grandparents, right? I don’t think we’ve properly met.” I introduce myself. She moves the ruler aside and makes room at the table.';
   const noticeCallback = has(flags, 'c2-22-isha-spoke')
     ? 'Isha says the noticeboard exercise made her think about what a newcomer needs to understand quickly. This assignment is deliberately different: it is not giving instructions or explaining a neighbourhood decision.'
-    : 'Isha explains that this is a college assignment, not a neighbourhood notice. The page has to communicate an idea using type, spacing and a few geometric shapes, without photographs, illustration or an explanatory paragraph.';
+    : '';
   const deepaOpening = has(flags, 'met-deepa-shetty')
     ? 'A quiet movement comes from the veranda. Deepa comes in with a small tray and pauses when she sees the prints. “Is this the college work you were telling me about?” Isha says it is the assignment and she is still deciding what it is.'
     : 'A quiet movement comes from the veranda. Deepa comes in with a small tray and pauses when she sees the prints. “I’m Deepa, Isha and Kabir’s mother.” I introduce myself. She says she has finished watering the pots for now and is carrying a glass back towards the kitchen. “Is this the college work you were telling me about?” Isha says it is the assignment and she is still deciding what it is.';
@@ -750,7 +750,6 @@ export function getIshaMainlineDesignEvent(
     '“I wanted it to feel like listening from inside. You hear the rain before you look outside. Then it gets quiet for a second, and you think it has stopped. It hasn’t.”',
     'She taps the second design. The dark shape is meant to be the roofline. The small marks below it are drops, though they could also be read as punctuation. The heading sits too close to the edge.',
     '“Chennagide, but I know it isn’t behaving.”',
-    'A quiet movement comes from the veranda. Deepa comes in with a small tray and pauses when she sees the prints. She has finished watering the pots for now and is carrying a glass back towards the kitchen.',
     deepaOpening,
     '“Look. But don’t ask what it’s meant to be yet.”',
     'Deepa studies the second print, then the third. She points to the broad dark shape.',
@@ -764,7 +763,7 @@ export function getIshaMainlineDesignEvent(
     'I ask whether she wants me to choose the best version.',
     '“No. I want to know what you noticed before I explain it. That’s different.”',
     'She asks how I would look at the three versions. I can describe the first impression, ask about the feeling she wants the viewer to have, check the page from the doorway, or decline to pretend I am the judge. The decision about what to submit remains hers.'
-  ].filter(Boolean).join('\\n\\n');
+  ].filter(Boolean).join('\n\n');
 
   const ishaIntroductionEffects = has(flags, 'met-isha')
     ? []
