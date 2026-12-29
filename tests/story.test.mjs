@@ -118,8 +118,10 @@ test('Sunday callbacks are limited to earned neighbour, community and family mem
 });
 
 test('Monday family conversations and Friday personal time are fully connected', () => {
-  assert.ok(story['arrival-coffee-chat'].choices.some(choice => choice.next === 'arrival-grandfather-memory'));
-  assert.ok(story['arrival-kitchen'].choices.some(choice => choice.next === 'arrival-grandmother-memory'));
+  assert.equal(story['arrival-coffee-chat'].next, 'arrival-coffee-question');
+  assert.ok(story['arrival-coffee-question'].choices.some(choice => choice.next === 'arrival-grandfather-memory'));
+  assert.equal(story['arrival-kitchen'].next, 'arrival-kitchen-offer');
+  assert.ok(story['arrival-kitchen-offer'].choices.some(choice => choice.next === 'arrival-grandmother-memory'));
   assert.equal(story['arrival-grandfather-memory'].choices.length, 2);
   assert.equal(story['arrival-grandmother-memory'].choices.length, 2);
   for (const id of ['arrival-grandfather-house', 'arrival-grandfather-family', 'arrival-grandmother-routine', 'arrival-grandmother-help']) {
