@@ -789,3 +789,13 @@ test("C2-22 presents the trial as upcoming on 25 June, before C2-12", () => {
   assert.ok(!notice.includes("a temporary layout is being tested"));
   assert.ok(trial.includes("Saturday 27 June, afternoon"));
 });
+
+
+test("C2-36 remains the day-before preparation scene for the 27 June trial", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const preparation = sceneById(screenplay, "36");
+  assert.ok(preparation.includes("The notice says the layout will be tried tomorrow, not finalised."));
+  assert.ok(preparation.includes("The residents are trying a temporary arrangement tomorrow."));
+  assert.ok(preparation.includes("tomorrow's temporary trial"));
+  assert.ok(preparation.includes("The Saturday trial proceeds whether Candy attends or not."));
+});
