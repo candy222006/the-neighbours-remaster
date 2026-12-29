@@ -3365,3 +3365,12 @@ The full-attendance count includes C2-80 only if the existing Kiran household ev
 ## Final route-count audit — 29 December 2026
 
 The final full-attendance selected-path count is **71,709 / 71,782 / 71,902**. It is 291 words below the nominal 72,000-word lower threshold, approximately 4 h 59 min at 240 WPM; no filler was added. The parser now selects one attendance path per scene, excludes author-only labels and missed-scene alternatives, and states its maximum-attendance and prerequisite assumptions. Verify game #3298 passed with 596/596 tests and a successful production build. Continue Chapter Two story/continuity/quality work only; do not begin integration or Chapter Three.
+
+## Current Chapter Two handoff — 29 December 2026
+
+- Latest exact branch head: `519ea4bc53fa9f39c7695b6be02307cbe7f0f55e`; Verify game **#3303 passed** with **598/598 tests**, story/relationship validation, TypeScript checking and Vite production build. The bundle-size advisory remains non-fatal.
+- Screenplay correction on `0356c7a9ac584e6234416177fcb184f427b31298`: C2-23 and C2-36 each include a brief unnamed passer-by exchange. Their cast notes now list Candy and the passer-by, rather than saying Candy is alone. Regression test added. The following narrative-audit documentation commit is also verified by #3303.
+- Full-attendance route count remains **71,709 shortest / 71,782 representative / 71,902 longest** across 61 required entries and seven major choices. The shortest route remains 291 words below the 72,000-word editorial floor (about 4 h 59 min at 240 WPM); no filler was added. This is not measured playtime.
+- Chronology/date regression, resident-presence paths, first-meeting recovery, C2-46 client-room callback chain, C2-80 household prerequisite and public-place discovery/meeting state have been audited and protected by regression tests. The 63 dated matrix rows match the screenplay dates and 2026 weekdays.
+- Next story task: continue the stitched-scene voice, pacing and repetition pass; expand mandatory material only where a genuine character/story gap exists. Do not inflate word count or add major choices. The approved Chapter Two target remains 72,000–86,400 player-facing words, and a timed story-only playthrough is still required before making a runtime claim.
+- PR #283 remains open, draft and unmerged. PR #371 remains open, draft and unmerged. Do not rebase/merge, begin gameplay integration, Chapter Three, Mira systems review or APK work until Chapters One and Two pass their story gates.
