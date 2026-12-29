@@ -117,8 +117,10 @@ test("C2-84 book payoff follows either C2-62 attendance state", () => {
   assert.ok(midpoint.includes("the book is still inside the bag."));
   assert.ok(midpoint.includes("taking the book out of the bag and putting it in the drawer"));
   assert.ok(closing.includes("The book is still where I left it."));
-  assert.ok(closing.includes("If I missed C2-62, omit that memory; the book remains in the bag."));
-  assert.ok(closing.includes("If I attended C2-62, it is in the drawer where I put it"));
+  assert.ok(closing.includes("If I attended C2-62, it is in the drawer where I put it after the family conversation."));
+  assert.ok(closing.includes("If I missed C2-62, it is in the bag where I left it after arriving."));
+  assert.ok(!closing.includes("The body uses neutral 'where I left it' wording"));
+  assert.ok(!closing.includes("omit that memory; the book remains in the bag."));
   assert.ok(dateBoundary.includes("**C2-84 book-shelf callback:**"));
   assert.ok(dateBoundary.includes("The book is on the shelf now."));
   assert.ok(!dateBoundary.includes("include only if Candy attended C2-84"));
