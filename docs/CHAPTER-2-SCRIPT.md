@@ -1243,25 +1243,25 @@ They explain that they could not attend the recent discussion because their even
 
 The note reads:
 
-*We could not attend the discussion. We understand that the current layout is temporary. Please do not treat our absence as approval or opposition. If we notice a specific concern, we will raise it when we next speak with a neighbour.*
+*We could not attend the discussion. We understand that the residents are considering a temporary trial. Please do not treat our absence as approval or opposition. If we notice a specific concern, we will raise it when we next speak with a neighbour.*
 
-The note is short, but I read it twice. It says they would like the current arrangement to remain easy to understand when they pass through. If they notice a specific problem, they will raise it in the ordinary way they speak with neighbours. They are not volunteering to collect comments from other households or to maintain the noticeboard.
+The note is short, but I read it twice. It says they would like the proposal to be easy to understand when they pass through. If they notice a specific problem, they will raise it in the ordinary way they speak with neighbours. They are not volunteering to collect comments from other households or to maintain the noticeboard.
 
 The wording is careful without sounding formal. They are not asking for a separate meeting or demanding that the trial wait for them. They are simply making sure nobody mistakes silence for approval.
 
-The notice above it carries Devika's revised temporary-trial wording. It says the marked route should remain clear while people may still pause beside the bench if they do not block the route. The contact method for maintenance concerns is not yet settled, and no resident is expected to carry out repairs. The page does not pretend that a permanent arrangement has been approved; any later discussion about expenses or maintenance remains separate from the current trial.
+The notice above it carries Devika's revised wording for the proposed trial. It explains that the marked route is intended to remain clear while people may still pause beside the bench if they do not block the route. The contact method for maintenance concerns is not yet settled, and no resident is expected to carry out repairs. The page does not pretend that a permanent arrangement has been approved; any later discussion about expenses or maintenance remains separate from the current trial.
 
-I look from one page to the other. The notice explains the temporary arrangement; the handwritten note explains what cannot be inferred from the people who missed the discussion. People have work, family routines and reasons to be elsewhere. A meeting can be useful without representing everyone. Kavitha and Sandeep's note is neither approval nor opposition: they know what is being tried, can use the space and have not agreed to anything beyond that. The review-date space remains blank; the contact route is unsettled and no coordinator has been invented. The trial can continue without treating absence as consent or making me its messenger. The note stays beside the notice for anyone who needs that context.
+I look from one page to the other. The notice explains the proposed arrangement; the handwritten note explains what cannot be inferred from the people who missed the discussion. People have work, family routines and reasons to be elsewhere. A meeting can be useful without representing everyone. Kavitha and Sandeep's note is neither approval nor opposition: they know what is being considered, can continue using the space as usual and have not agreed to anything beyond that. The review-date space remains blank; the contact route is unsettled and no coordinator has been invented. The residents can continue discussing the proposal without treating absence as consent or making me its messenger. The note stays beside the notice for anyone who needs that context.
 
 A person comes through the entrance carrying a folded umbrella. They stop near the board and read the larger heading, then lean closer to the smaller lines. I move a little to one side so they can see the page without having to ask me to move.
 
-**PASSER-BY:** Is this the arrangement they're trying now?
+**PASSER-BY:** Is this the arrangement they're considering?
 
-I say that the notice describes it as temporary. They read the three points again, looking from the words to the square beyond the board.
+I say that the notice describes it as a proposal; the trial has not started yet. They read the three points again, looking from the words to the square beyond the board.
 
-**PASSER-BY:** So the bench can still move?
+**PASSER-BY:** So the bench might move?
 
-I tell them that is what the notice says. The person looks towards the bench, then back at the page.
+I tell them that is one of the possibilities the residents are considering. The person looks towards the bench, then back at the page.
 
 **PASSER-BY:** And if something needs fixing?
 
@@ -1275,9 +1275,9 @@ They read the note from Kavitha and Sandeep as well. Their eyes pause on the sen
 
 **PASSER-BY:** That's fair. People aren't always free when everyone else is.
 
-They fold the umbrella more tightly and continue towards the square. They have not endorsed the trial or objected to it. They have understood what is temporary, what is still undecided and why the notice does not give them a contact that the residents have not agreed to provide.
+They fold the umbrella more tightly and continue towards the square. They have not endorsed the trial or objected to it. They have understood what is being considered, what is still undecided and why the notice does not give them a contact that the residents have not agreed to provide.
 
-I remain by the board for another moment. The page cannot answer every question, and it should not pretend to. It gives someone arriving late enough information to use the space and enough honesty to know what remains open. That is more useful than a polished notice that quietly invents certainty.
+I remain by the board for another moment. The page cannot answer every question, and it should not pretend to. It gives someone arriving before the trial enough information to understand the proposal and enough honesty to know what remains open. That is more useful than a polished notice that quietly invents certainty.
 
 As I leave the square, the page is still there for the next person who wants to understand what is happening.
 
