@@ -297,7 +297,7 @@ test('C2-20 replaces the duplicate Kabir arc slot and preserves first meetings',
   assert.match(main, /state\.flags\.push\('c2-20-missed'\)/);
   assert.match(main, /person\.id === 'kiran-shetty' && person\.status === 'around'/);
   assert.match(main, /event\.id === 'kabir-first-meeting' &&[\s\S]*state\.world\.dayIndex === 26 &&[\s\S]*state\.world\.periodIndex === 1/);
-  assert.match(main, /state\.mode === 'free-roam' && !preserveWindowForKabirRecovery/);
+  assert.match(main, /state\.mode === 'free-roam' && event\.advancesTime !== false && !preserveWindowForKabirRecovery/);
 });
 
 test('C2-62 family midpoint records the book in the drawer before C2-84', async () => {
