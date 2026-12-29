@@ -4,6 +4,14 @@ C2-83 is available only after Candy has met Meera and completed C2-61's existing
 
 ---
 
+## Latest Chapter Two verification checkpoint — 30 December 2026
+
+PR #283 remains **open, draft and unmerged** on `avi/chapter-two-mainline-expansion-1`, based on `main` at `912dd4f2667a7a6112468115667c1c9915576d23`. The latest source/test head is `c7ab6a2e539103e345d5f229dd09e0f38aab3949`; Verify game **#3535 passed on that exact head** with **613/613 tests**, story/relationship validation, TypeScript checking and Vite production build. [Run #3535](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52607694146).
+
+The exact selected-path parser reports **71,904 shortest / 71,983 representative / 72,097 longest** player-facing words across 61 required entries and seven major choices, under full-attendance/full-cast assumptions. The shortest path is **96 words below** the 72,000-word editorial floor. Do not pad mechanically; these are selected-path editorial estimates, not measured runtime or a typical-playthrough prediction.
+
+---
+
 ## Chapter Two chronological route reconciliation — 29 December 2026
 
 A fresh comparison of the current screenplay headings and dated route matrix confirms 63 screenplay headings: 61 required entries plus optional C2-41 and C2-63. The route matrix has 63 dated rows: 61 required entries plus the optional C2-28 morning observation and C2-41 alternate; C2-63 remains optional and unscheduled. The latest story/parser/test source head `5c50f6f1309aa105d4c9d1ed650e0f6ac44fd24f` passed Verify game #3492 with **613/613 tests**, story/relationship validation, TypeScript and Vite production build. The selected-path parser reports **71,868 / 71,941 / 72,061** (shortest/representative/longest) under full-attendance/full-cast assumptions and seven major choices; the shortest is 132 words below the 72,000-word editorial floor. A later documentation-only head `12dcceccf251e107f4d45c068943017cf8d0263e` passed Verify game #3495 with the same 613/613 tests and production build. This is not measured runtime. C2-37 is set at the town square in the screenplay and the route matrix now matches it. C2-46 remains Ananya's client-room follow-through from C2-51, not a shared-square scene. The earlier “62 mainline visit rows” wording was inaccurate and is corrected below.
