@@ -18,7 +18,7 @@ The separate eight-hour normal-playthrough target remains unmet. The previous ro
 
 Current screenplay inventory estimates are recorded in `docs/NARRATIVE-CONSOLIDATION-AUDIT.md`. They are document-body counts, not dialogue-only route counts or verified playtime. Do not close the gap by relabelling optional scenes, using repetitive padding, or counting free-roam and everyday activities.
 
-The current work is screenplay-only. Chapters Three–Seven have no runtime scene keys, schedules, flags or resolver integration. Continue writing and selective consolidation, then build the runtime route/knowledge specifications. Do not claim normal-route playtime until route content is measured and playtested.
+Chapters Three–Seven remain screenplay-only and have no runtime scene keys, schedules, flags or resolver integration. Continue writing and selective consolidation, then build the runtime route/knowledge specifications. Do not claim normal-route playtime until route content is measured and playtested.
 
 ## Chapter Two mainline expansion status — 28 December 2026
 
