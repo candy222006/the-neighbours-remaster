@@ -669,3 +669,21 @@ test('Monday veranda choices lead to distinct conversations rather than duplicat
   assert.match(neighbours, /small practical things/);
   assert.match(neighbours, /newcomers are included/i);
 });
+
+
+test('Saturday gathering dialogue respects every Friday attendance decision', () => {
+  const ananyaTask = chapterOneStory['saturday-ananya'].text;
+  assert.match(ananyaTask, /ninna ajji helidru, ninu belagge barabahudu anta/i);
+  assert.doesNotMatch(ananyaTask, /ninna ajji helidru ninu sahaya maadtiiya anta/i);
+
+  const supplies = chapterOneStory['saturday-morning'].choices.find(choice => choice.next === 'saturday-supplies');
+  assert.equal(supplies?.label, 'Help Ajji pack the supplies, then join them.');
+  assert.equal(chapterOneStory['saturday-supplies'].next, 'saturday-arrival');
+
+  for (const id of ['friday-prepare', 'friday-undecided', 'friday-decline']) {
+    assert.ok(chapterOneStory[id], id + ' must remain a valid Friday attendance outcome');
+  }
+  assert.ok(chapterOneStory['saturday-arrival-accepted']);
+  assert.ok(chapterOneStory['saturday-arrival-undecided']);
+  assert.ok(chapterOneStory['saturday-arrival-reconsidered']);
+});
