@@ -2131,7 +2131,7 @@ I say that is how I understand it. The note describes what the residents are obs
 
 **MAN:** If they're still comparing things, what would you pay attention to first?
 
-I tell him I can offer one observation, not settle the layout. He says he can pass it along when he next speaks with the residents; they can decide whether it is useful. There is no formal contact route and no expectation that I keep collecting comments.
+I tell him I can offer one observation, not settle the layout. There is no formal contact route and no expectation that I keep collecting comments.
 
 A little later, a woman arrives with a folded umbrella while a child rides a small bicycle in a slow loop around the open patch. The child turns before reaching the bench, then pauses near the tree. The woman waits without calling across the square; when the child starts again, she moves towards the path. The patch gives the bicycle room to turn and lets the woman wait without standing in the walking line. A few minutes later, both have moved on.
 
@@ -2151,9 +2151,7 @@ The shade remains useful, the open patch is usable, and the route still asks peo
 - **Make no further change until the residents have more observations.**  
   Waiting is also a decision. The current arrangement remains temporary, and nobody is assigned to monitor it. The residents can continue using the space without treating every small movement as a new test.
 
-If I chose to wait for more observations, I tell him that is the view I would pass along too. The residents can decide whether they need more ordinary use before changing anything; I am not responsible for gathering it.
-
-I give him the one observation I chose. He listens, then says he will pass it along when he next speaks with the residents. He does not promise that they will follow it; they will compare it with their own notes and decide for themselves.
+I give him my answer. He listens, then says he will pass it along when he next speaks with the residents. He does not promise that they will follow it; they will compare it with their own notes and decide for themselves.
 
 After the residents compare the observation with their own notes, the next step is written in plain language. It records the limited action they choose, not a permanent instruction. The surface concern remains separate and still needs the appropriate inspection route. The trial has not solved drainage or created a maintenance duty.
 
