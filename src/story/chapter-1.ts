@@ -2197,7 +2197,7 @@ export const chapterOneStory: Story = {
 
   'arrival-grandmother-routine': {
     speaker: "Narration",
-    background: 'living-room',
+    background: 'bedroom',
     day: 'MONDAY',
     period: 'AFTERNOON',
     next: 'veranda-evening',
