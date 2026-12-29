@@ -323,12 +323,14 @@ test("C2-74 introduces Basavaraj when Candy missed the first tea-stall scene", (
   assert.ok(scene.includes("**SHANKAR:** This is Basavaraj. He drives an auto around town."));
   assert.ok(scene.includes("**BASAVARAJ:** I'm Basavaraj. We haven't properly met."));
   assert.ok(scene.includes("After the introduction, Basavaraj uses the ordinary greeting below."));
-  const sceneBody = scene.slice(scene.indexOf("The tea stall is quieter than it was when I first came here."));
-  const shankarIntroducesBasavaraj = sceneBody.indexOf("**SHANKAR:** This is Basavaraj. He drives an auto around town.");
-  const basavarajIntroducesHimself = sceneBody.indexOf("**BASAVARAJ:** I'm Basavaraj. We haven't properly met.");
-  const ordinaryGreeting = sceneBody.indexOf("**BASAVARAJ:** Come, sit. The morning hasn't become too busy yet.");
+  const shankarIntroducesBasavaraj = scene.indexOf("**SHANKAR:** This is Basavaraj. He drives an auto around town.");
+  const basavarajIntroducesHimself = scene.indexOf("**BASAVARAJ:** I'm Basavaraj. We haven't properly met.");
+  const ordinaryGreeting = scene.indexOf("**BASAVARAJ:** Come, sit. The morning hasn't become too busy yet.");
   assert.ok(shankarIntroducesBasavaraj >= 0 && basavarajIntroducesHimself > shankarIntroducesBasavaraj);
   assert.ok(ordinaryGreeting > basavarajIntroducesHimself);
+  const sceneBody = scene.slice(scene.indexOf("The tea stall is quieter than it was when I first came here."));
+  assert.ok(!sceneBody.includes("**SHANKAR:** This is Basavaraj."));
+  assert.ok(!sceneBody.includes("**BASAVARAJ:** I'm Basavaraj. We haven't properly met."));
   assert.ok(sceneBody.includes("The man looks at me."));
   assert.ok(!sceneBody.includes("The man folds the newspaper halfway and looks at me."));
   assert.ok(scene.includes("**BASAVARAJ:** Come, sit. The morning hasn't become too busy yet."));
