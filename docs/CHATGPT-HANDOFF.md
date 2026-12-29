@@ -1,3 +1,14 @@
+## Chapter Two resolver and date-boundary review — 29 December 2026
+
+- Completed a read-only review of the integrated character-arc resolver, resident schedule windows, C2-01/C2-12 shared-space events, C2-13 callback families, C2-14 close helper and focused tests. No runtime or gameplay-system source was changed.
+- Resolver order keeps unfinished personal arcs, romance stages, youth/household events and grandparent arcs ahead of C2-13. The six callback families are schedule/meeting-gated, one-shot and last in the resolver. C2-01/C2-12 remain the existing shared-space mainline anchors; C2-02–C2-11 and C2-13 are optional runtime encounters, not the 61-entry expanded screenplay route. Do not count thematic counterparts as integrated mainline scenes or schedule both old and consolidated versions.
+- **Deferred integration blocker:** `src/main.ts` currently checks C2-14 before other free-roam event/festival presentation and opens it without advancing time. The helper threshold `dayIndex > 20` corresponds to Monday 6 July 2026 (world day index starts at 0 on Monday), which matches the expanded three-week date. But the helper's comment and text still say Sunday 28 June / Monday 29 June. More importantly, C2-84 is a screenplay-only Monday 6 July morning scene and the current close check has no C2-84 completion gate, so the close can open at the start of that date before the intended C2-84 beat.
+- Do not fix this by shifting the day threshold alone. In the later runtime integration, implement/represent C2-84 and gate C2-14 until after it; then update the stale date comment, close text and test title/expectations together. Preserve `advanceTime=false`.
+- This is a runtime integration issue, not a screenplay continuity defect. Keep it deferred until the story gate is accepted and integration work is explicitly resumed. No new scenes, flags, schedules, systems, rebase or merge in this review.
+- Latest exact-head checks before this documentation update: Chapter One #3440 passed on `4701f2797c9c31aa6b05796cbfb86d5915d479cd`; Chapter Two #3446 passed on `b7901cf81863b73b7d50535a2fb8562f64fdc387`. The documentation update itself requires its own exact-head check.
+
+---
+
 ## Current Chapter Two execution checkpoint — 29 December 2026
 
 - PR #283 remains **open, draft and unmerged**; latest source/test head is `4e9a4f16c2fb07139931c433e8d1df15ef02be94`, and subsequent branch commits update documentation only. Base `main` is `912dd4f2667a7a6112468115667c1c9915576d23`. GitHub reports the branch is diverged; do not rebase or merge during story completion.
