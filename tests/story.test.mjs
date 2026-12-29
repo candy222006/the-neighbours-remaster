@@ -98,6 +98,12 @@ test('Each neighbour has a distinct optional Sunday personal follow-up', () => {
 });
 
 
+
+test('Candy’s Sunday family narration uses his familiar name for Ajji', () => {
+  assert.match(story['sunday-family-chat'].text, /I slow my pace so Ajji can catch up beside us/i);
+  assert.doesNotMatch(story['sunday-family-chat'].text, /I slow my pace so Saraswathi can catch up/i);
+});
+
 test('Sunday callback hub returns without assigning Ajji’s or Ajja’s response to the wrong speaker', () => {
   const followup = story['sunday-evening-followup'];
   assert.equal(followup.speaker, 'Narration');
