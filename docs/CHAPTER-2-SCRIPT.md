@@ -261,11 +261,7 @@ Ananya watches the two moments.
 
 **ANANYA:** That's the part I can't draw. The same bench is useful to one person and not useful to another.
 
-Meera says she could photograph the empty path, but she does not want to take a picture of people without asking. Devika says the noticeboard should explain what is being tried, but it should not sound as if residents have already agreed to a permanent arrangement.
-
-**MEERA:** If I photograph the empty square, people might think nobody uses it. If I photograph people, I need to ask first. Neither picture tells the whole story.
-
-**DEVIKA:** And if the notice says "keep the area clear", someone may read that as a rule about where they can sit. The wording has to be more specific.
+**Attendance gate:** Keep Meera's photography observations and dialogue only when Meera is present; keep Devika's notice-wording observations and dialogue only when Devika is present. If either is absent, omit that resident's entire contribution without transferring it to another speaker.
 
 Ananya taps the sketchbook.
 
@@ -295,13 +291,13 @@ She asks whether I have noticed anything since arriving in the neighbourhood. Sh
 
 The conversation continues for another minute, but it does not resolve itself. A woman asks whether the bench can stay where it is until the weekend. Ananya says yes. Devika writes down the question, but does not promise that the bench will stay there permanently. Meera takes a photograph of the empty stretch of path after everyone has moved aside.
 
-The three women compare what they have noticed. Ananya talks about the physical route. Meera talks about what can be documented honestly. Devika talks about the difference between a suggestion and a rule. Their priorities overlap, but they are not identical.
+The residents who remain compare what they have noticed. Keep each observation with its speaker: Ananya discusses the physical route, Meera discusses what can be documented honestly, and Devika discusses the difference between a suggestion and a rule. With one resident, retain only that person's observation; with none, omit this exchange. Their priorities overlap, but they are not identical.
 
 If only one neighbour is available, the same core question is carried by that person. Ananya can explain the layout trade-off, Meera can explain the limits of a photograph, or Devika can explain why wording matters. The missing residents do not appear as voices from nowhere.
 
 **Closing beat:** The neighbours continue talking to one another. Candy may stay or leave. The scene does not end with everyone turning to him for the answer.
 
-As the conversation breaks up, the person with the cloth bag returns to the bench. They ask whether they can sit for a minute while they wait for someone. Ananya says of course. The person sits, and another resident passes along the route without needing to change direction. The trial is still only a sketch and a discussion, but the square remains available to people who were not part of the conversation.
+As the conversation breaks up, the person with the cloth bag returns to the bench. They ask whether they can sit for a minute while they wait for someone. The available resident indicates that the bench is still available. The person sits, and another resident passes along the route without needing to change direction. The trial is still only a sketch and a discussion, but the square remains available to people who were not part of the conversation.
 
 If Candy is still nearby, the person may ask what he thinks of the arrangement. He can say he is still learning how the square is used, explain that the bench is temporary, or point to the residents who are making the decision. None of these answers changes the trial outcome. The important thing is that Candy does not pretend to know more than he does.
 
