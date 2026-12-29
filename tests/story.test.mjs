@@ -191,7 +191,8 @@ test('Week One gives Ananya, Meera and Devika optional personal scenes', () => {
     if (story[id].next) assert.ok(story[story[id].next], id + ' points to missing next scene ' + story[id].next);
   }
   assert.equal(story['tuesday-ananya-open'].choices.length, 3);
-  assert.equal(story['tuesday-ananya-brief'].choices.length, 3);
+  assert.equal(story['tuesday-ananya-brief'].choices, undefined);
+  assert.equal(story['tuesday-ananya-brief'].next, 'tuesday-ananya-open');
   assert.equal(story['friday-call-home'].choices.length, 4);
   assert.equal(story['friday-call-nandini'].choices.length, 2);
   assert.equal(story['friday-call-amma'].choices.length, 2);
@@ -986,6 +987,10 @@ test('Tuesday Ananya introduction answers her name question in both reply option
   assert.match(introduction.choices[1].label, /your name and that you remember her/i);
   assert.equal(introduction.choices[1].next, 'tuesday-ananya-brief');
   assert.match(story['tuesday-ananya-brief'].text, /You remember me from before/i);
+  assert.equal(story['tuesday-ananya-brief'].next, 'tuesday-ananya-open');
+  assert.match(story['tuesday-ananya-open'].text, /I have a few minutes before school pickup/i);
+  assert.deepEqual(introduction.choices.map(choice => choice.effects.find(effect => effect.character === 'ananya').changes.familiarity), [1, 2]);
+  assert.ok(introduction.choices.every(choice => choice.effects.some(effect => effect.flag === 'met-ananya')));
 });
 
 test('Friday Ananya work conversation keeps its continuity flag without a separate Sunday menu', () => {
@@ -1076,9 +1081,11 @@ test('Sunday family and solo outings offer distinct lake scenes before convergin
     'sunday-family-video-call'
   ]);
   for (const id of ['sunday-home-kitchen', 'sunday-home-radio', 'sunday-home-rest']) {
-    assert.ok(story[id].choices.some(choice => choice.next === 'sunday-evening'));
-    assert.ok(story[id].choices.some(choice => choice.next === 'sunday-family-video-call'));
+    assert.equal(story[id].next, 'sunday-home-call-choice');
+    assert.equal(story[id].choices, undefined);
   }
+  assert.deepEqual(story['sunday-home-call-choice'].choices.map(choice => choice.next), ['sunday-family-video-call', 'sunday-evening']);
+  assert.equal(story['sunday-home-call-choice'].choices[0].effects.length, 4);
 });
 
 
@@ -1659,10 +1666,11 @@ test('Sunday at home offers three distinct family and quiet-time routes', () => 
   assert.deepEqual(home.choices.slice(0, 3).map(choice => choice.next), expected);
   assert.deepEqual(home.choices.slice(3).map(choice => choice.next), ['sunday-neighbour-walk', 'sunday-family-video-call']);
   for (const id of expected) {
-    assert.ok(story[id].choices.some(choice => choice.next === 'sunday-evening'));
-    assert.ok(story[id].choices.some(choice => choice.next === 'sunday-family-video-call'));
+    assert.equal(story[id].next, 'sunday-home-call-choice');
+    assert.equal(story[id].choices, undefined);
     assert.ok(story[id].text.length > 350, id + ' should be a complete optional scene');
   }
+  assert.deepEqual(story['sunday-home-call-choice'].choices.map(choice => choice.next), ['sunday-family-video-call', 'sunday-evening']);
   assert.equal(story['sunday-family-video-call'].next, 'sunday-family-call-nandini');
   assert.equal(story['sunday-family-call-nandini'].next, 'sunday-family-call-arjun');
   assert.equal(story['sunday-family-call-arjun'].next, 'sunday-family-call-amma');
@@ -1676,6 +1684,7 @@ test('Sunday at home offers three distinct family and quiet-time routes', () => 
   assert.match(story['sunday-home-kitchen'].text, /coriander|vegetables/i);
   assert.match(story['sunday-home-radio'].text, /radio|programme/i);
   assert.match(story['sunday-home-rest'].text, /Nobody comes looking/i);
+  assert.equal(story['sunday-home-call-choice'].speaker, 'Narration');
 });
 
 
@@ -2502,4 +2511,13 @@ test('Friday personal veranda respects the earlier Saturday plan conversation', 
   assert.match(story['friday-personal-veranda'].text, /Nobody asks me to revisit tomorrow's plan/i);
   assert.doesNotMatch(story['friday-personal-veranda'].text, /Nobody asks what I am doing tomorrow/i);
   assert.equal(story['friday-personal-veranda'].next, 'saturday-morning');
+});
+
+ 
+test('Chapter One choice inventory reflects the consolidated shared menus', () => {
+  const choiceBeats = Object.values(story).filter(beat => Array.isArray(beat.choices));
+  const optionCount = choiceBeats.reduce((total, beat) => total + beat.choices.length, 0);
+  assert.equal(Object.keys(story).length, 272);
+  assert.equal(choiceBeats.length, 71);
+  assert.equal(optionCount, 197);
 });

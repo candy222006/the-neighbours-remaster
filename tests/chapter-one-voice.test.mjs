@@ -614,7 +614,7 @@ test('Sunday family and closing scenes separate spoken replies from shared narra
   for (const id of ['sunday-family', 'sunday-home', 'sunday-close-quiet', 'sunday-close-town']) {
     assert.notEqual(chapterOneStory[id].speaker, 'Narration', id + ' should remain a direct character reply');
   }
-  for (const id of ['sunday-home-kitchen', 'sunday-home-radio', 'sunday-relationship-ananya', 'sunday-relationship-meera', 'sunday-relationship-devika', 'sunday-close-people']) {
+  for (const id of ['sunday-home-kitchen', 'sunday-home-radio', 'sunday-home-call-choice', 'sunday-relationship-ananya', 'sunday-relationship-meera', 'sunday-relationship-devika', 'sunday-close-people']) {
     assert.equal(chapterOneStory[id].speaker, 'Narration', id + ' contains actions or more than one speaker');
   }
   assert.match(chapterOneStory['sunday-relationship-ananya'].text, /I ask Ajja about Ananya/i);
@@ -838,9 +838,16 @@ test('Sunday quiet-rest scene uses the upstairs bedroom environment', () => {
   assert.match(rest.text, /fan turns above me/i);
 });
 
-test('Sunday town close lets the Romanised Kannada line stand without an immediate English translation', () => {
-  const text = chapterOneStory['sunday-close-town'].text;
-  assert.match(text, /ondu uru andre angadigala patti matra alla/i);
-  assert.match(text, /Svalpa samaya kodu/i);
-  assert.doesNotMatch(text, /A town is more than a list of shops/i);
+test('important Romanised Kannada meaning is clear from nearby English', () => {
+  assert.match(chapterOneStory['sunday-close-town'].text, /ondu uru andre angadigala patti matra alla/i);
+  assert.match(chapterOneStory['sunday-close-town'].text, /A town is more than a list of shops/i);
+  assert.match(chapterOneStory['sunday-morning'].text, /It is Sunday\. Shall we go out this morning/i);
+  assert.match(chapterOneStory['saturday-task-choice'].text, /Which group would you like to join/i);
+  assert.match(chapterOneStory['traffic-reply'].text, /Traffic is always part of this road/i);
+});
+
+ 
+test('Chapter One keeps repeated without-constructions under control', () => {
+  assert.ok((source.match(/\bwithout\b/gi) ?? []).length <= 30,
+    'avoid leaning on repeated without-phrasing when a direct sentence is clearer');
 });
