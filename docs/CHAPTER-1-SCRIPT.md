@@ -2208,3 +2208,26 @@ The guest-room choice labelled “modalu coffee, amele room!” previously ackno
 - Runtime source commit: `e20fd324b9d41575882e1e7ab05323d03aaefa20`.
 - Regression commit: `5684bf7235a1548f9e38f873b27dbfd6b56a0e1c`.
 - Exact-head automated execution remains pending.
+
+## Latest Chapter One route and staging audit — 29 December 2026
+
+Two small Monday arrival issues were corrected during the final route read:
+
+- `settle-room`, `arrival-unpack` and `arrival-window` now use the bedroom background because they take place in Candy's guest room; the prose and destinations are unchanged.
+- The “coffee first” choice now passes through `arrival-coffee-first`, showing Ajji serving the coffee and Candy finishing it before he takes his bag upstairs. The freshen-up-first route is unchanged. The Monday runtime crosswalk records both sequences.
+- `sunday-end` uses the living-room background, matching the indoor details in its closing narration.
+
+Fresh static checks on the resulting runtime source:
+
+- 271 unique scene keys and 404 literal `next` destinations; zero unresolved destinations.
+- All 271 scenes have a speaker, player-facing text, background, day and period; all are reachable from `prologue` in the source graph.
+- No backward day/period transitions or exact repeated player-facing sentences of nine or more words.
+- 209 Narration beats; zero unquoted second-person or narrator-name violations.
+- Romanised Kannada appears in direct character dialogue on all seven days; no flagged spellings from the voice guide were found.
+
+These remain static source checks, not executed automated tests, a manual playthrough or measured playtime. The previous source-derived route word counts predate the new coffee-first beat and must be recalculated from the exact final source/test head before being quoted again. Exact-head automated tests, TypeScript checking and production build remain unverified.
+
+- Guest-room background source: `0ca126b1b2130b1c024a0082ff15a5335898837d`.
+- Guest-room regression: `dd7dd75df00c2af25e18136718c0ea5ce9ded3dd`.
+- Coffee-first route source: `e20fd324b9d41575882e1e7ab05323d03aaefa20`.
+- Coffee-first regression: `5684bf7235a1548f9e38f873b27dbfd6b56a0e1c`.
