@@ -803,6 +803,15 @@ test('mixed Chapter One exchanges keep action in Candy POV narration and preserv
 });
 
 
+test('Sunday night closing scene uses the living-room environment described by its narration', () => {
+  const ending = chapterOneStory['sunday-end'];
+  assert.equal(ending.day, 'SUNDAY');
+  assert.equal(ending.period, 'NIGHT');
+  assert.equal(ending.background, 'living-room');
+  assert.match(ending.text, /fan turns slowly above the living room/i);
+  assert.match(ending.text, /Ajja’s newspaper is folded on the armrest/i);
+});
+
 test('Sunday town close lets the Romanised Kannada line stand without an immediate English translation', () => {
   const text = chapterOneStory['sunday-close-town'].text;
   assert.match(text, /ondu uru andre angadigala patti matra alla/i);
