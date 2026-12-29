@@ -1,3 +1,13 @@
+## Latest Chapter Two handoff — 30 December 2026
+
+- PR #283 remains open, draft and unmerged. Latest source/test head: `2a1646a4c5aa2a3e146ab1e663f969d6905ed744` (Verify #3589 passed, 615/615); latest documented route matrix head: `02221d6538843ed8bef2fcbcb93f6e0de6bfeea3` (Verify #3590 passed, 615/615). A newer documentation-only PR-body/checkpoint update may follow; verify exact head before claiming it passed.
+- C2-84 is now integrated as the final personal scene. C2-14 waits for C2-84 or the end of its morning window and conditionally recalls the book only if C2-84 was attended.
+- The authored route remains 61 required entries and seven major choices, with the same 71,899 / 71,978 / 72,092 shortest/representative/longest editorial estimate. **57 required entries are still screenplay-only.** This is not full runtime integration.
+- Chapter One PR #371 remains open/draft/unmerged at source/test head `67168c7da5e9e7a153323d3d16562f8e05f15cf8`; Verify #3452 passed on that exact head. Timed story-only playthrough and fluent native-speaker review remain outstanding.
+- Do not merge/rebase, start Chapter Three or unrelated gameplay integration, or build an APK during the current story-completion pass.
+
+---
+
 ## C2-63 final-week availability audit — 30 December 2026
 
 The optional Meera photo-essay continuation remains unscheduled. The earlier no-slot note listed only the first six Monday/Wednesday/Friday evening conflicts and omitted the final-week windows. The canonical screenplay and route matrix now include all nine occupied windows: C2-29, C2-61, C2-48, C2-44, C2-20, C2-21, C2-80 or its higher-priority Kiran household event, C2-83 or its higher-priority Meera prerequisite event, and C2-81. This corrects the completeness of the scheduling rationale only; C2-63 remains optional, screenplay-only and outside the selected route. Added regression coverage so the two canonical documents cannot silently revert to the incomplete six-window list. No story scene, route, schedule, flag or runtime behaviour changed.
@@ -36,15 +46,16 @@ Chapter One PR #371 remains open, draft and unmerged at source/test head `67168c
 
 ---
 
-## Chapter Two resolver and date-boundary review — 29 December 2026
+## Chapter Two final-scene runtime integration — 30 December 2026
 
-- Completed a read-only review of the integrated character-arc resolver, resident schedule windows, C2-01/C2-12 shared-space events, C2-13 callback families, C2-14 close helper and focused tests. No runtime or gameplay-system source was changed.
-- Resolver order keeps unfinished personal arcs, romance stages, youth/household events and grandparent arcs ahead of C2-13. The six callback families are schedule/meeting-gated, one-shot and last in the resolver. C2-01/C2-12 remain the existing shared-space mainline anchors; C2-02–C2-11 and C2-13 are optional runtime encounters, not the 61-entry expanded screenplay route. Do not count thematic counterparts as integrated mainline scenes or schedule both old and consolidated versions.
-- **Deferred integration blocker:** `src/main.ts` currently checks C2-14 before other free-roam event/festival presentation and opens it without advancing time. The helper threshold `dayIndex > 20` corresponds to Monday 6 July 2026 (world day index starts at 0 on Monday), which matches the expanded three-week date. But the helper's comment and text still say Sunday 28 June / Monday 29 June. More importantly, C2-84 is a screenplay-only Monday 6 July morning scene and the current close check has no C2-84 completion gate, so the close can open at the start of that date before the intended C2-84 beat.
-- Do not fix this by shifting the day threshold alone. In the later runtime integration, implement/represent C2-84 and gate C2-14 until after it; then update the stale date comment, close text and test title/expectations together. Preserve `advanceTime=false`.
-- This is a runtime integration issue, not a screenplay continuity defect. Keep it deferred until the story gate is accepted and integration work is explicitly resumed. No new scenes, flags, schedules, systems, rebase or merge in this review.
-- Latest exact-head checks before this documentation update: Chapter One #3440 passed on `4701f2797c9c31aa6b05796cbfb86d5915d479cd`; Chapter Two #3446 passed on `b7901cf81863b73b7d50535a2fb8562f64fdc387`. The documentation update itself requires its own exact-head check.
+- Added C2-84, **The book on the shelf**, to the daily-life runtime at the grandparents' home on Monday 6 July morning. The scene uses the existing C2-62 attendance state to retrieve the book from the drawer or bag and only includes the childhood-book callback when C2-62 was completed.
+- C2-84 records `c2-84-complete` and `c2-84-book-shelved` without advancing time. If it is missed, the event is no longer offered after the morning period.
+- Corrected C2-14's runtime close to follow C2-84 when attended or to appear after the final morning window when missed. Its C2-84 callback is attendance-gated. The current world period is passed to the close resolver to prevent the transition appearing before the final scene.
+- Latest source/test head `2a1646a4c5aa2a3e146ab1e663f969d6905ed744` passed Verify game **#3589**: **615/615 tests**, story/relationship validation, TypeScript checking and Vite production build. [Run #3589](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52614272198).
+- Documentation head `02221d6538843ed8bef2fcbcb93f6e0de6bfeea3` passed Verify game **#3590**: **615/615 tests**, story/relationship validation, TypeScript checking and Vite production build. [Run #3590](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52614441008).
+- This is a final-scene/close integration only. The other **57 required Chapter Two mainline entries remain screenplay-only** and still need controlled runtime integration. Do not describe the full 61-entry chapter as playable or complete. The full timed playthrough remains outstanding.
 
+---
 ---
 
 ## Current Chapter Two execution checkpoint — 29 December 2026
