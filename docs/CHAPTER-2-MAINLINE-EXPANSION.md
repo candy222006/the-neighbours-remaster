@@ -2295,3 +2295,20 @@ The committed route counter was executed in isolated V8 against the current scre
 - A custom in-memory harness executed all 25 Chapter Two route-test assertion bodies against the exact source files: **25/25 passed**. The subprocess result in the first test was supplied from the independently executed parser. This is not an actual Node test-runner invocation; `npm test`, build, CI and timed playthrough remain unverified.
 
 Continue the Chapter Two-only quality and route-accessibility pass. Do not begin Chapter Three or gameplay integration until Chapter Two passes its official verification gates.
+
+
+## Public-place discovery continuity correction — 29 December 2026
+
+The Chapter Two mainline now treats its own visits to existing public places as discovery, so optional first-discovery activities are not prerequisites for story access or later map access:
+
+- C2-50/C2-65: existing `visited-market`.
+- C2-52/C2-79: existing `visited-cafe`, with Nikhil's introduction when absent and a familiar greeting when already discovered.
+- C2-54: existing `visited-bakery` plus `bakery-talked-to-kavya`; conditional introduction when the conversation flag is absent.
+- C2-56: existing `visited-provision`.
+- C2-76: existing `visited-pharmacy`, with a conditional first-meeting greeting.
+
+These flags are already present in the game; no new flags or systems are added. Chapter One already sets `visited-tea-stall` through both tea-stall choices, so C2-74 inherits that existing continuity.
+
+The author-only C2-79 greeting alternatives were removed from player-facing text. The exact route counter now returns **72,222 / 72,273 / 72,424** (shortest/representative/longest) across 61 required entries and seven major choices. This supersedes the previous 72,237 / 72,288 / 72,439 estimate, which included conditional author instructions in the count. The shortest path clears the 72,000-word editorial floor by 222 words at 240 WPM; it is not measured playtime.
+
+Custom in-memory harness: **26/26** test assertion bodies passed. Official Node tests, GitHub Actions, build and timed playthrough remain outstanding. Continue Chapter Two-only story quality and route-accessibility review.
