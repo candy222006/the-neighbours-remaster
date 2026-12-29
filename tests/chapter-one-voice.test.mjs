@@ -821,6 +821,14 @@ test('guest-room arrival beats use the bedroom environment', () => {
   assert.match(chapterOneStory['arrival-window'].text, /desk lamp|window/i);
 });
 
+test('Friday personal and family-call room scenes use the bedroom environment', () => {
+  for (const id of ['friday-personal-evening', 'friday-personal-notebook', 'friday-amma-room', 'friday-amma-room-detail']) {
+    assert.equal(chapterOneStory[id].background, 'bedroom', id + ' is staged in Candy’s guest room');
+  }
+  assert.match(chapterOneStory['friday-amma-room'].text, /old desk and the window that looks onto the garden/i);
+  assert.match(chapterOneStory['friday-amma-room-detail'].text, /desk, the cupboard and the window/i);
+});
+
 test('Sunday town close lets the Romanised Kannada line stand without an immediate English translation', () => {
   const text = chapterOneStory['sunday-close-town'].text;
   assert.match(text, /ondu uru andre angadigala patti matra alla/i);
