@@ -4884,19 +4884,19 @@ I look across the square again. I can see the bench, the tree and the narrow tur
 If no eligible resident is present, show the three choice labels as Candy's private reflections and omit every resident-specific response line beneath them. Do not stage a voice or message from a resident who is absent. When one or more residents are present, show each named response below only if that specific resident is both already known to Candy and actually present; omit the other residents' lines. The selected lead's response is eligible because the lead was selected through the same met-and-present rule.
 
 1. **Ask what people find inconvenient when they actually use the space.**  
-   Candy asks the lead resident to describe the practical moments that make someone change direction or wait.  
+   If a resident is present, Candy asks that lead to describe the practical moments that make someone change direction or wait. If no resident is present, Candy privately identifies those as the kinds of moments he would pay attention to; he does not ask anyone or share the thought.  
    - Ananya: “Good. We should start with the part that makes someone change direction, not the part that looks untidy in a sketch.”  
    - Meera: “That is useful. I can photograph the space after people have moved through, but I do not want to turn anyone into an unasked-for subject.”  
    - Devika: “I can write down the concerns without turning them into a decision yet. Those are two different things.”
 
 2. **Suggest trying one small change for a week before agreeing to anything permanent.**  
-   Candy suggests a reversible arrangement that can be observed in ordinary use.  
+   If a resident is present, Candy suggests a reversible arrangement that can be observed in ordinary use. If no resident is present, he privately considers a reversible trial as one possible approach without communicating a proposal or setting an agreement.  
    - Ananya: “A temporary layout. Chalk, a movable bench, nothing that needs a contractor. That I can work with.”  
    - Meera: “A trial gives us something real to compare. The place looks different when people are actually using it.”  
    - Devika: “A temporary arrangement is easier to review. Nobody should be asked to agree to a permanent rule before the options are clear.”
 
 3. **Say you are still getting used to the place and would rather hear what the residents decide.**  
-   Candy is honest that he does not yet know enough to offer a recommendation.  
+   If a resident is present, Candy says he does not yet know enough to offer a recommendation. If no resident is present, he privately acknowledges that he is still learning the square and has no recommendation to communicate.  
    - Ananya: “Fair. We will argue about the bench without you, then. You can tell us what you notice next time.”  
    - Meera: “That is fair. I can keep documenting the space without asking you to take a side.”  
    - Devika: “That is a reasonable position. Being present does not make you responsible for every decision.”
