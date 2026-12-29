@@ -1488,7 +1488,7 @@ export const chapterOneStory: Story = {
     "day": "FRIDAY",
     "period": "AFTERNOON",
     "next": "friday-home",
-    "text": "I read the smaller note beneath the main notice. Ananya has written a list of plants that should tolerate the rain and the afternoon sun. Someone else has added, in a different handwriting, that the corner needs a proper watering rota. A third person has circled the words 'tea afterwards' twice. The plan is already being edited by people who have not yet arrived. It feels less like an organised event and more like the neighbourhood slowly agreeing to do something."
+    "text": "I read the smaller note beneath the main notice. Someone has written a list of plants that should tolerate the rain and the afternoon sun. Another resident has added, in a different handwriting, that the corner needs a proper watering rota. A third person has circled the words 'tea afterwards' twice. The plan is already being edited by people who have not yet arrived. It feels less like an organised event and more like the neighbourhood slowly agreeing to do something."
   },
   "friday-gloves": {
     "speaker": "Narration",
