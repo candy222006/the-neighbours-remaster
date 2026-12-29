@@ -439,6 +439,16 @@ test("route counter excludes all continuity heading variants", () => {
 });
 
 
+test("C2-69 defers to Tara's existing first-meeting event", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene = sceneById(screenplay, "69");
+  assert.ok(scene.includes("**First-meeting priority:**"));
+  assert.ok(scene.includes("`tara-first-meeting` event at Nayak home"));
+  assert.ok(scene.includes("C2-69 runs only after that event sets `met-tara`"));
+  assert.ok(scene.includes("omit C2-69 rather than force a duplicate introduction"));
+  assert.ok(!scene.includes("**First-meeting recovery:**"));
+});
+
 test("C2-68 uses Isha's existing Thursday-afternoon window and respects her arc prerequisite", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const scene = sceneById(screenplay, "68");
