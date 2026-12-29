@@ -2042,3 +2042,8 @@ Verify game #3326 failed during story validation: **602/603 tests passed**. The 
 - Moved C2-78 to Saturday 4 July afternoon, after the Saturday-morning C2-68/C2-70 entries and before C2-73 in the evening. The screenplay progression table, route matrix and chronology regression list are synchronized.
 - Added/updated the C2-78 regression assertion for the Saturday-afternoon window. No character, choice, flag, schedule entry or activity was added.
 - Screenplay commits: `dad04bb8bd3d9a3bd04bd55711d7c4998b732c13` and `222f658b71539f0d92e4899a8fb7e2a603e9af67`; matrix commit: `ae2804a5503266681b84ef4870a5a5011123b673`; test commit: `01c96c1e512065b0c8e686bfe82f69e0077c6ad4`. Exact-head CI is pending.
+
+
+## One-off resident-presence window inventory update — 29 December 2026
+
+The date-bound integration list also includes C2-69: Tara is at the Nayak home Tuesday 30 June night after her established Tuesday-evening café window. This is a one-off return-home follow-through, not a recurring Tuesday-night schedule. The route-matrix row now records that distinction. The deferred one-off presence inventory is therefore C2-66, C2-69, C2-71, C2-74 and C2-79; no recurring weekly schedule was changed.
