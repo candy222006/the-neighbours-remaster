@@ -1402,7 +1402,7 @@ export const chapterOneStory: Story = {
   },
   'sunday-home-rest': {
     speaker: 'Narration',
-    background: 'veranda',
+    background: 'bedroom',
     effect: 'breeze',
     day: 'SUNDAY',
     period: 'AFTERNOON',
