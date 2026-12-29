@@ -466,7 +466,7 @@ export const chapterOneStory: Story = {
   },
   "wednesday-meera-brief-followup": {
     speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "MORNING", next: "wednesday-meera-close",
-    text: "No worries. I won’t keep you standing here. I have to send a preview before lunch. Freelance life andre freedom ide, but deadlines kuda ive."
+    text: "I have to send a preview before lunch. Freelance life andre freedom ide, but deadlines kuda ive."
   },
   "wednesday-meera-close-extra": {
     speaker: "Narration", background: "green-path", day: "WEDNESDAY", period: "MORNING", next: "wednesday-afternoon",
@@ -685,7 +685,7 @@ export const chapterOneStory: Story = {
     day: 'WEDNESDAY',
     period: 'MORNING',
     next: 'wednesday-meera-brief-followup',
-    text: "sari, matte sigona. Evening hottige ee dari innu chennagirutte. The light is lovely then."
+    text: "sari. Evening hottige ee dari innu chennagirutte. The light is lovely then."
   },
   'wednesday-meera-close': {
     speaker: "Narration",
@@ -693,7 +693,7 @@ export const chapterOneStory: Story = {
     day: 'WEDNESDAY',
     period: 'MORNING',
     next: 'wednesday-meera-close-extra',
-    text: "She repeats my name, as if checking she has it right. 'Candy? Sari, nenapittukoltiini.' She checks the time on her phone. 'nanu hogbeku. photo kalisabeku.' The conversation ends naturally, without either of us trying to stretch it."
+    text: "She checks the time on her phone. 'nanu hogbeku. photo kalisabeku.' The conversation ends naturally, without either of us trying to stretch it."
   },
   'wednesday-meera-missed': {
     speaker: 'Narration',
