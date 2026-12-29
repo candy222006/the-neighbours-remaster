@@ -6827,7 +6827,7 @@ There is no publication plan, client delivery or request for approval. The essay
 
 The book is still where I left it.
 
-I find it when I go to put away a few things. It is lying where I left it, with the cover facing down and the bookmark tucked near the middle. The drawer has collected a few other things since then: a folded receipt, a spare cable and a pen I thought I had lost.
+I find it when I go to put away a few things. If I attended C2-62, it is in the drawer where I put it after the family conversation. If I missed C2-62, it is in the bag where I left it after arriving. The cover is facing down, and the bookmark is tucked near the middle. The drawer has collected a few other things since then: a folded receipt, a spare cable and a pen I thought I had lost.
 
 I take the book out and sit on the edge of the bed. The bookmark has not moved much. I read the first few lines on the page, then turn back a little because I cannot remember exactly where I stopped.
 
@@ -6843,7 +6843,7 @@ I pick it up once more and check the bookmark. I have not finished it. There is 
 
 If I attended C2-62, I remember Ajja's story about how I used to bring the book packed and only open it near the end of a visit.
 
-If I missed C2-62, omit that memory; the book remains in the bag. If I attended C2-62, it is in the drawer where I put it after the family conversation. The body uses neutral 'where I left it' wording so either state works. In both paths, I move it to the shelf without deciding to extend my stay.
+
 
 I go downstairs with the book in my hand. Ajji is at the kitchen counter, and Ajja is reading near the veranda door.
 
@@ -6883,7 +6883,7 @@ I sit down for a few minutes and read another page. I stop when I reach the end 
 
 The next page can wait. I leave the bookmark where it is; I do not need to finish the book to make room for it.
 
-The shelf looks a little untidy now, but I can reach the book without emptying the drawer. It is the one thing I moved because I wanted to.
+The shelf looks a little untidy now, but I can reach the book without emptying the drawer or unpacking the bag again. It is the one thing I moved because I wanted to.
 
 Downstairs, Ajja turns a page of his newspaper. Ajji is speaking to someone near the kitchen, her voice carrying through the hallway and then fading. The house has not stopped for my small decision. I like that. I can be part of the day without needing the day to revolve around me.
 
@@ -6895,7 +6895,7 @@ I think about how often I have treated a visit as something that has to be kept 
 
 The distinction is small, but it feels honest. I can be comfortable here without making a decision about the future. The house does not ask me to define what the next month will look like. For now, the book has a place, and I have a morning.
 
-**Continuity:** This is a personal follow-through to C2-62's family midpoint. If Candy attended C2-62, the childhood book memory may be recalled and the book is retrieved from the drawer where he placed it after that conversation. If he missed C2-62, omit the memory callback and retrieve the book from the bag. In either path, he moves it onto the shelf. The scene does not imply Candy has decided to extend his stay, and creates no new household responsibility or permanent move-in decision.
+**Continuity:** This is a personal follow-through to C2-62's family midpoint. If Candy attended C2-62, the childhood book memory may be recalled and the book is retrieved from the drawer where he placed it after that conversation. If he missed C2-62, omit the memory callback and retrieve the book from the bag where he left it after arriving. In either path, he moves it onto the shelf. The scene does not imply Candy has decided to extend his stay, and creates no new household responsibility or permanent move-in decision.
 
 ---
 
