@@ -745,23 +745,23 @@ test("C2-23 and C2-36 cast notes account for their unnamed passer-by dialogue", 
 test("C2-01 keeps named contributions and closing actions inside actual attendance", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const scene = sceneById(screenplay, "01");
-  assert.ok(scene.includes("Keep Meera's photography observations and dialogue only when Meera is present"));
-  assert.ok(scene.includes("keep Devika's notice-wording observations and dialogue only when Devika is present"));
-  assert.ok(scene.includes("If either is absent, omit that resident's entire contribution"));
-  assert.ok(scene.includes("With one resident, retain only that person's observation; with none, omit this exchange."));
-  assert.ok(scene.includes("The available resident indicates that the bench is still available."));
-  assert.ok(!scene.includes("Ananya says of course."));
+  assert.ok(scene.includes("Include Meera's photography observations and dialogue only when Meera is already known and present"));
+  assert.ok(scene.includes("include Devika's notice-wording observations and dialogue only when Devika is already known and present"));
+  assert.ok(scene.includes("If either is absent or not yet met, omit that resident's entire contribution."));
+  assert.ok(scene.includes("Keep every pair exchange conditional on both named residents being known and present"));
+  assert.ok(scene.includes("With one eligible resident, use only that resident's self-contained observations and response."));
+  assert.ok(scene.includes("With no eligible resident, keep the scene entirely Candy-only"));
 });
 
 
 test("C2-12 keeps the reversible trial inside actual resident attendance", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const scene = sceneById(screenplay, "12");
-  assert.ok(scene.includes("Include each named resident's actions and dialogue only when that resident is actually present and already met."));
+  assert.ok(scene.includes("Include each named resident's actions, observations and dialogue only when that resident is already known to Candy and actually present."));
   assert.ok(scene.includes("never transfer an absent person's viewpoint to someone else."));
-  assert.ok(scene.includes("With one core resident present, keep only that resident's self-contained observations and responses"));
-  assert.ok(scene.includes("With no core resident present, remove all resident decisions and use only Candy's observation"));
-  assert.ok(scene.includes("Do not imply that a resident has passed on Kiran's safety note unless that handoff is established."));
+  assert.ok(scene.includes("With one eligible resident present, retain only that resident's self-contained observations and responses and remove group framing."));
+  assert.ok(scene.includes("With no eligible resident present, omit all resident decisions, dialogue and outcome summaries; use only Candy's observation and private choice."));
+  assert.ok(scene.includes("Household-memory callbacks may recall earlier information but must never imply that the resident is physically present."));
 });
 
 
@@ -794,7 +794,7 @@ test("C2-22 presents the trial as upcoming on 25 June, before C2-12", () => {
 test("C2-36 remains the day-before preparation scene for the 27 June trial", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const preparation = sceneById(screenplay, "36");
-  assert.ok(preparation.includes("The notice says the layout will be tried tomorrow, not finalised."));
+  assert.ok(preparation.includes("It says the layout will be tried tomorrow, not finalised."));
   assert.ok(preparation.includes("The residents are trying a temporary arrangement tomorrow."));
   assert.ok(preparation.includes("tomorrow's temporary trial"));
   assert.ok(preparation.includes("The Saturday trial proceeds whether Candy attends or not."));
