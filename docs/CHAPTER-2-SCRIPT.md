@@ -3131,7 +3131,7 @@ She takes the folded list from her purse and checks it. One item is still missin
 
 The list goes back into the purse. The visit has not changed her routine or made me responsible for it. I have simply seen how much of her ordinary knowledge lives in small decisions she makes without announcing them. I also know two names now that I used to pass without noticing: Ramesh, who remembers the produce by the batch, and Leela, who knows how much Ajji will actually use.
 
-**Continuity and consequence:** Ajji's market familiarity is shown through existing recurring vendors Ramesh and Leela, without inventing a new business or permanent shopping schedule. Candy's purchase choice may be recalled in a later meal scene only if that item is actually used. Do not create a chore, household-duty flag or new recurring market event from this encounter. The scene is a shared outing, not a test of whether Candy remembers childhood details.
+**Continuity and consequence:** Ajji's market familiarity is shown through existing recurring vendors Ramesh and Leela, without inventing a new business or permanent shopping schedule. This story visit counts as discovering the market: set the existing `visited-market` flag if absent, so the scene itself unlocks the existing map entry. Candy's purchase choice may be recalled in a later meal scene only if that item is actually used. Do not create a chore, household-duty flag or new recurring market event from this encounter. The scene is a shared outing, not a test of whether Candy remembers childhood details.
 
 ---
 
@@ -3214,6 +3214,7 @@ She heads towards the lane with the groceries and the envelope held separately. 
 **Provisional window:** Wednesday 17 June, afternoon.  
 **Location:** Corner Café.  
 **Cast:** Nikhil, the café owner; Candy. Other customers remain unnamed and incidental.  
+**First-meeting recovery:** If the existing `visited-cafe` flag is absent, Nikhil introduces himself after explaining the empty window table: **NIKHIL:** I'm Nikhil, by the way. I run the café. Candy gives his name. If `visited-cafe` is already present, omit the introduction. No new Nikhil-specific flag is created.  
 **Mainline role:** Give Candy a first unhurried café visit and establish Nikhil's practical hospitality. The café has its own rhythm; Candy is a customer, not a helper or a person who must solve a seating problem.
 
 The café is cooler than the lane outside. The ceiling fan turns slowly above the tables, and the smell of coffee sits beneath the sharper scent of something toasted. A spoon taps once against a glass near the counter.
@@ -3284,7 +3285,7 @@ He collects the glass and returns to the counter. I have not become a regular in
 
 As I step outside, the heat feels stronger than it did when I came in. Through the window, the customer with the newspaper has moved to the table near the counter. Someone else is sitting where he was. The café keeps changing hands in small ways, without making a ceremony of any of them.
 
-**Continuity and consequence:** This is a first unhurried café visit, not a new friendship milestone or a café-management task. Do not create a permanent reservation, table ownership or customer roster. Nikhil remains busy during the evening closing period; this scene uses his established all-days afternoon availability.
+**Continuity and consequence:** This is a first unhurried café visit, not a new friendship milestone or a café-management task. The scene itself counts as café discovery and sets the existing `visited-cafe` flag if absent; do not require the separate free-roam discovery activity first. Do not create a permanent reservation, table ownership, customer roster or new Nikhil-specific flag. Nikhil remains busy during the evening closing period; this scene uses his established all-days afternoon availability.
 
 ---
 
@@ -3410,6 +3411,7 @@ She puts the phone aside and returns to her tea. The work is still there, but th
 **Provisional window:** Sunday 21 June, afternoon.  
 **Location:** Kavya's Bakery.  
 **Cast:** Kavya, the baker; Candy. Other customers remain unnamed and incidental.  
+**First-meeting recovery:** If the existing `bakery-talked-to-kavya` flag is absent, Kavya introduces herself after her opening line: **KAVYA:** I'm Kavya, by the way. I run this bakery. If the flag is already present, omit the introduction. This conversation sets the existing `bakery-talked-to-kavya` flag; no new meeting flag is created.  
 **Mainline role:** Introduce Kavya's everyday business rhythm through a small decision about timing and waste. Candy is a customer, not an assistant manager.
 
 The bakery is warm near the ovens and cooler by the front window. A tray of small buns sits behind the glass. There are only a few left, and Kavya has placed a small card beside them rather than taking the tray away.
@@ -3532,7 +3534,7 @@ The shower eases as quickly as it arrived. Water runs along the edge of the road
 
 I take the packet of biscuits and move towards the door. Behind me, Kavya sets the next tray in place and checks the timer. The bakery's rhythm is made of decisions that look small from the counter: what to bake, when to stop, what to promise and what to leave open. She is not trying to make every customer happy in advance. She is trying to make good food without pretending she can know exactly what the day will bring.
 
-**Continuity:** This scene uses Kavya's established all-days morning/afternoon bakery schedule. It does not create a stock-management system, a player job, a recurring purchase obligation or a new named customer. Kavya's decision to make a smaller batch belongs to her; Candy's purchase choice is a light local-familiarity callback only.
+**Continuity:** This scene uses Kavya's established all-days morning/afternoon bakery schedule. The story visit itself counts as bakery discovery and sets the existing `visited-bakery` flag if absent. It also sets `bakery-talked-to-kavya` after the first-meeting introduction above. It does not require a separate free-roam discovery activity, create a stock-management system, a player job, a recurring purchase obligation or a new named customer. Kavya's decision to make a smaller batch belongs to her; Candy's purchase choice is a light local-familiarity callback only.
 
 ---
 
@@ -3720,7 +3722,7 @@ I leave without buying anything. Ravi simply says to come by whenever I need som
 
 I say I will. Outside, the lane looks the same as it did when I entered, but I know one more person who belongs to its ordinary rhythm.
 
-**Continuity:** Ravi is the established Ravi Stores owner already referenced by the provision-store activity. Do not invent a new shop, new business system or a close childhood friendship. Ravi's recognition comes from his long familiarity with the grandparents, not from Candy remembering every visit. No errand or household shopping duty is created.
+**Continuity:** Ravi is the established Ravi Stores owner already referenced by the provision-store activity. This story visit sets the existing `visited-provision` flag if absent, so the encounter also unlocks the existing map entry. Do not invent a new shop, new business system or a close childhood friendship. Ravi's recognition comes from his long familiarity with the grandparents, not from Candy remembering every visit. No errand or household shopping duty is created.
 
 ---
 
@@ -4692,7 +4694,7 @@ At the end of the row, I can see the road leading back towards the neighbourhood
 
 I leave before the crowd thickens. Behind me, the vendors continue arranging their tables and greeting the next people who arrive. The market will stay open later than usual today, but I do not need to spend the whole day here to have been part of it.
 
-**Continuity and consequence:** This is the established Monsoon Welcome Market on Saturday 20 June, not a newly invented event. It is separate from C2-50's ordinary Tuesday market outing. Isha and Tara's exchange is friendship-only and requires both to be known and present. Ramesh is familiar only if Candy attended C2-50. No purchase, festival-completion flag, task or new activity system is created by this screenplay scene; the existing festival activity remains separate.
+**Continuity and consequence:** This is the established Monsoon Welcome Market on Saturday 20 June, not a newly invented event. If the market has not already been discovered, this story visit sets the existing `visited-market` flag; no separate discovery activity is required. It is separate from C2-50's ordinary Tuesday market outing. Isha and Tara's exchange is friendship-only and requires both to be known and present. Ramesh is familiar only if Candy attended C2-50. No purchase, festival-completion flag, task or new activity system is created by this screenplay scene; the existing festival activity remains separate.
 
 ---
 
@@ -6102,6 +6104,7 @@ I do. She finishes her breakfast, then carries the bowl to the sink. The kitchen
 **Provisional window:** Wednesday 1 July, morning.  
 **Location:** Sahana Pharmacy.  
 **Cast:** Candy and Sahana, the scheduled pharmacist. Other customers remain unnamed and their private questions are not exposed.  
+**First-meeting recovery:** If the existing `visited-pharmacy` flag is absent, use Sahana's full self-introduction below. If the flag is already present, use the returning greeting **SAHANA:** Good morning. Looking for something? This scene sets the existing `visited-pharmacy` flag if absent; no new Sahana relationship flag is created.  
 **Mainline role:** Give an established public destination a memorable human interaction. Sahana's care is shown through patient explanations and privacy, not through a medical emergency or a new service system.
 
 The pharmacy is cool compared with the humid street. The shelves are arranged in neat rows, with small labels facing out and a clear space near the counter. A fan turns slowly above the doorway. Sahana is checking the front of a box before placing it back on the shelf.
@@ -6170,7 +6173,7 @@ I leave without buying anything. Sahana does not ask whether I am sure or sugges
 
 Outside, the road is brighter than it looked from the pharmacy. I have spent only a few minutes inside, but I understand why the place feels orderly without feeling unwelcoming. The shelves are arranged for people who may not know exactly what they are looking for, and the person behind the counter is willing to slow down just enough to make the label make sense.
 
-**Continuity:** This is a first mainline conversation with Sahana, an established scheduled pharmacist at Sahana Pharmacy. It does not expose a customer's private information, give diagnosis or treatment advice, create a medical quest, require a purchase or add a new service system. Candy may remember Sahana as a helpful local pharmacist; no romance or special route is implied.
+**Continuity:** This is a first mainline conversation with Sahana, an established scheduled pharmacist at Sahana Pharmacy. The scene itself counts as pharmacy discovery and sets the existing `visited-pharmacy` flag if absent; it does not require the separate free-roam discovery activity. It does not expose a customer's private information, give diagnosis or treatment advice, create a medical quest, require a purchase or add a new service system. Candy may remember Sahana as a helpful local pharmacist; no romance or special route is implied.
 
 ---
 
@@ -6428,17 +6431,17 @@ I leave the house with the same information he has: the concern was received, an
 **Cast:** Candy; the full neighbour exchange is available only when Ananya, Meera and Devika are each already known and naturally present. Nikhil is at work behind the counter.  
 **Mainline role:** Give the adult neighbours a brief social moment outside the shared-square discussion and their professional lives. This is not a meeting, group project or romance milestone. Each person arrives and leaves on her own schedule.
 
-**First-meeting recovery:** If Candy missed C2-52, Nikhil introduces himself as the owner of Corner Café: **NIKHIL:** I'm Nikhil. I run the café. Would you like the table by the window? Do not imply he recognises Candy or knows his usual seat. No persistent route flag is needed; this is the first introduction in this encounter.
+**First-meeting recovery:** If the existing `visited-cafe` flag is absent, Nikhil introduces himself as the owner of Corner Café: **NIKHIL:** I'm Nikhil. I run the café. Would you like the table by the window? Do not imply he recognises Candy or knows his usual seat. If `visited-cafe` is already present, omit the introduction and use a familiar greeting. No new Nikhil-specific flag is needed.
 
 **Attendance gate:** Use the full neighbour exchange from Ananya's arrival through the three departures only if all three women are already known and naturally present at the café. If any one is unknown or unavailable, omit the named-neighbour exchange rather than forcing a partial group. Candy's café visit with Nikhil and the closing reflection still occur.
 
 The café is quiet enough that I can hear the cups being set down behind the counter. The morning crowd has thinned, leaving a few people at the window tables and one person reading near the wall.
 
-If I attended C2-52, Nikhil recognises me and gives a small nod as he places a glass of water on the table.
+If I have visited Corner Café before, Nikhil recognises me and gives a small nod as he places a glass of water on the table.
 
 **NIKHIL:** Same table?
 
-If I missed C2-52, use the first-meeting introduction above; do not imply he recognises me.
+If I have not visited Corner Café before, use the first-meeting introduction above; do not imply he recognises me.
 
 I choose a seat. He leaves me to settle in and returns to the counter.
 
@@ -6528,7 +6531,7 @@ The morning has been pleasant. Nothing has been arranged, and nothing needs to b
 
 When I leave, I carry no new obligation with me.
 
-**Continuity:** This is a casual social encounter, not a scheduled meeting or group project. Each named neighbour appears only if already known and naturally present; omit unavailable residents. If Candy missed both C2-46 and C2-77, replace the question about another engineering project with: **CANDY:** What have they been building? **ANANYA:** A paper bridge for a school project. They've got it standing with a toy car on top, and now they want to see if it can carry two. Do not call it another project or assume he saw the earlier bridge. If he attended either earlier scene, retain the existing question and follow-up. Meera's envelope remains private. No romance milestone, new invitation, recurring gathering or shared obligation is created.
+**Continuity:** This is a casual social encounter, not a scheduled meeting or group project. If `visited-cafe` is absent, the scene itself counts as the first café discovery and sets the existing flag; no separate discovery activity or new Nikhil-specific flag is needed. Each named neighbour appears only if already known and naturally present; omit unavailable residents. If Candy missed both C2-46 and C2-77, replace the question about another engineering project with: **CANDY:** What have they been building? **ANANYA:** A paper bridge for a school project. They've got it standing with a toy car on top, and now they want to see if it can carry two. Do not call it another project or assume he saw the earlier bridge. If he attended either earlier scene, retain the existing question and follow-up. Meera's envelope remains private. No romance milestone, new invitation, recurring gathering or shared obligation is created.
 
 ---
 
