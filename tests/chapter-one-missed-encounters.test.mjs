@@ -441,6 +441,19 @@ test('Saturday support choices keep their own memories without individual Sunday
   assert.doesNotMatch(chapterOneStory['sunday-community-callback'].text, /spare cloth|two houses might still have been assigned the same plants|let somebody else take the lead/i);
 });
 
+test('Sunday neighbour visits are offered only after Candy has met each neighbour', () => {
+  const walk = chapterOneStory['sunday-neighbour-walk'];
+  for (const [id, flag] of [
+    ['sunday-ananya-personal', 'met-ananya'],
+    ['sunday-meera-personal', 'met-meera'],
+    ['sunday-devika-personal', 'met-devika']
+  ]) {
+    const choice = walk.choices.find(option => option.next === id);
+    assert.equal(choice?.requiresFlag, flag, id + ' must require its first-meeting flag');
+    assert.ok(!choice?.effects?.some(effect => effect.flag === flag), id + ' must not invent the first meeting during a follow-up visit');
+  }
+});
+
 test('Sunday Meera visit choice matches the studio scene and Friday notebook stays route-neutral', () => {
   const meeraChoice = chapterOneStory['sunday-neighbour-walk'].choices.find(choice => choice.next === 'sunday-meera-personal');
   assert.match(meeraChoice?.label ?? '', /Meera’s studio/i);
