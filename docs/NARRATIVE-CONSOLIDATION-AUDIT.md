@@ -2085,3 +2085,10 @@ C2-69 has since moved to Wednesday 1 July afternoon at Nayak home, matching Tara
 - If `met-tara` is absent, the existing `tara-first-meeting` event runs first in that same Wednesday-afternoon window; once it sets the flag, C2-69 follows without repeating the introduction. If the flag is still absent, omit the follow-through and its C2-14 callback.
 - Updated the screenplay progression, route matrix and tests, including the late first-meeting priority regression. The one-off presence inventory no longer includes C2-69.
 - Latest screenplay commit: `3e2fd20ea0c3fc70be65058087f02b856bacd4a1`; progression commit: `85e2ab4a9c2197c5b661318df6866d8f6b8d69e1`; matrix commit: `1b055d55c2d3eadadcaf7edcaa59bb46d0e562ea`; test commits: `49099e54a34933bfe1d7b8c150f6b25690859fc2`, `a0f58badd75bda857cd6ebcce9479a3400cfc345`, and `7414e90ee0281f2a637f2a6f43069e57e7b80305`. Exact-head CI is pending.
+
+
+## Exact-head verification and selected-path count — 29 December 2026
+
+- Verify game #3403 passed on exact branch head `afc371dfbf715d5b845dd3dd454614ac38942845`: 607/607 tests, story/relationship validation, TypeScript and production build all passed. Run: https://github.com/candy222006/the-neighbours-remaster/actions/runs/52564440130
+- Selected-path parser output from the corresponding screenplay/test head `7414e90ee0281f2a637f2a6f43069e57e7b80305`: 71,808 shortest / 71,881 representative / 72,001 longest words under the documented full-attendance assumptions. This remains an editorial route estimate, not measured runtime. The shortest path is 192 words below the nominal 72,000-word floor; do not pad mechanically—only add material if the final scene review finds a genuine gap.
+- Screenplay/route chronology remains synchronized at 62 dated rows and 62 unique time windows (excluding optional C2-41). Timed story-only playthrough remains outstanding; no measured chapter playtime or final completion claim is made.
