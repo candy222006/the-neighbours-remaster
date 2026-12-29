@@ -711,3 +711,13 @@ test("full-attendance route counter removes conditional attendance instructions"
   assert.ok(screenplay.includes("Later that afternoon, I walk into the town square on my own."));
   assert.ok(!screenplay.includes("If I visit the town square later that afternoon"));
 });
+
+
+test("full-attendance count removes conditional speaker-label and narration notes", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const counter = readFileSync("scripts/count-chapter-two-route.mjs", "utf8");
+  assert.ok(counter.includes("(ANANYA|MEERA|DEVIKA|DEEPA|KIRAN), if present"));
+  assert.ok(!screenplay.includes("returns to the conversation if others are present"));
+  assert.ok(!screenplay.includes("she may add: **DEVIKA:**"));
+  assert.ok(screenplay.includes("**DEVIKA, if present:** That's enough for now."));
+});

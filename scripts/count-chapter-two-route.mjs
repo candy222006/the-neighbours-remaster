@@ -189,6 +189,7 @@ function stripAuthorText(id, scene, exclusions) {
       .replace(/If an eligible lead resident is present,\s*/g, "")
       .replace(/If an eligible resident was present,\s*/g, "")
       .replace(/If C2-01 was a resident-led conversation,\s*/g, "")
+      .replace(/^\*\*(ANANYA|MEERA|DEVIKA|DEEPA|KIRAN), if present:\*\*\s*/g, "**$1:** ")
       .replace(/These individual observations are omitted for any resident who is absent or not yet known\.?/g, "")
       .replace(/do not stage a pair exchange unless both named speakers are present\.?/gi, "")
       .trim();

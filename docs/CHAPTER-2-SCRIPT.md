@@ -5340,7 +5340,7 @@ If Meera is present, she says she will keep her photographs private unless she d
 
 The resident who preferred the earlier shade looks at the bench again, then nods. They have not changed their preference, but they can accept leaving the current position in place for now. Nobody asks Candy to choose between them.
 
-If Devika is present, she may add: **DEVIKA:** That's enough for now. We don't need to write a conclusion before we've had time to use it.
+**DEVIKA, if present:** That's enough for now. We don't need to write a conclusion before we've had time to use it.
 
 If Devika is present, she raises whether the notice should say how long the arrangement will remain and explains that a date would sound more certain than the group is. If Ananya is present, she suggests leaving the wording open and changing it only when there is a real reason. If Meera is present, she says that any later record should be clearly dated rather than blended into this afternoon's observations.
 
@@ -5685,7 +5685,7 @@ The resident who preferred the original position says they can live with the tem
 
 The residents settle on a simple description: the current temporary arrangement will remain in place for ordinary use. The one limited adjustment from the C2-28 review is retained where applicable. No new committee, maintenance rota, payment agreement or permanent layout is created. If a specific concern appears, residents can raise it through their usual conversations and the appropriate responsible person can decide what to do.
 
-Nobody asks Candy to approve the wording. The resident who has been speaking thanks me and returns to the conversation if others are present.
+Nobody asks Candy to approve the wording. The resident who has been speaking thanks me, then turns back to the others.
 
 The residents leave separately; one heads towards the market lane while another pauses beneath the tree before going home. Nobody stays behind to watch it.
 
