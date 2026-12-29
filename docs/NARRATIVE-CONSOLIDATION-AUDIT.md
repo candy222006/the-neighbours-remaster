@@ -2189,3 +2189,8 @@ The C2-66 closing callback now distinguishes whether Candy attended C2-28 and wh
 
 
 Verify game **#3492 passed** on exact branch head `5c50f6f1309aa105d4c9d1ed650e0f6ac44fd24f`: **613/613 tests**, story/relationship validation, TypeScript checking and Vite production build succeeded. [Run #3492](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52596295892). The selected-path parser reports **71,868 shortest / 71,941 representative / 72,061 longest** under full-attendance/full-cast assumptions; these are editorial word counts, not measured playtime.
+
+
+## C2-43 plant-watering / maintenance distinction — 30 December 2026
+
+The final cross-chapter pass found that C2-43's phrase 'not an existing rota' could appear to contradict Chapter One's provisional plant-watering sheet. The screenplay now states that the earlier sheet covers volunteered watering days only and is separate from a general maintenance rota, repairs or wider upkeep of the square. C2-43's exception question concerns only a possible future voluntary maintenance arrangement. Added regression coverage against the Chapter One runtime source. No choice, route, flag, schedule or character responsibility changed.
