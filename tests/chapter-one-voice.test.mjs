@@ -222,7 +222,7 @@ test('Ananya, Meera and Devika retain distinct conversational voices', () => {
   assert.match(ananya, /school pickup|garden emergency/i);
   assert.match(ananya, /school bags go|leave enough room for people to pass/i);
   assert.match(meera, /something people stopped noticing/i);
-  assert.match(meera, /do not want a before-and-after picture/i);
+  assert.match(meera, /does not want a before-and-after picture/i);
   assert.match(devika, /deliberate about it/i);
   assert.match(devika, /three people volunteer for one day each/i);
 });
@@ -243,7 +243,8 @@ test('Ananya and Devika retain natural Kannada in their quieter Week One exchang
 
 
 test('Srinivasa keeps reflective advice grounded in everyday neighbourhood details', () => {
-  assert.match(chapterOneStory.neighbours.text, /Give it a few days\. You'll start recognising people without trying\./);
+  assert.match(chapterOneStory.neighbours.text, /small practical things: keeping a parcel until someone gets home/i);
+  assert.match(chapterOneStory.neighbours.text, /Time beku, aste/i);
   assert.match(chapterOneStory['tuesday-homecoming-veranda'].text, /Come by a few more times\. Then you'll know which stall you like better\./);
   assert.match(chapterOneStory['wednesday-homecoming'].text, /most people still give directions by the tea stall or the old bus stop/i);
   assert.match(chapterOneStory['wednesday-homecoming-gate'].text, /hinge will start sticking even more/);
@@ -469,7 +470,8 @@ test('duplicate-destination dialogue prompts become speaker-attributed continuou
     const reply = chapterOneStory[responseId];
     assert.equal(beat.next, nextId, id + ' should continue through the authored reply beat');
     assert.equal(beat.choices, undefined, id + ' should not ask the player to choose between replies with identical outcomes');
-    assert.equal(reply.speaker, 'Candy', responseId + ' must attribute the response to Candy');
+    assert.equal(reply.speaker, responseId === 'friday-call-appa-response' ? 'Narration' : 'Candy',
+      responseId + ' must preserve its authored speaker attribution');
     assert.equal(reply.next, replyNext, responseId + ' should preserve the original onward destination');
     assert.match(reply.text, response, responseId + ' must retain the spoken response in the visible scene');
   }
