@@ -693,3 +693,42 @@ test('Romanised Kannada meaning is carried by context rather than parenthetical 
   assert.match(chapterOneStory['saturday-devika'].text, /compare the names and addresses/i);
   assert.match(chapterOneStory['sunday-close-people'].text, /no need to get to know everyone in one day/i);
 });
+
+
+test('mixed Chapter One exchanges keep action in Candy POV narration and preserve direct character beats', () => {
+  assert.equal(chapterOneStory['arrival-kitchen'].speaker, 'Saraswathi');
+  assert.equal(chapterOneStory['arrival-kitchen'].next, 'arrival-kitchen-offer');
+  assert.equal(chapterOneStory['arrival-kitchen-offer'].speaker, 'Narration');
+  assert.deepEqual(
+    chapterOneStory['arrival-kitchen-offer'].choices.map(choice => choice.next),
+    ['arrival-help', 'arrival-rest', 'arrival-grandmother-memory']
+  );
+
+  assert.equal(chapterOneStory['arrival-coffee-chat'].speaker, 'Srinivasa');
+  assert.equal(chapterOneStory['arrival-coffee-chat'].next, 'arrival-coffee-question');
+  assert.equal(chapterOneStory['arrival-coffee-question'].speaker, 'Narration');
+  assert.deepEqual(
+    chapterOneStory['arrival-coffee-question'].choices.map(choice => choice.next),
+    ['arrival-family-chat', 'arrival-town-chat', 'arrival-quiet-chat', 'arrival-grandfather-memory']
+  );
+
+  assert.equal(chapterOneStory['wednesday-ask'].speaker, 'Srinivasa');
+  assert.equal(chapterOneStory['wednesday-ask'].next, 'wednesday-ask-followup');
+  assert.equal(chapterOneStory['wednesday-ask-followup'].speaker, 'Narration');
+  assert.equal(chapterOneStory['wednesday-ask-followup'].next, 'wednesday-path');
+
+  for (const id of [
+    'arrival-family-chat',
+    'arrival-town-chat',
+    'thursday-market-chat',
+    'friday-garden-ananya',
+    'friday-ananya-work',
+    'tuesday-evening-veranda'
+  ]) {
+    assert.equal(chapterOneStory[id].speaker, 'Narration', id + ' contains Candy POV action or multiple speakers');
+  }
+
+  assert.ok(chapterOneStory['arrival-kitchen-offer'].text.includes('First eat.'));
+  assert.ok(chapterOneStory['arrival-coffee-question'].text.includes("you haven't told us what you've been doing lately."));
+  assert.ok(chapterOneStory['wednesday-ask'].text.includes('hasiru dari hididu hogu.'));
+});
