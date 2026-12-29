@@ -1,3 +1,16 @@
+
+
+## Authoritative execution-plan override — 29 December 2026
+
+- Added draft master plan: docs/MASTER-PROJECT-EXECUTION-PLAN.md. It consolidates the 28 December uploaded master plan and story handoff with live repository state inspected against main d7bab6e959948b33e51046a4e3594e498b07b05b.
+- Current V1 narrative boundary: Chapter One and Chapter Two only. Complete Chapter One, then Chapter Two; do not expand Chapters Three–Seven or resume new free-roam/point-and-click integration until both story gates pass. This is the current explicit user priority and supersedes older seven-chapter execution sequencing for V1.
+- Current story PRs: #371 head 33b712aea9aef3e05fd8d5afe134a61c0ab5349e (357 ahead / 48 behind main); #283 head 8c767e5fd7d2d67099fa140e4a0e3287230e26d3 (995 ahead / 246 behind main). Both are draft/non-mergeable and have no exact-head pull_request workflow runs. Do not rebase/merge either wholesale; refresh exact heads before any operation.
+- Main baseline: d7bab6e959948b33e51046a4e3594e498b07b05b; Verify runs #52409127931 and #52409128108 succeeded on that head. This is automated repository verification only, not an Android/device/playthrough claim.
+- Mira's Phase 6 acceptance and Phase 7 technical checklist are already merged (#381 and #382); the current technical handoff records Phase 6 as accepted and Phase 7 as readiness complete. Do not duplicate those audits. Mira waits for Avi's story integration handoff and must not edit authored story or character assets.
+- Avi owns overall project delivery direction, story, environment/visual asset production and cross-system product acceptance. Mira owns assigned technical implementation, tests, persistence, renderer/integration and technical evidence. Candy remains project owner/final authority and is not the messenger.
+- Current art/presentation status: title/loading animated work #387–#390 is merged; character motion foundations exist, but full expressive staging/rigs remain incomplete. The repository has 134 character files in art-bible/characters; presence does not mean every file is approved or runtime-integrated. No production environment image package is present under public/images; environment continuity PR #1 is stale and reference-only. Audio PR #153 remains parked. No verified APK/device acceptance.
+- This is a documentation-only planning change. No game source, story branch, feature code, art or audio was changed. See the master plan for current statuses, gates, ownership, handoffs and acceptance criteria.
+
 ## Current technical checkpoint — 28 December 2026
 
 - PR #395, **Reflect personal walking memories in later place descriptions**, merged to main as `2f3b187c4901d703058852eefa7a06729f4c31cd`. Exact head `c307be5f6fe4155ba2c04085fea1f4fd11e12115`; Verify run #52400370745 passed.

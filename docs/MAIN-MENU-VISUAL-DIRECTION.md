@@ -2,7 +2,8 @@
 
 **Status:** design proposal; no runtime changes in this PR  
 **Baseline:** `main` at `7385c567ac6085898e28c0d3a58e002a53781f06`  
-**Owner:** Mira — UI/presentation  
+**Creative owner:** Avi  
+**Technical implementation:** Mira  
 **Narrative boundary:** Avi retains story, dialogue, character arcs, continuity and canon.
 
 ## 1. Design intent
@@ -101,3 +102,20 @@ Once this direction is reviewed, implement a contained title-screen-only PR:
 2. Confirm which existing environment source image is the best candidate for an optimized title-screen export, or keep the current CSS environment temporarily if no source is approved for this use.
 3. Implement the title screen as an isolated runtime slice.
 4. After the title screen is accepted, carry the shared visual language into the in-game shell and dialogue screen in separate PRs.
+
+
+---
+
+## Revised creative quality gate — 29 December 2026
+
+The earlier proposal's CSS-built landscape and restrained text-menu direction is not the final target. Candy has supplied two game-menu references that establish the expected level of polish, character prominence and Live2D-style animation. They are quality/composition references only; do not copy their art, characters, logos or UI identity.
+
+The final menu must be an original, full-bleed, art-led game composition in landscape 16:9, adapted to narrow landscape Android viewports. Use a richly detailed coastal-Karnataka environment and one established adult character as a major focal point. Compose a distinctive menu panel into the scene. The title, character, environment and controls must look like one deliberately art-directed game screen — not a website landing page, dashboard, generic button stack or profile-card gallery.
+
+The featured character needs genuine Live2D-style 2D animation or an equivalent authored layered rig/frame system: subtle breathing, natural blinking, small head/eye movement and hair/accessory response where source layers permit. A flattened portrait wobble, procedural stickers or CSS scale loop is not accepted as finished character animation. OpenBone remains only a candidate until an actual rig is authored, rendered and measured on mobile.
+
+The current screenshots show broken image placeholders and do not pass acceptance. Mira's one immediate technical task is limited to diagnosing/fixing concrete existing title/loading asset path, bundling or deployment-root defects. She must preserve current menu behaviour and not redesign the UI, create art, start a renderer project or add an animation dependency. If no repository-side defect reproduces, she reports evidence and stops.
+
+Avi owns the visual design and production: environment key art, featured-character layers/expressions, animation source material, title/logo artwork and manifest. After the story gates and controlled story integration, Mira integrates the approved package into the existing runtime, preserving save/menu behaviour and implementing local asset loading, composition, animation playback, responsive landscape handling, reduced-motion fallback and performance checks.
+
+Acceptance requires reviewed 16:9 and narrow-landscape screenshots, all assets loading in the built/deployed offline runtime, genuine authored character animation with fallback, working existing menu actions and save safety, no placeholders/broken images, and exact-head technical verification. Automated tests alone do not constitute visual acceptance. Avi owns creative/product acceptance; Mira supplies technical evidence.
