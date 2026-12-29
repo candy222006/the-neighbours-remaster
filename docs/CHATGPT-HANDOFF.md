@@ -3279,3 +3279,15 @@ Exact-source route parser rerun after this author-only continuity change remains
 - Kavya continues to use existing `bakery-talked-to-kavya`. No new meeting flags are created.
 - Exact route counts unchanged: **72,222 shortest / 72,273 representative / 72,424 longest**. Custom in-memory harness remains **27/27** after the final regression assertion. This is not an actual Node test-runner invocation; `npm test`, CI, build and timed playthrough remain outstanding.
 - Previous handoff notes that used `visited-cafe` as Nikhil's meeting proxy and `visited-pharmacy` as Sahana's meeting proxy are superseded by this refinement.
+
+
+## C2-28 agency and continuity correction — 29 December 2026
+
+- Chapter Two branch head before this correction: `9121b2fc9138d22a4a4387a8bd79965b4731cfda`. Story/test/design correction commit: `46b8efa152e2b1954f32b4e8748219c638e8274a`.
+- The audit found that C2-28's four-way choice was described as determining the residents' next step even though its afternoon segment was Candy-led and gave him no way to communicate his view. That contradicted the project's resident-ownership rule.
+- Corrected the existing unnamed local user's exchange: he asks for Candy's observation and offers to pass it along informally. Candy's response is one neighbour's view, not a decision, formal contact route or ongoing duty. The residents compare it with their own notes and choose their own next step.
+- C2-66 and C2-71 now explicitly preserve resident decision authority and distinguish attended from missed C2-28 paths. C2-14 acknowledges the relayed observation without attributing the decision to Candy.
+- Added regression coverage for the relay, attendance fallback and resident-owned outcome. No runtime files, save schema, new named NPC, schedule or system were changed.
+- Updated the route/knowledge matrix and corrected the GAME-DESIGN choice-map description from a two-week to a three-week Chapter Two.
+- The previous **72,222 / 72,273 / 72,424** route count predates this prose correction and is superseded. Fresh Node test-runner, route count, TypeScript/build and exact-head GitHub Actions verification are pending.
+- PR #283 remains open and draft. Its base predates current `main`, and GitHub currently reports it non-mergeable. Do not merge or rebase until Chapter Two's story, continuity, route-accessibility and verification gates pass.
