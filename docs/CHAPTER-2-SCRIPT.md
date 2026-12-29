@@ -6953,7 +6953,7 @@ If I went to the lake with Ajja and Ajji, I remember the lamps set back from the
 
 **C2-65 Monsoon Welcome Market callback — include only if Candy attended C2-65; otherwise omit this paragraph:**
 
-If I walked through the Monsoon Welcome Market, I remember the stalls under the awnings and how the town felt busier without becoming unfamiliar. Isha and Tara were still arguing about notebooks, and the vendors carried on greeting the next people who arrived.
+If I walked through the Monsoon Welcome Market, I remember the stalls under the awnings and how the town felt busier without becoming unfamiliar. People browsed, vendors served the next customers, and the market carried on without everyone needing to gather in one place.
 
 **C2-66 first follow-through callback — include only if Candy attended C2-66; otherwise omit this paragraph:**
 
@@ -6997,7 +6997,7 @@ If I shared breakfast with Ajji, I remember the first uneven piece she made for 
 
 **C2-79 Corner Café callback — include only if Candy attended C2-79; otherwise omit this paragraph:**
 
-If I spent the morning at Corner Café, I remember a quiet conversation with the neighbours who happened to be there. They spoke about their own unfinished plans, not the square, and left when it was time for them to go.
+If I spent the morning at Corner Café, I remember taking a quiet pause between errands. Nikhil let me settle without turning the visit into an appointment or asking me to join a plan. The café carried on around me, and I left with no new obligation.
 
 **C2-84 book-shelf callback — include only if Candy attended C2-84; otherwise omit this paragraph:**
 
