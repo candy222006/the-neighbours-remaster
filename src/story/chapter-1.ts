@@ -523,7 +523,7 @@ export const chapterOneStory: Story = {
     period: 'MORNING',
     background: 'shop',
     next: 'tuesday-shop-followup',
-    text: "He laughs and points down the junction. 'chaha angadi allee ide. ketli saddu keelisutte.' I follow the direction with my eyes; the kettle's hiss is already audible from the corner."
+    text: "He laughs. “Biscuit nenapide andre saaku.” He points down the junction. “chaha angadi allee ide. ketli saddu keelisutte.” I follow the direction with my eyes; the kettle's hiss is already audible from the corner."
   },
   'tuesday-tea': {
     speaker: 'Tea-stall owner',
