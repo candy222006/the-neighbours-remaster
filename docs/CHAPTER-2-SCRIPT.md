@@ -4266,11 +4266,13 @@ Deepa sets the tray down away from the paper.
 
 Isha nods. She says the preview she sent to a classmate raised a similar question, but she wants to check the actual print before changing anything. The confusion might come from the design, the small preview or the distance. She makes a note to look at the page from farther away rather than changing the marks immediately.
 
+**If Deepa is not actually present:** Omit the entire Deepa-present path above, including her entrance, tray, dialogue and first-meeting recovery. Isha continues the coursework conversation with Candy on her own; do not imply that Deepa saw or commented on the prints.
+
+Isha turns the prints so I can see them without leaning over the table.
+
 I ask whether she wants me to choose the best version.
 
 **ISHA:** No. I want to know what you noticed before I explain it. That's different.
-
-She turns the prints so I can see them without leaning over the table.
 
 **CHOICE — How do you look at the three versions?**
 
@@ -4287,7 +4289,7 @@ She turns the prints so I can see them without leaning over the table.
   Isha nods. **ISHA:** Fair. I don't need somebody to pick the prettiest one.  
   She explains the idea in her own words, then notices that the third version has the most room for the pause she wants to show. She keeps the decision to herself.
 
-Deepa looks at the third version once more.
+**If Deepa is present:** She looks at the third version once more.
 
 **DEEPA:** I like that one because I can see the pause. But I don't know what you are trying to say, and I don't need to. That's your part.
 
@@ -4295,7 +4297,7 @@ Deepa looks at the third version once more.
 
 Deepa gives the prints back to her. She does not choose one or ask when the assignment is due. She takes the tray into the kitchen, leaving Isha with the decision.
 
-**If Deepa is not actually present:** Omit the entire Deepa-present path above, including her entrance, tray, dialogue and first-meeting recovery. Isha continues the coursework conversation with Candy on her own; do not imply that Deepa saw or commented on the prints.
+**If Deepa is absent:** Isha studies the third version herself, then puts it beside the other two without asking Candy or anyone else to choose for her.
 
 Isha puts the three prints side by side again. The broad shape in the second version still catches her eye, but now she sees that it divides the page too sharply. The rain marks look like decoration beneath it instead of part of the same movement.
 
