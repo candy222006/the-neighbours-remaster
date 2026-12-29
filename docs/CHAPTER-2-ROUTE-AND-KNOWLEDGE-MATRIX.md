@@ -307,6 +307,8 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Mon 6 Jul, morning | C2-84 | Candy's room; Candy, Ajja and Ajji nearby | Candy moves the book from drawer to shelf; a small personal follow-through, not a stay-length decision. |
 | Mon 6 Jul, later morning | C2-14 | First-person date-boundary transition | Close the three-week slice using only recorded knowledge and attendance-gated memories. |
 
+**Row-count note:** The 63 dated rows represent 61 required scene IDs plus two optional/alternate entries: the C2-28 morning observation segment and the C2-41 alternate. C2-28 afternoon is the required mainline segment.
+
 **C2-04 optional window:** prefer Wednesday 17 June evening at the grandparents' home. Tuesday 16 June evening is already assigned to C2-56 and Friday 19 June evening to C2-48; those windows should not be displaced. Keep the plant-sharing scene optional; do not count it as a mandatory main-story scene.
 
 ## 3. Knowledge and authorship invariants
@@ -314,6 +316,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 - **Shared-space attendance:** C2-01 and C2-12 include only residents who are actually around and whom Candy has already met. Lead priority is Ananya, then Meera, then Devika, but only among eligible present residents; there is no neutral Ananya fallback. If none are eligible, each anchor remains a Candy-only observation. Its major choice records Candy's private perspective and cannot set a resident agreement or alter the residents' next step. A scene outline is not permission to spawn a character.
 - **Cross-scene knowledge:** C2-12 may carry forward Candy's C2-01 choice only when C2-01 was a resident-led conversation and an eligible resident actually heard him. If C2-01 was Candy-only or missed, his private choice cannot explain the residents' later trial arrangement, notes or decisions; those must stand as resident-led developments independent of Candy.
 - **C2-28 input:** the unnamed local user asks for Candy's observation and agrees to pass it along informally. The four-option choice is a recommendation, not a decision. C2-66 and C2-71 show the residents' own assessment and selected next step. If C2-28 is missed, do not attribute Candy's view or a relayed comment.
+- **Devika introduction prerequisite:** C2-43 remains gated by `met-devika`. The intended recovery for a player who missed her earlier introduction is Chapter One's Wednesday 17 Jun evening tea-stall fallback in PR #371, before C2-43's Thursday 18 Jun evening home visit. If that fallback is also missed, do not force the home scene; keep it gated until a valid introduction.
 - **Participation:** listening, observing, helping briefly and declining to take responsibility remain valid approaches. Candy does not become the organiser or the person who must solve the square.
 - **Meera:** consent belongs to the photographed person and Meera. A private contact sheet, unshared conversation or unconsented portrait cannot become public knowledge or public material.
 - **Devika:** draft wording is not public until she or the residents actually share it. Her professional explanation is not legal authority over the residents.

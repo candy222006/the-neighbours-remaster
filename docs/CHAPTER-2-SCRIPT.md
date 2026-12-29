@@ -99,6 +99,8 @@ All three are valid. The first two may produce different details in the final ar
 
 The dates below are intended anchors. During implementation, availability windows must be reconciled against `WEEKLY_SCHEDULE` and the current arc priority order. If a slot collides with an existing character event, move the new scene to another valid window rather than suppressing the established scene.
 
+**Scope note:** The first table in this section records the original runtime event anchors only. The canonical three-week route is the dated 61-scene progression in the “Additional mainline progression — consolidated windows” table below. That dated table contains 62 visit rows because C2-28 has separate morning and afternoon segments; the optional C2-41 alternate is listed separately in the route matrix.
+
 | ID | Intended window | Place / present character | Purpose | Required outcome |
 |---|---|---|---|---|
 | C2-01 | Week 2, Saturday afternoon | Town square; Ananya, Meera, Devika | Open the shared-space thread | Participation style |
