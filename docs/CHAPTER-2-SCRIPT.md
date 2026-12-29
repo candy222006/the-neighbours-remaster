@@ -5324,7 +5324,7 @@ Devika says the note should describe the limited change and leave the rest open.
 
 **Two or more eligible residents present:** One resident says they still prefer the earlier bench position because it caught the shade at a better time. They do not say the new position is unusable; they simply miss the old patch of shade. Another resident says the small shift has made the turn easier when two people approach from opposite sides. Both observations can be true without cancelling each other.
 
-Ananya asks whether the bench needs to move again today. Nobody thinks it does. The current position is usable, and another adjustment would only make it harder to understand what this first change has shown. The residents who are present agree to leave it where it is for the next few ordinary days rather than keep moving it in response to each passing observation.
+If Ananya is present, she asks whether the bench needs to move again today. The residents who are present do not think it does. The current position is usable, and another adjustment would only make it harder to understand what this first change has shown. Those present agree to leave it where it is for the next few ordinary days rather than keep moving it in response to each passing observation.
 
 If Devika is present, she reads the note once more. She removes a phrase that sounds like the residents have approved a final layout and replaces it with a shorter description of the temporary arrangement. The wording does not promise that the bench will remain there permanently or that every concern has been addressed.
 
@@ -5336,13 +5336,13 @@ The resident who preferred the earlier shade looks at the bench again, then nods
 
 If Devika is present, she may add: **DEVIKA:** That's enough for now. We don't need to write a conclusion before we've had time to use it.
 
-A resident asks whether the notice should say how long the arrangement will remain. Devika says a date would sound more certain than the group is. Ananya suggests leaving the wording open and changing it only when there is a real reason. Meera says that if the group records another view later, it should be clear that it belongs to a different day and not be blended into this one. Include each response only when its speaker is present.
+If Devika is present, she raises whether the notice should say how long the arrangement will remain and explains that a date would sound more certain than the group is. If Ananya is present, she suggests leaving the wording open and changing it only when there is a real reason. If Meera is present, she says that any later record should be clearly dated rather than blended into this afternoon's observations.
 
 If Kiran is known and present, he agrees that the report about the uneven paving should stay separate. The people responsible for the surface can decide whether an inspection is needed; the residents' layout discussion cannot answer that question. If Deepa is known and present, she says the open patch should remain available for different uses rather than being described as a children's area or a waiting area. The point is not to assign it a new purpose, but to leave room for people to use it differently.
 
 The residents who are present do not create a schedule for checking the square. They agree that anyone who notices a specific problem can raise it through the usual neighbourhood conversations. That is not the same as asking one person to watch the place or report back. The temporary arrangement can remain visible without turning into a responsibility that follows someone home.
 
-One of the residents asks whether Candy will be around the square again during the week. He says probably, though he has no particular reason to come at a fixed time. If Ananya is present, she says that is how it should be: he can pass through, sit down or take the longer path without turning the visit into an observation round.
+A resident asks whether Candy will be around the square again during the week. He says probably, though he has no particular reason to come at a fixed time. If Ananya is present, she says that is how it should be: he can pass through, sit down or take the longer path without turning the visit into an observation round.
 
 **ANANYA, if present:** Use the place like everyone else. If you notice something, you can mention it. You don't have to keep an eye on it for us.
 
@@ -5350,9 +5350,9 @@ Candy says that sounds easier. If Devika is present, she adds that the temporary
 
 The conversation ends without a vote. The people who have work return to it; the others continue through the square. The next step is small enough that nobody needs to rearrange their week around it.
 
-One resident asks whether the group should come back tomorrow to see how the bench is being used. Ananya says there is no need to arrange a special visit. If someone is already passing through, they will see the square as part of their day. If a specific concern comes up, they can talk about it then. Nobody needs to stand around waiting for something to go wrong.
+A resident asks whether anyone needs to come back tomorrow specifically to see how the bench is being used. Those present agree that no special visit is needed; if someone is already passing through, they will see the square as part of their day. If a specific concern comes up, they can talk about it then. Nobody needs to stand around waiting for something to go wrong.
 
-Meera says she may take another photograph if she happens to be there, but she is not promising a daily record. Devika agrees that the note can remain in place without someone being assigned to check it. The decision is allowed to sit quietly beside the rest of the neighbourhood's routines.
+If Meera is present, she says she may take another photograph if she happens to be there, but she is not promising a daily record. If Devika is present, she agrees that the note can remain in place without someone being assigned to check it. The decision is allowed to sit quietly beside the rest of the neighbourhood's routines.
 
 **Exactly one eligible resident present:** Only the one resident's own observation is used. Ananya may say the current position is usable for now, but she does not want to keep shifting it without a specific reason. Meera may say that any photograph she takes records this afternoon only and cannot tell them what everyone thinks. Devika may say the notice should describe what is happening now without making it sound permanent. Kiran may say the paving report remains separate from the layout discussion and is not an inspection. Deepa may say the open patch should remain available for different uses rather than being assigned to one group. Use only the sentence belonging to the person actually present. They do not claim another resident is there, agree on a new group decision or ask Candy to monitor the square.
 
