@@ -472,7 +472,9 @@ test('duplicate-destination dialogue prompts become speaker-attributed continuou
   const shopkeeperDirections = chapterOneStory['tuesday-shopkeeper-directions'];
   assert.equal(shopkeeperDirections.speaker, 'Narration');
   assert.equal(shopkeeperDirections.next, 'tuesday-shop-followup');
-  assert.match(shopkeeperDirections.text, /He laughs and points down the junction/i);
+  assert.match(shopkeeperDirections.text, /He laughs.*points down the junction/i);
+  assert.match(shopkeeperDirections.text, /Biscuit nenapide andre saaku/i);
+  assert.doesNotMatch(chapterOneStory['tuesday-shop-chat'].text, /I don't remember much about the shop/i);
   assert.doesNotMatch(chapterOneStory['tuesday-shop-chat'].text, /chaha angadi allee ide/i);
 });
 
