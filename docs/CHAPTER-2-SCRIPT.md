@@ -5309,23 +5309,17 @@ I look towards the noticeboard again. It is easier to understand what is being t
 
 The difference matters to the people talking about it. A temporary arrangement can be useful without becoming a promise that the residents will keep it forever. A notice can explain what is being tried without making the people who wrote it responsible for every future problem. The square has ordinary users who were not part of the discussion, and their needs may change from one day to the next.
 
-I ask whether the residents already know what they want to do after the next few days. Ananya says they know what they want to keep trying, not what the final layout should be. Devika says that is a more accurate answer than putting a date beside a decision they have not made. Meera adds that the next photograph, if she takes one, will still be only one afternoon.
+If an eligible resident is present, I ask whether this is what they expected to see after the review. The present resident or residents answer in measured terms: the first step is in place, but they want to see it in ordinary use before deciding whether it deserves another adjustment. They do not ask me to monitor the square or report back.
 
-If an eligible resident is present, I ask whether this is what they expected to see after the review. The answer is measured. The first step is in place, but the residents want to see it in ordinary use before deciding whether it deserves another adjustment. They do not ask me to monitor the square or report back.
-
-Ananya says that one afternoon is not enough to understand every hour of the day. The morning may be different, and the shade will move again when the weather changes. She does not want people to start standing near the bench with notebooks just to prove that the trial is being observed.
+If Ananya is known to Candy and present, she says one afternoon is not enough to understand every hour of the day. The morning may be different, and the shade will move again when the weather changes. She does not want people to start standing near the bench with notebooks just to prove that the trial is being observed.
 
 **ANANYA:** If someone notices a problem, they'll say so. We don't need to turn the square into an experiment every time somebody walks through it.
 
-Meera agrees that a photograph can preserve one arrangement, but it cannot explain whether a person felt comfortable using it. She says she would rather keep a few honest records than create a sequence that looks more conclusive than it is.
+If Meera is known to Candy and present, she says a photograph can preserve one arrangement, but it cannot explain whether a person felt comfortable using it. She would rather keep a few honest records than create a sequence that looks more conclusive than it is.
 
 **MEERA:** I can show where the bench was. I can't show what every person needed from it.
 
-Devika says the note should describe the limited change and leave the rest open. If the residents decide to adjust something later, they can write that then. Candy is not asked to collect observations, and nobody assigns him a return visit.
-
-**ANANYA, if present:** We can give it a few days. If it doesn't work, we change it again.
-
-**MEERA, if present:** And if I take a picture, it will be a record of this afternoon, not proof that the arrangement works for everyone.
+If Devika is known to Candy and present, she says the note should describe the limited change and leave the rest open. If the residents decide to adjust something later, they can write that then. Candy is not asked to collect observations, and nobody assigns him a return visit.
 
 **Author-only presence gate:** The following full discussion is used only when at least two of the named residents are both known to Candy and actually present. It must not play with only one resident. If exactly one is present, omit the group discussion and use the single-resident version below. If none is present, omit all resident dialogue and discussion; retain only Candy's observation of the visible arrangement.
 
