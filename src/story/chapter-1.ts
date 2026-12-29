@@ -2467,7 +2467,7 @@ I put away the things I brought back from the shop and straighten the few items 
   },
   'wednesday-homecoming': {
     speaker: 'Narration', background: 'living-room', day: 'WEDNESDAY', period: 'NIGHT',
-    text: `Dinner is nearly finished when Ajji asks whether the morning outing helped me get my bearings. I tell her I am starting to recognise the turns, though I still have to think about which road leads where. Ajja says that is how the town is learned; names come later. Ajji mentions the old path she used to walk after the morning chores, before more houses were built. She says the back gate has started catching in the damp weather, and Ajja replies that it still opens. The conversation moves to the rain and the small things a house needs after it. Nothing is announced as important, but I find myself listening more carefully than I expected.`,
+    text: `Dinner is nearly finished when Ajji asks whether the morning outing helped me get my bearings. I tell her I am starting to recognise the turns, though I still have to think about which road leads where. Ajja says most people still give directions by the tea stall or the old bus stop, not by street names. Ajji mentions the old path she used to walk after the morning chores, before more houses were built. She says the back gate has started catching in the damp weather, and Ajja replies that it still opens. The conversation moves to the rain and the small things a house needs after it. Nothing is announced as important, but I find myself listening more carefully than I expected.`,
     choices: [
       { label: 'Ask Ajji about the old path she used to walk.', next: 'wednesday-homecoming-memory' },
       { label: 'Ask whether the back gate needs oiling.', next: 'wednesday-homecoming-gate' }
