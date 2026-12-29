@@ -180,7 +180,7 @@ test("C2-71 uses distinct group, single-resident and Candy-only paths", () => {
   assert.ok(noResidentPath.includes("I do not invent a decision, resident dialogue or a passerby exchange."));
   assert.ok(!noResidentPath.includes("The residents settle on a simple description"));
   assert.ok(scene.includes("If C2-66 was missed, omit any callback to the first follow-through."));
-  assert.ok(scene.includes("If C2-28 was missed, explain the current decision without claiming Candy attended the earlier review."));
+  assert.ok(scene.includes("If C2-28 was missed, explain the current decision only on a resident-present path and do not claim Candy attended the earlier review."));
 });
 
 
