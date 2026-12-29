@@ -42,6 +42,39 @@ test('C2-14 follows C2-84 or the final Monday-morning window, and only once', as
   assert.equal(close.getChapterTwoCloseEvent(28, ['chapter-two-complete'], 1), null);
 });
 
+test('C2-20 replaces the duplicate Kabir arc slot and preserves first meetings', async () => {
+  const youth = await loadModuleGraph('src/story/arcs/youth.ts');
+  assert.equal(youth.getKabirMainlineEvent('TUESDAY', 'EVENING', 'shetty-home', [], 3), null);
+  assert.equal(youth.getKabirMainlineEvent('WEDNESDAY', 'MORNING', 'shetty-home', [], 3), null);
+  assert.equal(youth.getKabirMainlineEvent('WEDNESDAY', 'EVENING', 'shetty-home', [], 2), null);
+
+  const firstMeetings = youth.getKabirMainlineEvent('WEDNESDAY', 'EVENING', 'shetty-home', [], 3);
+  assert.ok(firstMeetings);
+  assert.equal(firstMeetings.id, 'c2-20-kabir-model');
+  assert.equal(firstMeetings.completeFlag, 'c2-20-complete');
+  assert.match(firstMeetings.text, /I’m Kabir\. This is my town/);
+  assert.match(firstMeetings.text, /I’m Kiran\. Where is it trying to go/);
+  assert.ok(firstMeetings.choices[0].effects.some(effect => effect.flag === 'met-kabir'));
+  assert.ok(firstMeetings.choices[0].effects.some(effect => effect.flag === 'met-kiran-shetty'));
+  assert.ok(firstMeetings.choices[0].effects.some(effect => effect.flag === 'kabir-arc-2-complete'));
+
+  const alreadyMet = youth.getKabirMainlineEvent(
+    'WEDNESDAY', 'EVENING', 'shetty-home', ['met-kabir', 'met-kiran-shetty'], 3
+  );
+  assert.ok(alreadyMet);
+  assert.doesNotMatch(alreadyMet.text, /I’m Kabir\. This is my town/);
+  assert.doesNotMatch(alreadyMet.text, /I’m Kiran\. Where is it trying to go/);
+  assert.ok(!alreadyMet.choices[0].effects.some(effect => effect.flag === 'met-kabir'));
+  assert.ok(!alreadyMet.choices[0].effects.some(effect => effect.flag === 'met-kiran-shetty'));
+  assert.equal(youth.getKabirArcEvent('WEDNESDAY', 'EVENING', 'shetty-home', ['c2-20-missed']), null);
+
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const resolver = await readFile(new URL('../src/story/arcs/index.ts', import.meta.url), 'utf8');
+  assert.match(resolver, /getKabirMainlineEvent\(day, period, locationId, flags, week\)/);
+  assert.match(main, /state\.world\.dayIndex > 16/);
+  assert.match(main, /state\.flags\.push\('c2-20-missed'\)/);
+});
+
 test('C2-62 family midpoint records the book in the drawer before C2-84', async () => {
   const midpoint = await loadModuleGraph('src/story/chapter-two-family-midpoint.ts');
   assert.equal(midpoint.getChapterTwoFamilyMidpointEvent(15, 3, 'home', []), null);
