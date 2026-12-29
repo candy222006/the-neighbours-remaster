@@ -597,13 +597,13 @@ export function getRohanChapterTwoEvent(
   const opening = has(flags, 'met-rohan')
     ? ''
     : 'Rohan looks up from the controller. “I’m Rohan. You’re staying with your grandparents, right? I don’t think we have properly met.” I introduce myself. He gives me the same brief introduction he would give someone joining the game, without assuming I saw any earlier message draft.';
-  const inviteCallback = has(flags, 'r2-invite-one-game')
+  const inviteCallback = has(flags, 'c2-58-complete') && has(flags, 'r2-invite-one-game')
     ? '“I kept the invitation to one game. It feels less like I’m trying to plan everybody’s evening.”'
-    : has(flags, 'r2-invite-delegate')
+    : has(flags, 'c2-58-complete') && has(flags, 'r2-invite-delegate')
       ? '“I left room for someone else to choose the next game. I don’t have to decide every round.”'
-      : has(flags, 'r2-invite-open-time')
+      : has(flags, 'c2-58-complete') && has(flags, 'r2-invite-open-time')
         ? '“I removed the schedule. People can decide when they’re ready to leave.”'
-        : has(flags, 'r2-invite-unsent')
+        : has(flags, 'c2-58-complete') && has(flags, 'r2-invite-unsent')
           ? '“I left the message unsent. I still want to see them; I just don’t need to force a plan tonight.”'
           : '';
   const missedContext = has(flags, 'c2-58-missed')
