@@ -135,7 +135,7 @@ export function getKabirMainlineEvent(
         'I look without touching. The small card is simple, and the sign is slightly crooked. Kabir does not seem bothered by that. He has found a way to keep testing the position without pretending the answer is final.',
         '“Maybe tomorrow I’ll make another one.”',
         'He says it as though that is the best part. The model can change because he is still thinking about it. Nobody has asked him to finish it for the adults.'
-      ].join('\\n\\n'),
+      ].join('\n\n'),
       choices: [{
         label: 'Continue.',
         response: 'Kabir keeps the stop loose so he can move it again. The model remains his to change.',
