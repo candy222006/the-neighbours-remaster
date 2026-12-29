@@ -781,6 +781,7 @@ test('mixed Chapter One exchanges keep action in Candy POV narration and preserv
   assert.ok(chapterOneStory['arrival-coffee-question'].text.includes("you haven't told us what you've been doing lately."));
   assert.ok(chapterOneStory['wednesday-ask'].text.includes('hasiru dari hididu hogu.'));
   assert.match(chapterOneStory['wednesday-meera-brief'].text, /Evening hottige ee dari innu chennagirutte/i);
+  assert.match(chapterOneStory['wednesday-meera-brief'].text, /sari, Candy/i);
   assert.doesNotMatch(chapterOneStory['wednesday-meera-brief'].text, /few weeks|run into each other again/i);
   assert.doesNotMatch(chapterOneStory['wednesday-meera-brief-followup'].text, /No worries|keep you standing here/i);
   assert.doesNotMatch(chapterOneStory['wednesday-meera-close'].text, /repeats my name|Candy/i);
