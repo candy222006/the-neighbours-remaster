@@ -2501,7 +2501,8 @@ test('Nandini’s Week One course remains an interest rather than a false enroll
   assert.doesNotMatch(call, /first session is tomorrow|has not enrolled/i);
   assert.match(hesitation, /first session is tomorrow, and I still have not enrolled/i);
   assert.match(hesitation, /stick with it after the first weekend/i);
-  assert.match(discussion, /course page on her laptop/i);
+  assert.match(discussion, /laptop screen comes into view/i);
+  assert.match(discussion, /course page shows a short weekend course/i);
   assert.match(interest, /If I sign up, I’ll tell you how the first session went/i);
   assert.match(plan, /reminder in her calendar to decide before registration closes/i);
   assert.doesNotMatch([call, hesitation, discussion, interest, plan].join(' '), /I just signed up|she has signed up|she has enrolled|she attended the first session/i);
