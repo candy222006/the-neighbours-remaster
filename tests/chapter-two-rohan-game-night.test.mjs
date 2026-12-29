@@ -97,10 +97,10 @@ test('C2-26 is a no-host game follow-up with one continue and conditional C2-58 
   assert.ok(world.peopleAt('THURSDAY', 'EVENING', 'nayak-home', [], 17)
     .some(person => person.id === 'rohan-nayak' && person.status === 'around'));
 
-  const oneGame = arc.getRohanChapterTwoEvent('THURSDAY', 'EVENING', 'nayak-home', ['met-rohan', 'r2-invite-one-game'], 3);
-  const delegate = arc.getRohanChapterTwoEvent('THURSDAY', 'EVENING', 'nayak-home', ['met-rohan', 'r2-invite-delegate'], 3);
-  const openTime = arc.getRohanChapterTwoEvent('THURSDAY', 'EVENING', 'nayak-home', ['met-rohan', 'r2-invite-open-time'], 3);
-  const unsent = arc.getRohanChapterTwoEvent('THURSDAY', 'EVENING', 'nayak-home', ['met-rohan', 'r2-invite-unsent'], 3);
+  const oneGame = arc.getRohanChapterTwoEvent('THURSDAY', 'EVENING', 'nayak-home', ['met-rohan', 'c2-58-complete', 'r2-invite-one-game'], 3);
+  const delegate = arc.getRohanChapterTwoEvent('THURSDAY', 'EVENING', 'nayak-home', ['met-rohan', 'c2-58-complete', 'r2-invite-delegate'], 3);
+  const openTime = arc.getRohanChapterTwoEvent('THURSDAY', 'EVENING', 'nayak-home', ['met-rohan', 'c2-58-complete', 'r2-invite-open-time'], 3);
+  const unsent = arc.getRohanChapterTwoEvent('THURSDAY', 'EVENING', 'nayak-home', ['met-rohan', 'c2-58-complete', 'r2-invite-unsent'], 3);
   assert.match(oneGame.text, /I kept the invitation to one game/);
   assert.match(delegate.text, /someone else to choose the next game/);
   assert.match(openTime.text, /I removed the schedule/);
