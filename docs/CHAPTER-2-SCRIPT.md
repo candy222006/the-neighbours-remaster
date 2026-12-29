@@ -201,6 +201,8 @@ Historical expansion note — 27 December 2026. The original 16 standalone sched
 
 ### C2-01 — A place people use differently
 
+**Status:** Legacy runtime-source draft; superseded by the expanded mainline **C2-01 — The first conversation about the square** in Section 3A below. This is not a second visit or a separate route entry. Keep the existing C2-01 event identity, but use only the expanded mainline scene as the canonical Chapter Two screenplay during integration.
+
 **Setting:** Saturday 20 June, afternoon, town square; main story anchor.  
 **Potential participants:** Ananya, Meera and Devika, but include only those who are met, scheduled at the square and marked around. One available neighbour can carry the scene; do not fabricate the presence of the others. **Presence gating:** omit every line and exchange belonging to an absent resident. With one resident, retain only that resident's dialogue and the neutral first-person observations; do not leave another resident's reply in the scene or attribute an absent resident's view to the person present. With no eligible resident, use a Candy-only square visit and do not invent a conversation.  
 **Entry:** The player has met at least one of the three neighbours and has reached the second chapter. Do not require completion of all three Chapter One routes.
@@ -619,6 +621,8 @@ Devika separates the question of a voluntary rota from the question of responsib
 No one wins an argument. The draft changes because a real concern was raised.
 
 ### C2-12 — A week on the ground
+
+**Status:** Legacy runtime-source draft; superseded by the expanded mainline **C2-12 — The trial, seen in ordinary use** in Section 3A below. This is not a second visit or a separate route entry. Keep the existing C2-12 event identity, but use only the expanded mainline scene as the canonical Chapter Two screenplay during integration.
 
 **Setting:** Saturday 27 June, afternoon, town square; main story anchor.  
 **Present:** Only residents who are actually scheduled, around and already met; do not force the whole cast into one scene. The event lead must be selected from the available CharacterKeys, and optional dialogue fragments must be omitted when that character is absent. **Presence gating:** include only dialogue spoken by characters actually in the scene. If one resident is available, that resident carries the observations and Candy's exchange; omit all two-person and group exchanges requiring absent residents. If none is available, use the Candy-only trial observation and do not invent a resident decision in his presence.  
