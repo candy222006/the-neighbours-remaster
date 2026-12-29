@@ -3623,3 +3623,11 @@ Verify game **#3492 passed** on exact branch head `5c50f6f1309aa105d4c9d1ed650e0
 ## C2-43 plant-watering / maintenance continuity — 30 December 2026
 
 C2-43 now explicitly distinguishes Chapter One's provisional plant-watering sheet from a general maintenance rota. The earlier sheet covers volunteered watering days only, not repairs or wider upkeep of the square. The exception discussion is about a possible future voluntary maintenance arrangement. Regression coverage checks both Chapter One's retained watering rota and the revised C2-43 wording. No new route, choice, flag, schedule or character responsibility.
+
+
+## Public-place meeting-state matrix alignment — 30 December 2026
+
+- Follow-up review found stale public-place summary wording in the route matrix: Nikhil's introduction was still described as depending on `visited-cafe`, and Sahana's as depending on `visited-pharmacy`.
+- Corrected the matrix to use Nikhil's existing `cafe-talked-to-nikhil` conversation flag. Sahana always introduces herself; `visited-pharmacy` records location discovery only, and no separate Sahana conversation handler/meeting flag exists.
+- Added regression assertions to `tests/chapter-two-route-count.test.mjs` for both matrix rules and for absence of the obsolete Sahana condition.
+- No screenplay or runtime code changed; no new flags, routes, choices, schedule changes or word-count changes. Verify game on the latest head is pending; do not treat this checkpoint as passed until Actions confirms the exact head.

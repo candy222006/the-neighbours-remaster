@@ -362,3 +362,8 @@ The C2-84 body now contains separate attendance-conditioned retrieval paragraphs
 ## C2-43 plant-watering / maintenance scope — 30 December 2026
 
 C2-43's exception discussion now refers specifically to a possible future voluntary maintenance arrangement. It distinguishes this from Chapter One's provisional plant-watering sheet, which covers volunteered watering days only and does not assign repairs or wider square upkeep. No route or choice changes.
+
+
+## Public-place meeting-state matrix alignment — 30 December 2026
+
+The route matrix now uses `cafe-talked-to-nikhil` rather than `visited-cafe` for Nikhil's introduction. It also states that Sahana always introduces herself because `visited-pharmacy` is only location discovery and the current game has no separate Sahana conversation handler/meeting flag. Regression assertions protect both corrections. No screenplay/runtime changes, new flags, route or choice changes; latest exact-head verification is pending.

@@ -2194,3 +2194,8 @@ Verify game **#3492 passed** on exact branch head `5c50f6f1309aa105d4c9d1ed650e0
 ## C2-43 plant-watering / maintenance distinction — 30 December 2026
 
 The final cross-chapter pass found that C2-43's phrase 'not an existing rota' could appear to contradict Chapter One's provisional plant-watering sheet. The screenplay now states that the earlier sheet covers volunteered watering days only and is separate from a general maintenance rota, repairs or wider upkeep of the square. C2-43's exception question concerns only a possible future voluntary maintenance arrangement. Added regression coverage against the Chapter One runtime source. No choice, route, flag, schedule or character responsibility changed.
+
+
+## Public-place meeting-state matrix alignment — 30 December 2026
+
+A follow-up audit found that the earlier public-place summary still described Nikhil's introduction as depending on `visited-cafe` and Sahana's introduction as depending on `visited-pharmacy`. Those are location-discovery flags, not reliable proof of a conversation. The route matrix now matches the screenplay and current conversation-state contract: Nikhil uses `cafe-talked-to-nikhil`; Sahana always introduces herself because the current game has no separate Sahana conversation handler or meeting flag. Added regression assertions that guard the matrix against both stale statements. No screenplay, runtime, route, flag, schedule, choice or selected-path word count changed.
