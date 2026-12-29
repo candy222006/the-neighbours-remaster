@@ -100,6 +100,16 @@ test('Each neighbour has a distinct optional Sunday personal follow-up', () => {
 
 
 
+
+test('Saturday family dinner attributes both Ajja replies and stays route-neutral', () => {
+  const text = story['saturday-evening-home'].text;
+  assert.match(text, /Ajji asks whether the rota looks manageable/i);
+  assert.match(text, /Ajja says nobody promised to do everything/i);
+  assert.match(text, /Ajja adds, “Adu mukhya/i);
+  assert.match(text, /Ajja says, “That is normal\. The gathering was one busy morning/i);
+  assert.doesNotMatch(text, /He says nobody promised to do everything/i);
+});
+
 test('Saturday family reflection stays specific instead of repeating the chapter’s settling-in advice', () => {
   const text = story['saturday-evening-home'].text;
   assert.match(text, /the gathering was one busy morning/i);
