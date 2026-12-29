@@ -68,11 +68,17 @@ test('C2-20 replaces the duplicate Kabir arc slot and preserves first meetings',
   assert.ok(!alreadyMet.choices[0].effects.some(effect => effect.flag === 'met-kiran-shetty'));
   assert.equal(youth.getKabirArcEvent('WEDNESDAY', 'EVENING', 'shetty-home', ['c2-20-missed']), null);
 
+  const daily = await loadModuleGraph('src/world/daily-loop.ts');
+  const scheduled = daily.peopleAt('WEDNESDAY', 'EVENING', 'shetty-home', [], 16);
+  assert.ok(scheduled.some(person => person.id === 'kabir-shetty' && person.status === 'around'));
+  assert.ok(scheduled.some(person => person.id === 'kiran-shetty' && person.status === 'around'));
+
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   const resolver = await readFile(new URL('../src/story/arcs/index.ts', import.meta.url), 'utf8');
   assert.match(resolver, /getKabirMainlineEvent\(day, period, locationId, flags, week\)/);
   assert.match(main, /state\.world\.dayIndex > 16/);
   assert.match(main, /state\.flags\.push\('c2-20-missed'\)/);
+  assert.match(main, /person\.id === 'kiran-shetty' && person\.status === 'around'/);
 });
 
 test('C2-62 family midpoint records the book in the drawer before C2-84', async () => {
