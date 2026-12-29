@@ -469,12 +469,15 @@ test("C2-81 uses Sandeep's established Friday-evening home window", () => {
   assert.ok(scene.includes("**Cast:** Sandeep and Candy."));
 });
 
-test("C2-78 does not place Kiran at the Shetty home outside his scheduled window", () => {
+test("C2-78 uses Kabir's Saturday window and defers to his existing first-meeting event", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const scene = sceneById(screenplay, "78");
   assert.ok(scene.includes("**Provisional window:** Saturday 4 July, afternoon."));
   assert.ok(scene.includes("**Cast:** Kabir and Candy. No other resident is required for this visit."));
   assert.ok(!/\\bKiran\\b|\\bKIRAN\\b/.test(scene));
+  assert.ok(scene.includes("**First-meeting priority:**"));
+  assert.ok(scene.includes("`kabir-first-meeting` event run first"));
+  assert.ok(!scene.includes("**First-meeting recovery:**"));
   assert.ok(scene.includes("Kabir turns the bus around and tries the approach from the other side."));
   assert.ok(scene.includes("Kabir looks at the time and says he wants to leave the town on the table until dinner."));
 });
