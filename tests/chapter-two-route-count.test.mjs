@@ -642,6 +642,9 @@ test("Chapter Two route matrix matches the screenplay chronology and closing sce
   assert.ok(sequence.indexOf("| Mon 6 Jul, morning | C2-84") < sequence.indexOf("| Mon 6 Jul, later morning | C2-14"));
   assert.ok(screenplay.includes("The canonical three-week route is the dated 61-scene progression"));
   assert.ok(matrix.includes("The 63 dated rows represent 61 required scene IDs plus two optional/alternate entries"));
+  assert.ok(screenplay.includes("The current Chapter Two screenplay has **61 required mainline entries**"));
+  assert.ok(matrix.includes("C2-63 remains screenplay-only and excluded from the 61-entry mainline route count"));
+  assert.ok(!matrix.includes("C2-63 remains screenplay-only and excluded from the 40-entry mainline route count"));
   assert.ok(matrix.includes("Chapter One's mandatory Thursday 11 June 2026 market-folder encounter in PR #371"));
   assert.ok(matrix.includes("There is no Wednesday 17 June tea-stall fallback in the current Chapter One runtime"));
   assert.ok(sceneById(screenplay, "43").includes("met-devika"));
