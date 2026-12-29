@@ -19,6 +19,7 @@ export function getChapterTwoFamilyMidpointEvent(
     dayIndex !== 16 ||
     periodIndex !== 3 ||
     locationId !== 'home' ||
+    !has(flags, 'c2-20-complete') ||
     has(flags, 'c2-62-complete') ||
     has(flags, 'chapter-two-complete')
   ) return null;
