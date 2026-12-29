@@ -1727,7 +1727,7 @@ I leave the notice where it is. I do not know who prepared the draft, and I have
 **Cast:** Rohan; other family members only if naturally present.  
 **Mainline role:** Let Candy and Rohan share an activity without making Rohan responsible for hosting or Candy responsible for accepting every invitation. Establish a friendship that can include play, conversation or an ordinary quiet evening.
 
-**First-meeting recovery:** If Candy has not met Rohan before this visit, reuse the brief introduction from C2-58 exactly once before the game conversation, set `met-rohan` and the first-meeting memory, and do not imply that Candy saw the earlier invitation draft.
+**First-meeting recovery:** If Candy has not met Rohan before this visit, Rohan introduces himself before the game conversation: **ROHAN:** I'm Rohan. I live here with my parents and Tara. You're staying with your grandparents, right? Set `met-rohan` and the first-meeting memory. Do not imply that Candy has seen the later invitation draft; if Candy already knows Rohan, omit the introduction.
 
 Rohan has a controller beside him, but the screen is paused. He is scrolling through a list of games without choosing one. A glass of water sits near the edge of the table, and a second controller is still in its charging dock.
 
