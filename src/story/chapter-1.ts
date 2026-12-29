@@ -218,7 +218,7 @@ export const chapterOneStory: Story = {
     ]
   },
   "arrival-help": {
-    "speaker": "Candy",
+    "speaker": "Narration",
     "background": "living-room",
     "day": "MONDAY",
     "period": "AFTERNOON",
@@ -226,7 +226,7 @@ export const chapterOneStory: Story = {
     "text": "nanu help madtini, ajji. She gives me a look that says she had not expected the offer but is pleased by it. There is no grand task waiting: just carrying the steel bowls to the table, rinsing a few curry leaves and moving a vessel away from the edge of the counter. She tells me not to touch the hot pan, then immediately asks me to pass the spoon beside it. 'alli ide, careful.' I do as I'm told. It feels good to be useful without having to make a whole thing of it."
   },
   "arrival-rest": {
-    "speaker": "Saraswathi",
+    "speaker": "Narration",
     "background": "living-room",
     "day": "MONDAY",
     "period": "AFTERNOON",
