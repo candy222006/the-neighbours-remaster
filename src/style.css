@@ -1753,16 +1753,14 @@
 @media(prefers-reduced-motion:reduce){.boot-game-logo{animation:none}}
 
 
-/* Static title scene: use the approved grandparents' living-room artwork already in the repository. */
+/* Keep the title scene self-contained until an approved environment asset is handed off. */
 .title-screen{isolation:isolate;background-color:#111a15}
-.title-scene-art{position:absolute;z-index:0;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center 52%;filter:brightness(.76) saturate(.84);pointer-events:none;user-select:none;-webkit-user-drag:none}
 .title-screen:before{content:"";position:absolute;z-index:1;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(8,15,12,.94) 0%,rgba(9,17,13,.83) 28%,rgba(9,17,13,.44) 54%,rgba(9,17,13,.08) 82%),linear-gradient(0deg,rgba(5,11,8,.54),transparent 35%,rgba(5,11,8,.12))}
 .title-menu-panel{z-index:2}
 .title-world-note,.title-bottom-note{z-index:2}
 .title-backdrop-grain{z-index:1;opacity:.12}
 @media(max-width:700px){
   .title-screen{padding:20px 18px max(22px,env(safe-area-inset-bottom))}
-  .title-scene-art{object-position:58% center;filter:brightness(.72) saturate(.8)}
   .title-screen:before{background:linear-gradient(0deg,rgba(7,14,10,.96) 0%,rgba(7,14,10,.86) 42%,rgba(7,14,10,.28) 76%,rgba(7,14,10,.12))}
   .title-menu-panel{width:min(100%,390px);max-width:390px;align-self:end;padding:18px 18px 16px;background:linear-gradient(110deg,rgba(12,21,16,.88),rgba(12,21,16,.68));border-left-color:#e5c59b99}
   .title-brand{margin-top:12px}
