@@ -1,6 +1,6 @@
 ## Current Chapter Two execution checkpoint — 29 December 2026
 
-- PR #283 remains **open, draft and unmerged** at exact head `4e9a4f16c2fb07139931c433e8d1df15ef02be94`; base `main` is `912dd4f2667a7a6112468115667c1c9915576d23`. GitHub reports the branch is diverged; do not rebase or merge during story completion.
+- PR #283 remains **open, draft and unmerged**; latest source/test head is `4e9a4f16c2fb07139931c433e8d1df15ef02be94`, and subsequent branch commits update documentation only. Base `main` is `912dd4f2667a7a6112468115667c1c9915576d23`. GitHub reports the branch is diverged; do not rebase or merge during story completion.
 - Verify game **#3437 passed on that exact head**: **608/608 tests**, story/relationship validation, TypeScript and Vite production build. [Run #3437](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52569531535).
 - Exact selected-path parser output: **71,815 / 71,888 / 72,008** shortest/representative/longest player-facing words, 61 required entries and seven major choices, full-attendance/full-cast assumptions. Shortest is 185 words below the nominal 72,000-word editorial floor. Do not pad mechanically. The representative path is a lower-median branch selection, not a typical-playthrough prediction. This is not measured playtime.
 - Structure: 63 screenplay headings = 61 required + optional C2-41/C2-63. 63 dated matrix rows = 61 required + C2-28 morning alternative/C2-41 alternate; C2-63 remains unscheduled. Chronology is Monday 15 June–Monday 6 July 2026.
