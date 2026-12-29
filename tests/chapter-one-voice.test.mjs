@@ -905,16 +905,16 @@ test('Chapter One screenplay tea-stall voices and Kannada spelling match the run
   const teaEnd = screenplay.indexOf('## T05 — Ananya near the gate', teaStart);
   assert.ok(teaStart >= 0 && teaEnd > teaStart, 'the T04 tea-stall section must be present and bounded');
   const tea = screenplay.slice(teaStart, teaEnd);
-  assert.doesNotMatch(tea, /\\bRegular [12]\\b/);
+  assert.doesNotMatch(tea, /\bRegular [12]\b/);
   assert.match(tea, /Shankar, a retired bus conductor/i);
   assert.match(tea, /Basavaraj, an auto-rickshaw driver/i);
-  assert.match(tea, /\\*\\*Shankar:\\*\\*/);
-  assert.match(tea, /\\*\\*Basavaraj:\\*\\*/);
+  assert.ok(tea.includes('**Shankar:**'));
+  assert.ok(tea.includes('**Basavaraj:**'));
 
   const callbackStart = screenplay.indexOf('[FUTURE CALLBACK PROPOSAL');
   const callbackEnd = screenplay.indexOf('## U05 — Closing image', callbackStart);
   assert.ok(callbackStart >= 0 && callbackEnd > callbackStart, 'the proposal block must be present and bounded');
   const callback = screenplay.slice(callbackStart, callbackEnd);
   assert.match(callback, /kaleyoke aytu/i);
-  assert.doesNotMatch(callback, /\\baaytu\\b/i);
+  assert.doesNotMatch(callback, /\baaytu\b/i);
 });
