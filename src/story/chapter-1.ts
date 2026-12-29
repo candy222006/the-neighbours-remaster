@@ -2368,7 +2368,7 @@ export const chapterOneStory: Story = {
     day: 'FRIDAY',
     period: 'NIGHT',
     next: 'saturday-morning',
-    text: `“One session. That sounds manageable, if I can make the timing work.” She opens the course page and checks the address and schedule again. The class is not far, but she had been treating the journey and the preparation as if they were separate projects. She puts a reminder in her calendar to decide before registration closes and sets out a notebook on the desk. “There. If I do not sign up, at least the notebook will have had a hopeful evening.” I tell her the notebook is probably neutral. “You don't know its history.” She laughs, then asks what I have planned for Saturday. I describe the neighbourhood gathering and she says it sounds more interesting than spending the whole day indoors. Before ending the call, she tells me to send a photograph if anything funny happens.`
+    text: `“One session. That sounds manageable, if I can make the timing work.” She scrolls back to the address and schedule, checking whether the timing will work. The class is not far, but she had been treating the journey and the preparation as if they were separate projects. She puts a reminder in her calendar to decide before registration closes and sets out a notebook on the desk. “There. If I do not sign up, at least the notebook will have had a hopeful evening.” I tell her the notebook is probably neutral. “You don't know its history.” She laughs, then asks what I have planned for Saturday. I describe the neighbourhood gathering and she says it sounds more interesting than spending the whole day indoors. Before ending the call, she tells me to send a photograph if anything funny happens.`
   },
 
   'friday-nandini-room-tour': {
