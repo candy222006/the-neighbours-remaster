@@ -2062,3 +2062,11 @@ The date-bound integration list also includes C2-69: Tara is at the Nayak home T
 - Moved C2-68 to Thursday 2 July afternoon, another valid Isha Shetty-home window supported by the existing print-test event resolver. It now follows C2-60 and precedes the Thursday-evening C2-72 family call. C2-70 remains Saturday morning, so the two required scenes no longer share a period.
 - Preserved the existing `met-isha` and `isha-arc-3-complete` prerequisites and the no-first-meeting fallback rule. Updated screenplay progression, route matrix and regression assertions.
 - Screenplay commit: `b3387df832ee8f226e0f518fe6a49a629404a32d`; progression commit: `40be7a67e8d32252625477461084a6873c7e0d8a`; matrix commit: `9726b320ed144a1073948ce8574304c9d9483f6a`; test commit: `155a0b01d3ed2f30494e56ea060a9b3e153c2420`. Exact-head CI is pending.
+
+
+## C2-78 Kabir first-meeting priority correction — 29 December 2026
+
+- The existing Kabir event resolver gives `kabir-first-meeting` priority when `met-kabir` is absent, then exposes C2-78 once that event sets the existing acquaintance flag in the same Saturday-afternoon window. The screenplay's previous embedded first-meeting recovery could duplicate the introduction and did not reflect the resolver order.
+- Replaced the duplicate introduction block with an explicit priority note: first meeting runs first if both C2-20 and optional C2-41 were missed; C2-78 follows once `met-kabir` exists. No new flag or event was created.
+- Updated the route matrix and added regression assertions for the priority handoff and absence of the duplicate recovery block.
+- Screenplay commit: `57109f986946c6cfd12e542cbe25322a46488366`; matrix commit: `531783b7ea9b57b450abc7956e0bbe722c8fb677`; test commit: `087b3ef76fba59c838a5dfd24e4f23ee42a5570f`. Exact-head CI is pending.
