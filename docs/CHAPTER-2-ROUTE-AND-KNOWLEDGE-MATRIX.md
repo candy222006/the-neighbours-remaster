@@ -111,9 +111,9 @@ The current arithmetic selected-route estimate is **72,046 / 72,097 / 72,248** a
 
 ---
 
-## C2-14 date-boundary sequence — 29 December 2026
+## C2-14 date-boundary sequence and attendance-neutral callbacks — 29 December 2026
 
-C2-84 is Monday 6 July morning. C2-14 follows later that morning as the date-boundary close, so its C2-84 callback is chronologically valid.
+C2-84 is Monday 6 July morning. C2-14 follows later that morning as the date-boundary close, so its C2-84 callback is chronologically valid. The C2-65 market callback and C2-79 café callback now describe only the visit itself; they do not imply Isha/Tara or Ananya/Meera/Devika were present when their scenes' optional attendance gates were not met. No new flag or attendance assumption is introduced.
 
 ---
 
