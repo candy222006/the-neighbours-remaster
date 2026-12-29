@@ -3404,3 +3404,13 @@ Verify game #3322 failed during story validation (603 tests: 600 passed, three f
 ## C2-36 canonical wording assertion correction — 29 December 2026
 
 Verify game #3326 failed on `39fa9279a56fbbfe31ca5a5c4e78525085ceb665`: **602/603 tests passed**; story validation stopped at the C2-36 day-before-trial assertion, so TypeScript and production build were skipped. The screenplay's authored line is “I say the residents are trying a temporary arrangement tomorrow.” The test expected the same words without “I say”. Corrected only the assertion to match the canonical screenplay. New test-fix commit: `15d9e33790e8a1de083753c1efbb4b665016ee5e`. Exact-head CI is pending; do not claim pass until it completes. No scene, route, choice, flag, schedule, runtime or word-count change. PR #283 remains open/draft/unmerged.
+
+
+## C2-66 individual-resident attendance correction — 29 December 2026
+
+- The scene-by-scene review found that C2-66's early follow-through exchange included named Ananya, Meera and Devika dialogue before the explicit group-presence gate. This could imply absent residents had spoken on a single-resident or Candy-only route.
+- Each contribution is now individually gated by the resident being known and present. Two repeated lines were removed. The existing multi-resident, single-resident and Candy-only paths remain intact; no new choice, flag, schedule, scene or system was added.
+- Regression coverage checks the three individual gates and guards against the unconditional group attribution.
+- Screenplay commit: `f827ebee956a029a9fe9af0b0acdbef42296d5b9`; test commit: `b78da24ee8a5ca0ad12b2ba495b9f4e47ec394aa`; narrative-audit commit: `d0472d2e8a5b86b61be3ca9837114ba08911e15e`.
+- Documentation synchronization and exact-head CI are pending. Refresh route counts after the check; do not claim a pass or use the previous route estimate as a fresh recount.
+- Continue Chapter Two scene-by-scene review only. PR #283 remains open/draft/unmerged; no rebase, merge, Chapter Three, gameplay integration, Mira systems review or APK work.
