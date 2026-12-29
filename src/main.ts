@@ -2624,6 +2624,7 @@ function renderDailyLife(): void {
   $('#daily-weather-detail').textContent = weather.description;
   recordAmbientSocialMemoriesForCurrentWindow();
   if (
+    state.mode === 'free-roam' &&
     (state.world.dayIndex > 16 || (state.world.dayIndex === 16 && state.world.periodIndex > 2)) &&
     !state.flags.includes('c2-20-complete') &&
     !state.flags.includes('c2-20-missed')
@@ -3740,7 +3741,10 @@ function openCharacterArc(event: CharacterArcEvent): void {
         applyChoiceEffects(state, choice.effects);
         if (!state.flags.includes(event.completeFlag)) state.flags.push(event.completeFlag);
         const preserveWindowForKabirRecovery =
-          event.id === 'kabir-first-meeting' && state.flags.includes('c2-20-missed');
+          event.id === 'kabir-first-meeting' &&
+          state.flags.includes('c2-20-missed') &&
+          state.world.dayIndex === 26 &&
+          state.world.periodIndex === 1;
         if (event.id === 'ananya-ch1-w5-close') {
           const outcomeFlag = 'ananya-ch1-outcome-' + (event.ending ?? 'cordial');
           for (const flag of ['ananya-ch1-complete', outcomeFlag]) {
