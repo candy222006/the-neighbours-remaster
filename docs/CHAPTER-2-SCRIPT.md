@@ -5266,7 +5266,7 @@ When I go inside, the lamp is still on the table. Ajji tells me to switch it off
 **Provisional window:** Monday 29 June, afternoon.  
 **Location:** Town square.  
 **Cast:** Candy; residents who are already known and actually present. No resident is forced into the scene to explain the outcome.  
-**Mainline role:** Show the first ordinary consequence of the limited next step selected during C2-28. The residents begin that step without treating it as a final layout decision. If Candy missed C2-28, the scene supplies only the current visible state and does not claim he heard the earlier discussion.
+**Mainline role:** Show the first ordinary consequence of the residents' ongoing temporary trial and, when Candy attended C2-28, the limited next step selected there. The residents begin that step without treating it as a final layout decision. If Candy missed C2-28, the scene supplies only the current visible state and does not claim he heard the earlier discussion or that a new step was selected.
 
 The square is familiar, but I take a moment to notice how the temporary arrangement is being used today. The noticeboard is still near the entrance, the tree still throws shade across the open patch, and the bench is still the same bench. I cannot tell from the arrangement alone what the residents discussed or whether they decided to change anything.
 

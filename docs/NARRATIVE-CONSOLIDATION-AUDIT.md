@@ -2165,3 +2165,14 @@ The neutral C2-66 opening and its regression test passed Verify game **#3477** o
 - Regression coverage protects both openings. No choice, route, flag, schedule, runtime event or character responsibility changed.
 - Verify game **#3480 passed** on exact branch head `62ff634a634c4fca10ba2aec9c9349174fcbe8fd`: **611/611 tests**, story/relationship validation, TypeScript checking and Vite production build succeeded. [Run #3480](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52589792103).
 - Exact selected-path parser output: **71,836 shortest / 71,909 representative / 72,029 longest** across 61 required entries and seven major choices under full-attendance/full-cast assumptions. This is an editorial route estimate, not measured playtime or a typical-route prediction.
+
+
+## C2-66 / C2-71 missed-review and outcome coherence — 30 December 2026
+
+- C2-66's follow-through discussion is now neutral across the four C2-28 outcomes. Bench-move details remain only in the matching branch; general resident discussion no longer assumes a moved bench.
+- If Candy missed C2-28, C2-66 shows the original C2-12 temporary arrangement and asks present residents about current use, without inventing a prior choice or review. If no eligible resident is present, it remains Candy-only.
+- C2-71 uses one of the four C2-28 outcomes only when Candy attended C2-28. The missed-review route has no C2-28 outcome; resident-present paths report the continuing temporary arrangement, while Candy-only makes no claim about a resident decision.
+- No player choice, route flag, schedule, runtime event, character responsibility or major-choice count changed. Added regression coverage for the attended/missed distinction and the alternate outcomes.
+- Verify game **#3487 passed** on screenplay/test/parser head `a954e8aa4ea1af90fc35dc8a1bc72ad7b60a1711`: **612/612 tests**, story/relationship validation, TypeScript checking and Vite production build succeeded. [Run #3487](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52593688950).
+- Exact selected-path parser output: **71,854 shortest / 71,927 representative / 72,047 longest** across 61 required entries and seven major choices under full-attendance/full-cast assumptions. Editorial estimate only, not measured playtime.
+- The subsequent mainline-role clarification and route-matrix/audit/handoff synchronization are on the next branch head and require their own exact-head verification.
