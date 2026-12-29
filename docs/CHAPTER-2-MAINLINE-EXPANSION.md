@@ -1,3 +1,9 @@
+## C2-83 missed-C2-61 fallback removed — 30 December 2026
+
+C2-83 is available only after Candy has met Meera and completed C2-61's existing photo-essay introduction (`met-meera` and `c2-meera-photo-essay-complete`). The earlier missed-C2-61 branch inside C2-83 was unreachable under that gate and contradicted the explicit availability rule. It has been removed. If C2-61 is missed, omit C2-83 and its C2-14 callback; Chapter Three may introduce Meera's current project without claiming Candy saw the June prints. No new flag or runtime behaviour is introduced.
+
+---
+
 ## Chapter Two chronological route reconciliation — 29 December 2026
 
 A fresh comparison of the current screenplay headings and dated route matrix confirms 63 screenplay headings: 61 required entries plus optional C2-41 and C2-63. The route matrix has 63 dated rows: 61 required entries plus the optional C2-28 morning observation and C2-41 alternate; C2-63 remains optional and unscheduled. The latest story/parser/test source head `5c50f6f1309aa105d4c9d1ed650e0f6ac44fd24f` passed Verify game #3492 with **613/613 tests**, story/relationship validation, TypeScript and Vite production build. The selected-path parser reports **71,868 / 71,941 / 72,061** (shortest/representative/longest) under full-attendance/full-cast assumptions and seven major choices; the shortest is 132 words below the 72,000-word editorial floor. A later documentation-only head `12dcceccf251e107f4d45c068943017cf8d0263e` passed Verify game #3495 with the same 613/613 tests and production build. This is not measured runtime. C2-37 is set at the town square in the screenplay and the route matrix now matches it. C2-46 remains Ananya's client-room follow-through from C2-51, not a shared-square scene. The earlier “62 mainline visit rows” wording was inaccurate and is corrected below.
