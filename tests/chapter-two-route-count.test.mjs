@@ -740,3 +740,15 @@ test("C2-23 and C2-36 cast notes account for their unnamed passer-by dialogue", 
     assert.ok(scene.includes("**PASSER-BY:**"));
   }
 });
+
+
+test("C2-01 keeps named contributions and closing actions inside actual attendance", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene = sceneById(screenplay, "01");
+  assert.ok(scene.includes("Keep Meera's photography observations and dialogue only when Meera is present"));
+  assert.ok(scene.includes("keep Devika's notice-wording observations and dialogue only when Devika is present"));
+  assert.ok(scene.includes("If either is absent, omit that resident's entire contribution"));
+  assert.ok(scene.includes("With one resident, retain only that person's observation; with none, omit this exchange."));
+  assert.ok(scene.includes("The available resident indicates that the bench is still available."));
+  assert.ok(!scene.includes("Ananya says of course."));
+});
