@@ -668,3 +668,16 @@ test('family group conversations use first-person narration when grandparents sh
     assert.match(beat.text, /\bI\b/, id + ' should remain in Candy’s first-person perspective');
   }
 });
+
+
+test('Friday Arjun call choices keep the reassurance and work-update branches distinct', () => {
+  const settled = chapterOneStory['friday-call-arjun-settled'].text;
+  const busy = chapterOneStory['friday-call-arjun-busy'].text;
+  assert.match(settled, /comfortable corner to sit/i);
+  assert.match(settled, /glad I have a few weeks there/i);
+  assert.doesNotMatch(settled, /deadlines landed together|cupboard near the dining table/i);
+  assert.match(busy, /deadlines landed together/i);
+  assert.match(busy, /cupboard near the dining table/i);
+  assert.equal(chapterOneStory['friday-call-arjun-settled'].next, 'saturday-morning');
+  assert.equal(chapterOneStory['friday-call-arjun-busy'].next, 'saturday-morning');
+});
