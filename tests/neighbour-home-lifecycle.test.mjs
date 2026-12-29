@@ -75,7 +75,8 @@ test('all time advances while a neighbour visit is active keep its snapshot on t
 
   const arcStart = main.indexOf('function openCharacterArc(event: CharacterArcEvent): void');
   const arcEnd = main.indexOf('\nfunction spendTimeWithPerson', arcStart);
-  assert.match(main.slice(arcStart, arcEnd), /if \(state\.mode === 'free-roam'\) advanceWorldTimeWithinNeighbourHomeVisit\(\)/);
+  assert.match(main.slice(arcStart, arcEnd), /if \(state\.mode === 'free-roam' && !preserveWindowForKabirRecovery\) advanceWorldTimeWithinNeighbourHomeVisit\(\)/);
+  assert.match(main.slice(arcStart, arcEnd), /state\.world\.dayIndex === 26/);
 });
 
 
