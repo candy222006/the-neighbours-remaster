@@ -396,7 +396,7 @@ export const chapterOneStory: Story = {
     text: "Shankar asks, “Ninna ajja innu belagge paper ooduttaaraa?” Before I can answer, Basavaraj cuts in: “Paper oodoodu sari, adare news keeli blood pressure eerisikollabaaradu.” He has spent the morning threading his auto through traffic and is not going to let the road argument go. They disagree about whether the latest patch has actually improved the junction. Shankar remembers the old bus-stop notice board; Basavaraj says his passengers still wait in the wrong place. The tea-stall owner sets down another glass and tells them both to move their elbows before somebody’s tea ends up on the newspaper. Their argument pauses for exactly three sips. Shankar asks whether I am staying with Srinivasa and Saraswathi. When I say yes, he nods as though a piece of local information has been confirmed. “Then you will hear the same road story every morning. Your grandfather has been telling it since the first pothole.” Basavaraj insists the pothole was smaller then. Neither can agree on the year. They ask whether I have tried the tea without sugar, then immediately tell me not to. “First learn the place,” the owner says. “After that, you can start having opinions.” I finish the tea, thank the owner and head towards Ananya’s garden."
   },
   "tuesday-ananya-open": {
-    speaker: "Ananya", background: "ananya-garden", day: "TUESDAY", period: "MORNING",
+    speaker: "Narration", background: "ananya-garden", day: "TUESDAY", period: "MORNING",
     text: "She checks the pots once more and sets the small parcel on the low wall. 'I have a few minutes before school pickup. What were you going to ask?'",
     choices: [
       { label: 'Ask what she is trying to grow.', next: 'tuesday-ananya-garden-chat' },
@@ -1060,7 +1060,7 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'FRIDAY',
     period: 'NIGHT',
-    text: 'Friday is ordinary. The day settles into the rhythm of the house and the neighbourhood. Still, the week feels less like a visit and more like a routine I am beginning to understand.',
+    text: 'Friday ends with the ordinary rhythm of the house and the neighbourhood. Still, the week feels less like a visit and more like a routine I am beginning to understand.',
     choices: [
       { label: 'Call home before the night gets too late.', next: 'friday-call-home' },
       { label: 'Keep the evening to yourself and get some rest.', next: 'friday-personal-evening' }
@@ -1675,7 +1675,7 @@ export const chapterOneStory: Story = {
   },
   "thursday-devika-deadline": {
     speaker: "Narration", background: "market-street", day: "THURSDAY", period: "MORNING", next: "thursday-devika-close",
-    text: "She gives a small nod, and the tension around her eyes eases. 'Thank you. I have a habit of saying I can finish one more thing before lunch, and then lunch becomes a theoretical concept.' She checks that the folder is properly closed this time. 'It was nice meeting you, Candy. Maybe we will have a less hurried conversation another day.' She starts towards the row of parked scooters, already looking over the notes in her head. The meeting ends there. She returns to the day she had planned."
+    text: "She gives a small nod, and the tension around her eyes eases. 'Thank you. I have a habit of saying I can finish one more thing before lunch, and then lunch becomes a theoretical concept.' She checks that the folder is properly closed this time. 'It was nice meeting you, Candy. Maybe we will have a less hurried conversation another day.' She starts towards the row of parked scooters, already looking over the notes in her head. The meeting ends without a promise; she returns to the day she had planned."
   },
   "friday-garden-ananya": {
     "speaker": "Narration",

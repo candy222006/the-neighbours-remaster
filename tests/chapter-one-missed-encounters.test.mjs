@@ -204,7 +204,11 @@ test('Ananya’s optional Friday garden introduction records her meeting flag', 
 
 test('the Sunday family group call remains accessible after either lake or neighbourhood outings', () => {
   for (const id of ['sunday-home', 'sunday-home-kitchen', 'sunday-home-radio', 'sunday-home-rest', 'sunday-lakeside', 'sunday-neighbour-walk', 'sunday-ananya-personal', 'sunday-meera-personal', 'sunday-devika-personal']) {
-    const choice = chapterOneStory[id].choices.find(item => item.next === 'sunday-family-video-call');
+    const beat = chapterOneStory[id];
+    const choice = beat.choices?.find(item => item.next === 'sunday-family-video-call')
+      ?? (beat.next === 'sunday-home-call-choice'
+        ? chapterOneStory['sunday-home-call-choice'].choices.find(item => item.next === 'sunday-family-video-call')
+        : undefined);
     assert.ok(choice, id + ' should preserve access to the family group call');
     assert.deepEqual(
       choice.effects.map(effect => effect.character).sort(),

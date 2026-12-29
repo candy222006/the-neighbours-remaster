@@ -495,7 +495,8 @@ test('Tuesday mixed-action scenes use narration instead of making characters nar
   }
   assert.match(chapterOneStory['tuesday-breakfast-help'].text, /I put a few snacks into the tin/i);
   assert.match(chapterOneStory['tuesday-shop-followup'].text, /I ask whether he has been here long/i);
-  for (const id of ['tuesday-ananya-open', 'tuesday-ananya-brief', 'tuesday-ananya-task', 'tuesday-ananya-bye']) {
+  assert.equal(chapterOneStory['tuesday-ananya-open'].speaker, 'Narration');
+  for (const id of ['tuesday-ananya-brief', 'tuesday-ananya-task', 'tuesday-ananya-bye']) {
     assert.equal(chapterOneStory[id].speaker, 'Ananya', id + ' should remain Ananya dialogue');
     assert.doesNotMatch(chapterOneStory[id].text, /\b(?:she|her)\b/i, id + ' must not narrate Ananya in third person while her portrait speaks');
   }

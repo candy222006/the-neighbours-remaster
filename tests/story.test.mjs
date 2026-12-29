@@ -635,6 +635,9 @@ test('Meera’s first photography conversation offers distinct work, artistic an
     assert.ok(choice, 'missing Meera conversation route: ' + route.next);
     if (route.next === 'wednesday-meera-give-space') {
       assert.equal(story[route.next].next, 'wednesday-meera-close');
+    } else if (route.next === 'wednesday-meera-client-work') {
+      assert.equal(story[route.next].choices.length, 2);
+      for (const branch of story[route.next].choices) assert.ok(story[branch.next]);
     } else {
       assert.equal(story[route.next].choices.length, 3);
       for (const branch of story[route.next].choices) assert.ok(story[branch.next]);
@@ -2518,6 +2521,6 @@ test('Chapter One choice inventory reflects the consolidated shared menus', () =
   const choiceBeats = Object.values(story).filter(beat => Array.isArray(beat.choices));
   const optionCount = choiceBeats.reduce((total, beat) => total + beat.choices.length, 0);
   assert.equal(Object.keys(story).length, 272);
-  assert.equal(choiceBeats.length, 71);
+  assert.equal(choiceBeats.length, 76);
   assert.equal(optionCount, 197);
 });
