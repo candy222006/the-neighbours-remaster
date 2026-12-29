@@ -1,3 +1,12 @@
+## Latest Chapter Two runtime integration checkpoint — 30 December 2026
+
+- C2-20, C2-62, C2-78 and C2-84 are now connected to runtime. C2-20's missed-window route is recovered through the existing first-meeting event before C2-78 in the same Saturday afternoon; C2-62 is gated on C2-20 and provides the book-location state used by C2-84. C2-14 follows C2-84 or the final morning window if C2-84 was missed.
+- Verify game **#3618 passed** on exact source/test head `e53c3b525437818bda19a4ed191cd604e4e7318c`: **617/617 tests**, story/relationship validation, TypeScript and Vite production build passed. [Run #3618](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52616230601).
+- Verify game **#3620 passed** on documentation head `8a70bedb93d684366b960a5f01f2da97cd7fdc79`: **617/617 tests**, story/relationship validation, TypeScript and Vite production build passed. [Run #3620](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52616394846).
+- Seven of the 61 required mainline entries are runtime-connected; the other **54 remain screenplay-only**. The full Chapter Two route is not yet integrated or playtested.
+
+---
+
 ## C2-74 missed-C2-16 dialogue order corrected — 30 December 2026
 
 The missed-C2-16 path now places Shankar's introduction of Basavaraj before Basavaraj's ordinary greeting. The attended-C2-16 path keeps the familiar greeting. Basavaraj still introduces Shankar in the following exchange, so neither first-meeting state invents prior acquaintance or duplicates an introduction. The regression test checks the actual dialogue order, not merely the presence of the lines. No new flag, runtime behaviour, schedule or route is introduced.
@@ -10,7 +19,7 @@ C2-83 is available only after Candy has met Meera and completed C2-61's existing
 
 ---
 
-## Latest Chapter Two verification checkpoint — 30 December 2026
+## Earlier Chapter Two verification checkpoint — 30 December 2026
 
 PR #283 remains **open, draft and unmerged** on `avi/chapter-two-mainline-expansion-1`, based on `main` at `912dd4f2667a7a6112468115667c1c9915576d23`. The latest story/test head is `499f4958caa6a05925ed0a366b5ce750fd48ff5e`; Verify game **#3564 passed on that exact head** with **614/614 tests**, story/relationship validation, TypeScript checking and Vite production build. [Run #3564](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52611448159).
 
