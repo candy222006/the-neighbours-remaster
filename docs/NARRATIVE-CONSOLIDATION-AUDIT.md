@@ -1987,3 +1987,11 @@ Verify game #3326 failed during story validation: **602/603 tests passed**. The 
 - Added regression assertions for all three individual dialogue gates and for removal of the unconditional group attribution.
 - No choice, scene, flag, schedule, runtime event, resident decision or player responsibility was added. The change is screenplay/test-only; route count is expected to remain unchanged but must be refreshed after exact-head verification.
 - Latest screenplay/test commits: `f827ebee956a029a9fe9af0b0acdbef42296d5b9` and `b78da24ee8a5ca0ad12b2ba495b9f4e47ec394aa`. Exact-head Verify game is pending; do not claim a pass until it completes.
+
+
+## C2-78 Friday-afternoon schedule correction — 29 December 2026
+
+- The schedule pass found that C2-78 (Friday 3 July afternoon) placed Kiran in the Shetty home, although his established home window is Monday/Wednesday/Friday evenings. The scene did not have a presence gate for that appearance.
+- Removed Kiran from the scene and kept the model-town continuation self-contained between Kabir and Candy. Kabir now tests the bus from the opposite direction himself and decides where to leave the model. No event, character, route, choice or schedule was added or moved.
+- Added a regression test that checks the authored Friday-afternoon window and confirms Kiran is not inserted into the scene.
+- Screenplay commit: `215e66e13680e4f42111b8c2dbf7bd3c34ba1050`; test commit: `ecbc0f2938d04098c3aa2d256dbf710e024fc07b`. Exact-head CI is pending.
