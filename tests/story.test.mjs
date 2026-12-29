@@ -431,7 +431,9 @@ test('weekly NPC schedules change by day and period and respect story unlock fla
   const mondayMorning = world.allScheduledPeople('MONDAY', 'MORNING', []);
   assert.ok(mondayMorning.some(person => person.id === 'ajja' && person.locationId === 'home'));
   assert.ok(mondayMorning.some(person => person.id === 'ajji' && person.locationId === 'home'));
-  assert.ok(!mondayMorning.some(person => ['ananya', 'meera', 'devika'].includes(person.id)));
+  assert.ok(!mondayMorning.some(person => ['ananya', 'devika'].includes(person.id)));
+  assert.ok(mondayMorning.some(person => person.id === 'meera' && person.locationId === 'green-path'),
+    'Meera must be present for her first-meeting recovery even before met-meera is set');
   const ananya = world.peopleAt('TUESDAY', 'MORNING', 'ananya', ['met-ananya']);
   assert.equal(ananya.length, 1);
   assert.equal(ananya[0].name, 'Ananya Rao');
