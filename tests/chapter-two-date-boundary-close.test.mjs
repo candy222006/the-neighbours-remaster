@@ -113,10 +113,10 @@ test('C2-20 replaces the duplicate Kabir arc slot and preserves first meetings',
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   const resolver = await readFile(new URL('../src/story/arcs/index.ts', import.meta.url), 'utf8');
   assert.match(resolver, /getKabirMainlineEvent\(day, period, locationId, flags, week\)/);
-  assert.match(main, /state\.world\.dayIndex > 16/);
+  assert.match(main, /state\.mode === 'free-roam' &&[\s\S]*state\.world\.dayIndex > 16/);
   assert.match(main, /state\.flags\.push\('c2-20-missed'\)/);
   assert.match(main, /person\.id === 'kiran-shetty' && person\.status === 'around'/);
-  assert.match(main, /event\.id === 'kabir-first-meeting' && state\.flags\.includes\('c2-20-missed'\)/);
+  assert.match(main, /event\.id === 'kabir-first-meeting' &&[\s\S]*state\.world\.dayIndex === 26 &&[\s\S]*state\.world\.periodIndex === 1/);
   assert.match(main, /state\.mode === 'free-roam' && !preserveWindowForKabirRecovery/);
 });
 
