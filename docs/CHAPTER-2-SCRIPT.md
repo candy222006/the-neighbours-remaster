@@ -757,7 +757,7 @@ The scenes below are now part of the Chapter Two master screenplay. Their playab
 **Provisional window:** Monday 15 June, morning.  
 **Location:** Grandparents' home, with Candy's short walk through the nearby lane as the observation.  
 **Cast:** Ajja; Candy.  
-**Mainline role:** Give Candy a first observation of the square and let Ajja respond from his actual morning routine without pretending he witnessed the same moment. The scene establishes that familiarity is not the same as knowing every person's experience, and gives Candy a choice about how he handles an incomplete observation.
+**Mainline role:** Give Candy a first observation of the square and let Ajja respond from his actual morning routine without pretending he witnessed the same moment. The scene establishes that familiarity is not the same as knowing every person's experience, and lets Candy acknowledge what the observation cannot establish.
 
 I leave the house after breakfast, when the lane has started to wake properly but the heat has not settled over it yet. A scooter passes the gate. Somewhere behind one of the compound walls, a pressure cooker releases a short hiss. The square is quiet enough that I can hear the leaves moving above the bench.
 
@@ -859,7 +859,7 @@ He returns to his paper. I leave him to it and step into the veranda. The lane h
 
 The observation remains small. It has not become a complaint, a measurement or a decision. It gives the residents a reason to look again, and gives me a first glimpse of how differently a familiar place can be experienced.
 
-**Continuity and consequence:** Preserve the chosen response as a light narrative callback, not a gate on later scenes. Ajja's stated preference for the bench remains true regardless of Candy's choice. No branch should imply that Ajja witnessed the morning incident or that he has agreed to inspect the square. His optional lake walk is an invitation, not a mandatory follow-up.
+**Continuity and consequence:** Carry Candy's stated uncertainty forward only as light narrative context, not as a gate on later scenes. Ajja's stated preference for the bench remains true; it is not changed by Candy's response. No branch should imply that Ajja witnessed the morning incident or that he has agreed to inspect the square. His optional lake walk is an invitation, not a mandatory follow-up.
 
 ---
 

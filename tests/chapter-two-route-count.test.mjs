@@ -540,3 +540,12 @@ test("C2-66 group follow-through is gated and has a self-contained single-reside
   assert.ok(scene.includes("If Devika is present, she raises whether the notice should say how long the arrangement will remain"));
   assert.ok(!scene.includes("Ananya asks whether the bench needs to move again today. Nobody thinks it does."));
 });
+
+test("C2-15 remains a continuous observation scene, not an unimplemented player choice", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene = sceneById(screenplay, "15");
+  assert.ok(scene.includes("lets Candy acknowledge what the observation cannot establish"));
+  assert.ok(scene.includes("Carry Candy's stated uncertainty forward only as light narrative context"));
+  assert.ok(!/\bCHOICE\b/.test(scene));
+  assert.ok(!scene.includes("chosen response"));
+});
