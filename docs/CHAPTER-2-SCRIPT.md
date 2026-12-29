@@ -5290,7 +5290,7 @@ If Devika is known to Candy and present, she is reading the temporary note. She 
 
 **DEVIKA:** The note should say what changed. It shouldn't make the change sound more settled than it is.
 
-**Author-only fallback:** Only residents who are both known and actually present may speak. If none of the three is eligible, the scene remains Candy-only; no resident conversation or decision is invented.
+**Author-only fallback:** Only residents who are both known and actually present may speak. If none of the named residents is eligible, the scene remains Candy-only; no resident conversation or decision is invented.
 
 The next few minutes are ordinary. Someone approaches the bench and pauses before sitting. A second person passes behind them. The first shifts their bag closer to their feet, leaving room without being asked. The route works in that moment. It does not prove that it will work at every hour, for every person or in every kind of weather.
 
