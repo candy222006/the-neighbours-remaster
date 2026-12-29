@@ -172,8 +172,16 @@ export const chapterOneStory: Story = {
     day: 'MONDAY',
     period: 'AFTERNOON',
     background: 'living-room',
-    next: 'arrival-unpack',
+    next: 'arrival-coffee-first',
     text: "ayyo, modalu coffee? sari, baa."
+  },
+  'arrival-coffee-first': {
+    speaker: 'Narration',
+    day: 'MONDAY',
+    period: 'AFTERNOON',
+    background: 'living-room',
+    next: 'arrival-unpack',
+    text: 'Ajji pours a small cup and sets it beside me. The coffee is strong and familiar, with just enough sweetness. She asks one more question about the drive, then lets the conversation drift to the rain. I finish the cup while she clears a little space on the table, then get ready to take my bag upstairs.'
   },
   "arrival-unpack": {
     "speaker": "Narration",
