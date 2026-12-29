@@ -35,8 +35,10 @@ test('C2-14 follows C2-84 or the final Monday-morning window, and only once', as
   assert.equal(attended.id, 'chapter-two-date-boundary-close');
   assert.equal(attended.completeFlag, 'chapter-two-complete');
   assert.equal(attended.category, 'personal');
+  assert.match(attended.text, /The book is on the shelf now/);
   const missed = close.getChapterTwoCloseEvent(28, [], 1);
   assert.ok(missed, 'a missed C2-84 should close after its morning window');
+  assert.doesNotMatch(missed.text, /The book is on the shelf now/);
   assert.equal(close.getChapterTwoCloseEvent(28, ['chapter-two-complete'], 1), null);
 });
 
