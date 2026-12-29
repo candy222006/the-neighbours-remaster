@@ -606,6 +606,9 @@ export function getRohanChapterTwoEvent(
         : has(flags, 'r2-invite-unsent')
           ? '“I left the message unsent. I still want to see them; I just don’t need to force a plan tonight.”'
           : '';
+  const missedContext = has(flags, 'c2-58-complete')
+    ? ''
+    : 'He had a list of games, a time for each one and a backup in case somebody did not like the first. Two people arrived late, one person wanted to leave early, and he started trying to rearrange everything while they were supposed to be playing.';
   const introductionEffects = has(flags, 'met-rohan')
     ? []
     : effect(key, { familiarity: 1, respect: 1 }, 'Candy met Rohan during the shared game at the Nayak home.', 'met-rohan');
@@ -623,7 +626,7 @@ export function getRohanChapterTwoEvent(
       'I ask what happened to the game night.',
       '“Nothing happened. That’s the problem. I planned it so carefully that I spent the whole evening checking whether everyone was having fun.”',
       inviteCallback,
-      'If the invitation was missed, he says he had a list of games, a time for each one and a backup in case somebody did not like the first. Two people arrived late, one person wanted to leave early, and he started trying to rearrange everything while they were supposed to be playing.',
+      missedContext,
       'He says the people were fine. He enjoyed seeing them. What wore him out was monitoring every pause: whether someone was bored, whether the next round was ready, whether the evening was still going according to plan. By the time everyone left, he had barely played.',
       '“I want people to feel welcome. I don’t want to manage their evening.”',
       'The controller rests beside him. I nod towards it.',
