@@ -335,7 +335,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 - **Meera:** consent belongs to the photographed person and Meera. A private contact sheet, unshared conversation or unconsented portrait cannot become public knowledge or public material.
 - **Devika:** draft wording is not public until she or the residents actually share it. Her professional explanation is not legal authority over the residents.
 - **Kiran:** noticing a possible maintenance issue is not a completed inspection, repair or safety certification.
-- **Deepa and Ajji:** plant suggestions and cuttings do not create a public maintenance rota or permanent responsibility.
+- **Plant care versus maintenance:** Chapter One's provisional watering sheet covers only volunteered plant-watering days. It does not create a public maintenance rota, assign repairs or establish permanent responsibility for the shared square.
 - **Kabir:** the model town remains his project. It is not evidence about the real square and adults do not take over its design.
 - **Isha and Tara:** their work remains theirs; Candy may offer feedback but does not become designer, group leader or romantic partner.
 - **Rohan:** a game-night or equipment conversation does not make him the permanent host or technical support person.
@@ -989,3 +989,8 @@ The route rows now distinguish an attended C2-28 outcome from a missed review. C
 
 
 Verify game **#3492 passed** on exact branch head `5c50f6f1309aa105d4c9d1ed650e0f6ac44fd24f`: **613/613 tests**, story/relationship validation, TypeScript checking and Vite production build succeeded. [Run #3492](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52596295892). The selected-path parser reports **71,868 shortest / 71,941 representative / 72,061 longest** under full-attendance/full-cast assumptions; these are editorial word counts, not measured playtime.
+
+
+## C2-43 plant-watering / maintenance distinction — 30 December 2026
+
+C2-43 now explicitly distinguishes Chapter One's limited plant-watering sheet from a general maintenance rota for the square. The earlier sheet covers volunteered watering days only; it does not assign repairs or wider upkeep. C2-43's exception discussion concerns a possible future voluntary maintenance arrangement. No choice, route, flag, schedule or character responsibility changes.
