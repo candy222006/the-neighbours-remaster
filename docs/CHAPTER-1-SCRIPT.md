@@ -1981,3 +1981,8 @@ The prologue motivation prompt now displays only Nandini's spoken question. The 
 ## Runtime editorial correction — Sunday family and optional neighbour scenes (29 December 2026)
 
 Sunday's family outing, home activities, relationship callbacks, optional neighbour visits, family call and personal-topic follow-ups now use first-person narration when Candy's actions or multiple speakers are part of the beat. Short direct replies remain character-led. The optional Ananya, Meera and Devika visits and all their existing choices and callback destinations are preserved.
+
+
+## Parenthetical translation cleanup — 29 December 2026
+
+Removed five parenthetical English translations from player-facing Romanised Kannada in the Wednesday route directions, Friday neighbourhood notice, Saturday Ananya and Devika task exchanges, and Sunday veranda close. Where clarity mattered, the English meaning now appears as natural first-person context or narration rather than a bracketed gloss. The regression in `tests/chapter-one-voice.test.mjs` checks that those beats contain no parenthetical translation and retain the contextual explanation. This is an editorial/source change; exact-head tests and build remain pending.
