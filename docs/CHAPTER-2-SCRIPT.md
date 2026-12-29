@@ -2429,9 +2429,9 @@ She pauses at the last phrase.
 
 **DEVIKA:** I want to keep that sentence. Not because I think people are careless. Because people are often generous, and a vague request can make generosity feel like a duty.
 
-She has also written a note about exceptions. A resident has asked whether a household that is away for a week can be excused from a voluntary rota. Another resident wondered whether that would make the arrangement unfair to people who remain nearby.
+She has also written a note about exceptions. A resident has asked whether a household that is away for a week could be excused from any future shared maintenance task. Another resident wondered whether that would make a later arrangement unfair to people who remain nearby.
 
-Devika says the first question is whether a rota has actually been agreed. It has not. The residents are discussing a temporary layout and a possible way to raise concerns; they have not accepted a maintenance schedule.
+Devika says the residents have not agreed to a general maintenance rota. The plant-watering sheet from the planting morning is a separate, limited arrangement: it covers the volunteered watering days, not repairs or wider upkeep of the square. The residents are discussing a temporary layout and a possible way to raise concerns; they have not accepted a broader maintenance schedule.
 
 **DEVIKA:** An exception is not a loophole if the arrangement was never compulsory.
 
@@ -2445,7 +2445,7 @@ She wants to avoid writing rules for a system that does not exist. At the same t
   She adds a plain sentence that any future voluntary arrangement would need a way for people to say they are unavailable without being treated as unreliable.
 
 - **Separate the current trial from any future maintenance agreement.**  
-  **CANDY:** They are testing the layout now. They haven't agreed to a rota.  
+  **CANDY:** They are testing the layout now. The plant-watering sheet doesn't mean they've agreed to a maintenance rota.  
   **DEVIKA:** Exactly. The paper should not make tomorrow's possible decision sound like today's obligation.  
   She moves the contribution paragraph into a separate section marked *not part of the current trial*.
 
@@ -2483,7 +2483,7 @@ She closes the tablet and asks whether Candy wants tea. The draft can wait until
 
 The scene ends with a document that is clearer but not final. Devika has not become the neighbourhood's lawyer, secretary or permanent coordinator. She has made the current question easier to discuss.
 
-**Continuity and consequence:** This scene integrates the earlier C2-06 and C2-11 source material; do not schedule those short scenes as separate encounters. The exception concerns a possible future voluntary arrangement, not an existing rota. Devika has no authority to approve the layout, collect money, assign tasks or promise maintenance.
+**Continuity and consequence:** This scene integrates the earlier C2-06 and C2-11 source material; do not schedule those short scenes as separate encounters. The exception concerns a possible future voluntary maintenance arrangement, not the separate limited plant-watering sheet from Chapter One. That sheet does not assign repairs or wider upkeep of the square. Devika has no authority to approve the layout, collect money, assign tasks or promise maintenance.
 
 **Attendance and first-meeting gate:** This scene is available only after Devika has been introduced (`met-devika`). Chapter One's mandatory Thursday 11 June 2026 market-folder encounter introduces Devika and sets the existing `met-devika` flag. Both folder-return choices converge on `thursday-devika-intro`. This Thursday 18 June home visit remains gated by `met-devika`; if the flag is absent, omit C2-43 rather than forcing a home visit or implying familiarity.
 
