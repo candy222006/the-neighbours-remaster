@@ -1208,7 +1208,7 @@ export const chapterOneStory: Story = {
     period: 'MORNING',
     enterFlags: ['met-ananya', 'met-meera', 'met-devika', 'attended-saturday-gathering'],
     next: 'saturday-task-choice',
-    text: 'The shared corner has become a small work site. A few residents are clearing weeds near the path while others sort saplings, gloves and bags. Someone has brought a steel flask of coffee. Nobody is wearing matching shirts or holding a microphone. A resident asks where the spare gloves went; another points towards the wall. Ananya is checking the plant labels, Meera is framing a photograph around the moving hands, and Devika is trying to keep the sign-up sheet away from the damp ground. Ananya notices me and gives a quick nod. Meera lifts one hand from behind the camera in greeting. Devika passes me the sign-up sheet and asks me to keep it away from the wet ground. The exchanges are brief, but I have a reason to speak to each of them before the morning gets busy.'
+    text: 'The shared corner has become a small work site. A few residents are clearing weeds near the path while others sort saplings, gloves and bags. Someone has brought a steel flask of coffee. Nobody is wearing matching shirts or holding a microphone. A resident asks where the spare gloves went; another points towards the wall. Ajja points out the three people organising the work, naming Ananya by the plant labels, Meera behind her camera, and Devika with the sign-up sheet. I recognise the faces I have met earlier in the week and can place the others now. Ananya notices me and gives a quick nod. Meera lifts one hand from behind the camera in greeting. Devika passes me the sign-up sheet and asks me to keep it away from the wet ground. The exchanges are brief, but I have a reason to speak to each of them before the morning gets busy.'
   },
 
   'saturday-task-choice': {
@@ -1710,7 +1710,7 @@ export const chapterOneStory: Story = {
     "effect": "breeze",
     "day": "FRIDAY",
     "period": "MORNING",
-    "text": "A gate clicks open next door. Ananya comes through carrying a cloth tote and a folded umbrella, speaking into her phone in a low voice. 'Yes, I saw the drawings. I'll send the revised measurements after lunch.' She ends the call when she notices us. 'Morning. School pickup done, one client call survived. Now I have exactly twelve minutes before somebody remembers they need a chart for Monday.' She glances at the plants Ajji is watering. 'ayyo, ee gida innu badukideya? Good work.' She asks Ajji about the rain, exchanges two quick neighbourhood updates, then turns to leave. Her day is already moving, but she has a moment before going inside.",
+    "text": "A gate clicks open next door. A woman comes through carrying a cloth tote and a folded umbrella, speaking into her phone in a low voice. 'Yes, I saw the drawings. I'll send the revised measurements after lunch.' She ends the call when she notices us. Ajji greets her by name—Ananya—and she turns towards us. 'Morning. School pickup done, one client call survived. Now I have exactly twelve minutes before somebody remembers they need a chart for Monday.' She glances at the plants Ajji is watering. 'ayyo, ee gida innu badukideya? Good work.' She asks Ajji about the rain, exchanges two quick neighbourhood updates, then turns to leave. Her day is already moving, but she has a moment before going inside.",
     "choices": [
       {
         "label": "Ask what she is working on.",
