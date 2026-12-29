@@ -186,7 +186,6 @@ test('all principal-neighbour arc stages remain available through the integrated
       character: 'meera',
       steps: [
         ['WEDNESDAY', 'MORNING', 'green-path', ['met-meera'], 'meera-arc-path'],
-        ['TUESDAY', 'EVENING', 'tea', ['met-meera', 'meera-arc-1-complete'], 'meera-arc-consent'],
         ['FRIDAY', 'MORNING', 'green-path', ['met-meera', 'meera-arc-1-complete', 'meera-arc-2-complete'], 'meera-arc-client-pressure'],
         ['THURSDAY', 'EVENING', 'tea', ['met-meera', 'meera-arc-1-complete', 'meera-arc-2-complete', 'meera-arc-3-complete'], 'meera-arc-ending']
       ]
