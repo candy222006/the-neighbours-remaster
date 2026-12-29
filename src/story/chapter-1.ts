@@ -1861,7 +1861,7 @@ export const chapterOneStory: Story = {
     day: 'FRIDAY',
     period: 'NIGHT',
     next: 'friday-nandini-course-talk',
-    text: `“Nothing dramatic. The first session is tomorrow, and I still have not enrolled. I keep wondering whether I will stick with it after the first weekend or let it become another thing I meant to do. Work gets busy, and I do not want to pay for something I will barely use.” I tell her that sounds like a practical concern, not just nerves. She laughs and says she has been trying to decide whether she can commit before she even knows what the class is like. She opens the course information again, but does not make a decision before the call ends.`
+    text: `“Nothing dramatic. The first session is tomorrow, and I still have not enrolled. I keep wondering whether I will stick with it after the first weekend or let it become another thing I meant to do. Work gets busy, and I do not want to pay for something I will barely use.” I tell her that sounds like a practical concern, not just nerves. She laughs and says she has been trying to decide whether she can commit before she even knows what the class is like. She shifts the laptop closer and opens the course information, but does not make a decision before the call ends.`
   },
   'friday-nandini-banter': {
     speaker: 'Narration',
