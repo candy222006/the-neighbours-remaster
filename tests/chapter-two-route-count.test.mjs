@@ -62,7 +62,7 @@ test("C2-46 client-room callback is attendance-gated and kept distinct from the 
   const parser = readFileSync("scripts/count-chapter-two-route.mjs", "utf8");
   const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
   const closing = screenplay.slice(screenplay.indexOf("## C2-14 —"));
-  assert.ok(closing.includes("**C2-46 client-room callback — include only if Candy attended C2-46; otherwise omit the following paragraph:**\\n\\nIf I visited Ananya for the client-room follow-up"));
+  assert.ok(closing.includes("**C2-46 client-room callback — include only if Candy attended C2-46; otherwise omit the following paragraph:**\n\nIf I visited Ananya for the client-room follow-up"));
   assert.ok(parser.includes('branchGroup(scenes["66"]'));
   assert.ok(parser.includes('branchGroup(scenes["71"]'));
   assert.ok(parser.includes("fullAttendancePrefixes"));
