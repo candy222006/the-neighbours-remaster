@@ -331,9 +331,22 @@ test("C2-74 introduces Basavaraj when Candy missed the first tea-stall scene", (
 test("mainline public-place scenes preserve existing discovery flags and first introductions", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
+  const mainlineAudit = readFileSync("docs/CHAPTER-2-MAINLINE-EXPANSION.md", "utf8");
+  const narrativeAudit = readFileSync("docs/NARRATIVE-CONSOLIDATION-AUDIT.md", "utf8");
+  const handoff = readFileSync("docs/CHATGPT-HANDOFF.md", "utf8");
   assert.ok(matrix.includes("Nikhil's introduction uses the existing `cafe-talked-to-nikhil` conversation flag, not `visited-cafe`"));
   assert.ok(matrix.includes("There is no separate Sahana conversation handler or meeting flag, so she always introduces herself; location discovery does not imply they have met."));
   assert.ok(!matrix.includes("the first-meeting self-introduction is conditional on the discovery flag"));
+  for (const summary of [mainlineAudit, narrativeAudit, handoff]) {
+    assert.ok(summary.includes("Nikhil's introduction") || summary.includes("Nikhil's first introduction"));
+    assert.ok(!summary.includes("Nikhil introduces himself when the café has not already been discovered"));
+    assert.ok(!summary.includes("uses a conditional first-meeting greeting"));
+    assert.ok(!summary.includes("Nikhil/Kavya/Sahana introductions are conditional"));
+  }
+  assert.ok(mainlineAudit.includes("Nikhil's first introduction is gated by `cafe-talked-to-nikhil`"));
+  assert.ok(mainlineAudit.includes("Sahana always introduces herself"));
+  assert.ok(narrativeAudit.includes("Nikhil's introduction is gated by existing `cafe-talked-to-nikhil`"));
+  assert.ok(narrativeAudit.includes("Sahana always introduces herself"));
   const market = sceneById(screenplay, "50");
   assert.ok(market.includes("set the existing `visited-market` flag if absent"));
   const cafe = sceneById(screenplay, "52");
