@@ -53,6 +53,11 @@ function getRelevantGateFlags(startId) {
   return relevant;
 }
 
+function routeMemoKey(id, flags) {
+  const relevant = getRelevantGateFlags(id);
+  return id + '|' + [...flags].filter(flag => relevant.has(flag)).sort().join(',');
+}
+
 test('Week One closing narration trusts concrete details instead of explaining the theme', () => {
   assert.doesNotMatch(story['saturday-end'].text, /that is probably why it felt real/i);
   assert.doesNotMatch(story['sunday-end'].text, /it feels like a beginning|this is the beginning/i);
@@ -885,7 +890,7 @@ test('Chapter One maintains substantial player-visible narrative length', () => 
   function longestRoute(id, incomingFlags = new Set()) {
     const beat = story[id];
     const flags = addGateFlags(incomingFlags, beat.enterFlags ?? []);
-    const key = id + '|' + [...flags].sort().join(',');
+    const key = routeMemoKey(id, flags);
     if (memo.has(key)) return memo.get(key);
     assert.ok(!active.has(key), 'unbounded story cycle detected at ' + id);
     active.add(key);
@@ -2101,7 +2106,7 @@ test('Chapter One exposes reproducible player-visible narrative length and route
   function measure(id, incomingFlags = new Set()) {
     const beat = story[id];
     const flags = addGateFlags(incomingFlags, beat.enterFlags ?? []);
-    const key = id + '|' + [...flags].sort().join(',');
+    const key = routeMemoKey(id, flags);
     if (memo.has(key)) return memo.get(key);
     assert.ok(!active.has(key), 'unbounded story cycle detected at ' + id);
     active.add(key);
@@ -2157,6 +2162,14 @@ test('Chapter One route metrics discard flags after their final reachable gate',
   assert.ok(getRelevantGateFlags('saturday-morning').has('saturday-plan-accepted'));
   assert.ok(!getRelevantGateFlags('sunday-evening-followup').has('saturday-plan-accepted'));
   assert.equal(getRelevantGateFlags('sunday-end').size, 0);
+  assert.notEqual(
+    routeMemoKey('saturday-morning', new Set()),
+    routeMemoKey('saturday-morning', new Set(['saturday-plan-accepted']))
+  );
+  assert.equal(
+    routeMemoKey('sunday-end', new Set()),
+    routeMemoKey('sunday-end', new Set(['saturday-plan-accepted']))
+  );
 });
 
 test('Saturday closing narration does not repeat the same observation', () => {
