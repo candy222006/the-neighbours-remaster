@@ -1848,3 +1848,10 @@ All referenced flags already exist in the current game. No new flag or system wa
 C2-79's two mutually exclusive Nikhil greetings were moved into the author-only first-meeting block; the player-facing text no longer contains both alternatives. Latest route counter: **72,222 shortest / 72,273 representative / 72,424 longest**. This supersedes the earlier 72,237/72,288/72,439 checkpoint, which still counted those author-only condition lines as player-facing text. The current count is based on 61 required entries and seven major choices; it remains an editorial selected-path estimate.
 
 The custom in-memory harness now passes **26/26** Chapter Two test assertion bodies. Its route-counter subprocess result was supplied from the independently executed exact parser; this is not an actual Node test-runner invocation. `npm test`, CI, build and timed playthrough remain unverified.
+
+
+## Kavitha acquaintance-record correction — 29 December 2026
+
+The first-meeting audit found C2-70 was instructing integration to set `met-kavitha-nayak`, which is not an existing game flag. C2-70 now records the first meeting in the existing `kavitha-nayak` resident-acquaintance record, consistent with C2-45's handling of both Nayak parents. No new flag is created. A regression test protects this rule.
+
+Latest route count remains **72,222 / 72,273 / 72,424** (shortest/representative/longest). Custom in-memory assertion harness: **27/27 passed**. Official Node test runner, CI and build remain unverified.
