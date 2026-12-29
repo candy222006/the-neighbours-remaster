@@ -206,7 +206,7 @@ test("C2-71 uses distinct group, single-resident and Candy-only paths", () => {
   assert.ok(!noResidentPath.includes("The residents settle on a simple description"));
   assert.ok(!scene.includes("If residents were present, the conversation ends because people have other things to do."));
   assert.ok(scene.includes("If C2-66 was missed, omit any callback to the first follow-through."));
-  assert.ok(scene.includes("If he missed C2-28, do not assign one of those outcomes; use the missed-review fallback and describe only the current temporary arrangement."));
+  assert.ok(scene.includes("If he missed C2-28, no C2-28 outcome exists; do not assign one of those outcomes or claim an earlier review decision."));
   assert.ok(scene.includes("**Author-only fallback:**\n\nIf Candy missed C2-28, no C2-28 outcome exists on this route."));
 });
 
