@@ -3430,3 +3430,11 @@ Verify game #3326 failed on `39fa9279a56fbbfe31ca5a5c4e78525085ceb665`: **602/60
 - Moved C2-68 and its route-matrix row to Saturday 4 July morning. Removed the impossible first-meeting fallback because the event requires both `met-isha` and `isha-arc-3-complete`; the scene is explicitly conditional on those existing prerequisites and must not interrupt an unfinished Isha arc.
 - Screenplay commit: `91e7b230aabeff2c54c96ff7492e70bbfa2823fd`; matrix commit: `a94f5810a5265805bee4557873d8b0e9004dca2a`; test commit: `9543cc5e9a6ea65f5b095b0392272fd73328f13e`; audit commit: `08e2a3b06aa7ac21ed5cf2f482c8e834d40a1fa3`.
 - Exact-head CI is pending. Refresh the route count and confirm no conflict with C2-70 at the separate Nayak home before sign-off. PR #283 remains open/draft/unmerged.
+
+
+## C2-77 Ananya home-window correction — 29 December 2026
+
+- C2-77's Thursday 2 July afternoon home visit was outside Ananya's scheduled home availability. Her live schedule places her at home Tuesday/Friday mornings and at the market on weekday afternoons.
+- Moved C2-77 to Friday 3 July morning, when Ananya is scheduled at home. The route matrix and chronology test now match. C2-81 remains in the same period at the separate Nayak home.
+- Screenplay commit: `3ef4c044fb5c1705794395a1621b6c0032fac971`; matrix commit: `d9aa28644e9585a9d94b556808f4a34a8f83e197`; test commit: `ce1d3df76815c338cc12ddfa4e2cf26ce9df00bc`; audit commit: `dbb9a87498a66acc5095bfaa8b7ff5df582c4ba1`.
+- Exact-head CI is pending. Continue checking proposed scene windows against the live weekly schedule and do not claim story completion or measured playtime.
