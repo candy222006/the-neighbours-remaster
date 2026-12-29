@@ -6321,7 +6321,7 @@ I leave with the sound of another paper fold behind me. The house is busy in its
 **Cast:** Kabir and Candy. No other resident is required for this visit.  
 **Mainline role:** Give Kabir a small, child-led continuation of his model-town idea. He finds a way to test the stop without making the whole road depend on one fixed answer.
 
-**First-meeting recovery:** If Candy has not met Kabir because C2-20 and optional C2-41 were both missed, Kabir introduces himself before showing the card: **KABIR:** I'm Kabir. I live here with my family. I don't think we've properly met. Set the existing `met-kabir` flag and first-meeting memory. Do not replay the introduction if either earlier scene was attended.
+**First-meeting priority:** If Candy has not met Kabir because C2-20 and optional C2-41 were both missed, let the existing `kabir-first-meeting` event run first in this Saturday-afternoon window. Once it sets `met-kabir`, C2-78 can follow in the same window; do not duplicate the introduction or create a second flag. If either earlier scene was attended, no first-meeting event is needed.
 
 Kabir has brought the cardboard town back to the table. The bus is beside the road, and a small rectangle of card lies near the open patch.
 
