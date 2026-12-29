@@ -854,3 +854,6 @@ The current inventory assertion now checks 272 scenes and 76 choice-bearing beat
 ## Runtime inventory correction — 29 December 2026
 
 Verify run 3206 on 874025077530d62d623fc7fa8edeae34764cb83d executed 907 tests: 906 passed and one failed solely because the new inventory regression expected 197 options while the runtime object contains 213. The runtime inventory is 76 choice-bearing beats and 213 options. The earlier baseline is therefore 79 choice-bearing beats and 221 options (a reduction of three choice beats and eight options), with scene definitions increasing from 271 to 272 because of the shared Sunday at-home decision scene. The test expectation and this record are corrected; a fresh exact-head Verify run is required. Type-check/build were skipped on run 3206 because of the single assertion failure.
+
+
+The choice inventory regression now expects the runtime-verified 76 choice-bearing beats and 213 options. Exact-head verification on this correction is pending; do not mark the chapter complete until all tests, type-checking and production build pass on the same head.
