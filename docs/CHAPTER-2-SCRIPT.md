@@ -6827,7 +6827,13 @@ There is no publication plan, client delivery or request for approval. The essay
 
 The book is still where I left it.
 
-I find it when I go to put away a few things. If I attended C2-62, it is in the drawer where I put it after the family conversation. If I missed C2-62, it is in the bag where I left it after arriving. The cover is facing down, and the bookmark is tucked near the middle. The drawer has collected a few other things since then: a folded receipt, a spare cable and a pen I thought I had lost.
+I find it when I go to put away a few things.
+
+If I attended C2-62, it is in the drawer where I put it after the family conversation.
+
+If I missed C2-62, it is in the bag where I left it after arriving.
+
+The cover is facing down, and the bookmark is tucked near the middle. The drawer has collected a few other things since then: a folded receipt, a spare cable and a pen I thought I had lost.
 
 I take the book out and sit on the edge of the bed. The bookmark has not moved much. I read the first few lines on the page, then turn back a little because I cannot remember exactly where I stopped.
 
