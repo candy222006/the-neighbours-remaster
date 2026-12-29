@@ -846,9 +846,9 @@ The language pass keeps English primary beside key Romanised Kannada instruction
 
 ## Verification correction — 29 December 2026
 
-The first exact-head Verify run after the editorial commit (run 3204 on 3e390327cf3d1c5532a298ab8e8a8b7d5f089865) executed the full test command: 907 tests, 901 passed and 6 failed. The failures were regressions in assertions that still expected the old Sunday home-call menus, the old Ananya speaker treatment, the old Meera client-work option count, and the old wording retained by two editorial rewrites. The source/test corrections are committed in 0e3621f2a9bdcfdce3f3fe83792d2394f0cda8ea. Type-check/build were skipped because story validation failed. The exact-head rerun is required; no passing result is claimed here.
+The first exact-head Verify run after the editorial commit (run 3204 on 3e390327cf3d1c5532a298ab8e8a8b7d5f089865) executed the full test command: 907 tests, 901 passed and 6 failed. The failures were regressions in assertions that still expected the old Sunday home-call menus, the old Ananya speaker treatment, the old Meera client-work option count, and the old wording retained by two editorial rewrites. The source/test corrections are committed in 0e3621f2a9bdcfdce3f3fe83792d2394f0cda8ea. Type-check/build were skipped because story validation failed. Superseded by exact-head Verify run #3208, which passed all 907 tests, TypeScript checking and the production build.
 
-The current inventory assertion now checks 272 scenes and 76 choice-bearing beats. The option total is provisionally left at 197 pending the rerun's runtime count. The language count is now 28 occurrences of the word without; two remaining uses were deliberately restored because they preserve a precise sentence meaning and an existing test contract.
+The current inventory assertion now checks 272 scenes and 76 choice-bearing beats. The runtime option total is 213, confirmed by the passing test inventory assertion. The language count is now 28 occurrences of the word without; two remaining uses were deliberately restored because they preserve a precise sentence meaning and an existing test contract.
 
 
 ## Runtime inventory correction — 29 December 2026
@@ -857,3 +857,8 @@ Verify run 3206 on 874025077530d62d623fc7fa8edeae34764cb83d executed 907 tests: 
 
 
 The choice inventory regression now expects the runtime-verified 76 choice-bearing beats and 213 options. Exact-head verification on this correction is pending; do not mark the chapter complete until all tests, type-checking and production build pass on the same head.
+
+
+## Final exact-head verification — 29 December 2026
+
+Verify run #3208 on source/test head e5b23a251e671f90a97f16e7904b99f37f3f6bb7 completed successfully. The full suite reported 907 tests, 907 passed and 0 failed. The story/relationship validation step passed, followed by TypeScript checking and the production Vite build. Vite emitted a non-blocking warning that the main JavaScript chunk is approximately 996 kB after minification, above its 500 kB advisory threshold. The source inventory is 272 scenes, 76 choice-bearing beats and 213 options; the prior checkpoint was 271 scenes, 79 choice-bearing beats and 221 options. The source uses the word without 28 times, down from 58. No save schema or persistence code changed. PR #371 remains open and draft; it has not been merged or rebased.
