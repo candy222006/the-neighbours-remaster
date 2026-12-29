@@ -1733,7 +1733,7 @@ export const chapterOneStory: Story = {
   },
   'sunday-end': {
     speaker: 'Narration',
-    background: 'veranda',
+    background: 'living-room',
     effect: 'breeze',
     day: 'SUNDAY',
     period: 'NIGHT',
