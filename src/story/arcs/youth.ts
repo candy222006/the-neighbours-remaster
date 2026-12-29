@@ -824,7 +824,7 @@ export function getIshaChapterTwoEvent(
   if (
     week < 3 ||
     !has(flags, 'isha-arc-3-complete') ||
-    !['TUESDAY', 'THURSDAY'].includes(day) ||
+    day !== 'TUESDAY' ||
     period !== 'AFTERNOON' ||
     locationId !== 'shetty-home' ||
     has(flags, 'c2-isha-print-test-complete')
