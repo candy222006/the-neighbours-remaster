@@ -3634,3 +3634,8 @@ C2-43 now explicitly distinguishes Chapter One's provisional plant-watering shee
 - Corrected the matrix to use Nikhil's existing `cafe-talked-to-nikhil` conversation flag. Sahana always introduces herself; `visited-pharmacy` records location discovery only, and no separate Sahana conversation handler/meeting flag exists.
 - Added regression assertions to `tests/chapter-two-route-count.test.mjs` for both matrix rules and for absence of the obsolete Sahana condition.
 - No screenplay or runtime code changed; no new flags, routes, choices, schedule changes or word-count changes. Verify game on the latest head is pending; do not treat this checkpoint as passed until Actions confirms the exact head.
+
+
+## Exact-head verification — public-place meeting-state alignment — 30 December 2026
+
+Verify game **#3512 passed** on exact story/parser/test head `8970f11e4050aa2d8cbba0876e187cba24837884`: **613/613 tests**, story/relationship validation, TypeScript checking and Vite production build succeeded. The selected-path parser returned **71,895 / 71,974 / 72,088** shortest/representative/longest. The route matrix now distinguishes Nikhil's conversation flag from café discovery and Sahana's self-introduction from pharmacy discovery. Companion checkpoint refresh is documentation-only; no screenplay or runtime source changed.
