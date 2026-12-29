@@ -2010,3 +2010,156 @@ The existing character-presentation regression requires a portrait/expression cu
 - The current source contains 270 unique beats, all reachable through valid flag states; no duplicate IDs, unresolved destinations, missing day/period metadata, cycles or backward calendar transitions. A quote-aware scan of all 208 Narration beats finds no second-person address or narrator-name violations outside direct dialogue. No mixed action/dialogue beats remain under named-character speakers. No Kannada Unicode, flagged Romanised spellings or parenthetical English glosses remain.
 - Current static route metrics: 23,294 all-branch words; 5,722 words / 91 beats on the shortest route; 11,804 words / 158 beats on the longest route; 2,771,278,344,478,457,856,000 complete flag-valid routes. The 110-beat attended anchor route contains 8,129 words. These are source calculations, not executed tests or measured playtime.
 - Latest source/test checkpoint: `1366d06fadbffb45603a678267653554bb696cb2`. No `pull_request` or `push` Actions run is attached to this exact head. Automated tests, typecheck and production build remain unverified; do not treat static checks as CI.
+
+
+## Exact-head runtime node register — 29 December 2026
+
+The day-by-day crosswalk above explains the main route and major branch behaviour. This supplement closes its remaining ID-level gaps: every runtime key that was not explicitly named in the earlier crosswalk is listed below with its authored day, period, presentation speaker and direct destination (where the beat has a single `next`; choice-led beats show an em dash). The register is generated from `src/story/chapter-1.ts` at PR head `1ea5a59b2f1c0e7d8af9258e6ee690c3a87bffe4`; it is a navigation index, not a substitute for reading dialogue or checking choice flags. Together with the explicit IDs in the crosswalk above, it covers all 270 unique runtime scene keys.
+
+### Monday — additional executable nodes
+
+| Runtime ID | Period | Presentation | Direct destination |
+|---|---|---|---|
+| `prologue-motivation-grandparents` | MORNING | Narration | prologue-departure |
+| `prologue-motivation-neighbourhood` | MORNING | Narration | prologue-departure |
+| `prologue-motivation-rhythm` | MORNING | Narration | prologue-departure |
+| `arrival-kitchen-offer` | AFTERNOON | Narration | arrival-help |
+| `arrival-coffee-question` | AFTERNOON | Narration | arrival-family-chat |
+| `arrival-family-chat` | AFTERNOON | Narration | veranda-evening |
+| `arrival-town-chat` | AFTERNOON | Narration | veranda-evening |
+| `arrival-quiet-chat` | AFTERNOON | Narration | veranda-evening |
+| `town-changes` | EVENING | Narration | dinner |
+| `neighbours` | EVENING | Narration | dinner |
+| `quiet-evening` | EVENING | Narration | dinner |
+| `arrival-grandfather-memory` | AFTERNOON | Narration | arrival-grandfather-house |
+| `arrival-grandfather-house` | AFTERNOON | Narration | veranda-evening |
+| `arrival-grandfather-family` | AFTERNOON | Srinivasa | veranda-evening |
+| `arrival-grandmother-memory` | AFTERNOON | Narration | arrival-grandmother-routine |
+| `arrival-grandmother-routine` | AFTERNOON | Narration | veranda-evening |
+| `arrival-grandmother-help` | AFTERNOON | Saraswathi | veranda-evening |
+
+### Tuesday — additional executable nodes
+
+| Runtime ID | Period | Presentation | Direct destination |
+|---|---|---|---|
+| `tuesday-shopkeeper-directions` | MORNING | Narration | tuesday-shop-followup |
+| `tuesday-ananya-garden-chat` | MORNING | Narration | tuesday-ananya-personal-life |
+| `tuesday-ananya-work-chat` | MORNING | Narration | tuesday-ananya-personal-life |
+| `tuesday-ananya-personal-life` | MORNING | Narration | tuesday-ananya-bye |
+| `tuesday-evening` | EVENING | Narration | tuesday-evening-table |
+| `tuesday-evening-table` | EVENING | Narration | wednesday-morning |
+| `tuesday-evening-veranda` | EVENING | Narration | wednesday-morning |
+| `tuesday-evening-quiet` | EVENING | Narration | wednesday-morning |
+
+### Wednesday — additional executable nodes
+
+| Runtime ID | Period | Presentation | Direct destination |
+|---|---|---|---|
+| `wednesday-path-detail` | MORNING | Narration | wednesday-meera |
+| `wednesday-square-detail` | MORNING | Narration | wednesday-square-return |
+| `wednesday-square-return` | MORNING | Narration | wednesday-meera |
+| `wednesday-meera-photo-followup` | MORNING | Narration | wednesday-meera-client-work |
+| `wednesday-meera-client-work` | MORNING | Narration | wednesday-meera-personal-work |
+| `wednesday-meera-photo-eye` | MORNING | Narration | wednesday-meera-personal-photo |
+| `wednesday-meera-give-space` | MORNING | Narration | wednesday-meera-close |
+| `wednesday-meera-brief-followup` | MORNING | Meera | wednesday-meera-close |
+| `wednesday-meera-close-extra` | MORNING | Narration | wednesday-afternoon |
+| `wednesday-evening-detail` | EVENING | Narration | wednesday-tell-meera |
+| `wednesday-evening-places` | EVENING | Narration | wednesday-evening-bakery |
+| `wednesday-evening-quiet-extra` | EVENING | Saraswathi | wednesday-quiet |
+| `wednesday-ask-followup` | MORNING | Narration | wednesday-path |
+| `wednesday-meera-response` | MORNING | Candy | wednesday-meera-work |
+| `wednesday-meera-intro` | MORNING | Meera | wednesday-meera-photo |
+| `wednesday-meera-brief` | MORNING | Meera | wednesday-meera-brief-followup |
+| `wednesday-tell-meera` | EVENING | Narration | wednesday-evening-bakery |
+| `wednesday-quiet` | EVENING | Saraswathi | wednesday-end |
+| `wednesday-meera-personal-work` | MORNING | Narration | wednesday-meera-path-walk |
+| `wednesday-meera-personal-photo` | MORNING | Narration | wednesday-meera-path-walk |
+| `wednesday-meera-path-walk` | MORNING | Narration | wednesday-meera-close-extra |
+
+### Thursday — additional executable nodes
+
+| Runtime ID | Period | Presentation | Direct destination |
+|---|---|---|---|
+| `thursday-devika-response` | MORNING | Candy | thursday-devika-intro |
+| `thursday-devika-intro-response` | MORNING | Candy | thursday-devika-chat |
+| `thursday-devika-help` | MORNING | Devika | thursday-devika-close |
+| `thursday-devika-work` | MORNING | Devika | thursday-devika-plain-language |
+| `thursday-devika-plain-language` | MORNING | Narration | thursday-devika-close |
+| `thursday-devika-client-pressure` | MORNING | Narration | thursday-devika-close |
+| `thursday-devika-deadline` | MORNING | Narration | thursday-devika-close |
+| `thursday-devika-boundaries` | MORNING | Narration | thursday-devika-personal |
+| `thursday-devika-personal` | MORNING | Narration | thursday-devika-close |
+
+### Friday — additional executable nodes
+
+| Runtime ID | Period | Presentation | Direct destination |
+|---|---|---|---|
+| `friday-ananya-work` | MORNING | Narration | friday-noticeboard |
+| `friday-call-nandini` | NIGHT | Narration | friday-nandini-course |
+| `friday-nandini-course` | NIGHT | Narration | friday-nandini-course-talk |
+| `friday-nandini-banter` | NIGHT | Narration | friday-nandini-room-tour |
+| `friday-call-arjun` | NIGHT | Narration | friday-call-arjun-settled |
+| `friday-call-arjun-settled` | NIGHT | Narration | saturday-morning |
+| `friday-call-arjun-busy` | NIGHT | Narration | saturday-morning |
+| `friday-call-amma` | NIGHT | Narration | friday-amma-her-day |
+| `friday-amma-her-day` | NIGHT | Narration | friday-amma-walk |
+| `friday-amma-room` | NIGHT | Narration | friday-amma-room-detail |
+| `friday-call-appa` | NIGHT | Narration | friday-call-appa-response |
+| `friday-call-appa-response` | NIGHT | Narration | saturday-morning |
+| `friday-personal-notebook` | NIGHT | Narration | saturday-morning |
+| `friday-personal-veranda` | NIGHT | Narration | saturday-morning |
+| `friday-nandini-course-talk` | NIGHT | Narration | friday-nandini-course-interest |
+| `friday-nandini-course-interest` | NIGHT | Narration | saturday-morning |
+| `friday-nandini-course-plan` | NIGHT | Narration | saturday-morning |
+| `friday-nandini-room-tour` | NIGHT | Narration | saturday-morning |
+| `friday-amma-walk` | NIGHT | Narration | saturday-morning |
+| `friday-amma-room-detail` | NIGHT | Narration | saturday-morning |
+
+### Saturday — additional executable nodes
+
+| Runtime ID | Period | Presentation | Direct destination |
+|---|---|---|---|
+| `saturday-home-kitchen` | MORNING | Narration | saturday-home-later |
+| `saturday-home-tools` | MORNING | Narration | saturday-home-later |
+| `saturday-home-quiet` | MORNING | Narration | saturday-home-later |
+| `saturday-home-return-work` | AFTERNOON | Narration | saturday-home-end |
+| `saturday-home-return-people` | AFTERNOON | Narration | saturday-home-end |
+| `saturday-home-return-quiet` | AFTERNOON | Narration | saturday-home-end |
+| `saturday-team-maintenance-ananya` | MORNING | Narration | saturday-tea |
+| `saturday-team-maintenance-meera` | MORNING | Narration | saturday-tea |
+| `saturday-team-maintenance-devika` | MORNING | Narration | saturday-tea |
+
+### Sunday — additional executable nodes
+
+| Runtime ID | Period | Presentation | Direct destination |
+|---|---|---|---|
+| `sunday-home-kitchen` | AFTERNOON | Narration | sunday-family-video-call |
+| `sunday-home-radio` | AFTERNOON | Narration | sunday-family-video-call |
+| `sunday-home-rest` | AFTERNOON | Narration | sunday-family-video-call |
+| `sunday-community-callback` | EVENING | Narration | sunday-evening-followup |
+| `sunday-relationship-ananya` | EVENING | Narration | sunday-evening-followup |
+| `sunday-relationship-meera` | EVENING | Narration | sunday-evening-followup |
+| `sunday-relationship-devika` | EVENING | Narration | sunday-evening-followup |
+| `sunday-solo-reeds` | MORNING | Narration | sunday-lakeside |
+| `sunday-solo-walkers` | MORNING | Narration | sunday-lakeside |
+| `sunday-solo-quiet` | MORNING | Narration | sunday-lakeside |
+| `sunday-ananya-personal` | AFTERNOON | Narration | sunday-evening |
+| `sunday-meera-personal` | AFTERNOON | Narration | sunday-evening |
+| `sunday-devika-personal` | AFTERNOON | Narration | sunday-evening |
+| `sunday-family-call-nandini` | AFTERNOON | Narration | sunday-family-call-arjun |
+| `sunday-family-call-arjun` | AFTERNOON | Narration | sunday-family-call-amma |
+| `sunday-family-call-amma` | AFTERNOON | Narration | sunday-family-call-appa |
+| `sunday-family-call-appa` | AFTERNOON | Narration | sunday-family-call-close |
+| `sunday-grandfather-memory-callback` | EVENING | Narration | sunday-evening-followup |
+| `sunday-grandmother-memory-callback` | EVENING | Narration | sunday-evening-followup |
+| `sunday-ananya-hobby` | AFTERNOON | Narration | sunday-ananya-routine-detail |
+| `sunday-meera-private-archive` | AFTERNOON | Narration | sunday-meera-photo-detail |
+| `sunday-devika-reading` | AFTERNOON | Narration | sunday-devika-reading-detail |
+| `sunday-ananya-routine-detail` | AFTERNOON | Ananya | sunday-evening-followup |
+| `sunday-ananya-work-detail` | AFTERNOON | Narration | sunday-evening-followup |
+| `sunday-meera-photo-detail` | AFTERNOON | Narration | sunday-evening-followup |
+| `sunday-meera-print-detail` | AFTERNOON | Narration | sunday-evening-followup |
+| `sunday-devika-reading-detail` | AFTERNOON | Narration | sunday-evening-followup |
+| `sunday-devika-free-day` | AFTERNOON | Narration | sunday-evening-followup |
+
