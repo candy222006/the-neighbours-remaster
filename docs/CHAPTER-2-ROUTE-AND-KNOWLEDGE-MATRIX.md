@@ -558,7 +558,7 @@ Current selected-branch route estimates: **39,333 shortest / 39,657 representati
 | C2-21 / C2-44 Kiran | C2-44 introduces Kiran if needed; C2-21 uses the earlier boundary callback. | If C2-44 was missed, C2-21 uses the one-sentence surface/cause distinction and does not claim prior discussion. |
 | C2-28 morning / afternoon | Full content sweep may include both independent visits; afternoon uses the selected C2-28 outcome. | If morning was missed but afternoon is attended, use the neutral noticeboard recap. If afternoon is missed, set no C2-28 outcome or memory. |
 | C2-61 / C3-02 Meera essay | C2-61 seeds the personal monsoon essay; later callbacks may recall it. | If C2-61 is missed, C3-02 introduces Meera's current project without claiming Candy saw the June prints. |
-| C2-19 Ananya | Use the conversation only when Ananya is met and present. | The drawing is a Candy-only observation; do not set a meeting flag or invent dialogue. |
+| C2-19 Ananya | Run only when Ananya is already met and present. | If she is unknown or absent, skip the private home visit and keep her drawings private; preserve the existing first-meeting recovery. |
 | C2-22 Isha / C2-43 Devika | Isha's dialogue is available only if she is already introduced and present. If C2-43 was attended, Devika's selected wording emphasis is carried into the note. | Candy may read the notice alone; this does not set `met-isha` or a shared-conversation memory. If C2-43 was missed, the notice remains self-contained. |
 | Prologue motivation / C2-57 | Use only the single `stay-motivation-*` flag recorded by the new-game prologue, and render its matching one-line family callback. | If the flag is absent on an existing save, omit the callback. Never infer a motivation from later actions. |
 
