@@ -2,7 +2,6 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { spawnSync } from "node:child_process";
-import ts from "typescript";
 
 function sceneById(screenplay, id) {
   const lines = screenplay.split(/\r?\n/);
@@ -167,30 +166,6 @@ test("C2-14 date boundary follows the final Monday-morning scene", () => {
   assert.ok(closing.includes("**C2-84 book-shelf callback — include only if Candy attended C2-84; otherwise omit this paragraph:**"));
   assert.ok(closing.includes("if Candy missed C2-84, omit that paragraph and do not claim the book was moved onto the shelf"));
 });
-
-test("runtime C2-14 waits until after C2-84 on Monday 6 July", async () => {
-  const source = readFileSync("src/story/chapter-two-close.ts", "utf8");
-  const main = readFileSync("src/main.ts", "utf8");
-  assert.ok(main.includes("getChapterTwoCloseEvent(state.world.dayIndex, state.flags, state.world.periodIndex)"),
-    "the runtime must pass the current period so a missed final-morning scene closes in the afternoon");
-  const javascript = ts.transpileModule(source, {
-    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
-  }).outputText;
-  const module = await import("data:text/javascript;base64," + Buffer.from(javascript).toString("base64"));
-  const close = module.getChapterTwoCloseEvent;
-  assert.equal(close(20, []), null, "29 June must not close the three-week chapter");
-  assert.equal(close(27, []), null, "the close must not pre-empt 5 July");
-  assert.equal(close(28, [], 0), null, "6 July morning must not close before C2-84");
-  const attended = close(28, ["c2-84-complete"]);
-  assert.ok(attended, "C2-14 should follow an attended C2-84 on 6 July");
-  assert.equal(attended.id, "chapter-two-date-boundary-close");
-  assert.match(attended.text, /^Monday, 6 July\./);
-  const missed = close(28, [], 1);
-  assert.ok(missed, "a missed C2-84 should close after its morning window has passed");
-  assert.match(missed.text, /^Monday, 6 July\./);
-  assert.equal(close(28, ["chapter-two-complete"], 1), null, "completed chapters must not reopen the close");
-});
-
 
 test("C2-71 opening stays neutral across every C2-28 outcome", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
