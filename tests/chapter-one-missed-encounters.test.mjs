@@ -301,8 +301,10 @@ test('Wednesday evening only offers the Meera conversation after Candy meets her
   assert.ok(metChoices.some(choice => choice.next === 'wednesday-evening-detail'));
 
   assert.equal(chapterOneStory['wednesday-meera-missed'].next, 'wednesday-afternoon');
-  assert.match(chapterOneStory['wednesday-homecoming'].text, /green strip behind the houses/i);
-  assert.match(chapterOneStory['wednesday-homecoming'].text, /path bending towards the flowering hedge/i);
+  assert.match(chapterOneStory['wednesday-homecoming'].text, /morning outing helped me get my bearings/i);
+  assert.match(chapterOneStory['wednesday-homecoming'].text, /old path she used to walk/i);
+  assert.match(chapterOneStory['wednesday-homecoming'].text, /back gate has started catching/i);
+  assert.doesNotMatch(chapterOneStory['wednesday-homecoming'].text, /path bending towards the flowering hedge|traffic fades behind the trees|noticed how people use the path at different times/i);
   assert.doesNotMatch(chapterOneStory['wednesday-homecoming'].text, /Meera|woman with a camera|photographer|watercourse|dog walker|children arguing/i);
   assert.match(chapterOneStory['wednesday-evening-places'].text, /route back towards the residential edge and the green strip behind the houses/i);
 });
