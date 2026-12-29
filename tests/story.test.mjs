@@ -2493,9 +2493,11 @@ test('Nandini’s Week One course remains an interest rather than a false enroll
   const discussion = story['friday-nandini-course-talk'].text;
   const interest = story['friday-nandini-course-interest'].text;
   const plan = story['friday-nandini-course-plan'].text;
-  assert.match(call, /short weekend course she might take/i);
-  assert.match(call, /first session is tomorrow, but she has not enrolled/i);
-  assert.match(hesitation, /I have not enrolled/i);
+  assert.match(call, /short weekend course/i);
+  assert.match(call, /week is less busy/i);
+  assert.doesNotMatch(call, /first session is tomorrow|has not enrolled/i);
+  assert.match(hesitation, /first session is tomorrow, and I still have not enrolled/i);
+  assert.match(hesitation, /stick with it after the first weekend/i);
   assert.match(discussion, /course page on her laptop/i);
   assert.match(interest, /If I sign up, I’ll tell you how the first session went/i);
   assert.match(plan, /reminder in her calendar to decide before registration closes/i);
