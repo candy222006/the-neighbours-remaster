@@ -1973,3 +1973,8 @@ The Friday 26 June preparation scene now consistently states that the residents 
 ## Canonical-scene attendance regression follow-up — 29 December 2026
 
 Verify game #3322 failed in the story-validation step: 603 tests ran, 600 passed and three new assertions failed. The failures exposed a test-targeting mistake: the C2-01 and C2-12 attendance notes had been added to legacy draft sections, while the test helper selected the expanded canonical scenes later in the screenplay. The C2-36 test also expected a sentence variant that the canonical scene did not use. The canonical expanded C2-01 and C2-12 scenes now carry explicit attendance gates, and the tests assert against those canonical sections; the C2-36 assertion now matches its authored wording. Exact-head Verify game #3324 is queued on the corrected test head; no pass is claimed until it completes. No route, choice, flag, schedule or runtime change.
+
+
+## C2-36 canonical wording assertion correction — 29 December 2026
+
+Verify game #3326 failed during story validation: **602/603 tests passed**. The only failure was the C2-36 day-before-trial regression assertion. The canonical screenplay already says, “I say the residents are trying a temporary arrangement tomorrow.” The assertion had omitted the opening “I say”, so it was checking wording the scene did not contain. Updated the assertion to match the authored sentence; the scene itself was not changed. Exact-head verification on the correction commit is pending. No route, choice, flag, schedule, runtime or word-count change.
