@@ -857,3 +857,18 @@ Regression tests now cover the corrected chronology, date-relative family dialog
 The final third-week first-meeting pass found that C2-77 was a private Ananya home visit without an explicit acquaintance prerequisite. Added the existing `met-ananya` gate: if Candy has not met her, her established first-meeting recovery keeps priority and C2-77 plus its C2-14 callback are omitted. If he has met her but missed C2-46, the existing two-line paper-bridge context recovery remains available. No new flag or introduction was added.
 
 Exact-source route parser rerun after this author-only continuity change remains **72,234 / 72,285 / 72,436** across 61 required entries. Isolated V8 only; Node test runner, GitHub CI, typecheck, build, story validation and timed playthrough remain unrun.
+
+
+## Public-place discovery and first-meeting continuity — 29 December 2026
+
+The mainline scenes now count as real visits to the existing public destinations instead of assuming the player completed optional first-discovery activities beforehand:
+
+- **C2-50 and C2-65 — market:** set existing `visited-market` if absent.
+- **C2-52 and C2-79 — Corner Café:** set existing `visited-cafe` if absent. Nikhil introduces himself when that discovery flag is absent; C2-79's returning greeting is used when the café is already known.
+- **C2-54 — Kavya's Bakery:** set existing `visited-bakery` if absent. If `bakery-talked-to-kavya` is absent, Kavya introduces herself and the conversation sets that existing flag. No new meeting flag.
+- **C2-56 — Ravi Stores:** set existing `visited-provision` if absent.
+- **C2-76 — Sahana Pharmacy:** set existing `visited-pharmacy` if absent; the first-meeting self-introduction is conditional on the discovery flag.
+
+These are existing flags already used by the current game; no new system, flag family or mandatory free-roam errand is created. The screenplay's mainline visit itself satisfies discovery and keeps the existing map destination accessible. C2-74's tea-stall discovery remains covered by Chapter One's mandatory tea-stall stop, whose both choices set `visited-tea-stall`.
+
+The C2-79 first-meeting instructions are author-only and no longer sit as conditional prose in the player-facing scene. Latest exact parser count after this correction: **72,222 shortest / 72,273 representative / 72,424 longest**, across 61 required entries and seven major choices. The route count is a selected-path estimate, not measured playtime. A custom in-memory harness passed 26/26 Chapter Two test assertion bodies; actual Node tests, CI, build and timed playthrough remain outstanding.
