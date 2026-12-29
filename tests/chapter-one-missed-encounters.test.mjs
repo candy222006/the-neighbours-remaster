@@ -162,7 +162,7 @@ test('Saturday evening reflections remain coherent whether Candy attended the ga
   const home = chapterOneStory['saturday-evening-home'].text;
   const neighbourReflection = chapterOneStory['saturday-evening-neighbours'].text;
   const homeReflection = chapterOneStory['saturday-evening-home-reflection'].text;
-  assert.match(home, /Ajja and Ajji fill in the morning's details/);
+  assert.match(home, /Ajja and Ajji fill in the parts I missed/);
   assert.match(home, /Ajji asks whether the lane feels a little more familiar now/);
   assert.match(home, /From what they describe, there was plenty/);
   assert.match(homeReflection, /It looks easy when you see them together now/);
@@ -513,7 +513,7 @@ test('Saturday stay-home routes do not send Candy back to the shared corner at e
 
 test('Saturday shared dinner conversation is route-neutral after the gathering recap', () => {
   const home = chapterOneStory['saturday-evening-home'].text;
-  assert.match(home, /Ajja and Ajji fill in the morning's details/);
+  assert.match(home, /Ajja and Ajji fill in the parts I missed/);
   assert.match(home, /whether the lane feels a little more familiar now/);
   assert.match(home, /By evening, dinner is simple/i);
   assert.doesNotMatch(home, /step into a quieter house than the shared corner|quieter than the square/i);
