@@ -3291,3 +3291,17 @@ Exact-source route parser rerun after this author-only continuity change remains
 - Updated the route/knowledge matrix and corrected the GAME-DESIGN choice-map description from a two-week to a three-week Chapter Two.
 - The previous **72,222 / 72,273 / 72,424** route count predates this prose correction and is superseded. Fresh Node test-runner, route count, TypeScript/build and exact-head GitHub Actions verification are pending.
 - PR #283 remains open and draft. Its base predates current `main`, and GitHub currently reports it non-mergeable. Do not merge or rebase until Chapter Two's story, continuity, route-accessibility and verification gates pass.
+
+
+## Chapter Two continuity and route-map checkpoint — 29 December 2026
+
+- Verified story head: `0b3f40365437c3ba2306993ff7586a819f0b6e7d`. GitHub Actions Verify run **#3219** passed: **581/581 tests**, story/relationship validation, TypeScript and Vite production build. Route counter: **72,350 shortest / 72,401 representative / 72,552 longest** player-facing words across 61 required scene IDs. These are editorial route estimates, not measured playtime.
+- Corrected C2-28's agency gap. The existing unnamed local user asks for Candy's view and passes the selected observation to the residents informally. The four-way choice is one neighbour's input, not a decision; C2-66/C2-71 show the residents weighing it and choosing their own next step. C2-14 recalls the relay without transferring decision authority to Candy. Added regression coverage for attended/missed paths.
+- Reconciled the 63-row route matrix against the canonical dated mainline table. All 62 mainline visit rows now match the screenplay; the separate C2-41 alternate remains optional. Corrected eight stale date/time entries and placed C2-14 at Monday 6 July, later morning, after C2-84. Added a test comparing the complete matrix sequence against the screenplay and checking chronological order.
+- Clarified inventory counts: 61 required scene IDs; 62 dated mainline visit rows because C2-28 has distinct morning/afternoon segments; 63 matrix rows when the optional C2-41 alternate is included.
+- C2-43 now explicitly requires the existing `met-devika` introduction gate. Chapter One PR #371's Wednesday 17 June evening tea-stall recovery is the intended fallback before C2-43's Thursday 18 June evening visit. If that recovery is also missed, do not force an unacquainted home visit.
+- Updated GAME-DESIGN's Chapter Two duration reference from two weeks to three weeks. Verification workflow now runs on feature-branch pushes as well as pull requests.
+- Rohan's introduction reuse was rechecked against the dated sequence: C2-58 is Saturday 20 June and precedes C2-26 on Thursday 25 June, so the original reuse is valid. A temporary rewrite based on a scene-number/date mix-up was reverted; no change remains.
+- Non-blocking build warnings remain: the main JS chunk is about 803 kB (Vite's 500 kB advisory), and GitHub's current Node/punycode deprecation warnings appear in the toolchain. Build succeeds.
+- PR #283 remains open, draft and unmerged. Its base is still `912dd4f` while current `main` is `d7bab6e`; GitHub reports `dirty`. Do not rebase or merge until Chapter Two's story, continuity, route-accessibility and verification gates are complete. PR #371 remains open/draft/clean and has not been merged.
+- Next: continue the Chapter Two-only scene-by-scene quality and missed-scene/knowledge audit. Do not begin free-roam integration, APK work, or Chapters Three through Seven.
