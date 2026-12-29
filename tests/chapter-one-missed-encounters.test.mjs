@@ -120,7 +120,9 @@ test('Ananya’s second-week arc recognises the same missed-encounter recovery f
   const source = await readFile(new URL('../src/story/arcs/ananya/week-02.ts', import.meta.url), 'utf8');
   assert.match(source, /!has\(f, 'met-ananya'\)/);
   assert.ok(chapterOneStory['sunday-neighbour-walk'].choices.some(choice =>
-    choice.next === 'sunday-ananya-personal' && choice.effects?.some(effect => effect.flag === 'met-ananya')
+    choice.next === 'sunday-ananya-personal' &&
+    choice.requiresFlag === 'met-ananya' &&
+    choice.effects?.some(effect => effect.character === 'ananya' && effect.memory)
   ));
 });
 
@@ -161,7 +163,7 @@ test('Saturday evening reflections remain coherent whether Candy attended the ga
   const neighbourReflection = chapterOneStory['saturday-evening-neighbours'].text;
   const homeReflection = chapterOneStory['saturday-evening-home-reflection'].text;
   assert.match(home, /Ajja and Ajji fill in the morning's details/);
-  assert.match(home, /whether the morning made the neighbourhood feel more familiar/);
+  assert.match(home, /Ajji asks whether the lane feels a little more familiar now/);
   assert.match(home, /From what they describe, there was plenty/);
   assert.match(homeReflection, /It looks easy when you see them together now/);
   assert.doesNotMatch(home, /arriving at the gathering/);
