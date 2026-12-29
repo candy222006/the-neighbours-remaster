@@ -2318,10 +2318,10 @@ Continue the Chapter Two-only quality and route-accessibility pass. Do not begin
 The Chapter Two mainline now treats its own visits to existing public places as discovery, so optional first-discovery activities are not prerequisites for story access or later map access:
 
 - C2-50/C2-65: existing `visited-market`.
-- C2-52/C2-79: existing `visited-cafe`, with Nikhil's introduction when absent and a familiar greeting when already discovered.
+- C2-52/C2-79: existing `visited-cafe` records location discovery; Nikhil's first introduction is gated by `cafe-talked-to-nikhil`, the actual conversation flag. A café visit alone does not imply Candy has met him.
 - C2-54: existing `visited-bakery` plus `bakery-talked-to-kavya`; conditional introduction when the conversation flag is absent.
 - C2-56: existing `visited-provision`.
-- C2-76: existing `visited-pharmacy`, with a conditional first-meeting greeting.
+- C2-76: existing `visited-pharmacy` records location discovery only. Sahana always introduces herself because the current game has no separate conversation handler or meeting flag.
 
 These flags are already present in the game; no new flags or systems are added. Chapter One already sets `visited-tea-stall` through both tea-stall choices, so C2-74 inherits that existing continuity.
 
