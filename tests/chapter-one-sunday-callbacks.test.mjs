@@ -56,7 +56,7 @@ test('repeated Sunday callback hub uses a concise transition rather than replayi
   const followup = story['sunday-evening-followup'];
   const words = followup.text.trim().split(/\s+/).filter(Boolean).length;
   assert.ok(words <= 16, 'the follow-up text repeats after each callback and should stay concise');
-  assert.match(followup.text, /conversation remains open/i);
+  assert.match(followup.text, /conversation settles back into the easy quiet of the veranda/i);
 });
 
 test('the player can take multiple unlocked Sunday callbacks before choosing the chapter close', () => {
