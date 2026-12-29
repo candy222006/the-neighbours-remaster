@@ -2632,6 +2632,17 @@ function renderDailyLife(): void {
     state.flags.push('c2-20-missed');
     save(true);
   }
+  if (
+    state.mode === 'free-roam' &&
+    (state.world.dayIndex > 10 || (state.world.dayIndex === 10 && state.world.periodIndex > 2)) &&
+    !state.flags.includes('c2-43-complete') &&
+    !state.flags.includes('c2-43-missed')
+  ) {
+    state.flags.push('c2-43-missed');
+    if (!state.flags.includes('c2-devika-agreement-complete')) state.flags.push('c2-devika-agreement-complete');
+    if (!state.flags.includes('c2-devika-exception-complete')) state.flags.push('c2-devika-exception-complete');
+    save(true);
+  }
   const chapterTwoClose = getChapterTwoCloseEvent(state.world.dayIndex, state.flags, state.world.periodIndex);
   if (chapterTwoClose) {
     openPersonalActivity(chapterTwoClose, false);
