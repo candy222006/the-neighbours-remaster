@@ -94,7 +94,7 @@ This section supersedes earlier Chapter One branch-head, scene-count, word-count
 ## Live branch refresh — 29 December 2026 (after editorial commits)
 
 - Current main: `e404a64e3445d9333920d9a5dfe48250dac080d7`.
-- Current Chapter One branch/PR #371 head: `00209641a10e2828aa7f861c5fab3726ec86affa`.
+- Current Chapter One branch/PR #371 head: consult the live PR; latest source/test checkpoint: `00209641a10e2828aa7f861c5fab3726ec86affa`.
 - Compared with current main, the Chapter One branch is **312 commits ahead and 39 behind**; mergeability remains false. Keep the PR draft/unmerged and do not rebase during the active editorial pass. Plan a controlled integration only after the Chapter One story gates pass, preserving current main's unrelated gameplay work.
 - No `pull_request` or `push` Actions run exists for the current head. The route-metric memory correction and Kannada correction are committed but not exact-head verified.
 
