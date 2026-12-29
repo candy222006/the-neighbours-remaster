@@ -53,7 +53,7 @@ export function getMeeraMainlineConsentEvent(
     'Meera says the subject’s refusal would be enough if they choose not to be included. She will not ask them to explain or make them feel responsible for the work she has already done. If the answer is no, the picture stays private.',
     '“I want the sequence to feel like this place. I do not want someone to discover that they became part of it without understanding where the photograph went.”',
     'She asks what I would do with the three prints. The decision is hers, but she wants to hear how I see the difference between keeping a photograph, changing it and asking permission to use it.'
-  ].filter(Boolean).join('\\n\\n');
+  ].filter(Boolean).join('\n\n');
 
   const introductionEffects = has('met-meera')
     ? []
