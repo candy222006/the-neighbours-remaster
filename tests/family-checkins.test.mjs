@@ -97,7 +97,8 @@ test('the in-world phone exposes family chats, contacts, notifications and direc
 
 test('optional story-mode calls and family arcs do not advance or rewrite the Chapter One clock', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  assert.match(main, /if \(state\.mode === 'free-roam'\) advanceWorldTimeWithinNeighbourHomeVisit\(\)/);
+  assert.match(main, /if \(state\.mode === 'free-roam' && !preserveWindowForKabirRecovery\) advanceWorldTimeWithinNeighbourHomeVisit\(\)/);
+  assert.match(main, /event\.id === 'kabir-first-meeting'[\s\S]*state\.world\.dayIndex === 26/);
   assert.match(main, /if \(state\.mode === 'free-roam'\) renderDailyLife\(\)/);
   const arcs = await loadModule('src/story/arcs/family.ts');
   assert.equal(arcs.getFamilyCharacterArcEvent('lakshmi', [], 2).id, 'lakshmi-arc-w2-walk');
