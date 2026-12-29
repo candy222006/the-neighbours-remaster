@@ -5638,8 +5638,6 @@ The different hours can be compared without turning every observation into a rul
 
 A person arrives from the lane, reads the note and walks towards the shop. Another person sits beneath the tree without looking at the notice at all. Nobody stops either person or asks them to demonstrate how the space works. The ordinary moments show what happens when nobody is thinking about the trial.
 
-**If Candy attended C2-28:** The residents acknowledge the observation passed on after Sunday's visit, but they compare it with their own experience before deciding what to keep. The comment is not treated as a decision or instruction.
-
 **C2-28 outcome — use exactly one path:**
 
 - **If the bench was moved slightly:** The bench has shifted slightly. The change opens room near the turn, though the seat receives less shade at this hour.
