@@ -1968,3 +1968,8 @@ The Thursday 25 June noticeboard scene also described the shared-space trial as 
 ## C2-36 day-before-trial tense correction — 29 December 2026
 
 The Friday 26 June preparation scene now consistently states that the residents will try the temporary arrangement the following day, Saturday 27 June. The notice, passer-by exchange and Candy's understanding no longer imply that the trial is already underway. Added a regression assertion. No route, choice, flag, schedule or runtime change. Exact-head CI remains pending.
+
+
+## Canonical-scene attendance regression follow-up — 29 December 2026
+
+Verify game #3322 failed in the story-validation step: 603 tests ran, 600 passed and three new assertions failed. The failures exposed a test-targeting mistake: the C2-01 and C2-12 attendance notes had been added to legacy draft sections, while the test helper selected the expanded canonical scenes later in the screenplay. The C2-36 test also expected a sentence variant that the canonical scene did not use. The canonical expanded C2-01 and C2-12 scenes now carry explicit attendance gates, and the tests assert against those canonical sections; the C2-36 assertion now matches its authored wording. Exact-head Verify game #3324 is queued on the corrected test head; no pass is claimed until it completes. No route, choice, flag, schedule or runtime change.
