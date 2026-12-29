@@ -3497,3 +3497,11 @@ C2-69 is also a one-off return-home follow-through: Tara is at the Nayak home Tu
 - If C2-20 and optional C2-41 were both missed, first meeting runs first; C2-78 follows without repeating the introduction or creating a second flag. Matrix and regression tests updated.
 - Screenplay commit: `57109f986946c6cfd12e542cbe25322a46488366`; matrix commit: `531783b7ea9b57b450abc7956e0bbe722c8fb677`; test commit: `087b3ef76fba59c838a5dfd24e4f23ee42a5570f`; audit commit: `7f1c4a34b8490228f2ee6c6e9dbb7cc733c4ff69`.
 - Exact-head CI is pending. Keep Chapter Two story/route review as the only active priority.
+
+
+## C2-69 Tara first-meeting priority correction — 29 December 2026
+
+- C2-69 no longer embeds a duplicate Tara introduction. The existing `tara-first-meeting` event sets `met-tara`; C2-69 runs only after that flag exists. If it is absent, the first-meeting event keeps priority and C2-69 plus its C2-14 callback are omitted.
+- Its one-off Tuesday 30 June night return-home window remains after Tara's Tuesday-evening café window; it is not a recurring night schedule. Matrix and regression coverage updated.
+- Screenplay commit: `4e6752a23f1894ede519a10b960c3c6054277b5f`; matrix commit: `eff2ed49f35d92800cd310f8c88f25f4aa9c3900`; test commit: `f795b9282c1a2ef033c2895b3c4b5c87947ebeee`; audit commit: `59169e94d072ce9bb1b47f5c04c6a3765fb08c33`.
+- Exact-head CI is pending. Keep Chapter Two story and route work as the only active priority.
