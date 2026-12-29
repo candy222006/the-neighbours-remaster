@@ -924,4 +924,7 @@ test('Chapter One screenplay tea-stall voices and Kannada spelling match the run
   const playerStory = screenplay.slice(storyStart, storyEnd);
   assert.doesNotMatch(playerStory, /\b(?:naanu|neenu|aaytu|aayta|aaytaa|hoogoona|beeda|saasive|kaanuttide)\b/i);
   assert.doesNotMatch(playerStory, /[\u0C80-\u0CFF]/);
+  for (const sceneId of Object.keys(chapterOneStory)) {
+    assert.ok(screenplay.includes(sceneId), `screenplay reconciliation must retain runtime scene ${sceneId}`);
+  }
 });
