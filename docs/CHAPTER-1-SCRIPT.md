@@ -1986,3 +1986,8 @@ Sunday's family outing, home activities, relationship callbacks, optional neighb
 ## Parenthetical translation cleanup — 29 December 2026
 
 Removed five parenthetical English translations from player-facing Romanised Kannada in the Wednesday route directions, Friday neighbourhood notice, Saturday Ananya and Devika task exchanges, and Sunday veranda close. Where clarity mattered, the English meaning now appears as natural first-person context or narration rather than a bracketed gloss. The regression in `tests/chapter-one-voice.test.mjs` checks that those beats contain no parenthetical translation and retain the contextual explanation. This is an editorial/source change; exact-head tests and build remain pending.
+
+
+## Route-metric memoisation correction — 29 December 2026
+
+A follow-up inspection found that the reachable-gate-flag helper introduced for the route-count memory optimisation was defined and tested, but neither route-counting function actually used it when constructing memoisation keys. Both functions still keyed on every historical gate flag, so the earlier optimisation claim was incomplete. The two route counters now use a shared `routeMemoKey` helper that retains only flags capable of affecting a choice reachable from the current beat. Regression assertions verify that a live Saturday plan flag distinguishes Saturday route states, while the same stale flag no longer distinguishes terminal Sunday states. Commit: `a0bb95c82a3b9cf381c3d0e83997fd1816734730`. This is a source/test correction only; exact-head execution, route metrics, typecheck and production build remain unverified until a workflow runs successfully.
