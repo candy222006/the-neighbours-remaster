@@ -2239,3 +2239,15 @@ The Friday personal-time and family-call scenes that visibly show Candy's guest 
 - Friday source: `1da78ceaec844d627c49bfd9e3e44c1c2c94a880`; Friday regression: `d3641276d4481d069de7df7923bc1e906241f3e7`.
 - Sunday source: `435d06d7b7e6adca59391ccbd1b29bf352a227b3`; Sunday regression: `95868a46c1af3dbd60dcc9552a6203a1f66eb2de`.
 - These remain source-reviewed changes, not CI-verified results.
+
+## Recalculated Chapter One route metrics — 29 December 2026
+
+The route metrics were recalculated after adding the coffee-first arrival beat, using the same flag-aware memoisation and whitespace word-count rules as the consolidated route-metrics test:
+
+- All player-visible branch text and choice labels/responses: **23,349 words**.
+- Shortest flag-valid complete route: **5,758 words**.
+- Longest flag-valid complete route: **11,824 words**.
+- Complete flag-valid route count: **2,771,278,344,478,457,856,000**.
+- Memoized route states visited: **1,928**.
+
+The route count matches the previously recorded source metric; the word totals reflect the additional coffee-first scene. These are source-derived metrics, not CI output or measured playtime. The existing tests retain thresholds of 19,000 all-branch words, 10,000 longest-route words and 3,000 shortest-route words. Exact-head execution is still pending.
