@@ -101,7 +101,7 @@ test('afternoon lane scenes use an afternoon-specific environment treatment', ()
   assert.match(chapterOneStory['friday-noticeboard'].text, /I take in the main details/i);
   assert.doesNotMatch(chapterOneStory['friday-noticeboard'].text, /I read the notice twice/i);
   assert.match(chapterOneStory['friday-notice-read'].text, /A few residents want to clear the overgrown edge/i);
-  assert.match(chapterOneStory['friday-neighbour-note'].text, /Ananya has written a list of plants/i);
+  assert.match(chapterOneStory['friday-neighbour-note'].text, /Someone has written a list of plants/i);
 });
 
 test('every Chapter One scene carries explicit day and period metadata', () => {
