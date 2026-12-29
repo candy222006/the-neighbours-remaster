@@ -366,7 +366,8 @@ test("Chapter Two playable-order map matches the full three-week screenplay chro
     "| Mon 29 Jun, evening | C2-80 — The reply to the report",
     "| Tue 30 Jun, morning | C2-74 — The people who wait",
     "| Tue 30 Jun, evening | C2-57 — A call that isn't a report",
-    "| Tue 30 Jun, night | C2-69 — The version the group kept",
+    "| Wed 1 Jul, morning | C2-76 — The label in small print",
+    "| Wed 1 Jul, afternoon | C2-69 — The version the group kept",
     "| Wed 1 Jul, evening | C2-83 — The folder she closes",
     "| Wed 1 Jul, night | C2-64 — The lane without lights",
     "| Thu 2 Jul, afternoon | C2-68 — The version she sent",
@@ -420,8 +421,8 @@ test("Chapter Two third-week windows respect established character availability"
   assert.ok(scene("68").includes("`met-isha` and `isha-arc-3-complete`"));
   assert.ok(scene("77").includes("**Provisional window:** Friday 3 July, morning."));
   assert.ok(scene("81").includes("**Provisional window:** Friday 3 July, evening."));
-  assert.ok(scene("69").includes("**Provisional window:** Tuesday 30 June, night."));
-  assert.ok(scene("69").includes("Tuesday night at Nayak home follows Tara's existing Tuesday-evening café window"));
+  assert.ok(scene("69").includes("**Provisional window:** Wednesday 1 July, afternoon."));
+  assert.ok(scene("69").includes("this Wednesday-afternoon window"));
   assert.ok(scene("72").includes("**Provisional window:** Thursday 2 July, evening."));
   assert.ok(scene("75").includes("**Provisional window:** Monday 29 June, morning."));
   assert.ok(scene("80").includes("**Provisional window:** Monday 29 June, evening."));
