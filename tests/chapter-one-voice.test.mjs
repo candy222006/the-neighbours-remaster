@@ -754,6 +754,11 @@ test('mixed Chapter One exchanges keep action in Candy POV narration and preserv
     ['arrival-help', 'arrival-rest', 'arrival-grandmother-memory']
   );
 
+  assert.equal(chapterOneStory['arrival-help'].speaker, 'Narration', 'Candy’s offer and Ajji’s response share a first-person action beat');
+  assert.equal(chapterOneStory['arrival-rest'].speaker, 'Narration', 'Ajji’s line is followed by Candy POV action and observation');
+  assert.match(chapterOneStory['arrival-help'].text, /nanu help madtini, ajji/i);
+  assert.match(chapterOneStory['arrival-rest'].text, /sari, kutko\. You have time\./i);
+
   assert.equal(chapterOneStory['arrival-coffee-chat'].speaker, 'Srinivasa');
   assert.equal(chapterOneStory['arrival-coffee-chat'].next, 'arrival-coffee-question');
   assert.equal(chapterOneStory['arrival-coffee-question'].speaker, 'Narration');
