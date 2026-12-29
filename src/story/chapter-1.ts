@@ -473,7 +473,7 @@ export const chapterOneStory: Story = {
   },
   "wednesday-meera-close-extra": {
     speaker: "Narration", background: "green-path", day: "WEDNESDAY", period: "MORNING", next: "wednesday-afternoon",
-    text: "She smiles at the suggestion. 'Maybe. If I get a morning without a deadline, I can let you know. But don't plan around it; freelance calendars are not very obedient.' She checks the light once more, adjusts the strap on her camera and lifts it in a small goodbye. 'sari, take care. And watch that muddy turn near the stream.' She walks back towards the hedge, already looking for the next patch of light."
+    text: "She smiles at the suggestion. 'Maybe. If I get a morning without a deadline, I can let you know. But don't plan around it; my calendar has a habit of changing its mind.' She checks the light once more, adjusts the strap on her camera and lifts it in a small goodbye. 'sari, take care. And watch that muddy turn near the stream.' She walks back towards the hedge, already looking for the next patch of light."
   },
   "wednesday-evening-detail": {
     speaker: "Narration", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-tell-meera",
@@ -1488,7 +1488,7 @@ export const chapterOneStory: Story = {
     "day": "FRIDAY",
     "period": "AFTERNOON",
     "next": "friday-home",
-    "text": "I read the smaller note beneath the main notice. Someone has written a list of plants that should tolerate the rain and the afternoon sun. Another resident has added, in a different handwriting, that the corner needs a proper watering rota. A third person has circled the words 'tea afterwards' twice. The plan is already being edited by people who have not yet arrived. It feels less like an organised event and more like the neighbourhood slowly agreeing to do something."
+    "text": "I read the smaller note beneath the main notice. Someone has written a list of plants that should tolerate the rain and the afternoon sun. A second note, in a different hand, says the corner needs a proper watering rota. A third person has circled the words 'tea afterwards' twice. The plan is already being edited by people who have not yet arrived. It feels less like an organised event and more like the neighbourhood slowly agreeing to do something."
   },
   "friday-gloves": {
     "speaker": "Narration",
