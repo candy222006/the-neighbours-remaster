@@ -352,3 +352,109 @@ test('shared-space scenes include resident-to-resident exchanges only for people
   assert.match(ananyaMeera.text, /Ananya tilts the sketchbook towards Meera/);
   assert.doesNotMatch(ananyaMeera.text, /Devika/);
 });
+
+
+test('C2-28 morning is an optional standalone scene that does not consume the afternoon', async () => {
+  const arc = await loadModuleGraph('src/story/arcs/shared-space.ts');
+  const firstMeeting = arc.getC228MainlineEvent('SUNDAY', 'MORNING', 'green-path', ['__meera-present'], 3);
+  assert.ok(firstMeeting);
+  assert.equal(firstMeeting.id, 'c2-28-morning-quiet-view');
+  assert.equal(firstMeeting.completeFlag, 'c2-28-morning-complete');
+  assert.equal(firstMeeting.requiresCharacterPresence, false);
+  assert.equal(firstMeeting.advancesTime, false);
+  assert.match(firstMeeting.text, /I’m Meera\. I take photographs for work, mostly freelance/);
+  assert.ok(firstMeeting.choices[0].effects.some(effect => effect.flag === 'met-meera'));
+  assert.ok(firstMeeting.choices[0].effects.some(effect => effect.flag === 'c2-28-morning-meera-present'));
+
+  const knownMeera = arc.getC228MainlineEvent(
+    'SUNDAY', 'MORNING', 'green-path', ['__meera-present', 'met-meera'], 3
+  );
+  assert.ok(knownMeera);
+  assert.match(knownMeera.text, /You came back to the green path/);
+  assert.doesNotMatch(knownMeera.text, /I’m Meera/);
+
+  const solo = arc.getC228MainlineEvent('SUNDAY', 'MORNING', 'green-path', [], 3);
+  assert.ok(solo);
+  assert.match(solo.text, /I make the same comparison on my own/);
+  assert.doesNotMatch(solo.text, /Meera/);
+  assert.equal(solo.choices[0].effects.length, 0);
+
+  assert.equal(
+    arc.getC228MainlineEvent('SUNDAY', 'MORNING', 'green-path', ['c2-41-complete'], 3),
+    null,
+    'the optional C2-41 route and the green-path morning segment are alternatives'
+  );
+  assert.equal(
+    arc.getC228MainlineEvent('SUNDAY', 'MORNING', 'green-path', ['c2-28-morning-complete'], 3),
+    null
+  );
+});
+
+test('C2-28 afternoon is the four-outcome mainline choice with safe morning fallbacks', async () => {
+  const arc = await loadModuleGraph('src/story/arcs/shared-space.ts');
+  const attended = arc.getC228MainlineEvent(
+    'SUNDAY', 'AFTERNOON', 'square',
+    ['c2-28-morning-complete', 'c2-28-morning-meera-present'], 3
+  );
+  assert.ok(attended);
+  assert.equal(attended.id, 'c2-28-busy-square-observation');
+  assert.equal(attended.completeFlag, 'c2-28-complete');
+  assert.equal(attended.requiresCharacterPresence, false);
+  assert.match(attended.text, /I remember the morning walk with Meera/);
+  assert.equal(attended.choices.length, 4);
+
+  const expected = [
+    'c2-28-bench-moved',
+    'c2-28-notice-improved',
+    'c2-28-open-patch',
+    'c2-28-wait-for-observations'
+  ];
+  for (const [index, choice] of attended.choices.entries()) {
+    assert.deepEqual(choice.effects.map(effect => effect.flag), [expected[index]]);
+    assert.match(choice.response, /surface concern remains separate/);
+  }
+
+  const soloMorning = arc.getC228MainlineEvent(
+    'SUNDAY', 'AFTERNOON', 'square', ['c2-28-morning-complete'], 3
+  );
+  assert.match(soloMorning.text, /I made the quiet comparison on my own/);
+  const missedMorning = arc.getC228MainlineEvent('SUNDAY', 'AFTERNOON', 'square', [], 3);
+  assert.match(missedMorning.text, /the noticeboard note gives me the basic comparison/);
+  assert.doesNotMatch(missedMorning.text, /I remember the morning walk/);
+
+  assert.equal(
+    arc.getC228MainlineEvent('SUNDAY', 'AFTERNOON', 'square', ['c2-28-complete'], 3),
+    null
+  );
+  assert.equal(
+    arc.getC228MainlineEvent('SUNDAY', 'AFTERNOON', 'square', ['c2-28-missed'], 3),
+    null
+  );
+});
+
+test('C2-28 resolves independently of named-resident presence and its missed window is guarded', async () => {
+  const arcs = await loadModuleGraph('src/story/arcs/index.ts');
+  const keys = [
+    'ananya', 'meera', 'devika', 'isha-shetty', 'kabir-shetty',
+    'kiran-shetty', 'deepa-shetty', 'rohan-nayak', 'tara-nayak',
+    'sandeep-nayak', 'kavitha-nayak', 'lakshmi', 'raghav',
+    'nandini', 'arjun', 'ajja', 'ajji'
+  ];
+  const zero = { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 };
+  const relationships = Object.fromEntries(keys.map(key => [key, zero]));
+  const morning = arcs.getCharacterArcEvent(
+    'SUNDAY', 'MORNING', 'green-path', ['__meera-present'], relationships, 3
+  );
+  assert.equal(morning?.id, 'c2-28-morning-quiet-view');
+  const afternoon = arcs.getCharacterArcEvent(
+    'SUNDAY', 'AFTERNOON', 'square', [], relationships, 3
+  );
+  assert.equal(afternoon?.id, 'c2-28-busy-square-observation');
+
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /arcCandidate\.requiresCharacterPresence === false/);
+  assert.match(main, /event\.advancesTime !== false/);
+  assert.match(main, /__meera-present/);
+  assert.match(main, /state\.world\.dayIndex > 20/);
+  assert.match(main, /state\.flags\.push\('c2-28-missed'\)/);
+});
