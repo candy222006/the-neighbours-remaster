@@ -170,8 +170,8 @@ The dates below are intended anchors. During implementation, availability window
 | Mon 29 Jun, evening | C2-80 — The reply to the report | Kiran receives acknowledgement of the paving report; only after the existing Kiran repair event. |
 | Tue 30 Jun, morning | C2-74 — The people who wait | Shankar and Basavaraj discuss public space from the perspective of people who wait and travel. |
 | Tue 30 Jun, evening | C2-57 — A call that isn't a report | Mainline family conversation with Amma and Nandini, separate from optional call stages; no visit date is promised. |
-| Tue 30 Jun, night | C2-69 — The version the group kept | Tara accepts a workable group arrangement without losing her own perspective. |
 | Wed 1 Jul, morning | C2-76 — The label in small print | Sahana explains a product label patiently while protecting customers' privacy. |
+| Wed 1 Jul, afternoon | C2-69 — The version the group kept | Tara accepts a workable group arrangement without losing her own perspective. |
 | Wed 1 Jul, evening | C2-83 — The folder she closes | Meera pauses her personal photo essay on her own terms; only after C2-61 is complete. |
 | Wed 1 Jul, night | C2-64 — The lane without lights | Brief power cut creates an ordinary shared neighbourhood moment; no emergency or new system. |
 | Thu 2 Jul, afternoon | C2-68 — The version she sent | Isha shares the first impression of her own coursework; Candy does not approve or edit it. |
