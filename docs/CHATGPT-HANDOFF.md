@@ -18,7 +18,7 @@ C2-83 is available only after Candy has met Meera and completed C2-61's existing
 
 ## Latest Chapter Two verification checkpoint — 30 December 2026
 
-PR #283 remains **open, draft and unmerged** on `avi/chapter-two-mainline-expansion-1`, based on `main` at `912dd4f2667a7a6112468115667c1c9915576d23`. The latest source/test head is `98255d69a6803e8c9b9c380b1920304f5ae19ddf`; Verify game **#3549 passed on that exact head** with **613/613 tests**, story/relationship validation, TypeScript checking and Vite production build. [Run #3549](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52609555901).
+PR #283 remains **open, draft and unmerged** on `avi/chapter-two-mainline-expansion-1`, based on `main` at `912dd4f2667a7a6112468115667c1c9915576d23`. The latest story/test head is `499f4958caa6a05925ed0a366b5ce750fd48ff5e`; Verify game **#3564 passed on that exact head** with **614/614 tests**, story/relationship validation, TypeScript checking and Vite production build. [Run #3564](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52611448159).
 
 The exact selected-path route output from that run is **71,899 shortest / 71,978 representative / 72,092 longest** player-facing words across 61 required entries and seven major choices, under full-attendance/full-cast assumptions. The shortest path is **101 words below** the 72,000-word editorial floor. This is an editorial route estimate, not measured runtime or a typical-playthrough prediction. Do not pad mechanically.
 
