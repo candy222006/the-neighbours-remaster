@@ -346,6 +346,51 @@ test('Devika explains her work plainly and keeps her private reading life unders
   );
 });
 
+function stripQuotedDialogue(text) {
+  let result = '';
+  let quote = null;
+  for (let i = 0; i < text.length; i += 1) {
+    const character = text[i];
+    const previous = text[i - 1] ?? '';
+    const next = text[i + 1] ?? '';
+
+    if (quote) {
+      if (character === '\\') {
+        i += 1;
+        continue;
+      }
+      if (quote === 'single') {
+        if (character === "'" && previous && !/\s/.test(previous) && (!next || /[\s.,!?;:)\]}"”]/.test(next))) {
+          quote = null;
+        }
+      } else if (character === quote) {
+        quote = null;
+      }
+      continue;
+    }
+
+    if (character === '“') {
+      quote = '”';
+      continue;
+    }
+    if (character === '‘' && (!previous || /[\s([{,:;.!?]/.test(previous)) && next && !/\s/.test(next)) {
+      quote = '’';
+      continue;
+    }
+    if (character === '”' || character === '’') continue;
+    if (character === '"') {
+      quote = character;
+      continue;
+    }
+    if (character === "'" && (!previous || /[\s([{,:;.!?]/.test(previous)) && next && !/\s/.test(next)) {
+      quote = 'single';
+      continue;
+    }
+    result += character;
+  }
+  return result;
+}
+
 test('all Chapter One narration stays inside Candy’s first-person perspective', () => {
   const narration = Object.entries(chapterOneStory)
     .filter(([, beat]) => beat.speaker === 'Narration');
@@ -354,7 +399,7 @@ test('all Chapter One narration stays inside Candy’s first-person perspective'
   const violations = [];
   for (const [id, beat] of narration) {
     // Direct quotations can contain another character's words; only audit Candy's unquoted narration.
-    const unquotedNarration = beat.text.replace(/[“"][^”"]*[”"]/g, '').replace(/\([^)]*\)/g, '');
+    const unquotedNarration = stripQuotedDialogue(beat.text).replace(/\([^)]*\)/g, '');
     if (/\b(?:you|your|yours|yourself)\b/i.test(unquotedNarration)) {
       violations.push(id + ': second-person address');
     }
