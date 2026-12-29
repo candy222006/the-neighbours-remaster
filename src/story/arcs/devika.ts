@@ -235,6 +235,9 @@ export function getDevikaMainlineEvent(
     '“An exception is not a loophole if the arrangement was never compulsory.”',
     'She wants to avoid writing rules for a system that does not exist. At the same time, she does not want to dismiss the underlying concern. If the residents later agree to a small shared task, they will need to decide what happens when someone is away or unable to help.',
     'She asks what the draft should make clear first. I look at the page again. The wording should protect people from being quietly assigned a responsibility, but it should also be useful to someone who arrives halfway through the afternoon and needs to know where to walk.',
+  ].join('\n\n');
+
+  const sharedAfterChoice = [
     'She listens without turning the conversation into a legal lecture. The residents have not agreed to maintain the square as a group. The current trial is about a temporary layout, a clear walking route and a way to raise concerns. The paper should not turn that into a promise to repair anything.',
     'She scrolls back to the first page. The draft now says what is being tested, what residents can do if they notice a concern, and what has not been agreed. It does not name a coordinator, promise a contact response time or set a review date that the residents have not chosen.',
     'She asks me to read the document as if I have missed every earlier conversation. I understand that the bench position is temporary, the walking route should remain clear, and residents have not agreed to maintain the square as a group.',
@@ -257,22 +260,22 @@ export function getDevikaMainlineEvent(
   const options: CharacterArcChoice[] = [
     {
       label: 'Keep the exception visible rather than hiding it in a footnote.',
-      response: '“If people cannot contribute every time, they should know that before they agree. The exception should be part of the explanation, not something people have to ask permission to use.” Devika adds a plain sentence that any future voluntary arrangement needs a way for people to say they are unavailable without being treated as unreliable.',
+      response: '“If people cannot contribute every time, they should know that before they agree. The exception should be part of the explanation, not something people have to ask permission to use.” Devika adds a plain sentence that any future voluntary arrangement needs a way for people to say they are unavailable without being treated as unreliable.' + ' ' + sharedAfterChoice,
       effects: [...effect({ trust: 1, respect: 1 }, 'Candy asked Devika to keep exceptions visible and explain that future voluntary contributions can be declined.', 'c2-devika-clear'), ...sharedFlags]
     },
     {
       label: 'Separate the current trial from any future maintenance agreement.',
-      response: '“They are testing the layout now. The plant-watering sheet does not mean they have agreed to a maintenance rota.” Devika moves the contribution paragraph into a separate section marked as not part of the current trial.',
+      response: '“They are testing the layout now. The plant-watering sheet does not mean they have agreed to a maintenance rota.” Devika moves the contribution paragraph into a separate section marked as not part of the current trial.' + ' ' + sharedAfterChoice,
       effects: [...effect({ familiarity: 1, respect: 1 }, 'Candy asked Devika to separate the current layout trial from any future maintenance agreement.', 'c2-devika-sequence'), ...sharedFlags]
     },
     {
       label: 'Keep the document short enough that people will actually read it.',
-      response: '“Brevity is useful only if it does not conceal a real obligation.” Devika removes repeated wording but keeps the sentence that protects people from being assigned repairs.',
+      response: '“Brevity is useful only if it does not conceal a real obligation.” Devika removes repeated wording but keeps the sentence that protects people from being assigned repairs.' + ' ' + sharedAfterChoice,
       effects: [...effect({ familiarity: 1, respect: 1 }, 'Candy supported concise wording that keeps real obligations explicit.', 'c2-devika-plain'), ...sharedFlags]
     },
     {
       label: 'Ask whether a task-based arrangement would be easier to swap.',
-      response: '“That could work later. But we should not design a rota before the residents decide they want one.” Devika writes the idea in a separate note for a future discussion, not in the current trial notice.',
+      response: '“That could work later. But we should not design a rota before the residents decide they want one.” Devika writes the idea in a separate note for a future discussion, not in the current trial notice.' + ' ' + sharedAfterChoice,
       effects: [...effect({ trust: 1, respect: 1 }, 'Candy suggested a task-based arrangement as a possible future option, without treating it as an agreed rota.', 'c2-devika-task-swap'), ...sharedFlags]
     }
   ];
