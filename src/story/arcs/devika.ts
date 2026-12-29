@@ -248,7 +248,7 @@ export function getDevikaMainlineEvent(
     '“Satisfied enough to let people read it. Not so satisfied that I think it cannot change.”',
     'She closes the tablet and asks whether I want tea. The draft can wait until the next conversation.',
     'The scene ends with a document that is clearer but not final. Devika has not become the neighbourhood’s lawyer, secretary or permanent coordinator. She has made the current question easier to discuss.'
-  ].join('\\n\\n');
+  ].join('\n\n');
 
   const sharedFlags: ChoiceEffect[] = [
     { flag: 'c2-devika-agreement-complete' },
