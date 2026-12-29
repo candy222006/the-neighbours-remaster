@@ -2490,7 +2490,7 @@ The Chapter One story's `sunday-end` beat is intentionally terminal. The current
 
 ## Latest Chapter One source/test checkpoint — 29 December 2026
 
-- Current branch/PR #371 head: `b44749480c51b88bc913588131354748bf18e15f`. PR remains open, draft and unmerged; GitHub reports non-mergeable. Keep the existing branch intact during the story pass.
+- Current branch/PR #371 head: `a11d177b290fe87daeac9ffa354d1b2153b92f7f`. PR remains open, draft and unmerged; GitHub reports non-mergeable. Keep the existing branch intact during the story pass.
 - Three further mixed speaker-panel beats were corrected after the earlier nine-beat pass: `arrival-help`, `arrival-rest` and `friday-gloves` now use Candy-POV narration. The two arrival exchanges explicitly quote the character lines embedded in narration. Regression assertions were added to `tests/chapter-one-voice.test.mjs`.
 - Current source inventory: 270 unique beats, all reachable through valid flag states; no duplicate IDs, unresolved destinations, missing day/period metadata, cycles or backward calendar transitions. All 208 narration beats pass the quote-aware first-person scan with no second-person address or narrator-name violations outside direct dialogue. No mixed action/dialogue beats remain under named-character speakers. No Kannada Unicode, flagged Romanised spellings or parenthetical English glosses remain.
 - Current static route metrics: 23,293 all-branch player-visible words; shortest valid route 5,721 words / 91 beats; longest valid route 11,803 words / 158 beats; 2,771,278,344,478,457,856,000 complete flag-valid routes. The attended anchor route is 110 beats / 8,128 words. These are source-derived calculations, not test output or measured playtime.
