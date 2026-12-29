@@ -928,42 +928,6 @@ test('text speed and skip-already-read settings persist independently of save sl
   assert.match(main, /state\.readBeats\.push\(state\.beatId\)/);
 });
 
-test('Chapter One maintains substantial player-visible narrative length', () => {
-  const countWords = (value) => (value.match(/[\p{L}\p{N}’'-]+/gu) ?? []).length;
-  const memo = new Map();
-  const active = new Set();
-  function longestRoute(id, incomingFlags = new Set()) {
-    const beat = story[id];
-    const flags = addGateFlags(incomingFlags, beat.enterFlags ?? []);
-    const key = routeMemoKey(id, flags);
-    if (memo.has(key)) return memo.get(key);
-    assert.ok(!active.has(key), 'unbounded story cycle detected at ' + id);
-    active.add(key);
-    const own = countWords(beat.text);
-    const choices = availablePlayerChoices(beat, flags);
-    const routes = choices.length
-      ? choices.map(choice => ({
-          destination: choice.next,
-          flags: addGateFlags(flags, (choice.effects ?? []).map(effect => effect.flag)),
-          words: countWords(visibleChoiceLabel(beat, choice)) + countWords(choice.response ?? '')
-        }))
-      : beat.next ? [{ destination: beat.next, flags, words: 0 }] : [];
-    const result = own + (routes.length ? Math.max(...routes.map(route =>
-      route.words + longestRoute(route.destination, route.flags)
-    )) : 0);
-    active.delete(key);
-    memo.set(key, result);
-    return result;
-  }
-  const totalWords = Object.values(story).reduce((sum, beat) => {
-    return sum + countWords(beat.text) + playerChoices(beat).reduce((choiceSum, choice) =>
-      choiceSum + countWords(visibleChoiceLabel(beat, choice)), 0);
-  }, 0);
-  console.log('Week One conservative floor (visible scene text and choices):', totalWords, '| path floor:', longestRoute('prologue'));
-  assert.ok(totalWords >= 19000, 'Week One needs enough authored scene text to support the 2–3 hour target');
-  assert.ok(longestRoute('prologue') >= 9500, 'the longest player-visible route should remain above the measured Chapter One content floor');
-});
-
 
 test('Thursday and Friday optional conversations preserve believable neighbour boundaries', () => {
   assert.ok(story['thursday-devika-work'], 'Devika should have an optional work conversation');
@@ -2201,7 +2165,7 @@ test('Chapter One exposes reproducible player-visible narrative length and route
     playerVisibleFlagValidRouteCount: String(routes.count)
   };
   console.log('CHAPTER_ONE_PLAYER_VISIBLE_GRAPH_METRICS ' + JSON.stringify(metrics));
-  assert.ok(metrics.allPlayerVisibleBranchWords > 15000, 'Chapter One should retain substantial authored branch content');
+  assert.ok(metrics.allPlayerVisibleBranchWords > 19000, 'Chapter One should retain substantial authored branch content');
   assert.ok(metrics.longestFlagValidPathWords > 10000, 'the longest complete route should remain substantial');
   assert.ok(metrics.shortestFlagValidPathWords > 3000, 'declining optional scenes should still leave a satisfying chapter');
   assert.ok(routes.count > 1n, 'the chapter should preserve meaningful route variation');
