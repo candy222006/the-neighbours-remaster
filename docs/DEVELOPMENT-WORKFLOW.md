@@ -38,7 +38,7 @@ After three consecutive failed genuine attempts on the same blocker:
 
 `npm run lint:story-graph` checks the currently integrated runtime chapter for:
 - Missing `next` and choice destinations.
-- Orphaned scene nodes after accounting for the chapter opening and source-referenced external resolver entry points.
+- Orphaned scene nodes after accounting for the chapter opening and explicitly configured external resolver entry points.
 - Contradictory or unresolved required-flag gates.
 - A summary of intentional terminal scenes (which are not automatically errors).
 

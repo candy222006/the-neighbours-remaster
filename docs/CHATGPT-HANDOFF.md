@@ -17,8 +17,8 @@ Implement and verify the agreed development-workflow upgrade on `avi/development
 - Android WebView acceptance checklist added; wrapper/device testing remains a future gate.
 
 ## Verification
-- Verify run #52628099032 passed on commit `bf1994bda05e92e73309f0b9fd9e85198e58f56e`: graph lint, asset manifest check, full tests, TypeScript and production build.
-- Production-bundle leak check was added after that run; exact latest-head verification is pending.
+- Verify run #52628658557 passed on exact head `e94eb4794ff60bfc41c3226296336b0cdd8997e6`: graph lint, asset manifest check, **857/857 tests**, TypeScript, production build and production-bundle leak check.
+- Initial graph run counted presentation metadata as 50 external roots; the linter is being tightened to use an explicit entrypoint allowlist so those references cannot hide orphaned scenes.
 - No Android wrapper, APK install or device test is claimed.
 
 ## Boundaries
