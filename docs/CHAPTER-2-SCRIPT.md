@@ -1292,7 +1292,7 @@ As I leave the square, the page is still there for the next person who wants to 
 
 **Provisional window:** Tuesday 23 June, afternoon, after the day's rain.  
 **Location:** Green path and the approach to the square.  
-**Cast:** Candy alone; no named resident is required.  
+**Cast:** Candy; one unnamed passer-by appears briefly; no named resident is required.  
 **Mainline role:** Let weather reveal a practical difference while giving Candy a small, self-directed experience of the neighbourhood. Keep observation separate from technical diagnosis or a permanent bench decision.
 
 The rain has stopped, but the path is still dark with water. Drops fall from the leaves at uneven intervals. Near the bend, a shallow stream crosses the edge of the paving and disappears into the soil beside the green strip.
@@ -1867,7 +1867,7 @@ He unpauses after I reach the doorway. The second controller is still charged.
 
 **Provisional window:** Friday 26 June, afternoon.  
 **Location:** Town square.  
-**Cast:** Candy alone; no resident is required.  
+**Cast:** Candy; one unnamed passer-by appears briefly; no named resident is required.  
 **Mainline role:** Let Candy approach the trial as an ordinary user, not as an organiser or assigned observer. Bring the different kinds of information together without making him responsible for the result.
 
 The square looks almost unchanged. The bench is still where it was earlier in the week. The noticeboard has a cleaner sheet, but the old pinholes remain around its edges. A temporary mark sits beside the bench, faint enough that someone could miss it if they were not looking.
