@@ -346,6 +346,13 @@ test('Sunday Devika reading prompts do not pre-empt the player’s question', ()
   assert.match(chapterOneStory['sunday-devika-reading'].text, /A novel\. No contracts, no case notes/i);
 });
 
+test('Friday noticeboard details do not assume Candy has met Ananya', () => {
+  const note = chapterOneStory['friday-neighbour-note'];
+  assert.doesNotMatch(note.text, /Ananya/);
+  assert.match(note.text, /Someone has written a list of plants/);
+  assert.equal(note.next, 'friday-home');
+});
+
 test('Ananya speaks about family time and design through ordinary practical details', () => {
   assert.match(chapterOneStory['saturday-ananya-personal'].text, /They'll move one anyway\. I might as well let them choose which/);
   assert.match(chapterOneStory['saturday-team-maintenance-ananya'].text, /leave enough room for people to pass/);
