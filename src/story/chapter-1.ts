@@ -470,7 +470,7 @@ export const chapterOneStory: Story = {
   },
   "wednesday-meera-close-extra": {
     speaker: "Narration", background: "green-path", day: "WEDNESDAY", period: "MORNING", next: "wednesday-afternoon",
-    text: "'ninu illi innu kelavu vara irtiya?' I tell her I will be here for a few more weeks. 'Then we’ll probably run into each other again.' It is not a promise or an invitation, just the practical confidence of someone who knows the paths cross. She lifts the camera in a small goodbye. 'sari, take care. And watch that muddy turn near the stream.' She walks back towards the hedge, already looking for the next patch of light."
+    text: "She checks the light once more, adjusts the strap on her camera and lifts it in a small goodbye. 'sari, take care. And watch that muddy turn near the stream.' She walks back towards the hedge, already looking for the next patch of light."
   },
   "wednesday-evening-detail": {
     speaker: "Narration", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-tell-meera",
@@ -693,7 +693,7 @@ export const chapterOneStory: Story = {
     day: 'WEDNESDAY',
     period: 'MORNING',
     next: 'wednesday-meera-close-extra',
-    text: "She asks my name, though she has already heard it. 'Candy? Sari, nenapittukoltiini.' She checks the time on her phone. 'nanu hogbeku. photo kalisabeku.' The conversation ends naturally, without either of us trying to stretch it."
+    text: "She repeats my name, as if checking she has it right. 'Candy? Sari, nenapittukoltiini.' She checks the time on her phone. 'nanu hogbeku. photo kalisabeku.' The conversation ends naturally, without either of us trying to stretch it."
   },
   'wednesday-meera-missed': {
     speaker: 'Narration',
