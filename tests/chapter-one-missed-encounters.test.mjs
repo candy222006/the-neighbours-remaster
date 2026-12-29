@@ -659,3 +659,13 @@ test('Thursday market directions are given once before Candy buys the mustard se
   assert.doesNotMatch(followup, /points out the shop where I can find mustard seeds/i);
   assert.equal(chapterOneStory['thursday-market-chat'].next, 'thursday-encounter');
 });
+
+
+test('Monday veranda choices lead to distinct conversations rather than duplicate neighbourhood exposition', () => {
+  const changes = chapterOneStory['town-changes'].text;
+  const neighbours = chapterOneStory.neighbours.text;
+  assert.notEqual(changes, neighbours);
+  assert.match(changes, /Give it a few days/);
+  assert.match(neighbours, /small practical things/);
+  assert.match(neighbours, /newcomers are included/i);
+});
