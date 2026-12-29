@@ -2441,3 +2441,10 @@ test('Arjun’s Friday call answers either closing response before Saturday', ()
     assert.equal(story[id].period, 'NIGHT');
   }
 });
+
+
+test('Friday personal veranda respects the earlier Saturday plan conversation', () => {
+  assert.match(story['friday-personal-veranda'].text, /Nobody asks me to revisit tomorrow's plan/i);
+  assert.doesNotMatch(story['friday-personal-veranda'].text, /Nobody asks what I am doing tomorrow/i);
+  assert.equal(story['friday-personal-veranda'].next, 'saturday-morning');
+});
