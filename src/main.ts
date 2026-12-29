@@ -2643,6 +2643,16 @@ function renderDailyLife(): void {
     if (!state.flags.includes('c2-devika-exception-complete')) state.flags.push('c2-devika-exception-complete');
     save(true);
   }
+  if (
+    state.mode === 'free-roam' &&
+    (state.world.dayIndex > 18 || (state.world.dayIndex === 18 && state.world.periodIndex > 0)) &&
+    !state.flags.includes('c2-47-complete') &&
+    !state.flags.includes('c2-47-missed')
+  ) {
+    state.flags.push('c2-47-missed');
+    if (!state.flags.includes('meera-arc-2-complete')) state.flags.push('meera-arc-2-complete');
+    save(true);
+  }
   const chapterTwoClose = getChapterTwoCloseEvent(state.world.dayIndex, state.flags, state.world.periodIndex);
   if (chapterTwoClose) {
     openPersonalActivity(chapterTwoClose, false);
