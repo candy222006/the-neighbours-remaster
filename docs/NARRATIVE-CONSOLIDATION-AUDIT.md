@@ -1940,3 +1940,11 @@ Corrected the missed-C2-42 recovery line: Deepa now introduces herself as Deepa 
 - Explicit assumptions: maximum attendance in C2-66/C2-71 group paths; Chapter One and earlier Chapter Two acquaintance flags already established; first-meeting recovery alternatives excluded; C2-83 only after C2-61 photo-essay completion; C2-80 only after the separate `c2-kiran-repair-complete` household event.
 - The shortest path is 291 words below the nominal 72,000-word floor (about 4 h 59 min at 240 WPM). No filler was added to hit the threshold; the count remains an editorial estimate, not measured runtime.
 - Verify game #3299 passed on exact head `c3d828127752d372870b9e11f9544fb20b664686`: **597/597 tests**, story/relationship validation, TypeScript and production build.
+
+## Cast metadata consistency — 29 December 2026
+
+- The chronological scene pass found that C2-23 and C2-36 each contain a brief exchange with an unnamed passer-by, while their cast notes described Candy as alone. The cast notes now identify Candy and the brief unnamed passer-by, while preserving that no named resident is required.
+- Added a regression test covering both scenes and their passer-by dialogue.
+- Exact-head Verify game **#3302 passed** on `0356c7a9ac584e6234416177fcb184f427b31298`: **598/598 tests**, story/relationship validation, TypeScript checking and Vite production build succeeded.
+- Full-attendance selected-path count remains **71,709 shortest / 71,782 representative / 71,902 longest** across 61 required entries and seven major choices. The 291-word shortfall from the 72,000-word editorial floor remains disclosed; no padding was added. This is an editorial estimate, not measured playtime.
+- No scene, choice, character, schedule, flag, location or system was added. PR #283 remains open, draft and unmerged.
