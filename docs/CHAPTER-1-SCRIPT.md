@@ -2163,3 +2163,10 @@ The day-by-day crosswalk above explains the main route and major branch behaviou
 | `sunday-devika-reading-detail` | AFTERNOON | Narration | sunday-evening-followup |
 | `sunday-devika-free-day` | AFTERNOON | Narration | sunday-evening-followup |
 
+## Route-test cost reduction — 29 December 2026
+
+The previous Verify attempt exhausted Node's 4 GB heap inside `tests/story.test.mjs` after 741 other tests had completed. A review of the current test file found two independent full traversals of the same flag-aware Chapter One route graph: one measured the longest route, and the later metrics test measured shortest/longest routes and route count. The redundant traversal has been removed. The remaining metrics test retains the stronger all-branch content floor (>19,000 words), the >10,000-word longest-route floor, the >3,000-word shortest-route floor, and the meaningful-route-count assertion. This reduces duplicated route-state allocation; it is a code/test optimisation, **not** evidence that the suite now passes.
+
+- Test commit: `d06a2cab3c2d74eb6bb2d3f76d584dab90c357bb`.
+- No Actions run is attached to this exact commit yet. Full automated tests, TypeScript checking and production build remain unverified.
+- The remaining story acceptance work is still the final screenplay/runtime reconciliation and exact-head verification. Do not mark Chapter One complete until those gates pass.
