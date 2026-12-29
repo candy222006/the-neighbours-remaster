@@ -1831,3 +1831,20 @@ Exact-source route parser rerun after this author-only continuity change remains
 - Static source audit: 63 screenplay scene headings (61 required plus optional C2-41 and C2-63); all 61 required entries have window/location/cast/mainline-role metadata and appear in the playable-order map; all 21 third-week entries C2-64–C2-84 have one C2-14 attendance callback; C2-64 has independent neighbour-presence gates; C2-71 retains two-resident, one-resident and no-resident paths; C2-79 does not force an unacquainted or partial neighbour gathering.
 - Executed all 25 Chapter Two route-test assertion bodies in a custom in-memory harness against the exact screenplay, parser, matrix and test contents: **25/25 passed**. The route-counter subprocess result was supplied from the independently executed exact parser. This was not a Node test-runner invocation, `npm test`, build or GitHub Actions run. Those official verification gates remain outstanding.
 - Source checkpoint before this documentation update: branch `avi/chapter-two-mainline-expansion-1`, commit `673bf33e2380d1c4f340a51411c5c62b3abc9a48`; PR #283 remains open, draft, unmerged and based on `main`. No merge/rebase, Chapter Three, Mira systems review, gameplay integration or APK work.
+
+
+## Public-place discovery and first-meeting continuity — 29 December 2026
+
+A route-accessibility pass compared the Chapter Two business scenes with the existing free-roam discovery flags in `src/main.ts` and `src/world/daily-loop.ts`. The screenplay previously treated several public-place visits as if the player had already completed optional discovery activities. This is now explicit and safe:
+
+- C2-50 and C2-65 set existing `visited-market` if absent.
+- C2-52 and C2-79 set existing `visited-cafe` if absent. Nikhil introduces himself when the café has not already been discovered; C2-79 uses the familiar greeting when it has.
+- C2-54 sets existing `visited-bakery` if absent. If `bakery-talked-to-kavya` is absent, Kavya introduces herself and the conversation sets that existing flag.
+- C2-56 sets existing `visited-provision` if absent.
+- C2-76 sets existing `visited-pharmacy` if absent and uses a conditional first-meeting greeting.
+
+All referenced flags already exist in the current game. No new flag or system was introduced, and none of the optional first-discovery errands becomes mandatory. The story scene itself counts as the discovery and keeps the map destination accessible. Chapter One's required tea-stall stop already sets `visited-tea-stall` on both choices, so C2-74 does not need another discovery path.
+
+C2-79's two mutually exclusive Nikhil greetings were moved into the author-only first-meeting block; the player-facing text no longer contains both alternatives. Latest route counter: **72,222 shortest / 72,273 representative / 72,424 longest**. This supersedes the earlier 72,237/72,288/72,439 checkpoint, which still counted those author-only condition lines as player-facing text. The current count is based on 61 required entries and seven major choices; it remains an editorial selected-path estimate.
+
+The custom in-memory harness now passes **26/26** Chapter Two test assertion bodies. Its route-counter subprocess result was supplied from the independently executed exact parser; this is not an actual Node test-runner invocation. `npm test`, CI, build and timed playthrough remain unverified.
