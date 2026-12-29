@@ -434,3 +434,25 @@ test("C2-28 relays Candy's observation without giving him decision authority", (
   assert.ok(c271.includes("The residents acknowledge the observation passed on after Sunday's visit"));
   assert.ok(c214.includes("The man who spoke with me passed my observation along; the residents considered it but made their own choice."));
 });
+
+
+test("Chapter Two route matrix is chronological and matches the closing scene window", () => {
+  const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
+  const start = matrix.indexOf("## 2. Intended main-story sequence");
+  const end = matrix.indexOf("**C2-04 optional window:**", start);
+  const sequence = matrix.slice(start, end);
+  assert.ok(!sequence.includes("\\n|"), "route rows must use real line breaks");
+  const rows = [...sequence.matchAll(/^\\| (?:Mon|Tue|Wed|Thu|Fri|Sat|Sun) (\\d{1,2}) (Jun|Jul), ([^|]+) \\|/gm)];
+  const keys = rows.map(match => {
+    const day = Number(match[1]) + (match[2] === "Jul" ? 30 : 0);
+    const period = match[3].trim();
+    const rank = period === "morning" ? 0 : period === "morning (alternate)" ? 0.1 : period === "later morning" ? 1 : period === "afternoon" ? 2 : period === "evening" ? 3 : period === "night" ? 4 : 9;
+    return day * 10 + rank;
+  });
+  assert.equal(rows.length, 63);
+  assert.deepEqual(keys, [...keys].sort((a, b) => a - b));
+  assert.ok(sequence.includes("| Tue 30 Jun, morning | C2-74"));
+  assert.ok(sequence.includes("| Tue 30 Jun, evening | C2-57"));
+  assert.ok(sequence.includes("| Mon 6 Jul, later morning | C2-14"));
+  assert.ok(sequence.indexOf("| Mon 6 Jul, morning | C2-84") < sequence.indexOf("| Mon 6 Jul, later morning | C2-14"));
+});
