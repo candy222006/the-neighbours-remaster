@@ -763,3 +763,16 @@ test("C2-12 keeps the reversible trial inside actual resident attendance", () =>
   assert.ok(scene.includes("With no core resident present, remove all resident decisions and use only Candy's observation"));
   assert.ok(scene.includes("Do not imply that a resident has passed on Kiran's safety note unless that handoff is established."));
 });
+
+
+test("C2-25 remains a pre-trial noticeboard scene before C2-12", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const note = sceneById(screenplay, "25");
+  const trial = sceneById(screenplay, "12");
+  assert.ok(note.includes("We understand that the residents are considering a temporary trial."));
+  assert.ok(note.includes("the trial has not started yet"));
+  assert.ok(note.includes("The residents can continue discussing the proposal"));
+  assert.ok(!note.includes("the current layout is temporary"));
+  assert.ok(!note.includes("the current arrangement to remain easy to understand"));
+  assert.ok(trial.includes("Saturday 27 June, afternoon"));
+});
