@@ -369,7 +369,7 @@ test("Chapter Two playable-order map matches the full three-week screenplay chro
     "| Tue 30 Jun, night | C2-69 — The version the group kept",
     "| Wed 1 Jul, evening | C2-83 — The folder she closes",
     "| Wed 1 Jul, night | C2-64 — The lane without lights",
-    "| Thu 2 Jul, afternoon | C2-77 — The bridge that stayed up",
+    "| Fri 3 Jul, morning | C2-77 — The bridge that stayed up",
     "| Thu 2 Jul, evening | C2-72 — A call from Appa",
     "| Fri 3 Jul, morning | C2-81 — The route he won't rush",
     "| Fri 3 Jul, afternoon | C2-78 — The stop on a separate card",
@@ -452,6 +452,7 @@ test("C2-77 requires an established acquaintance before Ananya's home visit", ()
   const start = screenplay.indexOf("## C2-77 —");
   const end = screenplay.indexOf("\n## C2-78 —", start + 5);
   const scene = screenplay.slice(start, end);
+  assert.ok(scene.includes("**Provisional window:** Friday 3 July, morning."));
   assert.ok(scene.includes("requires the existing `met-ananya` flag"));
   assert.ok(scene.includes("omit C2-77 and its C2-14 callback"));
   assert.ok(scene.includes("If Candy missed C2-46 but has met Ananya"));
