@@ -1958,3 +1958,8 @@ The final screenplay read found that the shared-space opening and trial still co
 ## C2-25 pre-trial chronology correction — 29 December 2026
 
 The Monday 22 June noticeboard scene was describing the temporary trial as already active, even though the main trial scene C2-12 is scheduled for Saturday 27 June and C2-01 explicitly leaves it at the proposal/discussion stage. C2-25 now consistently describes the trial as proposed and not yet started; the signed note, notice wording, passer-by exchange and closing narration no longer imply that the marked route or bench arrangement is already in use. Added a regression assertion tying the pre-trial wording to the later C2-12 date. No route, choice, flag, schedule or runtime change. Exact-head CI remains pending.
+
+
+## C2-22 planned-trial notice chronology — 29 December 2026
+
+The Thursday 25 June noticeboard scene also described the shared-space trial as already underway, two days before C2-12's Saturday 27 June trial. The notice now labels it as a proposed trial planned for 27 June, describes the marked route as something the trial will test, and keeps the Isha-present and Candy-only readings in future/planned tense. Added a regression assertion. No route, choice, flag, schedule or runtime change. Exact-head CI remains pending.
