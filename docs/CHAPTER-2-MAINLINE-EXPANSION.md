@@ -2390,3 +2390,8 @@ The full-attendance route model now records C2-80's existing prerequisite: `c2-k
 ## Final full-attendance count and qualifications — 29 December 2026
 
 The audited route count is **71,709 / 71,782 / 71,902** (shortest/representative/longest). It assumes all 61 required entries are attended, all eligible speakers are present on the C2-66/C2-71 group paths, relevant acquaintance flags are already set, C2-83 follows completion of C2-61, and C2-80 follows the separate Kiran household event. The shortest path is 291 words below the nominal 72,000-word floor (about 4 h 59 min at 240 WPM); no filler was added. Exact-head Verify #3298 passed with **596/596 tests** and a successful production build. This is an editorial word-count estimate, not measured playtime.
+
+
+### C2-43 plant-watering / maintenance distinction — 30 December 2026
+
+C2-43 now distinguishes the limited plant-watering sheet established in Chapter One from a general maintenance rota for the shared square. The plant sheet covers volunteered watering days only; it does not assign repairs or wider upkeep. The exception question concerns a possible future voluntary maintenance arrangement. The seven-choice structure and all route outcomes remain unchanged.
