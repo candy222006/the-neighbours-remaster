@@ -93,6 +93,58 @@ export function getKabirMainlineEvent(
 ): CharacterArcEvent | null {
   const key: YouthKey = 'kabir-shetty';
   if (
+    week === 4 &&
+    day === 'SATURDAY' &&
+    period === 'AFTERNOON' &&
+    locationId === 'shetty-home' &&
+    has(flags, 'met-kabir') &&
+    !has(flags, 'c2-78-complete')
+  ) {
+    const earlierContext = has(flags, 'c2-20-complete')
+      ? 'He remembers the earlier question about keeping the bus turn open.'
+      : 'He explains that he has been trying to fit a bus stop into the model without blocking the road.';
+    return {
+      id: 'c2-78-kabir-stop-card',
+      character: key,
+      speaker: 'Kabir',
+      title: 'The stop on a separate card',
+      locationId: 'shetty-home',
+      completeFlag: 'c2-78-complete',
+      text: [
+        'Kabir has brought the cardboard town back to the table. The bus is beside the road, and a small rectangle of card lies near the open patch.',
+        'He looks up when I arrive. “I made something.”',
+        'He picks up the rectangle and holds it beside the road. There is a tiny sign drawn on one side and a short line beneath it. “This is the stop.”',
+        'I ask where it goes. “That’s what I’m testing.”',
+        'He places it near the bend. The bus can stop there, but the turning space becomes narrow. He moves it closer to the building. The road is clear, but the waiting figure has to stand where another person might walk.',
+        'He makes a small frustrated sound and puts the card down. “It keeps being wrong.”',
+        '“Maybe it is just in the wrong place,” I say.',
+        'Kabir thinks about that, then moves the card again. This time he places it beside the open patch, with the sign facing the road. The bus can turn, and the waiting figure has room to stand. The stop is not attached to the cardboard base; he can move it whenever he wants.',
+        '“It can go here for now. If I change the road, I can move it.”',
+        'Kabir turns the bus around and tries the approach from the other side. The stop still works, but the bus has to pass the figure before it reaches the sign.',
+        '“What happens if the people wait on this side?” I ask.',
+        'Kabir moves the figure. The road remains clear. “You can test that without deciding both sides at once.”',
+        'Kabir turns the card over and draws a small arrow on the back. He says the sign can face whichever direction the bus comes from. The waiting place does not have to be exactly beside the sign.',
+        earlierContext,
+        'I ask whether he is going to glue the stop down. “No. Then I can’t move it.”',
+        'He says he wants to keep it loose until he has tried the bus from both sides. The little card is easier to change than the whole road, and he likes that. He puts the bus back at the starting point and moves it slowly through the turn.',
+        'This time it passes without knocking over the waiting figure. “See? It works.”',
+        'He pauses, then looks at the figure again. “I still don’t know if people would stand there.”',
+        'He is pleased with the bus getting through, but he has not decided that the stop is finished. He places the card beside the model rather than attaching it.',
+        'Kabir looks at the time and says he wants to leave the town on the table until dinner. He moves the bus away from the edge so nobody knocks it down, then leaves the model where he can see it.',
+        'I ask if I can look at the stop again. “You can. Don’t move it.”',
+        'I look without touching. The small card is simple, and the sign is slightly crooked. Kabir does not seem bothered by that. He has found a way to keep testing the position without pretending the answer is final.',
+        '“Maybe tomorrow I’ll make another one.”',
+        'He says it as though that is the best part. The model can change because he is still thinking about it. Nobody has asked him to finish it for the adults.'
+      ].join('\\n\\n'),
+      choices: [{
+        label: 'Continue.',
+        response: 'Kabir keeps the stop loose so he can move it again. The model remains his to change.',
+        effects: []
+      }]
+    };
+  }
+
+  if (
     week !== 3 ||
     day !== 'WEDNESDAY' ||
     period !== 'EVENING' ||
@@ -183,9 +235,9 @@ export function getKabirMainlineEvent(
   };
 }
 
-export function getKabirArcEvent(day: WorldDay, period: WorldPeriod, locationId: LocationId, flags: string[]): CharacterArcEvent | null {
+export function getKabirArcEvent(day: WorldDay, period: WorldPeriod, locationId: LocationId, flags: string[], week = 1): CharacterArcEvent | null {
   const key: YouthKey = 'kabir-shetty';
-  if (has(flags, 'c2-20-missed')) return null;
+  if (has(flags, 'c2-20-missed') && week < 4) return null;
   if (!has(flags, 'met-kabir')) {
     if (day !== 'SATURDAY' || period !== 'AFTERNOON' || locationId !== 'shetty-home') return null;
     return event('kabir-first-meeting', key, 'Kabir', 'The town made of cardboard', 'shetty-home', 'met-kabir',
@@ -365,9 +417,9 @@ export function getTaraArcEvent(day: WorldDay, period: WorldPeriod, locationId: 
   return null;
 }
 
-export function getYouthCharacterArcEvent(day: WorldDay, period: WorldPeriod, locationId: LocationId, flags: string[]): CharacterArcEvent | null {
+export function getYouthCharacterArcEvent(day: WorldDay, period: WorldPeriod, locationId: LocationId, flags: string[], week = 1): CharacterArcEvent | null {
   return getIshaArcEvent(day, period, locationId, flags)
-    ?? getKabirArcEvent(day, period, locationId, flags)
+    ?? getKabirArcEvent(day, period, locationId, flags, week)
     ?? getTaraArcEvent(day, period, locationId, flags)
     ?? getRohanArcEvent(day, period, locationId, flags);
 }
