@@ -1963,3 +1963,8 @@ The Monday 22 June noticeboard scene was describing the temporary trial as alrea
 ## C2-22 planned-trial notice chronology — 29 December 2026
 
 The Thursday 25 June noticeboard scene also described the shared-space trial as already underway, two days before C2-12's Saturday 27 June trial. The notice now labels it as a proposed trial planned for 27 June, describes the marked route as something the trial will test, and keeps the Isha-present and Candy-only readings in future/planned tense. Added a regression assertion. No route, choice, flag, schedule or runtime change. Exact-head CI remains pending.
+
+
+## C2-36 day-before-trial tense correction — 29 December 2026
+
+The Friday 26 June preparation scene now consistently states that the residents will try the temporary arrangement the following day, Saturday 27 June. The notice, passer-by exchange and Candy's understanding no longer imply that the trial is already underway. Added a regression assertion. No route, choice, flag, schedule or runtime change. Exact-head CI remains pending.
