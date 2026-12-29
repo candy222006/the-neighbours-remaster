@@ -30,7 +30,7 @@ export function getCharacterArcEvent(
     ?? getDevikaChapterTwoEvent(day, period, locationId, flags, week)
     ?? getDevikaExceptionEvent(day, period, locationId, flags, week)
     ?? getKabirMainlineEvent(day, period, locationId, flags, week)
-    ?? getYouthCharacterArcEvent(day, period, locationId, flags)
+    ?? getYouthCharacterArcEvent(day, period, locationId, flags, week)
     ?? getIshaChapterTwoEvent(day, period, locationId, flags, week)
     ?? getTaraChapterTwoEvent(day, period, locationId, flags, week)
     ?? getKabirChapterTwoEvent(day, period, locationId, flags, week)
