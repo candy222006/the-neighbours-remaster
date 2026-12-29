@@ -177,11 +177,15 @@ test("runtime C2-14 waits until after C2-84 on Monday 6 July", async () => {
   const close = module.getChapterTwoCloseEvent;
   assert.equal(close(20, []), null, "29 June must not close the three-week chapter");
   assert.equal(close(27, []), null, "the close must not pre-empt 5 July");
-  const event = close(28, []);
-  assert.ok(event, "6 July date-boundary close should be available after C2-84");
-  assert.equal(event.id, "chapter-two-date-boundary-close");
-  assert.match(event.text, /^Monday, 6 July\./);
-  assert.equal(close(28, ["chapter-two-complete"]), null, "completed chapters must not reopen the close");
+  assert.equal(close(28, []), null, "6 July must not close before C2-84 or its morning window");
+  const attended = close(28, ["c2-84-complete"]);
+  assert.ok(attended, "C2-14 should follow an attended C2-84 on 6 July");
+  assert.equal(attended.id, "chapter-two-date-boundary-close");
+  assert.match(attended.text, /^Monday, 6 July\./);
+  const missed = close(29, []);
+  assert.ok(missed, "a missed C2-84 should close after its morning window has passed");
+  assert.match(missed.text, /^Monday, 6 July\./);
+  assert.equal(close(29, ["chapter-two-complete"]), null, "completed chapters must not reopen the close");
 });
 
 
