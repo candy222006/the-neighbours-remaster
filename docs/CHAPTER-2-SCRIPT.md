@@ -1631,17 +1631,17 @@ It is a small change, but it is mine. Nobody has asked me to unpack everything, 
 
 A draft notice is pinned to the existing board at eye level. It has a large heading, a simple diagram and three short lines.
 
-*Shared square — temporary layout trial.*
+*Shared square — proposed temporary layout trial (Saturday 27 June).*
 
-- The bench may be moved during the trial.
-- Keep the marked walking route clear.
+- The bench may be moved during the planned trial.
+- The trial will test whether the marked walking route stays clear.
 - No permanent arrangement has been decided.
 
 A short wording note from Devika is clipped beneath the draft. It says the wording was sent for checking while the layout is still easy to change, and contains two versions of one sentence.
 
 *Residents will keep the square clear and make sure the shared area is maintained.*
 
-*Please keep the marked walking route clear. People may pause beside the bench when doing so does not block the route. The residents have not yet agreed a contact route for maintenance concerns. No resident is expected to carry out repairs.*
+*During the trial, please keep the marked walking route clear. People may pause beside the bench when doing so does not block the route. The residents have not yet agreed a contact route for maintenance concerns. No resident is expected to carry out repairs.*
 
 **C2-43 wording callback — use exactly one path if Candy attended C2-43; otherwise omit this block:**
 - **If Candy asked to keep the exception visible:** The note carries the unavailability sentence in the main text, not in a footnote. I recognise the point we discussed: someone who cannot attend a future voluntary arrangement should not have to ask permission to be treated as unavailable.
@@ -1663,7 +1663,7 @@ She turns the notice towards me.
 
 **ISHA:** Read it as if you have never heard anyone talk about the square.
 
-I understand that something temporary is happening. I do not know where the marked route begins, who decided to move the bench, or how long the trial will last. I also do not know where I should take a concern if I have one.
+I understand that a temporary trial is being planned. I do not know where the marked route begins, who decided to move the bench, or how long the trial will last. I also do not know where I should take a concern if I have one.
 
 Isha watches me scan the page.
 
@@ -1707,17 +1707,17 @@ She leaves the revised draft for the residents to review. She does not present i
 
 **ISHA:** The page should help someone understand where things stand. It doesn't have to pretend every question has an answer.
 
-The person arriving late has not been asked to catch up on every conversation. They can understand that a temporary layout is being tested, what the visible change is, and which details are still awaiting a decision.
+The person arriving late has not been asked to catch up on every conversation. They can understand that a temporary layout is planned for testing, what the proposed change is, and which details are still awaiting a decision.
 
 **CANDY-ONLY FALLBACK — use only if Isha is unknown or not present; skip the Isha-present route above:**
 
-The draft is pinned at eye level. I read the heading first: *Shared square — temporary layout trial.* The three points explain that the bench may be moved during the trial, the marked walking route should remain clear, and no permanent arrangement has been decided.
+The draft is pinned at eye level. I read the heading first: *Shared square — proposed temporary layout trial (Saturday 27 June).* The three points explain that the bench may be moved during the planned trial, the trial will test whether the marked walking route stays clear, and no permanent arrangement has been decided.
 
 The diagram is small, but it gives me enough to understand which part of the square is being discussed. A line beneath it says that residents are still deciding how comments can be received. There is no name or number. The notice does not pretend that a contact route exists when one has not been agreed.
 
 I read the wording about maintenance. It asks people to keep the walking route clear, but it does not say that every household has accepted a rota or that someone who notices a problem must repair it. The distinction matters. A person can understand what is being tried without being handed a responsibility that was never discussed.
 
-I step back towards the path and look at the page from the distance where someone might notice it while passing. The heading is clear. The smaller details take longer, but the temporary status is visible before the rest. It is not a complete record of the conversations that led here, and it does not need to be. It tells someone arriving late what is happening now and what remains undecided.
+I step back towards the path and look at the page from the distance where someone might notice it while passing. The heading is clear. The smaller details take longer, but the temporary status is visible before the rest. It is not a complete record of the conversations that led here, and it does not need to be. It tells someone arriving late what is planned and what remains undecided.
 
 I leave the notice where it is. I do not know who prepared the draft, and I have not been asked to explain it to anyone else. I can read it, understand the limits of the trial and continue with my day.
 
