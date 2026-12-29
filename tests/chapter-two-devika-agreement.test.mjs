@@ -82,37 +82,34 @@ test('Devika’s later tea and market arc stages remain reachable after a Saturd
   );
 });
 
-test('C2-06 appears at Devika’s home after either first-meeting route and can be recovered later', async () => {
+test('C2-43 replaces the old C2-06 and C2-11 Devika encounters', async () => {
   const arc = await loadModule('src/story/arcs/devika.ts');
-  const folderRoute = arc.getDevikaChapterTwoEvent('TUESDAY', 'EVENING', 'devika-home', ['met-devika', 'returned-devika-folder'], 2);
-  const alternateRoute = arc.getDevikaChapterTwoEvent('THURSDAY', 'EVENING', 'devika-home', ['met-devika'], 2);
-  assert.ok(folderRoute);
-  assert.ok(alternateRoute);
-  assert.equal(folderRoute.id, 'c2-devika-agreement');
-  assert.equal(alternateRoute.id, 'c2-devika-agreement');
-  assert.equal(arc.getDevikaChapterTwoEvent('TUESDAY', 'EVENING', 'devika-home', [], 2), null);
-  assert.equal(arc.getDevikaChapterTwoEvent('MONDAY', 'EVENING', 'devika-home', ['met-devika'], 2), null);
-  assert.equal(arc.getDevikaChapterTwoEvent('TUESDAY', 'EVENING', 'devika-home', ['met-devika', 'c2-devika-agreement-complete'], 2), null);
+  const event = arc.getDevikaMainlineEvent('THURSDAY', 'EVENING', 'devika-home', ['met-devika'], 2);
+  assert.ok(event);
+  assert.equal(event.id, 'c2-43-devika-agreement-boundary');
+  assert.equal(event.completeFlag, 'c2-43-complete');
+  assert.equal(event.choices.length, 4);
+  assert.equal(arc.getDevikaMainlineEvent('THURSDAY', 'EVENING', 'devika-home', [], 2), null);
+  assert.equal(arc.getDevikaMainlineEvent('THURSDAY', 'EVENING', 'devika-home', ['met-devika', 'c2-43-missed'], 2), null);
+
+  assert.equal(
+    arc.getDevikaChapterTwoEvent('TUESDAY', 'EVENING', 'devika-home', ['met-devika'], 2),
+    null,
+    'the old C2-06 Tuesday slot is consolidated into C2-43'
+  );
+  assert.equal(
+    arc.getDevikaExceptionEvent('THURSDAY', 'EVENING', 'devika-home',
+      ['met-devika', 'c2-devika-agreement-complete', 'c2-devika-exception-complete'], 3),
+    null,
+    'the old C2-11 exception scene is consolidated into C2-43'
+  );
 });
 
-test('Devika’s agreement conversation adapts to the folder route and earlier boundary choices', async () => {
-  const arc = await loadModule('src/story/arcs/devika.ts');
-  const alternate = arc.getDevikaChapterTwoEvent('TUESDAY', 'EVENING', 'devika-home', ['met-devika'], 2);
-  const returned = arc.getDevikaChapterTwoEvent('TUESDAY', 'EVENING', 'devika-home', ['met-devika', 'returned-devika-folder'], 2);
-  const crossed = arc.getDevikaChapterTwoEvent('TUESDAY', 'EVENING', 'devika-home', ['met-devika', 'devika-arc-crossed-boundary'], 2);
-  const repaired = arc.getDevikaChapterTwoEvent('TUESDAY', 'EVENING', 'devika-home', ['met-devika', 'devika-arc-crossed-boundary', 'devika-arc-apologised'], 2);
-
-  assert.doesNotMatch(alternate.text, /folder I returned/);
-  assert.match(returned.text, /folder I returned/);
-  assert.match(crossed.text, /keeps the conversation formal/);
-  assert.match(repaired.text, /turns the tablet towards me/);
-});
-
-test('Devika’s three agreement choices store separate memories and non-romantic outcomes', async () => {
+test('C2-43 four choices store distinct memories and non-romantic outcomes', async () => {
   const arc = await loadModule('src/story/arcs/devika.ts');
   const progression = await loadModule('src/story/progression.ts');
-  const event = arc.getDevikaChapterTwoEvent('TUESDAY', 'EVENING', 'devika-home', ['met-devika'], 2);
-  const expected = ['c2-devika-clear', 'c2-devika-sequence', 'c2-devika-plain'];
+  const event = arc.getDevikaMainlineEvent('THURSDAY', 'EVENING', 'devika-home', ['met-devika'], 2);
+  const expected = ['c2-devika-clear', 'c2-devika-sequence', 'c2-devika-plain', 'c2-devika-task-swap'];
 
   for (const [index, choice] of event.choices.entries()) {
     const state = {
@@ -122,13 +119,19 @@ test('Devika’s three agreement choices store separate memories and non-romanti
     };
     progression.applyChoiceEffects(state, choice.effects);
     assert.ok(state.flags.includes(expected[index]));
+    assert.ok(state.flags.includes('c2-devika-agreement-complete'));
+    assert.ok(state.flags.includes('c2-devika-exception-complete'));
     assert.equal(state.memories.devika.length, 1);
     assert.equal(state.relationships.devika.chemistry, 0);
     assert.equal(state.relationships.devika.affection, 0);
   }
 });
 
-test('the integrated resolver exposes C2-06 after Devika’s existing arc and the real home schedule', async () => {
+test('the integrated resolver exposes C2-43 on Devika’s real Thursday home schedule', async () => {
+  const world = await loadModule('src/world/daily-loop.ts');
+  const people = world.peopleAt('THURSDAY', 'EVENING', 'devika-home', ['met-devika'], 10);
+  assert.ok(people.some(person => person.id === 'devika' && person.status === 'around'));
+
   const arcs = await loadModuleGraph('src/story/arcs/index.ts');
   const keys = [
     'ananya', 'meera', 'devika', 'isha-shetty', 'kabir-shetty',
@@ -137,7 +140,7 @@ test('the integrated resolver exposes C2-06 after Devika’s existing arc and th
     'nandini', 'arjun', 'ajja', 'ajji'
   ];
   const relationships = Object.fromEntries(keys.map(key => [key, { ...stats }]));
-  const event = arcs.getCharacterArcEvent('TUESDAY', 'EVENING', 'devika-home', ['met-devika'], relationships, 2);
+  const event = arcs.getCharacterArcEvent('THURSDAY', 'EVENING', 'devika-home', ['met-devika'], relationships, 2);
   assert.ok(event);
-  assert.equal(event.id, 'c2-devika-agreement');
+  assert.equal(event.id, 'c2-43-devika-agreement-boundary');
 });
