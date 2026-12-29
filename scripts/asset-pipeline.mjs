@@ -51,6 +51,7 @@ export async function convertRuntimeAssetToWebp(assetsRoot, inputPath, outputPat
   const { input, output } = resolveWebpTarget(assetsRoot, inputPath, outputPath);
   const existing = await stat(output).catch(() => null);
   if (existing) throw new Error('Output already exists; choose a new path. Source assets are never overwritten.');
+  await mkdir(path.dirname(output), { recursive: true });
   const result = spawnSync('cwebp', ['-q', '82', '-m', '6', input, '-o', output], { stdio: 'inherit' });
   if (result.error?.code === 'ENOENT') throw new Error('cwebp is not installed. Install the WebP tools package before converting assets.');
   if (result.status !== 0) throw new Error('cwebp failed with exit code ' + result.status + '.');

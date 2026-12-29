@@ -2683,6 +2683,7 @@ function loadUserSettings(): void {
 }
 
 function saveUserSettings(): void {
+  if (devSandboxActive) return;
   try {
     localStorage.setItem(SETTINGS_KEY, JSON.stringify({ textScale, textSpeed, skipReadText }));
   } catch {
@@ -7989,6 +7990,7 @@ if (import.meta.env.DEV) {
       activeNeighbourVisit = null;
       devSandboxActive = true;
       $('#title-screen').hidden = true;
+      $('#home-exploration-modal').hidden = true;
       if (state.mode === 'free-roam') showDailyLife();
       else {
         $('#daily-life-screen').hidden = true;
@@ -8003,8 +8005,13 @@ if (import.meta.env.DEV) {
       activeNeighbourVisit = devOriginalNeighbourVisit;
       devOriginalState = null;
       devOriginalNeighbourVisit = null;
-      if (state.mode === 'free-roam') showDailyLife();
-      else {
+      if (state.mode === 'free-roam') {
+        showDailyLife();
+        if (activeNeighbourVisit) {
+          renderHomeExploration();
+          $('#home-exploration-modal').hidden = false;
+        }
+      } else {
         $('#daily-life-screen').hidden = true;
         $('#dialogue-wrap').hidden = false;
         render();

@@ -1,31 +1,32 @@
 # Current handoff — 30 December 2026
 
 ## Active task
-Implement the agreed development-workflow upgrade on `avi/development-workflow-upgrade`.
+Implement and verify the agreed development-workflow upgrade on `avi/development-workflow-upgrade`.
 
 ## Exact repository state
 - Base: `main` at `d7bab6e959948b33e51046a4e3594e498b07b05b`.
-- Latest branch head before this task: `21878dee9fde03972df693a75fbe1bff4ce42903`.
+- Latest branch head before this update: `3700e05e3a452eada75a585b5e8f0865f477ba96`.
 - Draft PR #401: https://github.com/candy222006/the-neighbours-remaster/pull/401
 
 ## Completed
-- Workflow rules, three-strike stop policy, merge safety and 50-line handoff format documented.
-- Previous long handoff preserved in `CHATGPT-HANDOFF-ARCHIVE-2026-12-30.md`.
-- Chapter One graph linter, focused unit tests and CI step added.
-- Reversible development-only Dev Drawer added: F2 opens a temporary sandbox for scene jump, day/period, relationship and flag inspection/editing. Sandbox save calls are suppressed and closing restores the original state.
-- Runtime asset manifest/WebP helper and Android WebView acceptance checklist are being added on this branch only.
+- Workflow rules, three-strike stop policy, pre-merge safety and concise handoff format documented; prior handoff archived.
+- Runtime Chapter One graph linter and unit tests added; external resolver entry points are accounted for.
+- F2 developer drawer added for scene jump, day/period, relationship dimensions and flag inspection/editing.
+- Developer session runs on a reversible in-memory clone; save and settings writes are suppressed; closing restores the original state, including an active neighbour-home visit.
+- Runtime asset manifest, freshness check and one-file-at-a-time WebP helper added.
+- Android WebView acceptance checklist added; wrapper/device testing remains a future gate.
 
 ## Verification
-- GitHub Actions has not yet returned a workflow run for the current branch commits.
-- No local npm test, typecheck or production build is claimed.
+- Verify run #52628099032 passed on commit `bf1994bda05e92e73309f0b9fd9e85198e58f56e`: graph lint, asset manifest check, full tests, TypeScript and production build.
+- Production-bundle leak check was added after that run; exact latest-head verification is pending.
 - No Android wrapper, APK install or device test is claimed.
 
 ## Boundaries
 - Chapter One PR #371 and Chapter Two PR #283 remain untouched, open and draft.
-- Version 1 remains Chapters One and Two only. No story editing, Chapter Three, free-roam expansion or APK work during this technical task.
-- After this branch is verified and reviewed, resume the two chapter gates; do not merge this PR without the user's approval.
+- Version 1 remains Chapters One and Two only. No story edits, Chapter Three, free-roam expansion or APK work during this technical task.
+- Do not merge PR #401 without the user's approval.
 
 ## Next
-1. Finish asset manifest/check and Android smoke-test documentation.
-2. Run exact-head CI; address issues under the three-strike rule.
-3. Confirm production bundle excludes the Dev Drawer and sandbox writes never touch saves.
+1. Run exact-head CI including the production-bundle leak check.
+2. Review any failures under the three-strike rule and update this handoff.
+3. Once verified, hand back to Chapter One/Two story completion.

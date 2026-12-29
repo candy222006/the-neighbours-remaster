@@ -37,6 +37,24 @@ npm run build
 npm run preview
 ```
 
+
+## Developer workflow tools
+
+In a Vite development session, press **F2** during gameplay to open the reversible developer sandbox. It can jump to runtime scenes, set the in-game day/period, inspect or edit relationship dimensions, and toggle story flags. Closing it restores the original session; sandbox changes are never written to save slots or settings. The drawer is removed from production builds and CI checks for leaks.
+
+Useful checks:
+
+```bash
+npm run lint:story-graph
+npm test
+npm run typecheck
+npm run build
+npm run verify:production-bundle
+npm run assets:check
+```
+
+To regenerate the runtime asset manifest after adding/removing files, run `npm run assets:manifest`. To convert one approved raster file, run `npm run assets:webp -- path/to/source.png` (requires `cwebp`); source files are never overwritten. See [the development workflow](docs/DEVELOPMENT-WORKFLOW.md) and [Android smoke-test gate](android/WEBVIEW-SMOKE-TEST.md).
+
 ## Current implementation
 
 The playable story follows Candy's first week in town, Monday through Sunday. Chapter One is a self-contained seven-day arc; Chapter Two begins only after Chapter One is complete. Its current systems include:
