@@ -1,3 +1,13 @@
+## Latest Chapter Two runtime verification — 30 December 2026
+
+- PR #283 remains open, draft and unmerged. Source/test head `e53c3b525437818bda19a4ed191cd604e4e7318c` passed Verify #3618 (**617/617 tests**, story/relationship validation, TypeScript and Vite build). Documentation head `8a70bedb93d684366b960a5f01f2da97cd7fdc79` passed Verify #3620 with the same **617/617** checks.
+- Four new mainline scenes (C2-20, C2-62, C2-78, C2-84) plus the C2-14 closing handoff are integrated. Seven of 61 required entries are runtime-connected; **54 remain screenplay-only**.
+- The route estimate remains 71,899 / 71,978 / 72,092 shortest/representative/longest player-facing words under full-attendance/full-cast assumptions. These are editorial counts, not playtime.
+- Chapter One PR #371 source/test head `67168c7da5e9e7a153323d3d16562f8e05f15cf8` passed Verify #3452. Timed story-only playthrough and fluent native-speaker review remain outstanding.
+- No merge/rebase, Chapter Three, unrelated gameplay integration, Android-device playtest or APK build is claimed.
+
+---
+
 ## C2-74 missed-C2-16 dialogue order corrected — 30 December 2026
 
 The missed-C2-16 path now places Shankar's introduction of Basavaraj before Basavaraj's ordinary greeting. The attended-C2-16 path keeps the familiar greeting. Basavaraj still introduces Shankar in the following exchange, so neither first-meeting state invents prior acquaintance or duplicates an introduction. The regression test checks the actual dialogue order, not merely the presence of the lines. No new flag, runtime behaviour, schedule or route is introduced.
@@ -10,7 +20,7 @@ C2-83 is available only after Candy has met Meera and completed C2-61's existing
 
 ---
 
-## Latest Chapter Two verification checkpoint — 30 December 2026
+## Earlier Chapter Two screenplay verification checkpoint — 30 December 2026
 
 PR #283 remains **open, draft and unmerged** on `avi/chapter-two-mainline-expansion-1`, based on `main` at `912dd4f2667a7a6112468115667c1c9915576d23`. The latest story/test head is `499f4958caa6a05925ed0a366b5ce750fd48ff5e`; Verify game **#3564 passed on that exact head** with **614/614 tests**, story/relationship validation, TypeScript checking and Vite production build. [Run #3564](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52611448159).
 
@@ -30,15 +40,14 @@ Chapter One PR #371 remains open, draft and unmerged at source/test head `67168c
 
 ---
 
-## Chapter Two resolver and date-boundary review — 29 December 2026
+## Chapter Two runtime integration checkpoint — 30 December 2026
 
-- Read-only review completed against the current Chapter Two runtime resolver, daily schedules, C2-01/C2-12 shared-space events, all six C2-13 callback families, C2-14 close helper, and their focused tests. No runtime source or gameplay-system files were changed.
-- Resolver priority is explicit: existing Ananya/Meera/Devika arcs and romance stages resolve first; then Devika's Chapter Two events; youth arcs and Isha/Tara/Kabir/Rohan Chapter Two events; grandparent arcs and Ajji's cuttings; shared-space opening/trial; Shetty household events; and finally C2-13 callbacks. The final callback position prevents it from displacing unfinished personal or household arcs. Focused tests exercise the priority and one-shot behavior.
-- C2-01 and C2-12 remain the only existing shared-space mainline runtime anchors. The C2-02–C2-11 encounters and C2-13 are optional one-shot runtime arcs/callbacks. Their windows and flags are not the same thing as the 61-entry expanded screenplay sequence; similar topics must not be counted as implemented mainline scenes or scheduled twice.
-- **Confirmed C2-14 integration mismatch for the later systems pass:** `src/main.ts` checks `getChapterTwoCloseEvent(state.world.dayIndex, state.flags)` before the remaining free-roam event/festival presentation and opens it with `advanceTime=false`. The helper currently returns when `dayIndex > 20`; with the world starting at dayIndex 0 on Monday and advancing once per day, that is Monday 6 July 2026. However, its comment and opening sentence still say the old two-week boundary (Sunday 28 June / Monday 29 June). The numeric threshold aligns with the expanded three-week date, but the displayed date is stale.
-- The screenplay places C2-84 on Monday 6 July morning and C2-14 later that morning. C2-84 is still screenplay-only, so the current early free-roam close check has no C2-84 completion gate and can open at the start of that date before the intended C2-84 beat. **Do not patch this by moving the date threshold alone.** During the later runtime integration, C2-84 must be implemented/represented and the C2-14 trigger must be gated to occur after its completion, while retaining the no-extra-time behavior. Update the stale comment, close text and test name/expectations at the same time.
-- The date-boundary issue is recorded as a deferred integration blocker, not a Chapter Two screenplay continuity failure. No new runtime scenes, flags, schedules or systems are authorised by this read-only audit.
-- Both latest PR heads remain open/draft/unmerged and passed exact-head Verify: Chapter One PR #371 head `4701f2797c9c31aa6b05796cbfb86d5915d479cd` / run #3440; Chapter Two PR #283 head `b7901cf81863b73b7d50535a2fb8562f64fdc387` / run #3446. No timed story-only playthrough, Android-device test or APK build is claimed.
+- C2-20, C2-62, C2-78 and C2-84 are now connected to the runtime, with C2-14's final date-boundary close and attendance-gated book callback. C2-20 requires Kabir and Kiran to be present and introduces either when needed; its missed window is tracked and recovers through the existing first-meeting event before C2-78 in the same afternoon.
+- C2-62 is gated on C2-20 completion and records the book's move from the bag to the drawer. C2-84 uses that state to preserve the attended/missed callback. C2-14 follows C2-84 when attended or the final morning window when missed.
+- Verify game **#3618 passed** on source/test head `e53c3b525437818bda19a4ed191cd604e4e7318c`: **617/617 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3618](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52616230601).
+- Verify game **#3620 passed** on documentation head `8a70bedb93d684366b960a5f01f2da97cd7fdc79`: **617/617 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3620](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52616394846).
+- Seven of the 61 required mainline entries are connected to runtime; the other **54 remain screenplay-only**. This does not establish complete Chapter Two runtime coverage, manual playability or measured playtime. PR #283 remains open/draft/unmerged.
+
 
 ---
 
