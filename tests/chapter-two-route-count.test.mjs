@@ -498,3 +498,14 @@ test("C2-12 single-resident route does not invent a second resident or a group d
   assert.ok(!scene.includes("The group agrees that these are two different questions"));
   assert.ok(!scene.includes("The residents look at the square again"));
 });
+
+
+test("C2-16 properly introduces Basavaraj before C2-74's missed-scene recovery", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene16 = sceneById(screenplay, "16");
+  const scene74 = sceneById(screenplay, "74");
+  assert.ok(scene16.includes("**BASAVARAJ:** I'm Basavaraj. I drive an auto around town. I stop here for tea between trips."));
+  assert.ok(scene74.includes("If Candy missed C2-16, Shankar introduces Basavaraj"));
+  assert.ok(scene74.includes("Do not imply prior acquaintance"));
+  assert.ok(scene74.includes("no new persistent flag is required"));
+});
