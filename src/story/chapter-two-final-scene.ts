@@ -71,8 +71,8 @@ export function getChapterTwoFinalSceneEvent(
     completeFlag: 'c2-84-complete',
     text,
     choices: [{
-      label: 'Leave the book where I can reach it.',
-      response: 'I leave the bookmark where it is and let the next page wait. The book has a place now; I do not need to decide anything else today.',
+      label: 'Continue.',
+      response: 'The book is on the shelf, and the next page can wait. I do not need to decide anything else today.',
       flag: 'c2-84-book-shelved'
     }]
   };
