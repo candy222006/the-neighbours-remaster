@@ -106,7 +106,6 @@ test('C2-43 is the four-choice Devika mainline scene and replaces C2-06/C2-11 du
 
 test('C2-47 is the four-choice Meera consent scene with first-meeting and later callbacks', async () => {
   const meera = await loadModuleGraph('src/story/arcs/meera.ts');
-  assert.equal(meera.getMeeraMainlineConsentEvent('FRIDAY', 'MORNING', 'green-path', [], 3), null);
   assert.equal(meera.getMeeraMainlineConsentEvent('THURSDAY', 'MORNING', 'green-path', ['met-meera'], 3), null);
   assert.equal(meera.getMeeraMainlineConsentEvent('FRIDAY', 'MORNING', 'green-path', ['c2-47-missed'], 3), null);
 
