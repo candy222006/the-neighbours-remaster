@@ -668,7 +668,7 @@ test("C2-01 single-resident path never invents absent neighbours or group agreem
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const scene = sceneById(screenplay, "01");
   assert.ok(scene.includes("If exactly one eligible resident is present, that person describes only their own observation"));
-  assert.ok(scene.includes("**If two or more eligible residents led the scene:**"));
+  assert.ok(scene.includes("**If two or more eligible residents were present:**"));
   assert.ok(scene.includes("**If exactly one eligible resident led the scene:**"));
   assert.ok(scene.includes("The resident does not refer to absent neighbours as if they had spoken, agreed or compared views."));
   assert.ok(scene.includes("This is an agreement among those present only; it does not stand in for an absent resident's view."));
