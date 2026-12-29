@@ -528,12 +528,14 @@ test('missed first-meeting recoveries hand off to each neighbour’s next schedu
     },
     {
       name: 'Meera',
-      selector: meera.getMeeraArcEvent,
+      selector: (day, period, location, flags, _stats, week) =>
+        meera.getMeeraMainlineConsentEvent(day, period, location, flags, week),
       flags: ['met-meera', 'meera-arc-1-complete'],
-      day: 'TUESDAY',
-      period: 'EVENING',
-      location: 'tea',
-      expected: 'meera-arc-consent'
+      day: 'FRIDAY',
+      period: 'MORNING',
+      location: 'green-path',
+      week: 3,
+      expected: 'c2-47-meera-photo-consent'
     },
     {
       name: 'Devika',
@@ -553,7 +555,7 @@ test('missed first-meeting recoveries hand off to each neighbour’s next schedu
       followup.location,
       followup.flags,
       stats,
-      2
+      followup.week ?? 2
     );
     assert.ok(event, followup.name + ' should continue after the missed first-meeting recovery');
     assert.equal(event.id, followup.expected);
