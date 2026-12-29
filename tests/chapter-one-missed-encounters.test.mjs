@@ -306,15 +306,16 @@ test('Wednesday evening only offers the Meera conversation after Candy meets her
   assert.match(chapterOneStory['wednesday-homecoming'].text, /back gate has started catching/i);
   assert.doesNotMatch(chapterOneStory['wednesday-homecoming'].text, /path bending towards the flowering hedge|traffic fades behind the trees|noticed how people use the path at different times/i);
   assert.doesNotMatch(chapterOneStory['wednesday-homecoming'].text, /Meera|woman with a camera|photographer|watercourse|dog walker|children arguing/i);
-  assert.match(chapterOneStory['wednesday-evening-places'].text, /route back towards the residential edge and the green strip behind the houses/i);
+  assert.match(chapterOneStory['wednesday-evening-places'].text, /describe the route I took and the small details that stayed with me/i);
 });
 
 
-test('Wednesday evening summaries do not assume the optional square route was taken', () => {
+test('Wednesday evening summaries stay accurate across both morning routes', () => {
   const places = chapterOneStory['wednesday-evening-places'].text;
   const meera = chapterOneStory['wednesday-evening-detail'].text;
-  assert.match(places, /route back towards the residential edge and the green strip behind the houses/i);
-  assert.doesNotMatch(places, /watercourse|small square/i);
+  assert.match(places, /describe the route I took and the small details that stayed with me/i);
+  assert.match(places, /main road is busiest before lunch/i);
+  assert.doesNotMatch(places, /green strip behind the houses|flowering hedge|traffic faded|small square/i);
   assert.match(meera, /describe the walk and the route back towards the main road/i);
   assert.doesNotMatch(meera, /describe the path and the square/i);
   assert.match(meera, /I mention the photographer near the hedge/i);
