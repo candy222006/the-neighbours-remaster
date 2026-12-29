@@ -299,7 +299,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Sun 28 Jun, evening | C2-32 | Grandparents' veranda; Ajja and Ajji | Ordinary household close; preserve both grandparents' independent routines. |
 | Mon 29 Jun, morning | C2-75 | Grandparents' kitchen; Candy and Ajji | Quiet shared breakfast, not a chore or cooking tutorial. |
 | Mon 29 Jun, afternoon | C2-66 | Town square; Candy; eligible known residents only if present | First ordinary follow-through to the residents' own next step after considering Candy's relayed observation; use one matching outcome and preserve its provisional status. |
-| Mon 29 Jun, evening | C2-80 | Shetty home; Candy and Kiran | The paving report is acknowledged but not assessed; no repair or professional conclusion is invented. |
+| Mon 29 Jun, evening | C2-80 | Shetty home; Candy and Kiran | Conditional on the existing `c2-kiran-repair-complete` household event having run in an earlier valid window; otherwise omit C2-80 and its C2-14 callback. The report is acknowledged but not assessed. |
 | Tue 30 Jun, morning | C2-74 | Old Junction tea stall; Candy, Basavaraj and Shankar | Shankar's retired-conductor perspective on waiting and public spaces; no route tutorial. |
 | Tue 30 Jun, evening | C2-57 | Grandparents' home; Lakshmi and Nandini by phone | Mainline family conversation about the longer stay; distinct from optional multi-stage calls, no visit date promised. |
 | Tue 30 Jun, night | C2-69 | Nayak home; Tara and Candy | Tara reports the group's shared transition solution; her creative arc resolves without a final performance claim. |

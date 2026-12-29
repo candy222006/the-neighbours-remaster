@@ -667,3 +667,17 @@ test("Chapter Two dated route matrix matches every screenplay date and weekday",
     assert.equal(row.weekday, actualWeekday, "weekday does not match the 2026 calendar for C2-" + row.id);
   }
 });
+
+
+test("C2-80 full-attendance count assumes its existing Shetty household prerequisite", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const counter = readFileSync("scripts/count-chapter-two-route.mjs", "utf8");
+  const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
+  const scene = sceneById(screenplay, "80");
+  const closing = sceneById(screenplay, "14");
+  assert.ok(scene.includes("It may run only after the existing `c2-kiran-repair-complete` household event"));
+  assert.ok(scene.includes("if that higher-priority event is still pending, let it run and omit C2-80 and its C2-14 callback"));
+  assert.ok(closing.includes("**C2-80 paving-report callback — include only if Candy attended C2-80; otherwise omit this paragraph:**"));
+  assert.ok(counter.includes("C2-80 is counted only on the full-attendance route where the existing c2-kiran-repair-complete household event was completed"));
+  assert.match(matrix, /C2-80.*c2-kiran-repair-complete/);
+});
