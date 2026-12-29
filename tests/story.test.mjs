@@ -385,7 +385,7 @@ test('daily activities depend on the selected place and current time period', as
 
 test('Character story moments appear only at scheduled locations and persist their consequences', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  assert.match(main, /getCharacterArcEvent\(day, period, state\.world\.locationId, state\.flags, state\.relationships, state\.world\.week\)/);
+  assert.match(main, /getCharacterArcEvent\(day, period, state\.world\.locationId, arcFlags, state\.relationships, state\.world\.week\)/);
   assert.match(main, /const arcCandidate = getCharacterArcEvent/);
   assert.match(main, /id="character-arc-modal"/);
   assert.match(main, /applyChoiceEffects\(state, choice\.effects\)/);
