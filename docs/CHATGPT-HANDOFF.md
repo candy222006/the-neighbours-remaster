@@ -3384,3 +3384,8 @@ A final read of the shared-space opening and trial found named resident contribu
 ## C2-25 pre-trial chronology checkpoint — 29 December 2026
 
 The 22 June noticeboard scene had described the temporary trial as active even though C2-12's trial is dated 27 June and C2-01 leaves it at proposal/discussion stage. C2-25 now says the trial is proposed and has not started; the note, notice, passer-by exchange and closing language are aligned. A regression test was added to guard the pre-trial wording and later C2-12 date. Narrative audit synchronized. Latest screenplay/test head: `73aab3001fb7cbb6e7a4008178db1d2ed30c2a7e`. Exact-head CI remains pending. No route, choice, flag, schedule, runtime or intended word-count change.
+
+
+## C2-22 notice chronology checkpoint — 29 December 2026
+
+The Thursday 25 June noticeboard scene also treated the shared-space trial as already underway, despite C2-12's Saturday 27 June trial date. C2-22 now labels the notice as a proposed trial planned for 27 June, keeps the route test in future tense, and aligns both Isha-present and Candy-only versions. Regression assertion and narrative audit added. Latest screenplay/test head: `263ce55d75ed5a3fbea75f07fa125eeb80565d22`. Exact-head CI remains pending. No route, choice, flag, schedule or runtime change.
