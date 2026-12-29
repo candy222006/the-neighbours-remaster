@@ -6999,9 +6999,9 @@ If I shared breakfast with Ajji, I remember the first uneven piece she made for 
 
 If I spent the morning at Corner Café, I remember taking a quiet pause between errands. Nikhil let me settle without turning the visit into an appointment or asking me to join a plan. The café carried on around me, and I left with no new obligation.
 
-**C2-84 book-shelf callback — include only if Candy attended C2-84; otherwise omit this paragraph:**
+**C2-84 book-shelf callback:**
 
-If I moved the book onto the shelf, I remember that I had not finished it and did not need to finish it that morning. It was a small choice to make room for something I wanted to keep reading, not a promise to stay.
+The book is on the shelf now. I had not finished it, and I did not need to finish it that morning. It was a small choice to make room for something I wanted to keep reading, not a promise to stay.
 
 **C2-76 Sahana Pharmacy callback — include only if Candy attended C2-76; otherwise omit this paragraph:**
 
