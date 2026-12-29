@@ -1,10 +1,16 @@
+## Chapter Two chronological route reconciliation — 29 December 2026
+
+A fresh comparison of the current screenplay headings and dated route matrix confirms 63 screenplay headings: 61 required entries plus optional C2-41 and C2-63. The route matrix has 63 dated rows: 61 required entries plus the optional C2-28 morning observation and C2-41 alternate. C2-63 remains optional and unscheduled. The 61-entry route parser and all seven major choices pass the exact-head #3229 verification; current selected-path counts are 72,352 / 72,403 / 72,554. C2-46 remains Ananya's client-room follow-through from C2-51, not a shared-square scene. The earlier “62 mainline visit rows” wording was inaccurate and is corrected below.
+
+---
+
 ## C2-28 agency and route-map reconciliation — 29 December 2026
 
 - C2-28 now gives Candy a clear, informal way to pass one observation to the residents through the unnamed local user already present. The comment is one neighbour's view; residents compare it with their own notes and choose the next step. C2-66/C2-71/C2-14 preserve attended/missed knowledge. No new named NPC, formal contact route, ongoing duty or runtime state was added.
-- Reconciled the 63-row route matrix against the canonical screenplay chronology: all 62 mainline visit rows match exactly, with optional C2-41 kept separate. Corrected eight stale date/time entries and moved C2-14 to Monday 6 July, later morning. Added a regression comparison.
+- Reconciled the 63-row route matrix against the canonical screenplay chronology: **61 required entries plus two optional/alternate rows** (C2-28 morning and C2-41 alternate) match the screenplay's intended order. C2-63 remains optional and unscheduled. Corrected eight stale date/time entries and moved C2-14 to Monday 6 July, later morning. Added a regression comparison.
 - C2-43 explicitly retains the `met-devika` gate, with Chapter One PR #371's Wednesday 17 June evening recovery as the intended prior introduction. The C2-28 question now matches the four recommendation options.
-- Exact-head Verify #3221 passed on `ebe68a041b4b34c98414416f01ee348321fa9249`: **581/581 tests**, story/relationship validation, TypeScript and Vite production build. Route count: **72,352 shortest / 72,403 representative / 72,554 longest**. This is a selected-path editorial estimate, not measured playtime. Non-blocking bundle-size and Node/punycode deprecation warnings remain.
-- Feature-branch pushes now trigger the verification workflow. Chapter Two remains the only active story scope; no runtime integration, APK work or later-chapter work began.
+- The later exact-head Verify #3229 passed on `94cb9ed5e3e6ade5e8b4d0b7dfb9ba61b1c8f99d`: **582/582 tests**, story/relationship validation, TypeScript and Vite production build. Route count remains **72,352 shortest / 72,403 representative / 72,554 longest**. This is a selected-path editorial estimate, not measured playtime. Non-blocking bundle-size and Node/punycode deprecation warnings remain.
+- Feature-branch pushes trigger the verification workflow. Chapter Two remains the only active story scope; no runtime integration, APK work or later-chapter work began.
 
 ---
 
