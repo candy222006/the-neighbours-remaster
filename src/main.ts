@@ -15,6 +15,7 @@ import type { Beat, CharacterKey, RelationshipStats, SceneInteraction } from './
 import { applyChoiceEffects, getAvailableChoices } from './story/progression';
 import { getCharacterArcEvent } from './story/arcs';
 import { getChapterTwoCloseEvent } from './story/chapter-two-close';
+import { getChapterTwoFinalSceneEvent } from './story/chapter-two-final-scene';
 import { getFamilyCallArcEvent } from './story/arcs/family';
 import { getFamilyCheckIns, type FamilyCheckIn, type FamilyCheckInCharacter } from './story/family-checkins';
 import { getDailySocialExchange } from './world/social-dialogue';
@@ -2846,6 +2847,27 @@ function renderDailyLife(): void {
       }
     });
     activities.append(button);
+  }
+
+  const chapterTwoFinalScene = getChapterTwoFinalSceneEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags
+  );
+  if (chapterTwoFinalScene) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoFinalScene.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'A quiet personal moment at home.';
+    const cost = document.createElement('small');
+    cost.textContent = 'DOES NOT ADVANCE TIME';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoFinalScene, false));
+    activities.append(storyButton);
   }
 
   const people = $('#daily-people');
