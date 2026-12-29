@@ -46,16 +46,18 @@ test('C2-62 family midpoint records the book in the drawer before C2-84', async 
   const midpoint = await loadModuleGraph('src/story/chapter-two-family-midpoint.ts');
   assert.equal(midpoint.getChapterTwoFamilyMidpointEvent(15, 3, 'home', []), null);
   assert.equal(midpoint.getChapterTwoFamilyMidpointEvent(16, 2, 'home', []), null);
-  assert.equal(midpoint.getChapterTwoFamilyMidpointEvent(16, 3, 'market', []), null);
+  assert.equal(midpoint.getChapterTwoFamilyMidpointEvent(16, 3, 'market', ['c2-20-complete']), null);
+  assert.equal(midpoint.getChapterTwoFamilyMidpointEvent(16, 3, 'home', []), null,
+    'the family midpoint must not claim Candy saw Kabir’s model when C2-20 was missed');
 
-  const event = midpoint.getChapterTwoFamilyMidpointEvent(16, 3, 'home', []);
+  const event = midpoint.getChapterTwoFamilyMidpointEvent(16, 3, 'home', ['c2-20-complete']);
   assert.ok(event);
   assert.equal(event.completeFlag, 'c2-62-complete');
   assert.equal(event.choices.length, 1);
   assert.equal(event.choices[0].label, 'Continue.');
   assert.match(event.text, /I take the book out and put it in the drawer/);
   assert.match(event.text, /gravity assists/);
-  assert.equal(midpoint.getChapterTwoFamilyMidpointEvent(16, 3, 'home', ['c2-62-complete']), null);
+  assert.equal(midpoint.getChapterTwoFamilyMidpointEvent(16, 3, 'home', ['c2-20-complete', 'c2-62-complete']), null);
 
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(main, /getChapterTwoFamilyMidpointEvent\(/);
