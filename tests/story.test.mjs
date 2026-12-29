@@ -102,7 +102,7 @@ test('Each neighbour has a distinct optional Sunday personal follow-up', () => {
 
 test('Saturday family reflection stays specific instead of repeating the chapter’s settling-in advice', () => {
   const text = story['saturday-evening-home'].text;
-  assert.match(text, /only seen one busy morning/i);
+  assert.match(text, /the gathering was one busy morning/i);
   assert.match(text, /most days, everyone is doing their own thing/i);
   assert.doesNotMatch(text, /you don't have to know everyone in one day/i);
 });
