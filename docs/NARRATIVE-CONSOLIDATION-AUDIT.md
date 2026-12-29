@@ -1948,3 +1948,8 @@ Corrected the missed-C2-42 recovery line: Deepa now introduces herself as Deepa 
 - Exact-head Verify game **#3302 passed** on `0356c7a9ac584e6234416177fcb184f427b31298`: **598/598 tests**, story/relationship validation, TypeScript checking and Vite production build succeeded.
 - Full-attendance selected-path count remains **71,709 shortest / 71,782 representative / 71,902 longest** across 61 required entries and seven major choices. The 291-word shortfall from the 72,000-word editorial floor remains disclosed; no padding was added. This is an editorial estimate, not measured playtime.
 - No scene, choice, character, schedule, flag, location or system was added. PR #283 remains open, draft and unmerged.
+
+
+## C2-01 / C2-12 resident-attendance wording audit — 29 December 2026
+
+The final screenplay read found that the shared-space opening and trial still contained a few named actions/dialogue that could be read as unconditional despite their general attendance rules. C2-01 now explicitly gates Meera's photography contribution and Devika's notice-wording contribution, removes the unconditional Ananya attribution from the closing bench exchange, and makes the one-resident/no-resident comparison rule explicit. C2-12 now states that each resident's actions and dialogue require actual presence and prior acquaintance; absent viewpoints are not reassigned, one-resident paths remain self-contained, and no-resident paths contain no resident decision or unsupported Kiran handoff. Regression assertions were added for both scenes. These are screenplay/authoring corrections only; no route, choice, flag, schedule, runtime or word-count change is intended. Exact-head CI is pending.
