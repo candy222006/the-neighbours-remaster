@@ -2225,6 +2225,16 @@ test('Wednesday town-square route returns naturally to the green path before Mee
 
 
 
+
+test('Wednesday evening does not repeat the same settling-in advice in consecutive Ajji beats', () => {
+  const earlier = story['wednesday-evening-quiet-extra'];
+  const followup = story['wednesday-quiet'];
+  assert.match(earlier.text, /Uru nidhanavagi parichaya agutte/i);
+  assert.equal(earlier.next, 'wednesday-quiet');
+  assert.match(followup.text, /Coffee beka/i);
+  assert.doesNotMatch(followup.text, /nidhanavagi uru parichaya agutte/i);
+});
+
 test('Wednesday homecoming does not repeat the green-path conversation already offered that evening', () => {
   const eveningWalk = story['wednesday-evening-places'].text;
   const eveningMeera = story['wednesday-evening-detail'].text;
