@@ -890,10 +890,10 @@ Exact-source route parser rerun after this author-only continuity change remains
 The mainline scenes now count as real visits to the existing public destinations instead of assuming the player completed optional first-discovery activities beforehand:
 
 - **C2-50 and C2-65 — market:** set existing `visited-market` if absent.
-- **C2-52 and C2-79 — Corner Café:** set existing `visited-cafe` if absent. Nikhil introduces himself when that discovery flag is absent; C2-79's returning greeting is used when the café is already known.
+- **C2-52 and C2-79 — Corner Café:** set existing `visited-cafe` if absent. Nikhil's introduction uses the existing `cafe-talked-to-nikhil` conversation flag, not `visited-cafe`; both scenes set that conversation flag after speaking with him.
 - **C2-54 — Kavya's Bakery:** set existing `visited-bakery` if absent. If `bakery-talked-to-kavya` is absent, Kavya introduces herself and the conversation sets that existing flag. No new meeting flag.
 - **C2-56 — Ravi Stores:** set existing `visited-provision` if absent.
-- **C2-76 — Sahana Pharmacy:** set existing `visited-pharmacy` if absent; the first-meeting self-introduction is conditional on the discovery flag.
+- **C2-76 — Sahana Pharmacy:** set existing `visited-pharmacy` if absent. There is no separate Sahana conversation handler or meeting flag, so she always introduces herself; location discovery does not imply they have met.
 
 These are existing flags already used by the current game; no new system, flag family or mandatory free-roam errand is created. The screenplay's mainline visit itself satisfies discovery and keeps the existing map destination accessible. C2-74's tea-stall discovery remains covered by Chapter One's mandatory tea-stall stop, whose both choices set `visited-tea-stall`.
 
