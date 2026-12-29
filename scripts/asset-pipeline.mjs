@@ -123,7 +123,11 @@ async function run() {
   if (command === 'check') {
     const expected = JSON.stringify(await createCurrentManifest(), null, 2) + '\n';
     const actual = await readFile(manifestPath, 'utf8').catch(() => '');
-    if (actual !== expected) throw new Error('Runtime asset manifest is missing or stale. Run npm run assets:manifest and commit the updated manifest.');
+    if (actual !== expected) {
+      console.error('Expected generated manifest:\\n' + expected);
+      console.error('Committed manifest:\\n' + actual);
+      throw new Error('Runtime asset manifest is missing or stale. Run npm run assets:manifest and commit the updated manifest.');
+    }
     process.stdout.write('Runtime asset manifest is current.\n');
     return;
   }
