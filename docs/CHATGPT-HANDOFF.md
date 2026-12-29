@@ -3454,3 +3454,10 @@ Verify game #3326 failed on `39fa9279a56fbbfe31ca5a5c4e78525085ceb665`: **602/60
 - These are one-off authored encounters, not recurring routines. Their presence entries are deliberately not being added to daily-loop.ts until both chapter story gates pass. Preserve acquaintance/attendance fallbacks; do not imply the current recurring schedule already makes these residents present.
 - Ordinary recurring-window mismatches were corrected in the screenplay and route matrix: C2-68 Saturday morning, C2-77 Friday morning, C2-78 Saturday afternoon, C2-81 Friday evening.
 - The route matrix now records the four one-off requirements. Story-only review continues; no gameplay/free-roam integration, Chapter Three, Mira system review, rebase/merge or APK work.
+
+
+## Corrected third-week chronology regression assertions — 29 December 2026
+
+- Verify runs #3340 and #3345 failed because the screenplay progression table and third-week regression test still expected the old C2-68/C2-77/C2-81 windows after the authored scenes and route matrix had been corrected.
+- Synchronized the screenplay progression table, route-matrix ordering and tests: C2-77 Friday 3 July morning; C2-78 Friday afternoon; C2-81 Friday evening; C2-68 Saturday 4 July morning. The C2-68 test now checks the real Isha prerequisites instead of expecting an impossible first-meeting recovery.
+- Latest test commit: `e330fcd14c2e096cb4c2d3744488049419f31861`; audit commit: `93d09337144e0490cf9040bdef6a6dba6c5c9684`. Exact-head CI is pending; no pass claimed.
