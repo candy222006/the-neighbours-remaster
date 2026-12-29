@@ -15,7 +15,7 @@ test('title screen uses the local still environment artwork rather than a rotati
 });
 
 test('boot loading ambience remains local and reduced-motion aware', () => {
-  assert.ok(main.includes('src="/assets/animated/coastal-loading.svg"'));
+  assert.ok(main.includes("publicAssetUrl('./assets/animated/coastal-loading.svg')"));
   assert.ok(loadingAsset.includes('<animate attributeName="d"'));
   assert.ok(loadingAsset.includes('radialGradient'));
   assert.ok(styles.includes('@media(prefers-reduced-motion:reduce)'));
