@@ -573,7 +573,7 @@ export const chapterOneStory: Story = {
     day: 'TUESDAY',
     period: 'MORNING',
     next: 'tuesday-homecoming',
-    text: 'The walk back feels shorter. I have a shopping list in my hand, a better sense of the junction, and one new name to remember. This neighbourhood is beginning to look less like a place I visit and more like somewhere I might actually stay.'
+    text: 'The walk back feels shorter. I have a shopping list in my hand and a better sense of the junction. I am beginning to recognise people as well as places, and the neighbourhood feels less like somewhere I visit and more like somewhere I might stay.'
   },
   'wednesday-morning': {
     speaker: 'Saraswathi',
@@ -2414,7 +2414,7 @@ export const chapterOneStory: Story = {
   },
   'tuesday-homecoming-veranda': {
     speaker: 'Narration', background: 'veranda', day: 'TUESDAY', period: 'AFTERNOON', next: 'tuesday-evening',
-    text: `Ajja listens while I describe the tea stall and the owner recognising the family. He smiles when I mention the junction. “The regulars have been arguing about the road for years,” he says. He recognises one of them from the sound of his complaints. “He has been predicting the end of that road for fifteen years.” I ask whether he goes there every morning. “Not every morning. Some mornings I go to the other stall.” He says this as though he has revealed a complicated secret. I ask what the difference is. “At one place they make stronger tea. At the other, people mind their own business.” He considers the question again. “Actually, the people are the same. It depends on what mood I am in.” He tells me the stall used to have a wooden bench outside, before the owner replaced it with plastic chairs. He still prefers standing near the counter. “Come by a few more times. Then you'll know which stall you like better.”`
+    text: `Ajja listens while I describe the tea stall and how the owner offered me a drink. He smiles when I mention the junction. “The regulars have been arguing about the road for years,” he says. He recognises one of them from the sound of his complaints. “He has been predicting the end of that road for fifteen years.” I ask whether he goes there every morning. “Not every morning. Some mornings I go to the other stall.” He says this as though he has revealed a complicated secret. I ask what the difference is. “At one place they make stronger tea. At the other, people mind their own business.” He considers the question again. “Actually, the people are the same. It depends on what mood I am in.” He tells me the stall used to have a wooden bench outside, before the owner replaced it with plastic chairs. He still prefers standing near the counter. “Come by a few more times. Then you'll know which stall you like better.”`
   },
   'tuesday-evening': {
     speaker: 'Narration',
