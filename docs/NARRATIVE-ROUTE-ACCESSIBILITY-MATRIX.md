@@ -349,11 +349,10 @@ The previous route-metric test process exhausted Node's 4 GB heap in `tests/stor
 
 ## Chapter One final chronological and route audit — 29 December 2026
 
-- The chronological editorial read covers all seven days. The final pass corrected Meera's Wednesday photo-response and second-walk continuity, removed a pre-answered question from Devika's Sunday reading scene, and made the Friday noticeboard note neutral for players who have not met Ananya.
-- Latest source/test head `1c258ce1306319494245cf741f9ce2d203c02295` passed Verify game **#3427**: **910/910 tests**, story/relationship validation, TypeScript and Vite production build. [Run #3427](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52568279952).
-- Exact source-derived route metrics: **273 scenes**, **23,828 all-branch player-visible words**, **5,886 shortest** and **12,308 longest** flag-valid path words, and **2,291,396,029,688,070,144,000** complete flag-valid routes. These are parser outputs, not measured playtime. At 240 words per minute, the shortest and longest text paths are approximately 24.5 and 51.3 minutes respectively.
+- The chronological editorial read covers all seven days. Corrections include Meera's Wednesday photo-response and second-walk continuity, Devika's Sunday reading prompt, the Friday noticeboard's route-neutral resident reference, and Saturday dinner's route-neutral recap across attended and stay-home paths.
+- Latest source/test head `dc794aa50197801016e2430cbf89a839cc5238b5` passed Verify game **#3436**: **910/910 tests**, story/relationship validation, TypeScript and Vite production build. [Run #3436](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52569288240).
+- Exact source-derived route metrics: **273 scenes**, **23,829 all-branch player-visible words**, **5,887 shortest** and **12,309 longest** flag-valid path words, and **2,291,396,029,688,070,144,000** complete flag-valid routes. These are parser outputs, not measured playtime. At 240 words per minute, the shortest and longest text paths are approximately 24.5 and 51.3 minutes respectively.
 - Static route audit: **401 literal destinations, zero unresolved**; all 273 runtime scene IDs appear in the screenplay crosswalk; every scene has explicit day/period metadata; no backward calendar transitions.
-- Choice inventory remains **76 choice-bearing beats / 213 options**. The new photo-response beat adds no choice and preserves the existing meaningful relationship effect and callback flags.
+- Choice inventory remains **76 choice-bearing beats / 213 options**. The new Meera response beat adds no choice and preserves the existing meaningful relationship effect and callback flags.
 - The eight-hour full-campaign ambition remains a separate pacing concern. Do not pad Chapter One or force optional encounters to inflate its duration; it is an introduction week. Reassess meaningful main-story length across both chapters at the final campaign gate.
 - A fluent native-speaker review and timed story-only playthrough remain outstanding. No measured runtime or manual Android playability is claimed.
-
