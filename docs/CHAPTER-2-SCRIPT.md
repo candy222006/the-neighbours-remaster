@@ -6573,7 +6573,7 @@ When I leave, I carry no new obligation with me.
 
 ## C2-81 — The route he won't rush
 
-**Provisional window:** Friday 3 July, morning.  
+**Provisional window:** Friday 3 July, evening.  
 **Location:** Nayak home, dining area.  
 **Cast:** Sandeep and Candy. Kavitha, Rohan and Tara are not assumed present.  
 **Mainline role:** Show Sandeep's own professional judgement and family rhythm outside the schedule conversation in C2-45. His work is about people and timing, not simply moving things as quickly as possible.
