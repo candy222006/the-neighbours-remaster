@@ -41,9 +41,7 @@ test('Isha’s print test uses only her authored Shetty-home availability window
   const flags = ['met-isha', 'isha-arc-3-complete'];
 
   for (const [day, period, dayIndex] of [
-    ['TUESDAY', 'AFTERNOON', 15],
-    ['THURSDAY', 'AFTERNOON', 17],
-    ['SATURDAY', 'MORNING', 19]
+    ['TUESDAY', 'AFTERNOON', 15]
   ]) {
     const scene = youth.getIshaChapterTwoEvent(day, period, 'shetty-home', flags, 3);
     assert.ok(scene, day);
@@ -51,6 +49,8 @@ test('Isha’s print test uses only her authored Shetty-home availability window
     assert.ok(world.peopleAt(day, period, 'shetty-home', flags, dayIndex).some(person => person.id === 'isha-shetty'));
   }
 
+  assert.equal(youth.getIshaChapterTwoEvent('THURSDAY', 'AFTERNOON', 'shetty-home', flags, 3), null);
+  assert.equal(youth.getIshaChapterTwoEvent('SATURDAY', 'MORNING', 'shetty-home', flags, 3), null);
   assert.equal(youth.getIshaChapterTwoEvent('SATURDAY', 'AFTERNOON', 'shetty-home', flags, 3), null);
   assert.equal(youth.getIshaChapterTwoEvent('THURSDAY', 'EVENING', 'shetty-home', flags, 3), null);
   assert.equal(youth.getIshaChapterTwoEvent('THURSDAY', 'AFTERNOON', 'shetty-home', [...flags, 'c2-isha-print-test-complete'], 3), null);
@@ -60,7 +60,7 @@ test('Isha’s print test uses only her authored Shetty-home availability window
 test('Isha’s three print-test choices preserve distinct friendship memories without romance stats', async () => {
   const youth = await loadModuleGraph('src/story/arcs/youth.ts');
   const progression = await loadModuleGraph('src/story/progression.ts');
-  const scene = youth.getIshaChapterTwoEvent('THURSDAY', 'AFTERNOON', 'shetty-home', ['met-isha', 'isha-arc-3-complete'], 3);
+  const scene = youth.getIshaChapterTwoEvent('TUESDAY', 'AFTERNOON', 'shetty-home', ['met-isha', 'isha-arc-3-complete'], 3);
   const expected = ['c2-isha-distance-test', 'c2-isha-hierarchy', 'c2-isha-balance'];
 
   for (const [index, choice] of scene.choices.entries()) {
@@ -89,7 +89,7 @@ test('the integrated resolver preserves Isha’s existing arc and then exposes C
   const first = arcs.getCharacterArcEvent('THURSDAY', 'AFTERNOON', 'shetty-home', ['met-isha'], relationships, 3);
   assert.equal(first.id, 'isha-arc-brief');
 
-  const c2 = arcs.getCharacterArcEvent('THURSDAY', 'AFTERNOON', 'shetty-home', ['met-isha', 'isha-arc-1-complete', 'isha-arc-2-complete', 'isha-arc-3-complete'], relationships, 3);
+  const c2 = arcs.getCharacterArcEvent('TUESDAY', 'AFTERNOON', 'shetty-home', ['met-isha', 'isha-arc-1-complete', 'isha-arc-2-complete', 'isha-arc-3-complete'], relationships, 3);
   assert.equal(c2.id, 'c2-isha-print-test');
 });
 
