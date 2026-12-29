@@ -27,13 +27,13 @@ test('boot screen waits for page load and then fades away without blocking the g
 
 test('title and loading assets use deployment-relative public paths and no deleted backdrop', async () => {
   assert.ok(main.includes("const publicAssetUrl = (assetPath: string): string => new URL(assetPath, document.baseURI).href;"));
-  assert.ok(main.includes("src="${publicAssetUrl('./assets/animated/coastal-loading.svg')}"));
-  assert.ok(main.includes("src="${publicAssetUrl('./assets/branding/the-neighbours-animated-logo.svg')}"));
-  assert.doesNotMatch(main, /bg02_grandparents_living_room\\.png/);
-  assert.doesNotMatch(main, /src="\\/assets\\/(?:animated|branding)\\//);
+  assert.ok(main.includes("publicAssetUrl('./assets/animated/coastal-loading.svg')"));
+  assert.ok(main.includes("publicAssetUrl('./assets/branding/the-neighbours-animated-logo.svg')"));
+  assert.doesNotMatch(main, /bg02_grandparents_living_room\.png/);
+  assert.doesNotMatch(main, /src="\/assets\/(?:animated|branding)\//);
   await access(new URL('../public/assets/animated/coastal-loading.svg', import.meta.url));
   await access(new URL('../public/assets/branding/the-neighbours-animated-logo.svg', import.meta.url));
-  assert.doesNotMatch(main, /coastal-title\\.svg|data-menu-character-stage="title"/);
+  assert.doesNotMatch(main, /coastal-title\.svg|data-menu-character-stage="title"/);
   for (const selector of ['.title-menu-panel', '.title-world-note']) {
     assert.ok(styles.includes(selector), `missing title style: ${selector}`);
   }
