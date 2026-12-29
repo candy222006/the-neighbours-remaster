@@ -319,10 +319,17 @@ test("C2-72's Arjun callback matches his Chapter One slower-pace advice", () => 
 test("C2-74 introduces Basavaraj when Candy missed the first tea-stall scene", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const scene = sceneById(screenplay, "74");
-  assert.ok(scene.includes("If Candy missed C2-16, Shankar introduces Basavaraj"));
+  assert.ok(scene.includes("If Candy missed C2-16, Shankar introduces Basavaraj before Basavaraj's ordinary greeting"));
   assert.ok(scene.includes("**SHANKAR:** This is Basavaraj. He drives an auto around town."));
   assert.ok(scene.includes("**BASAVARAJ:** I'm Basavaraj. We haven't properly met."));
   assert.ok(scene.includes("After the introduction, Basavaraj uses the ordinary greeting below."));
+  const shankarIntroducesBasavaraj = scene.indexOf("**SHANKAR:** This is Basavaraj. He drives an auto around town.");
+  const basavarajIntroducesHimself = scene.indexOf("**BASAVARAJ:** I'm Basavaraj. We haven't properly met.");
+  const ordinaryGreeting = scene.indexOf("**BASAVARAJ:** Come, sit. The morning hasn't become too busy yet.");
+  assert.ok(shankarIntroducesBasavaraj >= 0 && basavarajIntroducesHimself > shankarIntroducesBasavaraj);
+  assert.ok(ordinaryGreeting > basavarajIntroducesHimself);
+  assert.ok(scene.includes("The man looks at me."));
+  assert.ok(!scene.includes("The man folds the newspaper halfway and looks at me."));
   assert.ok(scene.includes("**BASAVARAJ:** Come, sit. The morning hasn't become too busy yet."));
   assert.ok(!scene.includes("met-basavaraj"));
 });
