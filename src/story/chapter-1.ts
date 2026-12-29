@@ -458,7 +458,7 @@ export const chapterOneStory: Story = {
     speaker: "Narration", background: "green-path", day: "WEDNESDAY", period: "MORNING",
     text: "She looks back towards the hedge. 'Usually something people stopped noticing.' A cracked blue pot with a stubborn plant in it. The light on a bus window. Someone's slippers lined up outside a house. 'nanu peoplenna pose maadisoodakkinta, avaru tamma kelasa maadtiroodu capture madodu ishta.' 'I like photographing people as they are. If I ask them to pose, they stop doing whatever caught my eye.' She shrugs, as if she has said more than she intended. 'Maybe that's why I like this lane. Nothing here is trying to impress anybody.'",
     choices: [
-      { label: 'Ask her to show you one photograph she took just for herself.', next: 'wednesday-meera-personal-photo' },
+      { label: 'Ask her to show you one photograph she took just for herself.', next: 'wednesday-meera-personal-photo', effects: [{ flag: 'meera-shared-personal-photo', memory: 'Meera showed Candy a personal photograph during their Wednesday conversation.' }] },
       { label: 'Offer to walk a little farther while she looks for another frame.', next: 'wednesday-meera-path-walk' },
       { label: 'Tell her you understand and leave her to work.', next: 'wednesday-meera-close' }
     ]
@@ -473,7 +473,7 @@ export const chapterOneStory: Story = {
   },
   "wednesday-meera-close-extra": {
     speaker: "Narration", background: "green-path", day: "WEDNESDAY", period: "MORNING", next: "wednesday-afternoon",
-    text: "She checks the light once more, adjusts the strap on her camera and lifts it in a small goodbye. 'sari, take care. And watch that muddy turn near the stream.' She walks back towards the hedge, already looking for the next patch of light."
+    text: "She smiles at the suggestion. 'Maybe. If I get a morning without a deadline, I can let you know. But don't plan around it; freelance calendars are not very obedient.' She checks the light once more, adjusts the strap on her camera and lifts it in a small goodbye. 'sari, take care. And watch that muddy turn near the stream.' She walks back towards the hedge, already looking for the next patch of light."
   },
   "wednesday-evening-detail": {
     speaker: "Narration", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-tell-meera",
@@ -1761,8 +1761,8 @@ export const chapterOneStory: Story = {
     period: 'MORNING',
     text: `“When nobody is paying, I take pictures of things I might otherwise forget,” she says. “A half-painted wall. A bus stop after rain. Someone's old plant pot that has survived three moves.” She scrolls through a folder that is not arranged for a client. The photographs are not all technically perfect. One is slightly blurred; another catches a reflection that cuts the subject in half. “I keep telling myself I will organise these properly. Then I take another hundred.” She looks at the screen for a moment longer. “The paid work teaches me discipline. The personal work reminds me why I picked up a camera in the first place.”`,
     choices: [
-      { label: 'Ask her to show you a photograph she keeps returning to.', next: 'wednesday-meera-path-walk', effects: [{ character: 'meera', changes: { familiarity: 1 }, memory: 'Meera shared a personal photograph outside her client work.', flag: 'meera-shared-personal-photo' }] },
-      { label: 'Ask whether she ever prints her own photographs.', next: 'wednesday-meera-personal-photo' }
+      { label: 'Ask her to show you a photograph she keeps returning to.', next: 'wednesday-meera-personal-photo', effects: [{ character: 'meera', changes: { familiarity: 1 }, memory: 'Meera shared a personal photograph outside her client work.', flag: 'meera-shared-personal-photo' }] },
+      { label: 'Offer to walk a little farther while she looks for another frame.', next: 'wednesday-meera-path-walk' }
     ]
   },
 
@@ -1771,13 +1771,21 @@ export const chapterOneStory: Story = {
     background: 'green-path',
     day: 'WEDNESDAY',
     period: 'MORNING',
-    text: `“I do, when I remember to,” she says. “A photograph on a screen is easy to forget. A print takes up space. You have to decide whether you really want it around.” She finds one of a rain-darkened wall with a tiny patch of sunlight near the bottom. “This one is from last month. Nothing important happened. I was waiting for a client and the light moved while I stood there.” She lets me look and draw my own conclusion. “I like that it doesn't announce itself. You notice something different each time.” A cyclist passes, and she lowers the camera to let him through. “I should finish the paid set before I start collecting more walls.”`,
+    text: `She scrolls to a photograph of a rain-darkened wall with a tiny patch of sunlight near the bottom. “This one is from last month. Nothing important happened. I was waiting for a client and the light moved while I stood there.” She lets me look and draw my own conclusion. “I do print some of my own photographs, when I remember to. A picture on a screen is easy to forget. A print takes up space. You have to decide whether you really want it around.” I look at the small patch of sunlight again. “I like that it doesn't announce itself. You notice something different each time.” A cyclist passes, and she lowers the camera to let him through. “I should finish the paid set before I start collecting more walls.”`,
     choices: [
-      { label: 'Tell her what caught your eye in the photograph.', next: 'wednesday-meera-path-walk', effects: [{ character: 'meera', changes: { chemistry: 1 }, memory: 'Candy shared his own reading of Meera’s personal photograph.', flag: 'meera-shared-personal-photo' }] },
+      { label: 'Tell her what caught your eye in the photograph.', next: 'wednesday-meera-photo-reaction', effects: [{ character: 'meera', changes: { chemistry: 1 }, memory: 'Candy shared his own reading of Meera’s personal photograph.', flag: 'meera-shared-personal-photo' }] },
       { label: 'Wish her luck with the client set and leave her to it.', next: 'wednesday-meera-close' }
     ]
   },
 
+  'wednesday-meera-photo-reaction': {
+    speaker: 'Narration',
+    background: 'green-path',
+    day: 'WEDNESDAY',
+    period: 'MORNING',
+    next: 'wednesday-meera-path-walk',
+    text: `I tell her the small patch of sunlight near the bottom caught my eye. It is not the most obvious part of the photograph, but it makes the wall look as if it is holding onto the last bit of morning. Meera looks at the screen again. “That is the part I nearly cropped out. I'm glad I didn't.” She smiles, then slips the phone away. “Different people notice different things. That's why I like showing someone a picture before I decide what it means.” The light is shifting, and she asks if I want to walk a little farther while she looks for another frame.`
+  },
   'wednesday-meera-path-walk': {
     speaker: 'Narration',
     background: 'green-path',
