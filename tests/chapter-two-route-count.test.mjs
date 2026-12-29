@@ -186,7 +186,7 @@ test("C2-71 uses distinct group, single-resident and Candy-only paths", () => {
   assert.ok(groupPath.includes("One of the residents answers that it is the temporary arrangement"));
   assert.ok(groupPath.includes("**ANANYA, if present:**"));
   assert.ok(singlePath.includes("**If Candy attended C2-28:** The resident reports the selected C2-28 outcome"));
-  assert.ok(singlePath.includes("**If Candy missed C2-28:** The resident explains that the original temporary arrangement has continued"));
+  assert.ok(singlePath.includes("If Candy missed C2-28, the resident explains that the original temporary arrangement has continued"));
   assert.ok(singlePath.includes("Use exactly one line belonging to the sole resident who is present"));
   assert.ok(singlePath.includes("**ANANYA:** The current arrangement has had enough ordinary use"));
   assert.ok(singlePath.includes("**MEERA:** The photographs show different hours"));
@@ -207,7 +207,7 @@ test("C2-71 uses distinct group, single-resident and Candy-only paths", () => {
   assert.ok(!scene.includes("If residents were present, the conversation ends because people have other things to do."));
   assert.ok(scene.includes("If C2-66 was missed, omit any callback to the first follow-through."));
   assert.ok(scene.includes("If he missed C2-28, do not assign one of those outcomes; use the missed-review fallback and describe only the current temporary arrangement."));
-  assert.ok(scene.includes("If Candy missed C2-28:** No C2-28 outcome exists on this route."));
+  assert.ok(scene.includes("**Author-only fallback:**\n\nIf Candy missed C2-28, no C2-28 outcome exists on this route."));
 });
 
 
