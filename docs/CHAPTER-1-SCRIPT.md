@@ -2192,3 +2192,11 @@ The terminal `sunday-end` narration describes the living room (the fan, sink, fo
 - Runtime source commit: `d633c2fb4ac379bf7c085989b98954371fdd3302`.
 - Regression commit: `80075bac69640d5343a3dc72a0c822fd93be706b`.
 - Exact-head automated execution remains pending; the correction is source-reviewed but not yet CI-verified.
+
+## Final narration and language safeguard refresh — 29 December 2026
+
+A fresh source-level rerun of the existing voice safeguards on the current runtime found 208 Narration beats and zero unquoted second-person or narrator-name violations. All seven days contain Romanised Kannada in direct character dialogue, and none of the guide's flagged Romanised spellings were found. This confirms the source currently matches the static voice rules; it does not replace a fluent native-speaker review during release preparation or an executed test run.
+
+- Runtime source under review: `d633c2fb4ac379bf7c085989b98954371fdd3302`.
+- Voice regression source: `80075bac69640d5343a3dc72a0c822fd93be706b`.
+- Exact-head CI remains pending.
