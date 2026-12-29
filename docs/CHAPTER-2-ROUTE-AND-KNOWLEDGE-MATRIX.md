@@ -1,3 +1,15 @@
+## Exact-head Chapter Two route and continuity status — 29 December 2026
+
+- PR #283 remains open, draft and unmerged at head `94cb9ed5e3e6ade5e8b4d0b7dfb9ba61b1c8f99d`. Exact-head Verify game **#3229 passed**: **582/582 tests**, story/relationship validation, TypeScript checking and production build succeeded.
+- The route counter covers **61 required screenplay entries** and the seven major choices (C2-01, C2-12, C2-28, C2-43, C2-47, C2-58 and C2-60). Exact output: **72,352 shortest / 72,403 representative / 72,554 longest** player-facing words. The representative route uses the lower median-length branch in each matched choice group; it is not a typical-playthrough estimate.
+- Full-attendance assumptions: all 61 required entries are attended; all three eligible residents are known/present at C2-01 and C2-12; matched C2-01/C2-12, C2-28/C2-14, C2-43/C2-22, C2-47/C2-14 and C2-58/C2-26 outcomes/callbacks are aligned; one branch is selected at each major choice; one recorded C2-57 prologue-motivation callback is included.
+- Exclusions from the full-attendance count: **26 first-meeting recovery blocks / 1,533 author-only words**, one C2-12 household-memory catalogue / 40 words, one C2-22 Candy-only presence fallback / 340 words, optional C2-04/C2-13/C2-41/C2-63, the C2-28 morning alternative, and author/continuity material. At 240 WPM, the shortest estimate is about **5 h 1 min**; this is not measured runtime or proof of runtime integration.
+- Screenplay structure: 63 top-level scene headings = 61 required entries + optional C2-41 and C2-63. The 63 dated route-matrix rows = 61 required entries + C2-28 morning alternative + C2-41 alternate; C2-63 remains optional and unscheduled. The older 18/23 recovery-block and 72,036 arithmetic estimates below are historical and superseded by the exact #3229 parser output.
+- C2-46 is consistently Ananya's client-room follow-through from C2-51, with the offscreen paper-bridge family call and Candy's personal-room exchange. It is separate from C2-19's shared-square drawings. The C2-46 → C2-14 memory is attendance-gated; C2-77 and C2-79 have missed-scene knowledge fallbacks.
+- This screenplay remains separate from runtime implementation. No merge/rebase, gameplay integration or APK work has occurred.
+
+---
+
 ## C2-71 named-resident presence audit — 29 December 2026
 
 Removed unguarded character-specific references from the shared-square conclusion. The paving report, noticeboard-cover boundary and passerby exchange are now described without assuming Ananya, Meera or Devika is present; the eligible resident dialogue remains individually gated. The group-decision path and one-/zero-resident fallbacks remain governed by the existing continuity rules. Updated the regression test to check the neutral wording and absence of unearned named-character dialogue.
@@ -142,7 +154,7 @@ The late first-meeting recovery corrections are recorded in C2-21, C2-79, C2-80 
 
 The late-scene recovery chain now covers Kiran at C2-21 and C2-80, Sandeep at C2-81, Nikhil at C2-79 and Kabir at C2-78. Kiran uses existing `met-kiran-shetty`; Kabir uses existing `met-kabir`; Sandeep's first meeting is recorded in the existing resident acquaintance record; Nikhil's introduction is local to C2-79 and creates no persistent route flag. Known residents do not receive duplicate introductions.
 
-The author-only recovery blocks are excluded from the route count. Total first-meeting exclusions: **23 blocks / 1,331 words**. The selected-path arithmetic estimate remains **72,036 / 72,087 / 72,238**; no fresh parser or CI run is claimed.
+Historical checkpoint only: the then-current author-only recovery exclusions were counted as 23 blocks / 1,331 words, with an arithmetic estimate of 72,036 / 72,087 / 72,238. This is superseded by the exact-head #3229 parser result above (26 blocks / 1,533 words; 72,352 / 72,403 / 72,554).
 
 ---
 
@@ -154,9 +166,9 @@ If Candy missed both C2-20 and optional C2-41, C2-78 now introduces Kabir before
 
 ## Current selected-route estimate after late-scene polish — 29 December 2026
 
-The 61-entry route structure and seven major choices are unchanged. C2-71 and C2-84 received common-prose edits only; no branch group, callback selection, route gate or required entry changed. The previous exact parser baseline was 72,319 / 72,370 / 72,521. Applying the committed parser tokenizer to the net **−283-word** prose delta gives an arithmetic estimate of **72,036 shortest / 72,087 representative / 72,238 longest**.
+Historical arithmetic checkpoint: the 61-entry route structure and seven major choices were unchanged after C2-71/C2-84 common-prose edits. The 72,036 / 72,087 / 72,238 figures were a differential estimate and are superseded by the exact-head #3229 parser result at the top of this document.
 
-This remains a full-attendance/full-cast estimate, not measured runtime. It is not a fresh exact-head parser execution; CI/Node verification remains pending. The shortest estimate is 36 words above the 72,000-word floor, so further trimming should be accompanied by a genuinely useful story addition only if one is warranted—not by padding.
+That historical differential estimate was not an exact-head parser execution. The exact #3229 result and its assumptions are recorded at the top of this document. Do not use the older 36-word margin as the current route margin.
 
 ---
 
