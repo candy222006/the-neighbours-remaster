@@ -237,7 +237,11 @@ export function getKabirMainlineEvent(
 
 export function getKabirArcEvent(day: WorldDay, period: WorldPeriod, locationId: LocationId, flags: string[], week = 1): CharacterArcEvent | null {
   const key: YouthKey = 'kabir-shetty';
-  if (has(flags, 'c2-20-missed') && week < 4) return null;
+  if (
+    has(flags, 'c2-20-missed') &&
+    !has(flags, 'c2-78-complete') &&
+    !(week === 4 && day === 'SATURDAY' && period === 'AFTERNOON' && !has(flags, 'met-kabir'))
+  ) return null;
   if (!has(flags, 'met-kabir')) {
     if (day !== 'SATURDAY' || period !== 'AFTERNOON' || locationId !== 'shetty-home') return null;
     return event('kabir-first-meeting', key, 'Kabir', 'The town made of cardboard', 'shetty-home', 'met-kabir',
