@@ -5922,14 +5922,6 @@ The tea stall is quieter than it was when I first came here. The kettle is still
 
 Basavaraj looks up when I arrive.
 
-If Candy missed C2-16, Shankar speaks first and introduces Basavaraj before the ordinary greeting:
-
-**SHANKAR:** This is Basavaraj. He drives an auto around town.
-
-**BASAVARAJ:** I'm Basavaraj. We haven't properly met.
-
-Basavaraj then gives the ordinary greeting below. If Candy attended C2-16, begin with the ordinary greeting and omit the two first-meeting lines above.
-
 **BASAVARAJ:** Come, sit. The morning hasn't become too busy yet.
 
 He nods towards the man with the newspaper.
