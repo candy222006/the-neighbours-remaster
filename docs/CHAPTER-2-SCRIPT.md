@@ -3214,7 +3214,7 @@ She heads towards the lane with the groceries and the envelope held separately. 
 **Provisional window:** Wednesday 17 June, afternoon.  
 **Location:** Corner Café.  
 **Cast:** Nikhil, the café owner; Candy. Other customers remain unnamed and incidental.  
-**First-meeting recovery:** If the existing `visited-cafe` flag is absent, Nikhil introduces himself after explaining the empty window table: **NIKHIL:** I'm Nikhil, by the way. I run the café. Candy gives his name. If `visited-cafe` is already present, omit the introduction. No new Nikhil-specific flag is created.  
+**First-meeting recovery:** If the existing `visited-cafe` flag is absent, Nikhil introduces himself after his opening explanation: **NIKHIL:** I'm Nikhil, by the way. I run the café. Candy gives his name. If `visited-cafe` is already present, omit the introduction. No new Nikhil-specific flag is created.  
 **Mainline role:** Give Candy a first unhurried café visit and establish Nikhil's practical hospitality. The café has its own rhythm; Candy is a customer, not a helper or a person who must solve a seating problem.
 
 The café is cooler than the lane outside. The ceiling fan turns slowly above the tables, and the smell of coffee sits beneath the sharper scent of something toasted. A spoon taps once against a glass near the counter.
