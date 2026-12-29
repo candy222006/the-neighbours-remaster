@@ -549,3 +549,13 @@ test("C2-15 remains a continuous observation scene, not an unimplemented player 
   assert.ok(!/\bCHOICE\b/.test(scene));
   assert.ok(!scene.includes("chosen response"));
 });
+
+test("C2-16 is continuous first-meeting dialogue, not a player-choice gate", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene = sceneById(screenplay, "16");
+  assert.ok(scene.includes("I'm Basavaraj. I drive an auto around town."));
+  assert.ok(scene.includes("The conversation may be recalled if Candy later asks for directions"));
+  assert.ok(!scene.includes("The chosen response may be recalled"));
+  assert.ok(!/\\bCHOICE\\b/.test(scene));
+  assert.ok(scene.includes("it must not unlock or block destinations"));
+});
