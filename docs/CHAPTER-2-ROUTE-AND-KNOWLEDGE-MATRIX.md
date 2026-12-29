@@ -957,3 +957,8 @@ Corrected the missed-C2-42 path so Deepa introduces herself by her own name befo
 ## C2-84 player-facing retrieval correction — 29 December 2026
 
 The book's location is now explicit in the scene itself: if Candy attended C2-62, he retrieves it from the drawer where he put it after the family conversation; if he missed C2-62, he retrieves it from the bag where he left it after arriving. The two alternatives are separate attendance-conditioned paragraphs, not an author-facing explanation. Both paths move the book onto the shelf. The later shelf-access line is neutral to the book's origin. The existing seven major choices and route structure are unchanged.
+
+
+## C2-66 neutral opening across all C2-28 outcomes — 30 December 2026
+
+The C2-66 opening no longer claims that the square visibly changed or that Candy knows a review happened. This keeps the opening accurate when the residents chose to wait without making a physical or notice change, and when Candy missed C2-28. The selected outcome remains described only in its matching conditional path; no choice, route, flag, schedule or runtime behavior changed. A regression test protects the neutral opening.
