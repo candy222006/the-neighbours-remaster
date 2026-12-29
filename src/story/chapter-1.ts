@@ -2233,7 +2233,7 @@ export const chapterOneStory: Story = {
     day: 'FRIDAY',
     period: 'NIGHT',
     next: 'saturday-morning',
-    text: `Ajja is listening to the radio while Ajji folds a few dry towels near the doorway. I sit on the other side of the veranda. Nobody asks what I am doing tomorrow. The radio announcer reads out the weather, then moves to a song that Ajji recognises before the first line is finished. She hums along while pretending not to. Ajja taps his fingers against the armrest. I ask whether they always listen to this programme. “Not always,” he says. “Only when the other channels become unbearable.” Ajji says he listens every Friday. He tells her that is an exaggeration. She does not answer; she simply keeps humming. I stay until the programme changes.`
+    text: `Ajja is listening to the radio while Ajji folds a few dry towels near the doorway. I sit on the other side of the veranda. Nobody asks me to revisit tomorrow's plan. The radio announcer reads out the weather, then moves to a song that Ajji recognises before the first line is finished. She hums along while pretending not to. Ajja taps his fingers against the armrest. I ask whether they always listen to this programme. “Not always,” he says. “Only when the other channels become unbearable.” Ajji says he listens every Friday. He tells her that is an exaggeration. She does not answer; she simply keeps humming. I stay until the programme changes.`
   },
   'sunday-grandfather-memory-callback': {
     speaker: "Narration",
