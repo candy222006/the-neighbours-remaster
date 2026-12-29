@@ -416,8 +416,10 @@ test("Chapter Two third-week windows respect established character availability"
   assert.ok(scene("57").includes("**Provisional window:** Tuesday 30 June, evening."));
   assert.ok(scene("57").includes("You've been there just over two weeks."));
   assert.ok(scene("64").includes("**Provisional window:** Wednesday 1 July, night."));
-  assert.ok(scene("68").includes("**Provisional window:** Saturday 4 July, afternoon."));
-  assert.ok(scene("68").includes("First-meeting recovery"));
+  assert.ok(scene("68").includes("**Provisional window:** Saturday 4 July, morning."));
+  assert.ok(scene("68").includes("`met-isha` and `isha-arc-3-complete`"));
+  assert.ok(scene("77").includes("**Provisional window:** Friday 3 July, morning."));
+  assert.ok(scene("81").includes("**Provisional window:** Friday 3 July, evening."));
   assert.ok(scene("69").includes("**Provisional window:** Tuesday 30 June, night."));
   assert.ok(scene("69").includes("Tuesday night at Nayak home follows Tara's existing Tuesday-evening café window"));
   assert.ok(scene("72").includes("**Provisional window:** Thursday 2 July, evening."));
