@@ -475,3 +475,12 @@ test("Chapter Two route matrix matches the screenplay chronology and closing sce
 
 
 
+
+
+test("C2-60 introduces Deepa by her own name when C2-42 was missed", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene = sceneById(screenplay, "60");
+  assert.ok(scene.includes("**Deepa first-meeting recovery:**"));
+  assert.ok(scene.includes("**DEEPA:** I'm Deepa, Isha and Kabir's mother."));
+  assert.ok(!scene.includes("I'm Isha and Kabir's mother."));
+});
