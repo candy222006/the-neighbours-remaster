@@ -166,7 +166,12 @@ test("C2-71 uses distinct group, single-resident and Candy-only paths", () => {
   assert.ok(groupPath.includes("The residents settle on a simple description"));
   assert.ok(groupPath.includes("One of the residents answers that it is the temporary arrangement"));
   assert.ok(groupPath.includes("**ANANYA, if present:**"));
-  assert.ok(singlePath.includes("**[present resident]:** We've decided to keep the current arrangement for now."));
+  assert.ok(singlePath.includes("Use exactly one line belonging to the sole resident who is present"));
+  assert.ok(singlePath.includes("**ANANYA:** The current arrangement has had enough ordinary use"));
+  assert.ok(singlePath.includes("**MEERA:** The photographs show different hours"));
+  assert.ok(singlePath.includes("**DEVIKA:** The note can say we are keeping the current arrangement"));
+  assert.ok(singlePath.includes("**DEEPA:** The open patch has been useful without a fixed purpose"));
+  assert.ok(!singlePath.includes("[present resident]"));
   assert.ok(singlePath.includes("The one present resident answers that it is the temporary arrangement"));
   assert.ok(!singlePath.includes("A brief disagreement follows"));
   assert.ok(!singlePath.includes("One resident asks whether the note should mention"));
