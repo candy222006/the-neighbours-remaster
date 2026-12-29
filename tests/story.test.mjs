@@ -2251,7 +2251,7 @@ test('Wednesday evening does not repeat the same settling-in advice in consecuti
 });
 
 test('Wednesday homecoming does not repeat the green-path conversation already offered that evening', () => {
-  assert.match(story['wednesday-homecoming'].text, /lane is about to open onto the main road/i);
+  assert.match(story['wednesday-homecoming'].text, /town wake up at its own pace/i);
   const eveningWalk = story['wednesday-evening-places'].text;
   const eveningMeera = story['wednesday-evening-detail'].text;
   const homecoming = story['wednesday-homecoming'];
