@@ -356,6 +356,21 @@ test("C2-79 does not force a partial or unacquainted neighbour gathering", () =>
 });
 
 
+test("C2-14 callbacks do not invent optional resident attendance", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const closing = sceneById(screenplay, "14");
+  const market = closing.slice(closing.indexOf("**C2-65 Monsoon Welcome Market callback"), closing.indexOf("**C2-66 first follow-through callback"));
+  const cafe = closing.slice(closing.indexOf("**C2-79 Corner Café callback"), closing.indexOf("**C2-84 book-shelf callback"));
+  assert.ok(market.includes("People browsed, vendors served the next customers"));
+  assert.ok(!market.includes("Isha"));
+  assert.ok(!market.includes("Tara"));
+  assert.ok(cafe.includes("Nikhil let me settle without turning the visit into an appointment"));
+  assert.ok(!cafe.includes("conversation with the neighbours"));
+  assert.ok(!cafe.includes("Ananya"));
+  assert.ok(!cafe.includes("Meera"));
+  assert.ok(!cafe.includes("Devika"));
+});
+
 test("Chapter Two playable-order map matches the full three-week screenplay chronology", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const map = screenplay.slice(
