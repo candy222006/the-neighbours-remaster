@@ -1878,10 +1878,10 @@ Exact-source route parser rerun after this author-only continuity change remains
 A route-accessibility pass compared the Chapter Two business scenes with the existing free-roam discovery flags in `src/main.ts` and `src/world/daily-loop.ts`. The screenplay previously treated several public-place visits as if the player had already completed optional discovery activities. This is now explicit and safe:
 
 - C2-50 and C2-65 set existing `visited-market` if absent.
-- C2-52 and C2-79 set existing `visited-cafe` if absent. Nikhil introduces himself when the café has not already been discovered; C2-79 uses the familiar greeting when it has.
+- C2-52 and C2-79 set existing `visited-cafe` if absent. Nikhil's introduction is gated by existing `cafe-talked-to-nikhil`, not café discovery; visiting without speaking to him does not imply they have met.
 - C2-54 sets existing `visited-bakery` if absent. If `bakery-talked-to-kavya` is absent, Kavya introduces herself and the conversation sets that existing flag.
 - C2-56 sets existing `visited-provision` if absent.
-- C2-76 sets existing `visited-pharmacy` if absent and uses a conditional first-meeting greeting.
+- C2-76 sets existing `visited-pharmacy` if absent. Sahana always introduces herself because no separate conversation handler or meeting flag exists; pharmacy discovery does not imply they have met.
 
 All referenced flags already exist in the current game. No new flag or system was introduced, and none of the optional first-discovery errands becomes mandatory. The story scene itself counts as the discovery and keeps the map destination accessible. Chapter One's required tea-stall stop already sets `visited-tea-stall` on both choices, so C2-74 does not need another discovery path.
 
