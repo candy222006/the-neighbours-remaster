@@ -888,4 +888,5 @@ test("C2-43 uses Chapter One's real Devika introduction and no obsolete tea-stal
   assert.ok(scene.includes("Both folder-return choices converge on `thursday-devika-intro`"));
   assert.ok(scene.includes("This Thursday 18 June home visit remains gated by `met-devika`"));
   assert.ok(!scene.includes("Wednesday 17 June evening tea-stall recovery"));
+  assert.ok(!screenplay.includes("tea stall remains a first-meeting recovery location"));
 });
