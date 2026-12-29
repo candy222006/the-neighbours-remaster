@@ -299,6 +299,7 @@ export function getDevikaChapterTwoEvent(
   const has = (flag: string) => flags.includes(flag);
   if (
     week < 2 ||
+    (week === 2 && day === 'TUESDAY') ||
     !has('met-devika') ||
     locationId !== 'devika-home' ||
     period !== 'EVENING' ||
