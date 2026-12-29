@@ -539,7 +539,7 @@ test("C2-28 relays Candy's observation without giving him decision authority", (
   assert.ok(c228.includes("I give him my answer. He listens, then says he will pass it along when he next speaks with the residents."));
   assert.ok(c228.includes("There is no formal contact route and no expectation that I keep collecting comments."));
   assert.ok(c266.includes("The residents considered the one observation passed on after his visit alongside the notes they were already comparing."));
-  assert.ok(c266.includes("If Candy missed C2-28, omit the four outcome-specific paragraphs"));
+  assert.ok(c266.includes("If Candy missed C2-28, omit all four outcome-specific paragraphs"));
   assert.ok(c271.includes("The residents acknowledge the observation passed on after Sunday's visit"));
   assert.ok(c214.includes("The man who spoke with me passed my observation along; the residents considered it but made their own choice."));
 });
@@ -668,7 +668,7 @@ test("C2-66 follow-through stays neutral across all C2-28 outcomes and the misse
   assert.ok(!scene.includes("small shift has made the turn easier"));
   assert.ok(!scene.includes("the first change has shown"));
   assert.ok(!scene.includes("One adjustment has been tried"));
-  assert.ok(scene.includes("If Candy missed C2-28, show the temporary arrangement from C2-12 without assigning one of the four outcomes"));
+  assert.ok(scene.includes("If he missed C2-28, no C2-28 outcome exists; do not assign one of those outcomes or claim an earlier review decision."));
 });
 
 test("C2-66 group follow-through is gated and has a self-contained single-resident path", () => {
@@ -680,7 +680,7 @@ test("C2-66 group follow-through is gated and has a self-contained single-reside
   assert.ok(scene.includes("Use only the sentence belonging to the person actually present."));
   assert.ok(scene.includes("**No eligible resident present:** Keep the scene Candy-only."));
   assert.ok(scene.includes("If Ananya is present, she asks whether another change is needed today."));
-  assert.ok(scene.includes("If Candy missed C2-28 — author-only fallback"));
+  assert.ok(scene.includes("If Candy missed C2-28, omit all four outcome-specific paragraphs"));
   assert.ok(!scene.includes("the first step is in place"));
   assert.ok(!scene.includes("earlier bench position"));
   assert.ok(!scene.includes("small shift has made the turn easier"));

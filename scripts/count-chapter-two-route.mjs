@@ -416,7 +416,7 @@ function countRoute(mode) {
     stripLabels: true
   };
   const c271Outcome = {
-    ...branchGroup(scenes["71"], "C2-28 outcome — use exactly one path:", /^- \*\*/),
+    ...branchGroup(scenes["71"], "If Candy attended C2-28 — use exactly one matching outcome:", /^- \*\*/),
     stripLabels: true
   };
   const c228Index = branchIndex([c28Choice, c28Outcome, c28Close, c266Outcome, c271Outcome], mode);

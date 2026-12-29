@@ -5279,7 +5279,9 @@ The square is familiar, but I take a moment to notice how the temporary arrangem
 - **If the residents chose to preserve the open patch:** The open patch remains free of furniture or new markings. A small note on the board says the space is being left available for passing, pausing and play. Nobody has assigned it a single purpose.
 - **If the residents chose to wait for more observations:** The arrangement is unchanged. The temporary notice remains in place, and there is no new instruction. Waiting has not been converted into a failure or an obligation to watch the square every day.
 
-**If Candy missed C2-28 — author-only fallback:** Omit all four outcome-specific paragraphs. The temporary arrangement from C2-12 remains in use, with no additional C2-28 change attributed to the residents. Show only the visible state and a neutral notice that the temporary trial is continuing. Do not assign one of the four C2-28 outcomes, imply a review decision, or describe a discussion Candy did not witness. Any resident discussion later in this scene is a current conversation, not a report of C2-28.
+**Author-only fallback:**
+
+If Candy missed C2-28, omit all four outcome-specific paragraphs. The temporary arrangement from C2-12 remains in use, with no additional C2-28 change attributed to the residents. Show only the visible state and a neutral notice that the temporary trial is continuing. Do not assign one of the four C2-28 outcomes, imply a review decision, or describe a discussion Candy did not witness. Any resident discussion later in this scene is a current conversation, not a report of C2-28.
 
 I walk through the square once, then return by the other side. The space is not empty. A person crosses with a shopping bag. Someone sits beneath the tree, looking towards the road. A child slows near the open patch, then continues after an adult calls from the path. Nobody is repeating a movement for the sake of a test.
 
@@ -5310,7 +5312,7 @@ The difference matters to the people talking about it. A temporary arrangement c
 If one or more eligible residents are present, use the matching opener:
 
 - **If Candy attended C2-28:** I ask whether this is what they expected to see after Sunday's review. The present resident or residents say the selected next step is in place, but they want to see it in ordinary use before deciding whether another adjustment is needed.
-- **If Candy missed C2-28:** I ask what they have noticed about the temporary arrangement since the trial began. The present resident or residents describe its current use without referring to a review Candy missed or claiming that a C2-28 outcome was selected.
+If Candy missed C2-28, use this alternate question: I ask what they have noticed about the temporary arrangement since the trial began. The present resident or residents describe its current use without referring to a review I missed or claiming that a C2-28 outcome was selected.
 
 They do not ask me to monitor the square or report back.
 
@@ -5643,7 +5645,9 @@ A person arrives from the lane, reads the note and walks towards the shop. Anoth
 - **If the open patch was preserved:** The open area remains free of furniture and permanent markings. People pass through, pause and play there at different times.
 - **If the residents waited for more observations:** The arrangement remains unchanged after the extra week of observation. No physical adjustment was made.
 
-**If Candy missed C2-28:** No C2-28 outcome exists on this route. Do not select or describe one of the four outcomes. The original temporary arrangement from C2-12 has continued in ordinary use without an additional C2-28 change. Any resident decision described in this scene comes from the current review or ordinary use after the trial, not from a review Candy missed.
+**Author-only fallback:**
+
+If Candy missed C2-28, no C2-28 outcome exists on this route. Do not select or describe one of the four outcomes. The original temporary arrangement from C2-12 has continued in ordinary use without an additional C2-28 change. Any resident decision described in this scene comes from the current review or ordinary use after the trial, not from a review Candy missed.
 
 The paving report remains separate from the layout review. The visible uneven edge was reported without a cause being invented. No inspection or repair is declared complete. A surface concern belongs with the appropriate responsible channel rather than a discussion about where the bench belongs.
 
@@ -5683,7 +5687,7 @@ The residents agree. They do not want the wording to become a list of hypothetic
 
 The resident who preferred a different approach says they can live with the current temporary arrangement while it remains easy to change.
 
-The residents settle on a simple description: the current temporary arrangement will remain in place for ordinary use. **If Candy attended C2-28:** The limited next step selected after that review remains in place where applicable. **If Candy missed C2-28:** No additional C2-28 adjustment is claimed; the residents are keeping the original temporary arrangement as it stands for now. No new committee, maintenance rota, payment agreement or permanent layout is created. If a specific concern appears, residents can raise it through their usual conversations and the appropriate responsible person can decide what to do.
+The residents settle on a simple description: the current temporary arrangement will remain in place for ordinary use. No new committee, maintenance rota, payment agreement or permanent layout is created. If a specific concern appears, residents can raise it through their usual conversations and the appropriate responsible person can decide what to do.
 
 Nobody asks Candy to approve the wording. The resident who has been speaking thanks me, then turns back to the others.
 
@@ -5698,7 +5702,9 @@ The residents leave separately; one heads towards the market lane while another 
 - **Open patch preserved:** The resident says the open area remains unassigned and continues to serve people passing through or stopping briefly.
 - **Waited for more observations:** The resident says the arrangement stayed unchanged during the extra week and remains temporary.
 
-**If Candy missed C2-28:** The resident explains that the original temporary arrangement has continued without an additional C2-28 change, and that the residents are keeping it temporary for now. Do not assign one of the four outcome labels or imply Candy attended the earlier review.
+**Author-only fallback:**
+
+If Candy missed C2-28, the resident explains that the original temporary arrangement has continued without an additional C2-28 change, and that the residents are keeping it temporary for now. Do not assign one of the four outcome labels or imply Candy attended the earlier review.
 
 If Candy attended C2-28, the resident acknowledges the observation he passed on and explains that it was one view, compared with the residents' own experience before the decision was reached.
 
@@ -5723,7 +5729,7 @@ I look around the square. The bench is still a place to sit. The path is still a
 
 I walk towards the green path. The place has not become perfect, and it does not need to. If I heard the residents' explanation, I understand what they are keeping for now and what remains open. If no one was present, I leave with only the visible temporary arrangement and no claim about the decision behind it.
 
-**Continuity and consequence:** If Candy attended C2-28, use exactly one of its four outcomes. If he missed C2-28, do not assign one of those outcomes; use the missed-review fallback and describe only the current temporary arrangement. C2-71 is the resident-led conclusion to the temporary trial, not a new major player choice. Only already-known, naturally present Ananya, Meera, Devika and Deepa are eligible; no other resident is assumed. Use the explicit group path only when at least two eligible residents are present, the single-resident report only when exactly one is present, and the Candy-only path when none is present. If C2-66 was missed, omit any callback to that follow-through. No path creates permanent construction, professional inspection, a maintenance duty, payment agreement or recurring meeting.
+**Continuity and consequence:** If Candy attended C2-28, use exactly one of its four outcomes and retain the limited next step selected after that review where applicable. If he missed C2-28, no C2-28 outcome exists; do not assign one of those outcomes or claim an earlier review decision. The original temporary arrangement from C2-12 has continued without an additional C2-28 change, and any resident decision described here comes from the current review or ordinary use after the trial. C2-71 is the resident-led conclusion to the temporary trial, not a new major player choice. Only already-known, naturally present Ananya, Meera, Devika and Deepa are eligible; no other resident is assumed. Use the explicit group path only when at least two eligible residents are present, the single-resident report only when exactly one is present, and the Candy-only path when none is present. If C2-66 was missed, omit any callback to that follow-through. No path creates permanent construction, professional inspection, a maintenance duty, payment agreement or recurring meeting.
 
 ---
 
