@@ -2011,3 +2011,11 @@ Verify game #3326 failed during story validation: **602/603 tests passed**. The 
 - Moved C2-77 to Friday 3 July morning, when Ananya is scheduled at home. The route matrix and chronology regression row were updated; C2-81 remains at the separate Nayak home in the same morning period.
 - Added a regression assertion for the revised window. No scene content, character, choice, flag or schedule entry was added or changed.
 - Screenplay commit: `3ef4c044fb5c1705794395a1621b6c0032fac971`; matrix commit: `d9aa28644e9585a9d94b556808f4a34a8f83e197`; test commit: `ce1d3df76815c338cc12ddfa4e2cf26ce9df00bc`. Exact-head CI is pending.
+
+
+## C2-81 Sandeep home-window correction — 29 December 2026
+
+- The live weekly schedule places Sandeep at the Nayak home on weekday evenings, not Friday morning. C2-81's Friday 3 July morning window was therefore not reachable as authored.
+- Moved C2-81 to Friday 3 July evening. C2-77 remains Friday morning at Ananya's home and C2-78 remains Friday afternoon at the Shetty home, so the three scenes now align with their respective residents' availability.
+- Updated the route matrix and chronology regression test; no scene content, character, choice, flag or schedule entry was added.
+- Screenplay commit: `19bf090317bb340ed04cf3f2c723cb6eba264b1f`; matrix commit: `99d0350ca176c50e2b09e44ff6e69c010cac120c`; test commit: `598cef8da56e941d8d1ee34f28d9a0dca272ac51`. Exact-head CI is pending.
