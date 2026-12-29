@@ -1813,7 +1813,7 @@ After reconciling the playable-order map, a second stale detail became visible: 
 ## Third-week schedule and priority reconciliation — 29 December 2026
 
 A follow-up audit against the live Chapter Two character-event windows found several third-week screenplay scenes assigned to occupied or unavailable periods. The screenplay now respects the established schedules and priorities:
-- C2-69 is Tuesday 30 June night at Nayak home, after Tara's Tuesday-evening café window and outside her Monday/Wednesday/Thursday-afternoon Chapter Two message windows. C2-57 remains Tuesday evening, so the two do not collide.
+- C2-69 is Wednesday 1 July afternoon at Nayak home, matching Tara's established weekday-afternoon home window and existing Chapter Two rehearsal-message availability.
 - C2-83 is Wednesday 1 July evening at Meera's home, within her Monday/Wednesday/Friday-evening home window. It is gated on the existing `met-meera` and `c2-meera-photo-essay-complete` flags; if the first-meeting/photo-essay event is pending, that event takes priority and C2-83 plus its closing callback are omitted.
 - C2-68 remains Saturday 4 July afternoon, after Isha's existing Saturday-morning print-test window; its first-meeting recovery is retained.
 - C2-75 moves to Monday 29 June morning, clear of Ajja's Thursday-morning home event. C2-82 moves to Sunday 5 July night, after Ajji's existing Sunday-evening home event.
@@ -2046,7 +2046,7 @@ Verify game #3326 failed during story validation: **602/603 tests passed**. The 
 
 ## One-off resident-presence window inventory update — 29 December 2026
 
-The date-bound integration list also includes C2-69: Tara is at the Nayak home Tuesday 30 June night after her established Tuesday-evening café window. This is a one-off return-home follow-through, not a recurring Tuesday-night schedule. The route-matrix row now records that distinction. The deferred one-off presence inventory is therefore C2-66, C2-69, C2-71, C2-74 and C2-79; no recurring weekly schedule was changed.
+C2-69 has since moved to Wednesday 1 July afternoon at Nayak home, matching Tara's existing weekday-afternoon window and the Chapter Two rehearsal-message event. It is no longer a one-off presence requirement. The deferred one-off presence inventory is C2-66, C2-71, C2-74 and C2-79; no recurring weekly schedule was changed.
 
 
 ## C2-78 final chronology ordering and C2-81 test assertion — 29 December 2026
@@ -2075,5 +2075,5 @@ The date-bound integration list also includes C2-69: Tara is at the Nayak home T
 ## C2-69 Tara first-meeting priority correction — 29 December 2026
 
 - The existing Tara first-meeting event is the authority for setting `met-tara`; the Chapter Two follow-through must not recreate that introduction inside its own scene. C2-69 now runs only after the existing first-meeting event has occurred. If `met-tara` is absent, the first-meeting event retains priority and C2-69 plus its C2-14 callback are omitted.
-- The one-off Tuesday 30 June night return-home window remains after Tara's Tuesday-evening café window; it is not a recurring night schedule. The route matrix and a regression test now record the acquaintance prerequisite and priority.
+- C2-69 now uses Wednesday 1 July afternoon, matching Tara's established Nayak-home window. The existing first-meeting event runs first in that same window if needed; C2-69 follows only after `met-tara` is set.
 - Screenplay commit: `4e6752a23f1894ede519a10b960c3c6054277b5f`; matrix commit: `eff2ed49f35d92800cd310f8c88f25f4aa9c3900`; test commit: `f795b9282c1a2ef033c2895b3c4b5c87947ebeee`. Exact-head CI is pending.
