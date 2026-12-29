@@ -945,4 +945,9 @@ test("C2-43 uses Chapter One's real Devika introduction and no obsolete tea-stal
   assert.ok(scene.includes("This Thursday 18 June home visit remains gated by `met-devika`"));
   assert.ok(!scene.includes("Wednesday 17 June evening tea-stall recovery"));
   assert.ok(!screenplay.includes("tea stall remains a first-meeting recovery location"));
+  assert.ok(chapterOne.includes("draft watering rota"), "Chapter One must retain its limited plant-watering rota");
+  assert.ok(scene.includes("The plant-watering sheet from the planting morning is a separate, limited arrangement"));
+  assert.ok(scene.includes("not repairs or wider upkeep of the square"));
+  assert.ok(scene.includes("general maintenance rota"));
+  assert.ok(!scene.includes("The exception concerns a possible future voluntary arrangement, not an existing rota."));
 });
