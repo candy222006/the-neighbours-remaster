@@ -3310,4 +3310,4 @@ Exact-source route parser rerun after this author-only continuity change remains
 ### C2-60 Deepa first-meeting recovery correction — 29 December 2026
 - Corrected the missed-C2-42 path: Deepa now introduces herself by name before saying she is Isha and Kabir's mother. The previous wording identified her only through her children.
 - Existing `met-deepa-shetty` state and first-meeting memory are unchanged; no new route, scene, schedule or flag.
-- Added an exact-line regression test. Exact-head test/build/CI refresh is pending.
+- Added an exact-line regression test. Verify game **#3228 passed** on exact head `ff9a0aed0f795d4f449efcd4529e2e1bd135fdf1`: **582/582 tests**, story/relationship validation, TypeScript and production build all passed. The selected-path parser remains 72,352 / 72,403 / 72,554 words (shortest / representative / longest); this is an editorial estimate, not measured playtime. Non-blocking bundle-size and Node/punycode deprecation warnings remain.
