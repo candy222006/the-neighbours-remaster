@@ -64,7 +64,7 @@ Adjusted Candy's reference to Arjun's Chapter One advice: he now remembers Arjun
 
 C2-84's final continuity note now states the two valid retrieval states: drawer if C2-62 was attended, bag if missed; both paths place the book on the shelf. Regression assertions cover the states. The chapter opening and C2-14 close now consistently identify a three-week span.
 
-The later exact-head parser result is recorded in the 30 December verification checkpoint above: 71,904 shortest / 71,983 representative / 72,097 longest. The count is a selected-path editorial estimate, not measured runtime.
+An earlier exact-head parser result was 71,904 shortest / 71,983 representative / 72,097 longest; it is superseded by the later C2-74 recovery cleanup and Verify #3549 result in the latest checkpoint above. The current count is a selected-path editorial estimate, not measured runtime.
 
 ---
 
