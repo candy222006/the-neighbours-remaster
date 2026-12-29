@@ -812,6 +812,15 @@ test('Sunday night closing scene uses the living-room environment described by i
   assert.match(ending.text, /Ajja’s newspaper is folded on the armrest/i);
 });
 
+test('guest-room arrival beats use the bedroom environment', () => {
+  for (const id of ['settle-room', 'arrival-unpack', 'arrival-window']) {
+    assert.equal(chapterOneStory[id].background, 'bedroom', id + ' takes place in Candy’s guest room');
+  }
+  assert.match(chapterOneStory['settle-room'].text, /guest room/i);
+  assert.match(chapterOneStory['arrival-unpack'].text, /carry my bag upstairs.*wardrobe/i);
+  assert.match(chapterOneStory['arrival-window'].text, /desk lamp|window/i);
+});
+
 test('Sunday town close lets the Romanised Kannada line stand without an immediate English translation', () => {
   const text = chapterOneStory['sunday-close-town'].text;
   assert.match(text, /ondu uru andre angadigala patti matra alla/i);
