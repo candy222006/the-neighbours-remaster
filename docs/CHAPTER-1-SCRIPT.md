@@ -1945,7 +1945,7 @@ A fresh source scan finds only three menus with multiple choices sharing a desti
 
 ## Current Chapter One source-level word count — 29 December 2026
 
-The current source-level count is 23,866 all-branch words across scene text and choice labels. The representative 125-beat attended route read in sequence contains 9,338 player-visible words. These are static source counts, not measured playtime or the shortest/longest flag-aware route metrics; a fresh route recount remains pending.
+The latest independent source calculation at head d132432dd836492576f201e8cc16fc3999fa96ee reports **23,355 all-branch player-visible words**, **5,721 words on the shortest flag-valid route (91 beats)** and **11,870 words on the longest flag-valid route**. The graph contains 2,771,278,344,478,457,856,000 complete flag-valid routes. These are static source measurements using the same visible-choice, flag, entry-flag, choice-effect and fallback rules as the route-metrics test; they are not executed test output or measured playtime. The older 23,866 / 9,338 figures are superseded.
 
 
 ## Route-metric verification correction — 29 December 2026
@@ -1996,3 +1996,13 @@ A follow-up inspection found that the reachable-gate-flag helper introduced for 
 ## Character-presentation attribution cleanup — 29 December 2026
 
 The existing character-presentation regression requires a portrait/expression cue to point only at a beat whose speaker is a named character. The latest dialogue-attribution pass had changed nine previously character-led beats to Candy POV narration, but their old character presentation entries remained. Removed those stale cues from `src/story/presentation.ts` for `dinner-full`, `dinner-more`, `wednesday-meera-photo`, `wednesday-meera-close`, `saturday-ananya`, `saturday-meera`, `saturday-devika`, `saturday-chat` and `sunday-close-people`. These beats now correctly use the renderer's narration presentation rather than a mismatched character portrait. Commit: `3624089ee5babee90ed11fb31b84eca372ad8f9b`. This is a source correction; exact-head test/build execution remains pending.
+
+
+## Final dialogue-attribution and route-metric pass — 29 December 2026
+
+- A fresh speaker/action scan found nine remaining mixed beats whose named-character panel contained Candy's actions, third-person stage directions or multiple speakers: arrival-kitchen, arrival-coffee-chat, arrival-family-chat, arrival-town-chat, wednesday-ask, thursday-market-chat, friday-garden-ananya, friday-ananya-work and tuesday-evening-veranda.
+- Preserved direct character moments by splitting the opening Saraswathi, Srinivasa and Wednesday directions exchanges into character-led dialogue followed by first-person narration beats. The other six mixed exchanges now use narration while retaining their quoted dialogue, choices, effects and destinations.
+- Added regression coverage for all nine corrections, the three new narration beats, and the unchanged choice destinations.
+- The source now contains 270 unique beats. Static graph traversal finds no unresolved destinations; all beats retain day/period metadata. The updated flag-aware source calculation reports 23,355 all-branch words, a 5,721-word / 91-beat shortest route, an 11,870-word longest route and 2,771,278,344,478,457,856,000 complete flag-valid routes.
+- A source-only chronology scan found no backward day/period transitions. A fresh speaker scan found no remaining mixed action/dialogue beats; the remaining first-person Ananya routine scene is direct character speech.
+- Latest branch head: d132432dd836492576f201e8cc16fc3999fa96ee. No pull_request or push Actions run is attached to this exact head. Automated tests, typecheck and production build remain unverified; do not treat static checks as CI.
