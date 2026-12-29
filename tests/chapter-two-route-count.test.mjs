@@ -533,6 +533,7 @@ test("C2-66 group follow-through is gated and has a self-contained single-reside
   assert.ok(scene.includes("Use only the sentence belonging to the person actually present."));
   assert.ok(scene.includes("**No eligible resident present:** Keep the scene Candy-only."));
   assert.ok(scene.includes("If Ananya is present, she asks whether the bench needs to move again today."));
+  assert.ok(scene.includes("If none of the named residents is eligible, the scene remains Candy-only"));
   assert.ok(scene.includes("If Devika is present, she raises whether the notice should say how long the arrangement will remain"));
   assert.ok(!scene.includes("Ananya asks whether the bench needs to move again today. Nobody thinks it does."));
 });
