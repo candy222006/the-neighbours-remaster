@@ -338,3 +338,8 @@ Verify game run #2681 passed the route-counter test, all 690 tests, TypeScript a
 ## Kabir first-meeting / optional callback distinction — 28 December 2026
 
 The earlier Saturday-afternoon Kabir first meeting is separate from C2-07. If it is missed, required C2-20 supplies the introduction. C2-07 / `c2-kabir-bridge` is a later optional week-three callback and must not suppress C2-12's Saturday 27 June afternoon square review.
+
+
+## C2-84 player-facing book retrieval — 29 December 2026
+
+The C2-84 body now contains separate attendance-conditioned retrieval paragraphs: drawer after attended C2-62, bag after missed C2-62. Both paths move the book to the shelf. Removed the author-only explanation that previously carried the bag/drawer distinction without staging the actual player-facing location. The existing route structure and seven major choices are unchanged; exact-head parser output is pending.
