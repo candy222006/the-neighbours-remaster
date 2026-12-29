@@ -4656,7 +4656,7 @@ C2-57 includes exactly one recorded prologue-motivation dialogue callback when t
 
 The first-meeting/callback contracts remain: C2-17 introduces Meera if earlier introductions were missed; C2-28 reuses that introduction; C2-47 supplies the final Meera recovery and one C2-17 consent recap plus one C2-49/Isha callback. C2-58 introduces Rohan if needed and C2-26 reuses that introduction with only the matching invitation callback. C2-48 introduces Tara if needed and C2-37 reuses it with one recap. C2-49 introduces Isha if needed and C2-60 reuses it; the C2-22 callback appears only if Isha actually spoke with Candy. C2-21 uses one C2-44 callback. C2-07 is a later optional Kabir callback, not his first meeting; if the earlier first meeting was missed, required C2-20 supplies the introduction. C2-14 distinguishes missing the later C2-12 trial from missing the entire shared-space thread.
 
-The exact selected-path count from Verify game #3549 is **71,899 shortest / 71,978 representative / 72,092 longest** player-facing words across 61 required entries and seven major choices under full-attendance/full-cast assumptions. The shortest route is 101 words below the 72,000-word editorial floor; no mechanical padding was added. This is an editorial route estimate, not measured runtime.
+The exact selected-path count confirmed by Verify game #3564 is **71,899 shortest / 71,978 representative / 72,092 longest** player-facing words across 61 required entries and seven major choices under full-attendance/full-cast assumptions. The shortest route is 101 words below the 72,000-word editorial floor; no mechanical padding was added. This is an editorial route estimate, not measured runtime.
 
 ## Runtime-anchor screenplay expansions
 
