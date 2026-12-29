@@ -668,7 +668,7 @@ test("C2-66 follow-through stays neutral across all C2-28 outcomes and the misse
   assert.ok(!scene.includes("small shift has made the turn easier"));
   assert.ok(!scene.includes("the first change has shown"));
   assert.ok(!scene.includes("One adjustment has been tried"));
-  assert.ok(scene.includes("If he missed C2-28, no C2-28 outcome exists; do not assign one of those outcomes or claim an earlier review decision."));
+  assert.ok(scene.includes("If he missed C2-28, show the temporary arrangement from C2-12 without assigning one of the four outcomes; any resident discussion in this scene is a present-tense conversation and must not be framed as a report of the missed review."));
 });
 
 test("C2-66 group follow-through is gated and has a self-contained single-resident path", () => {
