@@ -44,53 +44,29 @@ async function loadModuleGraph(path, cache = new Map()) {
 
 const stats = { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 };
 
-test('Rohan’s Chapter Two game-night scene follows his Nayak-home schedule and is recoverable', async () => {
+test('C2-58 is available at the Nayak home and recovers Rohan’s first meeting', async () => {
   const arc = await loadModule('src/story/arcs/youth.ts');
   const world = await loadModule('src/world/daily-loop.ts');
-  assert.equal(arc.getRohanChapterTwoEvent('MONDAY', 'EVENING', 'nayak-home', ['met-rohan'], 2), null);
-  assert.equal(arc.getRohanChapterTwoEvent('MONDAY', 'EVENING', 'nayak-home', [], 3), null);
+  const event = arc.getRohanMainlineInviteEvent('SATURDAY', 'EVENING', 'nayak-home', [], 2);
+  assert.ok(event);
+  assert.equal(event.id, 'c2-58-rohan-invitation');
+  assert.equal(event.completeFlag, 'c2-58-complete');
+  assert.equal(event.choices.length, 4);
+  assert.match(event.text, /I’m Rohan/);
+  assert.ok(event.choices.every(choice => choice.effects.some(effect => effect.flag === 'met-rohan')));
+  assert.ok(world.peopleAt('SATURDAY', 'EVENING', 'nayak-home', [], 12)
+    .some(person => person.id === 'rohan-nayak' && person.status === 'around'));
 
-  for (const day of ['MONDAY', 'THURSDAY']) {
-    const event = arc.getRohanChapterTwoEvent(day, 'EVENING', 'nayak-home', ['met-rohan'], 3);
-    assert.ok(event, day);
-    assert.equal(event.id, 'c2-rohan-game-night');
-    assert.ok(world.peopleAt(day, 'EVENING', 'nayak-home', ['met-rohan'], 14).some(person => person.id === 'rohan-nayak'));
-  }
-
-  assert.equal(arc.getRohanChapterTwoEvent('TUESDAY', 'EVENING', 'nayak-home', ['met-rohan'], 3), null);
-  assert.equal(arc.getRohanChapterTwoEvent('SUNDAY', 'EVENING', 'nayak-home', ['met-rohan'], 3), null);
-  assert.equal(arc.getRohanChapterTwoEvent('MONDAY', 'EVENING', 'nayak-home', ['met-rohan', 'c2-rohan-game-night-complete'], 3), null);
+  assert.equal(arc.getRohanMainlineInviteEvent('FRIDAY', 'EVENING', 'nayak-home', [], 2), null);
+  assert.equal(arc.getRohanMainlineInviteEvent('SATURDAY', 'EVENING', 'nayak-home', ['c2-58-missed'], 2), null);
+  assert.equal(arc.getRohanMainlineInviteEvent('SATURDAY', 'EVENING', 'nayak-home', ['c2-58-complete'], 2), null);
 });
 
-test('Rohan’s scene adapts to whether the first game night has happened', async () => {
-  const arc = await loadModule('src/story/arcs/youth.ts');
-  const early = arc.getRohanChapterTwoEvent('MONDAY', 'EVENING', 'nayak-home', ['met-rohan'], 3);
-  const formatChosen = arc.getRohanChapterTwoEvent('MONDAY', 'EVENING', 'nayak-home', ['met-rohan', 'rohan-arc-1-complete'], 3);
-  const planAdjusted = arc.getRohanChapterTwoEvent('MONDAY', 'EVENING', 'nayak-home', ['met-rohan', 'rohan-arc-2-complete'], 3);
-  const firstNightDone = arc.getRohanChapterTwoEvent('MONDAY', 'EVENING', 'nayak-home', ['met-rohan', 'rohan-arc-3-complete'], 3);
-
-  assert.match(early.text, /working out the first game night/);
-  assert.match(formatChosen.text, /The format is chosen/);
-  assert.match(planAdjusted.text, /still putting the first game night together/);
-  assert.match(firstNightDone.text, /first game night is behind him/);
-  assert.match(firstNightDone.title, /second game night/);
-});
-
-test('Rohan’s second scene remembers the earlier group-planning and friendship outcomes', async () => {
-  const arc = await loadModule('src/story/arcs/youth.ts');
-  const event = arc.getRohanChapterTwoEvent('MONDAY', 'EVENING', 'nayak-home', [
-    'met-rohan', 'rohan-arc-rotation', 'rohan-arc-honest-plan', 'rohan-arc-rematch'
-  ], 3);
-  assert.match(event.text, /rotating teams he tested earlier/);
-  assert.match(event.text, /stopped promising a setup he does not have/);
-  assert.match(event.text, /rematch/);
-});
-
-test('Rohan’s three choices store separate memories and non-romantic outcomes', async () => {
+test('C2-58 four invitation outcomes store mutually exclusive memories', async () => {
   const arc = await loadModule('src/story/arcs/youth.ts');
   const progression = await loadModule('src/story/progression.ts');
-  const event = arc.getRohanChapterTwoEvent('MONDAY', 'EVENING', 'nayak-home', ['met-rohan'], 3);
-  const expected = ['c2-rohan-open-game', 'c2-rohan-own-fun', 'c2-rohan-reciprocal'];
+  const event = arc.getRohanMainlineInviteEvent('SATURDAY', 'EVENING', 'nayak-home', [], 2);
+  const expected = ['r2-invite-one-game', 'r2-invite-delegate', 'r2-invite-open-time', 'r2-invite-unsent'];
 
   for (const [index, choice] of event.choices.entries()) {
     const state = {
@@ -100,10 +76,62 @@ test('Rohan’s three choices store separate memories and non-romantic outcomes'
     };
     progression.applyChoiceEffects(state, choice.effects);
     assert.ok(state.flags.includes(expected[index]));
-    assert.equal(state.memories['rohan-nayak'].length, 1);
+    assert.ok(state.flags.includes('met-rohan'));
+    assert.equal(state.memories['rohan-nayak'].length, 2);
     assert.equal(state.relationships['rohan-nayak'].chemistry, 0);
     assert.equal(state.relationships['rohan-nayak'].affection, 0);
+    assert.equal(expected.filter(flag => state.flags.includes(flag)).length, 1);
   }
+});
+
+test('C2-26 is a no-host game follow-up with one continue and conditional C2-58 callbacks', async () => {
+  const arc = await loadModule('src/story/arcs/youth.ts');
+  const world = await loadModule('src/world/daily-loop.ts');
+  const event = arc.getRohanChapterTwoEvent('THURSDAY', 'EVENING', 'nayak-home', [], 3);
+  assert.ok(event);
+  assert.equal(event.id, 'c2-26-rohan-game-without-host');
+  assert.equal(event.completeFlag, 'c2-26-complete');
+  assert.equal(event.choices.length, 1);
+  assert.match(event.text, /I’m Rohan/);
+  assert.ok(event.choices[0].effects.some(effect => effect.flag === 'met-rohan'));
+  assert.ok(world.peopleAt('THURSDAY', 'EVENING', 'nayak-home', [], 17)
+    .some(person => person.id === 'rohan-nayak' && person.status === 'around'));
+
+  const oneGame = arc.getRohanChapterTwoEvent('THURSDAY', 'EVENING', 'nayak-home', ['met-rohan', 'r2-invite-one-game'], 3);
+  const delegate = arc.getRohanChapterTwoEvent('THURSDAY', 'EVENING', 'nayak-home', ['met-rohan', 'r2-invite-delegate'], 3);
+  const openTime = arc.getRohanChapterTwoEvent('THURSDAY', 'EVENING', 'nayak-home', ['met-rohan', 'r2-invite-open-time'], 3);
+  const unsent = arc.getRohanChapterTwoEvent('THURSDAY', 'EVENING', 'nayak-home', ['met-rohan', 'r2-invite-unsent'], 3);
+  assert.match(oneGame.text, /I kept the invitation to one game/);
+  assert.match(delegate.text, /someone else to choose the next game/);
+  assert.match(openTime.text, /I removed the schedule/);
+  assert.match(unsent.text, /I left the message unsent/);
+
+  const missed = arc.getRohanChapterTwoEvent('THURSDAY', 'EVENING', 'nayak-home', ['c2-58-missed'], 3);
+  assert.ok(missed);
+  assert.doesNotMatch(missed.text, /I kept the invitation to one game/);
+  assert.match(missed.text, /He had a list of games/);
+
+  assert.equal(arc.getRohanChapterTwoEvent('MONDAY', 'EVENING', 'nayak-home', ['met-rohan'], 3), null);
+  assert.equal(arc.getRohanChapterTwoEvent('THURSDAY', 'EVENING', 'nayak-home', ['met-rohan', 'c2-26-complete'], 3), null);
+});
+
+test('the integrated resolver prioritises C2-58 and C2-26 over Rohan’s legacy first-meeting arc', async () => {
+  const arcs = await loadModuleGraph('src/story/arcs/index.ts');
+  const keys = [
+    'ananya', 'meera', 'devika', 'isha-shetty', 'kabir-shetty',
+    'kiran-shetty', 'deepa-shetty', 'rohan-nayak', 'tara-nayak',
+    'sandeep-nayak', 'kavitha-nayak', 'lakshmi', 'raghav',
+    'nandini', 'arjun', 'ajja', 'ajji'
+  ];
+  const relationships = Object.fromEntries(keys.map(key => [key, { ...stats }]));
+
+  const invite = arcs.getCharacterArcEvent('SATURDAY', 'EVENING', 'nayak-home', [], relationships, 2);
+  assert.ok(invite);
+  assert.equal(invite.id, 'c2-58-rohan-invitation');
+
+  const followup = arcs.getCharacterArcEvent('THURSDAY', 'EVENING', 'nayak-home', [], relationships, 3);
+  assert.ok(followup);
+  assert.equal(followup.id, 'c2-26-rohan-game-without-host');
 });
 
 test('Rohan’s later cafe, green-path and home scenes remember C2-08 choices', async () => {
@@ -115,22 +143,4 @@ test('Rohan’s later cafe, green-path and home scenes remember C2-08 choices', 
   assert.match(first.text, /open game that people can join or leave/);
   assert.match(second.text, /slower game on the list because he wants to play it/);
   assert.match(third.text, /started the first game while others arrived/);
-});
-
-test('the integrated resolver preserves Rohan’s first meeting and exposes C2-08 afterward', async () => {
-  const arcs = await loadModuleGraph('src/story/arcs/index.ts');
-  const keys = [
-    'ananya', 'meera', 'devika', 'isha-shetty', 'kabir-shetty',
-    'kiran-shetty', 'deepa-shetty', 'rohan-nayak', 'tara-nayak',
-    'sandeep-nayak', 'kavitha-nayak', 'lakshmi', 'raghav',
-    'nandini', 'arjun', 'ajja', 'ajji'
-  ];
-  const relationships = Object.fromEntries(keys.map(key => [key, { ...stats }]));
-
-  const first = arcs.getCharacterArcEvent('MONDAY', 'EVENING', 'nayak-home', [], relationships, 3);
-  assert.equal(first.id, 'rohan-first-meeting');
-
-  const c2 = arcs.getCharacterArcEvent('MONDAY', 'EVENING', 'nayak-home', ['met-rohan'], relationships, 3);
-  assert.ok(c2);
-  assert.equal(c2.id, 'c2-rohan-game-night');
 });
