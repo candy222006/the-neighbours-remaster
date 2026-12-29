@@ -318,6 +318,9 @@ test("C2-79 does not force a partial or unacquainted neighbour gathering", () =>
   const scene = sceneById(screenplay, "79");
   assert.ok(scene.includes("Use the full neighbour exchange from Ananya's arrival through the three departures only if all three women are already known and naturally present"));
   assert.ok(scene.includes("If any one is unknown or unavailable, omit the named-neighbour exchange rather than forcing a partial group."));
+  assert.ok(scene.includes("On this full-gathering path she is already known to me"));
+  assert.ok(!scene.includes("If she is not known, she remains an unnamed customer"));
+  assert.ok(!scene.includes("If Devika is known and naturally present, she arrives"));
   assert.ok(scene.includes("The morning has been pleasant. Nothing has been arranged, and nothing needs to be."));
   assert.ok(scene.includes("When I leave, I carry no new obligation with me."));
   assert.ok(!scene.includes("When I leave, the envelope is gone with Meera"));
