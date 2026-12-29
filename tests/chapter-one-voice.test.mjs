@@ -729,6 +729,7 @@ test('mixed Chapter One exchanges keep action in Candy POV narration and preserv
   }
 
   assert.ok(chapterOneStory['arrival-kitchen-offer'].text.includes('First eat.'));
+  assert.match(chapterOneStory['arrival-kitchen-offer'].text, /glances towards the stairs/i);
   assert.ok(chapterOneStory['arrival-coffee-question'].text.includes("you haven't told us what you've been doing lately."));
   assert.ok(chapterOneStory['wednesday-ask'].text.includes('hasiru dari hididu hogu.'));
 });
