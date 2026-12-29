@@ -369,11 +369,11 @@ test("Chapter Two playable-order map matches the full three-week screenplay chro
     "| Tue 30 Jun, night | C2-69 — The version the group kept",
     "| Wed 1 Jul, evening | C2-83 — The folder she closes",
     "| Wed 1 Jul, night | C2-64 — The lane without lights",
+    "| Thu 2 Jul, afternoon | C2-68 — The version she sent",
     "| Thu 2 Jul, evening | C2-72 — A call from Appa",
     "| Fri 3 Jul, morning | C2-77 — The bridge that stayed up",
     "| Fri 3 Jul, evening | C2-81 — The route he won't rush",
     "| Sat 4 Jul, morning | C2-70 — The names in the notebook",
-    "| Sat 4 Jul, morning | C2-68 — The version she sent",
     "| Sat 4 Jul, afternoon | C2-78 — The stop on a separate card",
     "| Sat 4 Jul, evening | C2-73 — The sample lesson",
     "| Sun 5 Jul, morning | C2-79 — A table between errands",
@@ -416,7 +416,7 @@ test("Chapter Two third-week windows respect established character availability"
   assert.ok(scene("57").includes("**Provisional window:** Tuesday 30 June, evening."));
   assert.ok(scene("57").includes("You've been there just over two weeks."));
   assert.ok(scene("64").includes("**Provisional window:** Wednesday 1 July, night."));
-  assert.ok(scene("68").includes("**Provisional window:** Saturday 4 July, morning."));
+  assert.ok(scene("68").includes("**Provisional window:** Thursday 2 July, afternoon."));
   assert.ok(scene("68").includes("`met-isha` and `isha-arc-3-complete`"));
   assert.ok(scene("77").includes("**Provisional window:** Friday 3 July, morning."));
   assert.ok(scene("81").includes("**Provisional window:** Friday 3 July, evening."));
@@ -439,14 +439,14 @@ test("route counter excludes all continuity heading variants", () => {
 });
 
 
-test("C2-68 uses Isha's existing Saturday-morning window and respects her arc prerequisite", () => {
+test("C2-68 uses Isha's existing Thursday-afternoon window and respects her arc prerequisite", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const scene = sceneById(screenplay, "68");
-  assert.ok(scene.includes("**Provisional window:** Saturday 4 July, morning."));
+  assert.ok(scene.includes("**Provisional window:** Thursday 2 July, afternoon."));
   assert.ok(scene.includes("`met-isha` and `isha-arc-3-complete`"));
   assert.ok(scene.includes("If either prerequisite is absent, leave the scene unplayed"));
   assert.ok(!scene.includes("First-meeting recovery"));
-  assert.ok(!scene.includes("Saturday afternoon"));
+  assert.ok(!scene.includes("Saturday 4 July"));
 });
 
 test("C2-77 requires an established acquaintance before Ananya's home visit", () => {
