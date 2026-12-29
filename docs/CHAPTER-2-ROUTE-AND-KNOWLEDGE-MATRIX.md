@@ -952,3 +952,8 @@ Corrected the missed-C2-42 path so Deepa introduces herself by her own name befo
 - The count is a maximum full-attendance model: all eligible named speakers in the C2-66/C2-71 group paths are assumed known and naturally present; Chapter One/earlier Chapter Two acquaintance flags are already established; first-meeting recovery alternatives are excluded; C2-83 is included only after C2-61 completes its photo-essay arc; C2-80 is included only after the separate Kiran household event completes.
 - The shortest path is 291 words below the nominal 72,000-word editorial floor, or approximately 4 h 59 min at 240 WPM. No filler has been added to hit a round target. This is not a measured runtime or Android playthrough.
 - Verify game **#3299 passed** on exact head `c3d828127752d372870b9e11f9544fb20b664686`: **597/597 tests**, story/relationship validation, TypeScript and production build succeeded.
+
+
+## C2-84 player-facing retrieval correction — 29 December 2026
+
+The book's location is now explicit in the scene itself: if Candy attended C2-62, he retrieves it from the drawer where he put it after the family conversation; if he missed C2-62, he retrieves it from the bag where he left it after arriving. The two alternatives are separate attendance-conditioned paragraphs, not an author-facing explanation. Both paths move the book onto the shelf. The later shelf-access line is neutral to the book's origin. The existing seven major choices and route structure are unchanged.
