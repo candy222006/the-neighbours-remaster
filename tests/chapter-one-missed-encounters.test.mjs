@@ -377,7 +377,10 @@ test('Sunday community callback is gated by Saturday attendance and stays within
 
 test('Tuesday homecoming does not claim Candy heard the tea-stall regulars when he declined tea', () => {
   const recap = chapterOneStory['tuesday-homecoming-veranda'].text;
-  assert.match(recap, /describe the tea stall and the owner recognising the family/i);
+  assert.match(recap, /describe the tea stall and how the owner offered me a drink/i);
+  assert.doesNotMatch(recap, /owner recognising the family/i);
+  assert.match(chapterOneStory['tuesday-end'].text, /recognise people as well as places/i);
+  assert.doesNotMatch(chapterOneStory['tuesday-end'].text, /one new name to remember/i);
   assert.doesNotMatch(recap, /describe the tea stall and the men arguing/i);
   assert.match(recap, /The regulars have been arguing about the road for years/i);
 });
