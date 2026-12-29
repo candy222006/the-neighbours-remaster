@@ -84,21 +84,25 @@ test("C2-46 client-room callback is attendance-gated and kept distinct from the 
 });
 
 
-test("late Chapter Two first-meeting recovery handles missed prior encounters", () => {
+test("late Chapter Two first-meeting priorities preserve existing event order", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const requiredRecoveryText = [
     "If Candy has not met Kiran because C2-44 and C2-20 were both missed",
     "If Candy has not met Kiran because C2-44, C2-20 and C2-21 were all missed",
     "If Candy has not met Sandeep because C2-45 was missed",
     "If the existing `cafe-talked-to-nikhil` flag is absent, Nikhil introduces himself as the owner of Corner Café",
-    "If Candy has not met Kabir because C2-20 and optional C2-41 were both missed"
+    "let the existing `kabir-first-meeting` event run first in this Saturday-afternoon window",
+    "her existing `tara-first-meeting` event at Nayak home takes priority in this Wednesday-afternoon window"
   ];
   for (const text of requiredRecoveryText) {
-    assert.ok(screenplay.includes(text), "missing first-meeting recovery: " + text);
+    assert.ok(screenplay.includes(text), "missing first-meeting priority: " + text);
   }
+  assert.ok(screenplay.includes("Once it sets `met-kabir`, C2-78 can follow in the same window"));
+  assert.ok(screenplay.includes("Once it sets `met-tara`, C2-69 can follow in the same window"));
   assert.ok(screenplay.includes("Set the existing `met-kiran-shetty` flag and first-meeting memory."));
-  assert.ok(screenplay.includes("Set the existing `met-kabir` flag and first-meeting memory."));
   assert.ok(screenplay.includes("If `cafe-talked-to-nikhil` is already present, omit the introduction and use the familiar greeting **NIKHIL:** Same table?"));
+  assert.ok(!sceneById(screenplay, "78").includes("**First-meeting recovery:**"));
+  assert.ok(!sceneById(screenplay, "69").includes("**First-meeting recovery:**"));
   assert.ok(!sceneById(screenplay, "79").includes("If I have visited Corner Café before"));
   assert.ok(!sceneById(screenplay, "79").includes("If I have not visited Corner Café before"));
   assert.ok(screenplay.includes("**NIKHIL:** I'm Nikhil. I run the café. Would you like the table by the window?"));
