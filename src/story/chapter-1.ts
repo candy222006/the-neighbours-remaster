@@ -223,7 +223,7 @@ export const chapterOneStory: Story = {
     "day": "MONDAY",
     "period": "AFTERNOON",
     "next": "arrival-coffee-chat",
-    "text": "nanu help madtini, ajji. She gives me a look that says she had not expected the offer but is pleased by it. There is no grand task waiting: just carrying the steel bowls to the table, rinsing a few curry leaves and moving a vessel away from the edge of the counter. She tells me not to touch the hot pan, then immediately asks me to pass the spoon beside it. 'alli ide, careful.' I do as I'm told. It feels good to be useful without having to make a whole thing of it."
+    "text": "“nanu help madtini, ajji.” She gives me a look that says she had not expected the offer but is pleased by it. There is no grand task waiting: just carrying the steel bowls to the table, rinsing a few curry leaves and moving a vessel away from the edge of the counter. She tells me not to touch the hot pan, then immediately asks me to pass the spoon beside it. 'alli ide, careful.' I do as I'm told. It feels good to be useful without having to make a whole thing of it."
   },
   "arrival-rest": {
     "speaker": "Narration",
@@ -231,7 +231,7 @@ export const chapterOneStory: Story = {
     "day": "MONDAY",
     "period": "AFTERNOON",
     "next": "arrival-coffee-chat",
-    "text": "sari, kutko. You have time. She brings a glass of water and places it within reach before returning to the kitchen. I hear the tap run, a vessel scrape against the counter, and her quiet commentary to herself as she checks what is ready. Every so often she asks a question from the kitchen—whether the room is comfortable, whether the fan works, whether I found the extra bedsheet. The questions are practical, but each one carries the same message: she has been thinking about my arrival for days."
+    "text": "“sari, kutko. You have time.” She brings a glass of water and places it within reach before returning to the kitchen. I hear the tap run, a vessel scrape against the counter, and her quiet commentary to herself as she checks what is ready. Every so often she asks a question from the kitchen—whether the room is comfortable, whether the fan works, whether I found the extra bedsheet. The questions are practical, but each one carries the same message: she has been thinking about my arrival for days."
   },
   "arrival-coffee-chat": {
     "speaker": "Srinivasa",
