@@ -1474,7 +1474,7 @@ export const chapterOneStory: Story = {
     day: 'SUNDAY',
     period: 'EVENING',
     next: 'sunday-end',
-    text: "'adu olleyadu. ellarannuu onde dinadalli tilkollooke agalla. nidhanavagi agutte.' Ajji says there is no need to get to know everyone in one day; it happens gradually. She smiles and asks whether I want coffee."
+    text: "'adu olleyadu. ellarannuu onde dinadalli tilkollooke agalla. nidhanavagi agutte.' Ajji says I have time to learn the rest. She smiles and asks whether I want coffee."
   },
   'sunday-close-quiet': {
     speaker: "Srinivasa",
