@@ -17,7 +17,7 @@ import { getCharacterArcEvent } from './story/arcs';
 import { getChapterTwoCloseEvent } from './story/chapter-two-close';
 import { getFamilyCallArcEvent } from './story/arcs/family';
 import { getFamilyCheckIns, type FamilyCheckIn, type FamilyCheckInCharacter } from './story/family-checkins';
-import { getPhoneCallHistory } from './world/phone-calls';
+import { getFamilyCallJournalTitle, getPhoneCallHistory } from './world/phone-calls';
 import { createPlayerPhoneMessage, getPlayerPhoneMessages, retainPlayerPhoneMessageFlags, PLAYER_PHONE_MESSAGE_MAX_LENGTH } from './world/phone-outbox';
 import { getVideoCallInvitation } from './world/video-calls';
 import { createPhoneReminder, deletePhoneReminder, getDuePhoneReminders, getPhoneReminders, setPhoneReminderCompleted, updatePhoneReminder, type PhoneReminder, type PhoneReminderPeriod } from './world/phone-reminders';
@@ -45,10 +45,10 @@ import { getAvailableCookingChoiceFlags, prepareCookingChoice } from './world/ki
 import { getPrivateTimeSummary, recordPrivateTimeSession, retainPrivateTimeState } from './world/private-time';
 import { getObjectiveStatus, getScheduledObjectivesForDay, retainObjectiveFlags, transitionObjective } from './world/objectives';
 import { OBJECTIVES } from './world/objective-content';
-import { townLocations } from './world/places';
+import { getTownLocationDescription, townLocations } from './world/places';
 import { getNeighbourHome, getNeighbourRoom, type NeighbourHouseId, type NeighbourHomeAction } from './world/neighbour-homes';
 import { beginNeighbourHomeVisit, neighbourHomeActionConsumesTime, neighbourHomeActionRequiresResident, getMissingNeighbourHomeActionResidents, synchronizeNeighbourHomeVisitDay, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, getNeighbourHomeVisitSnapshot, restoreNeighbourHomeVisitSnapshot, getNextNeighbourHomeVisitNumber, normalizeNeighbourHomeVisitNumbers, retainNeighbourHomeCriticalFlags, type NeighbourHomeVisit, type NeighbourHomeVisitNumbers } from './world/neighbour-home-visits';
-import { describeHomeActionOutcome, getHomePlantWaterFlag, getHomeRoom, isHomePlantWateredToday, retainHomeInspectionFlags, retainHomePlantCareFlags } from './world/home-rooms';
+import { describeHomeActionOutcome, getHomePlantWaterFlag, getHomeRoom, getHomeRoomDescription, isHomePlantWateredToday, retainHomeInspectionFlags, retainHomePlantCareFlags } from './world/home-rooms';
 import { getHomeKeepsake, getLatestPhonePhoto, isSameHomeKeepsakePhoto, replaceHomeKeepsake, retainHomeKeepsakeFlags } from './world/home-keepsakes';
 import { getHomeHotspotTimeDetail } from './world/home-room-context';
 import { getOutdoorPlaceBackground, getOutdoorWeatherDetail, getOutdoorWeatherEffect } from './world/outdoor-weather';
@@ -170,6 +170,7 @@ const portraitAssets: Record<PortraitCharacterKey, string> = {
   meera: new URL('../art-bible/characters/meera.png', import.meta.url).href,
   devika: new URL('../art-bible/characters/devika.png', import.meta.url).href
 };
+const titleBackdropAsset = new URL('../art-bible/bg02_grandparents_living_room.png', import.meta.url).href;
 const emptyStats = (): RelationshipStats => ({ familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 });
 const emptyRelationships = (): RelationshipBook => ({ ananya: emptyStats(), meera: emptyStats(), devika: emptyStats(), 'isha-shetty': emptyStats(), 'kabir-shetty': emptyStats(), 'kiran-shetty': emptyStats(), 'deepa-shetty': emptyStats(), 'rohan-nayak': emptyStats(), 'tara-nayak': emptyStats(), 'sandeep-nayak': emptyStats(), 'kavitha-nayak': emptyStats(), lakshmi: emptyStats(), raghav: emptyStats(), nandini: emptyStats(), arjun: emptyStats(), ajja: emptyStats(), ajji: emptyStats() });
 const emptyMemories = (): MemoryBook => ({ ananya: [], meera: [], devika: [], 'isha-shetty': [], 'kabir-shetty': [], 'kiran-shetty': [], 'deepa-shetty': [], 'rohan-nayak': [], 'tara-nayak': [], 'sandeep-nayak': [], 'kavitha-nayak': [], lakshmi: [], raghav: [], nandini: [], arjun: [], ajja: [], ajji: [] });
@@ -182,12 +183,47 @@ const app = document.querySelector<HTMLDivElement>('#app');
 if (!app) throw new Error('App root was not found.');
 
 app.innerHTML = `
+<div class="boot-screen" id="boot-screen" role="status" aria-live="polite">
+  <img class="boot-coastal-art" src="/assets/animated/coastal-loading.svg" alt="" aria-hidden="true">
+  <div class="menu-character-stage boot-character-stage" data-menu-character-stage="boot" aria-hidden="true">
+    <figure class="menu-character-card" data-menu-character="ananya"><div class="title-character-frame"><img alt=""><div class="portrait-motion"><span class="portrait-eyelid portrait-eyelid-left"></span><span class="portrait-eyelid portrait-eyelid-right"></span></div></div><figcaption>Ananya</figcaption></figure>
+    <figure class="menu-character-card" data-menu-character="meera"><div class="title-character-frame"><img alt=""><div class="portrait-motion"><span class="portrait-eyelid portrait-eyelid-left"></span><span class="portrait-eyelid portrait-eyelid-right"></span></div></div><figcaption>Meera</figcaption></figure>
+    <figure class="menu-character-card" data-menu-character="devika"><div class="title-character-frame"><img alt=""><div class="portrait-motion"><span class="portrait-eyelid portrait-eyelid-left"></span><span class="portrait-eyelid portrait-eyelid-right"></span></div></div><figcaption>Devika</figcaption></figure>
+  </div>
+  <img class="boot-game-logo" src="/assets/branding/the-neighbours-animated-logo.svg" alt="The Neighbours" fetchpriority="high">
+  <p>SETTING THE SCENE</p>
+  <span class="boot-caption">A LITTLE WORLD IS WAKING UP</span>
+  <span class="boot-loading-rule" aria-hidden="true"></span>
+</div>
 <main class="vn-shell">
   <header class="topbar"><div class="wordmark">THE <span>NEIGHBOURS</span></div><nav><span id="active-slot-indicator" class="slot-indicator">SLOT 1</span><button id="map-button">MAP</button><button id="town-life-button">LIFE</button><button id="calendar-button">CALENDAR</button><button id="journal-button">JOURNAL</button><button id="explore-button" hidden>EXPLORE</button><button id="phone-button">PHONE <span id="phone-unread" hidden></span></button><button id="inventory-button">BAG</button><button id="history-button">LOG</button><button id="people-button">PEOPLE</button><button id="menu-button">MENU</button></nav></header>
   <section class="stage">
     <div class="scene-art scene-arrival" id="scene-art"><div class="sky"></div><div class="hills"></div><div class="house"></div><div class="mango-tree"></div><div class="ground"></div><div class="atmosphere" aria-hidden="true"></div><div class="foreground" aria-hidden="true"></div><div class="scene-hotspots" id="scene-hotspots" hidden aria-label="Things to inspect in this scene"></div></div>
     <div class="chapter-tag" id="chapter-tag">CHAPTER 01 · A PLACE TO STAY</div>
-    <div class="title-screen" id="title-screen"><div class="eyebrow">A STORY OF PEOPLE, PLACES & EVERYDAY LIFE</div><h1>THE<br><em>NEIGHBOURS</em></h1><p>A quiet town. A familiar house. A life that is about to feel a little less familiar.</p><div class="title-actions"><button class="primary-button" id="start-button">NEW GAME <span>→</span></button><button class="continue-button" id="continue-button" hidden>CONTINUE SAVED STORY</button><button class="title-link" id="save-slots-button">SAVE SLOTS</button><button class="title-link" id="title-settings-button">SETTINGS</button><button class="title-link" id="credits-button">CREDITS</button></div></div>
+    <div class="title-screen" id="title-screen">
+      <img class="title-scene-art" src="${titleBackdropAsset}" alt="" aria-hidden="true" fetchpriority="high" decoding="async" draggable="false">
+      <div class="title-backdrop-grain" aria-hidden="true"></div>
+      <section class="title-menu-panel" aria-label="Main menu">
+        <div class="title-brand-kicker"><span class="brand-rule"></span> A NEIGHBOURHOOD STORY <span class="brand-rule"></span></div>
+        <div class="title-brand"><span class="title-brand-small">THE</span><h1>NEIGHBOURS</h1><span class="title-brand-edition">REMASTERED · COASTAL KARNATAKA</span></div>
+        <p class="title-tagline">A familiar place. A thousand little stories.</p>
+        <div class="title-actions">
+          <button class="primary-button" id="start-button"><span class="menu-button-label">NEW GAME</span><span class="menu-button-arrow">↗</span></button>
+          <button class="continue-button" id="continue-button" hidden>CONTINUE SAVED STORY <span>→</span></button>
+          <button class="title-link" id="save-slots-button"><span class="title-link-index">02</span> LOAD GAME <span class="title-link-arrow">→</span></button>
+          <button class="title-link" id="title-settings-button"><span class="title-link-index">03</span> SETTINGS <span class="title-link-arrow">→</span></button>
+          <button class="title-link" id="credits-button"><span class="title-link-index">04</span> CREDITS <span class="title-link-arrow">→</span></button>
+        </div>
+        <div class="title-menu-footer"><span>FIRST-PERSON · STORY & DAILY LIFE</span><span>V 0.3 · OFFLINE READY</span></div>
+      </section>
+      <aside class="title-world-note" aria-label="About the setting">
+        <span class="world-note-line"></span>
+        <span class="world-note-kicker">SOMEWHERE BY THE COAST</span>
+        <strong>Make yourself<br>at home.</strong>
+        <span class="world-note-caption">The kettle is on. The front door is open. Your story begins here.</span>
+      </aside>
+      <div class="title-bottom-note"><span>THE NEIGHBOURS</span><span>PEOPLE · PLACES · EVERYDAY LIFE</span></div>
+    </div>
     <div class="character" id="character" hidden><div class="portrait-placeholder"><img id="character-portrait" alt="" hidden><span id="portrait-initial">S</span><div class="portrait-motion" aria-hidden="true"><span class="portrait-eyelid portrait-eyelid-left"></span><span class="portrait-eyelid portrait-eyelid-right"></span><span class="portrait-mouth"></span></div></div><div id="character-name"></div></div>
     <div class="dialogue-wrap" id="dialogue-wrap" hidden><div class="dialogue-panel"><div class="speaker-row"><strong id="speaker"></strong><span id="scene-period">LATE AFTERNOON</span></div><p id="dialogue"></p><div id="choices"></div><button id="next-button">CONTINUE　⌄</button><div class="chapter-complete" id="chapter-complete" hidden><strong>CHAPTER ONE COMPLETE</strong><span>A PLACE TO STAY · THE FIRST WEEK</span><button id="start-free-roam" type="button">CONTINUE INTO DAILY LIFE →</button></div></div></div>
     <section class="daily-life-screen" id="daily-life-screen" hidden aria-label="Daily life in the neighbourhood"><div class="daily-life-shell"><header class="daily-life-header"><div><span class="map-eyebrow">THE NEIGHBOURHOOD · DAILY LIFE</span><h2 id="daily-date">WEEK 2 · MONDAY</h2><p id="daily-time">MORNING</p></div><div class="daily-clock-track" id="daily-clock-track"><span class="is-current">MORNING</span><span>AFTERNOON</span><span>EVENING</span><span>NIGHT</span></div></header><div class="daily-weather-card" id="daily-weather-card"><span id="daily-weather-icon">🌦️</span><div><strong id="daily-weather-label">LOCAL WEATHER</strong><small id="daily-weather-detail"></small></div></div><section class="daily-festival-banner" id="daily-festival-banner" hidden><div><span class="map-eyebrow">HAPPENING TODAY</span><strong id="daily-festival-title"></strong><p id="daily-festival-description"></p></div><button id="daily-festival-action" type="button">GO TO EVENT</button></section><div class="daily-life-grid"><section class="daily-places-panel"><span class="map-eyebrow">PLACES</span><div id="daily-places" class="daily-place-list"></div></section><section class="daily-current-panel"><div id="daily-current-place" class="daily-current-place"></div><div class="daily-section-heading"><span class="map-eyebrow">WHAT TO DO</span><small>Activities take time</small></div><div id="daily-activities" class="daily-activity-list"></div><div class="daily-section-heading daily-people-heading"><span class="map-eyebrow">AT THIS PLACE</span><small>People have their own plans</small></div><div id="daily-people" class="daily-people-list"></div></section><aside class="daily-schedule-panel"><span class="map-eyebrow">AROUND TOWN RIGHT NOW</span><div id="daily-schedule" class="daily-schedule-list"></div></aside></div><footer class="daily-life-footer"><span>TIME MOVES WHEN YOU SPEND IT · THE TOWN DOESN’T WAIT</span><div><button id="daily-wait-button" type="button">WAIT FOR NEXT PERIOD</button><button id="daily-return-story" type="button">BACK TO CHAPTER ONE ENDING</button></div></footer></div></section>
@@ -1385,6 +1421,13 @@ function renderPhoneReminderList(container: HTMLElement): void {
   container.append(section);
 }
 
+function openObjectiveLocationOnMap(locationId: typeof selectedMapLocation): void {
+  selectedMapLocation = locationId;
+  renderTownMap();
+  $('#phone-modal').hidden = true;
+  $('#town-map-modal').hidden = false;
+}
+
 function renderPhoneCalendar(): void {
   const container = $('#phone-calendar-content');
   container.innerHTML = '';
@@ -1440,6 +1483,13 @@ function renderPhoneCalendar(): void {
         ? 'COMPLETED'
         : plan.timing ?? 'ACCEPTED PLAN';
       entry.append(name, detail, status);
+      if (plan.locationId) {
+        const locationButton = document.createElement('button');
+        locationButton.type = 'button';
+        locationButton.textContent = 'VIEW LOCATION ON MAP';
+        locationButton.addEventListener('click', () => openObjectiveLocationOnMap(plan.locationId!));
+        entry.append(locationButton);
+      }
       plansSection.append(entry);
     }
     container.append(plansSection);
@@ -1669,6 +1719,13 @@ function renderPhonePlans(): void {
         $('#calendar-modal').hidden = false;
       });
       calendarActions.append(viewCalendar);
+      if (item.definition.locationId) {
+        const viewLocation = document.createElement('button');
+        viewLocation.type = 'button';
+        viewLocation.textContent = 'VIEW LOCATION ON MAP';
+        viewLocation.addEventListener('click', () => openObjectiveLocationOnMap(item.definition.locationId!));
+        calendarActions.append(viewLocation);
+      }
       card.append(calendarActions);
     }
     container.append(card);
@@ -3514,7 +3571,7 @@ function renderTownMap(): void {
   }
   $('#map-location-name').textContent = selected.name;
   $('#map-location-type').textContent = selected.type;
-  $('#map-location-description').textContent = selected.description;
+  $('#map-location-description').textContent = getTownLocationDescription(selected.id, state.flags);
   const selectedPeople = presence.filter(person => person.locationId === selected.id);
   const selectedPresence = selectedPeople.map(person => person.name.split(' ')[0].toUpperCase() + ' · ' + (person.status === 'with-you' ? 'WITH YOU' : person.status === 'busy' ? 'BUSY' : 'AROUND'));
   const selectedOpenNow = state.mode === 'free-roam' ? isPublicPlaceOpen(selected.id, currentWorldPeriod(state.world)) : null;
@@ -3740,7 +3797,7 @@ function renderDailyLife(): void {
   heading.textContent = place.name;
   const description = document.createElement('p');
   const outdoorWeatherDetail = getOutdoorWeatherDetail(place.id, weather.condition);
-  description.textContent = place.description + (outdoorWeatherDetail ? ' ' + outdoorWeatherDetail : '');
+  description.textContent = getTownLocationDescription(place.id, state.flags) + (outdoorWeatherDetail ? ' ' + outdoorWeatherDetail : '');
   currentPlace.append(heading, description);
   const outdoorObservation = getOutdoorObservation(place.id);
   if (outdoorObservation) {
@@ -4073,7 +4130,7 @@ function renderHomeExploration(): void {
   $('#home-room-layout').classList.remove('is-neighbour-home');
   $('#home-room-title').textContent = room.title;
   $('#home-room-subtitle').textContent = room.subtitle;
-  $('#home-room-description').textContent = room.description;
+  $('#home-room-description').textContent = getHomeRoomDescription(room.id, state.flags, state.economy.inventory);
   const homeStory = $('#neighbour-home-story');
   homeStory.innerHTML = '';
   const day = currentWorldDay(state.world);
@@ -6969,6 +7026,7 @@ function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true):
     button.className = 'choice-button';
     button.textContent = choice.label;
     button.addEventListener('click', () => {
+      const journalTitle = event.id === 'family-call' ? getFamilyCallJournalTitle(choice.flag) ?? event.title : event.title;
       if (event.id === 'family-call') {
         const familyArc = getFamilyCallArcEvent(choice.flag, state.flags, state.world.week);
         if (familyArc) {
@@ -6976,7 +7034,7 @@ function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true):
           state.history.push('You chose: ' + choice.label);
           state.history.push(choice.response);
           if (event.completeFlag && !state.flags.includes(event.completeFlag)) state.flags.push(event.completeFlag);
-          recordJournalEntry('personal', event.title, choice.response);
+          recordJournalEntry('personal', journalTitle, choice.response);
           save(true);
           $('#personal-activity-modal').hidden = true;
           openCharacterArc(familyArc);
@@ -7009,7 +7067,7 @@ function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true):
           state.history.push('You chose: ' + choice.label);
           state.history.push(choice.response);
           applyPersonalActivityCompletionFlags(state.flags, event, choice);
-          recordJournalEntry(event.category ?? (event.completeFlag ? 'festival' : 'personal'), event.title, choice.response, event.category === 'festival' || (!event.category && event.completeFlag) ? 'festival:' + event.completeFlag : undefined);
+          recordJournalEntry(event.category ?? (event.completeFlag ? 'festival' : 'personal'), journalTitle, choice.response, event.category === 'festival' || (!event.category && event.completeFlag) ? 'festival:' + event.completeFlag : undefined);
         }
         if (state.mode === 'free-roam' && advanceTime) advanceWorldTimeWithinNeighbourHomeVisit();
         $('#personal-activity-modal').hidden = true;
@@ -7889,5 +7947,32 @@ document.addEventListener('keydown', (event) => {
     }
   }
 });
+function setupMenuCharacterStages(): void {
+  const characterKeys = ['ananya', 'meera', 'devika'] as const;
+  for (const stage of document.querySelectorAll<HTMLElement>('[data-menu-character-stage]')) {
+    for (const card of stage.querySelectorAll<HTMLElement>('[data-menu-character]')) {
+      const key = card.dataset.menuCharacter;
+      if (!key || !characterKeys.includes(key as typeof characterKeys[number])) continue;
+      const characterKey = key as typeof characterKeys[number];
+      const image = card.querySelector<HTMLImageElement>('img');
+      const frame = card.querySelector<HTMLElement>('.title-character-frame');
+      if (!image || !frame) continue;
+      image.src = portraitAssets[characterKey];
+      image.alt = '';
+      applyPortraitMotion(frame, characterKey);
+      const stopBlink = startNaturalBlink(frame);
+      menuCharacterBlinkStops.push(stopBlink);
+    }
+  }
+}
+const menuCharacterBlinkStops: Array<() => void> = [];
+setupMenuCharacterStages();
+
 loadUserSettings();
 if (load()) $('#continue-button').hidden = false;
+
+const dismissBootScreen = (): void => {
+  window.setTimeout(() => document.getElementById('boot-screen')?.classList.add('is-ready'), 420);
+};
+if (document.readyState === 'complete') dismissBootScreen();
+else window.addEventListener('load', dismissBootScreen, { once: true });

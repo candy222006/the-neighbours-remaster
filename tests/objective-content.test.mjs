@@ -17,6 +17,7 @@ test('the first authored invitation connects Ananya’s existing phone message t
   assert.equal(objective.availableFromDay, 1);
   assert.equal(objective.expiresAfterDay, 12);
   assert.equal(objective.scheduledDayIndex, 12);
+  assert.equal(objective.locationId, 'lane');
   assert.equal(new Date(2026, 5, 8 + objective.scheduledDayIndex).toDateString(), new Date(2026, 5, 20).toDateString());
   assert.match(objective.timing, /SATURDAY, 20 JUNE/);
   assert.deepEqual(objective.completeWhen.anyFlags, ['ananya-lane-cleanup-complete']);

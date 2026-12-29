@@ -22,6 +22,7 @@ async function loadTypeScript(path) {
 
 const places = await loadTypeScript('../src/world/places.ts');
 const world = await loadTypeScript('../src/world/daily-loop.ts');
+const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
 
 test('town registry has unique stable IDs and identifies the six principal homes and enterable destinations', () => {
   const ids = places.townLocations.map(place => place.id);
@@ -109,4 +110,62 @@ test('free-roam map exposes every registered open area as a zero-time destinatio
   assert.match(handler, /selectedOpenArea\.id !== currentLocationId\(\)/);
   assert.match(handler, /state\.world = travelToPlace\(state\.world, selectedOpenArea\.id\)/);
   assert.match(handler, /save\(true\);[\s\S]*?renderDailyLife\(\)/);
+});
+
+
+test('completed neighbourhood lane clean-up becomes visible in the daily place and town-map descriptions', () => {
+  const before = places.getTownLocationDescription('lane', []);
+  const after = places.getTownLocationDescription('lane', ['ananya-lane-cleanup-complete']);
+  assert.notEqual(after, before);
+  assert.match(after, /Saturday clean-up/);
+  assert.match(after, /loose branches have been gathered/);
+  const pathChoice = places.getTownLocationDescription('lane', ['ananya-lane-cleanup-path']);
+  const suppliesChoice = places.getTownLocationDescription('lane', ['ananya-lane-cleanup-supplies']);
+  assert.match(pathChoice, /helping clear the path yourself/);
+  assert.match(suppliesChoice, /organising the gloves, bags and drinking water/);
+  assert.doesNotMatch(pathChoice, /organising the gloves/);
+  assert.doesNotMatch(suppliesChoice, /gathering fallen branches/);
+  assert.equal(places.getTownLocationDescription('square', ['ananya-lane-cleanup-complete']), places.getTownLocation('square').description);
+  assert.equal(places.getTownLocationDescription('square', ['ananya-lane-cleanup-path']), places.getTownLocation('square').description);
+  assert.match(main, /getTownLocationDescription\(selected\.id, state\.flags\)/);
+  assert.match(main, /getTownLocationDescription\(place\.id, state\.flags\)/);
+});
+
+
+test('repeat outdoor visits leave durable, location-specific details in town-map and place descriptions', () => {
+  const green = places.getTownLocationDescription('green-path', ['personal-green-path-waterline', 'personal-green-path-footbridge']);
+  assert.match(green, /followed the water channel/);
+  assert.match(green, /footbridge has become a familiar pause/);
+  const square = places.getTownLocationDescription('square', ['personal-square-noticeboard', 'personal-square-bench']);
+  assert.match(square, /community notices/);
+  assert.match(square, /shaded benches/);
+  const lake = places.getTownLocationDescription('lake', ['personal-lakeside-reeds', 'personal-lakeside-reflections', 'personal-lakeside-pause']);
+  assert.match(lake, /followed the reed line/);
+  assert.match(lake, /watch the reflections/);
+  assert.match(lake, /familiar place to sit/);
+  assert.equal(places.getTownLocationDescription('green-path', []), places.getTownLocation('green-path').description);
+  assert.equal(places.getTownLocationDescription('square', ['personal-lakeside-pause']), places.getTownLocation('square').description);
+  assert.match(main, /getTownLocationDescription\(selected\.id, state\.flags\)/);
+  assert.match(main, /getTownLocationDescription\(place\.id, state\.flags\)/);
+});
+
+
+test('personal walking choices leave later memories at their matching town locations', async () => {
+  const personal = await loadTypeScript('../src/world/personal-activities.ts');
+  const cases = [
+    { activity: 'walk-lane', location: 'lane' },
+    { activity: 'green-walk', location: 'green-path' },
+    { activity: 'lake-walk', location: 'lake' }
+  ];
+  for (const item of cases) {
+    const event = personal.getPersonalActivityEvent(item.activity);
+    assert.ok(event, 'missing personal activity: ' + item.activity);
+    for (const choice of event.choices) {
+      const description = places.getTownLocationDescription(item.location, [choice.flag]);
+      assert.notEqual(description, places.getTownLocationDescription(item.location), choice.flag + ' should be visible on a later visit');
+    }
+  }
+  assert.equal(places.getTownLocationDescription('lane', ['personal-walk-green-channel']), places.getTownLocation('lane').description);
+  assert.equal(places.getTownLocationDescription('green-path', ['personal-walk-lake-long']), places.getTownLocation('green-path').description);
+  assert.equal(places.getTownLocationDescription('lake', ['personal-walk-lane-present']), places.getTownLocation('lake').description);
 });

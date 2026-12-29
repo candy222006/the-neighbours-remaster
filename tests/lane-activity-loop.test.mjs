@@ -49,6 +49,25 @@ test('lane activity offers three distinct shared-space choices without replacing
   assert.ok(personal.getPersonalActivityEvent('ananya-lane-cleanup').completeFlag);
 });
 
+test('lane outing choices leave distinct memories in the later town-map description', async () => {
+  const { getLaneActivityFlags } = await loadModule('../src/world/lane-activity-loop.ts');
+  const { getTownLocationDescription } = await loadModule('../src/world/places.ts');
+  const base = getTownLocationDescription('lane');
+  for (const flag of getLaneActivityFlags()) {
+    const description = getTownLocationDescription('lane', [flag]);
+    assert.notEqual(description, base, flag + ' should be visible on a later visit');
+  }
+  const combined = getTownLocationDescription('lane', [
+    'ananya-lane-cleanup-complete',
+    ...getLaneActivityFlags()
+  ]);
+  assert.match(combined, /small green corners/);
+  assert.match(combined, /rain tree/);
+  assert.match(combined, /shaded bend/);
+  assert.match(combined, /Saturday clean-up/);
+  assert.equal(getTownLocationDescription('green-path', getLaneActivityFlags()), getTownLocationDescription('green-path'));
+});
+
 test('lane choice flags survive the existing personal activity save-retention path', async () => {
   const { getLaneActivityFlags } = await loadModule('../src/world/lane-activity-loop.ts');
   const { retainPersonalActivityFlags } = await loadModule('../src/world/personal-activities.ts');

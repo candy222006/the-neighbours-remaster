@@ -128,3 +128,80 @@ test('plant care is day-scoped, validated and retained through the general save-
   assert.ok(!retained.includes(old));
   assert.ok(!retained.includes('home-plant-watered:v1:13:unknown-plant'));
 });
+
+
+test('the latest player-made kitchen routine is visible on later visits without changing other rooms', async () => {
+  const base = rooms.getHomeRoomDescription('kitchen', []);
+  const omelette = rooms.getHomeRoomDescription('kitchen', ['personal-cooking-omelette']);
+  const upma = rooms.getHomeRoomDescription('kitchen', ['personal-cooking-upma']);
+  const improvised = rooms.getHomeRoomDescription('kitchen', ['personal-cooking-improvised']);
+  assert.notEqual(omelette, base);
+  assert.match(omelette, /omelette and toast/);
+  assert.match(upma, /upma/);
+  assert.match(improvised, /improvised a meal/);
+  assert.match(rooms.getHomeRoomDescription('kitchen', ['personal-cooking-upma', 'personal-cooking-omelette']), /omelette and toast/);
+  assert.equal(rooms.getHomeRoomDescription('living-room', ['personal-cooking-omelette']), rooms.getHomeRoom('living-room').description);
+  assert.match(await readFile(new URL('../src/main.ts', import.meta.url), 'utf8'), /getHomeRoomDescription\(room\.id, state\.flags, state\.economy\.inventory\)/);
+});
+
+
+test('the latest computer or gaming routine is visible on later bedroom visits', () => {
+  const base = rooms.getHomeRoomDescription('bedroom', []);
+  const project = rooms.getHomeRoomDescription('bedroom', ['personal-computer-project']);
+  const learning = rooms.getHomeRoomDescription('bedroom', ['personal-computer-learning']);
+  const organised = rooms.getHomeRoomDescription('bedroom', ['personal-computer-organised']);
+  const balanced = rooms.getHomeRoomDescription('bedroom', ['personal-gaming-balanced']);
+  const explored = rooms.getHomeRoomDescription('bedroom', ['personal-gaming-explored']);
+  const longSession = rooms.getHomeRoomDescription('bedroom', ['personal-gaming-long-session']);
+  for (const description of [project, learning, organised, balanced, explored, longSession]) assert.notEqual(description, base);
+  assert.match(project, /personal computer project/);
+  assert.match(learning, /technology or science video/);
+  assert.match(organised, /sorted the files/);
+  assert.match(balanced, /couple of matches/);
+  assert.match(explored, /unfamiliar game or mode/);
+  assert.match(longSession, /longer casual gaming session/);
+  assert.match(rooms.getHomeRoomDescription('bedroom', ['personal-computer-project', 'personal-gaming-explored']), /unfamiliar game or mode/);
+  assert.match(rooms.getHomeRoomDescription('bedroom', ['personal-gaming-explored', 'personal-computer-project']), /personal computer project/);
+});
+
+
+test('recent plant care is visible in the matching veranda and garden descriptions', () => {
+  const jasmine = rooms.getHomeRoomDescription('veranda', ['home-plant-watered:v1:18:jasmine-pot']);
+  const tulsi = rooms.getHomeRoomDescription('garden', ['home-plant-watered:v1:20:tulsi-plant']);
+  const pots = rooms.getHomeRoomDescription('garden', ['home-plant-watered:v1:19:garden-pots']);
+  assert.match(jasmine, /jasmine pot has been watered/);
+  assert.match(tulsi, /tulsi has been watered/);
+  assert.match(pots, /row of pots has been watered/);
+  assert.equal(rooms.getHomeRoomDescription('garden', ['home-plant-watered:v1:20:jasmine-pot']), rooms.getHomeRoom('garden').description);
+  assert.equal(rooms.getHomeRoomDescription('veranda', ['home-plant-watered:v1:20:tulsi-plant']), rooms.getHomeRoom('veranda').description);
+  assert.equal(rooms.getHomeRoomDescription('garden', ['home-plant-watered:v1:20:unknown-plant']), rooms.getHomeRoom('garden').description);
+});
+
+
+test('the grandparents kitchen reflects groceries currently held in the active inventory', async () => {
+  const base = rooms.getHomeRoomDescription('kitchen', [], {});
+  const stocked = rooms.getHomeRoomDescription('kitchen', [], {
+    eggs: 2,
+    bread: 1,
+    'market-curry-leaves': 3,
+    'market-tomatoes': 1
+  });
+  assert.equal(base, rooms.getHomeRoom('kitchen').description);
+  assert.match(stocked, /groceries you have brought home are on hand: eggs, bread, tomatoes, curry leaves/);
+  assert.equal(rooms.getHomeRoomDescription('living-room', [], { eggs: 2 }), rooms.getHomeRoom('living-room').description);
+  assert.equal(rooms.getHomeRoomDescription('kitchen', [], { eggs: 0, bread: -1, rava: Number.NaN }), rooms.getHomeRoom('kitchen').description);
+});
+
+test('pantry feedback updates after ingredients are consumed and stays save-slot scoped', () => {
+  const beforeCooking = rooms.getHomeRoomDescription('kitchen', [], { eggs: 1, bread: 1, rava: 1 });
+  const afterCooking = rooms.getHomeRoomDescription('kitchen', [], { rava: 1 });
+  assert.match(beforeCooking, /eggs, bread, semolina/);
+  assert.doesNotMatch(afterCooking, /eggs|bread/);
+  assert.match(afterCooking, /semolina/);
+});
+
+test('pantry inventory feedback composes with existing kitchen routine memories', () => {
+  const description = rooms.getHomeRoomDescription('kitchen', ['personal-cooking-omelette'], { eggs: 1 });
+  assert.match(description, /omelette and toast/);
+  assert.match(description, /groceries you have brought home are on hand: eggs/);
+});

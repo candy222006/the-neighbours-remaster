@@ -1,3 +1,5 @@
+import type { LocationId } from '../story/types';
+
 export type ObjectiveKind = 'story' | 'personal' | 'invitation' | 'discovery';
 
 export type ObjectiveStatus = 'locked' | 'available' | 'active' | 'completed' | 'declined' | 'missed';
@@ -10,6 +12,8 @@ export type ObjectiveDefinition = {
   source: string;
   timing?: string;
   nextStep?: string;
+  /** Canonical town-map destination for a scheduled commitment. */
+  locationId?: LocationId;
   requiredFlags?: readonly string[];
   blockedFlags?: readonly string[];
   availableFromDay?: number;

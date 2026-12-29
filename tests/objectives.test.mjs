@@ -204,3 +204,4 @@ test('completion conditions remain completed after the invitation expiry day', (
     'completed'
   );
 });
+

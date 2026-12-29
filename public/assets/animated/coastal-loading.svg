@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320">
+  <defs>
+    <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#4f796d"/><stop offset="1" stop-color="#142e2b"/></linearGradient>
+    <radialGradient id="sun"><stop stop-color="#f6d9a4" stop-opacity=".8"/><stop offset="1" stop-color="#f6d9a4" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="360" cy="112" r="100" fill="url(#sun)"/>
+  <circle cx="360" cy="112" r="26" fill="#efd4a5" opacity=".78"/>
+  <path d="M0 156Q100 145 180 158T360 156T540 158T720 154V320H0Z" fill="#6b9180" opacity=".36"/>
+  <path d="M0 190Q90 165 180 190T360 190T540 190T720 186V320H0Z" fill="url(#sea)" opacity=".86">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 190Q90 165 180 190T360 190T540 190T720 186V320H0Z;M0 190Q90 205 180 190T360 190T540 190T720 198V320H0Z;M0 190Q90 165 180 190T360 190T540 190T720 186V320H0Z"/>
+  </path>
+  <path d="M0 220Q90 198 180 220T360 220T540 220T720 216" fill="none" stroke="#d7c69f" stroke-opacity=".48" stroke-width="2">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite" values="M0 220Q90 198 180 220T360 220T540 220T720 216;M0 220Q90 240 180 220T360 220T540 220T720 236;M0 220Q90 198 180 220T360 220T540 220T720 216"/>
+  </path>
+  <path d="M0 258Q100 240 200 258T400 258T600 258T800 254" fill="none" stroke="#c4d4c0" stroke-opacity=".25" stroke-width="3">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite" values="M0 258Q100 240 200 258T400 258T600 258T800 254;M0 258Q100 275 200 258T400 258T600 258T800 270;M0 258Q100 240 200 258T400 258T600 258T800 254"/>
+  </path>
+  <g fill="none" stroke="#f5e5c7" stroke-width="2" stroke-linecap="round" opacity=".65">
+    <path d="M500 92q10-8 20 0q10-8 20 0"><animateTransform attributeName="transform" type="translate" values="-40 0;45 0;-40 0" dur="18s" repeatCount="indefinite"/></path>
+    <path d="M555 112q7-6 14 0q7-6 14 0"><animateTransform attributeName="transform" type="translate" values="30 0;-35 0;30 0" dur="21s" repeatCount="indefinite"/></path>
+  </g>
+</svg>
