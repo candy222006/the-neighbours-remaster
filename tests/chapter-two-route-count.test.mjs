@@ -153,6 +153,15 @@ test("C2-14 date boundary follows the final Monday-morning scene", () => {
 });
 
 
+test("C2-71 opening stays neutral across every C2-28 outcome", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene = sceneById(screenplay, "71");
+  const opening = scene.slice(0, scene.indexOf("I approach the noticeboard."));
+  assert.ok(opening.includes("The notice remains temporary, the bench is still available to anyone who wants to sit, and the open patch remains available for passing, pausing or play."));
+  assert.ok(!opening.includes("The notice has been replaced once"));
+  assert.ok(!opening.includes("the bench has shifted only when someone needed a little more room"));
+});
+
 test("C2-71 uses distinct group, single-resident and Candy-only paths", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const scene = sceneById(screenplay, "71");

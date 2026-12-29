@@ -962,3 +962,12 @@ The book's location is now explicit in the scene itself: if Candy attended C2-62
 ## C2-66 neutral opening across all C2-28 outcomes — 30 December 2026
 
 The C2-66 opening no longer claims that the square visibly changed or that Candy knows a review happened. This keeps the opening accurate when the residents chose to wait without making a physical or notice change, and when Candy missed C2-28. The selected outcome remains described only in its matching conditional path; no choice, route, flag, schedule or runtime behavior changed. A regression test protects the neutral opening.
+
+
+## C2-71 outcome-neutral opening — 30 December 2026
+
+The C2-71 opening now describes only facts that hold across all four C2-28 outcomes. It no longer implies that the notice was replaced or the bench shifted when the selected path may have made no physical or notice change. The later conditional outcome block remains the source of route-specific state. Added a regression assertion. No choice, route, flag, schedule or runtime behavior changed.
+
+## C2-66 opening correction verification — 30 December 2026
+
+The neutral C2-66 opening and its regression test passed Verify game **#3477** on exact screenplay/test/matrix head c0ef511974647f3d506fa471f5598e783b495ca1: **610/610 tests**, story/relationship validation, TypeScript checking and Vite production build succeeded. The exact selected-path parser reports **71,835 shortest / 71,908 representative / 72,028 longest** words. These are full-attendance editorial route estimates, not measured runtime. The subsequent audit and handoff changes are documentation-only.

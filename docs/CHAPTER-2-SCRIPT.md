@@ -5619,7 +5619,7 @@ She carries the notebook inside. The conversation has not become a biology lesso
 **Cast:** Candy; Ananya, Meera, Devika and Deepa only if each is already known and naturally present. No one is summoned to complete the group.  
 **Mainline role:** Give the shared-space story a proportionate conclusion after another week of ordinary use. The residents decide what to retain for now, but do not declare the square permanently finished or assign ongoing duties.
 
-The square has had another week to settle around the temporary arrangement. The chalk marks are lighter now. The notice has been replaced once, and the bench has shifted only when someone needed a little more room. Nothing looks newly built or permanently fixed.
+The square has had another week to settle around the temporary arrangement. The notice remains temporary, the bench is still available to anyone who wants to sit, and the open patch remains available for passing, pausing or play. Nothing looks newly built or permanently fixed.
 
 I approach the noticeboard. The temporary arrangement is visible from the path, whether anyone is there to discuss it or not. If Ananya is known and present, she has the two layout sketches folded in her notebook. If Meera is known and present, she has a small set of photographs from different days, all framed around the space rather than the people using it. If Devika is known and present, she has the latest wording of the temporary note. The material that is present is useful, but none of it provides a finished answer.
 
