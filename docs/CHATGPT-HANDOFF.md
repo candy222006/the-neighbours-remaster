@@ -3505,3 +3505,12 @@ C2-69 has since moved to Wednesday 1 July afternoon at Nayak home, matching Tara
 - C2-69 now uses Wednesday 1 July afternoon, matching Tara's established Nayak-home window. The existing first-meeting event runs first in that same window if needed; C2-69 follows only after `met-tara` is set. Matrix and regression coverage updated.
 - Screenplay commit: `4e6752a23f1894ede519a10b960c3c6054277b5f`; matrix commit: `eff2ed49f35d92800cd310f8c88f25f4aa9c3900`; test commit: `f795b9282c1a2ef033c2895b3c4b5c87947ebeee`; audit commit: `59169e94d072ce9bb1b47f5c04c6a3765fb08c33`.
 - Exact-head CI is pending. Keep Chapter Two story and route work as the only active priority.
+
+
+## C2-69 Wednesday-window first-meeting handoff — 29 December 2026
+
+- Moved C2-69 from Tuesday 30 June night to Wednesday 1 July afternoon, matching Tara's established Nayak-home schedule and the existing Chapter Two rehearsal-message resolver. It is no longer a one-off night exception.
+- If `met-tara` is absent, `tara-first-meeting` runs first in the same Wednesday-afternoon window; once it sets the flag, C2-69 follows without repeating the introduction. If the flag remains absent, omit the follow-through and its C2-14 callback.
+- Screenplay progression, route matrix and tests updated. The one-off presence inventory no longer includes C2-69.
+- Latest screenplay commit: `3e2fd20ea0c3fc70be65058087f02b856bacd4a1`; progression commit: `85e2ab4a9c2197c5b661318df6866d8f6b8d69e1`; matrix commit: `1b055d55c2d3eadadcaf7edcaa59bb46d0e562ea`; test commits: `49099e54a34933bfe1d7b8c150f6b25690859fc2`, `a0f58badd75bda857cd6ebcce9479a3400cfc345`, and `7414e90ee0281f2a637f2a6f43069e57e7b80305`; audit commit: `e9a68d5d444101168a689bdb64d7d9c1c2056ed6`.
+- Exact-head CI is pending. Continue Chapter Two story and route work only.
