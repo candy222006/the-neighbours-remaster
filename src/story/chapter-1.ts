@@ -204,7 +204,7 @@ export const chapterOneStory: Story = {
     "background": "living-room",
     "day": "MONDAY",
     "period": "AFTERNOON",
-    "text": "She looks at the bag I have brought downstairs. 'adannella amele nodabahudu. First eat.'",
+    "text": "She glances towards the stairs, then back at me. 'adannella amele nodabahudu. First eat.'",
     "choices": [
       {
         "label": "Offer to help her in the kitchen.",
