@@ -3438,3 +3438,11 @@ Verify game #3326 failed on `39fa9279a56fbbfe31ca5a5c4e78525085ceb665`: **602/60
 - Moved C2-77 to Friday 3 July morning, when Ananya is scheduled at home. The route matrix and chronology test now match. C2-81 remains in the same period at the separate Nayak home.
 - Screenplay commit: `3ef4c044fb5c1705794395a1621b6c0032fac971`; matrix commit: `d9aa28644e9585a9d94b556808f4a34a8f83e197`; test commit: `ce1d3df76815c338cc12ddfa4e2cf26ce9df00bc`; audit commit: `dbb9a87498a66acc5095bfaa8b7ff5df582c4ba1`.
 - Exact-head CI is pending. Continue checking proposed scene windows against the live weekly schedule and do not claim story completion or measured playtime.
+
+
+## C2-81 Sandeep home-window correction — 29 December 2026
+
+- C2-81's Friday 3 July morning window was outside Sandeep's established Nayak-home availability. He is scheduled there on weekday evenings.
+- Moved C2-81 to Friday 3 July evening. C2-77 remains Friday morning at Ananya's home and C2-78 Friday afternoon at the Shetty home. Matrix and chronology test updated.
+- Screenplay commit: `19bf090317bb340ed04cf3f2c723cb6eba264b1f`; matrix commit: `99d0350ca176c50e2b09e44ff6e69c010cac120c`; test commit: `598cef8da56e941d8d1ee34f28d9a0dca272ac51`; audit commit: `0f7cf8730da41c0f466a204322e653431220a64f`.
+- Exact-head CI is pending. Continue checking proposed scenes against actual resident availability; do not start free-roam or gameplay integration.
