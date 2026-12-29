@@ -82,6 +82,7 @@ test('C2-20 replaces the duplicate Kabir arc slot and preserves first meetings',
   assert.ok(recovery);
   assert.equal(recovery.id, 'c2-78-kabir-stop-card');
   assert.equal(recovery.completeFlag, 'c2-78-complete');
+  assert.ok(recovery.choices[0].effects.some(effect => effect.flag === 'kabir-arc-2-complete'));
   assert.match(recovery.text, /He explains that he has been trying to fit a bus stop/);
   assert.doesNotMatch(recovery.text, /He remembers the earlier question/);
 
