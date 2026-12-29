@@ -167,40 +167,8 @@ export function getMeeraArcEvent(
     };
   }
 
-  if (!has('meera-arc-2-complete')) {
-    if (!atTea) return null;
-    const callback = has('meera-arc-location-help')
-      ? 'She has added two places from the route I suggested and shows me how the changing light altered the same wall.'
-      : has('meera-arc-artistic-interest')
-        ? 'She remembers that I asked about the small details and turns the camera towards a photograph of a chipped blue cup.'
-        : 'She has printed a few small proofs and spread them beside her tea.';
-    return {
-      id: 'meera-arc-consent',
-      character: 'meera',
-      speaker: 'Meera',
-      title: 'Who gets to be in the frame?',
-      locationId: 'tea',
-      completeFlag: 'meera-arc-2-complete',
-      text: 'The tea stall is quieter than usual. Meera has arranged three small prints beside her steel tumbler. ' + callback + ' One photograph includes a regular customer in the background; another shows only his hands passing a glass across the counter. “He said he does not mind being photographed, but he has not said where the picture will appear. That is not the same thing.” She taps the second print. “I can make a strong series without turning people into props. But sometimes the person in the frame is the whole point, and then I need to ask properly.” She looks at the prints again. “Which way would you handle this one?”',
-      choices: [
-        {
-          label: 'Use the frame without identifiable faces unless people clearly agree.',
-          response: '“That is the safer frame for now. If he wants to be included after I explain where it will appear, we can take another photograph with him in it.”',
-          effects: effect({ respect: 1, trust: 1 }, 'Candy supported Meera’s decision to protect people’s privacy in her photographs.', 'meera-arc-privacy-first')
-        },
-        {
-          label: 'Ask the people in the photographs and let them choose how they appear.',
-          response: '“Exactly. I can show them the print, explain the use, and let them say no without making it awkward. That is how I want to work.”',
-          effects: effect({ trust: 1, familiarity: 1 }, 'Candy supported consent and gave photographed residents a say in the final work.', 'meera-arc-consent-first')
-        },
-        {
-          label: 'Say the candid frame looks more authentic and should be used.',
-          response: '“It may look more spontaneous, but that does not give me permission. Authenticity is not an excuse to ignore the person in the picture.”',
-          effects: [{ character: 'meera', changes: { trust: -1, respect: -1 }, memory: 'Candy suggested using an identifiable candid photograph without clear publication consent.', flag: 'meera-arc-pressed-candid' }]
-        }
-      ]
-    };
-  }
+  // C2-47 now owns the consent decision and sets this flag on both attended and missed routes.
+  if (!has('meera-arc-2-complete')) return null;
 
   if (!has('meera-arc-3-complete')) {
     if (!atPath) return null;
