@@ -6950,7 +6950,7 @@ If Meera's privacy or consent choices were part of my time here, her photographs
 - **If Candy suggested asking for permission only if they naturally met again:** I remember that Meera left the possibility open without searching for the person or making publication depend on a yes. The image remained private unless a natural opportunity arose.
 - **If Candy suggested holding the whole sequence unpublished:** I remember that Meera was willing to wait, but she did not let one uncertain photograph make the two appropriate images unusable. A smaller, honest selection remained possible.
 
-If I visited Meera while she was arranging her personal photo essay, I remember her provisional title, *Between showers*. She had not decided whether the sequence would become anything public, and she was still free to change its order. The title belonged to her work, not to a promise she had made to me.
+If I attended C2-61, I remember Meera's provisional working title, *Between showers*. She had not decided whether the sequence would become anything public, and she was still free to change its order. The title belonged to her work, not to a promise she had made to me. If I missed C2-61, this callback is omitted; later encounters do not retroactively give me knowledge of the June prints or title.
 
 If Devika's boundary or agreement work was part of my time here, I remember the difference between explaining a rule and deciding it for someone else. A shared arrangement only works when the people living with it have a say.
 
