@@ -88,7 +88,7 @@ test("late Chapter Two first-meeting recovery handles missed prior encounters", 
     "If Candy has not met Kiran because C2-44 and C2-20 were both missed",
     "If Candy has not met Kiran because C2-44, C2-20 and C2-21 were all missed",
     "If Candy has not met Sandeep because C2-45 was missed",
-    "If Candy missed C2-52, Nikhil introduces himself as the owner of Corner Café",
+    "If the existing `visited-cafe` flag is absent, Nikhil introduces himself as the owner of Corner Café",
     "If Candy has not met Kabir because C2-20 and optional C2-41 were both missed"
   ];
   for (const text of requiredRecoveryText) {
@@ -96,8 +96,8 @@ test("late Chapter Two first-meeting recovery handles missed prior encounters", 
   }
   assert.ok(screenplay.includes("Set the existing `met-kiran-shetty` flag and first-meeting memory."));
   assert.ok(screenplay.includes("Set the existing `met-kabir` flag and first-meeting memory."));
-  assert.ok(screenplay.includes("If I attended C2-52, Nikhil recognises me"));
-  assert.ok(screenplay.includes("If I missed C2-52, use the first-meeting introduction above; do not imply he recognises me"));
+  assert.ok(screenplay.includes("If I have visited Corner Café before, Nikhil recognises me"));
+  assert.ok(screenplay.includes("If I have not visited Corner Café before, use the first-meeting introduction above; do not imply he recognises me"));
   assert.ok(screenplay.includes("**NIKHIL:** I'm Nikhil. I run the café. Would you like the table by the window?"));
 });
 
@@ -265,6 +265,30 @@ test("C2-74 introduces Basavaraj when Candy missed the first tea-stall scene", (
   assert.ok(!scene.includes("met-basavaraj"));
 });
 
+
+test("mainline public-place scenes preserve existing discovery flags and first introductions", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const market = sceneById(screenplay, "50");
+  assert.ok(market.includes("set the existing `visited-market` flag if absent"));
+  const cafe = sceneById(screenplay, "52");
+  assert.ok(cafe.includes("If the existing `visited-cafe` flag is absent, Nikhil introduces himself"));
+  assert.ok(cafe.includes("I'm Nikhil, by the way. I run the café."));
+  assert.ok(cafe.includes("sets the existing `visited-cafe` flag if absent"));
+  const bakery = sceneById(screenplay, "54");
+  assert.ok(bakery.includes("If the existing `bakery-talked-to-kavya` flag is absent"));
+  assert.ok(bakery.includes("I'm Kavya, by the way. I run this bakery."));
+  assert.ok(bakery.includes("sets the existing `visited-bakery` flag if absent"));
+  assert.ok(bakery.includes("sets `bakery-talked-to-kavya` after the first-meeting introduction"));
+  const store = sceneById(screenplay, "56");
+  assert.ok(store.includes("sets the existing `visited-provision` flag if absent"));
+  const festivalMarket = sceneById(screenplay, "65");
+  assert.ok(festivalMarket.includes("sets the existing `visited-market` flag"));
+  const pharmacy = sceneById(screenplay, "76");
+  assert.ok(pharmacy.includes("If the existing `visited-pharmacy` flag is absent"));
+  assert.ok(pharmacy.includes("sets the existing `visited-pharmacy` flag if absent"));
+  const cafeReturn = sceneById(screenplay, "79");
+  assert.ok(cafeReturn.includes("If `visited-cafe` is absent, the scene itself counts as the first café discovery"));
+});
 
 test("C2-76 introduces the scheduled pharmacist by name", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
