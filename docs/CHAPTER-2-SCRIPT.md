@@ -201,7 +201,7 @@ Historical expansion note — 27 December 2026. The original 16 standalone sched
 
 ### C2-01 — A place people use differently
 
-**Status:** Legacy runtime-source draft; superseded by the expanded mainline **C2-01 — The first conversation about the square** in Section 3A below. This is not a second visit or a separate route entry. Keep the existing C2-01 event identity, but use only the expanded mainline scene as the canonical Chapter Two screenplay during integration.
+**Status:** Legacy runtime-source draft; superseded by the expanded mainline **C2-01 — The first conversation about the square** in the later **Runtime-anchor screenplay expansions** section. This is not a second visit or a separate route entry. Keep the existing C2-01 event identity, but use only the expanded mainline scene as the canonical Chapter Two screenplay during integration.
 
 **Setting:** Saturday 20 June, afternoon, town square; main story anchor.  
 **Potential participants:** Ananya, Meera and Devika, but include only those who are met, scheduled at the square and marked around. One available neighbour can carry the scene; do not fabricate the presence of the others. **Presence gating:** omit every line and exchange belonging to an absent resident. With one resident, retain only that resident's dialogue and the neutral first-person observations; do not leave another resident's reply in the scene or attribute an absent resident's view to the person present. With no eligible resident, use a Candy-only square visit and do not invent a conversation.  
