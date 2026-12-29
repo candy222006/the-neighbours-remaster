@@ -509,3 +509,16 @@ test("C2-16 properly introduces Basavaraj before C2-74's missed-scene recovery",
   assert.ok(scene74.includes("Do not imply prior acquaintance"));
   assert.ok(scene74.includes("no new persistent flag is required"));
 });
+
+
+test("C2-01 single-resident path never invents absent neighbours or group agreement", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene = sceneById(screenplay, "01");
+  assert.ok(scene.includes("If exactly one eligible resident is present, that person describes only their own observation"));
+  assert.ok(scene.includes("**If two or more eligible residents led the scene:**"));
+  assert.ok(scene.includes("**If exactly one eligible resident led the scene:**"));
+  assert.ok(scene.includes("The resident does not refer to absent neighbours as if they had spoken, agreed or compared views."));
+  assert.ok(scene.includes("This is an agreement among those present only; it does not stand in for an absent resident's view."));
+  assert.ok(!scene.includes("If an eligible resident led the scene: The residents continue talking after the choice."));
+  assert.ok(!scene.includes("Someone asks whether the bench needs to move immediately; the group agrees"));
+});
