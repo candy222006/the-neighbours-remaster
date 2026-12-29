@@ -155,7 +155,7 @@ test("C2-14 C2-66 callback respects the C2-28 route and resident presence", () =
   assert.ok(callback.includes("visible state of the limited next step the residents selected"));
   assert.ok(callback.includes("if none were present, I saw only the arrangement and did not learn what they thought"));
   assert.ok(callback.includes("If Candy missed C2-28, use this alternate callback"));
-  assert.ok(callback.includes("original temporary arrangement continuing without an additional change"));
+  assert.ok(callback.includes("original temporary arrangement still in place, with no additional change visible to me"));
   assert.ok(!callback.includes("the residents had begun only the small next step they chose"));
 });
 
