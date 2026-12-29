@@ -3422,3 +3422,11 @@ Verify game #3326 failed on `39fa9279a56fbbfe31ca5a5c4e78525085ceb665`: **602/60
 - No scene, route, choice, flag, schedule or character system was added or moved. Regression coverage checks the scene's window and absence of Kiran.
 - Screenplay commit: `215e66e13680e4f42111b8c2dbf7bd3c34ba1050`; test commit: `ecbc0f2938d04098c3aa2d256dbf710e024fc07b`; audit commit: `725e0a6845a6acdf84265eb8fd90d64dee72c42c`.
 - Exact-head CI is pending. Continue Chapter Two editorial and schedule review only; PR #283 remains open/draft/unmerged and Chapter Three/gameplay/APK work remains out of scope.
+
+
+## C2-68 Isha schedule and prerequisite correction — 29 December 2026
+
+- C2-68 was dated Saturday 4 July afternoon, but the live schedule and existing `c2-isha-print-test` event place Isha at Shetty home on Saturday morning (with Tuesday/Thursday afternoon recovery windows). The afternoon screenplay slot was unreachable.
+- Moved C2-68 and its route-matrix row to Saturday 4 July morning. Removed the impossible first-meeting fallback because the event requires both `met-isha` and `isha-arc-3-complete`; the scene is explicitly conditional on those existing prerequisites and must not interrupt an unfinished Isha arc.
+- Screenplay commit: `91e7b230aabeff2c54c96ff7492e70bbfa2823fd`; matrix commit: `a94f5810a5265805bee4557873d8b0e9004dca2a`; test commit: `9543cc5e9a6ea65f5b095b0392272fd73328f13e`; audit commit: `08e2a3b06aa7ac21ed5cf2f482c8e834d40a1fa3`.
+- Exact-head CI is pending. Refresh the route count and confirm no conflict with C2-70 at the separate Nayak home before sign-off. PR #283 remains open/draft/unmerged.
