@@ -228,6 +228,138 @@ function trialChoices(lead: SharedSpaceLead): CharacterArcChoice[] {
   ];
 }
 
+export function getC228MainlineEvent(
+  day: WorldDay,
+  period: WorldPeriod,
+  locationId: LocationId,
+  flags: string[],
+  week: number
+): CharacterArcEvent | null {
+  if (week !== 3) return null;
+
+  if (
+    day === 'SUNDAY' &&
+    period === 'MORNING' &&
+    locationId === 'green-path' &&
+    !has(flags, 'c2-28-morning-complete') &&
+    !has(flags, 'c2-41-complete')
+  ) {
+    const meeraPresent = has(flags, '__meera-present');
+    const metMeera = has(flags, 'met-meera');
+    const meeraIntroduction = meeraPresent
+      ? metMeera
+        ? 'Meera stands just beyond the tree’s shade with her camera lowered. “You came back to the green path. Either you like the shade or you’re beginning to suspect this is where the interesting things happen.”'
+        : 'Meera stands just beyond the tree’s shade with her camera lowered. “I’m Meera. I take photographs for work, mostly freelance. You’re staying with Srinivasa uncle, right? I have seen you around, but we haven’t properly met.” I introduce myself. She gestures towards the path.'
+      : '';
+    const meeraConversation = meeraPresent
+      ? [
+          'She asks whether I want to walk towards the square.',
+          'The first visit is quiet. The bench is mostly in shade, and the path is clear. From the entrance, the noticeboard is easy to see. The route looks comfortable.',
+          'Meera asks what a photograph would leave out if she recorded the square now.',
+          'I say it would not show how the place feels when people are there.',
+          '“Exactly. An empty view can show the layout. It cannot tell us whether the layout works when people use it.”',
+          'She keeps the camera down. We look at the bench from the green-path side. The tree and the seat line up differently from this angle. The route is still open, but the approach feels narrower than it did from the entrance.',
+          'Meera says she can record the physical arrangement later, but she does not want to use a photograph as a substitute for watching how people move. She also does not want the camera to turn an ordinary passer-by into evidence for a decision they never agreed to.',
+          'I ask whether she thinks the residents should choose the bench position today.',
+          '“They can choose a next step. They don’t have to pretend it answers every question.”'
+        ].join('\\n\\n')
+      : [
+          'I make the same comparison on my own. The square looks clear from the entrance. From the green path, the tree and bench overlap. Neither view is false, but each leaves something out.'
+        ].join('\\n\\n');
+    const meeraEffects: ChoiceEffect[] = meeraPresent
+      ? [
+          ...(!metMeera ? effect('meera', { familiarity: 1, respect: 1 }, 'Candy met Meera during the quiet green-path walk and heard her distinguish an empty photograph from a space being used.', 'met-meera') : []),
+          effect('meera', { familiarity: 1, respect: 1 }, 'Candy and Meera compared the quiet view from the green path without treating a photograph as proof of how the square works.', 'c2-28-morning-meera-present')
+        ]
+      : [];
+    return {
+      id: 'c2-28-morning-quiet-view',
+      character: 'meera',
+      speaker: 'Narration',
+      title: 'The quiet view',
+      locationId: 'green-path',
+      completeFlag: 'c2-28-morning-complete',
+      requiresCharacterPresence: false,
+      advancesTime: false,
+      text: [
+        'The morning begins on the green path. The trees are still holding the cooler air from the night, and the square is quiet beyond them.',
+        meeraIntroduction,
+        meeraConversation,
+        'I leave the path before the day gets busy. The morning segment ends here. I can go home, visit another place or spend the rest of the morning however I like.'
+      ].filter(Boolean).join('\\n\\n'),
+      choices: [{
+        label: 'Finish the morning walk.',
+        response: 'I leave the green path and let the quiet view stay a small observation, not a conclusion about the trial.',
+        effects: meeraEffects
+      }]
+    };
+  }
+
+  if (
+    day === 'SUNDAY' &&
+    period === 'AFTERNOON' &&
+    locationId === 'square' &&
+    !has(flags, 'c2-28-complete') &&
+    !has(flags, 'c2-28-missed')
+  ) {
+    const morningContext = has(flags, 'c2-28-morning-complete')
+      ? has(flags, 'c2-28-morning-meera-present')
+        ? 'I remember the morning walk with Meera. The entrance view was clear, but the green-path approach made the tree and bench overlap. An empty photograph could show the layout; it could not tell us how the route felt when people were there.'
+        : 'I made the quiet comparison on my own. The square looked clear from the entrance, while the green-path approach made the tree and bench overlap. Neither view was false, but each left something out.'
+      : 'If I did not see the morning view, the noticeboard note gives me the basic comparison: the entrance view was clear, while the green-path approach made the bench look closer to the route. It does not pretend I witnessed it myself.';
+    const sharedOutcome = 'I give him my answer. He listens, then says he will pass it along when he next speaks with the residents. He does not promise that they will follow it; they will compare it with their own notes and decide for themselves. The note records a limited next step, not a permanent instruction. Nobody orders permanent furniture, calls a contractor or receives a new maintenance duty. The surface concern remains separate and still needs the appropriate inspection route.';
+    return {
+      id: 'c2-28-busy-square-observation',
+      character: 'meera',
+      speaker: 'Narration',
+      title: 'Two hours, two different squares',
+      locationId: 'square',
+      completeFlag: 'c2-28-complete',
+      requiresCharacterPresence: false,
+      text: [
+        'Later that afternoon, I walk into the town square on my own. I have not stayed on the green path or followed Meera. The square is busier now. A person is reading the noticeboard. Someone else is waiting near the tree. Two people approach from opposite directions and slow down as they reach the bench.',
+        morningContext,
+        'The temporary arrangement has not stopped them passing. It has made one of them step closer to the edge than they expected. A person turns back to retrieve something left beside the bench, and the route changes again.',
+        'The bench has shifted a little from where it began. Someone has moved it to make room for a bag, then left it in a position that still keeps the route open. Nobody has called a meeting to correct it. The adjustment is small, and the space is still usable.',
+        'The residents’ notes are short. One describes the route near the occupied bench. Another records that the notice was easy to see from the entrance but harder to read from the green-path side. A third says the open patch remained useful after the afternoon became busy.',
+        'The notes describe what happened, not a consensus. The bench remains adjustable, provided the walking route stays clear; the diagram is not a permanent rule.',
+        'I stop beside the noticeboard long enough to read the rest of the sheet. The first lines describe the trial in plain language: the arrangement is temporary, the bench may be adjusted, and the open patch has not been assigned a permanent use. There is no list of people responsible for watching the square. There is no suggestion that someone must attend every review to have an opinion.',
+        'A man standing near the board reads the heading twice. He looks towards the bench, then back at the paper.',
+        '“So they’re still trying it?”',
+        'I say that is how I understand it. The note describes what the residents are observing, not a final decision. He nods and says he sometimes sits there after walking back from the market. The shade reaches the bench at a useful time, but he has also had to move his bag when people pass close behind him.',
+        '“If they’re still comparing things, what do you think the residents should try next?”',
+        'I can offer one observation, not settle the layout. There is no formal contact route and no expectation that I keep collecting comments.',
+        'A little later, a woman arrives with a folded umbrella while a child rides a small bicycle in a slow loop around the open patch. The child turns before reaching the bench, then pauses near the tree. The woman waits without calling across the square; when the child starts again, she moves towards the path. The patch gives the bicycle room to turn and lets the woman wait without standing in the walking line. A few minutes later, both have moved on.',
+        'The shade remains useful, the open patch is usable, and the route still asks people to make small adjustments. One afternoon cannot settle whether the bench should move, the notice should change position or the arrangement should simply remain in place longer. It can show why those questions should stay separate.'
+      ].join('\\n\\n'),
+      choices: [
+        {
+          label: 'Move the bench slightly and observe the route again.',
+          response: 'The adjustment is reversible. It gives the residents a clear comparison without claiming the new position is final. The seat may lose a little shade, but the path has more room near the turn. ' + sharedOutcome,
+          effects: [{ flag: 'c2-28-bench-moved' }]
+        },
+        {
+          label: 'Keep the bench where it is and improve the notice from the green-path side.',
+          response: 'That may solve an information problem without changing the physical arrangement. The two questions should not be confused. The notice can be made easier to see while the bench remains in its current position. ' + sharedOutcome,
+          effects: [{ flag: 'c2-28-notice-improved' }]
+        },
+        {
+          label: 'Leave the open patch untouched and record that as an intentional choice.',
+          response: 'Not adding furniture is not the same as forgetting the space. The open area remains available for passing, pausing or play. Nobody is asked to give it a permanent purpose. ' + sharedOutcome,
+          effects: [{ flag: 'c2-28-open-patch' }]
+        },
+        {
+          label: 'Make no further change until the residents have more observations.',
+          response: 'Waiting is also a decision. The current arrangement remains temporary, and nobody is assigned to monitor it. The residents can continue using the space without treating every small movement as a new test. ' + sharedOutcome,
+          effects: [{ flag: 'c2-28-wait-for-observations' }]
+        }
+      ]
+    };
+  }
+
+  return null;
+}
+
 export function getSharedSpaceArcEvent(
   day: WorldDay,
   period: WorldPeriod,
