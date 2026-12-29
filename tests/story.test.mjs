@@ -2255,7 +2255,9 @@ test('Wednesday homecoming does not repeat the green-path conversation already o
   const eveningWalk = story['wednesday-evening-places'].text;
   const eveningMeera = story['wednesday-evening-detail'].text;
   const homecoming = story['wednesday-homecoming'];
-  assert.match(eveningWalk, /green strip behind the houses/i);
+  assert.match(eveningWalk, /describe the route I took and the small details that stayed with me/i);
+  assert.match(eveningWalk, /Belagge bere, sanje bere/i);
+  assert.doesNotMatch(eveningWalk, /green strip behind the houses|flowering hedge|traffic faded/i);
   assert.match(eveningMeera, /route back towards the main road/i);
   assert.match(homecoming.text, /morning outing helped me get my bearings/i);
   assert.match(homecoming.text, /old path she used to walk/i);
