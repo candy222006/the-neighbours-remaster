@@ -1002,6 +1002,9 @@ test('Tuesday ordered tea is visibly served before the regulars conversation', (
 });
 
 test('Tuesday Ananya introduction answers her name question in both reply options', () => {
+  assert.match(introduction.text, /I’m Ananya/i);
+  assert.doesNotMatch(story['tuesday-ananya-open'].text, /I’m Ananya/i, 'Ananya should not introduce herself twice in the same exchange');
+
   const introduction = story['tuesday-ananya'];
   assert.match(introduction.text, /ninna hesaru/i);
   assert.equal(introduction.choices.length, 2);
