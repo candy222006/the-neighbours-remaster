@@ -1,8 +1,8 @@
 ## Exact-head Chapter Two route and continuity status — 29 December 2026
 
-- PR #283 remains open, draft and unmerged at latest exact-head parser/test commit `d4789c5bcab9a7eaffa162b1faa6518bf4790433`. Verify game **#3289 passed**: **593/593 tests**, story/relationship validation, TypeScript checking and production build succeeded.
+- PR #283 remains open, draft and unmerged at latest exact-head parser/test commit `332c88d6b55d7ff8912d6bc67887c14fc264205a`. Verify game **#3291 passed**: **594/594 tests**, story/relationship validation, TypeScript checking and production build succeeded.
 - Corrected full-attendance selected-path count: **72,091 shortest / 72,151 representative / 72,286 longest** player-facing words across 61 required entries and seven major choices. This supersedes the earlier 72,793–73,440 estimates, which counted mutually exclusive attendance variants together.
-- The parser now selects one coherent full-attendance route: C2-01 group path, C2-12 resident-present path, C2-60 Deepa-present path, C2-66 two-or-more-resident path and C2-71 group path. It excludes their mutually exclusive single-resident/Candy-only alternatives, plus optional scenes and C2-28 morning. The representative route uses the lower median-length branch within each matched choice group; it is not a typical-playthrough estimate.
+- The parser now selects one coherent full-attendance route: C2-01 group path, C2-12 resident-present path, C2-60 Deepa-present path, C2-66 two-or-more-resident path and C2-71 group path. It excludes their mutually exclusive single-resident/Candy-only alternatives, plus optional scenes and C2-28 morning. C2-80 is included only when the existing `c2-kiran-repair-complete` household event has already run in an earlier valid Shetty-home window; otherwise C2-80 and its C2-14 callback are omitted. The representative route uses the lower median-length branch within each matched choice group; it is not a typical-playthrough estimate.
 - At 240 WPM, the shortest editorial count is approximately **5 hours**. This remains a selected-path word-count estimate, not measured runtime; a timed story-only playthrough and runtime integration have not been verified.
 - Screenplay structure remains 63 top-level scene headings = 61 required entries + optional C2-41 and C2-63. The 63 dated route-matrix rows = 61 required entries + C2-28 morning alternative + C2-41 alternate; C2-63 remains optional and unscheduled.
 - C2-01, C2-12, C2-60, C2-66 and C2-71 attendance branches are counted as one full-attendance path each. C2-46 remains Ananya's client-room follow-through from C2-51, separate from C2-19's shared-square drawings. The C2-46 → C2-14 memory is attendance-gated; C2-77 and C2-79 have missed-scene knowledge fallbacks.
@@ -935,3 +935,10 @@ Corrected the missed-C2-42 path so Deepa introduces herself by her own name befo
 - All **63 dated matrix rows** match their corresponding scene dates and correct weekdays; all **61 required entries** have parseable matching metadata. C2-28's morning and afternoon segments share the same Sunday date, while C2-41 remains the optional alternate.
 - Verify game **#3289 passed** on exact head `d4789c5bcab9a7eaffa162b1faa6518bf4790433`: **593/593 tests**, story/relationship validation, TypeScript and Vite production build succeeded.
 - No scene dates or schedule windows needed changing. This is a regression guard for future chronology edits.
+
+
+## C2-80 prerequisite verification — 29 December 2026
+
+- The existing Kiran household arc event `c2-kiran-repair` owns the `c2-kiran-repair-complete` flag and is scheduled at actual Monday/Wednesday/Friday-evening Shetty-home windows. C2-80 must not suppress it.
+- The full-attendance route estimate includes C2-80 only when that existing event has completed in an earlier available window. If it is still pending, the household event runs first and C2-80 plus its C2-14 callback are omitted.
+- The route matrix, parser assumptions and regression test now state this condition explicitly. Verify game #3291 passed on exact head `332c88d6b55d7ff8912d6bc67887c14fc264205a`: **594/594 tests**, story/relationship validation, TypeScript and production build succeeded.

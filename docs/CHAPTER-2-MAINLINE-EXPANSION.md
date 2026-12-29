@@ -1,6 +1,6 @@
 ## Chapter Two chronological route reconciliation — 29 December 2026
 
-A fresh comparison of the current screenplay headings and dated route matrix confirms 63 screenplay headings: 61 required entries plus optional C2-41 and C2-63. The route matrix has 63 dated rows: 61 required entries plus the optional C2-28 morning observation and C2-41 alternate. C2-63 remains optional and unscheduled. The corrected 61-entry full-attendance route parser and all seven major choices pass exact-head Verify game #3289: **593/593 tests**. Current selected-path counts are **72,091 / 72,151 / 72,286** (shortest/representative/longest), with mutually exclusive attendance alternatives excluded. This is not measured runtime. C2-46 remains Ananya's client-room follow-through from C2-51, not a shared-square scene. The earlier “62 mainline visit rows” wording was inaccurate and is corrected below.
+A fresh comparison of the current screenplay headings and dated route matrix confirms 63 screenplay headings: 61 required entries plus optional C2-41 and C2-63. The route matrix has 63 dated rows: 61 required entries plus the optional C2-28 morning observation and C2-41 alternate. C2-63 remains optional and unscheduled. The corrected 61-entry full-attendance route parser and all seven major choices pass exact-head Verify game #3291: **594/594 tests**. Current selected-path counts are **72,091 / 72,151 / 72,286** (shortest/representative/longest), with mutually exclusive attendance alternatives excluded. This is not measured runtime. C2-46 remains Ananya's client-room follow-through from C2-51, not a shared-square scene. The earlier “62 mainline visit rows” wording was inaccurate and is corrected below.
 
 ---
 
@@ -2380,3 +2380,8 @@ Custom in-memory harness: **27/27**. Route estimate unchanged at **72,222 / 72,2
 ## Schedule/chronology regression gate — 29 December 2026
 
 The route matrix's 63 dated rows were compared with each screenplay scene's own provisional-window/setting metadata and the 2026 calendar. All 63 rows match; all 61 required entries have matching scene dates and correct weekdays. Added an automated regression test for this comparison. Exact-head Verify game #3289 passed on `d4789c5bcab9a7eaffa162b1faa6518bf4790433` with **593/593 tests**, story/relationship validation, TypeScript and production build. No schedule correction was required.
+
+
+## C2-80 conditional availability audit — 29 December 2026
+
+The full-attendance route model now records C2-80's existing prerequisite: `c2-kiran-repair-complete` must be set by the separate Kiran household event in an earlier valid Shetty-home window. If that event is still pending, it takes priority and C2-80 plus its C2-14 callback are omitted. The route matrix and parser assumptions now match the screenplay. Verify game #3291 passed on exact head `332c88d6b55d7ff8912d6bc67887c14fc264205a` with **594/594 tests** and a successful production build.

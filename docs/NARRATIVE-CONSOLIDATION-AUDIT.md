@@ -1924,3 +1924,11 @@ Corrected the missed-C2-42 recovery line: Deepa now introduces herself as Deepa 
 - C2-46's professional progression was checked against C2-51, its later family follow-through in C2-77, the missed-scene context in C2-79 and its attendance-gated C2-14 callback. No knowledge leak or duplicate square-design arc was found.
 - Added an automated route-matrix/screenplay/calendar regression test. Verify game #3289 passed on exact head `d4789c5bcab9a7eaffa162b1faa6518bf4790433`: **593/593 tests**, story/relationship validation, TypeScript and Vite production build succeeded.
 - No date or story-text changes were needed in this pass. Chapter Two remains the only active story chapter.
+
+
+## C2-80 conditional route prerequisite — 29 December 2026
+
+- Confirmed that `c2-kiran-repair-complete` is set by the existing Kiran household event, not by C2-44 or C2-21. The event remains recoverable on valid Monday/Wednesday/Friday-evening Shetty-home windows.
+- C2-80 does not suppress that event: if it is pending at C2-80's scheduled window, the household event takes priority and C2-80 plus its C2-14 callback are omitted.
+- The full-attendance route parser now documents that C2-80 is counted only when the prerequisite event completed in an earlier valid window. The route matrix row and regression test match this rule.
+- Verify game #3291 passed on exact head `332c88d6b55d7ff8912d6bc67887c14fc264205a`: **594/594 tests**, story/relationship validation, TypeScript and production build.
