@@ -738,7 +738,7 @@ export const chapterOneStory: Story = {
     day: 'WEDNESDAY',
     period: 'EVENING',
     next: 'wednesday-end',
-    text: "sari. Coffee beka? I just made a fresh batch."
+    text: "sari. Coffee beka? I just made some."
   },
   "wednesday-evening-bakery": {
     speaker: "Narration",
