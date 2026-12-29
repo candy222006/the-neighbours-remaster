@@ -6227,7 +6227,7 @@ Outside, the road is brighter than it looked from the pharmacy. I have spent onl
 
 ## C2-77 — The bridge that stayed up
 
-**Provisional window:** Thursday 2 July, afternoon.  
+**Provisional window:** Friday 3 July, morning.  
 **Location:** Ananya's home.  
 **Cast:** Ananya and Candy; her children are present only as offscreen voices and activity.  
 **Mainline role:** Follow through on the family interruption in C2-46 and show Ananya's home life beyond client work. Candy is a neighbour visiting, not a helper, tutor or substitute parent.
