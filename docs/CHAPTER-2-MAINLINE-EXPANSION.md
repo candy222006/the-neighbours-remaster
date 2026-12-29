@@ -1,6 +1,6 @@
 ## Chapter Two chronological route reconciliation — 29 December 2026
 
-A fresh comparison of the current screenplay headings and dated route matrix confirms 63 screenplay headings: 61 required entries plus optional C2-41 and C2-63. The route matrix has 63 dated rows: 61 required entries plus the optional C2-28 morning observation and C2-41 alternate. C2-63 remains optional and unscheduled. The 61-entry route parser and all seven major choices pass the exact-head #3229 verification; current selected-path counts are 72,352 / 72,403 / 72,554. C2-46 remains Ananya's client-room follow-through from C2-51, not a shared-square scene. The earlier “62 mainline visit rows” wording was inaccurate and is corrected below.
+A fresh comparison of the current screenplay headings and dated route matrix confirms 63 screenplay headings: 61 required entries plus optional C2-41 and C2-63. The route matrix has 63 dated rows: 61 required entries plus the optional C2-28 morning observation and C2-41 alternate. C2-63 remains optional and unscheduled. The 61-entry route parser and all seven major choices pass the exact-head #3234 verification; current selected-path counts are 72,352 / 72,403 / 72,554. C2-46 remains Ananya's client-room follow-through from C2-51, not a shared-square scene. The earlier “62 mainline visit rows” wording was inaccurate and is corrected below.
 
 ---
 
