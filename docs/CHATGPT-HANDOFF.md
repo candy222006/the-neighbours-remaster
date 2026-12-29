@@ -3501,7 +3501,7 @@ C2-69 has since moved to Wednesday 1 July afternoon at Nayak home, matching Tara
 
 ## C2-69 Tara first-meeting priority correction — 29 December 2026
 
-- C2-69 no longer embeds a duplicate Tara introduction. The existing `tara-first-meeting` event sets `met-tara`; C2-69 runs only after that flag exists. If it is absent, the first-meeting event keeps priority and C2-69 plus its C2-14 callback are omitted.
+- C2-69 no longer embeds a duplicate Tara introduction. If `met-tara` is absent, the existing `tara-first-meeting` event runs first in the same Wednesday-afternoon window; once it sets the flag, C2-69 follows. If the flag remains absent, omit C2-69 and its C2-14 callback.
 - C2-69 now uses Wednesday 1 July afternoon, matching Tara's established Nayak-home window. The existing first-meeting event runs first in that same window if needed; C2-69 follows only after `met-tara` is set. Matrix and regression coverage updated.
 - Screenplay commit: `4e6752a23f1894ede519a10b960c3c6054277b5f`; matrix commit: `eff2ed49f35d92800cd310f8c88f25f4aa9c3900`; test commit: `f795b9282c1a2ef033c2895b3c4b5c87947ebeee`; audit commit: `59169e94d072ce9bb1b47f5c04c6a3765fb08c33`.
 - Exact-head CI is pending. Keep Chapter Two story and route work as the only active priority.
