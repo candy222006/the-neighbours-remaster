@@ -298,7 +298,7 @@ export const chapterOneStory: Story = {
     period: 'EVENING',
     background: 'veranda',
     next: 'dinner',
-    text: "Ajja says some people have lived here for years, while others are newer, and that getting to know them takes time. He names a few houses, then stops himself before turning the whole lane into a directory. One family moved closer to their daughter's school; another house is being renovated room by room. 'mundina mane yaaraddu anta tilkondare sakagalla. avaru yavaga horage bartare, yavaga kelasakke hoguttare, adannu nidhanavagi gottagutte.' He looks down the lane. 'Give it a few days. You'll start recognising people without trying.' I ask whether he knows everyone. He looks at me over his glasses. 'nanage gottilla anta helidre nale ellaru beesara maadkoltaare.'"
+    text: "I ask whether people here usually know one another well. Ajja says they do, but not because everyone spends time visiting. It is the small practical things: keeping a parcel until someone gets home, noticing when an older neighbour has not opened the gate, or passing along a message when a family is out. 'illi ellaru obbarigobbaru swalpa help maadtaare. adakke close friends aagirbeku anta illa.' He says some people are private and some are always outside talking, and both fit into the lane. I ask whether newcomers are included. 'Avaru illi iddare, avaru namma jana taane. Time beku, aste.' He looks down the road as a scooter turns into the next street. I realise I will learn more by being here than by memorising a list of names."
   },
   'quiet-evening': {
     speaker: 'Narration',
