@@ -458,7 +458,7 @@ export const chapterOneStory: Story = {
     speaker: "Narration", background: "green-path", day: "WEDNESDAY", period: "MORNING",
     text: "She looks back towards the hedge. 'Usually something people stopped noticing.' A cracked blue pot with a stubborn plant in it. The light on a bus window. Someone's slippers lined up outside a house. 'nanu peoplenna pose maadisoodakkinta, avaru tamma kelasa maadtiroodu capture madodu ishta.' 'I like photographing people as they are. If I ask them to pose, they stop doing whatever caught my eye.' She shrugs, as if she has said more than she intended. 'Maybe that's why I like this lane. Nothing here is trying to impress anybody.'",
     choices: [
-      { label: 'Ask her to show you one photograph she took just for herself.', next: 'wednesday-meera-personal-photo', effects: [{ flag: 'meera-shared-personal-photo', memory: 'Meera showed Candy a personal photograph during their Wednesday conversation.' }] },
+      { label: 'Ask her to show you one photograph she took just for herself.', next: 'wednesday-meera-personal-photo', effects: [{ character: 'meera', changes: { familiarity: 1 }, flag: 'meera-shared-personal-photo', memory: 'Meera showed Candy a personal photograph during their Wednesday conversation.' }] },
       { label: 'Offer to walk a little farther while she looks for another frame.', next: 'wednesday-meera-path-walk' },
       { label: 'Tell her you understand and leave her to work.', next: 'wednesday-meera-close' }
     ]
