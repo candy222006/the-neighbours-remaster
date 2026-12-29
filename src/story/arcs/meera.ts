@@ -204,11 +204,19 @@ export function getMeeraArcEvent(
 
   if (!has('meera-arc-3-complete')) {
     if (!atPath) return null;
-    const plan = has('meera-arc-privacy-first')
-      ? 'She has replaced the uncertain portrait with a close frame of the hands passing the glass.'
-      : has('meera-arc-consent-first')
-        ? 'She has spoken to the people in the photographs and marked clearly which prints they agreed to share.'
-        : 'She has kept the wider frame aside until she can confirm what the customer is comfortable with.';
+    const plan = has('c2-47-private-folder')
+      ? 'She has kept the third print in the private folder and built the sequence around the empty-space frame.'
+      : has('c2-47-crop-review')
+        ? 'She has prepared a non-identifying crop and will show it to the subject before considering it for use.'
+        : has('c2-47-ask-if-natural')
+          ? 'She plans to ask only if she naturally crosses paths with the subject, without pursuing them.'
+          : has('c2-47-hold-unpublished')
+            ? 'She has kept the whole sequence out of the client-facing folder until she can check the subject’s comfort.'
+            : has('meera-arc-privacy-first')
+              ? 'She has replaced the uncertain portrait with a close frame of the hands passing the glass.'
+              : has('meera-arc-consent-first')
+                ? 'She has spoken to the people in the photographs and marked clearly which prints they agreed to share.'
+                : 'She has kept the wider frame aside until she can confirm what the customer is comfortable with.';
     return {
       id: 'meera-arc-client-pressure',
       character: 'meera',
@@ -248,7 +256,7 @@ export function getMeeraArcEvent(
   } else if (has('meera-arc-creative-alternative') || has('meera-arc-location-help') || has('saturday-contribution-meera')) {
     ending = 'creative-collaborator';
     endingText = 'The finished essay includes a few frames from the route we walked together. Meera shows me the sequence: a wet wall, a tea glass, a bicycle, the lake path and finally the square after the residents have gone home. “You helped me see the route as a sequence instead of a list of places,” she says. She asks whether I would like to join her on another photo walk sometime. It is a genuine creative invitation, not a promise that she will always be available.';
-  } else if (has('meera-arc-consent-first') || has('meera-arc-supported-boundary') || has('meera-arc-privacy-first')) {
+  } else if (has('meera-arc-consent-first') || has('meera-arc-supported-boundary') || has('meera-arc-privacy-first') || has('c2-47-consent-respected')) {
     ending = 'trusted-friend';
     endingText = 'The finished essay is on the table, and the people who agreed to appear have been given copies. Meera is quietly happy with the result. “You understood what I was trying to protect,” she says. She invites me to a small studio afternoon when she plans to show the prints to a few friends. There is no pressure to attend and no grand gesture—just a sign that she trusts me around the work that matters to her.';
   }
