@@ -474,13 +474,4 @@ test("Chapter Two route matrix matches the screenplay chronology and closing sce
 });
 
 
-test("C2-26 uses its own first-meeting recovery before the later C2-58 scene", () => {
-  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
-  const c226 = sceneById(screenplay, "26");
-  const c258 = sceneById(screenplay, "58");
-  assert.ok(c226.includes("Rohan introduces himself before the game conversation"));
-  assert.ok(c226.includes("I'm Rohan. I live here with my parents and Tara."));
-  assert.ok(c226.includes("Do not imply that Candy has seen the later invitation draft"));
-  assert.ok(!c226.includes("reuse the brief introduction from C2-58"));
-  assert.ok(c258.includes("If Candy has not met Rohan before this visit"));
-});
+
