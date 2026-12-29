@@ -161,6 +161,10 @@ test('C2-47 is the four-choice Meera consent scene with first-meeting and later 
   assert.match(main, /state\.world\.dayIndex > 18/);
   assert.match(main, /state\.flags\.push\('c2-47-missed'\)/);
   assert.match(main, /state\.flags\.push\('meera-arc-2-complete'\)/);
+  assert.match(main, /state\.world\.dayIndex > 12/);
+  assert.match(main, /state\.flags\.push\('c2-58-missed'\)/);
+  assert.match(main, /state\.world\.dayIndex > 17/);
+  assert.match(main, /state\.flags\.push\('c2-26-missed'\)/);
 });
 
 test('C2-20 replaces the duplicate Kabir arc slot and preserves first meetings', async () => {
