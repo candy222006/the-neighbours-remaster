@@ -2284,3 +2284,4 @@ These remain source-derived calculations, not measured playtime or CI results. T
 ## Flag-valid route closure check — 29 December 2026
 
 A stateful traversal of the current source graph, applying each beat's `enterFlags`, choice `requiresFlag`/`requiresNotFlag` gates and choice flag effects, reached **all 271 of 271** scene definitions. No scene is unreachable under valid player-state conditions. Every complete valid route terminates at the intended `sunday-end` scene; no alternate dead-end terminal or cycle was found. The traversal visited 1,928 memoized route states. This is a source-level graph check, not execution of the repository test suite.
+<!-- Verification trigger -->
