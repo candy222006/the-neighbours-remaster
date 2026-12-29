@@ -302,7 +302,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Mon 29 Jun, evening | C2-80 | Shetty home; Candy and Kiran | Conditional on the existing `c2-kiran-repair-complete` household event having run in an earlier valid window; otherwise omit C2-80 and its C2-14 callback. The report is acknowledged but not assessed. |
 | Tue 30 Jun, morning | C2-74 | Old Junction tea stall; Candy, Basavaraj and Shankar | Shankar's retired-conductor perspective; requires a one-off Shankar tea-stall presence window, not a recurring schedule. |
 | Tue 30 Jun, evening | C2-57 | Grandparents' home; Lakshmi and Nandini by phone | Mainline family conversation about the longer stay; distinct from optional multi-stage calls, no visit date promised. |
-| Tue 30 Jun, night | C2-69 | Nayak home; Tara and Candy | Tara reports the group's shared transition solution; her creative arc resolves without a final performance claim. |
+| Tue 30 Jun, night | C2-69 | Nayak home; Tara and Candy | One-off return-home follow-through after Tara's Tuesday-evening café window; no recurring night schedule or final performance claim. |
 | Wed 1 Jul, morning | C2-76 | Sahana Pharmacy; Candy and Sahana | First mainline interaction with the scheduled pharmacist; general product-label clarity and privacy, no purchase required. |
 | Wed 1 Jul, evening | C2-83 | Meera's home; Candy and Meera | Meera chooses to keep her personal photo essay private and unfinished for now; no publication or romance milestone. |
 | Wed 1 Jul, night | C2-64 | Grandparents' veranda and lane; Candy, Ajja, Ajji; known neighbours only when naturally present | Brief neighbourhood power cut creates an ordinary shared moment across verandas. No emergency, new duty or recurring event. |
