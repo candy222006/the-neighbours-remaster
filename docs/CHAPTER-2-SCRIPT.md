@@ -6431,19 +6431,13 @@ I leave the house with the same information he has: the concern was received, an
 **Cast:** Candy; the full neighbour exchange is available only when Ananya, Meera and Devika are each already known and naturally present. Nikhil is at work behind the counter.  
 **Mainline role:** Give the adult neighbours a brief social moment outside the shared-square discussion and their professional lives. This is not a meeting, group project or romance milestone. Each person arrives and leaves on her own schedule.
 
-**First-meeting recovery:** If the existing `visited-cafe` flag is absent, Nikhil introduces himself as the owner of Corner Café: **NIKHIL:** I'm Nikhil. I run the café. Would you like the table by the window? Do not imply he recognises Candy or knows his usual seat. If `visited-cafe` is already present, omit the introduction and use a familiar greeting. No new Nikhil-specific flag is needed.
+**First-meeting recovery:** If the existing `visited-cafe` flag is absent, Nikhil introduces himself as the owner of Corner Café: **NIKHIL:** I'm Nikhil. I run the café. Would you like the table by the window? Do not imply he recognises Candy or knows his usual seat. If `visited-cafe` is already present, omit the introduction and use the familiar greeting **NIKHIL:** Same table? No new Nikhil-specific flag is needed.
 
 **Attendance gate:** Use the full neighbour exchange from Ananya's arrival through the three departures only if all three women are already known and naturally present at the café. If any one is unknown or unavailable, omit the named-neighbour exchange rather than forcing a partial group. Candy's café visit with Nikhil and the closing reflection still occur.
 
 The café is quiet enough that I can hear the cups being set down behind the counter. The morning crowd has thinned, leaving a few people at the window tables and one person reading near the wall.
 
-If I have visited Corner Café before, Nikhil recognises me and gives a small nod as he places a glass of water on the table.
-
-**NIKHIL:** Same table?
-
-If I have not visited Corner Café before, use the first-meeting introduction above; do not imply he recognises me.
-
-I choose a seat. He leaves me to settle in and returns to the counter.
+He places a glass of water on the table. I choose a seat and settle in; he returns to the counter.
 
 I have only just opened the menu when Ananya comes in. If she is known to me, she greets me with a familiar smile and asks whether the seat opposite is free. If she is not known, she remains an unnamed customer in the background and no conversation is forced.
 
