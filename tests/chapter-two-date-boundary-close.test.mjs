@@ -42,6 +42,26 @@ test('C2-14 follows C2-84 or the final Monday-morning window, and only once', as
   assert.equal(close.getChapterTwoCloseEvent(28, ['chapter-two-complete'], 1), null);
 });
 
+test('C2-62 family midpoint records the book in the drawer before C2-84', async () => {
+  const midpoint = await loadModuleGraph('src/story/chapter-two-family-midpoint.ts');
+  assert.equal(midpoint.getChapterTwoFamilyMidpointEvent(15, 3, 'home', []), null);
+  assert.equal(midpoint.getChapterTwoFamilyMidpointEvent(16, 2, 'home', []), null);
+  assert.equal(midpoint.getChapterTwoFamilyMidpointEvent(16, 3, 'market', []), null);
+
+  const event = midpoint.getChapterTwoFamilyMidpointEvent(16, 3, 'home', []);
+  assert.ok(event);
+  assert.equal(event.completeFlag, 'c2-62-complete');
+  assert.equal(event.choices.length, 1);
+  assert.equal(event.choices[0].label, 'Continue.');
+  assert.match(event.text, /I take the book out and put it in the drawer/);
+  assert.match(event.text, /gravity assists/);
+  assert.equal(midpoint.getChapterTwoFamilyMidpointEvent(16, 3, 'home', ['c2-62-complete']), null);
+
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /getChapterTwoFamilyMidpointEvent\(/);
+  assert.match(main, /openPersonalActivity\(chapterTwoFamilyMidpoint, false\)/);
+});
+
 test('C2-84 is a non-time-consuming final scene with the correct book location', async () => {
   const finalScene = await loadModuleGraph('src/story/chapter-two-final-scene.ts');
   assert.equal(finalScene.getChapterTwoFinalSceneEvent(27, 0, 'home', []), null);
