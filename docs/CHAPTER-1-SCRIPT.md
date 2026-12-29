@@ -7,7 +7,7 @@
 **Language:** English-led, with frequent, natural Kannada-English code-switching throughout the chapter. Kannada should be heard regularly in family talk, neighbour banter, greetings, teasing, everyday instructions and local conversations—not confined to the tea stall.  
 **Production note:** This is a first-pass screenplay and branching reference, not final engine data. Stage directions describe what the player sees or hears; they do not imply a third-person view of Candy.
 
-**Runtime authority (26 December 2026):** The current implementation is `src/story/chapter-1.ts`, with progression rules in `src/story/progression.ts` and route expectations covered by the story tests. This screenplay is not a verbatim export of the runtime. Where dialogue, choices, flags or scene order differ, the runtime is authoritative until the line-by-line reconciliation is complete.
+**Runtime authority (29 December 2026):** The current implementation is `src/story/chapter-1.ts`, with progression rules in `src/story/progression.ts` and route expectations covered by the story tests. This screenplay is not a verbatim export of the runtime. Where dialogue, choices, flags or scene order differ, the runtime is authoritative until the line-by-line reconciliation is complete.
 
 ---
 
@@ -81,7 +81,7 @@ Do not expose these flags to the player. They exist to support authored callback
 
 > **Flag note:** The state list above is illustrative first-pass planning, not the exact runtime schema. Do not copy its names or assume it is exhaustive; use the flags and effects in `src/story/chapter-1.ts` and `src/story/progression.ts`.
 
-## Runtime reconciliation index — 26 December 2026
+## Runtime reconciliation index — 29 December 2026
 
 This index maps the first-pass screenplay to the current playable structure. It records important route differences so future edits do not reintroduce continuity errors. It is a navigation aid, **not** a line-by-line replacement of the screenplay below.
 
