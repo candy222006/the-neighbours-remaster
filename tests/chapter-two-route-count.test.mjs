@@ -436,20 +436,32 @@ test("C2-28 relays Candy's observation without giving him decision authority", (
 });
 
 
-test("Chapter Two route matrix is chronological and matches the closing scene window", () => {
+test("Chapter Two route matrix matches the screenplay chronology and closing scene window", () => {
   const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
-  const start = matrix.indexOf("## 2. Intended main-story sequence");
-  const end = matrix.indexOf("**C2-04 optional window:**", start);
-  const sequence = matrix.slice(start, end);
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const matrixStart = matrix.indexOf("## 2. Intended main-story sequence");
+  const matrixEnd = matrix.indexOf("**C2-04 optional window:**", matrixStart);
+  const sequence = matrix.slice(matrixStart, matrixEnd);
   assert.ok(!sequence.includes("\\n|"), "route rows must use real line breaks");
-  const rows = [...sequence.matchAll(/^\| (?:Mon|Tue|Wed|Thu|Fri|Sat|Sun) (\d{1,2}) (Jun|Jul), ([^|]+) \|/gm)];
-  const keys = rows.map(match => {
+  const matrixRows = [...sequence.matchAll(/^\\| ((?:Mon|Tue|Wed|Thu|Fri|Sat|Sun) \\d{1,2} (?:Jun|Jul), [^|]+) \\| (C2-\\d{2})/gm)]
+    .filter(match => match[2] !== "C2-41")
+    .map(match => ({ when: match[1].trim(), id: match[2] }));
+  const scriptStart = screenplay.indexOf("### Additional mainline progression — consolidated windows");
+  const scriptEnd = screenplay.indexOf("## 3. Script", scriptStart);
+  const scriptSequence = screenplay.slice(scriptStart, scriptEnd);
+  const scriptRows = [...scriptSequence.matchAll(/^\\| ((?:Mon|Tue|Wed|Thu|Fri|Sat|Sun) \\d{1,2} (?:Jun|Jul), [^|]+) \\| (C2-\\d{2})/gm)]
+    .map(match => ({ when: match[1].trim(), id: match[2] }));
+  assert.equal(matrixRows.length, 62);
+  assert.equal(scriptRows.length, 62);
+  assert.deepEqual(matrixRows, scriptRows);
+  const datedRows = [...sequence.matchAll(/^\\| (?:Mon|Tue|Wed|Thu|Fri|Sat|Sun) (\\d{1,2}) (Jun|Jul), ([^|]+) \\|/gm)];
+  const keys = datedRows.map(match => {
     const day = Number(match[1]) + (match[2] === "Jul" ? 30 : 0);
     const period = match[3].trim();
     const rank = period === "morning" ? 0 : period === "morning (alternate)" ? 0.1 : period === "later morning" ? 1 : period === "afternoon" ? 2 : period === "evening" ? 3 : period === "night" ? 4 : 9;
     return day * 10 + rank;
   });
-  assert.equal(rows.length, 63);
+  assert.equal(datedRows.length, 63);
   assert.deepEqual(keys, [...keys].sort((a, b) => a - b));
   assert.ok(sequence.includes("| Tue 30 Jun, morning | C2-74"));
   assert.ok(sequence.includes("| Tue 30 Jun, evening | C2-57"));
