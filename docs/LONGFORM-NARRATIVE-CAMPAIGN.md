@@ -1,3 +1,9 @@
+## Current Chapter Two status override — 29 December 2026
+
+This entry supersedes earlier PR-head, route-count and verification snapshots below. PR #283 remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`; latest synchronized screenplay, test, route-matrix, narrative-audit, route-inventory and handoff changes are on branch head `113da5e3daee9389aad623e9c8c605df3db9c923`. The latest edit makes C2-84's player-facing retrieval state explicit: drawer if C2-62 was attended, bag if missed, with both paths placing the book on the shelf. The former author-only explanation was removed and regression assertions cover both states. Verify game #3458 is queued for this head; exact-head test/build and refreshed selected-path count are pending. No measured playtime, runtime integration, Android-device test or APK readiness is claimed. Chapter Two only; no merge, rebase, Chapter Three or Mira systems work.
+
+---
+
 ## Chapter Two editorial status — 28 December 2026 (C2-45 second repetition correction)
 
 A further read of C2-45 found one remaining duplicate paraphrase of Kavitha's student-observation/lesson-adjustment exchange. It was consolidated to the concrete decision to move the student's photograph ahead of the textbook diagram and leave room for the class to question the example. No new scene, choice, schedule, character or runtime contract was added. Screenplay commit `7d9c90d31c828d6b8a729d2a50d85a602052fefe` requires exact-head verification and a fresh route count. The earlier #2902 count is not current after this edit.
