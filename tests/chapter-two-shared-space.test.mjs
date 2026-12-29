@@ -273,11 +273,11 @@ test('Chapter Two closure does not suppress longer-form resident arcs that remai
   );
   assert.equal(tara?.id, 'c2-tara-rehearsal-message');
 
-  const rohan = youth.getRohanChapterTwoEvent(
-    'MONDAY', 'EVENING', 'nayak-home',
-    ['met-rohan', 'chapter-two-complete'], 4
+  const rohan = youth.getRohanArcEvent(
+    'SUNDAY', 'EVENING', 'nayak-home',
+    ['met-rohan', 'rohan-arc-1-complete', 'rohan-arc-2-complete', 'chapter-two-complete']
   );
-  assert.equal(rohan?.id, 'c2-rohan-game-night');
+  assert.equal(rohan?.id, 'rohan-arc-close');
 });
 
 
