@@ -2170,3 +2170,17 @@ The previous Verify attempt exhausted Node's 4 GB heap inside `tests/story.test.
 - Test commit: `d06a2cab3c2d74eb6bb2d3f76d584dab90c357bb`.
 - No Actions run is attached to this exact commit yet. Full automated tests, TypeScript checking and production build remain unverified.
 - The remaining story acceptance work is still the final screenplay/runtime reconciliation and exact-head verification. Do not mark Chapter One complete until those gates pass.
+
+## Source and screenplay crosswalk integrity refresh — 29 December 2026
+
+A fresh static comparison of the current Chapter One runtime and this screenplay reference found:
+
+- 270 unique runtime scene keys; every scene key is named in the runtime reconciliation index.
+- 403 literal `next` destinations; zero destinations point to a missing scene.
+- All 270 scenes carry valid day and period metadata.
+- All 270 scenes are reachable from `prologue` in the authored source graph; no orphan scene was found.
+- No source-graph edge moves backwards in the Monday–Sunday / morning–night calendar order.
+- No exact repeated player-facing sentence of nine or more words was found by a normalized source scan.
+- No TODO/FIXME/TBD or placeholder-text marker was found in the Chapter One runtime source.
+
+These are static source/document checks, not executed automated tests, a manual playthrough or a measured runtime. The final acceptance gate remains exact-head automated verification, TypeScript checking and production build, followed by resolution of the PR's divergence from `main` at the controlled integration stage.
