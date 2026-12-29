@@ -143,25 +143,39 @@ test("C2-14 date boundary follows the final Monday-morning scene", () => {
 });
 
 
-test("C2-71 respects one-resident and no-resident attendance paths", () => {
+test("C2-71 uses distinct group, single-resident and Candy-only paths", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const scene = sceneById(screenplay, "71");
-  assert.ok(scene.includes("If two or more eligible residents are present"));
-  assert.ok(scene.includes("If exactly one eligible resident is present, keep only that person's individually gated observations and replace the group-decision passage"));
-  assert.ok(scene.includes("**[present resident]:** We've agreed to keep the current arrangement for now."));
-  assert.ok(scene.includes("Use the matching C2-28 outcome as that person's report of what the residents previously agreed, not as a live group exchange."));
-  assert.ok(scene.includes("both lines from the resident who preferred the original position"));
-  assert.ok(scene.includes("Omit the disagreement, the passerby's group exchange, both lines from the resident who preferred the original position, and every other line/action that implies a second resident is present."));
-  assert.ok(scene.includes("If no one was present, I leave with only the visible temporary arrangement"));
-  assert.ok(scene.includes("If no resident was present, I finish my walk and leave the square as it is."));
-  const playerText = scene.slice(0, scene.indexOf("**Continuity and consequence:**"));
-  assert.ok(!playerText.includes("If two or more eligible residents are present"));
-  assert.ok(playerText.includes("The first thing to consider is what has actually changed"));
-  assert.ok(playerText.includes("One of the residents answers that it is the temporary arrangement"));
-  assert.ok(!playerText.includes("Devika answers that it is the temporary arrangement"));
-  assert.ok(!playerText.includes("Ananya says that is what the note is for"));
-  assert.ok(!playerText.includes("Meera says she will not photograph the passerby"));
-  assert.ok(playerText.includes("The residents settle on a simple description"));
+  const groupStart = scene.indexOf("**If at least two eligible residents are present — use the full group path:**");
+  const singleStart = scene.indexOf("**If exactly one eligible resident is present — use only this single-resident path:**");
+  const noneStart = scene.indexOf("**If no eligible resident is present — use only the Candy-only path:**");
+  const continuityStart = scene.indexOf("**Continuity and consequence:**");
+  assert.ok(groupStart >= 0 && groupStart < singleStart && singleStart < noneStart && noneStart < continuityStart);
+
+  const beforeGroup = scene.slice(0, groupStart);
+  const groupPath = scene.slice(groupStart, singleStart);
+  const singlePath = scene.slice(singleStart, noneStart);
+  const noResidentPath = scene.slice(noneStart, continuityStart);
+  const outcome = scene.slice(scene.indexOf("**C2-28 outcome — use exactly one path:**"), scene.indexOf("The paving report remains separate"));
+
+  assert.ok(!beforeGroup.includes("The residents acknowledge the observation passed on after Sunday's visit"));
+  assert.ok(!beforeGroup.includes("**ANANYA, if present:**"));
+  assert.ok(!beforeGroup.includes("A brief disagreement follows"));
+  assert.ok(!outcome.includes("The residents agree"));
+  assert.ok(groupPath.includes("A brief disagreement follows"));
+  assert.ok(groupPath.includes("The residents settle on a simple description"));
+  assert.ok(groupPath.includes("One of the residents answers that it is the temporary arrangement"));
+  assert.ok(groupPath.includes("**ANANYA, if present:**"));
+  assert.ok(singlePath.includes("**[present resident]:** We've decided to keep the current arrangement for now."));
+  assert.ok(singlePath.includes("The one present resident answers that it is the temporary arrangement"));
+  assert.ok(!singlePath.includes("A brief disagreement follows"));
+  assert.ok(!singlePath.includes("One resident asks whether the note should mention"));
+  assert.ok(!singlePath.includes("The residents agree."));
+  assert.ok(noResidentPath.includes("without knowing what the residents decided"));
+  assert.ok(noResidentPath.includes("I do not invent a decision, resident dialogue or a passerby exchange."));
+  assert.ok(!noResidentPath.includes("The residents settle on a simple description"));
+  assert.ok(scene.includes("If C2-66 was missed, omit any callback to the first follow-through."));
+  assert.ok(scene.includes("If C2-28 was missed, explain the current decision without claiming Candy attended the earlier review."));
 });
 
 
