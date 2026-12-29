@@ -635,6 +635,16 @@ test("C2-01 single-resident path never invents absent neighbours or group agreem
 });
 
 
+test("C2-66 opening does not assume a visible change or knowledge of the missed review", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene = sceneById(screenplay, "66");
+  const opening = scene.slice(0, scene.indexOf("**If Candy attended C2-28:**"));
+  assert.ok(opening.includes("The square is familiar, but I take a moment to notice how the temporary arrangement is being used today."));
+  assert.ok(opening.includes("I cannot tell from the arrangement alone what the residents discussed or whether they decided to change anything."));
+  assert.ok(!opening.includes("looks different in one small way"));
+  assert.ok(!opening.includes("carried forward from yesterday's review"));
+});
+
 test("C2-66 group follow-through is gated and has a self-contained single-resident path", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const scene = sceneById(screenplay, "66");
