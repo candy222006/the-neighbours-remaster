@@ -17,7 +17,7 @@ After three consecutive failed genuine attempts on the same blocker:
 1. Stop editing that area.
 2. Record the exact command/workflow, commit SHA, failure output, and the three attempted remedies in `docs/CHATGPT-HANDOFF.md`.
 3. Preserve the branch and current working state.
-4. Continue only with an independent task that does not depend on the blocker; do not silently loop or widen scope.
+4. Do not make further attempts on that blocker until the user gives direction. Independent work may continue only when it does not depend on or alter the blocked area; do not silently loop or widen scope.
 
 ## 3. Story and source safety
 

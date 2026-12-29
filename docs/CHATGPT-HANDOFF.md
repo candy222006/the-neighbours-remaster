@@ -1,32 +1,32 @@
 # Current handoff — 30 December 2026
 
 ## Active task
-Implement and verify the agreed development-workflow upgrade on `avi/development-workflow-upgrade`.
+Development-workflow upgrade implemented on `avi/development-workflow-upgrade`.
 
 ## Exact repository state
 - Base: `main` at `d7bab6e959948b33e51046a4e3594e498b07b05b`.
-- Latest branch head before this update: `3700e05e3a452eada75a585b5e8f0865f477ba96`.
+- Latest branch head: `ef76330f233f60c42681ceaf8f1987f812b5b93f`.
 - Draft PR #401: https://github.com/candy222006/the-neighbours-remaster/pull/401
 
 ## Completed
-- Workflow rules, three-strike stop policy, pre-merge safety and concise handoff format documented; prior handoff archived.
-- Runtime Chapter One graph linter and unit tests added; external resolver entry points are accounted for.
-- F2 developer drawer added for scene jump, day/period, relationship dimensions and flag inspection/editing.
-- Developer session runs on a reversible in-memory clone; save and settings writes are suppressed; closing restores the original state, including an active neighbour-home visit.
-- Runtime asset manifest, freshness check and one-file-at-a-time WebP helper added.
-- Android WebView acceptance checklist added; wrapper/device testing remains a future gate.
+- Three-strike stop rule, one-task commits, multi-file planning, pre-merge backup/save compatibility checks and short handoff rules documented.
+- Previous long handoff preserved in `CHATGPT-HANDOFF-ARCHIVE-2026-12-30.md`.
+- Chapter One graph linter: **274/274 scenes reachable**, zero external roots, one intentional terminal scene; broken destinations and unresolved/contradictory flag gates fail CI.
+- F2 development-only Dev Drawer: scene jump, day/period, relationship dimensions and story-flag inspection/editing.
+- Sandbox uses a cloned in-memory state; save/settings writes are suppressed; closing restores original state. It refuses to open during active cutscenes/typewriter dialogue.
+- Asset manifest covers public runtime assets and imported character portraits; missing imports require a reasoned deferred-reference allowlist. Single-file WebP helper never overwrites source art.
+- Android WebView smoke-test checklist added; no wrapper or APK/device test exists yet.
 
 ## Verification
-- Verify run #52628658557 passed on exact head `e94eb4794ff60bfc41c3226296336b0cdd8997e6`: graph lint, asset manifest check, **857/857 tests**, TypeScript, production build and production-bundle leak check.
-- Initial graph run counted presentation metadata as 50 external roots; the linter is being tightened to use an explicit entrypoint allowlist so those references cannot hide orphaned scenes.
-- No Android wrapper, APK install or device test is claimed.
+- Verify run #52630108512 passed on exact head `ef76330f233f60c42681ceaf8f1987f812b5b93f`: **859/859 tests**, graph lint, asset manifest, TypeScript, production build and production-bundle leak check.
+- The build still reports the already-deferred still title-background reference; it is explicitly recorded in the asset manifest and must not be replaced with unrelated animated art.
+- No Android WebView test or manual Dev Drawer browser session is claimed.
 
 ## Boundaries
 - Chapter One PR #371 and Chapter Two PR #283 remain untouched, open and draft.
-- Version 1 remains Chapters One and Two only. No story edits, Chapter Three, free-roam expansion or APK work during this technical task.
-- Do not merge PR #401 without the user's approval.
+- Version 1 remains Chapters One and Two only. No story edits, Chapter Three, free-roam expansion or APK work in this technical branch.
+- PR #401 remains draft/open/unmerged; do not merge without explicit user approval.
 
 ## Next
-1. Run exact-head CI including the production-bundle leak check.
-2. Review any failures under the three-strike rule and update this handoff.
-3. Once verified, hand back to Chapter One/Two story completion.
+1. Keep PR #401 isolated for review.
+2. Resume Chapter One/Two story work using the new workflow rules; keep story PRs separate.
