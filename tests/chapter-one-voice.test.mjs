@@ -252,6 +252,8 @@ test('Srinivasa keeps reflective advice grounded in everyday neighbourhood detai
   assert.match(chapterOneStory['thursday-homecoming-neighbour'].text, /doesn't have to be available every minute/);
   assert.match(chapterOneStory['saturday-evening-home'].text, /Remembering to water them next week/);
   assert.match(chapterOneStory['saturday-evening-home'].text, /Ajja and Ajji fill in the parts I missed/);
+  assert.match(chapterOneStory['saturday-evening-home'].text, /The best part, he adds, often comes after the work/);
+  assert.doesNotMatch(chapterOneStory['saturday-evening-home'].text, /Ajja says[^.]+\. Ajja adds/);
   assert.match(chapterOneStory['saturday-evening-home-reflection'].text, /all the times they had to get used to one another/);
   assert.match(chapterOneStory['sunday-grandfather-memory-callback'].text, /spent enough time in the house/);
   assert.match(chapterOneStory['arrival-grandfather-family'].text, /The house changed even though we stayed/);
