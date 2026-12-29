@@ -71,11 +71,14 @@ export function getChapterTwoCloseEvent(
   dayIndex: number,
   flags: string[]
 ): PersonalActivityEvent | null {
-  if (dayIndex <= 20 || has(flags, 'chapter-two-complete')) return null;
+  // World day index 0 is Monday 8 June 2026. C2-84 is Monday 6 July
+  // (index 28), and C2-14 follows it later that morning. Do not close on
+  // 29 June: the final authored week still contains required scenes.
+  if (dayIndex <= 27 || has(flags, 'chapter-two-complete')) return null;
 
   const notes = personalCallbacks(flags);
   const text = [
-    'Monday, 29 June. The date has moved on, but the neighbourhood has not turned into something else overnight. The last two weeks were made of small things: doors opening, plans changing, people disagreeing and then carrying on with their day.',
+    'Monday, 6 July. The date has moved on, but the neighbourhood has not turned into something else overnight. The three weeks were made of small things: doors opening, plans changing, people disagreeing and then carrying on with their day.',
     sharedSpaceReflection(flags),
     ...notes,
     'There are still things nobody has settled. That does not make the week unfinished. The people here will keep making their own decisions tomorrow, whether I am there to see them or not.'
