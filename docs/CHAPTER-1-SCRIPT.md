@@ -2184,3 +2184,11 @@ A fresh static comparison of the current Chapter One runtime and this screenplay
 - No TODO/FIXME/TBD or placeholder-text marker was found in the Chapter One runtime source.
 
 These are static source/document checks, not executed automated tests, a manual playthrough or a measured runtime. The final acceptance gate remains exact-head automated verification, TypeScript checking and production build, followed by resolution of the PR's divergence from `main` at the controlled integration stage.
+
+## Sunday closing-scene staging correction — 29 December 2026
+
+The terminal `sunday-end` narration describes the living room (the fan, sink, folded newspaper and armrest) but its scene metadata still selected the veranda background. The scene now uses `living-room`; its Sunday/NIGHT timing and prose are unchanged. Added a regression check for the location staging and the concrete indoor details.
+
+- Runtime source commit: `d633c2fb4ac379bf7c085989b98954371fdd3302`.
+- Regression commit: `80075bac69640d5343a3dc72a0c822fd93be706b`.
+- Exact-head automated execution remains pending; the correction is source-reviewed but not yet CI-verified.
