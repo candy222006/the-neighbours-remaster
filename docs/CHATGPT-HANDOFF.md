@@ -2,12 +2,25 @@
 
 **Version 1's authored story is exactly Chapter One and Chapter Two. Chapters Three–Seven are future-expansion material, not Version 1 scope.** Finish Chapter One, then Chapter Two; only after both pass story, continuity, route-accessibility and verification gates should work return to free-roam and other Version 1 activities/systems. Do not resume point-and-click integration or begin Chapter Three before then.
 
-## PR #371 integration checkpoint
+## Current exact-head story checkpoint — 29 December 2026
 
-- PR #371 remains open, draft and unmerged. Its branch is `avi/chapter-one-dialogue-flow-roman-kannada`. This update brings `main` into that branch with a normal two-parent merge commit; it does not merge PR #371 into `main`, rebase the branch or mark the PR ready.
-- Mainline gameplay and technical work is retained. The only content-conflict paths are `docs/CHATGPT-HANDOFF.md` and `docs/DEVELOPMENT-ROADMAP.md`; both are integrated by content rather than whole-file selection. The shared `tests/story.test.mjs` edits are non-overlapping: the mainline import assertion and the branch's route-metric regressions are both preserved.
-- At Chapter One source/test checkpoint `9fac8a23fcb56cd461ae0c54450662fc6e1bc532`, the user reported `npm run build` passing and `npm test` with 877 passes and one failure. The failing voice assertion expected obsolete wording for the Wednesday back-gate maintenance beat. Only that assertion was updated to match the current authored wording while retaining the conditional maintenance requirement. No story file was changed for this correction.
-- Exact-head GitHub Actions verification for the merge commit is pending until the resulting workflow run completes. Do not infer a passing result from the earlier local report.
+### Chapter One
+- PR #371 remains **open, draft and unmerged** on `avi/chapter-one-dialogue-flow-roman-kannada`. Latest source/test checkpoint: `1c258ce1306319494245cf741f9ce2d203c02295`; the most recent documentation refresh is separate.
+- Verify game **#3426 passed** on source/test head `85f01d1304793c69c8daed15cc3b3bef57b31458`: **910/910 tests**, story/relationship validation, TypeScript and Vite production build. [Run #3426](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52568161933). The current source checkpoint adds two wording-only refinements after that pass; a new exact-head run is required before claiming the latest head verified.
+- Runtime inventory: **273 unique scenes**, **76 choice-bearing beats**, **213 options**. All 273 runtime IDs appear in the screenplay crosswalk. Static graph scan: **401 literal destinations, zero unresolved**, all scenes have day/period metadata, no backward calendar transitions.
+- Latest verified route metrics at `85f01d1`: **23,826 all-branch player-visible words**, **5,886 shortest** and **12,306 longest** flag-valid route words, and **2,291,396,029,688,070,144,000** complete flag-valid routes. These are source-derived counts, not measured playtime; the two later wording refinements may shift totals slightly.
+- The chronological editorial read covers all seven days. Recent corrections: Meera's personal-photo branch now shows the photograph before Candy reacts and acknowledges the optional second-walk invitation; Devika's Sunday book prompt no longer pre-answers the player's question; the Friday noticeboard note no longer assumes Candy has already met Ananya. Focused regression coverage was added.
+- Romanised Kannada, speaker attribution, first-person narration, missed introductions, callbacks and scene transitions are covered by the passing suite. A fluent native-speaker review and timed story-only playthrough remain outstanding. No measured runtime or manual Android playability is claimed.
+
+### Chapter Two
+- PR #283 remains **open, draft and unmerged** at exact head `c011f771c3ce9524c4e9f5d41f9c407c9f64f9fa`.
+- Verify game **#3416 passed on that exact head**: story/relationship validation, automated tests, TypeScript and Vite production build all passed. [Run #3416](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52566300221).
+- The 61-entry chronological editorial review and C2-14 optional-attendance callback correction are recorded in the Chapter Two audit. Timed story-only playthrough remains outstanding.
+
+### Scope and integration boundary
+- Version 1 authored story is exactly Chapters One and Two. Chapters Three–Seven are future expansion, not Version 1.
+- Finish both chapter story, continuity, route-accessibility and exact-head verification gates before free-roam/point-and-click integration or other systems work resumes.
+- Do not rebase, merge, mark either PR ready, begin Chapter Three, or claim a timed playthrough without Candy's explicit authorisation and actual evidence.
 
 ## Chapter One editorial record
 
