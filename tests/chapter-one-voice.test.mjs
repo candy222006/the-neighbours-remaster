@@ -333,6 +333,19 @@ test('Meera’s personal-photo and return-walk choices receive matching response
   assert.match(chapterOneStory['wednesday-meera-close-extra'].text, /Maybe\. If I get a morning without a deadline, I can let you know/);
 });
 
+test('Sunday Devika reading prompts do not pre-empt the player’s question', () => {
+  const scene = chapterOneStory['sunday-devika-personal'];
+  assert.deepEqual(scene.choices.map(choice => choice.next), [
+    'sunday-evening',
+    'sunday-evening',
+    'sunday-devika-reading',
+    'sunday-family-video-call'
+  ]);
+  assert.doesNotMatch(scene.text, /We talk about the book for a little while/i);
+  assert.match(scene.text, /waits to see whether I want to ask anything else/i);
+  assert.match(chapterOneStory['sunday-devika-reading'].text, /A novel\. No contracts, no case notes/i);
+});
+
 test('Ananya speaks about family time and design through ordinary practical details', () => {
   assert.match(chapterOneStory['saturday-ananya-personal'].text, /They'll move one anyway\. I might as well let them choose which/);
   assert.match(chapterOneStory['saturday-team-maintenance-ananya'].text, /leave enough room for people to pass/);
