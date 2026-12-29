@@ -3521,3 +3521,11 @@ C2-69 has since moved to Wednesday 1 July afternoon at Nayak home, matching Tara
 - Verify game #3403 passed on exact branch head `afc371dfbf715d5b845dd3dd454614ac38942845`: 607/607 tests, story/relationship validation, TypeScript and production build passed. Run: https://github.com/candy222006/the-neighbours-remaster/actions/runs/52564440130
 - Selected-path parser output from screenplay/test head `7414e90ee0281f2a637f2a6f43069e57e7b80305`: 71,808 shortest / 71,881 representative / 72,001 longest words under full-attendance assumptions. This is an editorial route estimate, not measured runtime. Shortest is 192 words below the nominal 72,000-word floor; don't pad mechanically.
 - Screenplay and route-matrix chronology match at 62 dated rows and 62 unique time windows (excluding optional C2-41). Timed story-only playthrough remains outstanding. No measured playtime or final completion claim.
+
+
+## C2-14 optional-attendance callback correction — 29 December 2026
+
+- The Monsoon Welcome Market callback now recalls the market's general atmosphere rather than assuming Isha and Tara were present; their exchange in C2-65 is conditional on both being known and naturally present.
+- The Corner Café callback now recalls Candy's visit and Nikhil's low-pressure hospitality without claiming that the optional Ananya/Meera/Devika gathering occurred. Their full exchange remains gated on all three being known and naturally present in C2-79.
+- Added a regression test for both closing callbacks. No new flags, routes, choices or attendance assumptions; no runtime behavior changed.
+- Screenplay commit: `c1aa35440213c51325e0f6edb115555b105e9028`; test commit: `5a3306f06c503ff985b3bca7677ff93e87e93d91`; route-matrix commit: `289adc6ad853b2a19c803ab5166e323fd4185b6e`. Exact-head verification pending.
