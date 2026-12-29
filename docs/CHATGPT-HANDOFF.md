@@ -3394,3 +3394,8 @@ The Thursday 25 June noticeboard scene also treated the shared-space trial as al
 ## C2-36 day-before-trial checkpoint — 29 December 2026
 
 C2-36 (Friday 26 June) now states that the residents will try the temporary arrangement tomorrow, Saturday 27 June; its notice and passer-by exchange no longer imply the trial is already active. Added a regression assertion and synchronized the narrative audit. Latest screenplay/test head: `dcc070804ecaba255c1fc81f8e6d88e6392f3dbe`. Exact-head CI remains pending. No route, choice, flag, schedule or runtime change.
+
+
+## Canonical attendance test correction checkpoint — 29 December 2026
+
+Verify game #3322 failed during story validation (603 tests: 600 passed, three failed). The C2-01/C2-12 attendance assertions were checking the expanded canonical scenes, but the attendance notes had only been inserted into the superseded legacy draft sections. The C2-36 assertion also expected a wording variant not used by the scene. Corrected the canonical expanded C2-01 and C2-12 with explicit attendance gates and aligned all three regression assertions with the canonical screenplay text. Narrative audit synchronized. Latest screenplay/test head before this handoff-only update: `52bbda472c9724125493fa7f0f6e565dbb79d654`. Exact-head Verify game #3324 is queued; no pass claimed. No route, choice, flag, schedule or runtime change.
