@@ -1989,9 +1989,9 @@ export const chapterOneStory: Story = {
     period: 'AFTERNOON',
     text: `The lane is quieter than it was on Saturday. A few gates are open, but nobody seems to be waiting for visitors. I walk without a particular destination, passing the shared corner and the houses I have started to recognise. A scooter is being washed near one gate. Somewhere a pressure cooker gives its short, impatient whistle. I could keep walking until the road reaches the main junction, or stop if I happen to see someone I know. For once, I do not feel as though I need to make the outing productive.`,
     choices: [
-      { label: 'Stop by Ananya’s garden if she is outside.', next: 'sunday-ananya-personal', effects: [{ character: 'ananya', memory: 'Candy shared an unhurried Sunday moment with Ananya and her family.', flag: 'met-ananya' }] },
-      { label: 'Take the path past Meera’s studio and see if she is around.', next: 'sunday-meera-personal', effects: [{ character: 'meera', memory: 'Candy spent a quiet Sunday afternoon talking with Meera about her personal photographs.', flag: 'met-meera' }] },
-      { label: 'Stop at the tea stall; Devika sometimes takes a quiet break there.', next: 'sunday-devika-personal', effects: [{ character: 'devika', memory: 'Candy shared a quiet Sunday tea break with Devika outside their usual practical conversations.', flag: 'met-devika' }] },
+      { label: 'Stop by Ananya’s garden if she is outside.', next: 'sunday-ananya-personal', requiresFlag: 'met-ananya', effects: [{ character: 'ananya', memory: 'Candy shared an unhurried Sunday moment with Ananya and her family.' }] },
+      { label: 'Take the path past Meera’s studio and see if she is around.', next: 'sunday-meera-personal', requiresFlag: 'met-meera', effects: [{ character: 'meera', memory: 'Candy spent a quiet Sunday afternoon talking with Meera about her personal photographs.' }] },
+      { label: 'Stop at the tea stall; Devika sometimes takes a quiet break there.', next: 'sunday-devika-personal', requiresFlag: 'met-devika', effects: [{ character: 'devika', memory: 'Candy shared a quiet Sunday tea break with Devika outside their usual practical conversations.' }] },
       { label: 'Keep walking and enjoy the afternoon alone.', next: 'sunday-evening' },
       { label: 'Head home and join the family group call.', next: 'sunday-family-video-call', effects: [
         { character: 'lakshmi', memory: 'Lakshmi joined the optional Sunday Week One family video call with Candy and the grandparents.' },
