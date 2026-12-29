@@ -1,11 +1,10 @@
 ## Chapter Two exact-head audit checkpoint — 29 December 2026
 
-- Latest verified PR #283 docs head `ddfd47ac87af7f7b97ab391699662dbbd1f43ae1`; Verify game **#3234 passed** with **582/582 tests**, story/relationship validation, TypeScript checking and production build.
-- The committed parser covers 61 required screenplay entries and seven major choices. Exact selected-path output: **72,352 shortest / 72,403 representative / 72,554 longest**. Full-attendance assumptions and all exclusions are recorded in `CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md`; it excludes 26 first-meeting recovery blocks / 1,533 words, one household-memory catalogue / 40 words and the C2-22 Candy-only fallback / 340 words, as well as optional material and author/continuity text. This is an editorial count, not measured playtime.
-- Static reconciliation: the screenplay has 63 scene headings (61 required plus optional C2-41/C2-63); the dated route matrix has 63 rows (61 required plus the C2-28 morning alternative and C2-41 alternate). C2-63 remains optional and unscheduled.
-- C2-46 is correctly identified in the screenplay, route matrix and audit as Ananya's client-room follow-through from C2-51, not a shared-square scene. Its C2-14 memory is attendance-gated; C2-77 and C2-79 handle missed C2-46 knowledge without implying Candy heard the offscreen call.
-- PR remains open/draft/unmerged. No merge/rebase, runtime integration, Chapter Three or APK work. Continue the final chronological voice, continuity and route-accessibility read before declaring Chapter Two complete.
-
+- PR #283 remains open, draft and unmerged at exact head `57b94b6df8d5c7a7c9bb5a46af3898afdb71277b`. Verify game **#3405 passed**: **607/607 tests**, story/relationship validation, TypeScript checking and Vite production build. [Run #3405](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52564838146).
+- Exact selected-path output: **71,808 shortest / 71,881 representative / 72,001 longest** player-facing words across 61 required entries and seven major choices under full-attendance/full-cast assumptions. The shortest path is 192 words below the nominal 72,000-word floor; do not pad mechanically. This is an editorial estimate, not measured playtime.
+- Structure: 63 screenplay headings (61 required plus optional C2-41/C2-63); 63 dated route rows (61 required plus the C2-28 morning alternative and C2-41 alternate). C2-63 remains optional and unscheduled. Chronology: Monday 15 June–Monday 6 July 2026.
+- The chronological editorial read across all 61 required entries is complete. Voice, pacing, character progression, resident knowledge, first meetings, schedule windows, callbacks and route accessibility were checked. No new route-blocking contradiction was found; further edits should address specific defects rather than micro-polish.
+- No timed story-only playthrough, runtime integration, Android-device test or APK build is claimed. PR remains open/draft/unmerged; no merge/rebase, Chapter Three or gameplay integration. Scene-to-runtime counterpart and resolver-collision work remains deferred until both chapter story gates pass.
 ---
 
 ## C2-14 three-week closing language — 29 December 2026
