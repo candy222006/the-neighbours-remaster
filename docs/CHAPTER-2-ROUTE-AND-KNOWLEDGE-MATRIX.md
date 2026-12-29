@@ -985,3 +985,6 @@ The neutral C2-66 opening and its regression test passed Verify game **#3477** o
 ## C2-66 / C2-71 missed-review route verification — 30 December 2026
 
 The route rows now distinguish an attended C2-28 outcome from a missed review. C2-66 keeps the C2-12 temporary arrangement when C2-28 was missed and does not assign a retrospective outcome; C2-71 uses one of the four outcomes only when Candy attended C2-28. Resident-present paths can describe the current arrangement, while Candy-only paths do not invent resident decisions. Verify game **#3488 passed** on exact branch head `411efc14b52abda2e85147025fca43ace1efe03e`: **612/612 tests**, story/relationship validation, TypeScript and production build passed. The selected-path parser remains **71,854 / 71,927 / 72,047** (shortest/representative/longest), under full-attendance/full-cast assumptions; not measured playtime.
+
+
+Verify game **#3492 passed** on exact branch head `5c50f6f1309aa105d4c9d1ed650e0f6ac44fd24f`: **613/613 tests**, story/relationship validation, TypeScript checking and Vite production build succeeded. [Run #3492](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52596295892). The selected-path parser reports **71,868 shortest / 71,941 representative / 72,061 longest** under full-attendance/full-cast assumptions; these are editorial word counts, not measured playtime.

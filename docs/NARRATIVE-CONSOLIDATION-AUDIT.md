@@ -2186,3 +2186,6 @@ C2-14's book-on-shelf reflection is now explicitly conditional on Candy having a
 ## C2-14 C2-66 callback knowledge gates — 30 December 2026
 
 The C2-66 closing callback now distinguishes whether Candy attended C2-28 and whether eligible residents were present at C2-66. If he attended C2-28, it recalls the visible limited next step without claiming resident dialogue when nobody was present. If he missed C2-28, it recalls only the original temporary arrangement and any current conversation actually heard; it does not invent a missed decision. The C2-84 book-shelf callback is also gated on C2-84 attendance. Regression coverage protects both conditions. No chapter-close timing, player choice, route flag, schedule or runtime event changed.
+
+
+Verify game **#3492 passed** on exact branch head `5c50f6f1309aa105d4c9d1ed650e0f6ac44fd24f`: **613/613 tests**, story/relationship validation, TypeScript checking and Vite production build succeeded. [Run #3492](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52596295892). The selected-path parser reports **71,868 shortest / 71,941 representative / 72,061 longest** under full-attendance/full-cast assumptions; these are editorial word counts, not measured playtime.
