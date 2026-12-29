@@ -3542,3 +3542,8 @@ C2-69 has since moved to Wednesday 1 July afternoon at Nayak home, matching Tara
 - The Corner Café callback now recalls Candy's visit and Nikhil's low-pressure hospitality without claiming that the optional Ananya/Meera/Devika gathering occurred. Their full exchange remains gated on all three being known and naturally present in C2-79.
 - Added a regression test for both closing callbacks. No new flags, routes, choices or attendance assumptions; no runtime behavior changed.
 - Screenplay commit: `c1aa35440213c51325e0f6edb115555b105e9028`; test commit: `5a3306f06c503ff985b3bca7677ff93e87e93d91`; route-matrix commit: `289adc6ad853b2a19c803ab5166e323fd4185b6e`. Verify game **#3413 passed** on the resulting documentation head `9519a70cbd0de8135f1272894a2bd904e32ecd3c` with **608/608 tests**, story/relationship validation, TypeScript and production build.
+ 
+
+## C2-84 retrieval continuity refresh — 29 December 2026
+
+C2-84's player-facing retrieval now matches the C2-62 state: attended path retrieves the book from the drawer; missed path retrieves it from the bag. These are separate conditional paragraphs. Both paths move the book to the shelf, and the later shelf-access line no longer assumes a drawer origin. The author-only paragraph describing both alternatives has been removed from the scene body. A regression test covers both branches. Verify game #3451 passed on the preceding head `c1690febf74318ed006f73114c84891d736d8daa`; this correction requires a new exact-head run. Chapter Two only; PR #283 remains draft/unmerged. No merge, rebase, Chapter Three, gameplay integration, Mira systems review or APK work.
