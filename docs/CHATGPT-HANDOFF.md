@@ -3414,3 +3414,11 @@ Verify game #3326 failed on `39fa9279a56fbbfe31ca5a5c4e78525085ceb665`: **602/60
 - Screenplay commit: `f827ebee956a029a9fe9af0b0acdbef42296d5b9`; test commit: `b78da24ee8a5ca0ad12b2ba495b9f4e47ec394aa`; narrative-audit commit: `d0472d2e8a5b86b61be3ca9837114ba08911e15e`.
 - Documentation synchronization and exact-head CI are pending. Refresh route counts after the check; do not claim a pass or use the previous route estimate as a fresh recount.
 - Continue Chapter Two scene-by-scene review only. PR #283 remains open/draft/unmerged; no rebase, merge, Chapter Three, gameplay integration, Mira systems review or APK work.
+
+
+## C2-78 Friday-afternoon schedule correction — 29 December 2026
+
+- C2-78 is Friday 3 July afternoon, outside Kiran's established Monday/Wednesday/Friday-evening Shetty-home window. Kiran's unscheduled appearance and dialogue have been removed; Kabir now tests the stop from both directions himself and keeps the model movable.
+- No scene, route, choice, flag, schedule or character system was added or moved. Regression coverage checks the scene's window and absence of Kiran.
+- Screenplay commit: `215e66e13680e4f42111b8c2dbf7bd3c34ba1050`; test commit: `ecbc0f2938d04098c3aa2d256dbf710e024fc07b`; audit commit: `725e0a6845a6acdf84265eb8fd90d64dee72c42c`.
+- Exact-head CI is pending. Continue Chapter Two editorial and schedule review only; PR #283 remains open/draft/unmerged and Chapter Three/gameplay/APK work remains out of scope.
