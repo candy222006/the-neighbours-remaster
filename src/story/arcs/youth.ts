@@ -492,6 +492,91 @@ export function getKabirChapterTwoEvent(
 }
 
 
+export function getRohanMainlineInviteEvent(
+  day: WorldDay,
+  period: WorldPeriod,
+  locationId: LocationId,
+  flags: string[],
+  week: number
+): CharacterArcEvent | null {
+  const key: YouthKey = 'rohan-nayak';
+  if (
+    week !== 2 ||
+    day !== 'SATURDAY' ||
+    period !== 'EVENING' ||
+    locationId !== 'nayak-home' ||
+    has(flags, 'c2-58-complete') ||
+    has(flags, 'c2-58-missed')
+  ) return null;
+
+  const opening = has(flags, 'met-rohan')
+    ? ''
+    : 'Rohan looks up from the phone. “I’m Rohan. You’re staying with your grandparents, right? I don’t think we have properly met.” I introduce myself. He moves the controller away from the charging cable and shows me the message draft.';
+  const text = [
+    opening,
+    'Rohan is sitting on the floor beside the low table. His phone is open to a message draft. A game controller lies near his knee, but the console is off.',
+    '“Ayyo, I have written this four times. It’s an invitation, not a railway timetable.”',
+    'I ask what he is trying to organise.',
+    '“Another game night. Not a big one. Just a few people, something to play, maybe food if everyone is hungry. But every time I write it, I start adding details.”',
+    'He shows me the draft. It has a proposed start time, three game options, a backup game, a note about snacks and a question about how late everyone can stay. He has even written a line saying people can leave whenever they want, then added a second line explaining what time the last round might end.',
+    '“You have already planned the part where people leave.”',
+    '“I know. That’s how bad it got.”',
+    'He laughs at himself, but he is not entirely joking. The last group evening was enjoyable. People arrived, played, talked and went home. The difficulty was that Rohan spent most of it checking the time and trying to keep the plan moving. When two people wanted different games, he treated it as a problem he had to solve immediately.',
+    'A friend arrived after the first round had started and stood near the doorway, trying to work out whether to join. Rohan stopped the game to explain the rules, then realised another friend had to leave in ten minutes. He switched to something shorter. A third person had only just settled into the first game and asked whether they could finish it before changing.',
+    'Nobody argued. They adjusted, played another round and carried on. Rohan remembers the evening as a good one, but he also remembers watching the room more than the screen. He kept checking whether the late arrival was included, whether the person leaving had enjoyed enough of the game and whether the change had annoyed the friend who wanted to finish the first round.',
+    '“I was trying to make every person feel like the evening had been planned for them.”',
+    '“Did anyone ask you to do that?”',
+    '“No. They were just there to play. I kept turning normal differences into things I had to fix.”',
+    'The late arrival found a place in the next round, the friend who had to leave went home, and the person who wanted to finish the first game stayed. The evening had adjusted without anyone needing Rohan to make every difference disappear.',
+    'He looks at the draft and deletes the request for everyone to state their preferences in advance. Some people will not know what they want until they arrive.',
+    '“I think I was trying to prevent the awkward bit where people decide what they want at different times.”',
+    '“That’s usually the bit where people start talking to each other.”',
+    'He laughs and leaves the question out of the message.',
+    'He says he wants another evening with the group, but he does not want to send a message that makes people feel they have agreed to a whole schedule. He also does not want the invitation to be so vague that nobody knows what he is asking.',
+    'I ask whether he actually wants to play the games he listed.',
+    '“One of them. Maybe two. The rest are there because I thought someone else might prefer them.”',
+    'He looks at the screen again. The draft is not wrong; it is simply trying to answer every possible question before anyone has asked one.',
+    'He asks what I would change. I look at the message again. It can tell people what he wants to play without making him responsible for every minute of the evening.'
+  ].filter(Boolean).join('\\n\\n');
+
+  const introductionEffects = has(flags, 'met-rohan')
+    ? []
+    : effect(key, { familiarity: 1, respect: 1 }, 'Candy met Rohan while he was rewriting a low-pressure invitation to a small game night.', 'met-rohan');
+  const choices: CharacterArcChoice[] = [
+    {
+      label: 'Keep one game and leave the rest for later.',
+      response: '“Tell them what you want to play first. If somebody wants something else, you can decide when they get there.” Rohan removes the backup list. He keeps one game he actually wants to play and adds that people can bring another suggestion if they feel like it. The invitation becomes shorter without pretending everyone will want the same thing. He reads it once more and leaves the rest for the evening itself.',
+      effects: [...introductionEffects, ...effect(key, { familiarity: 1, respect: 1 }, 'Candy suggested keeping one game in Rohan’s invitation and leaving other choices for later.', 'r2-invite-one-game')]
+    },
+    {
+      label: 'Ask one friend to choose the second game.',
+      response: '“You don’t have to be the person who picks every round. Ask someone else what they want to play.” Rohan considers it, then adds a line asking one of the regulars to bring a choice. He says he likes having something to look forward to, but he does not need to control every part of the evening. The invitation now shares one small decision instead of assigning him every detail.',
+      effects: [...introductionEffects, ...effect(key, { trust: 1, respect: 1 }, 'Candy suggested asking one friend to choose the second game rather than carrying every decision alone.', 'r2-invite-delegate')]
+    },
+    {
+      label: 'Remove the start-to-finish schedule.',
+      response: '“Give them a time to arrive. Don’t decide when every round has to end.” Rohan deletes the round timings and keeps a simple start time. He leaves the end open. If someone needs to leave early, they can; if the group wants to keep playing, they can decide then. He stops trying to solve the whole evening before anyone has replied.',
+      effects: [...introductionEffects, ...effect(key, { familiarity: 1, trust: 1 }, 'Candy suggested removing the round-by-round schedule and leaving the evening open.', 'r2-invite-open-time')]
+    },
+    {
+      label: 'Leave the draft unsent tonight.',
+      response: '“You can wait until you actually feel like inviting people. It doesn’t have to happen because you wrote the message.” Rohan locks the phone and puts it beside the controller. He says he still wants to see the group, but he does not want to turn the invitation into another thing he has to finish before he can relax. The draft can stay there until he is ready.',
+      effects: [...introductionEffects, ...effect(key, { trust: 1, familiarity: 1 }, 'Candy supported Rohan in leaving the invitation unsent until he genuinely wanted to send it.', 'r2-invite-unsent')]
+    }
+  ];
+
+  return {
+    id: 'c2-58-rohan-invitation',
+    character: key,
+    speaker: 'Rohan',
+    title: 'The invitation he keeps rewriting',
+    locationId: 'nayak-home',
+    completeFlag: 'c2-58-complete',
+    text,
+    choices
+  };
+}
+
 export function getRohanChapterTwoEvent(
   day: WorldDay,
   period: WorldPeriod,
@@ -501,63 +586,74 @@ export function getRohanChapterTwoEvent(
 ): CharacterArcEvent | null {
   const key: YouthKey = 'rohan-nayak';
   if (
-    week < 3 ||
-    !has(flags, 'met-rohan') ||
-    !['MONDAY', 'THURSDAY'].includes(day) ||
+    week !== 3 ||
+    day !== 'THURSDAY' ||
     period !== 'EVENING' ||
     locationId !== 'nayak-home' ||
-    has(flags, 'c2-rohan-game-night-complete')
+    has(flags, 'c2-26-complete') ||
+    has(flags, 'c2-26-missed')
   ) return null;
 
-  const firstGameStatus = has(flags, 'rohan-arc-3-complete')
-    ? 'The first game night is behind him. It was a little messy, but it worked. Now he is planning a second one, with more names than controllers.'
-    : has(flags, 'rohan-arc-2-complete')
-      ? 'He is still putting the first game night together. He has learned to keep the plan small and share the organising, but there are more names than controllers.'
-      : has(flags, 'rohan-arc-1-complete')
-        ? 'The format is chosen, but there are more names than controllers. He is trying to make sure late arrivals can join without disrupting the group.'
-        : 'He is still working out the first game night. There are more names than controllers, and he does not want the evening to feel like a tournament.';
-
-  const callbacks = [
-    has(flags, 'rohan-arc-rotation') ? 'He still has the rotating teams he tested earlier.' : '',
-    has(flags, 'rohan-arc-choice') ? 'He has kept a casual side game beside the competitive option.' : '',
-    has(flags, 'rohan-arc-ask') ? 'He has started asking the group what they actually want instead of guessing for them.' : '',
-    has(flags, 'rohan-arc-honest-plan') ? 'He has stopped promising a setup he does not have.' : '',
-    has(flags, 'rohan-arc-share-work') ? 'One friend has taken over part of the setup list.' : '',
-    has(flags, 'rohan-arc-flexible') ? 'He is no longer treating the original plan as sacred.' : '',
-    has(flags, 'rohan-arc-rematch') ? 'He remembers leaving a place open for a rematch.' : '',
-    has(flags, 'rohan-arc-recognised') ? 'He remembers that I liked the messy version because everyone actually got to play.' : ''
-  ].filter(Boolean).join(' ');
-
-  return event(
-    'c2-rohan-game-night',
-    key,
-    'Rohan',
-    has(flags, 'rohan-arc-3-complete') ? 'A second game night' : 'A game night that can change',
-    'nayak-home',
-    'c2-rohan-game-night-complete',
-    'Rohan is checking a list on his phone. There are more names than the number of controllers. ' +
-      firstGameStatus + ' ' + callbacks +
-      ' He puts the phone down. “I want one game people can join or leave without disrupting the group. I also want to play something slowly with friends who do not treat every match like a final.” He looks at the list again. “How do I make room for both without turning it into a tournament?”',
-    [
-      {
-        label: 'Suggest one game people can join or leave without disrupting the group.',
-        response: '“That solves the late arrivals and the people who only want one round. I can keep the rules simple.”',
-        effects: effect(key, { familiarity: 1, respect: 1 }, 'Candy suggested an open game format that lets friends join or leave without stopping the evening.', 'c2-rohan-open-game')
-      },
-      {
-        label: 'Ask him what he actually wants to play.',
-        response: '“Something slower, maybe. I keep choosing games because everyone else will like them. I should pick one I actually want to play too.”',
-        effects: effect(key, { trust: 1, familiarity: 1 }, 'Candy asked Rohan what he wanted from the evening, not only what would suit the group.', 'c2-rohan-own-fun')
-      },
-      {
-        label: 'Offer to bring a game you both can play while others arrive.',
-        response: '“That works, but the evening should still be good if you cannot make it. I do not want the plan depending on one person.”',
-        effects: effect(key, { respect: 1, trust: 1 }, 'Candy offered a shared game for early arrivals while leaving the evening independent of his attendance.', 'c2-rohan-reciprocal')
-      }
-    ]
-  );
+  const opening = has(flags, 'met-rohan')
+    ? ''
+    : 'Rohan looks up from the controller. “I’m Rohan. You’re staying with your grandparents, right? I don’t think we have properly met.” I introduce myself. He repeats the short introduction from the earlier invitation conversation without assuming I saw that draft.';
+  const inviteCallback = has(flags, 'r2-invite-one-game')
+    ? '“I kept the invitation to one game. It feels less like I’m trying to plan everybody’s evening.”'
+    : has(flags, 'r2-invite-delegate')
+      ? '“I left room for someone else to choose the next game. I don’t have to decide every round.”'
+      : has(flags, 'r2-invite-open-time')
+        ? '“I removed the schedule. People can decide when they’re ready to leave.”'
+        : has(flags, 'r2-invite-unsent')
+          ? '“I left the message unsent. I still want to see them; I just don’t need to force a plan tonight.”'
+          : '';
+  const introductionEffects = has(flags, 'met-rohan')
+    ? []
+    : effect(key, { familiarity: 1, respect: 1 }, 'Candy met Rohan during the shared game at the Nayak home.', 'met-rohan');
+  return {
+    id: 'c2-26-rohan-game-without-host',
+    character: key,
+    speaker: 'Rohan',
+    title: 'A game without a host',
+    locationId: 'nayak-home',
+    completeFlag: 'c2-26-complete',
+    text: [
+      opening,
+      'Rohan has a controller beside him, but the screen is paused. He is scrolling through a list of games without choosing one. A glass of water sits near the edge of the table, and a second controller is still in its charging dock.',
+      '“I keep making plans that need a spreadsheet.”',
+      'I ask what happened to the game night.',
+      '“Nothing happened. That’s the problem. I planned it so carefully that I spent the whole evening checking whether everyone was having fun.”',
+      inviteCallback,
+      'If the invitation was missed, he says he had a list of games, a time for each one and a backup in case somebody did not like the first. Two people arrived late, one person wanted to leave early, and he started trying to rearrange everything while they were supposed to be playing.',
+      'He says the people were fine. He enjoyed seeing them. What wore him out was monitoring every pause: whether someone was bored, whether the next round was ready, whether the evening was still going according to plan. By the time everyone left, he had barely played.',
+      '“I want people to feel welcome. I don’t want to manage their evening.”',
+      'The controller rests beside him. I nod towards it.',
+      '“Then let’s play one round. No event. No schedule.”',
+      'Rohan laughs. “One round I can manage.”',
+      'He scrolls past the complicated game he had picked for the group and chooses one with short rounds and simple controls. He demonstrates the basic movement once, then hands me the second controller.',
+      'The first round starts before he has finished explaining a button. I press the wrong one and walk straight into an obstacle.',
+      '“That’s one way to test the wall.”',
+      '“I was checking whether it was solid.”',
+      '“Very thorough.”',
+      'He shows me the control again and lets me try without hovering. The next round goes better. We still lose, but I understand the game. Rohan waits until I ask before explaining a shortcut.',
+      '“I like games where people can talk while they’re playing. Competition’s fine. I just don’t want anyone feeling like they’re being trained for an exam.”',
+      'He admits that, in trying to make a group comfortable, he keeps choosing games he does not particularly want to play.',
+      '“Do you still want to have everyone over again?”',
+      '“Yes. I liked having them here. I just want to play too.”',
+      'He would rather send one straightforward invitation and let people decide. Someone arriving late can join the next round; someone leaving early does not mean the evening has failed. He says it as a practical adjustment, not a grand new rule.',
+      'The next round is close. Rohan wins by a small margin.',
+      '“I could say I let you get comfortable first.”',
+      '“You could.”',
+      '“But I won’t. It was close.”',
+      'For the next game he chooses a short co-operative level. One character holds a switch while the other crosses a moving platform. He explains the timing once and leaves the controller in my hands. I press too early; the platform moves before his character reaches it, and both of us fall.',
+      'He waits for the level to restart instead of taking over. The evening stays ordinary. Rohan is playing too, not hosting an event.'
+    ].filter(Boolean).join('\\n\\n'),
+    choices: [{
+      label: 'Play another round with him.',
+      response: 'We restart the level. This time I wait for the platform, and Rohan waits for me. It is only a game, and that is enough.',
+      effects: [...introductionEffects, ...effect(key, { familiarity: 1, trust: 1 }, 'Candy and Rohan shared a relaxed game without making either person responsible for hosting the evening.', 'c2-26-shared-game')]
+    }]
+  };
 }
-
 
 export function getTaraChapterTwoEvent(
   day: WorldDay,
