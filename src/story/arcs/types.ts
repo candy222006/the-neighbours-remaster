@@ -15,5 +15,7 @@ export type CharacterArcEvent = {
   completeFlag: string;
   text: string;
   ending?: string;
+  requiresCharacterPresence?: boolean;
+  advancesTime?: boolean;
   choices: CharacterArcChoice[];
 };
