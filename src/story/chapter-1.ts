@@ -1490,7 +1490,7 @@ export const chapterOneStory: Story = {
     day: 'SUNDAY',
     period: 'EVENING',
     next: 'sunday-end',
-    text: "howdu, innu tumba ide. mundina vaara nodona. ondu uru andre angadigala patti matra alla. A town is more than a list of shops. Svalpa samaya kodu."
+    text: "howdu, innu tumba ide. mundina vaara nodona. ondu uru andre angadigala patti matra alla. Svalpa samaya kodu."
   },
   "thursday-market-chat": {
     "speaker": "Narration",
