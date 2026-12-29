@@ -267,7 +267,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Wed 17 Jun, evening | C2-61 | Meera's home; Meera | Independent monsoon photo-essay seed, following C2-17's casual invitation; only if Meera has already been introduced. Skip the home visit if she is still unknown. |
 | Thu 18 Jun, morning | C2-51 | Morning market; Ananya | Ananya tests samples against a room's actual use. |
 | Thu 18 Jun, afternoon | C2-49 | Isha's design work | Introduce the page/proof before the later notice test. |
-| Thu 18 Jun, evening | C2-43 | Devika's home; Devika | Plain-language agreement limits; no rota or assumed consent. |
+| Thu 18 Jun, evening | C2-43 | Devika's home; Devika | Plain-language agreement limits; no general maintenance rota or assumed consent. |
 | Fri 19 Jun, morning | C2-19 | Ananya's home; Ananya | Two viable layout options and a clear professional recommendation, alongside the household's flexible plans around her husband's changing work travel. |
 | Fri 19 Jun, afternoon | C2-55 | Lake path; Ajja | Candy joins an established walk without creating an obligation. |
 | Fri 19 Jun, evening | C2-48 | Nayak home; Tara | Tara tests how an outside listener hears the transition, keeps her competitive spark, and decides to take one precise question to rehearsal. |
