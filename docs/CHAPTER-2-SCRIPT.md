@@ -4238,6 +4238,8 @@ She taps the second design. The dark shape is meant to be the roofline. The smal
 
 Do not use the callback merely because Candy visited the noticeboard; Isha must have been present and spoken with him.
 
+**Deepa-present path — use only if Deepa is actually present:**
+
 A quiet movement comes from the veranda. Deepa comes in with a small tray and pauses when she sees the prints. She has finished watering the pots for now and is carrying a glass back towards the kitchen.
 
 **DEEPA:** Is this the college work you were telling me about?
@@ -4292,6 +4294,8 @@ Deepa looks at the third version once more.
 **ISHA:** I wanted to know whether the page could hold that feeling before I explained it.
 
 Deepa gives the prints back to her. She does not choose one or ask when the assignment is due. She takes the tray into the kitchen, leaving Isha with the decision.
+
+**If Deepa is not actually present:** Omit the entire Deepa-present path above, including her entrance, tray, dialogue and first-meeting recovery. Isha continues the coursework conversation with Candy on her own; do not imply that Deepa saw or commented on the prints.
 
 Isha puts the three prints side by side again. The broad shape in the second version still catches her eye, but now she sees that it divides the page too sharply. The rain marks look like decoration beneath it instead of part of the same movement.
 
