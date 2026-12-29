@@ -1,3 +1,9 @@
+## C2-83 missed-C2-61 fallback removed — 30 December 2026
+
+C2-83 is available only after Candy has met Meera and completed C2-61's existing photo-essay introduction (`met-meera` and `c2-meera-photo-essay-complete`). The earlier missed-C2-61 branch inside C2-83 was unreachable under that gate and contradicted the explicit availability rule. It has been removed. If C2-61 is missed, omit C2-83 and its C2-14 callback; Chapter Three may introduce Meera's current project without claiming Candy saw the June prints. No new flag or runtime behaviour is introduced.
+
+---
+
 ## Latest Chapter Two verification checkpoint — 30 December 2026
 
 PR #283 remains **open, draft and unmerged** on `avi/chapter-two-mainline-expansion-1`, based on `main` at `912dd4f2667a7a6112468115667c1c9915576d23`. The current Chapter Two source/test head is `521767c3936591fac338f40b0ce1482ce89abeef`; Verify game **#3518 passed on that exact source/test head** with **613/613 tests**, story/relationship validation, TypeScript checking and Vite production build. The latest documentation-only head is `67f045c3fe03884ca3d7299342af735d74ab2518`; Verify game **#3519 also passed on that exact head**, again with **613/613 tests**, story/relationship validation, TypeScript checking and Vite production build. [Run #3519](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52605123244).
