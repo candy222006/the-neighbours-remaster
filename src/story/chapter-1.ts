@@ -685,7 +685,7 @@ export const chapterOneStory: Story = {
     day: 'WEDNESDAY',
     period: 'MORNING',
     next: 'wednesday-meera-brief-followup',
-    text: "sari. Evening hottige ee dari innu chennagirutte. The light is lovely then."
+    text: "sari, Candy. Evening hottige ee dari innu chennagirutte. The light is lovely then."
   },
   'wednesday-meera-close': {
     speaker: "Narration",
