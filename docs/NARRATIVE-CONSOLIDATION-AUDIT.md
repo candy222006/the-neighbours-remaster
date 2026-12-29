@@ -2034,3 +2034,11 @@ Verify game #3326 failed during story validation: **602/603 tests passed**. The 
 - Verify runs #3340 and #3345 exposed stale chronology assertions after the C2-68, C2-77 and C2-81 window corrections. The authored scenes and route-matrix rows had been updated, but the screenplay's own consolidated progression table and the third-week test still contained the former windows.
 - Synchronized the screenplay progression table, route-matrix chronology order and regression expectations: C2-77 Friday 3 July morning; C2-78 Friday afternoon; C2-81 Friday evening; C2-68 Saturday 4 July morning. Removed the obsolete C2-68 first-meeting expectation and asserted its actual prerequisites.
 - This was a documentation/test synchronization failure, not a new story-source defect. Latest test commit: `e330fcd14c2e096cb4c2d3744488049419f31861`. Exact-head verification remains pending.
+
+
+## C2-78 Kabir Saturday-afternoon window correction — 29 December 2026
+
+- The live weekly schedule places Kabir at Shetty home on Saturday afternoons, not Friday afternoons. C2-78's Friday 3 July slot was therefore unreachable for the authored Kabir visit.
+- Moved C2-78 to Saturday 4 July afternoon, after the Saturday-morning C2-68/C2-70 entries and before C2-73 in the evening. The screenplay progression table, route matrix and chronology regression list are synchronized.
+- Added/updated the C2-78 regression assertion for the Saturday-afternoon window. No character, choice, flag, schedule entry or activity was added.
+- Screenplay commits: `dad04bb8bd3d9a3bd04bd55711d7c4998b732c13` and `222f658b71539f0d92e4899a8fb7e2a603e9af67`; matrix commit: `ae2804a5503266681b84ef4870a5a5011123b673`; test commit: `01c96c1e512065b0c8e686bfe82f69e0077c6ad4`. Exact-head CI is pending.
