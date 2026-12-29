@@ -590,6 +590,17 @@ test('every story beat has the required content', () => {
   }
 });
 
+test('Monday coffee-first choice includes coffee before the guest-room unpacking route', () => {
+  assert.equal(story['coffee-first'].next, 'arrival-coffee-first');
+  const coffee = story['arrival-coffee-first'];
+  assert.equal(coffee.speaker, 'Narration');
+  assert.equal(coffee.day, 'MONDAY');
+  assert.equal(coffee.period, 'AFTERNOON');
+  assert.equal(coffee.next, 'arrival-unpack');
+  assert.match(coffee.text, /pours a small cup/i);
+  assert.match(coffee.text, /finish the cup/i);
+});
+
 test('Monday guest-room preview does not move the bag twice', () => {
   assert.match(story['settle-room'].text, /quick look at the guest room before bringing my bag up/i);
   assert.doesNotMatch(story['settle-room'].text, /leave my bag in the guest room/i);
