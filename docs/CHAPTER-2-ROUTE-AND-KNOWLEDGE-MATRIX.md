@@ -901,3 +901,8 @@ A final check of the live free-roam handlers refined the first-meeting condition
 - Kavya continues to use the existing `bakery-talked-to-kavya` conversation flag. No new meeting flags are introduced.
 
 Route count remains **72,222 / 72,273 / 72,424**. The in-memory regression harness remains at **27/27** after adding an assertion that pharmacy discovery cannot suppress Sahana's introduction. Actual Node tests, CI and build remain outstanding.
+
+
+## C2-60 Deepa first-meeting recovery clarification — 29 December 2026
+
+Corrected the missed-C2-42 path so Deepa introduces herself by her own name before joining Isha's coursework conversation: “I'm Deepa, Isha and Kabir's mother.” The previous wording incorrectly identified her only by her relationship to the children. The existing `met-deepa-shetty` flag and first-meeting memory remain unchanged; no new route, scene, schedule or flag was added. Regression coverage asserts the exact introduction.
