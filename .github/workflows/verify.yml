@@ -18,7 +18,13 @@ jobs:
           node-version: 22
       - name: Install dependencies
         run: npm install
+      - name: Lint runtime story graph
+        run: npm run lint:story-graph
+      - name: Check runtime asset manifest
+        run: npm run assets:check
       - name: Validate story and relationships
         run: npm test
       - name: Type-check and build
         run: npm run build
+      - name: Verify development tooling is absent from production bundle
+        run: npm run verify:production-bundle
