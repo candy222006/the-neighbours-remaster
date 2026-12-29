@@ -3739,6 +3739,8 @@ function openCharacterArc(event: CharacterArcEvent): void {
         recordJournalEntry('people', event.speaker + ' · ' + event.title, choice.response, 'arc:' + event.id);
         applyChoiceEffects(state, choice.effects);
         if (!state.flags.includes(event.completeFlag)) state.flags.push(event.completeFlag);
+        const preserveWindowForKabirRecovery =
+          event.id === 'kabir-first-meeting' && state.flags.includes('c2-20-missed');
         if (event.id === 'ananya-ch1-w5-close') {
           const outcomeFlag = 'ananya-ch1-outcome-' + (event.ending ?? 'cordial');
           for (const flag of ['ananya-ch1-complete', outcomeFlag]) {
@@ -3747,7 +3749,7 @@ function openCharacterArc(event: CharacterArcEvent): void {
           const outcomeMemory = 'Ananya Chapter One outcome: ' + (event.ending ?? 'cordial') + '. Key choices are preserved in the chapter flags.';
           if (!state.memories.ananya.includes(outcomeMemory)) state.memories.ananya.push(outcomeMemory);
         }
-        if (state.mode === 'free-roam') advanceWorldTimeWithinNeighbourHomeVisit();
+        if (state.mode === 'free-roam' && !preserveWindowForKabirRecovery) advanceWorldTimeWithinNeighbourHomeVisit();
         $('#character-arc-modal').hidden = true;
         save(true);
         if (state.mode === 'free-roam') renderDailyLife();
