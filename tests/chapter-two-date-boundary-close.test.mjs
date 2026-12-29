@@ -49,6 +49,8 @@ test('C2-84 is a non-time-consuming final scene with the correct book location',
   const missedMidpoint = finalScene.getChapterTwoFinalSceneEvent(28, 0, 'home', []);
   assert.ok(missedMidpoint);
   assert.equal(missedMidpoint.completeFlag, 'c2-84-complete');
+  assert.equal(missedMidpoint.choices.length, 1);
+  assert.equal(missedMidpoint.choices[0].label, 'Continue.');
   assert.match(missedMidpoint.text, /the bag where I left it after arriving/);
   assert.doesNotMatch(missedMidpoint.text, /Ajja’s story about how I used to bring the book packed/);
 
