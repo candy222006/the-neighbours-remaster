@@ -1,3 +1,9 @@
+## C2-63 final-week availability audit — 30 December 2026
+
+The optional Meera photo-essay continuation remains unscheduled. The earlier no-slot note listed only the first six Monday/Wednesday/Friday evening conflicts and omitted the final-week windows. The canonical screenplay and route matrix now include all nine occupied windows: C2-29, C2-61, C2-48, C2-44, C2-20, C2-21, C2-80 or its higher-priority Kiran household event, C2-83 or its higher-priority Meera prerequisite event, and C2-81. This corrects the completeness of the scheduling rationale only; C2-63 remains optional, screenplay-only and outside the selected route. Added regression coverage so the two canonical documents cannot silently revert to the incomplete six-window list. No story scene, route, schedule, flag or runtime behaviour changed.
+
+---
+
 ## C2-74 missed-C2-16 dialogue order corrected — 30 December 2026
 
 The missed-C2-16 path now places Shankar's introduction of Basavaraj before Basavaraj's ordinary greeting. The attended-C2-16 path keeps the familiar greeting. Basavaraj still introduces Shankar in the following exchange, so neither first-meeting state invents prior acquaintance or duplicates an introduction. The regression test checks the actual dialogue order, not merely the presence of the lines. No new flag, runtime behaviour, schedule or route is introduced.
