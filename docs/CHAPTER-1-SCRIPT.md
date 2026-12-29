@@ -2251,3 +2251,9 @@ The route metrics were recalculated after adding the coffee-first arrival beat, 
 - Memoized route states visited: **1,928**.
 
 The route count matches the previously recorded source metric; the word totals reflect the additional coffee-first scene. These are source-derived metrics, not CI output or measured playtime. The existing tests retain thresholds of 19,000 all-branch words, 10,000 longest-route words and 3,000 shortest-route words. Exact-head execution is still pending.
+
+## Deferred visual-background handoff — 29 December 2026
+
+A check against the current `main` renderer confirms that `src/main.ts` applies the beat's background as the `.scene-<background>` class and imports only `src/style.css` for the scene presentation. The current stylesheet has dedicated scene classes for the established backgrounds but does not define `.scene-arrival`, `.scene-market-street` or `.scene-meera-studio`. Those beats therefore fall back to the generic scene-art treatment rather than receiving a dedicated environment design.
+
+This is a known visual-integration dependency, not a reason to falsify the story's locations by changing their background IDs. Per the project execution order, keep environment-art production and renderer integration parked until both Version 1 chapters pass their story gates. Avi owns the eventual bespoke environment art; the technical integration can then be handed to Mira with the approved asset package and acceptance criteria.
