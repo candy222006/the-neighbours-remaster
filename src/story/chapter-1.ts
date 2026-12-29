@@ -196,7 +196,15 @@ export const chapterOneStory: Story = {
     "background": "living-room",
     "day": "MONDAY",
     "period": "AFTERNOON",
-    "text": "coffee madtini. Before that, uutakke enadaru beka? You must be hungry by now. I made rice, saaru and beans palya. Nothing fancy, just proper home food. She looks at the bag I have brought downstairs. 'adannella amele nodabahudu. First eat.'",
+    "next": "arrival-kitchen-offer",
+    "text": "coffee madtini. Before that, uutakke enadaru beka? You must be hungry by now. I made rice, saaru and beans palya. Nothing fancy, just proper home food."
+  },
+  "arrival-kitchen-offer": {
+    "speaker": "Narration",
+    "background": "living-room",
+    "day": "MONDAY",
+    "period": "AFTERNOON",
+    "text": "She looks at the bag I have brought downstairs. 'adannella amele nodabahudu. First eat.'",
     "choices": [
       {
         "label": "Offer to help her in the kitchen.",
@@ -230,7 +238,15 @@ export const chapterOneStory: Story = {
     "background": "veranda",
     "day": "MONDAY",
     "period": "AFTERNOON",
-    "text": "Coffee beka? Come sit outside for a bit. The sun is still strong, but the veranda stays cool. He moves the newspaper aside and makes room on the bench. 'ninna trip hegittu anta keelide. But you haven't told us what you've been doing lately.' He says it casually, without turning the question into an interview. Ajji calls from inside that the coffee will get cold. 'avalige ellavu timege beku,' he murmurs, smiling into his cup.",
+    "next": "arrival-coffee-question",
+    "text": "Coffee beka? Come sit outside for a bit. The sun is still strong, but the veranda stays cool."
+  },
+  "arrival-coffee-question": {
+    "speaker": "Narration",
+    "background": "veranda",
+    "day": "MONDAY",
+    "period": "AFTERNOON",
+    "text": "He moves the newspaper aside and makes room on the bench. 'ninna trip hegittu anta keelide. But you haven't told us what you've been doing lately.' He says it casually, without turning the question into an interview. Ajji calls from inside that the coffee will get cold. 'avalige ellavu timege beku,' he murmurs, smiling into his cup.",
     "choices": [
       {
         "label": "Tell him about the ordinary things you've been doing.",
@@ -248,7 +264,7 @@ export const chapterOneStory: Story = {
     ]
   },
   "arrival-family-chat": {
-    "speaker": "Srinivasa",
+    "speaker": "Narration",
     "background": "veranda",
     "day": "MONDAY",
     "period": "AFTERNOON",
@@ -256,7 +272,7 @@ export const chapterOneStory: Story = {
     "text": "I tell him a little about the last few months—not a polished summary, just the small things that come to mind. He listens without interrupting, except to ask one or two questions when a detail catches his attention. 'howda? hagadre dinagalu busy agiddavalla.' He tells me that the house has been quieter on weekdays lately. Ajji has started keeping a list of small repairs she wants done, while he has become the unofficial person everyone asks about the road, the water supply and whose tree is dropping leaves over whose wall. 'Retirement andre kelasa mugiyitu antalla,' he says. 'kelasa matra bere tara agutte.'"
   },
   "arrival-town-chat": {
-    "speaker": "Srinivasa",
+    "speaker": "Narration",
     "background": "veranda",
     "day": "MONDAY",
     "period": "AFTERNOON",
@@ -576,8 +592,16 @@ export const chapterOneStory: Story = {
     background: 'veranda',
     day: 'WEDNESDAY',
     period: 'MORNING',
+    next: 'wednesday-ask-followup',
+    text: 'hasiru dari hididu hogu. kereya kade hoguva modalu ondu chikka dari barutte. alli shanti agirutte.'
+  },
+  'wednesday-ask-followup': {
+    speaker: 'Narration',
+    background: 'green-path',
+    day: 'WEDNESDAY',
+    period: 'MORNING',
     next: 'wednesday-path',
-    text: 'hasiru dari hididu hogu. kereya kade hoguva modalu ondu chikka dari barutte. alli shanti agirutte. I follow the green path. A small lane branches off before the route towards the lake, and it is quiet there.'
+    text: 'I follow the green path. A small lane branches off before the route towards the lake, and it is quiet there.'
   },
   'wednesday-path': {
     speaker: 'Narration',
@@ -1469,7 +1493,7 @@ export const chapterOneStory: Story = {
     text: "howdu, innu tumba ide. mundina vaara nodona. ondu uru andre angadigala patti matra alla. A town is more than a list of shops. Svalpa samaya kodu."
   },
   "thursday-market-chat": {
-    "speaker": "Shopkeeper",
+    "speaker": "Narration",
     "background": "market-street",
     "day": "THURSDAY",
     "period": "MORNING",
@@ -1672,7 +1696,7 @@ export const chapterOneStory: Story = {
     text: "She gives a small nod, and the tension around her eyes eases. 'Thank you. I have a habit of saying I can finish one more thing before lunch, and then lunch becomes a theoretical concept.' She checks that the folder is properly closed this time. 'It was nice meeting you, Candy. Maybe we will have a less hurried conversation another day.' She starts towards the row of parked scooters, already looking over the notes in her head. The meeting ends without a promise or an awkward attempt to keep her there; just a neighbour returning to the day she had planned."
   },
   "friday-garden-ananya": {
-    "speaker": "Ananya",
+    "speaker": "Narration",
     "enterFlags": ["met-ananya"],
     "background": "ananya-garden",
     "effect": "breeze",
@@ -1700,7 +1724,7 @@ export const chapterOneStory: Story = {
   },
 
   "friday-ananya-work": {
-    "speaker": "Ananya",
+    "speaker": "Narration",
     "background": "ananya-garden",
     "day": "FRIDAY",
     "period": "MORNING",
@@ -2418,7 +2442,7 @@ We eat without trying to turn the day into a report. Ajji asks whether getting a
 After dinner I carry my plate to the sink. Ajji tells me to leave it; I rinse it anyway. She gives me a look that says she noticed, but does not make a ceremony of it.`
   },
   'tuesday-evening-veranda': {
-    speaker: 'Srinivasa',
+    speaker: 'Narration',
     background: 'veranda',
     effect: 'breeze',
     day: 'TUESDAY',
