@@ -14,3 +14,8 @@ test('developer sandbox snapshots and restores state without writing to save slo
 test('developer sandbox is invoked only from Vite development builds', () => {
   assert.match(source, /if \(import\.meta\.env\.DEV\)\s*\{\s*installDevDrawer/);
 });
+
+test('developer sandbox refuses to open during active cutscenes or typewriter dialogue', () => {
+  assert.match(source, /!\$\('#title-screen'\)\.hidden \|\| activeCutscene \|\| isTyping/);
+  assert.match(source, /leaveSandbox:[\s\S]*?activeCutscene\?\.skip\(\)/);
+});

@@ -7980,10 +7980,8 @@ if (load()) $('#continue-button').hidden = false;
 if (import.meta.env.DEV) {
   installDevDrawer({
     enterSandbox: () => {
-      if (devSandboxActive || !$('#title-screen').hidden) return false;
-      activeCutscene?.skip();
+      if (devSandboxActive || !$('#title-screen').hidden || activeCutscene || isTyping) return false;
       clearAutoSkipTimer();
-      if (isTyping) finishDialogueText();
       devOriginalState = JSON.parse(JSON.stringify(state)) as SaveData;
       devOriginalNeighbourVisit = activeNeighbourVisit;
       state = JSON.parse(JSON.stringify(state)) as SaveData;
@@ -8001,6 +7999,9 @@ if (import.meta.env.DEV) {
     },
     leaveSandbox: () => {
       if (!devSandboxActive || !devOriginalState) return;
+      activeCutscene?.skip();
+      clearAutoSkipTimer();
+      if (isTyping) finishDialogueText();
       state = devOriginalState;
       activeNeighbourVisit = devOriginalNeighbourVisit;
       devOriginalState = null;
