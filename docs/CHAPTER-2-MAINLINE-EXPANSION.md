@@ -2319,3 +2319,12 @@ Custom in-memory harness: **26/26** test assertion bodies passed. Official Node 
 C2-70 no longer instructs the game to set a nonexistent `met-kavitha-nayak` flag. Kavitha's first-meeting memory uses her existing `kavitha-nayak` resident-acquaintance record, matching C2-45's handling for the Nayak parents. No new persistent route flag is introduced. A regression assertion protects the rule.
 
 The exact route count remains **72,222 shortest / 72,273 representative / 72,424 longest**. The custom in-memory Chapter Two assertion harness now passes **27/27**; this is not an actual Node test-runner invocation, CI run or build.
+
+
+## Final business first-meeting state refinement — 29 December 2026
+
+- The current `talkToNikhil` handler sets existing `cafe-talked-to-nikhil`. C2-52 and C2-79 use that flag for Nikhil's first introduction; `visited-cafe` remains a separate discovery flag. Both scenes set the discovery flag if absent and set the conversation flag after the interaction.
+- No Sahana conversation handler/meeting flag exists in the current game. C2-76 always introduces her; `visited-pharmacy` only records discovery and does not suppress the introduction.
+- Kavya uses existing `bakery-talked-to-kavya`. No new meeting flags are added.
+
+Custom in-memory harness: **27/27**. Route estimate unchanged at **72,222 / 72,273 / 72,424**. Official Node test runner, CI and build remain outstanding.
