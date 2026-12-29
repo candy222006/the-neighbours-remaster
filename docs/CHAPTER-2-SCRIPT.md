@@ -174,12 +174,12 @@ The dates below are intended anchors. During implementation, availability window
 | Wed 1 Jul, morning | C2-76 — The label in small print | Sahana explains a product label patiently while protecting customers' privacy. |
 | Wed 1 Jul, evening | C2-83 — The folder she closes | Meera pauses her personal photo essay on her own terms; only after C2-61 is complete. |
 | Wed 1 Jul, night | C2-64 — The lane without lights | Brief power cut creates an ordinary shared neighbourhood moment; no emergency or new system. |
-| Thu 2 Jul, afternoon | C2-77 — The bridge that stayed up | Ananya's children continue their paper-bridge experiment; Candy is a neighbour, not a helper or tutor. |
 | Thu 2 Jul, evening | C2-72 — A call from Appa | Candy and Raghav share a warm conversation without pressure to shorten the stay. |
-| Fri 3 Jul, morning | C2-81 — The route he won't rush | Sandeep handles a delivery delay honestly and leaves ordinary decisions with his team. |
+| Fri 3 Jul, morning | C2-77 — The bridge that stayed up | Ananya's children continue their paper-bridge experiment; Candy is a neighbour, not a helper or tutor. |
 | Fri 3 Jul, afternoon | C2-78 — The stop on a separate card | Kabir tests a movable bus-stop card and retains ownership of his model. |
+| Fri 3 Jul, evening | C2-81 — The route he won't rush | Sandeep handles a delivery delay honestly and leaves ordinary decisions with his team. |
 | Sat 4 Jul, morning | C2-70 — The names in the notebook | Kavitha's private field notebook shows curiosity beyond teaching and family logistics. |
-| Sat 4 Jul, afternoon | C2-68 — The version she sent | Isha shares the first impression of her own coursework; Candy does not approve or edit it. |
+| Sat 4 Jul, morning | C2-68 — The version she sent | Isha shares the first impression of her own coursework; Candy does not approve or edit it. |
 | Sat 4 Jul, evening | C2-73 — The sample lesson | Nandini evaluates a real course sample and keeps the decision hers. |
 | Sun 5 Jul, morning | C2-79 — A table between errands | A café visit; the full neighbour exchange occurs only if all three women are known and present. |
 | Sun 5 Jul, afternoon | C2-71 — What the trial leaves behind | Residents make a proportionate, temporary decision; Candy's knowledge follows actual attendance. |
