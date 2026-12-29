@@ -149,7 +149,8 @@ test("C2-14 date boundary follows the final Monday-morning scene", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const closing = sceneById(screenplay, "14");
   assert.ok(closing.includes("Monday 6 July, later morning, after C2-84"));
-  assert.ok(closing.includes("C2-84 book-shelf callback"));
+  assert.ok(closing.includes("**C2-84 book-shelf callback — include only if Candy attended C2-84; otherwise omit this paragraph:**"));
+  assert.ok(closing.includes("if Candy missed C2-84, omit that paragraph and do not claim the book was moved onto the shelf"));
 });
 
 

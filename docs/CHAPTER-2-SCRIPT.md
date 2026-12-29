@@ -7018,7 +7018,7 @@ If I shared breakfast with Ajji, I remember the first uneven piece she made for 
 
 If I spent the morning at Corner Café, I remember taking a quiet pause between errands. Nikhil let me settle without turning the visit into an appointment or asking me to join a plan. The café carried on around me, and I left with no new obligation.
 
-**C2-84 book-shelf callback:**
+**C2-84 book-shelf callback — include only if Candy attended C2-84; otherwise omit this paragraph:**
 
 The book is on the shelf now. I had not finished it, and I did not need to finish it that morning. It was a small choice to make room for something I wanted to keep reading, not a promise to stay.
 
@@ -7089,4 +7089,4 @@ I put the phone down before the conversation turns into another round of teasing
 
 This is a single closing acknowledgement, not a branching decision or an additional major player choice. It completes Chapter Two without awarding a relationship change or implying that every optional encounter happened.
 
-**Continuity:** C2-14 is a date-boundary transition that occurs once the world moves beyond Sunday 5 July 2026. It does not consume another daily period. The shared-space reflection must follow the flags actually recorded. Personal callbacks for Meera, Devika and Ananya appear only when the relevant acquaintance and arc flags are present. Do not claim Candy attended an optional scene or witnessed an outcome that was not recorded.
+**Continuity:** C2-14 is a date-boundary transition that occurs once the world moves beyond Sunday 5 July 2026. It does not consume another daily period. The shared-space reflection must follow the flags actually recorded. The C2-84 book-shelf callback appears only when C2-84 attendance is recorded; if Candy missed C2-84, omit that paragraph and do not claim the book was moved onto the shelf. Personal callbacks for Meera, Devika and Ananya appear only when the relevant acquaintance and arc flags are present. Do not claim Candy attended an optional scene or witnessed an outcome that was not recorded.

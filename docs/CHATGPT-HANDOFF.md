@@ -3605,3 +3605,8 @@ The neutral C2-66 opening and its regression test passed Verify game **#3477** o
 - Verify game **#3487 passed** on screenplay/test/parser head `a954e8aa4ea1af90fc35dc8a1bc72ad7b60a1711`: **612/612 tests**, story/relationship validation, TypeScript checking and Vite production build succeeded. [Run #3487](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52593688950).
 - Exact selected-path parser output: **71,854 shortest / 71,927 representative / 72,047 longest** across 61 required entries and seven major choices under full-attendance/full-cast assumptions. Editorial estimate only, not measured playtime.
 - The subsequent mainline-role clarification and route-matrix/audit/handoff synchronization passed Verify game **#3488** on exact branch head `411efc14b52abda2e85147025fca43ace1efe03e`: **612/612 tests**, story/relationship validation, TypeScript checking and Vite production build succeeded. [Run #3488](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52594247563).
+
+
+## C2-84 attendance-gated closing callback — 30 December 2026
+
+C2-14's book-on-shelf reflection is now explicitly conditional on Candy having attended C2-84. The date-boundary transition still occurs after Sunday 5 July and does not require the player to visit every optional or scheduled scene; if C2-84 was missed, the closing narration no longer claims the book was moved. Added a regression assertion and synchronized the route matrix, audit and handoff. No choice, flag, schedule, runtime event, relationship or chapter-close timing changed.
