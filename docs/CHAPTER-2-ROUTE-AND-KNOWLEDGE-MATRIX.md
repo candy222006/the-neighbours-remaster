@@ -1,12 +1,14 @@
 ## Exact-head Chapter Two route and continuity status — 29 December 2026
 
-- PR #283 remains **open, draft and unmerged** at exact head `9519a70cbd0de8135f1272894a2bd904e32ecd3c`; base `main` is `912dd4f2667a7a6112468115667c1c9915576d23`. Do not rebase or merge during story completion.
-- Verify game **#3413 passed on that exact head**: **608/608 tests**, story/relationship validation, TypeScript and Vite production build all passed. [Run #3413](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52565940369).
+- PR #283 remains **open, draft and unmerged** at exact head `4e9a4f16c2fb07139931c433e8d1df15ef02be94`; base `main` is `912dd4f2667a7a6112468115667c1c9915576d23`. Do not rebase or merge during story completion.
+- Verify game **#3437 passed on that exact head**: **608/608 tests**, story/relationship validation, TypeScript and Vite production build all passed. [Run #3437](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52569531535).
 - Selected-path parser output: **71,815 shortest / 71,888 representative / 72,008 longest** player-facing words across 61 required entries and seven major choices, under full-attendance/full-cast assumptions. The shortest path is 185 words below the nominal 72,000-word editorial floor. Do not pad mechanically; only add material if a genuine narrative gap is found. At 240 WPM, this remains an editorial estimate, not measured playtime.
 - The parser selects one coherent full-attendance route and excludes mutually exclusive attendance/fallback variants, author-only recovery/continuity text and optional material. The representative route is a lower-median branch selection, not a typical-playthrough prediction.
 - Screenplay structure remains **63 top-level scene headings = 61 required entries + optional C2-41 and C2-63**. The dated route matrix has 63 rows = 61 required entries + the C2-28 morning alternative and C2-41 alternate; C2-63 remains optional and unscheduled. The canonical three-week chronology is Monday 15 June–Monday 6 July 2026.
-- The chronological editorial read across all 61 required entries is complete. A further closing-callback audit removed two unearned optional-attendance implications from C2-14. The pass checked character progression, knowledge, first meetings, pacing, callbacks and route accessibility; no new route-blocking contradiction was found.
+- The chronological editorial read across all 61 required entries is complete. The C2-14 closing-callback audit corrected two unearned optional-attendance implications. The cross-chapter Devika prerequisite now accurately points to Chapter One's mandatory Thursday 11 June 2026 market-folder introduction, which sets `met-devika`; C2-43's Thursday 18 June visit remains gated by that flag. The former Wednesday 17 June tea-stall fallback reference was stale and has been removed.
+- Chapter One PR #371's source/test head `dc794aa50197801016e2430cbf89a839cc5238b5` passed Verify game #3436 (**910/910 tests**); its latest documentation-only head `4701f2797c9c31aa6b05796cbfb86d5915d479cd` passed Verify game #3440.
 - No timed story-only playthrough, runtime integration, Android-device test or APK build is claimed. Chapter Two remains the only active writing scope; no merge/rebase, Chapter Three, gameplay integration or APK work.
+
 ---
 
 ## C2-71 named-resident presence audit — 29 December 2026
