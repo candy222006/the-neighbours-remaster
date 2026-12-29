@@ -556,7 +556,7 @@ test("C2-16 is continuous first-meeting dialogue, not a player-choice gate", () 
   assert.ok(scene.includes("I'm Basavaraj. I drive an auto around town."));
   assert.ok(scene.includes("The conversation may be recalled if Candy later asks for directions"));
   assert.ok(!scene.includes("The chosen response may be recalled"));
-  assert.ok(!/\\bCHOICE\\b/.test(scene));
+  assert.ok(!scene.includes("CHOICE"));
   assert.ok(scene.includes("it must not unlock or block destinations"));
 });
 
@@ -567,4 +567,15 @@ test("C2-17 never substitutes a Candy-only visit for Meera's first-meeting scene
   assert.ok(scene.includes("otherwise use the first-meeting recovery"));
   assert.ok(scene.includes("do not run this as a Candy-only scene"));
   assert.ok(scene.includes("C2-59 as the next public first-meeting recovery"));
+});
+
+test("C2-19 never stages a private Ananya home visit before acquaintance", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene = sceneById(screenplay, "19");
+  assert.ok(scene.includes("only if Candy has already met her and she is present"));
+  assert.ok(scene.includes("skip this private home scene"));
+  assert.ok(scene.includes("do not show him the drawings"));
+  assert.ok(scene.includes("There is no Candy-only fallback inside her home."));
+  assert.ok(!scene.includes("Candy examines the two-view drawing without an attributed conversation"));
+  assert.ok(!scene.includes("the two drawings can be presented as alternatives"));
 });
