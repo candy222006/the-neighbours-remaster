@@ -1869,7 +1869,7 @@ He unpauses after I reach the doorway. The second controller is still charged.
 
 The square looks almost unchanged. The bench is still where it was earlier in the week. The noticeboard has a cleaner sheet, but the old pinholes remain around its edges. A temporary mark sits beside the bench, faint enough that someone could miss it if they were not looking.
 
-I stop near the entrance and read the notice. It says the layout is being tried, not finalised. The walking route should remain clear. The bench may be adjusted. The review date is still waiting to be confirmed.
+I stop near the entrance and read the notice. It says the layout will be tried tomorrow, not finalised. The walking route should remain clear. The bench may be adjusted. The review date is still waiting to be confirmed.
 
 The page is easier to read than the first version. I can understand what is happening without knowing every conversation that led to it. I still do not know what the residents will decide afterwards, and the notice does not pretend otherwise.
 
@@ -1877,13 +1877,13 @@ A person comes through from the lane with a folded shopping bag. They stop at th
 
 **PASSER-BY:** Are they moving that tomorrow?
 
-I say the residents are trying a temporary arrangement. The note says the bench may be adjusted, but it does not say that a permanent change has been decided. I do not know who will be here tomorrow or exactly what they will try.
+I say the residents are trying a temporary arrangement tomorrow. The note says the bench may be adjusted, but it does not say that a permanent change has been decided. I do not know who will be here tomorrow or exactly what they will try.
 
 The person looks at the seat again. They say they sometimes wait there for someone after work. The shade is useful at that hour, but they have also had to move their bag when people come through behind them. They are not asking me to take a message or promise that the bench will stay. They only want to know whether the notice means the seat is no longer for ordinary use.
 
 I read the line again. It says the route should remain clear; it does not say that people cannot sit or pause. I tell them that is how I understand it. The person nods, folds the shopping bag more tightly and continues towards the market lane.
 
-I could try to explain what the residents should do with that comment, but I don't know enough to do that. The notice describes a temporary trial, not every answer someone might want; the person's question can remain a question.
+I could try to explain what the residents should do with that comment, but I don't know enough to do that. The notice describes tomorrow's temporary trial, not every answer someone might want; the person's question can remain a question.
 
 I walk through the space as I normally would. The path is clear. From the entrance, the notice is easy to see. From the green-path side, I have to turn slightly to read it. I stop beside the bench, then walk around it with enough distance to avoid brushing the edge.
 
