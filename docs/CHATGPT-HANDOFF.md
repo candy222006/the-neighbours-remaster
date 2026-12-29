@@ -3259,3 +3259,13 @@ Exact-source route parser rerun after this author-only continuity change remains
 - Custom in-memory harness now passes **27/27** Chapter Two test assertion bodies against exact screenplay, parser, matrix and test contents. The subprocess result for the first route-counter wrapper test was supplied from the independently executed parser. This is not an actual Node test-runner invocation. `npm test`, story/relationship validation, TypeScript, Vite build, GitHub Actions and timed playthrough remain unverified.
 - Public-place discovery rules remain: C2-50/C2-65 `visited-market`; C2-52/C2-79 `visited-cafe`; C2-54 `visited-bakery` plus `bakery-talked-to-kavya`; C2-56 `visited-provision`; C2-76 `visited-pharmacy`. All are existing flags; mainline visits count as discovery. Nikhil/Kavya/Sahana introductions are conditional and no free-roam discovery activity is mandatory.
 - Next: continue Chapter Two-only quality and route-accessibility audit, then official Node/CI/build verification. No Chapter Three, gameplay integration, Mira systems review, merge/rebase or APK work before Chapter Two passes.
+
+
+## Final source verification checkpoint — 29 December 2026
+
+- Chapter Two branch head before this handoff note: `cc4998c07d6867a140ee827267638f208631ac2c`.
+- Latest screenplay blob: `0102ded08f0ba24a828710efcfd911231bd12591`; route parser blob: `7015a35831fe7a62a896585996c822946033cf78`; regression test blob: `4db3aae46fad6fabc53bd85432893ad1ac8dc1d5`.
+- Exact route counts: **72,222 shortest / 72,273 representative / 72,424 longest**.
+- Custom in-memory harness: **27/27** Chapter Two test assertion bodies passed. This is not a Node test-runner, `npm test`, build or CI result.
+- Static callback-marker audit: 34 markers, zero dangling. C2-70 screenplay no longer contains the nonexistent `met-kavitha-nayak` token; first meeting uses the existing `kavitha-nayak` acquaintance record.
+- PR #283 remains open/draft/unmerged on `main`; no CI run is associated with the source head. Official verification remains outstanding.
