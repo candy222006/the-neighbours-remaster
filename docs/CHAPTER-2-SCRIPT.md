@@ -5490,7 +5490,7 @@ She grins and takes the sheet towards her room. The group will play it again whe
 
 **Provisional window:** Saturday 4 July, morning.
 
-**First-meeting recovery:** If Candy has not met Kavitha, she introduces herself before showing the notebook: **KAVITHA:** I'm Kavitha, Rohan and Tara's mother. I don't think we've properly met. Record the ordinary first-meeting memory in her existing `kavitha-nayak` resident acquaintance record; do not create a `met-kavitha-nayak` flag or any new persistent route flag. Do not repeat the introduction if C2-45 was attended.  
+**First-meeting recovery:** If Candy has not met Kavitha, she introduces herself before showing the notebook: **KAVITHA:** I'm Kavitha, Rohan and Tara's mother. I don't think we've properly met. Record the ordinary first-meeting memory in her existing `kavitha-nayak` resident acquaintance record; do not create any new `met-*` or persistent route flag. Do not repeat the introduction if C2-45 was attended.  
 **Location:** Nayak home, veranda.  
 **Cast:** Kavitha; Candy. Sandeep, Rohan and Tara are not assumed present.  
 **Mainline role:** Give Kavitha a personal moment beyond family scheduling and teaching logistics. Her interest in biology is shown through a private field notebook, not a lesson or a task for Candy.
