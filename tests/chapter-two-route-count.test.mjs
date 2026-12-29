@@ -371,7 +371,7 @@ test("Chapter Two playable-order map matches the full three-week screenplay chro
     "| Wed 1 Jul, night | C2-64 — The lane without lights",
     "| Fri 3 Jul, morning | C2-77 — The bridge that stayed up",
     "| Thu 2 Jul, evening | C2-72 — A call from Appa",
-    "| Fri 3 Jul, morning | C2-81 — The route he won't rush",
+    "| Fri 3 Jul, evening | C2-81 — The route he won't rush",
     "| Fri 3 Jul, afternoon | C2-78 — The stop on a separate card",
     "| Sat 4 Jul, morning | C2-70 — The names in the notebook",
     "| Sat 4 Jul, morning | C2-68 — The version she sent",
@@ -458,6 +458,14 @@ test("C2-77 requires an established acquaintance before Ananya's home visit", ()
   assert.ok(scene.includes("If Candy missed C2-46 but has met Ananya"));
 });
 
+
+test("C2-81 uses Sandeep's established Friday-evening home window", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene = sceneById(screenplay, "81");
+  assert.ok(scene.includes("**Provisional window:** Friday 3 July, evening."));
+  assert.ok(scene.includes("**Location:** Nayak home."));
+  assert.ok(scene.includes("**Cast:** Sandeep and Candy."));
+});
 
 test("C2-78 does not place Kiran at the Shetty home outside his scheduled window", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
