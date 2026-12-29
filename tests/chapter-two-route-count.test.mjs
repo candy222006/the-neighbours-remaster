@@ -465,7 +465,7 @@ test("C2-81 uses Sandeep's established Friday-evening home window", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const scene = sceneById(screenplay, "81");
   assert.ok(scene.includes("**Provisional window:** Friday 3 July, evening."));
-  assert.ok(scene.includes("**Location:** Nayak home."));
+  assert.ok(scene.includes("**Location:** Nayak home, dining area."));
   assert.ok(scene.includes("**Cast:** Sandeep and Candy."));
 });
 
