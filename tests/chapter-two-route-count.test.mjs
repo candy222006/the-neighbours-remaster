@@ -692,7 +692,7 @@ test("full-attendance route counter removes conditional attendance instructions"
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   for (const marker of [
     "pre-choice single-resident alternative not found",
-    "attendance-specific exit paragraph not found",
+    'scenes["71"] = removeAttendanceAlternative',
     "is both known(?: to me| to Candy)? and present",
     "is (?:also )?present",
     "are both present",
