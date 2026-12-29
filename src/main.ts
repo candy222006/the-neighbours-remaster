@@ -16,6 +16,7 @@ import { applyChoiceEffects, getAvailableChoices } from './story/progression';
 import { getCharacterArcEvent } from './story/arcs';
 import { getChapterTwoCloseEvent } from './story/chapter-two-close';
 import { getChapterTwoFinalSceneEvent } from './story/chapter-two-final-scene';
+import { getChapterTwoFamilyMidpointEvent } from './story/chapter-two-family-midpoint';
 import { getFamilyCallArcEvent } from './story/arcs/family';
 import { getFamilyCheckIns, type FamilyCheckIn, type FamilyCheckInCharacter } from './story/family-checkins';
 import { getDailySocialExchange } from './world/social-dialogue';
@@ -2867,6 +2868,27 @@ function renderDailyLife(): void {
     cost.textContent = 'DOES NOT ADVANCE TIME';
     storyButton.append(label, detail, cost);
     storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoFinalScene, false));
+    activities.append(storyButton);
+  }
+
+  const chapterTwoFamilyMidpoint = getChapterTwoFamilyMidpointEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags
+  );
+  if (chapterTwoFamilyMidpoint) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoFamilyMidpoint.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'A quiet evening with Ajja and Ajji.';
+    const cost = document.createElement('small');
+    cost.textContent = 'DOES NOT ADVANCE TIME';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoFamilyMidpoint, false));
     activities.append(storyButton);
   }
 
