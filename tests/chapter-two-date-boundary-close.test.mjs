@@ -68,6 +68,8 @@ test('C2-20 replaces the duplicate Kabir arc slot and preserves first meetings',
   assert.ok(!alreadyMet.choices[0].effects.some(effect => effect.flag === 'met-kiran-shetty'));
   assert.equal(youth.getKabirArcEvent('SATURDAY', 'AFTERNOON', 'shetty-home', ['c2-20-missed'], 3), null,
     'the old first-meeting event must not run in the earlier week-three window');
+  assert.equal(youth.getKabirArcEvent('WEDNESDAY', 'EVENING', 'shetty-home', ['c2-20-missed'], 4), null,
+    'the old Kabir arc must not replace the missed mainline scene before C2-78');
   const recoveredIntroduction = youth.getKabirArcEvent(
     'SATURDAY', 'AFTERNOON', 'shetty-home', ['c2-20-missed'], 4
   );
