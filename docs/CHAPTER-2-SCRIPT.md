@@ -5700,7 +5700,12 @@ The resident looks at the current arrangement and reports the selected C2-28 out
 
 If Candy attended C2-28, the resident acknowledges the observation he passed on and explains that it was one view, compared with the residents' own experience before the decision was reached.
 
-**[present resident]:** We've decided to keep the current arrangement for now. It's still temporary, and we'll revisit it only if ordinary use gives us a specific reason.
+Use exactly one line belonging to the sole resident who is present:
+
+- **ANANYA:** The current arrangement has had enough ordinary use for us to keep it for now. It is still temporary, and I would rather revisit it only if a specific problem appears.
+- **MEERA:** The photographs show different hours, but they cannot tell us what everyone thinks. We can keep the current arrangement for now without calling it permanent.
+- **DEVIKA:** The note can say we are keeping the current arrangement for now. It does not need to promise a permanent rule or another meeting.
+- **DEEPA:** The open patch has been useful without a fixed purpose. We can leave the arrangement as it is for now and keep it temporary.
 
 A passerby asks whether the bench is staying in its current position. The one present resident answers that it is the temporary arrangement for now, not a permanent decision. The passerby nods and continues towards the shop. The resident does not turn the question into a group discussion or claim that it proves everyone is satisfied.
 
