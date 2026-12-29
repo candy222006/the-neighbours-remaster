@@ -2485,7 +2485,7 @@ The scene ends with a document that is clearer but not final. Devika has not bec
 
 **Continuity and consequence:** This scene integrates the earlier C2-06 and C2-11 source material; do not schedule those short scenes as separate encounters. The exception concerns a possible future voluntary arrangement, not an existing rota. Devika has no authority to approve the layout, collect money, assign tasks or promise maintenance.
 
-**Attendance and first-meeting gate:** This scene is available only after Devika has been introduced (`met-devika`). For a player who missed her earlier introduction, Chapter One's Wednesday 17 June evening tea-stall recovery is the intended fallback before this Thursday evening visit. If that recovery is also missed, keep C2-43 gated; do not force a home visit or imply familiarity.
+**Attendance and first-meeting gate:** This scene is available only after Devika has been introduced (`met-devika`). Chapter One's mandatory Thursday 11 June 2026 market-folder encounter introduces Devika and sets the existing `met-devika` flag. Both folder-return choices converge on `thursday-devika-intro`. This Thursday 18 June home visit remains gated by `met-devika`; if the flag is absent, omit C2-43 rather than forcing a home visit or implying familiarity.
 
 ---
 
