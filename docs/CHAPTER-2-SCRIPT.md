@@ -4644,7 +4644,7 @@ Chapter Two is not ready to call playable until:
 - Automated route checks pass, and a representative route plus a missed-thread route are read end-to-end.
 - Actual playtime is measured in a real playthrough before any duration claim is made.
 
-**Production note:** This is a substantial script draft. It is not an assertion that Chapter Two has been implemented or that the dates are final. The next task is to reconcile every proposed availability window against the live schedules, resolve collisions, then implement a small playable slice with tests before expanding the rest.
+**Production note — 30 December 2026:** This is the canonical expanded Chapter Two screenplay, not proof of runtime integration. Its 61 required entries and 63 dated route rows have been reconciled against the authored chronology and live character-availability constraints; optional C2-41 and C2-63 remain outside the required route. Automated story/relationship validation, route tests, TypeScript checking and production build have passed on the previously verified source/test head. The remaining story-only gate is a timed, end-to-end read/playthrough of representative and missed-thread routes. No runtime keys, resolver, schedules, save data or APK integration are claimed here; gameplay integration follows only after the story gates pass.
 
 ## Chapter Two route-count contract — 30 December 2026
 
