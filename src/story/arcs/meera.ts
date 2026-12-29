@@ -11,6 +11,92 @@ function effect(changes: Partial<RelationshipStats>, memory: string, flag: strin
   return [{ character: 'meera', changes, memory, flag }];
 }
 
+export function getMeeraMainlineConsentEvent(
+  day: WorldDay,
+  period: WorldPeriod,
+  locationId: LocationId,
+  flags: string[],
+  week: number
+): MeeraArcEvent | null {
+  const has = (flag: string) => flags.includes(flag);
+  if (
+    week !== 3 ||
+    day !== 'FRIDAY' ||
+    period !== 'MORNING' ||
+    locationId !== 'green-path' ||
+    has('c2-47-complete') ||
+    has('c2-47-missed')
+  ) return null;
+
+  const opening = has('met-meera')
+    ? ''
+    : 'Meera lowers her camera when she notices me. “I’m Meera. I take photographs for work, mostly freelance. I have been recording the temporary layout here, but I don’t think we have properly met.” I introduce myself and tell her I am staying with my grandparents.';
+  const c2_17Callback = has('c2-17-complete')
+    ? 'She remembers the earlier conversation about waiting before taking a photograph. “You said a photograph can wait until the person understands what it might be used for. I kept thinking about that.”'
+    : '';
+  const c2_49Callback = has('c2-49-complete')
+    ? 'She mentions Isha’s rough page layout from the previous week. “Isha made me notice how a caption can make a photograph sound more definite than it is. I have been checking the words as carefully as the frame.”'
+    : '';
+
+  const text = [
+    opening,
+    'Meera has three small prints clipped to a board. One shows the green path after rain, with a person crossing near the far edge. Another is a wider frame of the same place, with the person outside the crop and the wet path leading towards the square. The third is a closer photograph of a resident she spoke to while taking the first two.',
+    c2_17Callback,
+    c2_49Callback,
+    '“They said they did not mind being photographed. I explained that I was making a record of how the shared space is changing, but I have not asked whether they are comfortable with this particular picture being used in a public portfolio or a client-facing sequence.”',
+    'She keeps the third print in a separate folder. The person has not refused to be photographed, but they have not agreed to this use either. Meera does not want to treat a casual answer as permission for every later purpose.',
+    '“I could leave the picture out. I could crop it so the person is no longer identifiable, then show them the revised frame before I use it. I could ask if they would like to see it when we naturally cross paths. Or I could hold the whole sequence until I can check what they are comfortable with.”',
+    'She does not want to chase the person down or turn a normal walk into a request they feel obliged to answer. She also does not want to make the photograph the centre of a conversation that the person did not ask to have.',
+    '“The empty path is still a photograph of the place. It is not a failed version just because nobody is in it.”',
+    'She turns the board towards me. The three prints are not competing versions of the same answer. Each one asks a different question about what the project is for, who might recognise themselves, and what a person has actually agreed to.',
+    'I look at the third print again. It is a good photograph. That does not settle whether it belongs in the sequence.',
+    'Meera says the subject’s refusal would be enough if they choose not to be included. She will not ask them to explain or make them feel responsible for the work she has already done. If the answer is no, the picture stays private.',
+    '“I want the sequence to feel like this place. I do not want someone to discover that they became part of it without understanding where the photograph went.”',
+    'She asks what I would do with the three prints. The decision is hers, but she wants to hear how I see the difference between keeping a photograph, changing it and asking permission to use it.'
+  ].filter(Boolean).join('\\n\\n');
+
+  const introductionEffects = has('met-meera')
+    ? []
+    : effect({ familiarity: 1, respect: 1 }, 'Candy met Meera during her green-path photo documentation and heard her explain the difference between being photographed and agreeing to publication.', 'met-meera');
+  const sharedFlags: ChoiceEffect[] = [
+    { flag: 'meera-arc-2-complete' },
+    { flag: 'c2-47-consent-respected' }
+  ];
+  const choices: CharacterArcChoice[] = [
+    {
+      label: 'Keep the third print in the private folder and use the empty-space frame.',
+      response: 'Meera nods. “The empty path tells the story without asking anything of the person in the other photograph. I will keep that one private.” She chooses the wider frame for the sequence and leaves the third print in its folder.',
+      effects: [...introductionEffects, ...effect({ respect: 1, trust: 1 }, 'Candy supported keeping an uncertain portrait private and using the empty-space frame.', 'c2-47-private-folder'), { flag: 'meera-arc-privacy-first' }, ...sharedFlags]
+    },
+    {
+      label: 'Crop the identifying detail, then show the revised frame before using it.',
+      response: 'Meera studies the crop. “That may work, but I will still show them the revised version. Removing a face does not automatically answer every question about context.” She marks the crop as a draft and does not add it to the sequence yet.',
+      effects: [...introductionEffects, ...effect({ familiarity: 1, respect: 1 }, 'Candy suggested a non-identifying crop that Meera would show the subject before use.', 'c2-47-crop-review'), { flag: 'meera-arc-privacy-first' }, ...sharedFlags]
+    },
+    {
+      label: 'Ask if they would like to see it when they naturally cross paths.',
+      response: 'Meera nods. “I can ask once, if we meet naturally. I will not go looking for them or make it sound as if the project depends on their answer.” The print stays private until the person chooses whether to see it.',
+      effects: [...introductionEffects, ...effect({ trust: 1, respect: 1 }, 'Candy suggested a low-pressure invitation to review the photograph only if they naturally meet.', 'c2-47-ask-if-natural'), { flag: 'meera-arc-consent-first' }, ...sharedFlags]
+    },
+    {
+      label: 'Hold the whole sequence unpublished until she can check their comfort.',
+      response: 'Meera looks at the three prints again. “That is slower, but it means I do not have to pretend the sequence is ready when one part is unresolved.” She keeps the whole set off the client-facing folder until she can make a clear decision.',
+      effects: [...introductionEffects, ...effect({ trust: 1, respect: 1 }, 'Candy supported holding the photo sequence until Meera could check the subject’s comfort.', 'c2-47-hold-unpublished'), { flag: 'meera-arc-privacy-first' }, ...sharedFlags]
+    }
+  ];
+
+  return {
+    id: 'c2-47-meera-photo-consent',
+    character: 'meera',
+    speaker: 'Meera',
+    title: 'The photograph that stays in the folder',
+    locationId: 'green-path',
+    completeFlag: 'c2-47-complete',
+    text,
+    choices
+  };
+}
+
 export function getMeeraArcEvent(
   day: WorldDay,
   period: WorldPeriod,
