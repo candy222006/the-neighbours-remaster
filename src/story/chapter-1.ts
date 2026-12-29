@@ -389,7 +389,7 @@ export const chapterOneStory: Story = {
   },
   "tuesday-ananya-open": {
     speaker: "Ananya", background: "ananya-garden", day: "TUESDAY", period: "MORNING",
-    text: "'Candy, right? I’m Ananya. I think I saw you when you were much shorter and very serious about the biscuit tin. I’m trying to finish this before I have to leave for school pickup. The garden has chosen today to demand attention.'",
+    text: "'Candy, right? I think I saw you when you were much shorter and very serious about the biscuit tin. I’m trying to finish this before I have to leave for school pickup. The garden has chosen today to demand attention.'",
     choices: [
       { label: 'Ask what she is trying to grow.', next: 'tuesday-ananya-garden-chat' },
       { label: 'Ask whether interior design keeps her this busy.', next: 'tuesday-ananya-work-chat' },
