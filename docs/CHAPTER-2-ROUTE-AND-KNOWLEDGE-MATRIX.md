@@ -56,7 +56,7 @@ Adjusted Candy's reference to Arjun's Chapter One advice: he now remembers Arjun
 
 C2-84's final continuity note now states the two valid retrieval states: drawer if C2-62 was attended, bag if missed; both paths place the book on the shelf. Regression assertions cover the states. The chapter opening and C2-14 close now consistently identify a three-week span.
 
-The current exact-head route count remains pending execution; previous totals are historical only.
+The later exact-head parser result is recorded in the 30 December verification checkpoint above: 71,904 shortest / 71,983 representative / 72,097 longest. The count is a selected-path editorial estimate, not measured runtime.
 
 ---
 
@@ -64,7 +64,7 @@ The current exact-head route count remains pending execution; previous totals ar
 
 The screenplay chronology is Monday 15 June–Monday 6 July 2026 (three weeks). The header now reflects this; an automated assertion guards against reverting to a two-week description.
 
-Route-count regexes and regression assertions were corrected. Earlier 72,110 / 72,161 / 72,312 counts belong to older parser/screenplay hashes and are historical only. Current exact-head count is pending execution of the parser and tests; no measured runtime is claimed.
+Route-count regexes and regression assertions were corrected. Earlier 72,110 / 72,161 / 72,312 counts belong to older parser/screenplay hashes and are historical only. The current exact-head count is recorded in the 30 December verification checkpoint above; no measured runtime is claimed.
 
 ---
 
