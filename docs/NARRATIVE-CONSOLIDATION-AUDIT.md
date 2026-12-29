@@ -2070,3 +2070,10 @@ The date-bound integration list also includes C2-69: Tara is at the Nayak home T
 - Replaced the duplicate introduction block with an explicit priority note: first meeting runs first if both C2-20 and optional C2-41 were missed; C2-78 follows once `met-kabir` exists. No new flag or event was created.
 - Updated the route matrix and added regression assertions for the priority handoff and absence of the duplicate recovery block.
 - Screenplay commit: `57109f986946c6cfd12e542cbe25322a46488366`; matrix commit: `531783b7ea9b57b450abc7956e0bbe722c8fb677`; test commit: `087b3ef76fba59c838a5dfd24e4f23ee42a5570f`. Exact-head CI is pending.
+
+
+## C2-69 Tara first-meeting priority correction — 29 December 2026
+
+- The existing Tara first-meeting event is the authority for setting `met-tara`; the Chapter Two follow-through must not recreate that introduction inside its own scene. C2-69 now runs only after the existing first-meeting event has occurred. If `met-tara` is absent, the first-meeting event retains priority and C2-69 plus its C2-14 callback are omitted.
+- The one-off Tuesday 30 June night return-home window remains after Tara's Tuesday-evening café window; it is not a recurring night schedule. The route matrix and a regression test now record the acquaintance prerequisite and priority.
+- Screenplay commit: `4e6752a23f1894ede519a10b960c3c6054277b5f`; matrix commit: `eff2ed49f35d92800cd310f8c88f25f4aa9c3900`; test commit: `f795b9282c1a2ef033c2895b3c4b5c87947ebeee`. Exact-head CI is pending.
