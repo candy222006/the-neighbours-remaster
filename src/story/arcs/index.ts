@@ -4,7 +4,7 @@ import { getAnanyaArcEvent } from './ananya';
 import { getMeeraArcEvent, getMeeraChapterTwoEvent } from './meera';
 import { getMeeraRomanceEvent, getMeeraIntimateEvent } from './meera-romance';
 import { getDevikaArcEvent, getDevikaChapterTwoEvent, getDevikaExceptionEvent } from './devika';
-import { getYouthCharacterArcEvent, getIshaChapterTwoEvent, getTaraChapterTwoEvent, getKabirChapterTwoEvent, getRohanChapterTwoEvent } from './youth';
+import { getYouthCharacterArcEvent, getIshaChapterTwoEvent, getTaraChapterTwoEvent, getKabirChapterTwoEvent, getRohanChapterTwoEvent, getKabirMainlineEvent } from './youth';
 import { getGrandparentCharacterArcEvent, getAjjiChapterTwoEvent } from './grandparents';
 import { getSharedSpaceArcEvent } from './shared-space';
 import { getShettyHouseholdArcEvent } from './shetty-household';
@@ -29,6 +29,7 @@ export function getCharacterArcEvent(
     ?? getDevikaArcEvent(day, period, locationId, flags, relationships.devika, week)
     ?? getDevikaChapterTwoEvent(day, period, locationId, flags, week)
     ?? getDevikaExceptionEvent(day, period, locationId, flags, week)
+    ?? getKabirMainlineEvent(day, period, locationId, flags, week)
     ?? getYouthCharacterArcEvent(day, period, locationId, flags)
     ?? getIshaChapterTwoEvent(day, period, locationId, flags, week)
     ?? getTaraChapterTwoEvent(day, period, locationId, flags, week)
