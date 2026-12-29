@@ -3399,3 +3399,8 @@ C2-36 (Friday 26 June) now states that the residents will try the temporary arra
 ## Canonical attendance test correction checkpoint — 29 December 2026
 
 Verify game #3322 failed during story validation (603 tests: 600 passed, three failed). The C2-01/C2-12 attendance assertions were checking the expanded canonical scenes, but the attendance notes had only been inserted into the superseded legacy draft sections. The C2-36 assertion also expected a wording variant not used by the scene. Corrected the canonical expanded C2-01 and C2-12 with explicit attendance gates and aligned all three regression assertions with the canonical screenplay text. Narrative audit synchronized. Latest screenplay/test head before this handoff-only update: `52bbda472c9724125493fa7f0f6e565dbb79d654`. Exact-head Verify game #3324 is queued; no pass claimed. No route, choice, flag, schedule or runtime change.
+
+
+## C2-36 canonical wording assertion correction — 29 December 2026
+
+Verify game #3326 failed on `39fa9279a56fbbfe31ca5a5c4e78525085ceb665`: **602/603 tests passed**; story validation stopped at the C2-36 day-before-trial assertion, so TypeScript and production build were skipped. The screenplay's authored line is “I say the residents are trying a temporary arrangement tomorrow.” The test expected the same words without “I say”. Corrected only the assertion to match the canonical screenplay. New test-fix commit: `15d9e33790e8a1de083753c1efbb4b665016ee5e`. Exact-head CI is pending; do not claim pass until it completes. No scene, route, choice, flag, schedule, runtime or word-count change. PR #283 remains open/draft/unmerged.
