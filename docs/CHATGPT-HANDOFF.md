@@ -2440,3 +2440,12 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - **Verification:** no pull_request or push Actions run exists for the latest code/test head. The earlier successful Verify run #52381852989 covers only its older commit. Do not claim latest-head tests, typecheck or production build passed.
 - **Remaining Chapter One gates:** fresh flag-aware route/word recount; final re-read of the shortest route after the latest speaker/continuity edits; full chronology, knowledge, attendance, missed-encounter and route-accessibility reconciliation; pacing/repetition review; runtime-to-screenplay reconciliation. The current source-level count is 23,866 all-branch words across scene text and choice labels; one representative 125-beat attended route contains 9,338 player-visible words. A fresh flag-aware shortest/longest route recount remains pending.
 - **Next:** continue Chapter One only until genuinely complete. Then finish Chapter Two. No interim user playtest or APK build is required during this writing phase.
+
+
+## Latest focused Chapter One correction — 29 December 2026
+
+- Compared the two Monday veranda branches and found the “town changes” and “people living nearby” choices contained identical narration. Rewrote only the neighbours branch to discuss practical neighbourly help and how newcomers are included; the town-changes branch remains about household history and visible changes. Both still converge on dinner.
+- Added a focused regression in `tests/chapter-one-missed-encounters.test.mjs` to prevent the duplicate exposition returning.
+- Commits: story `c254a9d2eba37e1e0dacd0c326d720f938d59c78`; regression `370b200b6d8026874606c13bbe6fe2ba89c053ef`; audit `b92e2690f3461af818bd187f10f0b788a39fe75c`.
+- Latest head: `b92e2690f3461af818bd187f10f0b788a39fe75c` after audit documentation update. Static scan: 267 unique scene keys, no missing destinations, no Kannada Unicode, no same-destination choice menus. No Actions run is attached to the current head; this is not a test/build pass.
+- Next: continue the attended-route read-through and runtime/screenplay reconciliation, then fresh flag-aware route recount and exact-head verification. Chapter One remains the only active chapter until its gates pass.
