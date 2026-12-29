@@ -499,7 +499,7 @@ test("Chapter Two third-week windows respect established character availability"
   assert.ok(scene("83").includes("**Provisional window:** Wednesday 1 July, evening."));
   assert.ok(scene("83").includes("c2-meera-photo-essay-complete"));
   assert.ok(scene("83").includes("omit C2-83 and its C2-14 callback"));
-  assert.ok(scene("83").includes("Do not use this scene as a missed-C2-61 recovery"));
+  assert.ok(scene("83").includes("There is no missed-C2-61 recovery within C2-83"));
   assert.ok(!scene("83").includes("If Candy missed C2-61"));
   assert.ok(scene("14").includes("If I attended C2-61"));
   assert.ok(scene("14").includes("If I missed C2-61, this callback is omitted"));
