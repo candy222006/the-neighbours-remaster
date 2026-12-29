@@ -2054,3 +2054,11 @@ The date-bound integration list also includes C2-69: Tara is at the Nayak home T
 - The first C2-78 Saturday-window verification attempt exposed two stale test/documentation details: the screenplay progression table still placed the Saturday-afternoon row before Friday evening, and the C2-81 schedule test expected a broader location label than the actual authored `Nayak home, dining area`.
 - Reordered the screenplay progression table to match the route matrix (Friday C2-77 morning, C2-81 evening; Saturday C2-70/C2-68 morning, C2-78 afternoon, C2-73 evening) and corrected the C2-81 location assertion. The authored scenes themselves were not changed by this cleanup.
 - Screenplay chronology commit: `121e07ef04f54d85af2ff6f88869157414b74b01`; test commit: `46fdd8de9e67227966cee89d0fe1ec754abc38ff`. Exact-head CI is pending.
+
+
+## C2-68 distinct-window correction — 29 December 2026
+
+- The schedule alignment revealed that C2-68 and C2-70 both occupied Saturday 4 July morning at separate homes. Although both locations are individually valid, the overlap made the required-route sequence ambiguous.
+- Moved C2-68 to Thursday 2 July afternoon, another valid Isha Shetty-home window supported by the existing print-test event resolver. It now follows C2-60 and precedes the Thursday-evening C2-72 family call. C2-70 remains Saturday morning, so the two required scenes no longer share a period.
+- Preserved the existing `met-isha` and `isha-arc-3-complete` prerequisites and the no-first-meeting fallback rule. Updated screenplay progression, route matrix and regression assertions.
+- Screenplay commit: `b3387df832ee8f226e0f518fe6a49a629404a32d`; progression commit: `40be7a67e8d32252625477461084a6873c7e0d8a`; matrix commit: `9726b320ed144a1073948ce8574304c9d9483f6a`; test commit: `155a0b01d3ed2f30494e56ea060a9b3e153c2420`. Exact-head CI is pending.
