@@ -628,18 +628,18 @@ The shopkeeper gathers the items, then looks up.
 
 **Time:** Late morning  
 **Location:** Tea stall  
-**Characters:** Tea-stall owner, two older regulars
+**Characters:** Tea-stall owner, Shankar (retired bus conductor), Basavaraj (auto-rickshaw driver)
 
 [BG] A small roadside tea stall with a few stools, a kettle, steel tumblers and a newspaper folded on the counter. Not a tourist café.
 
 [SFX] Kettle hiss, cups touching the counter, passing scooters.
 
-Two older men are talking in Kannada. Their tone is animated but friendly.
+Shankar, a retired bus conductor, and Basavaraj, an auto-rickshaw driver, are talking in Kannada. Their tone is animated but friendly. Shankar's comments tend towards routes and old notices; Basavaraj brings the practical perspective of someone who spends his working day on the road.
 
-**Regular 1:** "Avanu matte ade maatu shuru maadiddane."  
+**Shankar:** "Avanu matte ade maatu shuru maadiddane."  
 *(He's started on the same thing again.)*
 
-**Regular 2:** "Neenu kelodanne nilisu."  
+**Basavaraj:** "Neenu kelodanne nilisu."  
 *(Then stop listening to him.)*
 
 They laugh. The owner notices Candy waiting.
@@ -664,9 +664,9 @@ They laugh. The owner notices Candy waiting.
 
 The regulars glance over.
 
-**Regular 1:** "Srinivasara maneya hudugana?" (The boy from Srinivasa's house?)
+**Shankar:** "Srinivasara maneya hudugana?" (The boy from Srinivasa's house?)
 
-**Regular 2:** "Howdu, haage kaantane." (Yes, looks like him.)
+**Basavaraj:** "Howdu, haage kaantane." (Yes, looks like him.)
 
 The owner gives a small nod toward them.
 
@@ -674,7 +674,7 @@ The owner gives a small nod toward them.
 
 **Candy:** "Howdu, avara mommaga naanu." (Yes, I'm their grandson.)
 
-**Regular 1:** "Adbhuta. Manege namma namaskaara helappa." (Good. Give our regards to the family.)
+**Shankar:** "Adbhuta. Manege namma namaskaara helappa." (Good. Give our regards to the family.)
 
 **Candy:** "I will."
 
@@ -683,9 +683,9 @@ The tea arrives.
 [CHOICE]
 1. **Stay for a few minutes.**
    - The regulars drift back into their argument about a local road repair. Candy can listen without being required to join.
-   - **Regular 2:** "Namma kaaladalli ee raste..."  
+   - **Basavaraj:** "Namma kaaladalli ee raste..."  
      *(In our time, this road...)*
-   - **Regular 1:** "Ninna kaaladalli ellavoo chennagittu ante!"  
+   - **Shankar:** "Ninna kaaladalli ellavoo chennagittu ante!"  
      *(According to you, everything was better in your time!)*
    - Candy: *They seem to have had this argument before. Probably many times.*
    - [FLAG] stayed_at_tea_stall = true
@@ -1457,7 +1457,7 @@ Candy: *A week ago, these houses were just houses. Now I know a few names, a few
 Keep callbacks to one or two per playthrough. Do not turn dinner into a checklist of everything the player did.
 
 [FUTURE CALLBACK PROPOSAL — NOT CURRENT RUNTIME: show at most one short line from the selected P01 motivation only if a later scene has a natural place for it. This is not a new menu or additional choice. Do not assume the callback appears in the current build.]
-- If stay_motivation = grandparents: **Saraswathi:** "Ee sala namma jote saamanya dinagalannoo kaleyoke aaytu. Ade chennagide." (This time we got to share the ordinary days too. That's what is nice.)
+- If stay_motivation = grandparents: **Saraswathi:** "Ee sala namma jote saamanya dinagalannoo kaleyoke aytu. Ade chennagide." (This time we got to share the ordinary days too. That's what is nice.)
 - If stay_motivation = neighbourhood: **Srinivasa:** "You know more than the road now. You know where the shops are, and when the lane gets busy."
 - If stay_motivation = rhythm: **Saraswathi:** "You didn't have to decide what every day was for before it began."
 
