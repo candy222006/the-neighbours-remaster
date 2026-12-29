@@ -872,3 +872,10 @@ The mainline scenes now count as real visits to the existing public destinations
 These are existing flags already used by the current game; no new system, flag family or mandatory free-roam errand is created. The screenplay's mainline visit itself satisfies discovery and keeps the existing map destination accessible. C2-74's tea-stall discovery remains covered by Chapter One's mandatory tea-stall stop, whose both choices set `visited-tea-stall`.
 
 The C2-79 first-meeting instructions are author-only and no longer sit as conditional prose in the player-facing scene. Latest exact parser count after this correction: **72,222 shortest / 72,273 representative / 72,424 longest**, across 61 required entries and seven major choices. The route count is a selected-path estimate, not measured playtime. A custom in-memory harness passed 26/26 Chapter Two test assertion bodies; actual Node tests, CI, build and timed playthrough remain outstanding.
+
+
+## Kavitha first-meeting record correction — 29 December 2026
+
+C2-70 previously named a `met-kavitha-nayak` flag that does not exist in the current game. This was corrected to use Kavitha's existing `kavitha-nayak` resident-acquaintance record, matching C2-45's first-meeting handling for Kavitha and Sandeep. No new `met-*` flag or persistent route flag is created. The regression test asserts the existing record is used and the nonexistent flag is not set.
+
+Exact route counter remains **72,222 shortest / 72,273 representative / 72,424 longest**. Custom in-memory harness now passes **27/27** Chapter Two test assertion bodies. This remains separate from the still-unrun Node test runner, CI and build.
