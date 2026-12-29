@@ -2653,6 +2653,24 @@ function renderDailyLife(): void {
     if (!state.flags.includes('meera-arc-2-complete')) state.flags.push('meera-arc-2-complete');
     save(true);
   }
+  if (
+    state.mode === 'free-roam' &&
+    (state.world.dayIndex > 12 || (state.world.dayIndex === 12 && state.world.periodIndex > 2)) &&
+    !state.flags.includes('c2-58-complete') &&
+    !state.flags.includes('c2-58-missed')
+  ) {
+    state.flags.push('c2-58-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    (state.world.dayIndex > 17 || (state.world.dayIndex === 17 && state.world.periodIndex > 2)) &&
+    !state.flags.includes('c2-26-complete') &&
+    !state.flags.includes('c2-26-missed')
+  ) {
+    state.flags.push('c2-26-missed');
+    save(true);
+  }
   const chapterTwoClose = getChapterTwoCloseEvent(state.world.dayIndex, state.flags, state.world.periodIndex);
   if (chapterTwoClose) {
     openPersonalActivity(chapterTwoClose, false);
