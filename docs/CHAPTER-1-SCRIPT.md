@@ -2280,3 +2280,7 @@ These remain source-derived calculations, not measured playtime or CI results. T
 - Friday/Saturday introduction source: `6c6b4abeb605cb442b7d195af2593985859366e7`; clarification: `2a09a905005b3aa2901258242f893b186a5028d9`.
 - Introduction regression: `21bb9ae15b5078f8943ab25705d1ba23f1a8c3b1`.
 - Sunday visit gate source: `994e704adf00ff04e522ecffbaf99f389a84e5d1`; regression: `c85d76740cd0ce1888c108fdf566cd9a5c98556c`.
+
+## Flag-valid route closure check — 29 December 2026
+
+A stateful traversal of the current source graph, applying each beat's `enterFlags`, choice `requiresFlag`/`requiresNotFlag` gates and choice flag effects, reached **all 271 of 271** scene definitions. No scene is unreachable under valid player-state conditions. Every complete valid route terminates at the intended `sunday-end` scene; no alternate dead-end terminal or cycle was found. The traversal visited 1,928 memoized route states. This is a source-level graph check, not execution of the repository test suite.
