@@ -9,6 +9,7 @@ import { getGrandparentCharacterArcEvent, getAjjiChapterTwoEvent } from './grand
 import { getSharedSpaceArcEvent } from './shared-space';
 import { getShettyHouseholdArcEvent } from './shetty-household';
 import { getChapterTwoCallbackEvent } from './chapter-two-callbacks';
+import { getChapterTwoEarlyMainlineEvent } from './chapter-two-early-mainline';
 import type { CharacterArcEvent } from './types';
 
 export type CharacterRelationships = Record<CharacterKey, RelationshipStats>;
@@ -21,7 +22,8 @@ export function getCharacterArcEvent(
   relationships: CharacterRelationships,
   week = 1
 ): CharacterArcEvent | null {
-  return getAnanyaArcEvent(day, period, locationId, flags, relationships.ananya, week)
+  return getChapterTwoEarlyMainlineEvent(day, period, locationId, flags, week)
+    ?? getAnanyaArcEvent(day, period, locationId, flags, relationships.ananya, week)
     ?? getMeeraMainlineConsentEvent(day, period, locationId, flags, week)
     ?? getMeeraArcEvent(day, period, locationId, flags, relationships.meera, week)
     ?? getMeeraChapterTwoEvent(day, period, locationId, flags, week)
