@@ -306,12 +306,15 @@ public final class MainActivity extends Activity {
         json.put("edgeInset", preferences.getInt("edgeInset", 0));
         json.put("navScale", preferences.getInt("navScale", 100));
         json.put("debugOutlines", preferences.getBoolean("debugOutlines", false));
+        json.put("editorX", preferences.getInt("editorX", 9200));
+        json.put("editorY", preferences.getInt("editorY", 9000));
         return json;
     }
 
     private void saveAndApply() {
         applyOrientation();
         applyLayoutProfile();
+        positionEditorButton();
     }
 
     private void applyLayoutProfile() {
@@ -532,6 +535,8 @@ public final class MainActivity extends Activity {
             edit.putInt("edgeInset", clamp(json.optInt("edgeInset", 0), 0, 40));
             edit.putInt("navScale", clamp(json.optInt("navScale", 100), 70, 130));
             edit.putBoolean("debugOutlines", json.optBoolean("debugOutlines", false));
+            edit.putInt("editorX", clamp(json.optInt("editorX", 9200), 0, 10000));
+            edit.putInt("editorY", clamp(json.optInt("editorY", 9000), 0, 10000));
             edit.apply();
             saveAndApply();
             Toast.makeText(this, "Layout profile imported and applied", Toast.LENGTH_LONG).show();
