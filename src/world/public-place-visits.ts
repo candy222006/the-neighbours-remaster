@@ -14,6 +14,7 @@ const PUBLIC_PLACE_ID_SET = new Set<string>(PUBLIC_PLACE_IDS);
 const MAX_PUBLIC_PLACE_VISIT_COUNT = 1_000_000;
 const MAX_PUBLIC_PLACE_RETURN_CALLBACKS = 100;
 const INTERACTION_KEY_PATTERN = /^[a-z0-9][a-z0-9_-]{0,99}$/i;
+const DECIMAL_INTEGER_PATTERN = /^\\d+$/;
 
 /** Read the compact save-backed visit count for a public business. */
 export function getPublicPlaceVisitCount(placeId: PublicPlaceId, flags: string[]): number {
@@ -72,7 +73,9 @@ export function retainPublicPlaceVisitFlags(
       const separator = payload.lastIndexOf(':');
       if (separator < 0) continue;
       const placeId = payload.slice(0, separator) as PublicPlaceId;
-      const count = Number(payload.slice(separator + 1));
+      const countText = payload.slice(separator + 1);
+      if (!DECIMAL_INTEGER_PATTERN.test(countText)) continue;
+      const count = Number(countText);
       if (!PUBLIC_PLACE_ID_SET.has(placeId) || !Number.isSafeInteger(count) ||
         count < 0 || count > MAX_PUBLIC_PLACE_VISIT_COUNT) continue;
       counts.set(placeId, Math.max(counts.get(placeId) ?? 0, count));
@@ -83,6 +86,7 @@ export function retainPublicPlaceVisitFlags(
       const parts = flag.slice(LAST_VISIT_PREFIX.length).split(':');
       if (parts.length !== 3) continue;
       const placeId = parts[0] as PublicPlaceId;
+      if (!DECIMAL_INTEGER_PATTERN.test(parts[1]) || !DECIMAL_INTEGER_PATTERN.test(parts[2])) continue;
       const dayIndex = Number(parts[1]);
       const periodIndex = Number(parts[2]);
       if (!PUBLIC_PLACE_ID_SET.has(placeId) || !Number.isSafeInteger(dayIndex) ||
@@ -102,7 +106,9 @@ export function retainPublicPlaceVisitFlags(
       const separator = payload.lastIndexOf(':');
       if (separator < 0) continue;
       const interactionKey = payload.slice(0, separator);
-      const visitCount = Number(payload.slice(separator + 1));
+      const visitCountText = payload.slice(separator + 1);
+      if (!DECIMAL_INTEGER_PATTERN.test(visitCountText)) continue;
+      const visitCount = Number(visitCountText);
       if (!INTERACTION_KEY_PATTERN.test(interactionKey) || !Number.isSafeInteger(visitCount) ||
         visitCount < 2 || visitCount > MAX_PUBLIC_PLACE_VISIT_COUNT) continue;
       callbacks.set(interactionKey, Math.max(callbacks.get(interactionKey) ?? 0, visitCount));
