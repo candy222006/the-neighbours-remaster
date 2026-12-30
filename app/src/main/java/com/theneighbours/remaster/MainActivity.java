@@ -10,7 +10,9 @@ import android.net.Uri;
 import android.os.Bundle;
 import android.os.Environment;
 import android.view.Gravity;
+import android.view.MotionEvent;
 import android.view.View;
+import android.view.ViewConfiguration;
 import android.webkit.JavascriptInterface;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebSettings;
@@ -27,6 +29,7 @@ import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.core.content.FileProvider;
+import androidx.core.graphics.Insets;
 import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
 import androidx.core.view.WindowInsetsControllerCompat;
@@ -41,6 +44,9 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 
+import android.window.OnBackInvokedCallback;
+import android.window.OnBackInvokedDispatcher;
+
 public final class MainActivity extends Activity {
     private static final String START_URL =
             "https://appassets.androidplatform.net/assets/www/index.html";
@@ -51,6 +57,11 @@ public final class MainActivity extends Activity {
     private WebView webView;
     private SharedPreferences preferences;
     private TextView editorButton;
+    private OnBackInvokedCallback backInvokedCallback;
+    private int safeInsetLeft;
+    private int safeInsetTop;
+    private int safeInsetRight;
+    private int safeInsetBottom;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -64,6 +75,16 @@ public final class MainActivity extends Activity {
         container = new FrameLayout(this);
         container.setFocusableInTouchMode(true);
         container.setBackgroundColor(Color.rgb(16, 24, 19));
+        container.setOnApplyWindowInsetsListener((view, windowInsets) -> {
+            Insets safe = windowInsets.getInsets(WindowInsetsCompat.Type.systemBars()
+                    | WindowInsetsCompat.Type.displayCutout());
+            safeInsetLeft = safe.left;
+            safeInsetTop = safe.top;
+            safeInsetRight = safe.right;
+            safeInsetBottom = safe.bottom;
+            positionEditorButton();
+            return windowInsets;
+        });
         if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.P) {
             android.view.WindowManager.LayoutParams windowAttributes = getWindow().getAttributes();
             windowAttributes.layoutInDisplayCutoutMode =
@@ -124,17 +145,129 @@ public final class MainActivity extends Activity {
         editorButton.setPadding(dp(14), dp(10), dp(14), dp(10));
         editorButton.setBackgroundColor(Color.rgb(65, 86, 69));
         editorButton.setElevation(dp(8));
+        editorButton.setContentDescription("Drag to move the layout editor button; tap to open layout settings");
         editorButton.setOnClickListener(v -> showLayoutEditor());
         FrameLayout.LayoutParams editParams = new FrameLayout.LayoutParams(
-                FrameLayout.LayoutParams.WRAP_CONTENT, dp(44),
-                Gravity.BOTTOM | Gravity.END);
-        editParams.setMargins(0, 0, dp(14), dp(14));
+                FrameLayout.LayoutParams.WRAP_CONTENT, dp(44), Gravity.TOP | Gravity.LEFT);
         container.addView(editorButton, editParams);
+        editorButton.setOnTouchListener(createEditorDragListener());
+        container.addOnLayoutChangeListener((view, left, top, right, bottom, oldLeft, oldTop, oldRight, oldBottom) -> positionEditorButton());
 
         setContentView(container);
         applyOrientation();
         hideSystemBars();
+        if (android.os.Build.VERSION.SDK_INT >= 33) {
+            backInvokedCallback = this::dispatchBackToGame;
+            getOnBackInvokedDispatcher().registerOnBackInvokedCallback(
+                    OnBackInvokedDispatcher.PRIORITY_DEFAULT, backInvokedCallback);
+        }
         webView.loadUrl(START_URL);
+    }
+
+    private View.OnTouchListener createEditorDragListener() {
+        final int touchSlop = ViewConfiguration.get(this).getScaledTouchSlop();
+        return new View.OnTouchListener() {
+            private float downRawX;
+            private float downRawY;
+            private int startX;
+            private int startY;
+            private boolean dragging;
+
+            @Override public boolean onTouch(View view, MotionEvent event) {
+                FrameLayout.LayoutParams params = (FrameLayout.LayoutParams) view.getLayoutParams();
+                switch (event.getActionMasked()) {
+                    case MotionEvent.ACTION_DOWN:
+                        downRawX = event.getRawX();
+                        downRawY = event.getRawY();
+                        startX = params.leftMargin;
+                        startY = params.topMargin;
+                        dragging = false;
+                        return true;
+                    case MotionEvent.ACTION_MOVE:
+                        float dx = event.getRawX() - downRawX;
+                        float dy = event.getRawY() - downRawY;
+                        if (!dragging && Math.hypot(dx, dy) > touchSlop) dragging = true;
+                        if (dragging) {
+                            int maxX = Math.max(safeInsetLeft + dp(12),
+                                    container.getWidth() - editorButton.getWidth() - safeInsetRight - dp(12));
+                            int maxY = Math.max(safeInsetTop + dp(12),
+                                    container.getHeight() - editorButton.getHeight() - safeInsetBottom - dp(12));
+                            params.gravity = Gravity.TOP | Gravity.LEFT;
+                            params.leftMargin = clamp(startX + Math.round(dx), safeInsetLeft + dp(12), maxX);
+                            params.topMargin = clamp(startY + Math.round(dy), safeInsetTop + dp(12), maxY);
+                            view.setLayoutParams(params);
+                        }
+                        return true;
+                    case MotionEvent.ACTION_UP:
+                        if (dragging) persistEditorButtonPosition(params);
+                        else view.performClick();
+                        return true;
+                    case MotionEvent.ACTION_CANCEL:
+                        if (dragging) persistEditorButtonPosition(params);
+                        return true;
+                    default:
+                        return true;
+                }
+            }
+        };
+    }
+
+    private void positionEditorButton() {
+        if (container == null || editorButton == null || container.getWidth() == 0
+                || editorButton.getWidth() == 0) return;
+        int maxX = Math.max(safeInsetLeft + dp(12),
+                container.getWidth() - editorButton.getWidth() - safeInsetRight - dp(12));
+        int maxY = Math.max(safeInsetTop + dp(12),
+                container.getHeight() - editorButton.getHeight() - safeInsetBottom - dp(12));
+        int availableX = Math.max(1, maxX - safeInsetLeft - dp(12));
+        int availableY = Math.max(1, maxY - safeInsetTop - dp(12));
+        int x = safeInsetLeft + dp(12) + Math.round(availableX
+                * preferences.getInt("editorX", 9200) / 10000f);
+        int y = safeInsetTop + dp(12) + Math.round(availableY
+                * preferences.getInt("editorY", 9000) / 10000f);
+        FrameLayout.LayoutParams params = (FrameLayout.LayoutParams) editorButton.getLayoutParams();
+        int nextX = clamp(x, safeInsetLeft + dp(12), maxX);
+        int nextY = clamp(y, safeInsetTop + dp(12), maxY);
+        if (params.leftMargin != nextX || params.topMargin != nextY
+                || params.gravity != (Gravity.TOP | Gravity.LEFT)) {
+            params.gravity = Gravity.TOP | Gravity.LEFT;
+            params.leftMargin = nextX;
+            params.topMargin = nextY;
+            editorButton.setLayoutParams(params);
+        }
+    }
+
+    private void persistEditorButtonPosition(FrameLayout.LayoutParams params) {
+        int maxX = Math.max(safeInsetLeft + dp(12),
+                container.getWidth() - editorButton.getWidth() - safeInsetRight - dp(12));
+        int maxY = Math.max(safeInsetTop + dp(12),
+                container.getHeight() - editorButton.getHeight() - safeInsetBottom - dp(12));
+        int availableX = Math.max(1, maxX - safeInsetLeft - dp(12));
+        int availableY = Math.max(1, maxY - safeInsetTop - dp(12));
+        int x = clamp(params.leftMargin, safeInsetLeft + dp(12), maxX) - safeInsetLeft - dp(12);
+        int y = clamp(params.topMargin, safeInsetTop + dp(12), maxY) - safeInsetTop - dp(12);
+        preferences.edit()
+                .putInt("editorX", clamp(Math.round(x * 10000f / availableX), 0, 10000))
+                .putInt("editorY", clamp(Math.round(y * 10000f / availableY), 0, 10000))
+                .apply();
+    }
+
+    private void setWebRuntimePauseReason(String reason, boolean paused) {
+        if (webView == null) return;
+        String script = "(function(){const fn=window.__setNativePauseReason;"
+                + "if(typeof fn==='function')fn(" + JSONObject.quote(reason) + "," + paused + ");})()";
+        webView.evaluateJavascript(script, null);
+    }
+
+    private void dispatchBackToGame() {
+        if (webView == null) {
+            moveTaskToBack(true);
+            return;
+        }
+        webView.evaluateJavascript("(function(){const fn=window.__handleAndroidBack;"
+                + "return typeof fn==='function'?fn():'handled';})()", result -> {
+            if ("\\"exit\\"".equals(result)) moveTaskToBack(true);
+        });
     }
 
     private void hideSystemBars() {
@@ -331,6 +464,9 @@ public final class MainActivity extends Activity {
                 .setNegativeButton("CLOSE", (d, w) -> { })
                 .create();
         dialog.show();
+        dialog.setOnDismissListener(ignored -> setWebRuntimePauseReason("layout-editor", false));
+        setWebRuntimePauseReason("layout-editor", true);
+        dialog.show();
         dialog.getWindow().setLayout(
                 Math.min(getResources().getDisplayMetrics().widthPixels - dp(28), dp(560)),
                 Math.min(getResources().getDisplayMetrics().heightPixels - dp(40), dp(680)));
@@ -424,18 +560,13 @@ public final class MainActivity extends Activity {
     }
 
     @Override
+    @SuppressWarnings("deprecation")
     public void onBackPressed() {
-        if (webView == null) { super.onBackPressed(); return; }
-        webView.evaluateJavascript("(() => {"
-                + "const title=document.getElementById('title-screen');"
-                + "if(title&&!title.hidden)return 'title';"
-                + "document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true}));"
-                + "return 'handled';})()", result -> {
-                    if ("\"title\"".equals(result)) moveTaskToBack(true);
-                });
+        if (android.os.Build.VERSION.SDK_INT < 33) dispatchBackToGame();
     }
 
     @Override protected void onPause() {
+        setWebRuntimePauseReason("activity", true);
         if (webView != null) { webView.onPause(); webView.pauseTimers(); }
         super.onPause();
     }
@@ -444,9 +575,14 @@ public final class MainActivity extends Activity {
         super.onResume();
         hideSystemBars();
         if (webView != null) { webView.resumeTimers(); webView.onResume(); }
+        setWebRuntimePauseReason("activity", false);
     }
 
     @Override protected void onDestroy() {
+        if (android.os.Build.VERSION.SDK_INT >= 33 && backInvokedCallback != null) {
+            getOnBackInvokedDispatcher().unregisterOnBackInvokedCallback(backInvokedCallback);
+            backInvokedCallback = null;
+        }
         if (webView != null) {
             webView.loadUrl("about:blank");
             webView.stopLoading();
