@@ -12,6 +12,23 @@ const arc = await import("data:text/javascript;base64," + Buffer.from(javascript
 const get = (day, period, location, flags = [], week = 2) =>
   arc.getChapterTwoEarlyMainlineEvent(day, period, location, flags, week);
 
+
+test("C2-16 is a Tuesday-morning tea-stall event gated by Basavaraj's existing schedule", () => {
+  const event = get("TUESDAY", "MORNING", "tea");
+  assert.equal(event.id, "c2-16-route-people-take");
+  assert.equal(event.character, "basavaraj-tea-regular");
+  assert.equal(event.requiresCharacterPresence, true);
+  assert.equal(event.completeFlag, "c2-16-complete");
+  assert.match(event.text, /What time do you need to reach/);
+  assert.match(event.text, /Same destination, different trip/);
+  assert.match(event.text, /One landmark\. Not ten/);
+  assert.match(event.text, /The other person is standing somewhere else/);
+  assert.equal(event.choices.length, 1, "the authored scene has no new player decision");
+  assert.equal(get("WEDNESDAY", "MORNING", "tea"), null);
+  assert.equal(get("TUESDAY", "EVENING", "tea"), null);
+  assert.equal(get("TUESDAY", "MORNING", "tea", ["c2-16-complete"]), null);
+});
+
 test("C2-15 is a Monday-morning home event and preserves the limits of Ajja's observation", () => {
   const event = get("MONDAY", "MORNING", "home");
   assert.equal(event.id, "c2-15-ajjas-morning-observation");
@@ -76,9 +93,9 @@ test("C2-29 is a Monday-evening home event with Ajji and remains a Candy-only ob
   assert.equal(get("MONDAY", "EVENING", "square"), null);
 });
 
-test("the four runtime events correspond to their canonical screenplay entries", async () => {
+test("the five runtime events correspond to their canonical screenplay entries", async () => {
   const screenplay = await readFile(new URL("../docs/CHAPTER-2-SCRIPT.md", import.meta.url), "utf8");
-  for (const id of ["15", "17", "19", "29"]) {
+  for (const id of ["15", "16", "17", "19", "29"]) {
     assert.ok(screenplay.includes("## C2-" + id + " —"), "missing canonical screenplay scene C2-" + id);
   }
 });
