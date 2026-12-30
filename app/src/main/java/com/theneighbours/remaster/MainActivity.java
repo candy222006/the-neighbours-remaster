@@ -266,7 +266,7 @@ public final class MainActivity extends Activity {
         }
         webView.evaluateJavascript("(function(){const fn=window.__handleAndroidBack;"
                 + "return typeof fn==='function'?fn():'handled';})()", result -> {
-            if ("\\"exit\\"".equals(result)) moveTaskToBack(true);
+            if ("\"exit\"".equals(result)) moveTaskToBack(true);
         });
     }
 
