@@ -178,25 +178,25 @@ The dates below are intended anchors. During implementation, availability window
 | Sun 28 Jun, morning | C2-28 — Quiet-view segment, or optional C2-41 — The road Kabir wants to keep | Green-path route may include Meera; Shetty-home alternative gives Deepa and Kabir a child-led household scene. Both complete within the morning period. |
 | Sun 28 Jun, afternoon | C2-28 — Busy-view segment | Candy's independent square visit can run even if the morning segment was missed; a noticeboard note supplies a truthful recap. |
 | Sun 28 Jun, evening | C2-32 — The hour when nobody stops | Ajja and Ajji share an ordinary quiet evening with Candy on the veranda. |
-| Mon 29 Jun, morning | C2-75 — The spoon in the kitchen | Candy and Ajji share breakfast company without turning it into a household duty. |
-| Mon 29 Jun, afternoon | C2-66 — The first follow-through | Begin only the limited next step selected at C2-28; keep it temporary and resident-owned. |
-| Mon 29 Jun, evening | C2-80 — The reply to the report | Kiran receives acknowledgement of the paving report; only after the existing Kiran repair event. |
-| Tue 30 Jun, morning | C2-74 — The people who wait | Shankar and Basavaraj discuss public space from the perspective of people who wait and travel. |
+| Mon 22 Jun, morning | C2-75 — The spoon in the kitchen | Candy and Ajji share breakfast company without turning it into a household duty. |
+| Sun 28 Jun, afternoon | C2-66 — The first follow-through | Begin only the limited next step selected at C2-28; keep it temporary and resident-owned. |
+| Mon 22 Jun, evening | C2-80 — The reply to the report | Kiran receives acknowledgement of the paving report; only after the existing Kiran repair event. |
+| Tue 23 Jun, morning | C2-74 — The people who wait | Shankar and Basavaraj discuss public space from the perspective of people who wait and travel. |
 | Tue 30 Jun, evening | C2-57 — A call that isn't a report | Mainline family conversation with Amma and Nandini, separate from optional call stages; no visit date is promised. |
-| Wed 1 Jul, morning | C2-76 — The label in small print | Sahana explains a product label patiently while protecting customers' privacy. |
-| Wed 1 Jul, afternoon | C2-69 — The version the group kept | Tara accepts a workable group arrangement without losing her own perspective. |
-| Wed 1 Jul, evening | C2-83 — The folder she closes | Meera pauses her personal photo essay on her own terms; only after C2-61 is complete. |
-| Wed 1 Jul, night | C2-64 — The lane without lights | Brief power cut creates an ordinary shared neighbourhood moment; no emergency or new system. |
-| Thu 2 Jul, afternoon | C2-68 — The version she sent | Isha shares the first impression of her own coursework; Candy does not approve or edit it. |
-| Thu 2 Jul, evening | C2-72 — A call from Appa | Candy and Raghav share a warm conversation without pressure to shorten the stay. |
-| Fri 3 Jul, morning | C2-77 — The bridge that stayed up | Ananya's children continue their paper-bridge experiment; Candy is a neighbour, not a helper or tutor. |
-| Fri 3 Jul, evening | C2-81 — The route he won't rush | Sandeep handles a delivery delay honestly and leaves ordinary decisions with his team. |
-| Sat 4 Jul, morning | C2-70 — The names in the notebook | Kavitha's private field notebook shows curiosity beyond teaching and family logistics. |
+| Wed 24 Jun, morning | C2-76 — The label in small print | Sahana explains a product label patiently while protecting customers' privacy. |
+| Wed 24 Jun, afternoon | C2-69 — The version the group kept | Tara accepts a workable group arrangement without losing her own perspective. |
+| Wed 24 Jun, evening | C2-83 — The folder she closes | Meera pauses her personal photo essay on her own terms; only after C2-61 is complete. |
+| Wed 24 Jun, night | C2-64 — The lane without lights | Brief power cut creates an ordinary shared neighbourhood moment; no emergency or new system. |
+| Thu 25 Jun, afternoon | C2-68 — The version she sent | Isha shares the first impression of her own coursework; Candy does not approve or edit it. |
+| Thu 25 Jun, evening | C2-72 — A call from Appa | Candy and Raghav share a warm conversation without pressure to shorten the stay. |
+| Fri 26 Jun, morning | C2-77 — The bridge that stayed up | Ananya's children continue their paper-bridge experiment; Candy is a neighbour, not a helper or tutor. |
+| Fri 26 Jun, evening | C2-81 — The route he won't rush | Sandeep handles a delivery delay honestly and leaves ordinary decisions with his team. |
+| Sat 27 Jun, morning | C2-70 — The names in the notebook | Kavitha's private field notebook shows curiosity beyond teaching and family logistics. |
 | Sat 27 Jun, afternoon | C2-78 — The stop on a separate card | Kabir tests a movable bus-stop card and retains ownership of his model. |
-| Sat 4 Jul, evening | C2-73 — The sample lesson | Nandini evaluates a real course sample and keeps the decision hers. |
-| Sun 5 Jul, morning | C2-79 — A table between errands | A café visit; the full neighbour exchange occurs only if all three women are known and present. |
-| Sun 5 Jul, afternoon | C2-71 — What the trial leaves behind | Residents make a proportionate, temporary decision; Candy's knowledge follows actual attendance. |
-| Sun 5 Jul, night | C2-82 — The evening that stays ordinary | Family pause without a farewell or a demand that Candy decide how long to stay. |
+| Sat 27 Jun, evening | C2-73 — The sample lesson | Nandini evaluates a real course sample and keeps the decision hers. |
+| Sun 28 Jun, morning | C2-79 — A table between errands | A café visit; the full neighbour exchange occurs only if all three women are known and present. |
+| Sun 28 Jun, evening | C2-71 — What the trial leaves behind | Residents make a proportionate, temporary decision; Candy's knowledge follows actual attendance. |
+| Sun 28 Jun, night | C2-82 — The evening that stays ordinary | Family pause without a farewell or a demand that Candy decide how long to stay. |
 | Sun 28 Jun, night | C2-84 — The book on the shelf | Candy gives an unfinished book a visible place without making a permanent move-in decision. |
 | Mon 29 Jun, date boundary | C2-14 — The next week begins | Date-boundary close after C2-84; no NPC event or second time cost. |
 
