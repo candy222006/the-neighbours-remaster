@@ -57,6 +57,30 @@ test("C2-23 is a Tuesday-afternoon Candy-only observation after the rain", () =>
   assert.equal(get("TUESDAY", "AFTERNOON", "square", [], 3), null);
 });
 
+test("C2-51 is reachable at the market and reuses Ananya's exact first-meeting recovery", async () => {
+  const world = await loadWorldModule();
+  const people = world.peopleAt("THURSDAY", "MORNING", "market", [], 10);
+  assert.ok(people.some(person => person.id === "ananya" && person.status === "around"));
+
+  const firstMeeting = get("THURSDAY", "MORNING", "market", [], 2);
+  assert.equal(firstMeeting.id, "c2-51-ananya-market-brief");
+  assert.equal(firstMeeting.character, "ananya");
+  assert.equal(firstMeeting.speaker, "Narration");
+  assert.equal(firstMeeting.requiresCharacterPresence, true);
+  assert.match(firstMeeting.text, /You must be Srinivasa uncle’s grandson\. I’m Ananya\. We have crossed paths, but I do not think we have actually spoken/);
+  assert.match(firstMeeting.text, /The client wants a room to feel quieter/);
+  assert.match(firstMeeting.text, /Ananya's work remains hers/);
+  assert.equal(firstMeeting.choices.length, 1);
+  assert.equal(firstMeeting.choices[0].label, "Continue");
+  assert.ok(firstMeeting.choices[0].effects.some(effect => effect.flag === "met-ananya"));
+
+  const known = get("THURSDAY", "MORNING", "market", ["met-ananya"], 2);
+  assert.doesNotMatch(known.text, /You must be Srinivasa uncle’s grandson/);
+  assert.deepEqual(known.choices[0].effects, []);
+  assert.equal(get("THURSDAY", "MORNING", "market", ["c2-51-complete"], 2), null);
+  assert.equal(get("FRIDAY", "MORNING", "market", [], 2), null);
+});
+
 test("C2-45 introduces only unfamiliar Nayak adults using their existing acquaintance records", async () => {
   const world = await loadWorldModule();
   const people = world.peopleAt("SUNDAY", "MORNING", "nayak-home", [], 13);
