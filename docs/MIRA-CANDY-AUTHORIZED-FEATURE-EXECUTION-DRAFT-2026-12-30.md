@@ -1,0 +1,86 @@
+# Mira execution draft — Candy-authorized feature completion
+
+**Date:** 30 December 2026  
+**Project owner / authorization:** Candy  
+**Technical owner:** Mira  
+**Baseline:** `main` at `cfb27b075b761e0e7b7ce5977996b7904aa8c252`
+
+## Authorization and boundaries
+
+Candy explicitly authorized Mira to begin the missing/incomplete feature work discussed on 30 December 2026, without waiting for Avi's separate permission, and authorized Mira to merge her own completed work after successful verification.
+
+This is a bounded technical execution authorization. It does not transfer ownership of authored narrative, dialogue, character arcs, visual-art production, canon, or product-level creative acceptance from Avi. Do not modify Avi-owned story files or create replacement artwork. Do not fabricate NPC replies or story consequences.
+
+This instruction changes the immediate technical work priority for the specific gaps below. It does not authorize a wholesale rewrite, stale-branch merge, Android release packaging ahead of the final delivery gate, or unrelated feature expansion.
+
+## Verified baseline
+
+- The phone has a ten-app launcher and existing message, private-thread, neighbourhood, calendar, alerts, contacts, calls, camera/gallery and My Plans flows.
+- The phone has no confirmed dedicated Games/Arcade app.
+- The computer WORKSPACE exposes Projects, Work, Browser, Files, Notes, Notebooks, Spreadsheets, Harbour Days, Email, Last Stand Arcade and Learning Centre.
+- Harbour Days is a save-backed offline café-management simulation.
+- Last Stand is a computer Arcade survival arena with touch controls already implemented in the game surface.
+- Tidebound Trail is a computer Arcade adventure with on-screen touch direction controls.
+- Touch-capable gameplay is not equivalent to a separately discoverable phone Games app.
+- No real Android handset acceptance is claimed. Android packaging remains a final milestone.
+
+## Execution order
+
+### Job 1 — Phone Games app and mobile Arcade entry
+
+**Player-facing result:** A dedicated Games app is discoverable from the existing phone launcher. It presents only games with a usable phone/touch experience and launches the existing game implementations without duplicating simulation logic or creating a second save source.
+
+**Initial candidates:**
+- Last Stand: reuse the existing real-time simulation and touch controls.
+- Tidebound Trail: reuse the existing stage simulation and touch direction pad.
+- Harbour Days: include only if source inspection confirms the current UI can be made genuinely touch-usable in this bounded slice; otherwise leave it for Job 2.
+
+**Acceptance:**
+- Stable app ID, launcher tile, open/close/back navigation and accessible labels.
+- Game selection and return-to-library flow work without losing active save state.
+- Responsive landscape phone layout; touch targets and pointer cancellation are safe.
+- No duplicate game state, save schema or game simulation.
+- Desktop Arcade remains unchanged.
+- Focused tests cover app routing, game launch/return and existing phone launcher behaviour.
+- Exact-head full test, story graph validation, typecheck, production build and production-bundle checks pass.
+
+### Job 2 — Mobile game usability and game-loop depth
+
+Inspect the existing games against their implemented requirements. Identify concrete, player-visible gaps rather than inventing extra systems. Improve phone touch usability and the meaningfulness/clarity of the existing loops where source and tests establish a real shortfall. Keep each game change bounded and preserve computer controls.
+
+### Job 3 — Computer game completeness
+
+Review Harbour Days, Last Stand and Tidebound Trail for specific unfinished interactions, progression/replay, state recovery, feedback and usability gaps. Implement only concrete gaps that fit existing game direction. No puzzle, board or card games; no placeholder game catalogue entries.
+
+### Job 4 — Phone ecosystem completion
+
+Inspect existing phone app flows for concrete dead ends or missing interactions. Prioritise continuity between notifications, calendar, calls, contacts, messages, gallery, My Plans and computer handoffs. Reuse current source-of-truth state; do not duplicate objectives, reminders, notifications or authored NPC communication.
+
+### Job 5 — Cross-system acceptance
+
+Verify the phone and computer systems together: save/load, app routing, world-clock behaviour, journal/history, offline use, narrow landscape layouts and reduced-motion/accessibility fallbacks. Document any device-only checks that remain unperformed.
+
+## Deferred / externally owned
+
+- Authored Chapter One/Two story content, dialogue, beat IDs, choices, character arcs and NPC-authored replies: Avi-owned.
+- Environment and character artwork, visual direction and scene manifests: Avi-owned. Technical renderer integration requires approved asset packages and an appropriate handoff.
+- Full spatial environment presentation and character animation cannot be declared complete without those assets and runtime acceptance.
+- Android wrapper reconciliation, APK/AAB packaging, real-device profiling and final device acceptance remain at the final delivery gate.
+- Real online email/browser services are not implied; current implementations are deliberately offline.
+
+## Working method
+
+For each job:
+1. Inspect current `main`, active PRs, actual source and tests.
+2. Write a short implementation contract before editing more than two files.
+3. Create a clean branch from the current main head.
+4. Open a draft PR before broad implementation.
+5. Implement one coherent vertical slice and focused regression tests.
+6. Run exact-head checks; never claim manual/device testing that did not occur.
+7. Merge only after all required checks pass and no unresolved blocker remains.
+8. Update `docs/CHATGPT-HANDOFF.md` and the owning roadmap only where technical status can be updated without rewriting Avi-owned direction.
+9. Record a concrete next action after every completed job.
+
+## First implementation target
+
+Start with Job 1: a dedicated phone Games app reusing existing mobile-capable games. This is the first concrete gap; do not start a broad computer or Android audit in parallel.
