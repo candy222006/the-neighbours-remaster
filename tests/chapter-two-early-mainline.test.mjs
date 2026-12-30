@@ -393,7 +393,7 @@ test("C2-36 leaves Candy an ordinary user rather than making him a trial organis
 
 test("the early mainline runtime events correspond to their canonical screenplay entries", async () => {
   const screenplay = await readFile(new URL("../docs/CHAPTER-2-SCRIPT.md", import.meta.url), "utf8");
-  for (const id of ["15", "16", "17", "19", "21", "22", "23", "24", "25", "29", "32", "36", "42", "44", "45", "48"]) {
+  for (const id of ["15", "16", "17", "19", "21", "22", "23", "24", "25", "29", "32", "36", "42", "44", "45", "48", "51"]) {
     assert.ok(screenplay.includes("## C2-" + id + " —"), "missing canonical screenplay scene C2-" + id);
   }
 });
