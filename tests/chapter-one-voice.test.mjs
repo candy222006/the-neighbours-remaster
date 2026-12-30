@@ -276,6 +276,12 @@ test('Srinivasa keeps reflective advice grounded in everyday neighbourhood detai
 });
 
 
+test('Tuesday dinner conversation avoids repeating the same location phrase', () => {
+  const dinner = chapterOneStory['tuesday-evening-table'].text;
+  assert.match(dinner, /Ajji asks whether I am starting to find my way around/);
+  assert.doesNotMatch(dinner, /getting around the places I stopped along the lane/);
+});
+
 test('family conversations keep speaker attributions varied and readable', () => {
   const amma = chapterOneStory['friday-call-amma'].text;
   assert.equal((amma.match(/\bshe asks\b/gi) ?? []).length, 1);
