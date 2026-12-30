@@ -74,6 +74,9 @@ test("C2-23 is a Tuesday-afternoon Candy-only observation after the rain", () =>
   assert.equal(event.requiresCharacterPresence, false);
   assert.match(event.text, /The rain has stopped/);
   assert.match(event.text, /I can't tell from here/);
+  assert.match(event.text, /I take the wider approach rather than stepping across the wet groove/);
+  assert.match(event.text, /The view changes with where I stand/);
+  assert.match(event.text, /The route has not become unusable/);
   assert.match(event.text, /Neither would tell me where the water came from/);
   assert.deepEqual([...event.text.matchAll(/\*\*([A-Z-]+):\*\*/g)].map(match => match[1]), ["PASSER-BY", "CANDY"]);
   assert.equal(event.choices.length, 1, "the scene is an observation, not a new decision");
@@ -777,6 +780,9 @@ test("C2-25 records Kavitha and Sandeep's absence without turning it into agreem
   assert.equal(event.requiresCharacterPresence, false);
   assert.match(event.text, /Please do not treat our absence as approval or opposition/);
   assert.match(event.text, /They are not volunteering to collect comments/);
+  assert.match(event.text, /The review-date space remains blank; the contact route is unsettled, and no coordinator has been invented/);
+  assert.match(event.text, /They read the note from Kavitha and Sandeep as well/);
+  assert.match(event.text, /Their eyes pause on the sentence about absence not being approval or opposition/);
   assert.match(event.text, /That is an ordinary conversation, not a new reporting arrangement/);
   assert.equal(event.choices.length, 1);
   assert.equal(get("MONDAY", "AFTERNOON", "square", ["c2-25-complete"], 3), null);
