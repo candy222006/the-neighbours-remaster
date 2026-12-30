@@ -1,9 +1,13 @@
-import type { LocationId } from '../types';
+import type { ChoiceEffect, LocationId, RelationshipStats } from '../types';
 import type { WorldDay, WorldPeriod } from '../../world/daily-loop';
-import type { CharacterArcEvent, RelationshipStats } from '../types';
+import type { CharacterArcEvent } from './types';
 
 function has(flags: string[], flag: string): boolean {
   return flags.includes(flag);
+}
+
+function effect(changes: Partial<RelationshipStats>, memory: string, flag: string): ChoiceEffect[] {
+  return [{ character: 'isha-shetty', changes, memory, flag }];
 }
 
 function continuation(response: string, effects: CharacterArcEvent['choices'][number]['effects'] = []) {

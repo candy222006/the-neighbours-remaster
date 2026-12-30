@@ -646,6 +646,7 @@ export function getRohanChapterTwoEvent(
     completeFlag: 'c2-26-complete',
     requiresCharacterPresence: true,
     text: [
+      opening,
       "Rohan has a controller beside him, but the screen is paused. He is scrolling through a list of games without choosing one. A glass of water sits near the edge of the table, and a second controller is still in its charging dock.",
       "“I keep making plans that need a spreadsheet.”",
       "I ask what happened to the game night.",

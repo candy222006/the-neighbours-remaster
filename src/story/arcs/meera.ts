@@ -11,6 +11,10 @@ function effect(changes: Partial<RelationshipStats>, memory: string, flag: strin
   return [{ character: 'meera', changes, memory, flag }];
 }
 
+function continuation(response: string, effects: ChoiceEffect[] = []): CharacterArcChoice[] {
+  return [{ label: 'Continue', response, effects }];
+}
+
 export function getMeeraFreelanceScopeEvent(
   day: WorldDay,
   period: WorldPeriod,
