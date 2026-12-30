@@ -179,6 +179,92 @@ export function getChapterTwoEarlyMainlineEvent(
     };
   }
 
+
+
+  if (week === 3 && day === 'TUESDAY' && period === 'MORNING' && locationId === 'ananya' && !has(flags, 'c2-46-complete') && !has(flags, 'chapter-two-complete')) {
+    const opening = has(flags, 'met-ananya')
+      ? ''
+      : 'Ananya looks up from the photographs. “You must be Srinivasa uncle’s grandson. I’m Ananya. We have crossed paths, but I do not think we have actually spoken.” I introduce myself.';
+    const clientContext = has(flags, 'c2-51-complete')
+      ? 'At the market, Ananya was comparing samples for a client who wanted a quieter room. She has now returned to the room to test how people actually use it.'
+      : 'Ananya explains that a client wants the room to feel quieter. She is observing how people use it before recommending a change.';
+    const introductionEffects: CharacterArcEvent['choices'][number]['effects'] = has(flags, 'met-ananya')
+      ? []
+      : [{
+          character: 'ananya',
+          changes: { familiarity: 1, respect: 1 },
+          memory: 'Candy met Ananya while she was reviewing photographs of a client room and explaining why practical use matters more than an imagined perfect layout.',
+          flag: 'met-ananya'
+        }];
+    return {
+      id: 'c2-46-ananya-room-followup',
+      character: 'ananya',
+      speaker: 'Narration',
+      title: 'A room that has to be lived in',
+      locationId: 'ananya',
+      completeFlag: 'c2-46-complete',
+      requiresCharacterPresence: true,
+      text: [
+        opening,
+        clientContext,
+        "Ananya has spread a few photographs across the dining table. They show the same room from different corners: a wooden table near the window, two chairs that do not quite line up, a low cabinet and a lamp that seems to have been moved more than once. There is a small notebook beside the photographs, open to a page of measurements.",
+        "She looks up when I come in.",
+        "“I went back to the room yesterday. The client was right about one thing. It feels busy. Just not for the reason they thought.”",
+        "She turns the first photograph towards me. The table is not especially large. The problem is the space around it. One chair has to be pulled back into the route people use to reach the window. The lamp sits behind it, so whoever moves the chair has to shift the lamp as well.",
+        "“They asked me to find a smaller table. I think they need to stop fighting with the chairs first.”",
+        "She has measured the distance between the table and the cabinet. There is enough room for the furniture itself, but not enough room for someone to sit comfortably and let another person pass behind them. The client had been moving the chairs after every meal, then putting them back where they looked balanced.",
+        "Ananya places a second photograph beside the first. In this one, the table has been moved a little away from the window. The chair nearest the cabinet can stay in place, while the other chair turns slightly towards the room. The route to the window is clearer, but the table no longer catches as much morning light.",
+        "“So the table wasn't the problem.”",
+        "“Not by itself. The room was asking people to move the same things every time they used it.”",
+        "Ananya opens her notebook. She has written two possible arrangements. One keeps the table near the window and moves the lamp to the cabinet. The other turns the table slightly and gives the chairs a more direct route into the room. Neither requires buying new furniture.",
+        "“I want to show them the version that uses what they already own before I suggest replacing anything.”",
+        "I ask whether the client might feel disappointed if she tells them they do not need a new table.",
+        "“They might. People sometimes want to see a change they can point to. Moving a chair doesn't look like much in a photograph.”",
+        "“I can explain why it works. I can't decide whether they'll like living with it until they try.”",
+        "She will ask the client to use the arrangement for a few days before ordering anything. If it works, they can keep it; if the table still feels too large, they can discuss alternatives with a clearer idea of what the room needs.",
+        "A message arrives. Ananya reads it and laughs quietly. The client has sent a photograph of the room with one chair already moved. They have tried the arrangement themselves after she left.",
+        "“Look at that. They have moved it before I've even sent the drawing.”",
+        "The photograph is slightly crooked. The chair is not in the exact position she marked, and the lamp is still on the table. But the route behind the chair is clearer.",
+        "“They didn't wait for the professional version.”",
+        "“Good. It's their room.”",
+        "She replies that the change is worth testing and asks whether the lamp feels comfortable where it is now. She does not tell them to keep the arrangement or praise it as a finished solution. The client sends another message saying the table feels easier to use, but the corner beside the cabinet is now darker.",
+        "Ananya looks at the lamp in the photograph.",
+        "“That's useful. We solved one irritation and uncovered another. It doesn't mean the first change was wrong.”",
+        "She draws a small lamp symbol beside the cabinet and writes a question mark. She might suggest a different lamp position or a warmer bulb, but she wants to see the room at the time the client uses it most. She does not want to choose a light based on a photograph taken in the morning.",
+        "I ask whether this is the part of the job she enjoys.",
+        "“I like when someone starts seeing their own room differently. Not because I've told them what to buy. Because they realise there was another way to use what they already had.”",
+        "She gathers the photographs into a neat stack. The first request was for a smaller table. The next step is to test the chair position and see whether the lamp needs to move. The client has already made one adjustment without waiting for her, and Ananya seems pleased by that. It means the work has become something they can participate in rather than a plan they have to accept.",
+        "Her phone rings. She checks the name and says she needs to take the call. Before answering, she moves the photographs away from the edge of the table so they will not get mixed with the school notebook beside them.",
+        "“The room belongs to them. I only get to visit it for a while.”",
+        "She answers, turning slightly towards the window. I hear only the other person's quick voice and the occasional pause while Ananya listens.",
+        "“No, don't add more tape yet. Leave the bridge where it is. I'll look at it when I get home.”",
+        "She listens again, then laughs.",
+        "“Yesterday it was a waterfall. Today it's structural engineering. All right. Keep the pieces on the tray so nothing gets lost.”",
+        "She ends the call and gives me a small, apologetic smile.",
+        "“One of the children has decided the school project needs another revision. Apparently the bridge has developed opinions.”",
+        "The photographs remain on the table, showing a room that is not finished or transformed. It is simply becoming easier for the people who use it.",
+        "Ananya checks the time and puts the phone beside the photographs. She does not reopen the client's message. For a moment, neither of us says anything. The light has shifted across the table, and the corner of the top photograph is beginning to curl.",
+        "“You went quiet. Have I made you think about your own room?”",
+        "I tell her that I have, a little. The room at Ajja and Ajji's house is comfortable, but I have not decided where everything should stay. My laptop moves between the desk and the bed depending on what I feel like doing. Some days I use it for hours. Other days I barely open it.",
+        "“Then you already know something useful. You don't use the room the same way every day.”",
+        "I say I keep thinking I should arrange it properly, as if there is one correct version I have not found yet.",
+        "She glances towards the photographs, then back at me.",
+        "“That's how a room becomes a project instead of a place to live. You can move the desk three times on paper and still not know whether you like sitting there until you've spent an ordinary evening in it.”",
+        "“You're telling me not to plan a room. That's a strange thing for a designer to say.”",
+        "“I'm telling you not to design it for an imaginary version of yourself.”",
+        "She says it lightly, without turning the conversation into a consultation. If I want to change something later, I can. For now, I can notice whether the window glare bothers me, whether I reach for the laptop from the desk or the bed, and whether I prefer having the door in view. None of those observations needs to become a list or a deadline.",
+        "I tell her the desk is probably fine. I just keep moving things because I haven't decided where they belong.",
+        "“Then let them be undecided for a while.”",
+        "She smiles and gathers the photographs into their folder. The advice is not a plan, and she has not offered to redesign my room. It is simply permission to use a space before trying to settle every detail of it.",
+        "I look once more at the client's room in the top photograph. The chair is no longer blocking the route, but the lamp still needs another look. Ananya has left that question open for the person who lives there.",
+        "“I think I'll leave my desk where it is for now.”",
+        "“Good. You can change your mind after you've actually lived with it.”",
+        "She returns the folder to the table and reaches for her water. The call has not changed the client's next step, and our conversation has not created a job for either of us. I leave with the small thought that my own room does not need to be finished before it can feel like mine."
+      ].filter(Boolean).join('\\n\\n'),
+      choices: continuation('Ananya keeps the client’s decision with the client. Her recommendation remains a practical test, not a finished design or a task for Candy.', introductionEffects)
+    };
+  }
+
   if (week === 3 && day === 'MONDAY' && period === 'MORNING' && locationId === 'shetty-home' && !has(flags, 'c2-42-complete') && !has(flags, 'chapter-two-complete')) {
     const opening = has(flags, 'met-deepa-shetty')
       ? ''
