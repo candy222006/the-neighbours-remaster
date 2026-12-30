@@ -113,6 +113,7 @@ export function getKabirMainlineEvent(
       title: 'The stop on a separate card',
       locationId: 'shetty-home',
       completeFlag: 'c2-78-complete',
+      advancesTime: false,
       text: [
         'Kabir has brought the cardboard town back to the table. The bus is beside the road, and a small rectangle of card lies near the open patch.',
         'He looks up when I arrive. “I made something.”',

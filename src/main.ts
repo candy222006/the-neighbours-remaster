@@ -3207,9 +3207,9 @@ function renderDailyLife(): void {
     const detail = document.createElement('span');
     detail.textContent = 'A neighbourly visit while Ananya’s children test their paper bridge.';
     const cost = document.createElement('small');
-    cost.textContent = 'USES THIS PART OF THE DAY';
+    cost.textContent = 'DOES NOT ADVANCE TIME';
     storyButton.append(label, detail, cost);
-    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoAnanyaBridge));
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoAnanyaBridge, false));
     activities.append(storyButton);
   }
 
@@ -3276,9 +3276,9 @@ function renderDailyLife(): void {
     const detail = document.createElement('span');
     detail.textContent = 'A quiet breakfast with Ajji.';
     const cost = document.createElement('small');
-    cost.textContent = 'USES THIS PART OF THE DAY';
+    cost.textContent = 'DOES NOT ADVANCE TIME';
     storyButton.append(label, detail, cost);
-    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoAjjiKitchenMoment));
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoAjjiKitchenMoment, false));
     activities.append(storyButton);
   }
 
@@ -3298,9 +3298,9 @@ function renderDailyLife(): void {
     const detail = document.createElement('span');
     detail.textContent = 'A conversation with Basavaraj and Shankar at the tea stall.';
     const cost = document.createElement('small');
-    cost.textContent = 'USES THIS PART OF THE DAY';
+    cost.textContent = 'DOES NOT ADVANCE TIME';
     storyButton.append(label, detail, cost);
-    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoShankarConversation));
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoShankarConversation, false));
     activities.append(storyButton);
   }
 
@@ -3319,9 +3319,9 @@ function renderDailyLife(): void {
     const detail = document.createElement('span');
     detail.textContent = 'A call with Nandini about the course sample she tried.';
     const cost = document.createElement('small');
-    cost.textContent = 'USES THIS PART OF THE DAY';
+    cost.textContent = 'DOES NOT ADVANCE TIME';
     storyButton.append(label, detail, cost);
-    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoNandiniSampleLesson));
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoNandiniSampleLesson, false));
     activities.append(storyButton);
   }
 
@@ -3462,9 +3462,9 @@ function renderDailyLife(): void {
     const detail = document.createElement('span');
     detail.textContent = 'Isha decides which version of her composition she wants to continue.';
     const cost = document.createElement('small');
-    cost.textContent = 'USES THIS PART OF THE DAY';
+    cost.textContent = 'DOES NOT ADVANCE TIME';
     storyButton.append(label, detail, cost);
-    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoIshaVersion, true));
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoIshaVersion, false));
     activities.append(storyButton);
   }
 
@@ -3483,9 +3483,9 @@ function renderDailyLife(): void {
     const detail = document.createElement('span');
     detail.textContent = 'A one-time call with Raghav, independent of the earlier Amma and Nandini conversation.';
     const cost = document.createElement('small');
-    cost.textContent = 'USES THIS PART OF THE DAY';
+    cost.textContent = 'DOES NOT ADVANCE TIME';
     storyButton.append(label, detail, cost);
-    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoAppaCall, true));
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoAppaCall, false));
     activities.append(storyButton);
   }
 

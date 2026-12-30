@@ -364,6 +364,21 @@ No required numbered mainline entries remain unconnected to dedicated runtime sc
 
 C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-path morning segment. It now advances Kabir's model from the road-turn decision in C2-20 to a separate bus-stop/access decision; if C2-20 was missed, it gives only a brief recovery. It is not an additional mandatory stop.
 
+### Shared-period follow-through timing
+
+Eight pairs of required scenes occupy the same calendar period at different locations. The designated secondary follow-through in each pair is a no-time story interaction, so the player can visit both locations before the period ends. The paired primary scene keeps its normal time cost:
+
+- Mon 22 Jun morning: C2-75 (Ajji's breakfast) does not advance time; C2-42 retains its normal cost.
+- Tue 23 Jun morning: C2-74 (Shankar's tea-stall conversation) does not advance time; C2-46 retains its normal cost.
+- Wed 24 Jun evening: C2-83 (Meera's folder follow-through) does not advance time; C2-20 retains its normal cost.
+- Thu 25 Jun afternoon: C2-68 (Isha's composition follow-through) does not advance time; C2-22 retains its normal cost.
+- Thu 25 Jun evening: C2-72 (Appa's phone call) does not advance time; C2-26 retains its normal cost.
+- Fri 26 Jun morning: C2-77 (Ananya's paper-bridge follow-through) does not advance time; C2-47 retains its normal cost.
+- Sat 27 Jun afternoon: C2-78 (Kabir's stop-card follow-through) does not advance time; C2-12 retains its normal cost.
+- Sat 27 Jun evening: C2-73 (Nandini's sample-lesson call) does not advance time; C2-37 retains its normal cost.
+
+These are event-level time-cost adjustments only. Dates, periods, locations, character-presence gates, story text, and the seven approved major choices remain unchanged.
+
 ## 2. Intended main-story sequence
 
 | Date / period | Scene | Location / cast | Route and story purpose |
