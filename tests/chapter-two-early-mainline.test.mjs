@@ -120,6 +120,36 @@ test("C2-60 requires Isha and Deepa's scheduled presence and preserves Isha's fo
   assert.equal(youth.getIshaMainlineDesignEvent("SATURDAY", "MORNING", "shetty-home", [], 2), null);
 });
 
+test("C2-61 connects Meera's invited personal photo-essay visit without replacing her optional home arc", async () => {
+  const world = await loadWorldModule();
+  const people = world.peopleAt("WEDNESDAY", "EVENING", "meera-home", ["met-meera"], 9);
+  assert.ok(people.some(person => person.id === "meera" && person.status === "around"));
+
+  const event = meera.getMeeraPersonalEssayEvent("WEDNESDAY", "EVENING", "meera-home", ["met-meera"], 2);
+  assert.equal(event.id, "c2-61-meera-personal-photo-essay");
+  assert.equal(event.character, "meera");
+  assert.equal(event.locationId, "meera-home");
+  assert.equal(event.completeFlag, "c2-61-complete");
+  assert.equal(event.requiresCharacterPresence, true);
+  assert.equal(event.advancesTime, false);
+  assert.match(event.text, /The town between showers/);
+  assert.match(event.text, /Maybe rain isn't the subject/);
+  assert.match(event.text, /The pictures can sit together because they share a feeling/);
+  assert.doesNotMatch(event.text, /\*\*Continuity:\*\*/);
+  assert.equal(event.choices.length, 1);
+  assert.deepEqual(event.choices[0].effects, []);
+  assert.equal(meera.getMeeraPersonalEssayEvent("WEDNESDAY", "EVENING", "meera-home", [], 2), null);
+  assert.equal(meera.getMeeraPersonalEssayEvent("WEDNESDAY", "EVENING", "meera-home", ["met-meera", "c2-61-complete"], 2), null);
+  assert.equal(meera.getMeeraPersonalEssayEvent("FRIDAY", "EVENING", "meera-home", ["met-meera"], 2), null);
+  assert.equal(meera.getMeeraPersonalEssayEvent("WEDNESDAY", "EVENING", "meera-home", ["met-meera"], 3), null);
+
+  const laterOptional = meera.getMeeraChapterTwoEvent("FRIDAY", "EVENING", "meera-home", ["met-meera", "c2-61-complete"], 2);
+  assert.equal(laterOptional.id, "c2-meera-photo-essay");
+
+  const resolver = await readFile(new URL("../src/story/arcs/index.ts", import.meta.url), "utf8");
+  assert.ok(resolver.indexOf("?? getMeeraPersonalEssayEvent") < resolver.indexOf("?? getMeeraChapterTwoEvent"));
+});
+
 test("C2-59 connects Meera's independent freelance scope decision before her optional photo arc", async () => {
   const world = await loadWorldModule();
   const people = world.peopleAt("WEDNESDAY", "MORNING", "green-path", [], 16);
