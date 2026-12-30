@@ -310,3 +310,42 @@ This owner clarification supersedes the earlier generic instruction above to hol
 **Task:** Add a bounded retention helper for the six known `outdoor-observation:v1:` flags and integrate it into save restoration. Preserve valid known observations beyond the generic 500-flag cap; discard unknown or malformed observation flags.
 
 **Completion condition:** Regression tests place valid observations after 500 unrelated flags, verify all six known observation flags survive, reject unknown locations, and prove the live restore path calls the helper. Exact-head full Verify passes.
+
+
+---
+
+## Avi's latest execution direction and current phase pointer — 30 December 2026
+
+This addendum supersedes the earlier generic Chapter One/Two global hold and the earlier Phase 6 classification of public-place work. The canonical development order is PR #257, file docs/MIRA-FEATURE-COMPLETION-EXECUTION-ORDER.md. This execution draft is only a technical work log and must not compete with that roadmap.
+
+### Current authority
+- Candy remains project owner and final authority.
+- Avi owns all authored story, dialogue, character arcs, narrative decisions, art direction/assets, product acceptance and final review/merge approval.
+- Chapter Two completion remains Avi's protected priority and must not be displaced by the technical feature queue. Mira must not touch PR #283, PR #371 or any Avi-owned story/creative files or branches.
+- Story production continues independently. Its active status is not a blanket blocker for unrelated technical work in the current roadmap phase. If a specific technical task depends on Avi-owned content or a creative decision, record that exact dependency and select another independent task in the active phase.
+- Mira must not merge PRs. Keep technical candidates draft/open and hand off exact heads and evidence to Avi.
+
+### Current baseline and phase status
+- Current main: 973dd4ccb005f84ddb4eb9048e0f192420af852a; exact-main Verify #52665448136 passed.
+- Phase 0: 5/5 complete.
+- Phase 1: 20/20 complete on current main. PRs #157, #256 and #268 are merged; #267 is closed unmerged and has no remaining unique runtime behaviour to port.
+- Phase 2: 10/10 complete on current main. PRs #260, #284 and #285 are merged; current tests cover resident co-presence, day-index-aware schedules, time finalization, off-screen social activity/memory, cross-system invitation-to-plan consistency and save-calendar reconciliation.
+- Phase 3: active. The four prior Jobs 6–9 (#415–#418) are Phase 3 public-place/event consistency candidates, not Phase 6 work. Their branch names retain the earlier phase6- prefix as historical identifiers only. All four remain draft/open/unmerged and passed exact-head Verify:
+  - #415 head 844c47fbc0e0329c308114aa0851af31de52e992; Verify #52775414216 — festival-specific opening hours.
+  - #416 head 8ca83dc2186532d83c85476247a448d09a01c835; Verify #52777272947 — public-place visit-history retention.
+  - #417 head 8d950f49b475d120c914821a165ee13d3ecf03ab; Verify #52777993671 — festival registry integrity.
+  - #418 head 8cf1314f54bd5d6a3d32b3c21d1550b4bdf4dda4; Verify #52778567609 — festival attendance/choice save recovery.
+- #415 and #416 both touch src/main.ts. #416 and #418 both touch tests/phase6-save-recovery.test.mjs. Review them serially; suggested order #415 → #417 → #416 → #418.
+
+### Job 10 — Phase 3 outdoor observation save retention
+
+- PR #419: https://github.com/candy222006/the-neighbours-remaster/pull/419
+- Branch: mira/phase3-outdoor-observation-save-retention-2026-12-30
+- Current exact head: d4b9062e5a3a8cb822f99c3da3abcaef25bff52c
+- Scope: preserve the six known outdoor-observation flags beyond the generic 500-flag save cap; discard malformed/unknown markers; deduplicate; integrate into restoreSave and add focused regression coverage.
+- Changed files: src/world/outdoor-interactions.ts, src/main.ts, tests/outdoor-interactions.test.mjs, tests/neighbour-home-lifecycle.test.mjs, tests/phone-computer-cross-system.test.mjs and tests/phone-outbox.test.mjs. The last three changes update restore-source assertions to the new final flags variable.
+- Verify run #52792236244 failed only because three existing source assertions still expected the prior restore variable name. Those assertions have been updated; replacement exact-head run #52792699610 is currently pending. Do not claim it passed until GitHub reports success.
+- #419 shares the restore insertion in src/main.ts with #416. Reconcile it on the resulting main after Avi approves the earlier visit-retention integration.
+
+### Next action
+Finish exact-head verification for #419, update PR #257 and this execution log with the result, then hand off the Phase 3 candidate sequence to Avi. Do not start Phase 4, Phase 6 or Android packaging early. No PR merge by Mira.
