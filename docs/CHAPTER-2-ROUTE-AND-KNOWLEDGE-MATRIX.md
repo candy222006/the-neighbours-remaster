@@ -1,3 +1,21 @@
+## Latest runtime crosswalk — eleven additional Chapter Two scenes — 30 December 2026
+
+The following numbered screenplay entries are now connected to scheduled runtime events: **C2-15, C2-16, C2-17, C2-19, C2-22, C2-24, C2-25, C2-29, C2-36, C2-37 and C2-48**.
+
+- C2-15, C2-16, C2-17, C2-19, C2-22, C2-24, C2-25, C2-29, C2-36 and C2-48 resolve through `getChapterTwoEarlyMainlineEvent`.
+- C2-37 resolves through `getChapterTwoTaraMainlineEvent`, after resident arcs and C2-13 callbacks. This preserves the order: unfinished Tara arc first, then the one-shot C2-13 callback, then the separate C2-37 mainline scene. C2-37 does not set `tara-arc-1-complete` and does not replace the optional Tara arc.
+- C2-48 and C2-37 share the same first-meeting recovery introduction. `met-tara` is set only if Candy has not already met Tara. C2-37 uses `c2-48-complete` to choose either the attended callback or the brief missed-scene recap, never both.
+- C2-17's missed-introduction path sets the existing Meera acquaintance flag. C2-19 requires `met-ananya` and Ananya's scheduled presence.
+- C2-22 selects one C2-43 wording callback from the recorded Devika flags. It does not invent a maintenance contact route; Isha is not scheduled at the noticeboard in this window.
+- C2-16 uses Basavaraj's existing tea-stall presence; no new character relationship record is introduced.
+- C2-24 keeps children unnamed; C2-25 does not turn absence into consent; C2-29 requires Ajji's presence; C2-36 does not assign Candy a volunteer or observer role.
+
+The previous seven-of-61 ledger is superseded: **18/61 required entries are now recorded as runtime-connected; 43 remain**. This is a ledger count, not a claim of full Chapter Two integration or manual playability.
+
+Verify game **#3756 passed** on exact head `354b3cf5b1b5814160223334dbe025538095090d`: **635/635 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3756](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52656077354).
+
+---
+
 ## C2-15 / C2-17 / C2-19 early-scene runtime integration — 30 December 2026
 
 - **C2-15 — Monday 15 June, morning, grandparents' home:** the event requires Ajja's scheduled presence. It carries Candy's observation and Ajja's own routine without claiming Ajja witnessed the same incident or making him responsible for inspection. The lake-walk invitation remains optional.
