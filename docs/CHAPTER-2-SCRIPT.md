@@ -3143,7 +3143,7 @@ She says she used to make a longer list when the household was busier. Now she b
 
 A familiar vendor offers her a little extra coriander. Ajji thanks her but says the smaller bundle is enough. The vendor laughs and says she has become very exact. Ajji replies that she has always been exact; people only notice when she says no.
 
-We move towards the fruit stalls. Ajji pauses at a display of guavas. She presses one gently and asks the seller which ones will be ready today and which need another day. He points out a smaller pile. She chooses two from it. Ramesh tells her the softer one should be eaten first. Ajji says she knows, then asks him to tell her again next week when she inevitably forgets.
+We move towards the fruit stalls. Ajji pauses at a display of guavas. She presses one gently and asks the seller which ones will be ready today and which need another day. He points out a smaller pile. She chooses two from it. The seller tells her the softer one should be eaten first. Ajji says she knows, then asks him to tell her again next week when she inevitably forgets.
 
 **AJJI:** If I buy the ones that need another day, I have to remember them tomorrow. I would rather buy what we can eat now.
 
