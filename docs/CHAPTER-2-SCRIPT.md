@@ -6464,10 +6464,6 @@ Kiran is at the table with his phone beside a folded drawing. He has finished a 
 
 **KIRAN:** I heard back about that paving report.
 
-If I attended the earlier Kiran repair conversation, I remember the loose paving stone near the tree.
-
-If I missed it, Kiran explains that someone had sent a picture of an uneven paving stone near the square and asked whether it needed fixing. He says the report was passed to the people responsible for the shared space, with the location and visible condition described but no cause guessed.
-
 **CANDY:** Did they say what happened?
 
 **KIRAN:** They acknowledged it. They haven't assessed it yet.
@@ -6526,7 +6522,7 @@ He gets up and takes the work bag towards the other room. The conversation is ov
 
 I leave the house with the same information he has: the concern was received, and the appropriate assessment has not yet happened. It is more than silence, but less than a result.
 
-**Continuity and availability:** C2-80 is a Monday 22 June evening follow-through after either the earlier `c2-kiran-repair-complete` household event or C2-44. C2-44 has priority in the shared window; resolve it first, then allow C2-80 to follow without advancing time. If the legacy Kiran repair event is the prerequisite, the reply follows that earlier conversation. C2-21 is a separate later report on Friday 26 June and must not be referenced here. The responsible party has acknowledged the report but no inspection, cause, repair, safety certification, timeline or maintenance duty is established. Kiran does not become the report's coordinator.
+**Continuity and availability:** C2-80 is a Monday 22 June evening follow-through after either the earlier `c2-kiran-repair-complete` household event or C2-44. C2-44 has priority in the shared window; resolve it first, then allow C2-80 to follow without advancing time. If the legacy Kiran repair event is the prerequisite, the reply follows that earlier conversation. C2-21 is a separate later report on Friday 26 June and must not be referenced here. **Conditional player line:** when `c2-kiran-repair-complete` is present, use: “I remember the loose paving stone near the tree from our earlier conversation.” When C2-44 is the prerequisite instead, Kiran explains that someone sent a picture of an uneven paving stone near the square and asked whether it needed fixing; the report was passed to the responsible people with the location and visible condition described but no cause guessed. The responsible party has acknowledged the report but no inspection, cause, repair, safety certification, timeline or maintenance duty is established. Kiran does not become the report's coordinator.
 
 ---
 

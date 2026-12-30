@@ -581,7 +581,7 @@ console.log(JSON.stringify({
     "Representative uses the lower median-length branch within each matched choice group; it is not a typical-playthrough estimate.",
     "The C2-12 household-memory callback catalogue and the C2-22 Candy-only presence fallback are excluded from the full-attendance route; C2-04/C2-13 optional material is not counted.",
     "C2-57 includes exactly one recorded prologue-motivation dialogue callback when that flag exists; if absent, the line is omitted.",
-    "C2-80 is counted only on the full-attendance route where the existing c2-kiran-repair-complete household event was completed in an earlier available Shetty-home window; if that event is still pending, C2-80 and its C2-14 callback are omitted.",
+    "C2-80 is counted only on the full-attendance route where either c2-kiran-repair-complete or C2-44 has completed; if neither prerequisite is present, C2-80 and its C2-14 callback are omitted.",
     "First-meeting recovery alternatives are excluded because this selected route assumes the relevant acquaintance flags were established in Chapter One or earlier required Chapter Two introduction scenes. C2-83 is included only because C2-61 and its photo-essay completion are already present in this all-entries-attended route.",
     "Author/continuity notes, first-meeting recovery alternatives, optional C2-04/C2-13/C2-41/C2-63, C2-28 morning and missed-scene paths are excluded."
   ],
