@@ -1,13 +1,16 @@
 ## Latest Chapter Two handoff — 30 December 2026
 
-- PR #283 is **open, draft and unmerged**. Current source/test head: `e82ce7458e00e5ff427023b97326e9193a48ffcc`. Verify game **#52803258334 passed** on this exact head: **730/730 tests**, story/relationship validation, TypeScript checking and Vite production build.
-- **61/61 required Chapter Two entries are connected to runtime.** The current screenplay has 63 top-level entries: 61 required and optional C2-41/C2-63. C2-79's named-neighbour exchange is not counted as an attended scene because none of those three residents is scheduled at Corner Café on Sunday morning; the Nikhil-only visit is the valid route.
-- Exact full-attendance/full-cast selected-path estimate: **72,078 / 72,157 / 72,271** shortest/representative/longest words. The shortest clears the 72,000-word floor by 78 words (about five hours at 240 WPM). This is not measured playtime or a typical-route prediction.
-- Six existing scenes were deepened (C2-23, C2-49, C2-73, C2-78, C2-79 and C2-80). No new scene, major choice, flag, schedule or gameplay system was added. The route-count test now guards the approved five-to-six-hour editorial range.
-- Chapter One PR #371 remains open/draft/unmerged at head `7cfd4c18a1096bdd556bff64a4e8459b5af8163d`; Verify game **#52651613199 passed** with **928/928 tests** and **273/273 scenes reachable**.
+- PR #283 is **open, draft and unmerged** on `avi/chapter-two-mainline-expansion-1`. Current branch head: `4be34d9b135bf65f61f777612583df01b56bdbe2`. Verify game **#52814409003 passed** on this exact head: **732/732 tests**, story/relationship validation, TypeScript checking and Vite production build. This head adds only `tests/chapter-two-voice.test.mjs`; no story content, route, choice, flag or schedule changed.
+- The new Chapter Two voice guard checks all **63 screenplay entries** (61 required plus optional C2-41/C2-63) for Kannada Unicode and non-preferred spellings/phonetic English loanwords against the shared Kannada-English voice guide. Both new tests pass.
+- **61/61 required Chapter Two entries are connected to runtime.** C2-79's named-neighbour exchange is not counted as an attended scene because none of those three residents is scheduled at Corner Café on Sunday morning; the Nikhil-only visit is the valid route.
+- Exact full-attendance/full-cast selected-path estimate, unchanged by the test-only commit: **72,072 / 72,151 / 72,265** shortest/representative/longest words across 61 required entries and seven major choices. The shortest clears the 72,000-word floor by 72 words. At 240 WPM this is approximately five hours of selected screenplay text; it is not measured playtime or a typical-route prediction.
+- Six existing scenes were deepened (C2-23, C2-49, C2-73, C2-78, C2-79 and C2-80). No new scene, major choice, flag, schedule or gameplay system was added. The route-count test guards the approved editorial range.
+- Chapter One PR #371 remains open/draft/unmerged at head `a9ab9d3adffd85ffef73472ecdb4271f31967214`; Verify game **#52812352061 passed** with **946/946 tests** and **273/273 scenes reachable**, including TypeScript checking and production build.
 - Remaining gates are a combined continuity and route-accessibility review, a timed story-only playthrough, and fluent native-speaker review of Romanised Kannada. No Android-device test or APK build is claimed.
-- Main is at `973dd4ccb005f84ddb4eb9048e0f192420af852a`. PR #283 is 259 commits behind main and divergent; PR #371 is 11 commits behind main and clean. Do not rebase or merge either PR. Once #371 is merged, merge current main into #283 with a normal two-parent merge commit, preserving both chapters, then run fresh verification.
+- Main is at `973dd4ccb005f84ddb4eb9048e0f192420af852a`. PR #283 remains divergent and behind main; PR #371 is also unmerged. Do not rebase or merge either PR. Once #371 is merged by the repository owner, merge current main into #283 with a normal two-parent merge commit, preserving both chapters, then run fresh verification.
 - Do not begin Chapter Three or free-roam/gameplay integration until the two-chapter story gates are complete.
+
+---
 
 ---
 
