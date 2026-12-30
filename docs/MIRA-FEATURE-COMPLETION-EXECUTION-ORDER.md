@@ -1010,7 +1010,7 @@ The earlier public-place branches #261–#266 and the older #211 freelance proto
 - Phase 3 bullets 1, 4, 5, 6 and 7 are integrated on current main and covered by the relevant module/UI regression suites. The current-main Verify run #52665448136 passed.
 - Bullet 2 (repeat-visit behaviour, stock/restocking, opening hours, regulars, crowds and callbacks) has a remaining festival/retention acceptance slice. Existing regular hours, stock, crowds and callbacks are on main, but festival-specific extended hours and robust save retention of public-place visit counters/callback markers are not yet integrated.
 - Bullet 3 (outdoor destinations and interactions) has an outstanding save-retention acceptance slice: current main records six location-specific outdoor observations, but those flags are not yet preserved beyond the generic 500-flag cap. Draft PR #419 adds bounded retention and exact-head Verify passed.
-- The four current-main-based draft candidates below address that remaining bullet. All four are based on main SHA 973dd4ccb005f84ddb4eb9048e0f192420af852a, are open/draft/mergeable, and passed exact-head Verify. They remain unmerged for Avi's review.
+- The six current-main-based draft candidates below address the remaining Phase 3 acceptance slices. All six are based on main SHA 973dd4ccb005f84ddb4eb9048e0f192420af852a, are open/draft/mergeable, and passed exact-head Verify. They remain unmerged for Avi's review. No submitted reviews or inline review threads are present on #415–#420 at the latest refresh.
 
 
 
@@ -1030,4 +1030,4 @@ These are Phase 3 public-place/event consistency slices, not Phase 6 work. Their
 
 ### Next phase
 
-Phase 1 and Phase 2 exit criteria are met on current main. Phase 3 is active. Continue with the four current-main-based draft candidates above, beginning with the festival-hours slice and reconciling overlapping changes serially. After Avi review/approval, integrate only through the approved process and rerun exact-head Verify. Do not revive #261–#266 or #211. Avi retains all review and merge authority.
+Phase 1 and Phase 2 exit criteria are met on current main. Phase 3 is active. Continue with the six current-main-based draft candidates above in this controlled review sequence: #415 → #417 → #420 → #416 → #418 → #419. All six currently have passing exact-head Verify runs but no Avi review/approval; do not merge or independently integrate them. While awaiting review, no distinct non-overlapping Phase 3 implementation slice has been identified: the remaining acceptance gaps are represented by these candidates, and further work in their shared files would duplicate or conflict with pending review. Do not revive #261–#266 or #211. Avi retains all review and merge authority.
