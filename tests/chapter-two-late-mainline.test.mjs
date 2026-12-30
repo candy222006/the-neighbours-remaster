@@ -1,0 +1,95 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import ts from 'typescript';
+
+async function loadModule(path) {
+  const source = await readFile(new URL('../' + path, import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  return import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+}
+
+async function loadModuleGraph(path, cache = new Map()) {
+  async function compile(moduleUrl) {
+    if (cache.has(moduleUrl.href)) return cache.get(moduleUrl.href);
+    const pending = (async () => {
+      const source = await readFile(moduleUrl, 'utf8');
+      let javascript = ts.transpileModule(source, {
+        compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+      }).outputText;
+      const imports = [...javascript.matchAll(/from\s+(['"])(\.[^'"]+)\1/g)];
+      for (const match of imports) {
+        const childUrl = new URL(match[2].endsWith('.ts') ? match[2] : match[2] + '.ts', moduleUrl);
+        const childDataUrl = await compile(childUrl);
+        javascript = javascript.replace(match[0], 'from ' + JSON.stringify(childDataUrl));
+      }
+      return 'data:text/javascript;base64,' + Buffer.from(javascript).toString('base64');
+    })();
+    cache.set(moduleUrl.href, pending);
+    return pending;
+  }
+  return import(await compile(new URL('../' + path, import.meta.url)));
+}
+
+test('C2-64 is a one-off night scene with Ajja and Ajji present, without summoning neighbours', async () => {
+  const story = await loadModule('src/story/chapter-two-late-mainline.ts');
+  const event = story.getChapterTwoLaneWithoutLightsEvent(16, 3, 'home', [], ['ajja', 'ajji']);
+  assert.ok(event);
+  assert.equal(event.id, 'c2-64-lane-without-lights');
+  assert.equal(event.completeFlag, 'c2-64-complete');
+  assert.match(event.text, /The fan stops first/);
+  assert.match(event.text, /Ajji looks towards the ceiling/);
+  assert.match(event.text, /Ajja reaches for the small rechargeable lamp/);
+  assert.match(event.text, /The power cut has not changed anyone's plans/);
+  assert.doesNotMatch(event.text, /Deepa checks|Kiran checks|Kabir stands|Meera:|Ananya:|Devika:/);
+  assert.equal(story.getChapterTwoLaneWithoutLightsEvent(16, 3, 'home', [], ['ajja']), null);
+  assert.equal(story.getChapterTwoLaneWithoutLightsEvent(16, 2, 'home', [], ['ajja', 'ajji']), null);
+  assert.equal(story.getChapterTwoLaneWithoutLightsEvent(16, 3, 'home', ['c2-64-complete'], ['ajja', 'ajji']), null);
+});
+
+test('the existing schedule places both grandparents at home on Wednesday night', async () => {
+  const world = await loadModuleGraph('src/world/daily-loop.ts');
+  const people = world.peopleAt('WEDNESDAY', 'NIGHT', 'home', [], 16);
+  assert.ok(people.some(person => person.id === 'ajja'));
+  assert.ok(people.some(person => person.id === 'ajji'));
+  assert.equal(world.peopleAt('WEDNESDAY', 'NIGHT', 'lane', [], 16).length, 0);
+});
+
+test('C2-68 follows Isha’s completed arc in her existing Thursday-afternoon home window', async () => {
+  const story = await loadModule('src/story/chapter-two-late-mainline.ts');
+  const flags = ['met-isha', 'isha-arc-3-complete'];
+  const event = story.getChapterTwoIshaVersionEvent(17, 1, 'shetty-home', flags, true);
+  assert.ok(event);
+  assert.equal(event.id, 'c2-68-version-she-sent');
+  assert.equal(event.completeFlag, 'c2-68-complete');
+  assert.match(event.text, /I sent one/);
+  assert.match(event.text, /the revised version to the classmate/);
+  assert.match(event.text, /I wanted to notice the pause/);
+  assert.match(event.text, /The decision is hers to settle/);
+  assert.equal(event.choices.length, 1);
+  assert.equal(story.getChapterTwoIshaVersionEvent(17, 1, 'shetty-home', ['isha-arc-3-complete'], true), null);
+  assert.equal(story.getChapterTwoIshaVersionEvent(17, 1, 'shetty-home', ['met-isha'], true), null);
+  assert.equal(story.getChapterTwoIshaVersionEvent(17, 1, 'shetty-home', flags, false), null);
+  assert.equal(story.getChapterTwoIshaVersionEvent(17, 2, 'shetty-home', flags, true), null);
+});
+
+test('the existing schedule places Isha at Shetty home on Thursday afternoon', async () => {
+  const world = await loadModuleGraph('src/world/daily-loop.ts');
+  const people = world.peopleAt('THURSDAY', 'AFTERNOON', 'shetty-home', ['met-isha'], 17);
+  assert.ok(people.some(person => person.id === 'isha-shetty' && person.status === 'around'));
+});
+
+test('C2-64 and C2-68 are integrated into free-roam with attendance-gated close callbacks', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const close = await readFile(new URL('../src/story/chapter-two-close.ts', import.meta.url), 'utf8');
+  assert.match(main, /getChapterTwoLaneWithoutLightsEvent/);
+  assert.match(main, /getChapterTwoIshaVersionEvent/);
+  assert.match(main, /openPersonalActivity\(chapterTwoLaneWithoutLights, false\)/);
+  assert.match(main, /openPersonalActivity\(chapterTwoIshaVersion, true\)/);
+  assert.match(main, /c2-64-missed/);
+  assert.match(main, /c2-68-missed/);
+  assert.match(close, /c2-64-complete/);
+  assert.match(close, /c2-68-complete/);
+});

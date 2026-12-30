@@ -2528,3 +2528,10 @@ The prior third-week extension was not approved for Version 1 and is superseded.
 ## C2-71 two-week follow-through correction — 30 December 2026
 
 C2-71 remains Sunday 28 June evening, immediately after C2-66's first follow-through. Its role is now a brief resident check-in on the first ordinary use, not a review after another week. The temporary arrangement remains provisional, no permanent decision is made, and resident attendance remains gated. References to an additional week in older expansion notes are superseded.
+
+
+## C2-64 and C2-68 runtime integration — 30 December 2026
+
+C2-64 now plays as a non-time-consuming Wednesday-night scene at the grandparents' home, requiring Ajja and Ajji to be present. The current schedule has no named neighbours naturally outside on that night, so the runtime uses the Candy/Ajja/Ajji path and does not summon residents from their homes.
+
+C2-68 now plays Thursday afternoon at Shetty home only when Isha is already known, her existing three-stage arc is complete and she is naturally present. It preserves the authored classmate-feedback sequence and leaves the composition decision with Isha. Both scenes add attendance-gated C2-14 callbacks; no new choice, schedule, character or gameplay system is introduced.

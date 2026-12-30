@@ -31,6 +31,14 @@ function sharedSpaceReflection(flags: string[]): string {
 function personalCallbacks(flags: string[]): string[] {
   const notes: string[] = [];
 
+  if (has(flags, 'c2-64-complete')) {
+    notes.push('A brief power cut brought a few ordinary sounds and lights from the neighbouring homes into view. It passed without becoming an emergency, a meeting or a new responsibility.');
+  }
+
+  if (has(flags, 'c2-68-complete')) {
+    notes.push('Isha chose the revised version of her composition after hearing what her classmate noticed. The feedback helped her think; it did not make the decision for her.');
+  }
+
   if (has(flags, 'c2-66-complete')) {
     notes.push('I saw the first follow-through at the square. It began only the limited next step the residents had chosen; it did not turn the temporary arrangement into a permanent decision or a responsibility for me.');
   }

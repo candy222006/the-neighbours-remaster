@@ -19,6 +19,7 @@ import { getChapterTwoCloseEvent } from './story/chapter-two-close';
 import { getChapterTwoFinalSceneEvent } from './story/chapter-two-final-scene';
 import { getChapterTwoFamilyMidpointEvent } from './story/chapter-two-family-midpoint';
 import { getChapterTwoFamilyEveningEvent, getChapterTwoFirstFollowThroughEvent, getChapterTwoTrialConclusionEvent } from './story/chapter-two-shared-space-followthrough';
+import { getChapterTwoIshaVersionEvent, getChapterTwoLaneWithoutLightsEvent } from './story/chapter-two-late-mainline';
 import { getFamilyCallArcEvent } from './story/arcs/family';
 import { getFamilyCheckIns, type FamilyCheckIn, type FamilyCheckInCharacter } from './story/family-checkins';
 import { getDailySocialExchange } from './world/social-dialogue';
@@ -2726,6 +2727,28 @@ function renderDailyLife(): void {
     state.flags.push('c2-71-missed');
     save(true);
   }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex > 16 &&
+    !state.flags.includes('c2-64-complete') &&
+    !state.flags.includes('c2-64-missed')
+  ) {
+    state.flags.push('c2-64-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex >= 17 &&
+    (state.world.dayIndex > 17 || state.world.periodIndex > 1) &&
+    state.flags.includes('met-isha') &&
+    state.flags.includes('isha-arc-3-complete') &&
+    !state.flags.includes('c2-68-complete') &&
+    !state.flags.includes('c2-68-missed')
+  ) {
+    state.flags.push('c2-68-missed');
+    save(true);
+  }
+
 
 
   const chapterTwoClose = getChapterTwoCloseEvent(state.world.dayIndex, state.flags, state.world.periodIndex);
@@ -3079,6 +3102,50 @@ function renderDailyLife(): void {
     cost.textContent = 'DOES NOT ADVANCE TIME';
     storyButton.append(label, detail, cost);
     storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoTrialConclusion.event, false));
+    activities.append(storyButton);
+  }
+
+  const chapterTwoLaneWithoutLights = getChapterTwoLaneWithoutLightsEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags,
+    localPeople.map(person => person.id)
+  );
+  if (chapterTwoLaneWithoutLights) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoLaneWithoutLights.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'A brief power cut changes the rhythm of the lane.';
+    const cost = document.createElement('small');
+    cost.textContent = 'DOES NOT ADVANCE TIME';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoLaneWithoutLights, false));
+    activities.append(storyButton);
+  }
+
+  const chapterTwoIshaVersion = getChapterTwoIshaVersionEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags,
+    localPeople.some(person => person.id === 'isha-shetty' && person.status === 'around')
+  );
+  if (chapterTwoIshaVersion) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoIshaVersion.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'Isha decides which version of her composition she wants to continue.';
+    const cost = document.createElement('small');
+    cost.textContent = 'USES THIS PART OF THE DAY';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoIshaVersion, true));
     activities.append(storyButton);
   }
 

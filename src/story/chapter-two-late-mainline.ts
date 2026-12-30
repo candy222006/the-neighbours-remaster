@@ -1,0 +1,63 @@
+import type { PersonalActivityEvent } from '../world/personal-activities';
+
+const has = (flags: string[], flag: string): boolean => flags.includes(flag);
+
+function storyMoment(
+  id: string,
+  title: string,
+  completeFlag: string,
+  text: string,
+  choiceFlag: string,
+  response: string
+): PersonalActivityEvent {
+  return {
+    id,
+    title,
+    category: 'personal',
+    completeFlag,
+    text,
+    choices: [{ label: 'Continue.', response, flag: choiceFlag }]
+  };
+}
+
+/** C2-64 is a one-off neighbourhood moment; no resident is summoned into the lane. */
+export function getChapterTwoLaneWithoutLightsEvent(
+  dayIndex: number,
+  periodIndex: number,
+  locationId: string,
+  flags: string[],
+  presentPeople: string[]
+): PersonalActivityEvent | null {
+  if (dayIndex !== 16 || periodIndex !== 3 || locationId !== 'home' ||
+      has(flags, 'c2-64-complete') || has(flags, 'c2-64-missed') ||
+      !presentPeople.includes('ajja') || !presentPeople.includes('ajji')) return null;
+  return storyMoment(
+    'c2-64-lane-without-lights',
+    'The lane without lights',
+    'c2-64-complete',
+    "The fan stops first.\n\nI notice because the room becomes quiet in a way it usually isn't. The refrigerator gives a short click, the light above the dining table goes out, and the house settles into the damp evening air.\n\nAjji looks towards the ceiling.\n\nAJJI: Ayyo. Just when I was about to serve.\n\nAjja reaches for the small rechargeable lamp on the shelf. He checks its switch, then places it on the table where the light can reach the kitchen entrance.\n\nAJJA: At least this one was charged.\n\nAJJI: Because I reminded you yesterday.\n\nAJJA: I was going to say that.\n\nShe gives him a look that makes the answer unnecessary.\n\nI check my phone. There is no signal problem and no message explaining the cut. The lane outside is still visible through the open windows, but the usual electric lights have disappeared. A scooter passes slowly at the far end. Someone calls out to ask whether the power has gone in the next house too.\n\nVOICE FROM THE LANE: Current gone?\n\nAJJA: Looks like it.\n\nA reply comes from farther down the road. The outage seems to cover more than one house, but nobody sounds worried. It is an inconvenience, not an emergency.\n\nAjja opens the veranda door wider. The air outside is warmer than the room had been, though a faint breeze moves through the trees. I carry the lamp to the veranda and set it on the low table. The light makes a small circle around the chairs and leaves the garden beyond it in shadow.\n\nAcross the lane, the Shetty house has a rechargeable lantern on its veranda. At the Nayak house, another lamp comes on near the front window.\\n\\nThe darkness makes ordinary sounds travel farther. A gate clicks shut. Someone moves a chair. A pressure pump starts somewhere beyond the lane, then stops. The houses are still separate, each with its own evening, but for a few minutes the verandas are visible to one another.\n\nA bicycle rolls slowly along the lane. The rider has a small light fixed to the handlebar, and someone near a gate lifts a hand to show that the path is clear. They exchange a few words and continue. Nobody calls a meeting or asks who has power. Each house has found a way to finish the evening.\n\nFrom farther down, a radio plays for a moment, then its volume drops as someone turns it down. A pressure cooker whistles in one of the houses, and a woman calls inside to ask whether the food is ready. The answer comes back that it needs a few more minutes. The ordinary sounds have not been replaced by silence; they have simply become easier to hear.\n\nI lean back and look towards the houses. The lane feels wider without the bright windows, though nothing has moved. I can see where one veranda ends and another begins, the small gaps between gates and the leaves hanging over the wall. The darkness has not made the neighbourhood unfamiliar. It has shown me a version of it that is usually covered by the light from inside.\n\nAjja asks whether I want to move my chair closer to the lamp. I say I can see well enough.\n\nAJJA: I wasn't asking about the light. That chair is more comfortable.\n\nI move it a little. He shifts his own chair back to leave room near the table, then returns to watching the lane.\n\nThe conversations are short. Nobody gathers everyone into one group or asks what should be done about the outage. People check that the steps are visible, make room for one another and return to whatever they were doing. A few greetings cross the lane. Someone offers to bring another lamp if a house needs one; the offer is accepted with a thanks, not turned into a rota.\n\nAjji brings a steel tumbler of water to the veranda and places it beside me.\n\nAJJI: Don't sit here and forget to drink.\n\n**CANDY:** I won't.\n\nAJJI: You say that as if I haven't met you.\n\nAjja shifts his chair a little so the lamp lights both seats. He watches the lane for a moment.\n\nAJJA: When I was young, people used to come outside during a power cut. Not every time. Only if the weather was decent.\n\n**CANDY:** And you all talked until it came back?\n\nAJJA: Sometimes. Sometimes everyone complained and went inside again.\n\nHe takes a sip of water.\n\nAJJA: We had fewer things to check on a phone. That doesn't mean every conversation was better.\n\nI laugh. His phone is on the table beside the lamp, unused. The lane carries on around us, with the same small sounds and pauses that had been there before the lights went out.\n\nA little later, the electricity returns. The fan starts with a low mechanical hum. The lights come back in the houses one by one, not all at once. The verandas become ordinary again.\n\nAjji lifts the empty tumbler.\n\nAJJI: Good. Now I can serve dinner properly.\n\nAJJA: The lamp did a good job.\n\nAJJI: The lamp didn't cook anything.\n\nShe goes inside. Ajja follows after folding the newspaper he had brought out. I remain on the veranda for another moment, listening to the fan and the distant sound of a scooter turning into the next lane.\n\nThe power cut has not changed anyone's plans. Nobody has become closer because the lights went out, and nobody has been given a new responsibility. I have simply seen a few minutes of the neighbourhood that usually happen behind lit windows: a family finishing a game, someone choosing not to work, someone trying to read, someone waiting for dinner.\n\nWhen I go inside, the lamp is still on the table. Ajji tells me to switch it off before I forget. I do.",
+    'c2-64-power-cut-seen',
+    'The power returns. The lane goes back to its ordinary evening, and nobody has been given a new task or responsibility.'
+  );
+}
+
+/** C2-68 follows Isha's completed three-stage arc in her established Thursday window. */
+export function getChapterTwoIshaVersionEvent(
+  dayIndex: number,
+  periodIndex: number,
+  locationId: string,
+  flags: string[],
+  ishaPresent: boolean
+): PersonalActivityEvent | null {
+  if (dayIndex !== 17 || periodIndex !== 1 || locationId !== 'shetty-home' ||
+      !has(flags, 'met-isha') || !has(flags, 'isha-arc-3-complete') ||
+      !ishaPresent || has(flags, 'c2-68-complete') || has(flags, 'c2-68-missed')) return null;
+  return storyMoment(
+    'c2-68-version-she-sent',
+    'The version she sent',
+    'c2-68-complete',
+    "Isha has the same three prints on the table, but they are no longer spread out in a row. One is in a clear sleeve, another is folded beneath a notebook, and the third has a small pencil mark near the edge.\n\nShe notices me looking.\n\nISHA: I sent one.\n\nI ask whether she means the assignment.\n\nISHA: Not the final submission. I sent the revised version to the classmate I mentioned. I wanted to know what they saw before I explained it.\n\nShe opens the image on her phone. The roofline is still there, but the rain marks have more space between them. The gap she was testing is visible now, and the heading no longer presses against the edge.\n\nISHA: They said it looked like the rain had stopped for a second. Then they asked whether I meant it to start again.\n\nShe smiles at the question.\n\nISHA: That's close enough. I didn't need them to guess the exact idea. I wanted them to notice the pause.\n\nThe classmate also thought the bottom of the page was too empty. Isha says she considered filling it with a few more marks, then decided not to. The empty space is doing something; adding detail just because it is available would make the page busier without making the idea clearer.\n\nCANDY: So you're keeping it?\n\nISHA: I'm keeping this version. I might still change the spacing before I submit it, but I'm not going back to the first one just because it looks more balanced.\n\nShe puts the phone beside the prints. The decision sounds small, but she has spent several days comparing versions and asking what each one actually communicates. She is not trying to make the page perfect. She is trying to make it behave the way she intended.\n\nI ask whether she wants to show me the other version.\n\nISHA: You can look. But don't pick one for me.\n\nShe slides the folded print across the table. It has the same roofline, but the marks are arranged in a neat row. It is easier to understand at first glance, though the pause has almost disappeared.\n\nCANDY: This one feels more finished.\n\nISHA: It does. That's why I liked it first.\n\nShe puts the two prints beside each other. The cleaner version has a stronger shape, but the revised one leaves a little uncertainty. She says she used to think that uncertainty meant the design was unfinished. Now she is less sure. Sometimes a page needs a quiet part that does not explain itself immediately.\n\nHer phone lights up again. The classmate has sent a second message, asking whether the marks are meant to be raindrops or commas. Isha reads it, then laughs.\n\nISHA: Good. They are still looking at it.\n\nShe does not answer immediately. She wants to decide whether the ambiguity is useful or merely confusing. The question is hers to settle; the classmate's response is information, not a vote.\n\nShe types a reply, deletes it, then tries again. The first version explains what the marks are meant to represent. The second asks the classmate what they noticed before reading the explanation. She sends the second one. It is a better test of the page, and it does not require her to defend the design before she has decided what she wants it to say.\n\nISHA: I don't mind if they read it differently. I just want to know whether the page gives them something to look at.\n\nShe says that in college, feedback can sometimes feel like a list of corrections. She is trying to separate a useful question from a suggestion that would simply make the page look more conventional. The classmate has not told her what to submit. Isha is still deciding what she wants the composition to do.\n\nCANDY: Are you going to explain it?\n\nISHA: Not yet. If I explain it now, I won't know whether the page can hold the idea on its own.\n\nShe writes the question in the margin of her notebook: “Does the pause read before the explanation?” Under it, she adds a second line: “If not, is that a problem?”\n\nI ask whether the assignment is due soon.\n\nISHA: Not tomorrow. I have time to look at it again. I don't want to keep changing it just because I can.\n\nShe puts the clearer version into the sleeve and leaves the revised one on the table. The choice is not a declaration that one is objectively better. It is the version she wants to continue with.\n\nA message arrives from Tara. It is a photograph of a music notebook with a line crossed out and rewritten. Tara says she has finally stopped changing the same section. Isha replies that she has also stopped, at least until tomorrow. Neither asks the other to judge the work. They exchange a couple of teasing messages and put their phones away.\n\nIsha gathers the remaining prints and places them in a folder. The page is not connected to the neighbourhood notice, and she has not decided whether to use it in a portfolio. She has simply chosen the version she wants to keep working on.\n\nISHA: I think I know what I'm sending now. I'll look at it once more when I have fresh eyes.\n\nShe closes the folder. There is no deadline announcement or dramatic sense of completion. The work has moved forward because she made a decision, not because somebody else told her which version to choose.",
+    'c2-68-version-kept',
+    'Isha keeps the revised composition because it communicates the pause she intended. The classmate's response remains feedback, not a vote.'
+  );
+}
