@@ -1,4 +1,5 @@
 import type { LocationId } from '../story/types';
+import { getFestivalsForDayIndex } from './calendar';
 import { isKnownTownLocation } from './places';
 
 export const WORLD_DAYS = ['MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY', 'FRIDAY', 'SATURDAY', 'SUNDAY'] as const;
@@ -235,11 +236,16 @@ const PUBLIC_PLACE_ACTIVITY_IDS: Partial<Record<LocationId, string>> = {
  * cannot drift away from the periods in which the business is actually visitable.
  * Returns null for homes and open-air locations that are not businesses.
  */
-export function isPublicPlaceOpen(locationId: LocationId, period: WorldPeriod): boolean | null {
+export function isPublicPlaceOpen(locationId: LocationId, period: WorldPeriod, dayIndex?: number): boolean | null {
   const activityId = PUBLIC_PLACE_ACTIVITY_IDS[locationId];
   if (!activityId) return null;
   const activity = WORLD_ACTIVITIES.find(candidate => candidate.id === activityId);
-  return activity ? activity.periods.includes(period) : null;
+  if (!activity) return false;
+  if (activity.periods.includes(period)) return true;
+  if (dayIndex === undefined) return false;
+  return getFestivalsForDayIndex(dayIndex).some(festival =>
+    festival.locationId === locationId && festival.extendedPeriods?.includes(period)
+  );
 }
 
 export function activitiesAt(locationId: LocationId, period: WorldPeriod, flags: string[], day?: WorldDay, dayIndex?: number): DailyActivity[] {
