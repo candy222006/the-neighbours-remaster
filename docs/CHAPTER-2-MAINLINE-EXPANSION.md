@@ -2523,3 +2523,8 @@ The 61 required Chapter Two screenplay entries remain in scope; the date boundar
 ## V1 two-week chronology correction — 30 December 2026
 
 The prior third-week extension was not approved for Version 1 and is superseded. The canonical campaign window is Monday 15 June through Sunday 28 June 2026; C2-14 closes on Monday 29 June. The current screenplay and route matrix have been corrected to that boundary. C2-57 is Tuesday 23 June evening, with Nandini's line "just over a week"; C2-66 is Sunday 28 June afternoon; C2-75 and C2-80 remain Monday 22 June; C2-78 is Saturday 27 June afternoon; C2-84 is Sunday 28 June night. Historical expansion notes above must not be treated as current schedule or scope.
+
+
+## C2-71 two-week follow-through correction — 30 December 2026
+
+C2-71 remains Sunday 28 June evening, immediately after C2-66's first follow-through. Its role is now a brief resident check-in on the first ordinary use, not a review after another week. The temporary arrangement remains provisional, no permanent decision is made, and resident attendance remains gated. References to an additional week in older expansion notes are superseded.
