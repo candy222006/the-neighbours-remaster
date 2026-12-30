@@ -1,6 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
+import { readFile, writeFile } from 'node:fs/promises';
+import { spawnSync } from 'node:child_process';
+import ts from 'typescript';
 import ts from 'typescript';
 
 async function loadModule(path) {
@@ -265,4 +267,16 @@ test('C2-69 missed window and C2-14 callback are attendance-gated', async () => 
   const close = await readFile(new URL('../src/story/chapter-two-close.ts', import.meta.url), 'utf8');
   assert.match(main, /c2-69-missed/);
   assert.match(close, /c2-69-complete/);
+});
+
+
+test('diagnostic: late Chapter Two module transpiles to valid JavaScript', async () => {
+  const source = await readFile(new URL('../src/story/chapter-two-late-mainline.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  const path = '/tmp/chapter-two-late-mainline-diagnostic.mjs';
+  await writeFile(path, javascript, 'utf8');
+  const result = spawnSync(process.execPath, ['--check', path], { encoding: 'utf8' });
+  assert.equal(result.status, 0, result.stderr || result.stdout);
 });
