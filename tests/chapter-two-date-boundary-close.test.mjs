@@ -28,18 +28,18 @@ async function loadModuleGraph(path, cache = new Map()) {
 test('C2-14 follows the final Sunday-night C2-84 window, and only once', async () => {
   const close = await loadModuleGraph('src/story/chapter-two-close.ts');
   assert.equal(close.getChapterTwoCloseEvent(20, [], 3), null, 'Sunday 28 June night must remain available for C2-84');
-  assert.equal(close.getChapterTwoCloseEvent(21, []), null, 'the event is only shown after the date-boundary transition is entered');
-  const attended = close.getChapterTwoCloseEvent(22, ['c2-84-complete']);
-  assert.ok(attended, 'C2-14 should follow an attended C2-84 after the final day');
+  const attended = close.getChapterTwoCloseEvent(21, ['c2-84-complete']);
+  assert.ok(attended, 'C2-14 should follow an attended C2-84 on Monday 29 June');
   assert.equal(attended.id, 'chapter-two-date-boundary-close');
   assert.equal(attended.completeFlag, 'chapter-two-complete');
   assert.equal(attended.category, 'personal');
   assert.match(attended.text, /Monday, 29 June/);
   assert.match(attended.text, /The book is on the shelf now/);
-  const missed = close.getChapterTwoCloseEvent(22, []);
+  const missed = close.getChapterTwoCloseEvent(21, []);
   assert.ok(missed, 'a missed C2-84 should still close after Sunday 28 June');
   assert.doesNotMatch(missed.text, /The book is on the shelf now/);
-  assert.equal(close.getChapterTwoCloseEvent(22, ['chapter-two-complete']), null);
+  assert.equal(close.getChapterTwoCloseEvent(21, ['chapter-two-complete']), null);
+
 });
 
 test('C2-43 is the four-choice Devika mainline scene and replaces C2-06/C2-11 duplicates', async () => {
@@ -349,26 +349,26 @@ test('C2-84 is a non-time-consuming final scene with the correct book location',
 
 test('the close reflects the shared-space trial only when Candy completed it', async () => {
   const close = await loadModuleGraph('src/story/chapter-two-close.ts');
-  const attended = close.getChapterTwoCloseEvent(22, ['c2-shared-space-2-complete', 'c2-trial-shade'], 1);
+  const attended = close.getChapterTwoCloseEvent(21, ['c2-shared-space-2-complete', 'c2-trial-shade'], 1);
   assert.match(attended.text, /bench stayed under the tree/);
   assert.doesNotMatch(attended.text, /I missed the conversations about the square/);
 
-  const partial = close.getChapterTwoCloseEvent(22, ['c2-shared-space-1-complete'], 1);
+  const partial = close.getChapterTwoCloseEvent(21, ['c2-shared-space-1-complete'], 1);
   assert.match(partial.text, /I was there for the first conversation/);
   assert.match(partial.text, /I missed the later trial/);
   assert.doesNotMatch(partial.text, /I saw the residents try the layout/);
 
-  const missed = close.getChapterTwoCloseEvent(22, [], 1);
+  const missed = close.getChapterTwoCloseEvent(21, [], 1);
   assert.match(missed.text, /I missed the conversations about the square/);
   assert.doesNotMatch(missed.text, /I saw the residents try the layout/);
 });
 
 test('named personal callbacks appear only when both meeting and supporting arc flags exist', async () => {
   const close = await loadModuleGraph('src/story/chapter-two-close.ts');
-  const noSupport = close.getChapterTwoCloseEvent(22, ['met-meera', 'met-devika', 'met-ananya'], 1);
+  const noSupport = close.getChapterTwoCloseEvent(21, ['met-meera', 'met-devika', 'met-ananya'], 1);
   assert.doesNotMatch(noSupport.text, /Meera|Devika|Ananya/);
 
-  const supported = close.getChapterTwoCloseEvent(22, [
+  const supported = close.getChapterTwoCloseEvent(21, [
     'met-meera', 'meera-arc-consent-first',
     'met-devika', 'c2-devika-agreement-complete',
     'met-ananya', 'ananya-arc-1-complete'
@@ -380,7 +380,7 @@ test('named personal callbacks appear only when both meeting and supporting arc 
 
 test('C2-14 is a non-NPC, no-extra-time personal journal event', async () => {
   const close = await loadModuleGraph('src/story/chapter-two-close.ts');
-  const event = close.getChapterTwoCloseEvent(22, [], 1);
+  const event = close.getChapterTwoCloseEvent(21, [], 1);
   assert.equal(event.choices.length, 1);
   assert.equal(event.choices[0].flag, 'chapter-two-close-acknowledged');
   assert.equal('speaker' in event, false);
