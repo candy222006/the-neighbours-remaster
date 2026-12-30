@@ -346,7 +346,8 @@ test("C2-50 connects Ajji's shared market outing without consuming her optional 
   const ajjiArcStillAvailable = grandparents.getAjjiArcEvent("TUESDAY", "AFTERNOON", "market", ["c2-50-complete", "visited-market"]);
   assert.equal(ajjiArcStillAvailable.id, "ajji-arc-cuttings");
   const resolver = await readFile(new URL("../src/story/arcs/index.ts", import.meta.url), "utf8");
-  assert.ok(resolver.indexOf("?? getChapterTwoEarlyMainlineEvent") < resolver.indexOf("?? getGrandparentCharacterArcEvent"));
+  assert.ok(resolver.indexOf("const earlyMainlineEvent = getChapterTwoEarlyMainlineEvent") < resolver.indexOf("const grandparentEvent = getGrandparentCharacterArcEvent"),
+    "scheduled Chapter Two mainline scenes take priority over optional grandparent arcs in shared windows");
 });
 
 test("C2-52 connects Nikhil's first café visit using only existing discovery and conversation flags", async () => {
