@@ -531,6 +531,7 @@ function renderPhoneHome(): void {
 }
 
 function renderPhoneGames(container: HTMLElement): void {
+  container.classList.remove('is-phone-game-active');
   if (activeBattleSurface === 'phone') stopBattleArena();
   if (activeTideboundSurface === 'phone' && tideboundStop) { tideboundStop(); tideboundStop = null; }
   container.innerHTML = '';
@@ -4788,6 +4789,7 @@ function renderComputerAdventure(container: HTMLElement, surface: 'computer' | '
   };
 
   const startLevel = (levelId: number): void => {
+    if (surface === 'phone') container.classList.add('is-phone-game-active');
     state.flags = setTideboundLastLevel(state.flags, levelId);
     save(true);
     renderRun(levelId);
@@ -4973,6 +4975,7 @@ function renderComputerAdventure(container: HTMLElement, surface: 'computer' | '
 
 function renderBattleArena(container: HTMLElement, desktop: boolean): void {
   stopBattleArena();
+  if (!desktop) container.classList.add('is-phone-game-active');
   activeBattleSurface = desktop ? 'computer' : 'phone';
   battleState = createBattleState((Date.now() ^ Math.floor(Math.random()*100000)) >>> 0);
   battleCompletionRecorded = false;
@@ -5355,7 +5358,10 @@ function renderComputerHarbour(container: HTMLElement, surface: 'computer' | 'ph
     save(true);
   };
 
-  if (surface === 'phone') container.innerHTML = '';
+  if (surface === 'phone') {
+    container.classList.add('is-phone-game-active');
+    container.innerHTML = '';
+  }
 
   if (surface === 'phone') {
     const back = document.createElement('button');
