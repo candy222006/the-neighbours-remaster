@@ -646,19 +646,19 @@ export function getChapterTwoEarlyMainlineEvent(
     ].filter(Boolean);
     const introductionEffects: CharacterArcEvent['choices'][number]['effects'] = [
       ...(!kavithaKnown ? [{
-        character: 'kavitha-nayak',
+        character: 'kavitha-nayak' as const,
         changes: { familiarity: 1, respect: 1 },
         memory: 'Candy met Kavitha at the Nayak home and heard how she balances teaching with family time.'
       }] : []),
       ...(!sandeepKnown ? [{
-        character: 'sandeep-nayak',
+        character: 'sandeep-nayak' as const,
         changes: { familiarity: 1, respect: 1 },
         memory: 'Candy met Sandeep at the Nayak home and heard how he adjusts work plans when conditions change.'
       }] : [])
     ];
     return {
       id: 'c2-45-nayak-availability',
-      character: 'sandeep-nayak',
+      character: 'sandeep-nayak' as const,
       speaker: 'Narration',
       title: 'The time they can actually give',
       locationId: 'nayak-home',
@@ -874,14 +874,14 @@ export function getChapterTwoEarlyMainlineEvent(
     const introductionEffects = has(flags, 'met-kiran-shetty')
       ? []
       : [{
-          character: 'kiran-shetty',
+          character: 'kiran-shetty' as const,
           changes: { familiarity: 1, respect: 1 },
           memory: 'Candy met Kiran while he was explaining the limits of what a photograph can establish about a site.',
           flag: 'met-kiran-shetty'
         }];
     return {
       id: 'c2-44-kiran-professional-boundary',
-      character: 'kiran-shetty',
+      character: 'kiran-shetty' as const,
       speaker: 'Narration',
       title: 'A professional answer has edges',
       locationId: 'shetty-home',
@@ -931,14 +931,14 @@ export function getChapterTwoEarlyMainlineEvent(
     const introductionEffects = has(flags, 'met-kiran-shetty')
       ? []
       : [{
-          character: 'kiran-shetty',
+          character: 'kiran-shetty' as const,
           changes: { familiarity: 1, respect: 1 },
           memory: 'Candy met Kiran while discussing a photograph of an uneven paving stone without inventing a cause or a repair.',
           flag: 'met-kiran-shetty'
         }];
     return {
       id: 'c2-21-kiran-report-boundary',
-      character: 'kiran-shetty',
+      character: 'kiran-shetty' as const,
       speaker: 'Narration',
       title: 'The work that cannot be promised',
       locationId: 'shetty-home',

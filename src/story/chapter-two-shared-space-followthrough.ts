@@ -250,14 +250,6 @@ export function getChapterTwoFamilyEveningEvent(
 }
 
 
-const conclusionLines: Record<EligibleResident, string> = {
-  ananya: 'Ananya says the arrangement has had enough ordinary use to keep it for now, but not enough to call it finished. She does not want to adjust it every time someone notices a small difference.',
-  meera: 'Meera says her photographs show a few different hours, but cannot tell them how everyone felt. She is willing to keep them as a dated record, not proof of agreement.',
-  devika: 'Devika says the note can describe what is being kept for now without promising a permanent rule or another meeting.',
-  'kiran-shetty': 'Kiran keeps the paving report separate. The layout discussion cannot claim that an inspection or repair has taken place.',
-  'deepa-shetty': 'Deepa says the open patch is useful because it has not been assigned to one group or one purpose.'
-};
-
 /** C2-71 closes the shared-space thread without inventing resident attendance or consensus. */
 export function getChapterTwoTrialConclusionEvent(
   dayIndex: number,
