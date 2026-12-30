@@ -1,3 +1,14 @@
+## C2-15 / C2-17 / C2-19 early-scene runtime integration — 30 December 2026
+
+- **C2-15 — Monday 15 June, morning, grandparents' home:** the event requires Ajja's scheduled presence. It carries Candy's observation and Ajja's own routine without claiming Ajja witnessed the same incident or making him responsible for inspection. The lake-walk invitation remains optional.
+- **C2-17 — Wednesday 17 June, morning, green path:** the event requires Meera's scheduled presence. If `met-meera` is absent, the scene uses the first-meeting introduction and records the existing acquaintance flag/memory; otherwise it uses the already-known greeting. The generic Meera first-meeting/arc event is reserved away from this one window so it cannot pre-empt C2-17. If Meera is not present, the scene does not become a Candy-only fallback.
+- **C2-19 — Friday 19 June, morning, Ananya's home:** the event requires the existing `met-ananya` flag and Ananya's scheduled presence. If either condition is absent, the private home scene is skipped; no drawing or private work is exposed.
+- All three use a single linear continuation control. They add no major player choice, persistent task, schedule or new system.
+- Verify game **#3732 passed** on exact source/test head `51c30d9287cc895a0b493cb010bb2005e3c04bd5`: **627/627 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3732](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52653487297).
+- This supersedes the previous seven-of-61 runtime inventory: three additional required entries are now connected. The full Chapter Two route remains incomplete and has not been playtested.
+
+---
+
 ## C2-20 / C2-62 / C2-78 / C2-84 runtime integration — 30 December 2026
 
 - C2-20, **The road in Kabir's model**, is available at the Shetty home on Wednesday 24 June evening. It requires Kabir and Kiran to be around, introduces either when needed, records their existing meeting flags and closes the superseded Kabir arc-two stage. If missed, a one-time C2-20-missed state suppresses the stale Kabir arc until the C2-78 recovery.
