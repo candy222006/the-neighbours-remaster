@@ -810,7 +810,7 @@ export function getChapterTwoEarlyMainlineEvent(
     const opening = has(flags, 'met-deepa-shetty')
       ? ''
       : 'Deepa looks up from the two pots. “I’m Deepa, Isha and Kabir’s mother. We’ve seen each other around, but I don’t think we’ve properly met.” I introduce myself.';
-    const introductionEffects = has(flags, 'met-deepa-shetty')
+    const introductionEffects: CharacterArcEvent['choices'][number]['effects'] = has(flags, 'met-deepa-shetty')
       ? []
       : [{
           character: 'deepa-shetty',
