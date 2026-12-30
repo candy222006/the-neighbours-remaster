@@ -1,3 +1,13 @@
+## Isha callback window and exact-head verification — 31 December 2026
+
+- The optional Isha print-test callback now resolves on **Saturday morning from world Week Four onward**, after `met-isha` and `isha-arc-3-complete`. The Week Three Saturday-morning window remains reserved for C2-60 coursework.
+- The callback uses Isha's existing Shetty-home availability. It does not create a new schedule, flag, scene, choice or relationship system.
+- Updated regression coverage checks the Week Four Saturday window, its real resident presence, one-time completion and integrated resolver order. The shared-space continuation and date-boundary tests now expect the same window.
+- Verify game **#52833538914 passed** on exact head `c8fb384b4a60e40f829cc933ca6b1f8a7a5f4774`: **744/744 tests**, story/relationship validation, TypeScript checking and Vite production build. The selected-path parser returned **72,067 / 72,146 / 72,260** shortest/representative/longest under full-attendance/full-cast assumptions. This is an editorial route estimate, not measured playtime.
+- PR #283 remains open, draft and unmerged. The runtime-connection inventory is not a manual route-playthrough claim.
+
+---
+
 ## Latest runtime crosswalk — Chapter Two scene connections — 31 December 2026
 
 The following **61 required screenplay entries are connected to runtime** (C2-01, C2-12 and C2-14 use their dedicated story/close handlers rather than ordinary resident-scene modules): **C2-01, C2-12, C2-14, C2-15, C2-16, C2-17, C2-19, C2-20, C2-21, C2-22, C2-23, C2-24, C2-25, C2-26, C2-28, C2-29, C2-32, C2-36, C2-37, C2-42, C2-43, C2-44, C2-45, C2-46, C2-47, C2-48, C2-49, C2-50, C2-51, C2-52, C2-53, C2-54, C2-55, C2-56, C2-57, C2-58, C2-59, C2-60, C2-61, C2-62, C2-64, C2-65, C2-66, C2-67, C2-68, C2-69, C2-70, C2-71, C2-72, C2-73, C2-74, C2-75, C2-76, C2-77, C2-78, C2-79, C2-80, C2-81, C2-82, C2-83 and C2-84**.
