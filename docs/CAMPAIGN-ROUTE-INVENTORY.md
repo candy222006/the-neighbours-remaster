@@ -1,3 +1,17 @@
+## Latest Chapter Two story verification — 31 December 2026
+
+PR #283 remains **open, draft and unmerged** on `avi/chapter-two-mainline-expansion-1`, exact source/test head `c8fb384b4a60e40f829cc933ca6b1f8a7a5f4774`. Verify game **#52833538914 passed** with **744/744 tests**, story/relationship validation, TypeScript checking and Vite production build.
+
+The selected-path parser in that exact run reports **72,067 shortest / 72,146 representative / 72,260 longest** player-facing words across 61 required entries and seven major choices under full-attendance/full-cast assumptions. The shortest clears the 72,000-word editorial floor by 67 words. These are selected-path text estimates, not measured runtime or a typical-playthrough prediction.
+
+The Isha optional print-test callback is scheduled Saturday morning from world Week Four onward, after her existing arc reaches stage three. The Week Three Saturday-morning window remains C2-60 coursework. The change adds no new scene, choice, flag or schedule.
+
+Chapter One PR #371 remains **open, draft and unmerged** at `e6fc9cb2418ca01695a6c26951c9fb94d1cba0e5`; Verify game **#52820848698 passed** on that exact head with **947/947 tests**, story-graph lint, asset-manifest validation, story/relationship validation, TypeScript, production build and production-bundle tooling check.
+
+No timed story-only playthrough, fluent native-speaker review, Android-device test or APK build is claimed. No merge/rebase, Chapter Three, gameplay integration or environment-asset work is authorised by this checkpoint.
+
+---
+
 ## Latest Chapter Two verification checkpoint — 30 December 2026
 
 PR #283 remains **open, draft and unmerged** on `avi/chapter-two-mainline-expansion-1`, source/test head `e82ce7458e00e5ff427023b97326e9193a48ffcc`. Verify game **#52803258334 passed** on that exact head: **730/730 tests**, story/relationship validation, TypeScript checking and Vite production build.
