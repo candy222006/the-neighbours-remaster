@@ -547,12 +547,6 @@ button:focus-visible, select:focus-visible {
 #phone-games-content.is-phone-game-active .tidebound-back { min-height: 34px; padding: 6px 8px; font-size: 8px; }
 
 
-/* Android integration: the mobile stylesheet is loaded after the base stylesheet.
-   Reassert the native hidden contract after all component display rules. */
-[hidden] {
-  display: none !important;
-}
-
 /* Device shells own the viewport. Only their active content panes may scroll. */
 @media (orientation: landscape) and (max-height: 600px) {
   .modal {
@@ -740,4 +734,10 @@ button:focus-visible, select:focus-visible {
     margin-top: 4px;
     font-size: 7px;
   }
+}
+
+
+/* Final cascade guard: hidden screens must stay hidden after every mobile override. */
+[hidden] {
+  display: none !important;
 }
