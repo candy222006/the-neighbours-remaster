@@ -1,31 +1,29 @@
 # Current handoff — 30 December 2026
 
 ## Active task
-Development-workflow upgrade implemented on `avi/development-workflow-upgrade`.
+Version 1 environment asset inventory prepared on `avi/v1-environment-asset-inventory`.
 
 ## Exact repository state
-- Base: `main` at `d7bab6e959948b33e51046a4e3594e498b07b05b`.
-- Last fully verified implementation/documentation head: `082f39d492e0fc0ac98d83181b45012e95554e0a`.
-- Draft PR #401: https://github.com/candy222006/the-neighbours-remaster/pull/401
+- Base: `main` at `973dd4ccb005f84ddb4eb9048e0f192420af852a`.
+- Current branch: `avi/v1-environment-asset-inventory` at `4ba3154d5887224756d5ff9417018dcf67b8eda2`.
+- Draft PR: not opened yet.
 
 ## Completed
-- Three-strike stop-and-wait rule, one-task commits, multi-file planning, pre-merge backup/save compatibility checks and short handoff rules documented.
-- Previous long handoff preserved in `CHATGPT-HANDOFF-ARCHIVE-2026-12-30.md`.
-- Chapter One graph linter: **274/274 scenes reachable**, zero external roots, one intentional terminal scene; broken destinations and unresolved/contradictory flag gates fail CI.
-- F2 development-only Dev Drawer: scene jump, day/period, relationship dimensions and story-flag inspection/editing.
-- Sandbox uses a cloned in-memory state; save/settings writes are suppressed; closing restores original state. It refuses to open during active cutscenes/typewriter dialogue.
-- Asset manifest covers public runtime assets and imported character portraits; missing imports require a reasoned deferred-reference allowlist. Single-file WebP helper never overwrites source art; no conversion was run.
-- Android WebView smoke-test checklist added; no wrapper or APK/device test exists yet.
+- Added `docs/V1-ENVIRONMENT-ASSET-INVENTORY.md` from written world canon, Chapter One/Two location sources and the current room registries.
+- Covers reusable neighbourhood exteriors, public interiors, all six principal homes, layering/state variants, production order, naming and acceptance gates.
+- Recorded the Chapter Two exact-head parser result from Verify run #52796806307: 70,878 / 70,957 / 71,071 selected-path words under full-attendance assumptions. This is not measured playtime.
+- No artwork was inspected, generated, modified, optimised or integrated. Asset-upload hold remains active.
+- No story source, runtime feature, PR #371 or PR #283 was modified.
 
 ## Verification
-- Verify run #52630483799 passed on exact head `082f39d492e0fc0ac98d83181b45012e95554e0a`: **859/859 tests**, graph lint, asset manifest, TypeScript, production build and production-bundle leak check.
-- Build retains one explicitly deferred still title-background reference; do not substitute unrelated animated art.
-- No Android WebView test or manual Dev Drawer browser session is claimed.
+- Documentation-only change. No test/build run was needed for the inventory content; no CI result is claimed for this branch.
+- Exact-head Chapter Two verification referenced above belongs to PR #283, not this documentation branch.
 
 ## Boundaries
-- Chapter One PR #371 and Chapter Two PR #283 remain untouched, open and draft.
-- Version 1 remains Chapters One and Two only. No story edits, Chapter Three, free-roam expansion or APK work in this technical branch.
-- PR #401 remains draft/open/unmerged; do not merge without explicit user approval.
+- PR #371 and PR #283 remain untouched, open and draft.
+- Version 1 scope remains Chapters One and Two only.
+- Asset-upload hold remains active: no user-uploaded art may be inspected, generated, modified, reviewed, optimised or integrated until Candy explicitly lifts it.
+- No audio, Android packaging, APK or merge work.
 
 ## Next
-Resume Chapter One/Two story completion under these workflow rules, keeping the story PRs separate.
+Open a focused draft PR for the environment inventory, then wait for the asset-upload hold to be explicitly lifted before producing or reviewing any artwork.
