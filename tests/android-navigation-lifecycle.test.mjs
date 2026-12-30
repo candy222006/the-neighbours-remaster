@@ -6,6 +6,7 @@ const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
 const activity = await readFile(new URL('../app/src/main/java/com/theneighbours/remaster/MainActivity.java', import.meta.url), 'utf8');
 const gradle = await readFile(new URL('../app/build.gradle', import.meta.url), 'utf8');
 const workflow = await readFile(new URL('../.github/workflows/android-debug-apk.yml', import.meta.url), 'utf8');
+const manifest = await readFile(new URL('../app/src/main/AndroidManifest.xml', import.meta.url), 'utf8');
 
 test('Android Back closes the top layer before leaving its parent environment', () => {
   assert.match(main, /function handleAndroidBack\(\): string/);
@@ -35,6 +36,7 @@ test('Android wrapper intercepts modern system Back and routes it into the game 
   assert.match(activity, /window\.__handleAndroidBack/);
   assert.match(activity, /if \("\\"exit\\""\.equals\(result\)\) moveTaskToBack\(true\)/);
   assert.match(activity, /unregisterOnBackInvokedCallback/);
+  assert.match(manifest, /android:enableOnBackInvokedCallback="true"/);
 });
 
 test('layout editor button can be dragged, clamped to safe bounds and remembered', () => {
