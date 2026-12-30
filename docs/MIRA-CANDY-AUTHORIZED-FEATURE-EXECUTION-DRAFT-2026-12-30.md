@@ -84,3 +84,22 @@ For each job:
 ## First implementation target
 
 Start with Job 1: a dedicated phone Games app reusing existing mobile-capable games. This is the first concrete gap; do not start a broad computer or Android audit in parallel.
+
+
+## Execution update — 30 December 2026
+
+### Job 1 — Phone Games app and mobile Arcade entry: completed
+
+The phone Games app is now merged with three entries:
+- **Last Stand** — reuses the existing survival arena and touch controls.
+- **Tidebound Trail** — reuses the existing adventure and direction pad.
+- **Harbour Days** — reuses the deterministic café simulation and the same `harbour-days-state:` save flag as the computer version; includes phone-only return navigation and 44px coarse-pointer controls.
+
+Evidence:
+- PR #403 merged as `bdb2f62caa711ec0a6bb8fca2b3ae3ae885a7177`; exact-head Verify run #3807 passed the full workflow.
+- PR #404 merged as `93f09fb3838e4fc3f1da92720a4777c6665ab64f`; exact-head Verify run #3856 passed the full workflow.
+- No Android handset test or packaging is claimed.
+
+### Current next task
+
+Proceed to Job 2: inspect Last Stand and Tidebound Trail for concrete mobile usability/depth gaps in their existing loops, controls, progression and feedback. Select one evidence-backed gap, write a bounded implementation contract, and preserve desktop behaviour. Do not invent unrelated systems or add placeholder games.
