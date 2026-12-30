@@ -51,7 +51,6 @@ export function getMeeraFreelanceScopeEvent(
     advancesTime: false,
     text: [
       opening,
-      "**First-meeting recovery:** If Candy has not met Meera before this visit, she introduces herself naturally before showing the client message: **MEERA:** I'm Meera. I take photographs for work, mostly freelance. I think I've seen you around the green path, but we haven't properly met. You're staying with your grandparents, right? Set the existing `met-meera` flag and first-meeting memory; do not replay this introduction if Candy already knows her.",
       "Meera is standing near the low wall with her camera bag open beside her. Her phone vibrates. She reads the message, then checks the date on the original assignment in her notebook.",
       "**MEERA:** I thought this job was finished.",
       "I ask what happened.",
