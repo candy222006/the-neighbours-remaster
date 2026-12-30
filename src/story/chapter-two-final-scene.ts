@@ -6,8 +6,8 @@ function has(flags: string[], flag: string): boolean {
 
 /**
  * C2-84 is the final scheduled mainline scene. It is available at the
- * grandparents' home on Monday 6 July 2026, during the morning period.
- * The player may miss it; C2-14 then closes after that period.
+ * grandparents' home on Sunday 28 June 2026, during the night period.
+ * The player may miss it; C2-14 then closes on Monday 29 June.
  */
 export function getChapterTwoFinalSceneEvent(
   dayIndex: number,
@@ -16,8 +16,8 @@ export function getChapterTwoFinalSceneEvent(
   flags: string[]
 ): PersonalActivityEvent | null {
   if (
-    dayIndex !== 28 ||
-    periodIndex !== 0 ||
+    dayIndex !== 20 ||
+    periodIndex !== 3 ||
     locationId !== 'home' ||
     has(flags, 'c2-84-complete') ||
     has(flags, 'chapter-two-complete')
