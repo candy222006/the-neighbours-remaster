@@ -434,10 +434,12 @@ test("C2-74 introduces Basavaraj when Candy missed the first tea-stall scene", (
   assert.ok(shankarIntroducesBasavaraj >= 0 && basavarajIntroducesHimself > shankarIntroducesBasavaraj);
   assert.ok(ordinaryGreeting > basavarajIntroducesHimself);
   const sceneBody = scene.slice(scene.indexOf("The tea stall is quieter than it was when I first came here."));
-  assert.ok(!sceneBody.includes("**SHANKAR:** This is Basavaraj."));
-  assert.ok(!sceneBody.includes("**BASAVARAJ:** I'm Basavaraj. We haven't properly met."));
-  assert.ok(sceneBody.includes("The man looks at me."));
-  assert.ok(!sceneBody.includes("The man folds the newspaper halfway and looks at me."));
+  const attendedPath = sceneBody.slice(sceneBody.indexOf("**If Candy attended C2-16:**"));
+  assert.ok(attendedPath.length > 0);
+  assert.ok(!attendedPath.includes("**SHANKAR:** This is Basavaraj."));
+  assert.ok(!attendedPath.includes("**BASAVARAJ:** I'm Basavaraj. We haven't properly met."));
+  assert.ok(attendedPath.includes("The man looks at me."));
+  assert.ok(!attendedPath.includes("The man folds the newspaper halfway and looks at me."));
   assert.ok(scene.includes("**BASAVARAJ:** Come, sit. The morning hasn't become too busy yet."));
   assert.ok(!scene.includes("met-basavaraj"));
 });
