@@ -277,7 +277,7 @@ The route counter now includes all **60 required Chapter Two screenplay entries*
 - Exclusions: 18 first-meeting recovery blocks / 1,037 author-only words; one C2-12 household-memory catalogue / 40 words; the C2-22 Candy-only presence fallback / 340 words; optional C2-04/C2-13/C2-41/C2-63 and C2-28 morning. Seven major choices remain.
 - This is a selected-path word-count estimate under full-attendance/full-cast assumptions, not measured runtime or proof that the new screenplay entries are integrated into the current Android build. No CI or Node test run is claimed.
 
-The screenplay now closes on Monday 6 July. Runtime date-boundary integration remains with Mira for the later systems-integration phase; Avi has not modified Mira-owned runtime files.
+Superseded chronology note (29 December): the screenplay no longer closes on Monday 6 July. V1 is two weeks, ending Sunday 28 June, with C2-14 on Monday 29 June. Runtime date-boundary integration remains unmerged.
 # Chapter Two — Route and Knowledge Matrix
 
 **Status:** Editorial route specification; screenplay-only additions are not runtime content.  
@@ -403,7 +403,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Sun 28 Jun, evening | C2-71 | Town square; eligible known residents and Candy | Resident review after another week. Use one of the four C2-28 outcomes only if Candy attended that review; if he missed it, resident-present paths describe the current temporary arrangement without assigning an outcome, while Candy-only remains visible-state only. One-off eligible resident presence, not a recurring meeting. |
 | Sun 28 Jun, night | C2-82 | Grandparents' veranda; Candy, Ajja and Ajji | Quiet family pause before the date boundary; no farewell or stay-length decision. |
 | Sun 28 Jun, night | C2-84 | Candy's room; Candy, Ajja and Ajji nearby | Candy moves the book from drawer to shelf; a small personal follow-through, not a stay-length decision. |
-| Mon 29 Jun, date boundary | C2-14 | First-person date-boundary transition | Close the three-week slice using only recorded knowledge and attendance-gated memories; the C2-66 callback branches on C2-28 attendance and resident presence, and the book-on-shelf callback appears only if C2-84 was attended. |
+| Mon 29 Jun, date boundary | C2-14 | First-person date-boundary transition | Close the two-week slice using only recorded knowledge and attendance-gated memories; the C2-66 callback branches on C2-28 attendance and resident presence, and the book-on-shelf callback appears only if C2-84 was attended. |
 
 **Row-count note:** The 63 dated rows represent 61 required scene IDs plus two optional/alternate entries: the C2-28 morning observation segment and the C2-41 alternate. C2-28 afternoon is the required mainline segment.
 
