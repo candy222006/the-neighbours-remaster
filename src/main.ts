@@ -2726,8 +2726,8 @@ function updateDialogueControls(): void {
   const beat = story[state.beatId];
   const availableChoices = getAvailableChoices(beat.choices, state);
   $('#choices').hidden = isTyping;
-  $('#next-button').hidden = isTyping ? false : availableChoices.length > 0 || !beat.next;
-  $('#next-button').textContent = isTyping ? 'SKIP TEXT　↧' : 'CONTINUE　⌄';
+  // Story progression is handled by tapping the scene; keep the old control out of the UI.
+  $('#next-button').hidden = true;
   $('#chapter-complete').hidden = isTyping || availableChoices.length > 0 || !!beat.next;
 }
 
@@ -7514,6 +7514,17 @@ $('#return-title-button').addEventListener('click', () => {
 });
 $('#continue-button').addEventListener('click', () => begin(true));
 $('#next-button').addEventListener('click', advance);
+$('.stage').addEventListener('click', (event) => {
+  if (state.mode !== 'story' || $('#dialogue-wrap').hidden || !$('#title-screen').hidden) return;
+  const target = event.target;
+  if (!(target instanceof Element)) return;
+  // Buttons and other controls keep their own actions (choices, scene hotspots, menus, etc.).
+  if (target.closest('button, a, input, select, textarea, [role="button"], [contenteditable="true"]')) return;
+  const beat = story[state.beatId];
+  if (!beat || getAvailableChoices(beat.choices, state).length > 0) return;
+  if (!isTyping && !beat.next) return;
+  advance();
+});
 $('#start-free-roam').addEventListener('click', () => {
   if (state.beatId !== 'sunday-end') return;
   if (!state.world.started) {
