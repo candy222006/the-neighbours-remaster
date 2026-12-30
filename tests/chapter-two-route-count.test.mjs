@@ -11,6 +11,13 @@ function sceneById(screenplay, id) {
   return lines.slice(start, next < 0 ? lines.length : next).join("\n");
 }
 
+test("C2-53 route matrix maps to the personal work-boundary scene, not the old exception event", () => {
+  const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
+  assert.match(matrix, /\| C2-53 — The question that can wait until morning \| \`c2-53-devika-work-boundary\` \| Devika's home, Tuesday 23 June evening/);
+  assert.match(matrix, /legacy agreement\/exception events remain separate optional follow-ups/);
+  assert.doesNotMatch(matrix, /\| C2-53 — Devika's exception question/);
+});
+
 test("Chapter Two route counter covers the required route and seven major choices", () => {
   const result = spawnSync(
     process.execPath,
