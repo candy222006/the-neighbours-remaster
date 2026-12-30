@@ -15,7 +15,7 @@
 
 ## Chapter One — Arrival and first-week introductions
 
-**Current state:** 264 runtime beats. Monday–Sunday crosswalks cover all current scene keys. The structural graph audit records 23,654 all-branch words, a 5,415-word shortest declared path and a 12,923-word longest declared path. The longest path is a theoretical upper bound because positive flag eligibility is not simulated. These are not playtime figures.
+**Latest draft-branch verification:** Chapter One PR #371 is at `e6fc9cb2418ca01695a6c26951c9fb94d1cba0e5`. Its exact-head Verify run [#52820848698](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52820848698) passed **947/947 tests**, reported **273/273 story scenes reachable**, and completed the TypeScript check and production build. PR #371 remains open, draft and unmerged; these results verify that branch only, not a combined Chapter One/Two build. The older 264-beat and 23,654/5,415/12,923-word figures below are superseded and should not be used as current route metrics.
 
 **Choice cadence target:** four major story-choice moments for the consolidated chapter: the Friday/Saturday decision about joining the neighbourhood gathering; the Saturday resident-led contribution; the Saturday group-support response as the work winds down; and the Sunday closing reflection. The Sunday family/solo/home route remains an important activity decision, but is not counted as a major dialogue/story choice. The optional lane WhatsApp invitation remains an explicit social opt-in, not a story gate. Ordinary dialogue topics and routine follow-up questions should flow naturally. The current Chapter One runtime still contains more choice arrays than this editorial target, including optional dialogue and activity routing; the target is not yet implemented. Everyday activity decisions (walks, errands, time at home) remain valid life-simulation agency and are not counted as major story choices.
 
@@ -25,6 +25,12 @@
 - Later callbacks must not assume a conversation that the player missed.
 
 **Recovery:** Week Two recovery paths exist for missed first meetings with Ananya, Meera and Devika. This is not full campaign accessibility certification; later chapter scenes must still gate their knowledge on what Candy actually learned.
+
+### Chapter One → Chapter Two continuity checkpoint — 31 December 2026
+
+The authored week boundary is coherent: Chapter One runs Monday 8–Sunday 14 June 2026 and closes on Sunday night without assigning Candy a new duty; Chapter Two begins Monday 15 June. The Chapter One close explicitly leaves room for more ordinary days, matching Chapter Two's quieter continuation rather than implying a reset or an off-screen event.
+
+The acquaintance handoff is also supported by the current draft sources. Chapter One's Thursday market encounter establishes `met-devika`; Ananya and Meera can be met earlier through optional encounters, and the Saturday gathering names and introduces all three if attended. Chapter Two's shared-space lead resolver selects only a resident whose `met-*` flag exists. When Devika is the only known principal resident, she can lead without the returned-folder detail being invented; the Chapter Two regression test covers that fallback. Private follow-ups continue to require the relevant acquaintance flag. This is a source-and-test audit, not a claim that both draft branches have been integrated or manually played as one build.
 
 **Pacing risk:** The shortest declared path is far below the eight-hour benchmark. Chapter One is an introduction week, not a route-length substitute for the full campaign. Do not pad it with mandatory errands.
 
