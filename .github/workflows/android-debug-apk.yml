@@ -1,4 +1,4 @@
-name: Android debug APK
+name: Android planning build
 
 on:
   pull_request:
@@ -20,7 +20,7 @@ permissions:
   contents: read
 
 jobs:
-  build-debug-apk:
+  build-planning-apk:
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -65,13 +65,13 @@ jobs:
         with:
           gradle-version: "8.13"
 
-      - name: Assemble installable debug APK
-        run: gradle --no-daemon :app:assembleDebug
+      - name: Assemble installable planning APK
+        run: gradle --no-daemon :app:assemblePlanning
 
-      - name: Upload debug APK
+      - name: Upload planning APK
         uses: actions/upload-artifact@v4
         with:
-          name: the-neighbours-android-debug
-          path: app/build/outputs/apk/debug/app-debug.apk
+          name: the-neighbours-planning-build
+          path: app/build/outputs/apk/planning/app-planning.apk
           if-no-files-found: error
           retention-days: 14
