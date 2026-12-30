@@ -468,3 +468,77 @@ test('C2-28 remains a separate story moment and cannot pre-empt resident arc cal
   assert.doesNotMatch(index, /getC228MainlineEvent/);
   assert.match(index, /return getAnanyaArcEvent\(day, period, locationId, flags, relationships\.ananya, week\)/);
 });
+
+test('C2-28 morning and afternoon are separate, safe-resume story moments', async () => {
+  const arc = await loadModule('src/story/arcs/shared-space.ts');
+  const meeraFirstMeeting = arc.getC228MainlineEvent('SUNDAY', 'MORNING', 'green-path', ['__meera-present'], 3);
+  assert.ok(meeraFirstMeeting);
+  assert.equal(meeraFirstMeeting.id, 'c2-28-morning-quiet-view');
+  assert.equal(meeraFirstMeeting.completeFlag, 'c2-28-morning-complete');
+  assert.equal(meeraFirstMeeting.advancesTime, false);
+  assert.match(meeraFirstMeeting.text, /I’m Meera\. I take photographs for work, mostly freelance/);
+  assert.match(meeraFirstMeeting.text, /She asks whether I want to walk towards the square/);
+  assert.ok(meeraFirstMeeting.choices[0].effects.some(effect => effect.flag === 'met-meera'));
+
+  const meeraKnown = arc.getC228MainlineEvent('SUNDAY', 'MORNING', 'green-path', ['__meera-present', 'met-meera'], 3);
+  assert.match(meeraKnown.text, /You came back to the green path/);
+  assert.doesNotMatch(meeraKnown.text, /I’m Meera/);
+
+  const candyAlone = arc.getC228MainlineEvent('SUNDAY', 'MORNING', 'green-path', [], 3);
+  assert.match(candyAlone.text, /I make the same comparison on my own/);
+  assert.doesNotMatch(candyAlone.text, /Meera stands just beyond/);
+  assert.equal(candyAlone.choices[0].effects.length, 0);
+
+  assert.equal(arc.getC228MainlineEvent('SUNDAY', 'AFTERNOON', 'green-path', [], 3), null);
+  assert.equal(arc.getC228MainlineEvent('MONDAY', 'MORNING', 'green-path', [], 3), null);
+});
+
+test('C2-28 afternoon restores the passer-by exchange and preserves its four distinct reversible outcomes', async () => {
+  const arc = await loadModule('src/story/arcs/shared-space.ts');
+  const event = arc.getC228MainlineEvent('SUNDAY', 'AFTERNOON', 'square', [], 3);
+  assert.ok(event);
+  assert.equal(event.id, 'c2-28-busy-square-observation');
+  assert.equal(event.completeFlag, 'c2-28-complete');
+  assert.match(event.text, /“So they’re still trying it\?”/);
+  assert.match(event.text, /“If they’re still comparing things, what do you think the residents should try next\?”/);
+  assert.match(event.text, /I tell him I can offer one observation, not settle the layout/);
+  assert.match(event.text, /He does not promise that they will follow it/);
+  assert.match(event.text, /surface concern remains separate/);
+  assert.equal(event.choices.length, 4);
+  assert.deepEqual(event.choices.map(choice => choice.label), [
+    'Move the bench slightly and observe the route again.',
+    'Keep the bench where it is and improve the notice from the green-path side.',
+    'Leave the open patch untouched and record that as an intentional choice.',
+    'Make no further change until the residents have more observations.'
+  ]);
+  assert.deepEqual(event.choices.map(choice => choice.effects[0].flag), [
+    'c2-28-bench-moved',
+    'c2-28-notice-improved',
+    'c2-28-open-patch',
+    'c2-28-wait-for-observations'
+  ]);
+  for (const choice of event.choices) {
+    assert.equal(choice.effects.length, 1);
+    assert.equal(Object.hasOwn(choice.effects[0], 'character'), false);
+    assert.equal(Object.hasOwn(choice.effects[0].changes ?? {}, 'chemistry'), false);
+    assert.equal(Object.hasOwn(choice.effects[0].changes ?? {}, 'affection'), false);
+  }
+  assert.equal(arc.getC228MainlineEvent('SUNDAY', 'MORNING', 'square', [], 3), null);
+  assert.equal(arc.getC228MainlineEvent('SUNDAY', 'AFTERNOON', 'square', [], 2), null);
+});
+
+test('C2-28 afternoon accurately resumes from the morning or from a missed morning segment', async () => {
+  const arc = await loadModule('src/story/arcs/shared-space.ts');
+  const meeraMorning = arc.getC228MainlineEvent('SUNDAY', 'AFTERNOON', 'square', [
+    'c2-28-morning-complete', 'c2-28-morning-meera-present'
+  ], 3);
+  assert.match(meeraMorning.text, /I remember the morning walk with Meera/);
+  const aloneMorning = arc.getC228MainlineEvent('SUNDAY', 'AFTERNOON', 'square', [
+    'c2-28-morning-complete'
+  ], 3);
+  assert.match(aloneMorning.text, /I made the quiet comparison on my own/);
+  const missedMorning = arc.getC228MainlineEvent('SUNDAY', 'AFTERNOON', 'square', [], 3);
+  assert.match(missedMorning.text, /If I did not see the morning view/);
+  assert.doesNotMatch(missedMorning.text, /I remember the morning walk with Meera/);
+});
+
