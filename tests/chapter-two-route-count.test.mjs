@@ -1098,7 +1098,7 @@ test("C2-43 uses Chapter One's real Devika introduction and no obsolete tea-stal
 
 test("C2-79 group dialogue remains excluded while no adult neighbour is scheduled at Corner Café", () => {
   const dailyLoop = readFileSync("src/world/daily-loop.ts", "utf8");
-  const cafeResidents = dailyLoop.split(/\\r?\\n/).filter((line) =>
+  const cafeResidents = dailyLoop.split(/\r?\n/).filter((line) =>
     line.includes("locationId: 'cafe'") && /id: '(ananya|meera|devika)'/.test(line)
   );
   assert.deepEqual(cafeResidents, []);

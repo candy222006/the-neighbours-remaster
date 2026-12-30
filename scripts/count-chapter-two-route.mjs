@@ -323,7 +323,7 @@ function selectFullAttendancePath(scenes) {
     throw new Error("C2-79 scheduled-neighbour exchange boundaries not found.");
   }
   scenes.__c279UnscheduledGroupWords = wordCount(
-    scenes["79"].slice(c279GroupStart, c279GroupEnd).join("\\n")
+    scenes["79"].slice(c279GroupStart, c279GroupEnd).join("\n")
   );
   scenes["79"] = [
     ...scenes["79"].slice(0, c279GroupStart),
