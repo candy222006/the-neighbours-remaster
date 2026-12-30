@@ -795,6 +795,10 @@ test("C2-24 keeps the after-school children unnamed and their game their own", (
   assert.equal(event.character, "candy");
   assert.equal(event.requiresCharacterPresence, false);
   assert.match(event.text, /The children are not following a plan/);
+  assert.match(event.text, /The trial is temporary, and the residents have not decided on a permanent arrangement/);
+  assert.match(event.text, /I cannot promise that the bench will stay where it is/);
+  assert.match(event.text, /That uncertainty feels different when I am standing here watching people use the space/);
+  assert.match(event.text, /somebody’s route home, a game that stops and starts/);
   assert.match(event.text, /The game has changed because another child wanted to join/);
   assert.match(event.text, /not become a lesson about inclusion/);
   assert.equal(event.choices.length, 1);
