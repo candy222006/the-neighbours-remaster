@@ -7369,7 +7369,7 @@ function render(): void {
   $('#speaker').textContent = beat.speaker;
   $('#scene-period').textContent = beat.day ? beat.day + ' · ' + (beat.period || '') : (beat.period || '');
   const dialogue = $('#dialogue');
-  dialogue.style.fontSize = 'calc(1rem * ' + textScale + ')';
+  dialogue.style.setProperty('--dialogue-scale', String(textScale));
   startDialogueText(beat.text, state.beatId);
   const character = $('#character');
   const availableChoices = getAvailableChoices(beat.choices, state);
@@ -7978,7 +7978,7 @@ $('#history-button').addEventListener('click', () => {
 $('#people-button').addEventListener('click', () => { clearAutoSkipTimer(); renderPeople(); $('#people-modal').hidden = false; });
 $('#text-size').addEventListener('change', (event) => {
   textScale = Number((event.target as HTMLSelectElement).value);
-  $('#dialogue').style.fontSize = 'calc(1rem * ' + textScale + ')';
+  $('#dialogue').style.setProperty('--dialogue-scale', String(textScale));
   saveUserSettings();
 });
 $('#text-speed').addEventListener('change', (event) => {
