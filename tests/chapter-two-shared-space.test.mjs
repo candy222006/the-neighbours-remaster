@@ -455,7 +455,6 @@ test('C2-28 afternoon is the four-outcome mainline choice with safe morning fall
       if (otherIndex !== index) assert.doesNotMatch(choice.response, pattern);
     }
   }
-  }
 
   const soloMorning = arc.getC228MainlineEvent(
     'SUNDAY', 'AFTERNOON', 'square', ['c2-28-morning-complete'], 3
