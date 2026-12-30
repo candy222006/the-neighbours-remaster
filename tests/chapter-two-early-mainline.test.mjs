@@ -157,8 +157,10 @@ test("C2-67 connects the existing Lake Lights Evening without spawning unavailab
   assert.equal(get("SUNDAY", "EVENING", "lake", [], 3), null);
 
   const ajjiArcFlags = ["ajji-arc-1-complete", "ajji-arc-2-complete", "ajji-arc-3-complete"];
-  assert.equal(grandparents.getAjjiArcEvent("SUNDAY", "AFTERNOON", "home", ajjiArcFlags).id, "ajji-arc-close");
-  assert.equal(grandparents.getAjjiArcEvent("SUNDAY", "EVENING", "home", ajjiArcFlags), null);
+  assert.equal(grandparents.getAjjiArcEvent("SUNDAY", "EVENING", "home", ajjiArcFlags, 3).id, "ajji-arc-close");
+  assert.equal(grandparents.getAjjiArcEvent("SUNDAY", "EVENING", "home", ajjiArcFlags, 2), null);
+  assert.equal(world.peopleAt("SUNDAY", "EVENING", "home", [], 13).some(person => person.id === "ajji"), false);
+  assert.equal(world.peopleAt("SUNDAY", "EVENING", "home", [], 20).some(person => person.id === "ajji"), true);
 });
 
 test("C2-61 connects Meera's invited personal photo-essay visit without replacing her optional home arc", async () => {
