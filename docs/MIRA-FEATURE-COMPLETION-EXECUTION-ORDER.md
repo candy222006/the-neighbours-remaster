@@ -178,7 +178,7 @@ At the time this plan was written, the following known work exists in open or st
 - **Computer:** PRs #239–#244.
 - **Battle royale phone game:** PR #236 foundation and PR #247 Android controls.
 - **Computer simulation game:** PR #237 Harbour Days and PR #245 forecast/history.
-- **Barber, boating, mall and boutique:** PRs #186, #188, #191, #193, #195 and #198.
+- **Public destinations and economy:** historical PRs #186/#188/#191/#193/#195/#198 and current-main rebuilds #261–#266 are closed without merging. Their useful feature areas are represented by later merged current-main slices #347, #349–#356 and #362–#364. Do not revive the closed branches; current Phase 3 candidates are #415–#418.
 - **World/economy/reliability:** PRs #208, #210, #211, #214 and #215.
 - **Android polish already drafted:** PRs #248–#255. Keep them tracked for the final Android phase; do not spend feature-phase cycles creating more touch-target-only PRs.
 - **Audio:** PR #153 is paused; do not resume or duplicate without reconciling its base and Avi's review.
