@@ -125,7 +125,7 @@ test('C2-47 preserves the full photo-consent scene, callback order and four dist
   assert.equal(event.speaker, 'Narration');
   assert.equal(event.completeFlag, 'c2-47-complete');
   assert.match(event.text, /One print shows the bench from the entrance/);
-  assert.match(event.text, /being in a public place means being available for use/);
+  assert.match(event.text, /person did not agree to be part of a public photo essay/);
   assert.match(event.text, /consent after the fact can be awkward/);
   assert.match(event.text, /You remember the empty-layout frame I took from the green path/);
   assert.doesNotMatch(event.text, /I’ve been recording the temporary layout from the same viewpoints/);
@@ -155,7 +155,7 @@ test('C2-47 uses one missed callback path and retains a privacy-first missed out
   const missedC217 = arc.getMeeraMainlineConsentEvent('FRIDAY', 'MORNING', 'green-path', ['met-meera'], 3);
   assert.match(missedC217.text, /I’ve been recording the temporary layout from the same viewpoints/);
   assert.doesNotMatch(missedC217.text, /You remember the empty-layout frame I took from the green path/);
-  assert.match(missedC217.choices[0].response, /she may ask someone who thinks about page layout later/);
+  assert.match(missedC217.choices[0].response, /may ask someone who thinks about page layout to look at the caption later/);
   assert.doesNotMatch(missedC217.choices[0].response, /sent Isha a picture of the draft caption/);
 
   const firstMeeting = arc.getMeeraMainlineConsentEvent('FRIDAY', 'MORNING', 'green-path', [], 3);

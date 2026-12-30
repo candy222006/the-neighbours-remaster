@@ -148,7 +148,7 @@ test('Meera’s photo essay storyline carries privacy choices into its final out
   assert.match(first.text, /before-and-after frame/);
   assert.ok(first.choices.every(choice => choice.response.length > 40));
 
-  const secondFlags = [...firstFlags, 'meera-arc-1-complete', 'meera-arc-location-help'];
+  const secondFlags = [...firstFlags, 'meera-arc-1-complete', 'meera-arc-location-help', 'c2-47-complete'];
   const second = arc.getMeeraArcEvent('TUESDAY', 'EVENING', 'tea', secondFlags, stats);
   assert.equal(second, null, 'the legacy consent prompt is replaced by the scheduled C2-47 mainline scene');
 
