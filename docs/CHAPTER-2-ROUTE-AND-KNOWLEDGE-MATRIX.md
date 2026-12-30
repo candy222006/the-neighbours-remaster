@@ -2,7 +2,7 @@
 
 - Exact PR #283 source/test head: `a78233a456ccd6b2dd71823edaedffe4f604fce7`. Verify game [#52837085902](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52837085902) passed: **748/748 tests**, story/relationship validation, TypeScript checking and Vite production build.
 - The latest test adds direct regression coverage for the personal-activity time-cost contract and confirms that travel between locations does not advance the shared world period.
-- The route parser on that exact run reports **72,067 shortest / 72,146 representative / 72,260 longest** across 61 required entries and seven major choices under its documented full-attendance/full-cast assumptions. These are editorial selected-path estimates, not measured playtime or a typical-playthrough prediction.
+- The route parser on that exact run reports **72,067 shortest / 72,146 representative / 72,260 longest** across 61 required entries and seven major choices under its documented full-attendance/full-cast assumptions. These are editorial selected-path estimates, not measured playtime or a typical-playthrough prediction. C2-83 also requires the separate Meera photo-essay arc scene; its prose is not included in the 61-entry count.
 - The eight same-period pairs are feasible only when the designated no-time secondary interaction is completed **before** its paired time-consuming mainline scene. This order is now explicit below. The player may visit both locations in the same period; taking the time-consuming scene first makes the secondary window unavailable.
 - PR #283 remains open, draft and unmerged. PR #371 remains separate and unmerged. No manual playthrough, Android test or APK readiness is claimed.
 
@@ -390,6 +390,7 @@ The other required scenes that share a calendar period were checked against thei
 - Wed 24 Jun night: C2-62 and C2-64 are both non-advancing; C2-62 remains gated on the attended C2-20 scene.
 - Sun 28 Jun evening: C2-32 and C2-71 are both non-advancing; C2-71 follows C2-32's completion or missed marker.
 - Sun 28 Jun night: C2-82 and C2-84 are both non-advancing; C2-84 follows C2-82.
+- Wed 24 Jun evening at Meera's home: the existing optional `c2-meera-photo-essay` scene is also non-advancing. It can be completed immediately before C2-83 in the same window, after C2-61 was attended; C2-20 remains available at the Shetty home afterwards.
 
 Across all sixteen same-period groupings, the full-attendance route therefore has a valid order without changing a date or schedule. The route parser remains an editorial selected-path counter, not a runtime simulator or proof of a completed playthrough.
 

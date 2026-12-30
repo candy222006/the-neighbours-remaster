@@ -584,6 +584,7 @@ export function getMeeraChapterTwoEvent(
     title: has('meera-arc-complete') ? 'A print from the finished essay' : 'The order of ordinary things',
     locationId: 'meera-home',
     completeFlag: 'c2-meera-photo-essay-complete',
+    advancesTime: false,
     text: 'Meera has three prints clipped to a board on the table. One shows the green path after rain; another catches the water channel beneath the footbridge; the third looks across the square from the edge of the tree’s shade. ' +
       projectStatus + ' ' + callbacks +
       ' She moves the prints around without fixing them in place. “A sequence can tell people where to look. I just do not want it to tell them what they are supposed to feel.” She looks at the three frames again. “Which order gives the place room to speak for itself?”',
