@@ -196,8 +196,6 @@ The dates below are intended anchors. During implementation, availability window
 | Sun 28 Jun, afternoon | C2-66 — The first follow-through | Begin only the limited next step selected at C2-28; keep it temporary and resident-owned. |
 | Sun 28 Jun, evening | C2-32 — The hour when nobody stops | Ajja and Ajji share an ordinary quiet evening with Candy on the veranda. |
 | Sun 28 Jun, evening | C2-71 — What the trial leaves behind | Residents keep the current temporary arrangement proportionate; Candy's knowledge follows actual attendance. |
-| Sun 28 Jun, evening | C2-32 — The hour when nobody stops | Ajja and Ajji share an ordinary quiet evening with Candy on the veranda. |
-| Sun 28 Jun, evening | C2-71 — What the trial leaves behind | Residents make a proportionate, temporary decision; Candy's knowledge follows actual attendance. |
 | Sun 28 Jun, night | C2-82 — The evening that stays ordinary | Family pause without a farewell or a demand that Candy decide how long to stay. |
 | Sun 28 Jun, night | C2-84 — The book on the shelf | Candy gives an unfinished book a visible place without making a permanent move-in decision. |
 | Mon 29 Jun, date boundary | C2-14 — The next week begins | Date-boundary close after C2-84; no NPC event or second time cost. |
@@ -4464,7 +4462,7 @@ She closes the folder. Her personal project has a direction, but it remains hers
 ## C2-63 — The space between the prints
 
 **Status:** Archived optional source material; not a separate Chapter Two encounter or part of the normal-route word target. The bus-shelter sequencing and provisional *Between showers* working-title beat has been selectively integrated into C2-61. Do not schedule or implement C2-63 as a second visit without a new window and duplication review.  
-**Candidate window:** No approved Chapter Two window. Meera's established home availability is Monday/Wednesday/Friday evenings. No free home evening remains in the chapter: the required mainline windows are C2-29 (Monday 15 June), C2-61 (Wednesday 17 June), C2-48 (Friday 19 June), C2-44 (Monday 22 June), C2-20 (Wednesday 24 June) and C2-21 (Friday 26 June); the final-week windows are occupied by C2-80 or its higher-priority Kiran household event (Monday 29 June), C2-83 or its higher-priority Meera prerequisite event (Wednesday 1 July), and C2-81 (Friday 3 July). Keep C2-63 optional, screenplay-only and unscheduled; do not displace a mainline scene, prerequisite event or higher-priority Meera arc.  
+**Candidate window:** No approved Chapter Two window. Meera's established home availability is Monday/Wednesday/Friday evenings. No free home evening remains in the chapter: the required mainline windows are C2-29 (Monday 15 June), C2-61 (Wednesday 17 June), C2-48 (Friday 19 June), C2-44 (Monday 22 June), C2-20 (Wednesday 24 June) and C2-21 (Friday 26 June); the final-week windows are occupied by C2-80 or its higher-priority Kiran household event (Monday 22 June), C2-83 or its higher-priority Meera prerequisite event (Wednesday 24 June), and C2-81 (Friday 26 June). Keep C2-63 optional, screenplay-only and unscheduled; do not displace a mainline scene, prerequisite event or higher-priority Meera arc.  
 **Cast:** Meera; Candy.  
 **Role:** Give Meera's independent monsoon photo essay a second, concrete step. She moves from collecting images to making an editorial selection, while discovering that the sequence is about the choices people make around a pause—not simply what happens after rain. This is separate from her freelance work and the shared-square record.
 
