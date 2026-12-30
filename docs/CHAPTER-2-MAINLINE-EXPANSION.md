@@ -24,7 +24,7 @@ This pass connects twenty-seven additional required screenplay entries to runtim
 
 The early resolver handles C2-15/16/17/19/21/22/23/24/25/29/32/36/42/44/45/46/48/51; C2-28 resolves through `getC228MainlineEvent` as separate morning and afternoon triggers; C2-37 remains after resident arcs and the C2-13 callback. C2-26 resolves through `getRohanChapterTwoEvent` with the full screenplay, exact C2-58 first-meeting recovery, one matching callback or missed-scene recap, and a single continuation. C2-53 resolves through `getDevikaPersonalWorkBoundaryEvent` before the legacy Devika agreement event. C2-32 requires Ajja and Ajji's existing shared evening presence; C2-53 requires Devika's scheduled presence and `met-devika`. No extra low-stakes player choice, client NPC, professional task or forced romance progression was introduced.
 
-The previous ledger count of seven connected required entries is superseded by this pass: **42 of 61** are now recorded as runtime-connected, with **19** still requiring integration. This is not a claim that Chapter Two is complete or fully playable.
+The previous ledger count of seven connected required entries is superseded by this pass: **43 of 61** are now recorded as runtime-connected, with **18** still requiring integration. This is not a claim that Chapter Two is complete or fully playable.
 
 Verify game **#3756 passed** on exact head `354b3cf5b1b5814160223334dbe025538095090d`: **635/635 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3756](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52656077354).
 
@@ -2503,3 +2503,8 @@ C2-61 now resolves as its own Wednesday 17 June evening visit at Meera's home, o
 ## C2-49 / C2-50 / C2-52 runtime connection — 30 December 2026
 
 C2-49 is now explicitly non-time-advancing and regression-tested against Isha's Thursday-afternoon Shetty-home schedule. C2-50 is connected as Ajji's Tuesday-afternoon shared market outing, sets only the existing market-discovery flag if absent, and leaves Ajji's optional plant-exchange arc available after the mainline scene. C2-52 is connected at Corner Café on Wednesday afternoon, uses Nikhil's established schedule and conditionally sets only the existing café discovery/conversation flags. No extra shopping duty, purchase obligation, table ownership, customer roster or Nikhil-specific relationship system is created. The ledger now records 42 of 61 required entries connected, with 19 remaining.
+
+
+## C2-67 runtime connection — 30 December 2026
+
+C2-67 now resolves Sunday 21 June evening at the lake. The one-off schedule places Ajja and Ajji at the established Lake Lights Evening without adding a new festival mechanic or marking the separate festival activity complete. Conditional appearances for Meera, Kavitha/Sandeep and Rohan/Tara are omitted because their current schedules do not place them at the lake in that window. Ajji's optional fourth arc stage is deferred to Sunday evening from Week Three onward, when she is back at home; it remains intact and tested. The connected-entry ledger is now 43 of 61, with 18 remaining.
