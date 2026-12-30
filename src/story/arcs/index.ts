@@ -10,7 +10,7 @@ import { getSharedSpaceArcEvent } from './shared-space';
 import { getShettyHouseholdArcEvent } from './shetty-household';
 import { getChapterTwoCallbackEvent } from './chapter-two-callbacks';
 import { getChapterTwoEarlyMainlineEvent, getChapterTwoTaraMainlineEvent } from './chapter-two-early-mainline';
-import { getChapterTwoKavithaNotebookEvent } from '../chapter-two-late-mainline';
+import { getChapterTwoKavithaNotebookEvent, getChapterTwoTaraFollowThroughEvent } from '../chapter-two-late-mainline';
 import type { CharacterArcEvent } from './types';
 
 export type CharacterRelationships = Record<CharacterKey, RelationshipStats>;
@@ -42,6 +42,7 @@ export function getCharacterArcEvent(
     ?? getRohanChapterTwoEvent(day, period, locationId, flags, week)
     ?? getIshaMainlineDesignEvent(day, period, locationId, flags, week)
     ?? getYouthCharacterArcEvent(day, period, locationId, flags, week)
+    ?? getChapterTwoTaraFollowThroughEvent(day, period, locationId, flags, week)
     ?? getIshaChapterTwoEvent(day, period, locationId, flags, week)
     ?? getTaraChapterTwoEvent(day, period, locationId, flags, week)
     ?? getKabirChapterTwoEvent(day, period, locationId, flags, week)

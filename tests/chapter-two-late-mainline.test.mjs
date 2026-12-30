@@ -226,3 +226,43 @@ test('C2-74 missed window and C2-14 callback are attendance-gated', async () => 
   assert.match(main, /c2-74-missed/);
   assert.match(close, /c2-74-complete/);
 });
+
+
+test('C2-69 follows Tara’s first meeting in the same Wednesday window and leaves the optional rehearsal message available', async () => {
+  const youth = await loadModule('src/story/arcs/youth.ts');
+  const first = youth.getTaraArcEvent('WEDNESDAY', 'AFTERNOON', 'nayak-home', [], 3);
+  assert.equal(first?.id, 'tara-first-meeting');
+  assert.equal(first?.advancesTime, false);
+  const ordinaryFirst = youth.getTaraArcEvent('THURSDAY', 'AFTERNOON', 'nayak-home', [], 3);
+  assert.equal(ordinaryFirst?.advancesTime, undefined);
+  const story = await loadModule('src/story/chapter-two-late-mainline.ts');
+  const event = story.getChapterTwoTaraFollowThroughEvent('WEDNESDAY', 'AFTERNOON', 'nayak-home', ['met-tara'], 3);
+  assert.ok(event);
+  assert.equal(event.id, 'c2-69-the-version-the-group-kept');
+  assert.equal(event.completeFlag, 'c2-69-complete');
+  assert.equal(event.advancesTime, false);
+  assert.match(event.text, /We found a third version/);
+  assert.match(event.text, /The group did not erase her work/);
+  assert.equal(story.getChapterTwoTaraFollowThroughEvent('WEDNESDAY', 'AFTERNOON', 'nayak-home', [], 3), null);
+  assert.equal(story.getChapterTwoTaraFollowThroughEvent('WEDNESDAY', 'AFTERNOON', 'nayak-home', ['met-tara', 'c2-69-complete'], 3), null);
+});
+
+test('C2-69 is returned after Tara’s first meeting and before her optional rehearsal-message arc', async () => {
+  const arcs = await loadModuleGraph('src/story/arcs/index.ts');
+  const keys = ['ananya','meera','devika','isha-shetty','kabir-shetty','kiran-shetty','deepa-shetty','rohan-nayak','tara-nayak','sandeep-nayak','kavitha-nayak','lakshmi','raghav','nandini','arjun','ajja','ajji'];
+  const zero = { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 };
+  const relationships = Object.fromEntries(keys.map(key => [key, { ...zero }]));
+  const first = arcs.getCharacterArcEvent('WEDNESDAY', 'AFTERNOON', 'nayak-home', [], relationships, 3);
+  assert.equal(first?.id, 'tara-first-meeting');
+  const known = arcs.getCharacterArcEvent('WEDNESDAY', 'AFTERNOON', 'nayak-home', ['met-tara'], relationships, 3);
+  assert.equal(known?.id, 'c2-69-the-version-the-group-kept');
+  const after = arcs.getCharacterArcEvent('WEDNESDAY', 'AFTERNOON', 'nayak-home', ['met-tara', 'c2-69-complete'], relationships, 3);
+  assert.equal(after?.id, 'c2-tara-rehearsal-message');
+});
+
+test('C2-69 missed window and C2-14 callback are attendance-gated', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const close = await readFile(new URL('../src/story/chapter-two-close.ts', import.meta.url), 'utf8');
+  assert.match(main, /c2-69-missed/);
+  assert.match(close, /c2-69-complete/);
+});

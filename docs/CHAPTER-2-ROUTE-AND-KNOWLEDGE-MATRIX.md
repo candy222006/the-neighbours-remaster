@@ -1,6 +1,6 @@
 ## Latest runtime crosswalk — Chapter Two scene connections — 30 December 2026
 
-The following numbered screenplay entries are now connected to scheduled runtime events: **C2-15, C2-16, C2-17, C2-19, C2-21, C2-22, C2-23, C2-24, C2-25, C2-26, C2-28, C2-29, C2-32, C2-36, C2-37, C2-42, C2-43, C2-44, C2-45, C2-46, C2-47, C2-48, C2-51, C2-49, C2-50, C2-52, C2-53, C2-54, C2-55, C2-56, C2-58, C2-59, C2-57, C2-60, C2-61 and C2-67, C2-70, C2-73 and C2-74**.
+The following numbered screenplay entries are now connected to scheduled runtime events: **C2-15, C2-16, C2-17, C2-19, C2-21, C2-22, C2-23, C2-24, C2-25, C2-26, C2-28, C2-29, C2-32, C2-36, C2-37, C2-42, C2-43, C2-44, C2-45, C2-46, C2-47, C2-48, C2-51, C2-49, C2-50, C2-52, C2-53, C2-54, C2-55, C2-56, C2-58, C2-59, C2-57, C2-60, C2-61 and C2-67, C2-69, C2-70, C2-73 and C2-74**.
 
 - C2-15, C2-16, C2-17, C2-19, C2-22, C2-23, C2-24, C2-25, C2-29, C2-32, C2-36 and C2-48 resolve through `getChapterTwoEarlyMainlineEvent`.
 - C2-37 resolves through `getChapterTwoTaraMainlineEvent`, after resident arcs and C2-13 callbacks. This preserves the order: unfinished Tara arc first, then the one-shot C2-13 callback, then the separate C2-37 mainline scene. C2-37 does not set `tara-arc-1-complete` and does not replace the optional Tara arc.
@@ -333,7 +333,7 @@ Additional thematic parallels remain separate from the numbered mainline: `c2-ka
 
 ### Screenplay-only mainline candidates
 
-The remaining **9 required mainline entries** not yet connected to their dedicated numbered runtime scenes are C2-69, C2-75–C2-77 and C2-79–C2-83. Some topics already have optional runtime arc counterparts under different event IDs and availability windows; see the crosswalk below. A related runtime event does not mean the screenplay scene has been integrated verbatim or become mandatory. Their date windows are intended production anchors, not proof that a player can currently encounter the numbered scene.
+The remaining **8 required mainline entries** not yet connected to their dedicated numbered runtime scenes are C2-75–C2-77 and C2-79–C2-83. Some topics already have optional runtime arc counterparts under different event IDs and availability windows; see the crosswalk below. A related runtime event does not mean the screenplay scene has been integrated verbatim or become mandatory. Their date windows are intended production anchors, not proof that a player can currently encounter the numbered scene.
 
 C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-path morning segment. It now advances Kabir's model from the road-turn decision in C2-20 to a separate bus-stop/access decision; if C2-20 was missed, it gives only a brief recovery. It is not an additional mandatory stop.
 
@@ -1119,3 +1119,8 @@ C2-73 is available as a one-time Saturday 27 June evening story moment at the gr
 ## C2-74 Shankar tea-stall conversation runtime integration — 30 December 2026
 
 C2-74 is available Tuesday 23 June morning at the Old Junction tea stall when Basavaraj and Shankar are both present. Shankar receives a one-day schedule exception for this authored conversation; his recurring schedule otherwise remains unchanged. If C2-16 was missed, Shankar introduces Basavaraj before Basavaraj's ordinary greeting. If C2-16 was attended, that introduction is omitted. The scene creates no new acquaintance flag or transport task and is recalled by C2-14 only when attended.
+
+
+## C2-69 Tara rehearsal follow-through runtime integration — 30 December 2026
+
+C2-69 now follows Tara's existing first-meeting event in the Wednesday 24 June afternoon Nayak-home window. If Candy has not met Tara, `tara-first-meeting` retains priority and does not consume this one period; once it records `met-tara`, C2-69 appears immediately. The numbered follow-through also leaves the period open, allowing the separate optional rehearsal-message arc to remain accessible afterward. If the window closes before C2-69 is attended, its C2-14 callback is omitted. No new introduction, major choice, rehearsal schedule or permanent arrangement is created.

@@ -31,6 +31,10 @@ function sharedSpaceReflection(flags: string[]): string {
 function personalCallbacks(flags: string[]): string[] {
   const notes: string[] = [];
 
+  if (has(flags, 'c2-69-complete')) {
+    notes.push('Tara and her group kept the phrase she wanted while changing the cue around it. They can test the shared transition again; it was not declared a final performance arrangement.');
+  }
+
   if (has(flags, 'c2-74-complete')) {
     notes.push('Shankar described the small routines of people who wait at bus stops. I heard his perspective alongside Basavaraj; it did not turn into a transport task or a new responsibility.');
   }

@@ -2788,6 +2788,16 @@ function renderDailyLife(): void {
     state.flags.push('c2-74-missed');
     save(true);
   }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex >= 16 &&
+    (state.world.dayIndex > 16 || state.world.periodIndex > 1) &&
+    !state.flags.includes('c2-69-complete') &&
+    !state.flags.includes('c2-69-missed')
+  ) {
+    state.flags.push('c2-69-missed');
+    save(true);
+  }
 
 
 

@@ -363,17 +363,19 @@ export function getRohanArcEvent(day: WorldDay, period: WorldPeriod, locationId:
   return null;
 }
 
-export function getTaraArcEvent(day: WorldDay, period: WorldPeriod, locationId: LocationId, flags: string[]): CharacterArcEvent | null {
+export function getTaraArcEvent(day: WorldDay, period: WorldPeriod, locationId: LocationId, flags: string[], week = 1): CharacterArcEvent | null {
   const key: YouthKey = 'tara-nayak';
   if (!has(flags, 'met-tara')) {
     if (!['MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY', 'FRIDAY'].includes(day) || period !== 'AFTERNOON' || locationId !== 'nayak-home') return null;
-    return event('tara-first-meeting', key, 'Tara', 'A set list with one blank space', 'nayak-home', 'met-tara',
+    const firstMeeting = event('tara-first-meeting', key, 'Tara', 'A set list with one blank space', 'nayak-home', 'met-tara',
       'Tara is sitting at the dining table with one earbud in, tapping a rhythm against the edge of a notebook. A page beside her has a set list written in three different inks. “You must be Candy. I am Tara.” She takes out the earbud. “Our college music group is putting together a short set for a campus event. I have the order mostly sorted, except everyone keeps wanting to move the last song.” She points to the page. “I think the ending matters. If you finish too quietly, people remember the wrong thing. But I also know I get a little competitive about this.” She gives me a quick grin. “What do you think makes a set feel finished?”',
       [
         { label: 'Ask what feeling she wants the last song to leave behind.', response: '“That is better than asking which song is the biggest. I want people to leave feeling like the whole set went somewhere.”', effects: effect(key, { familiarity: 1, respect: 1 }, 'Candy asked Tara about the shape and feeling of her group’s music set.', 'tara-first-intent') },
         { label: 'Tell her the strongest ending is the one the group can deliver together.', response: '“I know. I just get attached to the version in my head. I should hear how the others want to play it.”', effects: effect(key, { familiarity: 1, trust: 1 }, 'Candy reminded Tara that the group’s performance matters more than one person’s preferred ending.', 'tara-first-group') },
         { label: 'Ask her to play a little of the arrangement.', response: '“Only a little. If I play the whole thing now, you will be here until dinner.”', effects: effect(key, { familiarity: 1, respect: 1 }, 'Candy showed interest in Tara’s music and let her share it on her own terms.', 'tara-first-music') }
       ]);
+    if (week === 3 && day === 'WEDNESDAY') firstMeeting.advancesTime = false;
+    return firstMeeting;
   }
   if (!has(flags, 'tara-arc-1-complete')) {
     if (day !== 'SATURDAY' || period !== 'EVENING' || locationId !== 'square') return null;
@@ -426,7 +428,7 @@ export function getTaraArcEvent(day: WorldDay, period: WorldPeriod, locationId: 
 export function getYouthCharacterArcEvent(day: WorldDay, period: WorldPeriod, locationId: LocationId, flags: string[], week = 1): CharacterArcEvent | null {
   return getIshaArcEvent(day, period, locationId, flags)
     ?? getKabirArcEvent(day, period, locationId, flags, week)
-    ?? getTaraArcEvent(day, period, locationId, flags)
+    ?? getTaraArcEvent(day, period, locationId, flags, week)
     ?? getRohanArcEvent(day, period, locationId, flags);
 }
 
