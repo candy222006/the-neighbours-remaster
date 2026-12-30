@@ -80,7 +80,7 @@ export function getChapterTwoCloseEvent(
   // World day index 0 is Monday 8 June 2026. Chapter Two ends after
   // Sunday 28 June (index 20), following the final-night C2-84 moment.
   // The close appears on Monday 29 June, whether C2-84 was attended or missed.
-  const finalDayPassed = dayIndex > 20;
+  const finalDayPassed = dayIndex > 20 || (dayIndex === 20 && periodIndex > 3);
   if (!finalDayPassed || has(flags, 'chapter-two-complete')) return null;
 
   const notes = personalCallbacks(flags);
