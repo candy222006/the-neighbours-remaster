@@ -559,27 +559,27 @@ export function getRohanMainlineInviteEvent(
     'Before Candy leaves, Rohan checks the draft one last time. He has either sent a simpler invitation, asked a friend to choose one part, removed the schedule or left it unsent. He does not ask Candy to monitor the replies or help organise the evening.',
     '“If it happens, it happens. If it does not, I will still see people.”',
     'He says it more to himself than to me. Then he puts the phone away and asks whether Candy wants to come by again sometime. The question is open; there is no date attached.'
-  ].join('\\n\\n');
+  ].join('\n\n');
 
   const choices: CharacterArcChoice[] = [
     {
       label: 'Keep one game and leave the rest for later.',
-      response: '“Tell them what you want to play first. If somebody wants something else, you can decide when they get there.” Rohan removes the backup list. He keeps one game he actually wants to play and adds that people can bring another suggestion if they feel like it. The invitation becomes shorter without pretending everyone will want the same thing. He reads it once more and leaves the rest for the evening itself.' + '\\n\\n' + sharedEnding,
+      response: '“Tell them what you want to play first. If somebody wants something else, you can decide when they get there.” Rohan removes the backup list. He keeps one game he actually wants to play and adds that people can bring another suggestion if they feel like it. The invitation becomes shorter without pretending everyone will want the same thing. He reads it once more and leaves the rest for the evening itself.' + '\n\n' + sharedEnding,
       effects: [...introductionEffects, ...effect(key, { familiarity: 1, respect: 1 }, 'Candy suggested keeping one game in Rohan’s invitation and leaving other choices for later.', 'r2-invite-one-game')]
     },
     {
       label: 'Ask one friend to choose the second game.',
-      response: '“You don’t have to be the person who picks every round. Ask someone else what they want to play.” Rohan considers it, then adds a line asking one of the regulars to bring a choice. He says he likes having something to look forward to, but he does not need to control every part of the evening. The invitation now shares one small decision instead of assigning him every detail.' + '\\n\\n' + sharedEnding,
+      response: '“You don’t have to be the person who picks every round. Ask someone else what they want to play.” Rohan considers it, then adds a line asking one of the regulars to bring a choice. He says he likes having something to look forward to, but he does not need to control every part of the evening. The invitation now shares one small decision instead of assigning him every detail.' + '\n\n' + sharedEnding,
       effects: [...introductionEffects, ...effect(key, { trust: 1, respect: 1 }, 'Candy suggested asking one friend to choose the second game rather than carrying every decision alone.', 'r2-invite-delegate')]
     },
     {
       label: 'Remove the start-to-finish schedule.',
-      response: '“Give them a time to arrive. Don’t decide when every round has to end.” Rohan deletes the round timings and keeps a simple start time. He leaves the end open. If someone needs to leave early, they can; if the group wants to keep playing, they can decide then. He stops trying to solve the whole evening before anyone has replied.' + '\\n\\n' + sharedEnding,
+      response: '“Give them a time to arrive. Don’t decide when every round has to end.” Rohan deletes the round timings and keeps a simple start time. He leaves the end open. If someone needs to leave early, they can; if the group wants to keep playing, they can decide then. He stops trying to solve the whole evening before anyone has replied.' + '\n\n' + sharedEnding,
       effects: [...introductionEffects, ...effect(key, { familiarity: 1, trust: 1 }, 'Candy suggested removing the round-by-round schedule and leaving the evening open.', 'r2-invite-open-time')]
     },
     {
       label: 'Leave the draft unsent tonight.',
-      response: '“You can wait until you actually feel like inviting people. It doesn’t have to happen because you wrote the message.” Rohan locks the phone and puts it beside the controller. He says he still wants to see the group, but he does not want to turn the invitation into another thing he has to finish before he can relax. The draft can stay there until he is ready.' + '\\n\\n' + sharedEnding,
+      response: '“You can wait until you actually feel like inviting people. It doesn’t have to happen because you wrote the message.” Rohan locks the phone and puts it beside the controller. He says he still wants to see the group, but he does not want to turn the invitation into another thing he has to finish before he can relax. The draft can stay there until he is ready.' + '\n\n' + sharedEnding,
       effects: [...introductionEffects, ...effect(key, { trust: 1, familiarity: 1 }, 'Candy supported Rohan in leaving the invitation unsent until he genuinely wanted to send it.', 'r2-invite-unsent')]
     }
   ];
