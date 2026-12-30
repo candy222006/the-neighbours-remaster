@@ -31,7 +31,7 @@ test('mini-games pause for hidden documents, native overlays and other modal scr
 test('Android wrapper intercepts modern system Back and routes it into the game screen stack', () => {
   assert.match(activity, /OnBackInvokedDispatcher\.PRIORITY_DEFAULT/);
   assert.match(activity, /window\.__handleAndroidBack/);
-  assert.match(activity, /if \("\\\"exit\\\""\.equals\(result\)\) moveTaskToBack\(true\)/);
+  assert.match(activity, /if \("\\"exit\\""\.equals\(result\)\) moveTaskToBack\(true\)/);
   assert.match(activity, /unregisterOnBackInvokedCallback/);
 });
 
