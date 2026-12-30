@@ -9,15 +9,19 @@ This section supersedes the older "NEXT STEP FOR MIRA" for the bounded technical
 - **Evidence:** PR [#403](https://github.com/candy222006/the-neighbours-remaster/pull/403), branch `mira/phone-games-app-2026-12-30`, exact verified head `f4c70fec720bf3e28bb19e8e8d3166b90806b91d`, squash merge `bdb2f62caa711ec0a6bb8fca2b3ae3ae885a7177`. Verify run #3807 passed all workflow steps, including `npm test`, story graph lint, asset checks, typecheck/build and production-bundle validation.
 - **Limit:** No Android handset test is claimed.
 
-### Active job — add Harbour Days to phone Games
-- **Outcome so far:** Source inspection confirmed the existing deterministic Harbour Days simulation and `harbour-days-state:` save flag can be reused. A bounded implementation is in draft PR [#404](https://github.com/candy222006/the-neighbours-remaster/pull/404), branch `mira/phone-harbour-days-2026-12-30`. It adds a third phone card, phone-only return navigation, shared-save messaging and coarse-pointer 44px controls while preserving the computer entry and default renderer behaviour.
-- **Remaining / blocker:** Exact-final-head CI is pending. Do not merge until the final PR head passes the full workflow and the PR remains mergeable.
-- **Target files:** `src/main.ts`, `src/style.css`, `tests/phone-games-ui.test.mjs`, this handoff and the per-task execution draft.
-- **Next action:** Finish the exact-head verification for PR #404; if all checks pass, mark ready, re-fetch its exact head and merge using an expected-head SHA. If checks fail, fix only the bounded regression and rerun.
-- **Dependency / owner:** Candy's 30 December authorization covers this technical feature slice and Mira-owned merge after successful verification. No Avi-owned story/art dependency.
+### Completed job — add Harbour Days to phone Games
+- **Outcome:** Added Harbour Days as the third phone Games card. The phone uses the existing deterministic simulation and the same `harbour-days-state:` save flag as the computer; phone-only Back to Games navigation and coarse-pointer 44px controls were added. The computer entry and default renderer behaviour remain intact.
+- **Evidence:** PR [#404](https://github.com/candy222006/the-neighbours-remaster/pull/404), branch `mira/phone-harbour-days-2026-12-30`, exact verified head `04b51c3fd3480222363f8b62d3479450856726d8`, squash merge `93f09fb3838e4fc3f1da92720a4777c6665ab64f`. Verify run #3856 passed on that exact head: full `npm test`, story graph lint, asset checks, TypeScript/build and production-bundle validation.
+- **Limit:** No Android handset test is claimed.
+- **Target files:** `src/main.ts`, `src/style.css`, `tests/phone-games-ui.test.mjs`, and `docs/MIRA-PHONE-HARBOUR-DAYS-EXECUTION-DRAFT-2026-12-30.md`.
+- **Dependency / owner:** Candy's 30 December authorization covers this technical feature slice and Mira-owned merge after successful exact-head verification. No Avi-owned story/art dependency.
 
-### Next job after Harbour Days
-Inspect concrete mobile-game usability/depth gaps in the existing games, starting from current main and the accepted feature plan. Do not add placeholder games or invent unrelated game systems. Keep Android packaging and real-device acceptance at the final delivery gate.
+### Next job — mobile game usability and depth
+- **Next action:** Inspect the current Last Stand and Tidebound Trail implementations against their existing player-facing loops, controls, progression, feedback and tests. Identify one concrete gap and write a bounded implementation contract before changing code.
+- **Target scope:** Existing game modules, phone/desktop renderers and focused tests only where evidence shows a real gap. Preserve shared state and desktop controls.
+- **Dependency / owner:** Candy's bounded technical feature-completion authorization; no story/art changes.
+- **Completion condition:** A concrete player-visible improvement with regression coverage, passing exact-head full workflow and no desktop regression. No placeholder games or unrelated game systems.
+- **Final-gate restriction:** Android packaging and real-device acceptance remain deferred.
 
 
 **Updated:** 29 December 2026  
