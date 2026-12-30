@@ -295,7 +295,7 @@ C2-02, C2-03, C2-04, C2-05, C2-06, C2-07, C2-08, C2-09, C2-10, C2-11 and C2-13 r
 
 ### Runtime arc counterparts — verified 28 December 2026
 
-The free-roam character resolver returns the first available event in its priority order; it does not play every eligible event as a chapter sequence. These are the confirmed current runtime counterparts or thematic parallels. They are **optional authored arc events**, not proof that the numbered screenplay scene is integrated.
+The free-roam character resolver returns the first available event in its priority order; it does not play every eligible event as a chapter sequence. This table distinguishes direct numbered-mainline integrations from optional authored arc counterparts and thematic parallels. A related optional event is not proof that the numbered screenplay scene is integrated; rows marked dedicated mainline are direct scene connections.
 
 | Screenplay topic | Current runtime event | Actual runtime availability | Editorial treatment |
 |---|---|---|---|
@@ -311,7 +311,7 @@ The free-roam character resolver returns the first available event in its priori
 | C2-60 — Isha's print test | `c2-isha-print-test` | Shetty home, Tuesday/Thursday afternoon or Saturday morning from week 3; requires `isha-arc-3-complete`. | Existing optional runtime counterpart. It is not available merely because Candy read the notice. |
 | C2-61 — Meera's independent monsoon essay | `c2-meera-photo-essay` | Meera's home, Monday/Wednesday/Friday evenings from week 2; requires `met-meera`. | The current runtime counterpart is optional, but this screenplay scene is part of the Chapter Two mainline. If the visit is missed, Chapter Three introduces the developing project without claiming Candy saw these prints. |
 
-Additional thematic parallels remain separate from the numbered mainline: `c2-kabir-bridge` is a week-3-or-later Saturday-afternoon Shetty-home event; `c2-rohan-game-night` is a separate week-3-or-later Monday/Thursday-evening Nayak-home event and is not the now-integrated C2-26 scene; and `c2-tara-rehearsal-message` remains a week-3-or-later Monday/Wednesday/Thursday-afternoon Nayak-home event. C2-26 itself now resolves on Thursday 25 June with its exact C2-58 callback/recovery rules.
+Additional thematic parallels remain separate from the numbered mainline: `c2-kabir-bridge` is a week-3-or-later Saturday-afternoon Shetty-home event; `c2-rohan-game-night` is a separate week-3-or-later Monday/Thursday-evening Nayak-home event and is not the now-integrated C2-26 scene; and `c2-tara-rehearsal-message` remains a week-3-or-later Monday/Wednesday/Thursday-afternoon Nayak-home event. C2-26 itself now resolves on Thursday 25 June with its full screenplay, exact C2-58 first-meeting recovery and one conditional callback or missed-scene recap.
 
 ### Screenplay-only mainline candidates
 
