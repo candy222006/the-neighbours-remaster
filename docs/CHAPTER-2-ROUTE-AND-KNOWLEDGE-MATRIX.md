@@ -333,7 +333,7 @@ Additional thematic parallels remain separate from the numbered mainline: `c2-ka
 
 ### Screenplay-only mainline candidates
 
-The remaining **11 required mainline entries** not yet connected to their dedicated numbered runtime scenes are C2-69, C2-73–C2-77 and C2-79–C2-83. Some topics already have optional runtime arc counterparts under different event IDs and availability windows; see the crosswalk below. A related runtime event does not mean the screenplay scene has been integrated verbatim or become mandatory. Their date windows are intended production anchors, not proof that a player can currently encounter the numbered scene.
+The remaining **10 required mainline entries** not yet connected to their dedicated numbered runtime scenes are C2-69, C2-74–C2-77 and C2-79–C2-83. Some topics already have optional runtime arc counterparts under different event IDs and availability windows; see the crosswalk below. A related runtime event does not mean the screenplay scene has been integrated verbatim or become mandatory. Their date windows are intended production anchors, not proof that a player can currently encounter the numbered scene.
 
 C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-path morning segment. It now advances Kabir's model from the road-turn decision in C2-20 to a separate bus-stop/access decision; if C2-20 was missed, it gives only a brief recovery. It is not an additional mandatory stop.
 
@@ -1109,3 +1109,8 @@ C2-72 is now a one-time personal activity at the grandparents' home on Thursday 
 ## C2-70 Kavitha notebook runtime integration — 30 December 2026
 
 C2-70 is now a Saturday-morning Nayak-home character scene. It requires Kavitha to be naturally present. If Candy has not met her, she introduces herself and the scene records familiarity in the existing `kavitha-nayak` relationship record; if C2-45 already established familiarity, the introduction is omitted. No new `met-*` flag or hobby/collection system is created. The scene has one continuation, and its C2-14 callback is attendance-gated.
+
+
+## C2-73 Nandini sample-lesson follow-up runtime integration — 30 December 2026
+
+C2-73 is available as a one-time Saturday 27 June evening story moment at the grandparents' home. It is a direct call with Nandini and does not depend on her physical schedule or on the optional multi-stage family-call arc. The event consumes the evening, can be missed after the window, and contributes to the C2-14 close only when attended. Nandini compares one more course before deciding; no enrolment, payment or visit date is created.

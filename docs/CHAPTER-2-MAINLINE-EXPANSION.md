@@ -2545,3 +2545,8 @@ The one-time Thursday-evening call with Raghav is now available at the grandpare
 ## C2-70 Kavitha notebook runtime integration — 30 December 2026
 
 The Saturday-morning field-notebook scene is now connected through the normal character-arc resolver and requires Kavitha's existing home presence. A missed first meeting is recovered through the existing `kavitha-nayak` familiarity record; if she is already known, no duplicate introduction is shown. No new acquaintance flag, collection mechanic or player task is added.
+
+
+## C2-73 Nandini sample-lesson follow-up runtime integration — 30 December 2026
+
+The full screenplay is connected as a Saturday-evening home story moment. It remains separate from the optional family-call arc, uses one continuation, consumes the evening, records a missed window after the evening closes, and supplies an attendance-only C2-14 callback. The course decision stays with Nandini; no task or enrolment is imposed on Candy.

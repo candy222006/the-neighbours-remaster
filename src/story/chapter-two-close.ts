@@ -31,6 +31,10 @@ function sharedSpaceReflection(flags: string[]): string {
 function personalCallbacks(flags: string[]): string[] {
   const notes: string[] = [];
 
+  if (has(flags, 'c2-73-complete')) {
+    notes.push('Nandini tried the course sample, found the weekly commitment less flexible than she expected, and chose to compare one more course before deciding. The choice remained hers; no enrolment or visit date was made.');
+  }
+
   if (has(flags, 'c2-70-complete')) {
     notes.push('Kavitha showed me the field notebook she keeps for her own interest in biology. She did not turn it into a lesson or ask me to collect anything.');
   }

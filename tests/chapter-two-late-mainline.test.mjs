@@ -161,3 +161,30 @@ test('C2-70 missed window and C2-14 callback are attendance-gated', async () => 
   assert.match(main, /c2-70-missed/);
   assert.match(close, /c2-70-complete/);
 });
+
+
+test('C2-73 is a one-time Saturday-evening Nandini call with no course enrolment or player task', async () => {
+  const story = await loadModule('src/story/chapter-two-late-mainline.ts');
+  const event = story.getChapterTwoNandiniSampleLessonEvent(19, 2, 'home', []);
+  assert.ok(event);
+  assert.equal(event.id, 'c2-73-nandini-sample-lesson');
+  assert.equal(event.completeFlag, 'c2-73-complete');
+  assert.equal(event.choices.length, 1);
+  assert.match(event.text, /I tried the sample lesson/);
+  assert.match(event.text, /I'm going to compare one more course before I decide/);
+  assert.match(event.text, /I'm not going to make it a whole drama/);
+  assert.equal(event.choices[0].flag, 'c2-73-nandini-heard');
+  assert.equal(story.getChapterTwoNandiniSampleLessonEvent(19, 2, 'nayak-home', []), null);
+  assert.equal(story.getChapterTwoNandiniSampleLessonEvent(19, 1, 'home', []), null);
+  assert.equal(story.getChapterTwoNandiniSampleLessonEvent(19, 2, 'home', ['c2-73-complete']), null);
+  assert.equal(story.getChapterTwoNandiniSampleLessonEvent(19, 2, 'home', ['c2-73-missed']), null);
+});
+
+test('C2-73 is exposed by the daily story UI, missed after its evening, and recalled only when attended', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const close = await readFile(new URL('../src/story/chapter-two-close.ts', import.meta.url), 'utf8');
+  assert.match(main, /getChapterTwoNandiniSampleLessonEvent/);
+  assert.match(main, /c2-73-missed/);
+  assert.match(main, /openPersonalActivity\(chapterTwoNandiniSampleLesson\)/);
+  assert.match(close, /c2-73-complete/);
+});

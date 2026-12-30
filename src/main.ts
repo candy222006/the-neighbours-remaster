@@ -19,7 +19,7 @@ import { getChapterTwoCloseEvent } from './story/chapter-two-close';
 import { getChapterTwoFinalSceneEvent } from './story/chapter-two-final-scene';
 import { getChapterTwoFamilyMidpointEvent } from './story/chapter-two-family-midpoint';
 import { getChapterTwoFamilyEveningEvent, getChapterTwoFirstFollowThroughEvent, getChapterTwoTrialConclusionEvent } from './story/chapter-two-shared-space-followthrough';
-import { getChapterTwoAppaCallEvent, getChapterTwoIshaVersionEvent, getChapterTwoLaneWithoutLightsEvent } from './story/chapter-two-late-mainline';
+import { getChapterTwoAppaCallEvent, getChapterTwoIshaVersionEvent, getChapterTwoLaneWithoutLightsEvent, getChapterTwoNandiniSampleLessonEvent } from './story/chapter-two-late-mainline';
 import { getFamilyCallArcEvent } from './story/arcs/family';
 import { getFamilyCheckIns, type FamilyCheckIn, type FamilyCheckInCharacter } from './story/family-checkins';
 import { getDailySocialExchange } from './world/social-dialogue';
@@ -2768,6 +2768,16 @@ function renderDailyLife(): void {
     state.flags.push('c2-70-missed');
     save(true);
   }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex >= 19 &&
+    (state.world.dayIndex > 19 || state.world.periodIndex > 2) &&
+    !state.flags.includes('c2-73-complete') &&
+    !state.flags.includes('c2-73-missed')
+  ) {
+    state.flags.push('c2-73-missed');
+    save(true);
+  }
 
 
 
@@ -3024,6 +3034,28 @@ function renderDailyLife(): void {
     cost.textContent = 'DOES NOT ADVANCE TIME';
     storyButton.append(label, detail, cost);
     storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoFinalScene, false));
+    activities.append(storyButton);
+  }
+
+
+  const chapterTwoNandiniSampleLesson = getChapterTwoNandiniSampleLessonEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags
+  );
+  if (chapterTwoNandiniSampleLesson) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoNandiniSampleLesson.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'A call with Nandini about the course sample she tried.';
+    const cost = document.createElement('small');
+    cost.textContent = 'USES THIS PART OF THE DAY';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoNandiniSampleLesson));
     activities.append(storyButton);
   }
 
