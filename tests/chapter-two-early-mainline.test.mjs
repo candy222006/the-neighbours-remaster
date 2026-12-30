@@ -445,6 +445,28 @@ test("C2-36 leaves Candy an ordinary user rather than making him a trial organis
   assert.equal(get("FRIDAY", "AFTERNOON", "square", ["c2-36-complete"], 3), null);
 });
 
+test("C2-65 connects the established Saturday market without inventing attendance or purchases", () => {
+  const firstVisit = get("SATURDAY", "MORNING", "market", [], 2);
+  assert.equal(firstVisit.id, "c2-65-market-under-awnings");
+  assert.equal(firstVisit.character, "candy");
+  assert.equal(firstVisit.requiresCharacterPresence, false);
+  assert.equal(firstVisit.completeFlag, "c2-65-complete");
+  assert.match(firstVisit.text, /The market is busier than it was when I came with Ajji/);
+  assert.match(firstVisit.text, /The festival is made from small things/);
+  assert.doesNotMatch(firstVisit.text, /Ramesh recognises me/);
+  assert.equal(firstVisit.choices.length, 1);
+  assert.ok(firstVisit.choices[0].effects.some(effect => effect.flag === "visited-market"));
+
+  const knownMarket = get("SATURDAY", "MORNING", "market", ["visited-market"], 2);
+  assert.deepEqual(knownMarket.choices[0].effects, []);
+  const knownRamesh = get("SATURDAY", "MORNING", "market", ["visited-market", "c2-50-complete"], 2);
+  assert.match(knownRamesh.text, /Ramesh recognises me/);
+  assert.equal(get("SATURDAY", "MORNING", "market", ["c2-65-complete"], 2), null);
+  assert.equal(get("SUNDAY", "MORNING", "market", [], 2), null);
+  assert.equal(get("SATURDAY", "AFTERNOON", "market", [], 2), null);
+  assert.equal(get("SATURDAY", "MORNING", "market", [], 3), null);
+});
+
 test("the early mainline runtime events correspond to their canonical screenplay entries", async () => {
   const screenplay = await readFile(new URL("../docs/CHAPTER-2-SCRIPT.md", import.meta.url), "utf8");
   for (const id of ["15", "16", "17", "19", "21", "22", "23", "24", "25", "29", "32", "36", "42", "44", "45", "46", "48", "51"]) {
