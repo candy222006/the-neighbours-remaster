@@ -16,13 +16,6 @@ async function loadModule(path) {
     const placesUrl = 'data:text/javascript;base64,' + Buffer.from(placesJavascript).toString('base64');
     javascript = javascript.replaceAll("'./places'", JSON.stringify(placesUrl));
     javascript = javascript.replaceAll('"./places"', JSON.stringify(placesUrl));
-    const calendarSource = await readFile(new URL('../src/world/calendar.ts', import.meta.url), 'utf8');
-    const calendarJavascript = ts.transpileModule(calendarSource, {
-      compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
-    }).outputText;
-    const calendarUrl = 'data:text/javascript;base64,' + Buffer.from(calendarJavascript).toString('base64');
-    javascript = javascript.replaceAll("'./calendar'", JSON.stringify(calendarUrl));
-    javascript = javascript.replaceAll('"./calendar"', JSON.stringify(calendarUrl));
   }
   return import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
 }
@@ -56,15 +49,14 @@ test('public business opening windows follow the authored daily activity periods
   }
 });
 
-test('the Monsoon Welcome Market keeps the market open for its scheduled evening event only', () => {
+test('the Monsoon Welcome Market keeps the market open for its scheduled evening event only', async () => {
+  const calendar = await loadModule('src/world/calendar.ts');
   // WORLD_START_DATE is 8 June 2026; the Monsoon Welcome Market is 20 June.
   const festivalDayIndex = 12;
-  assert.equal(world.isPublicPlaceOpen('market', 'AFTERNOON', festivalDayIndex), true);
-  assert.equal(world.isPublicPlaceOpen('market', 'EVENING', festivalDayIndex), true);
-  assert.equal(world.isPublicPlaceOpen('market', 'NIGHT', festivalDayIndex), false);
-  assert.equal(world.isPublicPlaceOpen('market', 'EVENING', festivalDayIndex + 1), false);
-  assert.equal(world.isPublicPlaceOpen('market', 'EVENING'), false,
-    'callers without a world day must not receive an ungrounded event override');
+  assert.equal(calendar.hasFestivalOpeningOverride('market', 'EVENING', festivalDayIndex), true);
+  assert.equal(calendar.hasFestivalOpeningOverride('market', 'NIGHT', festivalDayIndex), false);
+  assert.equal(calendar.hasFestivalOpeningOverride('market', 'EVENING', festivalDayIndex + 1), false);
+  assert.equal(calendar.hasFestivalOpeningOverride('lake', 'EVENING', festivalDayIndex + 1), false);
 });
 
 test('the market closes earlier while neighbourhood businesses close at night', () => {
@@ -93,14 +85,18 @@ test('homes and open-air destinations do not inherit shop opening hours', () => 
 
 test('the town map labels public businesses and prevents entering them while closed in free-roam', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  assert.match(main, /const openNow = isPublicPlaceOpen\(place\.id, period, state\.world\.dayIndex\)/);
-  assert.match(main, /state\.mode === 'free-roam' \? isPublicPlaceOpen\(location\.id, currentWorldPeriod\(state\.world\), state\.world\.dayIndex\) : null/);
-  assert.match(main, /state\.mode === 'free-roam' \? isPublicPlaceOpen\(selected\.id, currentWorldPeriod\(state\.world\), state\.world\.dayIndex\) : null/);
+  assert.match(main, /const openNow = isPublicPlaceOpenAtWorldTime\(place\.id, period\)/);
+  assert.match(main, /state\.mode === 'free-roam' \? isPublicPlaceOpenAtWorldTime\(location\.id, currentWorldPeriod\(state\.world\)\) : null/);
+  assert.match(main, /state\.mode === 'free-roam' \? isPublicPlaceOpenAtWorldTime\(selected\.id, currentWorldPeriod\(state\.world\)\) : null/);
   assert.match(main, /visitButton\.disabled = !canVisitMarket \|\| closedNow/);
   assert.match(main, /result\.activity\.id === 'visit-store'.*visited-provision/);
   assert.match(main, /state\.flags\.includes\('visited-provision'\) \|\| state\.beatId === 'tuesday-shop'/);
   assert.match(main, /CLOSED RIGHT NOW · COME BACK LATER/);
-  assert.match(main, /const festivalPlaceOpen = isPublicPlaceOpen\(festival\.locationId, period, state\.world\.dayIndex\)/);
+  assert.match(main, /function isPublicPlaceOpenAtWorldTime\([\s\S]*?const regularHours = isPublicPlaceOpen\(locationId, period\)/);
+  assert.match(main, /hasFestivalOpeningOverride\(locationId, period, state\.world\.dayIndex\)/);
+  assert.equal((main.match(/isPublicPlaceOpen\(/g) ?? []).length, 1,
+    'all UI entry points must use the shared event-aware availability helper');
+  assert.match(main, /const festivalPlaceOpen = isPublicPlaceOpenAtWorldTime\(festival\.locationId, period\)/);
   assert.match(main, /festivalAction\.disabled = alreadyVisited \|\| festivalPlaceOpen === false/);
-  assert.match(main, /isPublicPlaceOpen\(festival\.locationId, currentWorldPeriod\(state\.world\), state\.world\.dayIndex\) === false/);
+  assert.match(main, /isPublicPlaceOpenAtWorldTime\(festival\.locationId, currentWorldPeriod\(state\.world\)\) === false/);
 });
