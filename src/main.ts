@@ -4848,7 +4848,6 @@ function renderComputerAdventure(container: HTMLElement): void {
       document.removeEventListener('visibilitychange', visibilityChange);
       if (tideboundStop === stop) tideboundStop = null;
     };
-    activeTideboundSurface = 'computer';
     tideboundStop = stop;
 
     for (const button of shell.querySelectorAll<HTMLButtonElement>('[data-direction], [data-dash]')) {
