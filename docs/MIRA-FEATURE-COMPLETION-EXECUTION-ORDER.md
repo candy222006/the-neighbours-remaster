@@ -930,7 +930,7 @@ The previous equal-phase estimate (16%) hid progress inside Phase 1 and was too 
 
 Phase 1's seven bullets now receive full credit: PR #157, #256 and #268 are integrated on current main; the six-home room registries, shared direct-doorway resolver, privacy/access checks, schedule-aware resident actions, bounded save/restore state, and journal/memory hooks are present with focused regression coverage. Current main at 973dd4ccb005f84ddb4eb9048e0f192420af852a passed exact-head Verify run #52665448136. This is automated acceptance evidence, not a manual playthrough or Android-device test.
 
-**Current score: 25/100 = 25%.** This replaces the earlier 15/100 snapshot after Avi-approved Phase 1 integration on current main. Phase 0 earns 5/5; Phase 1 earns 20/20. Phases 2–10 remain at zero until their turn. Recompute after each meaningful evidence change without counting the same work twice.
+**Current score: 25/100 = 25%.** This replaces the earlier 15/100 snapshot after project-owner-authorized Phase 1 integration on current main. Phase 0 earns 5/5; Phase 1 earns 20/20. Phases 2–10 remain at zero until their turn. Recompute after each meaningful evidence change without counting the same work twice.
 
 - Phase 0: 5/5 points.
 - Phase 1: 20/20 points (seven acceptance bullets × full integration/acceptance credit).
@@ -986,6 +986,8 @@ All seven Phase 1 acceptance bullets are satisfied on current main:
 5. Hotspot actions enforce resident presence, named-resident requirements, privacy, schedules and correct time costs; failed actions do not consume time or mutate state.
 6. Active visits, visit numbering, daily action limits, inspections, plant care and relevant household state survive save/load and bounded flag retention.
 7. Successful household actions connect to the existing journal/memory mechanisms without Mira editing authored story or dialogue.
+
+**Approval record:** GitHub shows PRs #157, #256 and #268 were merged by the project owner account, candy222006. The review API contains no separate submitted review records for those PRs; this report does not claim an independent Avi review submission.
 
 **Exact verification:** current main at 973dd4ccb005f84ddb4eb9048e0f192420af852a passed Verify run #52665448136. The build job completed story-graph lint, asset-manifest validation, story/relationship validation, TypeScript checking, production build and production-bundle isolation. The current-main Pages build/deploy run #52665448087 also succeeded. This is automated evidence only; no manual playthrough or Android-device acceptance is claimed.
 
