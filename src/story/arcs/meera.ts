@@ -233,7 +233,6 @@ export function getMeeraMainlineConsentEvent(
       "She reads the caption once more, removes a phrase that implied a response from residents, and saves it as a working note. If she later wants to include people's opinions, that will require a separate conversation with them; the photographs cannot supply those opinions for her.",
       "“I want someone to be able to look at this later and know what they're seeing. Not what I hoped they would see.”",
       "The caption is not final, but it is accurate enough to keep beside the two prints while she works on the sequence. She does not need to settle the title or publication order today.",
-      c2_49Context,
       "“I can say what the photograph shows. I can't use the caption to tell people what the residents think.”",
       "She considers whether to include both empty-space photographs. One shows the bench and the route clearly. The other shows the tree and the shade. They are not duplicates, but they may be more useful as two separate records than as a single sequence.",
       "I look at the two empty-space photographs again. The bench image explains the route; the tree image shows why the shaded seat matters.",
@@ -286,6 +285,7 @@ export function getMeeraMainlineConsentEvent(
         "She has considered asking the person later, but she does not know whether she will see them again. She says consent after the fact can be awkward if the person feels pressured to agree because the photograph already exists.",
         "“I don't want someone to feel they have to approve a picture just because I've taken it.”",
         c2_17Context,
+        c2_49Context,
         "She turns to the other two prints. They show the layout without identifiable people. They are less dramatic, but they show the bench, the route and the shade clearly. They do not prove how many people used the space or whether everyone liked it."
     ].filter(Boolean).join('\n\n'),
     choices

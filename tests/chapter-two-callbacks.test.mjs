@@ -251,6 +251,9 @@ test('all six C2-13 callbacks stay one-shot through the integrated resolver', as
     const event = arcs.getCharacterArcEvent(day, period, location, flags, relationships, 3);
     if (resident === 'Tara') {
       assert.equal(event?.id, 'c2-37-hour-after-first-try', 'the one-shot callback is complete and the separate mainline scene remains reachable');
+    } else if (resident === 'Rohan') {
+      assert.equal(event?.id, 'c2-47-meera-photo-consent-missed',
+        'the completed Rohan callback stays closed while the separate missed-consent recovery remains available');
     } else {
       assert.equal(event, null, resident + ' callback must not reopen after its completion flag');
     }

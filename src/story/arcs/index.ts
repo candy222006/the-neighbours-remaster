@@ -23,10 +23,10 @@ export function getCharacterArcEvent(
   relationships: CharacterRelationships,
   week = 1
 ): CharacterArcEvent | null {
+  const earlyMainlineEvent = getChapterTwoEarlyMainlineEvent(day, period, locationId, flags, week, relationships);
+  if (earlyMainlineEvent) return earlyMainlineEvent;
   const grandparentEvent = getGrandparentCharacterArcEvent(day, period, locationId, flags, week);
   if (grandparentEvent) return grandparentEvent;
-  const earlyMainlineEvent = getChapterTwoEarlyMainlineEvent(day, period, locationId, flags, week, relationships);
-  if (earlyMainlineEvent?.id === 'c2-46-ananya-room-followup') return earlyMainlineEvent;
 
   return getAnanyaArcEvent(day, period, locationId, flags, relationships.ananya, week)
     ?? getMeeraMainlineConsentEvent(day, period, locationId, flags, week)

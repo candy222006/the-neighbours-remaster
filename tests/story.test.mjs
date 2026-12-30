@@ -1568,12 +1568,12 @@ test('weekly NPC schedules use known places, non-overlapping time slots and beli
         const mutuallyExclusive =
           (person.availableOnDayIndex !== undefined &&
             previous.blockedOnDayIndex === person.availableOnDayIndex &&
-            person.requiresFlag !== undefined &&
-            previous.blockedByFlag === person.requiresFlag) ||
+            (previous.blockedByFlag === undefined ||
+              (person.requiresFlag !== undefined && previous.blockedByFlag === person.requiresFlag))) ||
           (previous.availableOnDayIndex !== undefined &&
             person.blockedOnDayIndex === previous.availableOnDayIndex &&
-            previous.requiresFlag !== undefined &&
-            person.blockedByFlag === previous.requiresFlag);
+            (person.blockedByFlag === undefined ||
+              (previous.requiresFlag !== undefined && person.blockedByFlag === previous.requiresFlag)));
         assert.ok(mutuallyExclusive, person.name + ' has overlapping locations or statuses at ' + day + ' ' + period);
       } else {
         seen.set(key, person);

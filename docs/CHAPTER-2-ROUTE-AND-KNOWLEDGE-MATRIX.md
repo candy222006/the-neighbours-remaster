@@ -357,7 +357,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Thu 18 Jun, afternoon | C2-49 | Isha's design work | Introduce the page/proof before the later notice test. |
 | Thu 18 Jun, evening | C2-43 | Devika's home; Devika | Plain-language agreement limits; no general maintenance rota or assumed consent. |
 | Fri 19 Jun, morning | C2-19 | Ananya's home; Ananya | Two viable layout options and a clear professional recommendation, alongside the household's flexible plans around her husband's changing work travel. |
-| Wed 24 Jun, afternoon | C2-55 | Lake path; Ajja | Candy joins an established walk without creating an obligation. |
+| Fri 19 Jun, afternoon | C2-55 | Lake path; Ajja | Candy joins an established walk without creating an obligation. |
 | Fri 19 Jun, evening | C2-48 | Nayak home; Tara | Tara tests how an outside listener hears the transition, keeps her competitive spark, and decides to take one precise question to rehearsal. |
 | Sat 20 Jun, morning | C2-65 | Morning market; Candy, vendors and visitors; Isha/Tara only if both known and present | Established Monsoon Welcome Market; distinct from the ordinary Tuesday market visit. |
 | Sat 20 Jun, afternoon | C2-01 | Town square; eligible met residents | Existing shared-space opening anchor. |
@@ -366,44 +366,44 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Sun 21 Jun, afternoon | C2-54 | Kavya's Bakery; Kavya | Small-batch craft decision through a monsoon shower; she reads the dough and customer wait without promising an exact time. |
 | Sun 21 Jun, evening | C2-67 | Lakeside gathering area; Candy, Ajja, Ajji; neighbours only if known and present | Established Lake Lights Evening; quiet family outing and public gathering, separate from the ordinary C2-55 lake walk. |
 | Mon 22 Jun, morning | C2-42 | Shetty home; Deepa | Her school-administrator perspective on student work and permission, alongside shade and children's use; no maintenance duty. |
+| Mon 22 Jun, morning | C2-75 | Grandparents' kitchen; Candy and Ajji | Quiet shared breakfast, not a chore or cooking tutorial. |
 | Mon 22 Jun, afternoon | C2-25 | Noticeboard; Candy | Written update carries Devika's revised wording and the availability note; absence is not consent. |
 | Mon 22 Jun, evening | C2-44 | Shetty home; Kiran | Distinguish observation, report and professional inspection. |
+| Mon 22 Jun, evening | C2-80 | Shetty home; Candy and Kiran | Conditional on the existing `c2-kiran-repair-complete` household event having run in an earlier valid window; otherwise omit C2-80 and its C2-14 callback. The report is acknowledged but not assessed. |
 | Tue 23 Jun, morning | C2-46 | Ananya's home; Ananya | Follow through on the client's room-use problem; an offscreen family call about a paper-bridge school project briefly interrupts, then a personal exchange lets Candy reflect on his own unsettled room without turning it into a design task. |
+| Tue 23 Jun, morning | C2-74 | Old Junction tea stall; Candy, Basavaraj and Shankar | Shankar's retired-conductor perspective; requires a one-off Shankar tea-stall presence window, not a recurring schedule. |
 | Tue 23 Jun, afternoon | C2-23 | Rain-affected route; Candy | Weather observation only; no repair diagnosis or emergency. |
 | Tue 23 Jun, evening | C2-53 | Devika's home; Devika | Protect work quality and personal time. |
+| Tue 23 Jun, evening | C2-57 | Grandparents' home; Lakshmi and Nandini by phone | Mainline family conversation about the longer stay; distinct from optional multi-stage calls, no visit date promised. |
 | Wed 24 Jun, morning | C2-59 | Green path; Meera | If needed, first-meeting recovery in a public setting; then Meera separates the added visit/edit request from the agreed set. The client confirms the original delivery, while extra images remain unbooked. |
+| Wed 24 Jun, morning | C2-76 | Sahana Pharmacy; Candy and Sahana | First mainline interaction with the scheduled pharmacist; general product-label clarity and privacy, no purchase required. |
 | Wed 24 Jun, afternoon | C2-24 | Corner / after-school space | Show shared everyday use without forcing a named resident into the scene. |
+| Wed 24 Jun, afternoon | C2-69 | Nayak home; Tara and Candy, after `met-tara` | Follow-through in Tara's established weekday-afternoon home window; her first-meeting event has priority and C2-69 is omitted if `met-tara` is still absent. |
 | Wed 24 Jun, evening | C2-20 | Shetty home; Kabir, Kiran | Kabir tests his own model; Kiran asks questions but does not take over. |
+| Wed 24 Jun, evening | C2-83 | Meera's home; Candy and Meera | Meera chooses to keep her personal photo essay private and unfinished for now; no publication or romance milestone. |
 | Wed 24 Jun, night | C2-62 | Grandparents' home; Candy, Ajja and Ajji | Quiet family midpoint; Candy's own science/computer interests appear alongside the grandparents' independent routines, without creating a task or attendance obligation. |
+| Wed 24 Jun, night | C2-64 | Grandparents' veranda and lane; Candy, Ajja, Ajji; known neighbours only when naturally present | Brief neighbourhood power cut creates an ordinary shared moment across verandas. No emergency, new duty or recurring event. |
 | Thu 25 Jun, afternoon | C2-22 | Noticeboard / Isha's design work | Test newcomer readability; if C2-43 was attended, carry Devika's selected wording emphasis into the written note. |
+| Thu 25 Jun, afternoon | C2-68 | Shetty home; Isha and Candy, after `isha-arc-3-complete` | Conditional mainline follow-through in Isha's existing Thursday-afternoon window; she chooses the composition version she wants to continue. |
 | Thu 25 Jun, evening | C2-26 | Nayak home; Rohan | Friendship develops through a shared game and an honest exchange about gaming habits, without a hosting duty or pressure to replace an old routine. |
+| Thu 25 Jun, evening | C2-72 | Grandparents' home; Candy and Raghav by phone | One-time father-son call, warm and independent of C2-57. |
 | Fri 26 Jun, morning | C2-47 | Green path; Meera | Truthful editorial selection; no unconsented passer-by is used. |
+| Fri 26 Jun, morning | C2-77 | Ananya's home; Candy and Ananya; children offscreen | Paper-bridge family follow-up from C2-46; Candy remains a guest. |
 | Fri 26 Jun, afternoon | C2-36 | Shared-space area; Candy | Approach the trial as an ordinary user, not an organiser. |
 | Fri 26 Jun, evening | C2-21 | Shetty home; Kiran | Distinguish an observation from a professional inspection or promise. |
+| Fri 26 Jun, evening | C2-81 | Nayak home; Sandeep and Candy | Sandeep adjusts a delayed delivery schedule responsibly; no unsafe pressure or player task. |
 | Sat 27 Jun, morning | C2-60 | Shetty home; Isha and Deepa | Isha returns to her own visual-communication coursework; Deepa offers a non-designer first impression, and a brief message from Tara shows their existing friendship without creating a shared project. |
+| Sat 27 Jun, morning | C2-70 | Nayak home, veranda; Kavitha and Candy | Kavitha's personal field notebook reveals her interest in biology outside teaching and family logistics. |
 | Sat 27 Jun, afternoon | C2-12 | Town square; eligible met residents | Existing trial anchor; retain four distinct participation outcomes. |
+| Sat 27 Jun, afternoon | C2-78 | Shetty home; Candy and Kabir | Kabir's detachable bus-stop card advances his own model without an adult deciding for him. |
 | Sat 27 Jun, evening | C2-37 | Town square; Tara and Candy, after rehearsal | A modest post-rehearsal reflection; Tara chooses when to stop revising. |
+| Sat 27 Jun, evening | C2-73 | Candy's room/veranda; Candy and Nandini by phone | Nandini tests the course sample and chooses to compare another course before deciding. |
 | Sun 28 Jun, morning | C2-28 morning segment | Green path; Meera where available | Optional quiet-view route. It may be missed without blocking the afternoon segment. |
 | Sun 28 Jun, morning (alternate) | C2-41 | Shetty home; Deepa and Kabir | Optional household alternative to C2-28 morning; not an extra mandatory stop. |
-| Sun 28 Jun, afternoon | C2-28 afternoon segment | Square; Candy and an unnamed local user already present | Candy offers one observation in response to the user's question; the user passes it to residents informally, who make their own decision. Runs even if the morning was missed. |
-| Sun 28 Jun, evening | C2-32 | Grandparents' veranda; Ajja and Ajji | Ordinary household close; preserve both grandparents' independent routines. |
-| Mon 22 Jun, morning | C2-75 | Grandparents' kitchen; Candy and Ajji | Quiet shared breakfast, not a chore or cooking tutorial. |
-| Sun 28 Jun, afternoon | C2-66 | Town square; Candy; eligible known residents only if present | First ordinary follow-through to the temporary trial. If Candy attended C2-28, show the selected limited next step; if he missed it, retain the C2-12 temporary arrangement without inventing an outcome. Resident dialogue, when present, is a current conversation, not a report of a missed review. Requires only a one-off eligible resident-presence window. |
-| Mon 22 Jun, evening | C2-80 | Shetty home; Candy and Kiran | Conditional on the existing `c2-kiran-repair-complete` household event having run in an earlier valid window; otherwise omit C2-80 and its C2-14 callback. The report is acknowledged but not assessed. |
-| Tue 23 Jun, morning | C2-74 | Old Junction tea stall; Candy, Basavaraj and Shankar | Shankar's retired-conductor perspective; requires a one-off Shankar tea-stall presence window, not a recurring schedule. |
-| Tue 23 Jun, evening | C2-57 | Grandparents' home; Lakshmi and Nandini by phone | Mainline family conversation about the longer stay; distinct from optional multi-stage calls, no visit date promised. |
-| Wed 24 Jun, morning | C2-76 | Sahana Pharmacy; Candy and Sahana | First mainline interaction with the scheduled pharmacist; general product-label clarity and privacy, no purchase required. |
-| Wed 24 Jun, afternoon | C2-69 | Nayak home; Tara and Candy, after `met-tara` | Follow-through in Tara's established weekday-afternoon home window; her first-meeting event has priority and C2-69 is omitted if `met-tara` is still absent. |
-| Wed 24 Jun, evening | C2-83 | Meera's home; Candy and Meera | Meera chooses to keep her personal photo essay private and unfinished for now; no publication or romance milestone. |
-| Wed 24 Jun, night | C2-64 | Grandparents' veranda and lane; Candy, Ajja, Ajji; known neighbours only when naturally present | Brief neighbourhood power cut creates an ordinary shared moment across verandas. No emergency, new duty or recurring event. |
-| Thu 25 Jun, afternoon | C2-68 | Shetty home; Isha and Candy, after `isha-arc-3-complete` | Conditional mainline follow-through in Isha's existing Thursday-afternoon window; she chooses the composition version she wants to continue. |
-| Thu 25 Jun, evening | C2-72 | Grandparents' home; Candy and Raghav by phone | One-time father-son call, warm and independent of C2-57. |
-| Fri 26 Jun, morning | C2-77 | Ananya's home; Candy and Ananya; children offscreen | Paper-bridge family follow-up from C2-46; Candy remains a guest. |
-| Fri 26 Jun, evening | C2-81 | Nayak home; Sandeep and Candy | Sandeep adjusts a delayed delivery schedule responsibly; no unsafe pressure or player task. |
-| Sat 27 Jun, morning | C2-70 | Nayak home, veranda; Kavitha and Candy | Kavitha's personal field notebook reveals her interest in biology outside teaching and family logistics. |
-| Sat 27 Jun, afternoon | C2-78 | Shetty home; Candy and Kabir | Kabir's detachable bus-stop card advances his own model without an adult deciding for him. |
-| Sat 27 Jun, evening | C2-73 | Candy's room/veranda; Candy and Nandini by phone | Nandini tests the course sample and chooses to compare another course before deciding. |
 | Sun 28 Jun, morning | C2-79 | Corner Café; Candy and known/present Ananya, Meera and Devika | Casual social moment; requires a one-off café presence window for the three neighbours, not a recurring group meeting. |
+| Sun 28 Jun, afternoon | C2-28 afternoon segment | Square; Candy and an unnamed local user already present | Candy offers one observation in response to the user's question; the user passes it to residents informally, who make their own decision. Runs even if the morning was missed. |
+| Sun 28 Jun, afternoon | C2-66 | Town square; Candy; eligible known residents only if present | First ordinary follow-through to the temporary trial. If Candy attended C2-28, show the selected limited next step; if he missed it, retain the C2-12 temporary arrangement without inventing an outcome. Resident dialogue, when present, is a current conversation, not a report of a missed review. Requires only a one-off eligible resident-presence window. |
+| Sun 28 Jun, evening | C2-32 | Grandparents' veranda; Ajja and Ajji | Ordinary household close; preserve both grandparents' independent routines. |
 | Sun 28 Jun, evening | C2-71 | Town square; eligible known residents and Candy | Evening resident check-in after the first follow-through; no permanent decision. Use one of the four C2-28 outcomes only if Candy attended that review; if he missed it, resident-present paths describe the current temporary arrangement without assigning an outcome, while Candy-only remains visible-state only. One-off eligible resident presence, not a recurring meeting. |
 | Sun 28 Jun, night | C2-82 | Grandparents' veranda; Candy, Ajja and Ajji | Quiet family pause before the date boundary; no farewell or stay-length decision. |
 | Sun 28 Jun, night | C2-84 | Candy's room; Candy, Ajja and Ajji nearby | Candy moves the book from drawer to shelf; a small personal follow-through, not a stay-length decision. |
