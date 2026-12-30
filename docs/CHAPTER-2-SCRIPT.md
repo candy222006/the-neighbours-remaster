@@ -157,44 +157,44 @@ The dates below are intended anchors. During implementation, availability window
 | Sun 21 Jun, afternoon | C2-54 — The last tray isn't the last batch | Kavya makes a small-batch decision based on the bakery's actual afternoon rhythm. |
 | Sun 21 Jun, evening | C2-67 — A lake full of small lights | Established Lake Lights Evening with Ajja and Ajji; a quiet public gathering, not a spectacle. |
 | Mon 22 Jun, morning | C2-42 — The shade changes before the day does | Deepa's plant, shade and children's-use perspective; no gardening duty is created. |
+| Mon 22 Jun, morning | C2-75 — The spoon in the kitchen | Candy and Ajji share breakfast company without turning it into a household duty. |
 | Mon 22 Jun, afternoon | C2-25 — The message for people who are busy | Noticeboard update includes Devika's revised wording and Kavitha/Sandeep's note; absence is not treated as consent. |
 | Mon 22 Jun, evening | C2-44 — A professional answer has edges | Kiran explains what observation, report and professional inspection do—and do not—mean. |
+| Mon 22 Jun, evening | C2-80 — The reply to the report | Kiran receives acknowledgement of the paving report; only after the existing Kiran repair event. |
 | Tue 23 Jun, morning | C2-46 — A room that has to be lived in | Ananya follows a client's reversible furniture adjustment, then shares a brief personal exchange with Candy about using his own room before rearranging it. |
+| Tue 23 Jun, morning | C2-74 — The people who wait | Shankar and Basavaraj discuss public space from the perspective of people who wait and travel. |
 | Tue 23 Jun, afternoon | C2-23 — The rain changes the route | Candy-only weather observation; no technical diagnosis or repair emergency. |
 | Tue 23 Jun, evening | C2-53 — The question that can wait until morning | Devika protects the quality of her work and her evening without becoming unavailable or dismissive. |
+| Tue 23 Jun, evening | C2-57 — A call that isn't a report | Mainline family conversation with Amma and Nandini, separate from optional call stages; no visit date is promised. |
 | Wed 24 Jun, morning | C2-59 — The work she hasn't agreed to | Meera decides whether to renegotiate or decline a changed freelance scope; separate from the neighbourhood photo record. |
+| Wed 24 Jun, morning | C2-76 — The label in small print | Sahana explains a product label patiently while protecting customers' privacy. |
 | Wed 24 Jun, afternoon | C2-24 — The corner after school | Children, people carrying things and passers-by share the same space; no named NPC is forced into the encounter. |
+| Wed 24 Jun, afternoon | C2-69 — The version the group kept | Tara accepts a workable group arrangement without losing her own perspective. |
 | Wed 24 Jun, evening | C2-20 — The road in Kabir's model | Kabir tests his own design with questions from Kiran, who does not take over the project. |
+
+| Wed 24 Jun, evening | C2-83 — The folder she closes | Meera pauses her personal photo essay on her own terms; only after C2-61 is complete. |
 | Wed 24 Jun, night | C2-62 — The house after the last light | Candy returns to his grandparents' home; a quiet family midpoint about belonging without turning the stay into a duty. |
+| Wed 24 Jun, night | C2-64 — The lane without lights | Brief power cut creates an ordinary shared neighbourhood moment; no emergency or new system. |
 | Thu 25 Jun, afternoon | C2-22 — A notice for someone arriving late | Isha tests whether a newcomer can understand the current state; Devika's wording boundary is integrated as a written note. |
+| Thu 25 Jun, afternoon | C2-68 — The version she sent | Isha shares the first impression of her own coursework; Candy does not approve or edit it. |
 | Thu 25 Jun, evening | C2-26 — A game without a host | Rohan's friendship develops through reciprocal, unstructured time. |
+| Thu 25 Jun, evening | C2-72 — A call from Appa | Candy and Raghav share a warm conversation without pressure to shorten the stay. |
 | Fri 26 Jun, morning | C2-47 — The photograph that stays in the folder | Meera chooses a truthful editorial selection without using an unconsented passer-by. |
+| Fri 26 Jun, morning | C2-77 — The bridge that stayed up | Ananya's children continue their paper-bridge experiment; Candy is a neighbour, not a helper or tutor. |
 | Fri 26 Jun, afternoon | C2-36 — The day before the trial | Candy approaches the trial as an ordinary user, not an organiser or assigned observer. |
 | Fri 26 Jun, evening | C2-21 — The work that cannot be promised | Kiran separates an observation, a report and a professional inspection. |
-
-| Sat 27 Jun, morning | C2-60 — A page that belongs to her | Isha returns to her own visual-communication coursework; distinct from the neighbourhood notice. |
-| Sat 27 Jun, afternoon | C2-12 — A week on the ground | Existing trial anchor; retain all four participation outcomes. |
-| Sat 27 Jun, evening | C2-37 — The hour after the first try | Tara and Candy discuss one modest observation after rehearsal and Tara's decision to stop revising alone. |
-| Sun 28 Jun, morning | C2-28 — Quiet-view segment, or optional C2-41 — The road Kabir wants to keep | Green-path route may include Meera; Shetty-home alternative gives Deepa and Kabir a child-led household scene. Both complete within the morning period. |
-| Sun 28 Jun, afternoon | C2-28 — Busy-view segment | Candy's independent square visit can run even if the morning segment was missed; a noticeboard note supplies a truthful recap. |
-| Sun 28 Jun, evening | C2-32 — The hour when nobody stops | Ajja and Ajji share an ordinary quiet evening with Candy on the veranda. |
-| Mon 22 Jun, morning | C2-75 — The spoon in the kitchen | Candy and Ajji share breakfast company without turning it into a household duty. |
-| Sun 28 Jun, afternoon | C2-66 — The first follow-through | Begin only the limited next step selected at C2-28; keep it temporary and resident-owned. |
-| Mon 22 Jun, evening | C2-80 — The reply to the report | Kiran receives acknowledgement of the paving report; only after the existing Kiran repair event. |
-| Tue 23 Jun, morning | C2-74 — The people who wait | Shankar and Basavaraj discuss public space from the perspective of people who wait and travel. |
-| Tue 30 Jun, evening | C2-57 — A call that isn't a report | Mainline family conversation with Amma and Nandini, separate from optional call stages; no visit date is promised. |
-| Wed 24 Jun, morning | C2-76 — The label in small print | Sahana explains a product label patiently while protecting customers' privacy. |
-| Wed 24 Jun, afternoon | C2-69 — The version the group kept | Tara accepts a workable group arrangement without losing her own perspective. |
-| Wed 24 Jun, evening | C2-83 — The folder she closes | Meera pauses her personal photo essay on her own terms; only after C2-61 is complete. |
-| Wed 24 Jun, night | C2-64 — The lane without lights | Brief power cut creates an ordinary shared neighbourhood moment; no emergency or new system. |
-| Thu 25 Jun, afternoon | C2-68 — The version she sent | Isha shares the first impression of her own coursework; Candy does not approve or edit it. |
-| Thu 25 Jun, evening | C2-72 — A call from Appa | Candy and Raghav share a warm conversation without pressure to shorten the stay. |
-| Fri 26 Jun, morning | C2-77 — The bridge that stayed up | Ananya's children continue their paper-bridge experiment; Candy is a neighbour, not a helper or tutor. |
 | Fri 26 Jun, evening | C2-81 — The route he won't rush | Sandeep handles a delivery delay honestly and leaves ordinary decisions with his team. |
+| Sat 27 Jun, morning | C2-60 — A page that belongs to her | Isha returns to her own visual-communication coursework; distinct from the neighbourhood notice. |
 | Sat 27 Jun, morning | C2-70 — The names in the notebook | Kavitha's private field notebook shows curiosity beyond teaching and family logistics. |
+| Sat 27 Jun, afternoon | C2-12 — A week on the ground | Existing trial anchor; retain all four participation outcomes. |
 | Sat 27 Jun, afternoon | C2-78 — The stop on a separate card | Kabir tests a movable bus-stop card and retains ownership of his model. |
+| Sat 27 Jun, evening | C2-37 — The hour after the first try | Tara and Candy discuss one modest observation after rehearsal and Tara's decision to stop revising alone. |
 | Sat 27 Jun, evening | C2-73 — The sample lesson | Nandini evaluates a real course sample and keeps the decision hers. |
+| Sun 28 Jun, morning | C2-28 — Quiet-view segment, or optional C2-41 — The road Kabir wants to keep | Green-path route may include Meera; Shetty-home alternative gives Deepa and Kabir a child-led household scene. Both complete within the morning period. |
 | Sun 28 Jun, morning | C2-79 — A table between errands | A café visit; the full neighbour exchange occurs only if all three women are known and present. |
+| Sun 28 Jun, afternoon | C2-28 — Busy-view segment | Candy's independent square visit can run even if the morning segment was missed; a noticeboard note supplies a truthful recap. |
+| Sun 28 Jun, afternoon | C2-66 — The first follow-through | Begin only the limited next step selected at C2-28; keep it temporary and resident-owned. |
+| Sun 28 Jun, evening | C2-32 — The hour when nobody stops | Ajja and Ajji share an ordinary quiet evening with Candy on the veranda. |
 | Sun 28 Jun, evening | C2-71 — What the trial leaves behind | Residents make a proportionate, temporary decision; Candy's knowledge follows actual attendance. |
 | Sun 28 Jun, night | C2-82 — The evening that stays ordinary | Family pause without a farewell or a demand that Candy decide how long to stay. |
 | Sun 28 Jun, night | C2-84 — The book on the shelf | Candy gives an unfinished book a visible place without making a permanent move-in decision. |
