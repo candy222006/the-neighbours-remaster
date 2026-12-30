@@ -7118,6 +7118,10 @@ If Kabir showed me the separate card for his bus stop, I remember that he could 
 
 If I spoke with Sandeep while he adjusted a delayed delivery, I remember that he chose to give the customer an honest new window rather than ask the driver to rush. He left the work with the people handling it.
 
+**C2-32 grandparents' family-evening callback — include only if Candy attended C2-32; otherwise omit this paragraph:**
+
+Ajja and Ajji moved the veranda seat to make room for both of their ordinary routines. They did not need to agree about every detail to make the space work for tonight.
+
 **C2-82 grandparents' evening callback — include only if Candy attended C2-82; otherwise omit this paragraph:**
 
 If I sat with Ajja and Ajji on the last Sunday evening, I remember that nobody treated it as a farewell. They had their own plans for Monday, and I could enjoy being there without promising when I would return.
