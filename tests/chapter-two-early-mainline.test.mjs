@@ -60,6 +60,22 @@ test("C2-19 is gated by Ananya's existing acquaintance flag and her scheduled ho
   assert.equal(get("FRIDAY", "MORNING", "ananya", ["met-ananya", "c2-19-complete"]), null);
 });
 
+
+test("C2-29 is a Monday-evening home event with Ajji and remains a Candy-only observation until then", () => {
+  const event = get("MONDAY", "EVENING", "home");
+  assert.equal(event.id, "c2-29-edge-of-shade");
+  assert.equal(event.character, "ajji");
+  assert.equal(event.requiresCharacterPresence, true);
+  assert.equal(event.completeFlag, "c2-29-complete");
+  assert.match(event.text, /Neither asks for the bench to be moved/);
+  assert.match(event.text, /I have not made anything or finished a task/);
+  assert.match(event.text, /Sari, ba\\. Oota ready/);
+  assert.equal(event.choices.length, 1, "the scene is linear and creates no new activity choice");
+  assert.equal(get("MONDAY", "EVENING", "home", ["c2-29-complete"]), null);
+  assert.equal(get("TUESDAY", "EVENING", "home"), null);
+  assert.equal(get("MONDAY", "EVENING", "square"), null);
+});
+
 test("the three runtime events correspond to their canonical screenplay entries", async () => {
   const screenplay = await readFile(new URL("../docs/CHAPTER-2-SCRIPT.md", import.meta.url), "utf8");
   for (const id of ["15", "17", "19"]) {
