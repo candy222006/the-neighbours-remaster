@@ -222,7 +222,7 @@ test("C2-61 connects Meera's invited personal photo-essay visit without replacin
   assert.equal(event.completeFlag, "c2-61-complete");
   assert.equal(event.requiresCharacterPresence, true);
   assert.equal(event.advancesTime, false);
-  assert.match(event.text, /The town between showers/);
+  assert.equal(event.title, "The town between showers");
   assert.match(event.text, /Maybe rain isn't the subject/);
   assert.match(event.text, /The pictures can sit together because they share a feeling/);
   assert.doesNotMatch(event.text, /\*\*Continuity:\*\*/);
@@ -406,7 +406,7 @@ test("C2-54 connects Kavya's Sunday bakery scene and records only existing disco
   assert.equal(event.locationId, "bakery");
   assert.equal(event.completeFlag, "c2-54-complete");
   assert.equal(event.advancesTime, false);
-  assert.match(event.text, /The last tray isn't the last batch/);
+  assert.equal(event.title, "The last tray isn't the last batch");
   assert.match(event.text, /I'm Kavya, by the way/);
   assert.match(event.text, /The rain doesn't change the recipe/);
   assert.match(event.text, /A recipe helps me repeat something/);
@@ -552,7 +552,7 @@ test("C2-42 is a scheduled Deepa scene with privacy and care boundaries, not a g
   assert.match(firstMeeting.text, /I’m Deepa, Isha and Kabir’s mother/);
   assert.match(firstMeeting.text, /the form still matters/);
   assert.match(firstMeeting.text, /I can give something\. I can't promise to be there every day to look after it/);
-  assert.match(firstMeeting.text, /The drawings are useful because they remind an adult to ask a better question/);
+  assert.match(firstMeeting.text, /drawings are useful because they remind an adult to ask a better question/);
   assert.match(firstMeeting.text, /Good intentions can make you take up more space than you meant to/);
   assert.equal(firstMeeting.choices.length, 1);
   assert.equal(firstMeeting.choices[0].label, "Continue");

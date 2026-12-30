@@ -124,8 +124,8 @@ test('C2-47 is the four-choice Meera consent scene with first-meeting and later 
   ], 3);
   assert.ok(knownMeera);
   assert.doesNotMatch(knownMeera.text, /I’m Meera/);
-  assert.match(knownMeera.text, /earlier conversation about waiting before taking a photograph/);
-  assert.match(knownMeera.text, /Isha’s rough page layout/);
+  assert.match(knownMeera.text, /You remember the empty-layout frame I took from the green path/);
+  assert.match(knownMeera.text, /Isha a picture of the draft caption/);
 
   const oldConsent = meera.getMeeraArcEvent(
     'THURSDAY', 'EVENING', 'tea',
@@ -246,18 +246,20 @@ test('C2-20 replaces the duplicate Kabir arc slot and preserves first meetings',
   assert.doesNotMatch(alreadyMet.text, /I’m Kiran\. Where is it trying to go/);
   assert.ok(!alreadyMet.choices[0].effects.some(effect => effect.flag === 'met-kabir'));
   assert.ok(!alreadyMet.choices[0].effects.some(effect => effect.flag === 'met-kiran-shetty'));
-  assert.equal(youth.getKabirArcEvent('SATURDAY', 'AFTERNOON', 'shetty-home', ['c2-20-missed'], 3), null,
-    'the old first-meeting event must not run in the earlier week-three window');
-  assert.equal(youth.getKabirArcEvent('WEDNESDAY', 'EVENING', 'shetty-home', ['c2-20-missed'], 4), null,
-    'the old Kabir arc must not replace the missed mainline scene before C2-78');
   const recoveredIntroduction = youth.getKabirArcEvent(
-    'SATURDAY', 'AFTERNOON', 'shetty-home', ['c2-20-missed'], 4
+    'SATURDAY', 'AFTERNOON', 'shetty-home', ['c2-20-missed'], 3
   );
   assert.ok(recoveredIntroduction);
-  assert.equal(recoveredIntroduction.id, 'kabir-first-meeting');
+  assert.equal(recoveredIntroduction.id, 'kabir-first-meeting',
+    'the existing first-meeting recovery runs before C2-78 in the same Saturday window');
+  assert.equal(youth.getKabirArcEvent('WEDNESDAY', 'EVENING', 'shetty-home', ['c2-20-missed'], 4), null,
+    'the old Kabir arc must not replace the missed mainline scene before C2-78');
+  assert.equal(youth.getKabirArcEvent(
+    'SATURDAY', 'AFTERNOON', 'shetty-home', ['c2-20-missed'], 4
+  ), null, 'the first-meeting recovery is confined to the C2-78 window');
 
   const recovery = youth.getKabirMainlineEvent(
-    'SATURDAY', 'AFTERNOON', 'shetty-home', ['c2-20-missed', 'met-kabir'], 4
+    'SATURDAY', 'AFTERNOON', 'shetty-home', ['c2-20-missed', 'met-kabir'], 3
   );
   assert.ok(recovery);
   assert.equal(recovery.id, 'c2-78-kabir-stop-card');
@@ -267,7 +269,7 @@ test('C2-20 replaces the duplicate Kabir arc slot and preserves first meetings',
   assert.doesNotMatch(recovery.text, /He remembers the earlier question/);
 
   const attendedContext = youth.getKabirMainlineEvent(
-    'SATURDAY', 'AFTERNOON', 'shetty-home', ['c2-20-complete', 'met-kabir'], 4
+    'SATURDAY', 'AFTERNOON', 'shetty-home', ['c2-20-complete', 'met-kabir'], 3
   );
   assert.ok(attendedContext);
   assert.match(attendedContext.text, /He remembers the earlier question about keeping the bus turn open/);
@@ -328,7 +330,7 @@ test('C2-84 is a non-time-consuming final scene with the correct book location',
   assert.equal(finalScene.getChapterTwoFinalSceneEvent(20, 2, 'home', []), null);
   assert.equal(finalScene.getChapterTwoFinalSceneEvent(20, 3, 'market', []), null);
 
-  const missedMidpoint = finalScene.getChapterTwoFinalSceneEvent(20, 3, 'home', []);
+  const missedMidpoint = finalScene.getChapterTwoFinalSceneEvent(20, 3, 'home', ['c2-82-complete']);
   assert.ok(missedMidpoint);
   assert.equal(missedMidpoint.completeFlag, 'c2-84-complete');
   assert.equal(missedMidpoint.choices.length, 1);
@@ -336,12 +338,12 @@ test('C2-84 is a non-time-consuming final scene with the correct book location',
   assert.match(missedMidpoint.text, /the bag where I left it after arriving/);
   assert.doesNotMatch(missedMidpoint.text, /Ajja’s story about how I used to bring the book packed/);
 
-  const attendedMidpoint = finalScene.getChapterTwoFinalSceneEvent(20, 3, 'home', ['c2-62-complete']);
+  const attendedMidpoint = finalScene.getChapterTwoFinalSceneEvent(20, 3, 'home', ['c2-82-complete', 'c2-62-complete']);
   assert.ok(attendedMidpoint);
   assert.match(attendedMidpoint.text, /the drawer where I put it after the family conversation/);
   assert.match(attendedMidpoint.text, /Ajja’s story about how I used to bring the book packed/);
 
-  assert.equal(finalScene.getChapterTwoFinalSceneEvent(20, 3, 'home', ['c2-84-complete']), null);
+  assert.equal(finalScene.getChapterTwoFinalSceneEvent(20, 3, 'home', ['c2-82-complete', 'c2-84-complete']), null);
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(main, /getChapterTwoFinalSceneEvent\(/);
   assert.match(main, /openPersonalActivity\(chapterTwoFinalScene, false\)/);

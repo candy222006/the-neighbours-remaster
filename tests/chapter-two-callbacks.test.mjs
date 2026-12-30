@@ -225,7 +225,7 @@ test('all six C2-13 callbacks stay one-shot through the integrated resolver', as
   const arcs = await loadModuleGraph('src/story/arcs/index.ts');
   const cases = [
     ['SATURDAY', 'EVENING', 'tea', [
-      'met-meera', 'meera-arc-complete', 'c2-13-meera-complete'
+      'met-meera', 'meera-arc-complete', 'c2-13-meera-complete', 'c2-47-missed'
     ], 'Meera'],
     ['SATURDAY', 'EVENING', 'square', [
       'met-tara', 'tara-arc-1-complete', 'tara-arc-2-complete',
@@ -262,7 +262,7 @@ test('Meera’s alternate C2-13 windows share one completion flag in either visi
   const callbacks = await loadModuleGraph('src/story/arcs/chapter-two-callbacks.ts');
   const arcs = await loadModuleGraph('src/story/arcs/index.ts');
   const world = await loadModuleGraph('src/world/daily-loop.ts');
-  const baseFlags = ['met-meera', 'meera-arc-complete'];
+  const baseFlags = ['met-meera', 'meera-arc-complete', 'c2-47-missed'];
   const windows = [
     ['SATURDAY', 'EVENING', 'tea', 19],
     ['SUNDAY', 'MORNING', 'green-path', 20]
