@@ -99,6 +99,72 @@ export function getChapterTwoEarlyMainlineEvent(
 
 
 
+
+  if (week === 2 && day === 'TUESDAY' && period === 'EVENING' && locationId === 'provision' && !has(flags, 'c2-56-complete') && !has(flags, 'chapter-two-complete')) {
+    const discoveryEffects: CharacterArcEvent['choices'][number]['effects'] =
+      has(flags, 'visited-provision') ? [] : [{ flag: 'visited-provision' }];
+    return {
+      id: 'c2-56-ravi-remembers-the-house',
+      character: 'candy',
+      speaker: 'Narration',
+      title: 'Ravi uncle remembers the house',
+      locationId: 'provision',
+      completeFlag: 'c2-56-complete',
+      requiresCharacterPresence: false,
+      advancesTime: false,
+      text: [
+        "The store is bright under its tube lights. A ceiling fan hums above the biscuit jars, and a small radio plays behind the counter. The shelves are close together, with packets of rice and lentils stacked near the back and household essentials arranged beside the counter.",
+        "Ravi looks up when I enter.",
+        "**RAVI:** Ah. You're Saraswathi aunty's grandson, aren't you?",
+        "I stop for a moment. He smiles as if he has already decided that I am.",
+        "**RAVI:** I thought so. You used to come here with your grandparents. Smaller than the counter, I think.",
+        "I say I remember the store, but not every visit.",
+        "**RAVI:** That's all right. You were here for the biscuits. I was the person asking your grandfather whether he needed anything else.",
+        "He does not seem offended that I cannot place him immediately. He asks how Ajja and Ajji are doing. I tell him they are well, and that I am staying with them for a longer stretch this time.",
+        "**RAVI:** Good. They like having someone around. Your grandfather still walks past in the mornings?",
+        "I say he does. Ravi nods. Sometimes Ajja buys something small; sometimes he only waves from the road. Ravi seems content with either.",
+        "He asks whether I need anything. I look at the shelves. I came in because I wanted to see the store properly, but now that I am here I realise I do not have a particular item in mind.",
+        "**CANDY:** Has the store changed much?",
+        "**RAVI:** Enough that you won't find everything where you remember it. Not that you were old enough to remember the shelves.",
+        "He points towards the back. The rice and flour used to be on the other side. He moved them after changing the counter layout. The biscuit jars are still near the front because children can see them, though he says he has learned not to keep the expensive packets on the lowest shelf.",
+        "**RAVI:** People get used to a place. If I move everything at once, they'll spend a week asking where their usual things have gone.",
+        "A customer enters and asks for a particular packet. Ravi reaches towards its usual shelf, then notices the space is empty. He checks the stock list and says the delivery should arrive tomorrow. The customer asks whether another brand is similar.",
+        "Ravi takes down two packets and explains the difference: one is cheaper but has a slightly different texture; the other is closer to the familiar brand but costs a little more. He does not steer the customer towards the expensive one. The customer chooses the smaller packet of the familiar brand and leaves.",
+        "Ravi puts the other packet back.",
+        "**RAVI:** If I don't have what someone came for, I should say so. Making them buy something they don't want only means they won't trust me next time.",
+        "I ask whether he remembers every customer.",
+        "**RAVI:** Every name? No. Sometimes I remember what they usually buy. Sometimes I remember a face. Sometimes I only remember that someone asked me to keep a thing aside and I must check whether I actually did.",
+        "He says he remembers my grandparents because they have been coming to the store for years. He remembers me as a child only in pieces: a small figure near the counter, a question about biscuits, and a habit of looking at the shelves while the adults talked.",
+        "**RAVI:** You don't have to remember me. I remember the house. That's enough to start.",
+        "The sentence is casual. He turns to straighten a stack of packets, leaving me room to decide whether to continue the conversation.",
+        "I admit that I remember the jars and the fan more clearly than the store itself. Ravi laughs and says the fan has been there longer than most of the shelves. He tells me which counter used to stand near the entrance, then asks whether I want to look around.",
+        "I ask what Ajja and Ajji usually buy. Ravi says he will not list their shopping for me. Ajji prefers checking produce herself at the market; the store is for the things that keep. He says that is how many households shop, each with their own habits.",
+        "I ask whether the neighbourhood has changed. Ravi says some families have moved, some children have grown up and some shops have changed hands. The lane is still familiar, but the people using it are not frozen in the same year. He notices the changes most when an old customer brings a younger family member.",
+        "**RAVI:** The shop stays in one place. The people don't.",
+        "He glances towards the entrance as another customer passes outside, then returns to the small stack he was arranging. He does not ask me to stay or find another reason to keep talking.",
+        "I ask whether he remembers what my grandparents usually buy because they have been regular customers for so long.",
+        "**RAVI:** I remember the broad things. I don't keep a list of their lives.",
+        "He says Ajji knows what she needs and will ask if she wants something kept aside. Ajja sometimes comes in for one item and leaves with another because he noticed it near the counter. Ravi can recognise their habits without assuming he has a right to know their plans.",
+        "He tells me that when a familiar customer comes in with someone younger, he sometimes remembers the child before the adult remembers him. That can be a pleasant way to begin a conversation, but he tries not to make the person feel they owe him a memory.",
+        "**RAVI:** People change. A child who came for biscuits is not still that child. I can say I remember the family. I can't tell someone who they were.",
+        "I look at the jars near the counter. I remember them because they were at my eye level when I was small. Now they are lower than my shoulder. The store has not changed its shelves to preserve my memory; I have simply grown past the height from which I used to see them.",
+        "Ravi notices where I am looking.",
+        "**RAVI:** You used to stand there and decide for a long time.",
+        "**CANDY:** I was choosing carefully.",
+        "**RAVI:** You were choosing between two packets that cost almost the same.",
+        "He laughs, and I do too. I do not remember the choice, but I can imagine the seriousness of it. Ravi does not insist that I should remember. He has given me a small picture of the old visits without claiming that we were close.",
+        "The customer leaves with the other items. Ravi returns to the counter and straightens the stock list. He says the shop has to keep changing with the people who use it, but not so quickly that everyone loses the place they know. He has moved the shelves, changed the counter and learned to order differently. The fan still turns above us.",
+        "**RAVI:** Some things stay because they work. Some stay because people like seeing them there. You have to know which is which.",
+        "I look around once more. The jars, the narrow aisle and the fan are familiar in a way that does not require me to remember every visit. I can begin again from here, as an adult who knows the shop is part of the neighbourhood, not as a child expected to recognise everything.",
+        "Ravi folds the stock list and puts it beneath the counter. He does not ask whether I will come back tomorrow. The store will be open when it is open, and I can return when I have a reason.",
+        "I leave without buying anything. Ravi simply says to come by whenever I need something.",
+        "**RAVI:** Tell your Ajji I said hello. And tell your Ajja the fan still works.",
+        "I say I will. Outside, the lane looks the same as it did when I entered, but I know one more person who belongs to its ordinary rhythm.",
+      ].join('\\n\\n'),
+      choices: continuation('Ravi remembers Candy through his long familiarity with the grandparents. The visit records the established provision store without creating an errand, purchase or household shopping duty.', discoveryEffects)
+    };
+  }
+
   if (week === 2 && day === 'SUNDAY' && period === 'AFTERNOON' && locationId === 'bakery' && !has(flags, 'c2-54-complete') && !has(flags, 'chapter-two-complete')) {
     const kavyaKnown = has(flags, 'bakery-talked-to-kavya');
     const opening = kavyaKnown ? '' : "**KAVYA:** I'm Kavya, by the way. I run this bakery.";
