@@ -34,12 +34,31 @@ test('Tidebound has keyboard and touch controls, exit/resume and saved stage pro
   assert.match(main, /activeComputerApp !== 'arcade' && tideboundStop/);
 });
 
-test('Last Stand has a desktop-only return route to the arcade library', async () => {
+test('Last Stand returns to the correct game library on desktop and phone', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   const start = main.indexOf('function renderBattleArena');
   const end = main.indexOf('function renderComputerApp', start);
   const battle = main.slice(start, end);
   assert.match(battle, /data-arcade-back/);
-  assert.match(battle, /backToArcade\.hidden = !desktop/);
-  assert.match(battle, /renderComputerArcade\(container\)/);
+  assert.match(battle, /backToArcade\.hidden = false/);
+  assert.match(battle, /desktop \? 'BACK TO ARCADE' : 'BACK TO GAMES'/);
+  assert.match(battle, /desktop \? renderComputerArcade\(container\) : renderPhoneGames\(container\)/);
+});
+
+
+test('Tidebound controls meet 44px targets on coarse pointers without changing desktop grid dimensions', async () => {
+  const css = await readFile(new URL('../src/style.css', import.meta.url), 'utf8');
+  assert.match(css, /@media \(hover: none\) and \(pointer: coarse\) \{\s*\.tidebound-dpad \{ grid-template-columns: repeat\(3, 44px\); grid-template-rows: repeat\(2, 44px\); \}/);
+  assert.match(css, /\.tidebound-dpad button,[\s\S]*?\.tidebound-overlay button \{ min-width: 44px; min-height: 44px;/);
+  assert.match(css, /\.tidebound-dpad\{display:grid;grid-template-columns:repeat\(3,42px\);grid-template-rows:repeat\(2,38px\)/);
+});
+
+test('Tidebound clears held input when the document is hidden and removes the listener on stop', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const start = main.indexOf('function renderComputerAdventure');
+  const end = main.indexOf('function renderBattleArena', start);
+  const adventure = main.slice(start, end);
+  assert.match(adventure, /const visibilityChange = \(\): void => \{ if \(document\.hidden\) clearInput\(\); \}/);
+  assert.match(adventure, /document\.addEventListener\('visibilitychange', visibilityChange\)/);
+  assert.match(adventure, /document\.removeEventListener\('visibilitychange', visibilityChange\)/);
 });

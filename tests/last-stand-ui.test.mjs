@@ -29,6 +29,6 @@ test('Last Stand supports touch controls and releases captured input safely', ()
 
 test('leaving the Arcade stops its animation loop and records completed matches', () => {
   assert.match(main, /function renderComputerDesktop\(\): void \{\s*stopBattleArena\(\)/);
-  assert.match(main, /Computer — Last Stand —/);
+  assert.match(main, /\(desktop \? 'Computer' : 'Phone'\) \+ ' — Last Stand — '/);
   assert.match(main, /recordJournalEntry\('personal', 'Last Stand'/);
 });

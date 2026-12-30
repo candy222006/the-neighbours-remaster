@@ -1269,6 +1269,11 @@
 .harbour-game-history-row .is-positive{color:#3e6b49}
 .harbour-game-history-row .is-negative{color:#9b5143}
 @media(max-width:620px){.harbour-game-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.harbour-game-upgrades{grid-template-columns:1fr}.harbour-game-heading{padding:14px}.harbour-game-heading h2{font-size:24px}.harbour-game-mark{width:44px;height:44px;font-size:22px}}
+.phone-harbour-back{display:block;width:100%;margin:0 0 10px;padding:10px 12px;border:1px solid #526b50;background:#f0eddf;color:#405341;text-align:left;font-size:9px;font-weight:900;letter-spacing:.1em}
+@media (hover: none) and (pointer: coarse){
+  .harbour-game-actions button,.harbour-game-upgrade button,.phone-harbour-back{min-height:44px}
+  .harbour-game-price input{min-height:44px;touch-action:pan-y}
+}
 .harbour-game-history-row{grid-template-columns:minmax(55px,.7fr) minmax(90px,1fr) auto}
 
 
@@ -1585,6 +1590,16 @@
 .tidebound-overlay button{min-height:38px;border:1px solid #526b50;background:#526b50;color:#fffdf2;font-size:10px;font-weight:900;letter-spacing:.08em}
 .last-stand-new[data-arcade-back]{background:#344d46}
 @media(max-width:620px){.computer-arcade-grid,.tidebound-stage-grid{grid-template-columns:1fr}.tidebound-game-hud{font-size:9px}.tidebound-game-shell{padding:6px}.tidebound-touch-controls{gap:18px}}
+@media (hover: none) and (pointer: coarse) {
+  .tidebound-dpad { grid-template-columns: repeat(3, 44px); grid-template-rows: repeat(2, 44px); }
+  .tidebound-dpad button,
+  .tidebound-dash,
+  .tidebound-game-actions button,
+  .tidebound-stage-card button,
+  .tidebound-resume,
+  .tidebound-back,
+  .tidebound-overlay button { min-width: 44px; min-height: 44px; touch-action: manipulation; }
+}
 
 
 /* Cross-stall market basket and quantity controls. */
@@ -1774,3 +1789,20 @@
 @media(prefers-reduced-motion:reduce){
   .title-menu-panel{animation:none}
 }
+
+
+/* Dedicated phone Games app: reuse the shared game runners in a touch-first library. */
+.phone-games-content{min-width:0}
+.phone-game-library{display:grid;gap:13px;padding:4px 2px 10px;color:#263a36}
+.phone-game-library-heading{display:grid;gap:5px;padding:12px 14px;border:1px solid #a6ad98;background:linear-gradient(120deg,#e9e3d2,#f5f1e7)}
+.phone-game-library-heading small{color:#71806b;font-size:9px;font-weight:900;letter-spacing:.14em}
+.phone-game-library-heading h3{margin:0;color:#34463a;font:25px Georgia,serif}
+.phone-game-library-heading p{margin:0;color:#687366;font-size:11px;line-height:1.5}
+.phone-game-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.phone-game-card{display:grid;align-content:start;gap:8px;min-width:0;padding:13px;border:1px solid #a6ad98;background:#f0eddf}
+.phone-game-card h4{margin:0;color:#2e4037;font:20px Georgia,serif}
+.phone-game-card p{margin:0;color:#687366;font-size:11px;line-height:1.5}
+.phone-game-card>small{color:#78816f;font-size:9px;font-weight:900;letter-spacing:.06em}
+.phone-game-card button{min-height:44px;padding:10px 12px;border:1px solid #526b50;background:#526b50;color:#fffdf2;font-size:9px;font-weight:900;letter-spacing:.08em;touch-action:manipulation}
+@media(max-width:620px){.phone-game-grid{grid-template-columns:1fr}.phone-game-card{padding:12px}.phone-game-card button{width:100%}}
+@media(prefers-reduced-motion:reduce){.phone-game-card button{transition:none}}

@@ -1,5 +1,51 @@
 # Mira — Current Technical Handoff
 
+## Current Candy-authorized technical execution — 30 December 2026
+
+This section supersedes the older "NEXT STEP FOR MIRA" for the bounded technical feature-completion work Candy explicitly authorized on 30 December. Avi continues to own authored story, dialogue, character canon and artwork; no such content is being edited here.
+
+### Completed job — dedicated phone Games entry
+- **Outcome:** Added a discoverable phone Games app reusing the existing Last Stand and Tidebound Trail runners, with device-specific return navigation and lifecycle cleanup. Desktop Arcade remains available.
+- **Evidence:** PR [#403](https://github.com/candy222006/the-neighbours-remaster/pull/403), branch `mira/phone-games-app-2026-12-30`, exact verified head `f4c70fec720bf3e28bb19e8e8d3166b90806b91d`, squash merge `bdb2f62caa711ec0a6bb8fca2b3ae3ae885a7177`. Verify run #3807 passed all workflow steps, including `npm test`, story graph lint, asset checks, typecheck/build and production-bundle validation.
+- **Limit:** No Android handset test is claimed.
+
+### Completed job — add Harbour Days to phone Games
+- **Outcome:** Added Harbour Days as the third phone Games card. The phone uses the existing deterministic simulation and the same `harbour-days-state:` save flag as the computer; phone-only Back to Games navigation and coarse-pointer 44px controls were added. The computer entry and default renderer behaviour remain intact.
+- **Evidence:** PR [#404](https://github.com/candy222006/the-neighbours-remaster/pull/404), branch `mira/phone-harbour-days-2026-12-30`, exact verified head `04b51c3fd3480222363f8b62d3479450856726d8`, squash merge `93f09fb3838e4fc3f1da92720a4777c6665ab64f`. Verify run #3856 passed on that exact head: full `npm test`, story graph lint, asset checks, TypeScript/build and production-bundle validation.
+- **Limit:** No Android handset test is claimed.
+- **Target files:** `src/main.ts`, `src/style.css`, `tests/phone-games-ui.test.mjs`, and `docs/MIRA-PHONE-HARBOUR-DAYS-EXECUTION-DRAFT-2026-12-30.md`.
+- **Dependency / owner:** Candy's 30 December authorization covers this technical feature slice and Mira-owned merge after successful exact-head verification. No Avi-owned story/art dependency.
+
+### Completed job — Tidebound Trail phone touch robustness
+- **Outcome:** Raised Tidebound's D-pad, stage, game-action, back and overlay targets to at least 44px on coarse-pointer devices while retaining the original desktop sizing and grid layout. Added a `visibilitychange` handler that clears held movement/dash input when the document is hidden and removes the handler when the run stops. No level, movement, dash, hazard, progression or save rules changed.
+- **Evidence:** PR [#406](https://github.com/candy222006/the-neighbours-remaster/pull/406), branch `mira/tidebound-phone-touch-robustness-2026-12-30`, exact verified head `9963fbe5fe2bc30e8a65ef8bebe9286da525a678`, squash merge `6b11f503fd98c156a8d76578920173e75980f365`. Verify run #3881 passed on that exact head: full `npm test`, story graph lint, asset checks, TypeScript/build and production-bundle validation.
+- **Limit:** No Android handset test is claimed.
+- **Target files:** `src/main.ts`, `src/style.css`, `tests/computer-adventure-ui.test.mjs`, and the per-task execution draft.
+
+### Completed job — Harbour Days live forecast feedback
+- **Outcome:** The Harbour Days menu-price slider now recalculates the visitor forecast, stock recommendation/shortage and promotion hint on every `input` event. The dashboard and slider are not rebuilt while dragging, so the interaction remains continuous. The deterministic forecast model, business economics, price bounds, save state, computer and phone renderer behaviour are unchanged.
+- **Evidence:** PR [#408](https://github.com/candy222006/the-neighbours-remaster/pull/408), branch `mira/harbour-live-forecast-2026-12-30`, exact verified head `3374e143572295784783035e7df7a489f49e25ae`, squash merge `4083b8f68930530c3683b78bbbf914f9f7880a0d`. Verify run #3906 passed on that exact head: full `npm test`, story graph lint, asset checks, TypeScript/build and production-bundle validation.
+- **Limit:** No Android handset test is claimed.
+- **Target files:** `src/main.ts`, `tests/harbour-days-ui.test.mjs`, and `docs/MIRA-HARBOUR-LIVE-FORECAST-EXECUTION-DRAFT-2026-12-30.md`.
+
+### Completed job — phone plan notification badge continuity
+- **Outcome:** The shared phone indicator-count helper now includes active objectives scheduled for today in both the Calendar and Alerts badge totals. The calculation uses the existing `getScheduledObjectivesForDay` and `getObjectiveStatus` source of truth, matching the plan notifications already rendered in Alerts. Existing unread-message, private-thread, family-check-in, neighbourhood-post and due-reminder sources remain unchanged; no duplicate notification, objective or reminder state was added.
+- **Evidence:** PR [#410](https://github.com/candy222006/the-neighbours-remaster/pull/410), branch `mira/phone-plan-notification-badges-2026-12-30`, exact verified head `07a925cf782cb6d1fcf271014c07fd36aaf17809`, squash merge `e587cc5dfc15b65202d637489d23399981388fd6`. Verify run #3923 passed on that exact head: full `npm test`, story graph lint, asset checks, TypeScript/build and production-bundle validation.
+- **Limit:** No Android handset test is claimed.
+- **Target files:** `src/main.ts`, `tests/phone-notification-badges.test.mjs`, and the per-task execution draft.
+
+### Completed job — phone/computer cross-system acceptance
+- **Outcome:** Added explicit acceptance coverage for phone reminder and computer-device-handoff save restoration, short-landscape phone app scrolling, Last Stand landscape sizing, Tidebound coarse-pointer controls, reduced-motion fallback and in-game calendar timing. Existing suites also cover save-slot migration/recovery, reminder lifecycle, My Plans/calendar/objective transitions, family calls and journal history, player messages, offline local browser routes/search, and two-way computer/phone handoffs.
+- **Evidence:** PR [#412](https://github.com/candy222006/the-neighbours-remaster/pull/412), branch `mira/cross-system-acceptance-2026-12-30`, exact verified head `3c274c28909f5af3d33043031a88892825f39bd1`, squash merge `33a9eef83d0c362e26a5d16ed01a565911b369eb`. Verify run #3929 passed on that exact head: full `npm test`, story graph lint, asset checks, TypeScript/build and production-bundle validation.
+- **Automated acceptance result:** Passed for the tested browser/runtime paths. No runtime feature changes were required for this final acceptance slice.
+
+### Remaining final delivery gate — Android packaging and physical-device acceptance
+- **Not performed:** Android packaging/build/install, physical handset testing, portrait/landscape rotation, real touch feel, background/foreground lifecycle, cold offline launch, persistence after force-close/reopen, and device-level reduced-motion settings.
+- **Next action:** Candy to decide/arrange the final Android build and physical-device acceptance. If Mira is asked to prepare the package, first inspect the current Android project/toolchain and required signing configuration; do not invent credentials or publish a release.
+- **Status:** Feature-completion and automated cross-system acceptance jobs are complete. Device-only acceptance remains open and must not be described as passed.
+- **Ownership:** Candy owns the final delivery decision. No Avi-owned story or art changes are required for this gate.
+
+
 **Updated:** 29 December 2026  
 **Repository:** `candy222006/the-neighbours-remaster`
 
