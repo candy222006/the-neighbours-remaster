@@ -11,6 +11,14 @@ function sceneById(screenplay, id) {
   return lines.slice(start, next < 0 ? lines.length : next).join("\n");
 }
 
+test("C2-26 and C2-32 are dedicated connections, not remaining screenplay-only entries", () => {
+  const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
+  assert.match(matrix, /\| C2-26 — A game without a host \| \`c2-26-rohan-game-without-host\`/);
+  assert.match(matrix, /\| C2-32 — The hour when nobody stops \| \`c2-32-grandparents-evening\`/);
+  assert.match(matrix, /remaining \*\*39 required mainline entries\*\*/);
+  assert.doesNotMatch(matrix, /remaining \*\*39 required mainline entries\*\*[^\\n]*C2-26|remaining \*\*39 required mainline entries\*\*[^\\n]*C2-32/);
+});
+
 test("C2-53 route matrix maps to the personal work-boundary scene, not the old exception event", () => {
   const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
   assert.match(matrix, /\| C2-53 — The question that can wait until morning \| \`c2-53-devika-work-boundary\` \| Devika's home, Tuesday 23 June evening/);
