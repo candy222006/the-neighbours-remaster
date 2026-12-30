@@ -176,7 +176,7 @@ test("C2-57 connects the ordinary family video call inside the two-week chapter"
   assert.equal(event.completeFlag, "c2-57-complete");
   assert.equal(event.advancesTime, false);
   assert.match(event.text, /temporary resident/);
-  assert.match(event.text, /They've been there just over a week/);
+  assert.match(event.text, /You've been there just over a week/);
   assert.doesNotMatch(event.text, /PROLOGUE CONTINUITY|First-meeting recovery|stay-motivation-grandparents/);
   assert.equal(event.choices.length, 1);
   assert.deepEqual(event.choices[0].effects, []);
