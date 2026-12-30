@@ -458,3 +458,13 @@ test('C2-28 resolves independently of named-resident presence and its missed win
   assert.match(main, /state\.world\.dayIndex > 20/);
   assert.match(main, /state\.flags\.push\('c2-28-missed'\)/);
 });
+
+
+test('C2-28 remains a separate story moment and cannot pre-empt resident arc callbacks', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const index = await readFile(new URL('../src/story/arcs/index.ts', import.meta.url), 'utf8');
+  assert.match(main, /getC228MainlineEvent\(\s*day,\s*period,\s*state\.world\.locationId,\s*arcFlags,\s*state\.world\.week\s*\)/);
+  assert.match(main, /openCharacterArc\(chapterTwoQuietView\)/);
+  assert.doesNotMatch(index, /getC228MainlineEvent/);
+  assert.match(index, /return getAnanyaArcEvent\(day, period, locationId, flags, relationships\.ananya, week\)/);
+});
