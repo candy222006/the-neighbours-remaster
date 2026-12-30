@@ -1031,3 +1031,13 @@ These are Phase 3 public-place/event consistency slices, not Phase 6 work. Their
 ### Next phase
 
 Phase 1 and Phase 2 exit criteria are met on current main. Phase 3 is active. Continue with the six current-main-based draft candidates above in this controlled review sequence: #415 → #417 → #420 → #416 → #418 → #419. All six currently have passing exact-head Verify runs but no Avi review/approval; do not merge or independently integrate them. While awaiting review, no distinct non-overlapping Phase 3 implementation slice has been identified: the remaining acceptance gaps are represented by these candidates, and further work in their shared files would duplicate or conflict with pending review. Do not revive #261–#266 or #211. Avi retains all review and merge authority.
+
+### Phase 3 Job 11 — exact-head handoff (30 December 2026)
+
+- **Outcome:** completed public-place activity-to-visit mapping for all daily activities performed inside registered public destinations, including all three paid boathouse trips. Failed purchases do not create visits; existing same-period deduplication remains intact.
+- **PR / branch / exact SHA:** [PR #420](https://github.com/candy222006/the-neighbours-remaster/pull/420), `mira/phase3-public-place-activity-visit-accounting-2026-12-30`, `32c0eea882df7e1fac2c5b869d0dd714be75f909`.
+- **Files:** `src/main.ts`, `tests/public-place-visits.test.mjs`.
+- **Verification:** Verify run #52801487830 passed on that exact SHA: 879 tests passed, 0 failed; story graph lint, runtime asset manifest, story/relationship validation, TypeScript, production build and production-bundle isolation passed.
+- **Not claimed:** no manual gameplay or physical-device acceptance.
+- **Remaining blocker / owner:** Avi's review and approval; Avi retains all merge authority. PR #420 remains open, draft and unmerged.
+- **Next action:** the six remaining Phase 3 candidate slices are already represented by #415 → #417 → #420 → #416 → #418 → #419. Their exact-head Verify runs pass, but no submitted Avi reviews are present. No distinct, non-overlapping Phase 3 implementation remains in the current approved scope; wait for Avi's review rather than duplicate work or advance to Phase 4.
