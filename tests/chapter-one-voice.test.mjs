@@ -255,19 +255,6 @@ test('Srinivasa keeps reflective advice grounded in everyday neighbourhood detai
   assert.match(chapterOneStory['saturday-evening-home'].text, /The best part, he adds, often comes after the work/);
   assert.doesNotMatch(chapterOneStory['saturday-evening-home'].text, /Ajja says[^.]+\. Ajja adds/);
 
-test('family conversations keep speaker attributions varied and readable', () => {
-  const amma = chapterOneStory['friday-call-amma'].text;
-  assert.equal((amma.match(/\\bshe asks\\b/gi) ?? []).length, 1);
-  assert.match(amma, /“You settling in\?”/);
-
-  const saturday = chapterOneStory['saturday-evening-home'].text;
-  assert.equal((saturday.match(/\\bAjja says\\b/gi) ?? []).length, 2);
-  assert.doesNotMatch(saturday, /Ajja says[^.]+\\. Ajja says/);
-
-  const garden = chapterOneStory['saturday-evening-garden'].text;
-  assert.equal((garden.match(/\\bAjji says\\b/gi) ?? []).length, 1);
-  assert.match(garden, /She still checks them when she goes out to hang the washing/);
-});
   assert.match(chapterOneStory['saturday-evening-home-reflection'].text, /all the times they had to get used to one another/);
   assert.match(chapterOneStory['sunday-grandfather-memory-callback'].text, /spent enough time in the house/);
   assert.match(chapterOneStory['arrival-grandfather-family'].text, /The house changed even though we stayed/);
@@ -288,6 +275,20 @@ test('family conversations keep speaker attributions varied and readable', () =>
   );
 });
 
+
+test('family conversations keep speaker attributions varied and readable', () => {
+  const amma = chapterOneStory['friday-call-amma'].text;
+  assert.equal((amma.match(/\bshe asks\b/gi) ?? []).length, 1);
+  assert.match(amma, /“You settling in\?”/);
+
+  const saturday = chapterOneStory['saturday-evening-home'].text;
+  assert.equal((saturday.match(/\bAjja says\b/gi) ?? []).length, 2);
+  assert.doesNotMatch(saturday, /Ajja says[^.]+\. Ajja says/);
+
+  const garden = chapterOneStory['saturday-evening-garden'].text;
+  assert.equal((garden.match(/\bAjji says\b/gi) ?? []).length, 1);
+  assert.match(garden, /She still checks them when she goes out to hang the washing/);
+});
 
 test('Saraswathi shows care through practical details rather than polished maxims', () => {
   assert.match(chapterOneStory['arrival-grandmother-memory'].text, /I don't want every old thing sitting here just because it belonged to us/);
