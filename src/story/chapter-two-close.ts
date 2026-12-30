@@ -77,17 +77,14 @@ export function getChapterTwoCloseEvent(
   flags: string[],
   periodIndex = 0
 ): PersonalActivityEvent | null {
-  // World day index 0 is Monday 8 June 2026. C2-84 is Monday 6 July
-  // (index 28), and C2-14 follows it later that morning. If C2-84 is missed,
-  // close after the morning period ends, not before the player can attend it.
-  const finalMorningPassed = dayIndex > 28 || (dayIndex === 28 && periodIndex > 0);
-  const finalSceneCompleted = dayIndex === 28 && has(flags, 'c2-84-complete');
-  if ((!finalMorningPassed && !finalSceneCompleted) || has(flags, 'chapter-two-complete')) return null;
+  // World day index 0 is Monday 8 June 2026. Chapter Two ends after
+  // Sunday 28 June (index 20), following the final-night C2-84 moment.
+  // The close appears on Monday 29 June, whether C2-84 was attended or missed.
+  const finalDayPassed = dayIndex > 20;
+  if (!finalDayPassed || has(flags, 'chapter-two-complete')) return null;
 
   const notes = personalCallbacks(flags);
-  const opening = dayIndex === 28
-    ? 'Monday, 6 July. The date has moved on, but the neighbourhood has not turned into something else overnight. The three weeks were made of small things: doors opening, plans changing, people disagreeing and then carrying on with their day.'
-    : 'The final morning has passed. The date has moved on, but the neighbourhood has not turned into something else overnight. The three weeks were made of small things: doors opening, plans changing, people disagreeing and then carrying on with their day.';
+  const opening = 'Monday, 29 June. The date has moved on, but the neighbourhood has not turned into something else overnight. The two weeks were made of small things: doors opening, plans changing, people disagreeing and then carrying on with their day.';
   const text = [
     opening,
     sharedSpaceReflection(flags),
