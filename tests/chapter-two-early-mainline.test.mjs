@@ -14,6 +14,12 @@ const get = (day, period, location, flags = [], week = 2, relationships = {}) =>
 const getTara = (day, period, location, flags = [], week = 3) =>
   arc.getChapterTwoTaraMainlineEvent(day, period, location, flags, week);
 
+const youthSource = await readFile(new URL("../src/story/arcs/youth.ts", import.meta.url), "utf8");
+const youthJavascript = ts.transpileModule(youthSource, {
+  compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+}).outputText;
+const youth = await import("data:text/javascript;base64," + Buffer.from(youthJavascript).toString("base64"));
+
 const calendarSource = await readFile(new URL("../src/world/calendar.ts", import.meta.url), "utf8");
 const calendarJavascript = ts.transpileModule(calendarSource, {
   compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
@@ -78,6 +84,36 @@ test("C2-56 connects Ravi's established provision store without creating a purch
   assert.equal(get("WEDNESDAY", "EVENING", "provision", [], 2), null);
   assert.equal(get("TUESDAY", "EVENING", "market", [], 2), null);
   assert.equal(get("TUESDAY", "EVENING", "provision", [], 3), null, "the 16 June scene must not reappear in Week 3");
+});
+
+test("C2-58 preserves all four Rohan invitation outcomes and completes the shared conversation", async () => {
+  const world = await loadWorldModule();
+  const people = world.peopleAt("SATURDAY", "EVENING", "nayak-home", [], 12);
+  assert.ok(people.some(person => person.id === "rohan-nayak" && person.status === "around"));
+
+  const firstMeeting = youth.getRohanMainlineInviteEvent("SATURDAY", "EVENING", "nayak-home", [], 2);
+  assert.equal(firstMeeting.id, "c2-58-rohan-invitation");
+  assert.equal(firstMeeting.character, "rohan-nayak");
+  assert.equal(firstMeeting.completeFlag, "c2-58-complete");
+  assert.equal(firstMeeting.requiresCharacterPresence, true);
+  assert.equal(firstMeeting.advancesTime, false);
+  assert.match(firstMeeting.text, /I’m Rohan/);
+  assert.equal(firstMeeting.choices.length, 4);
+  const expectedFlags = ["r2-invite-one-game", "r2-invite-delegate", "r2-invite-open-time", "r2-invite-unsent"];
+  assert.deepEqual(firstMeeting.choices.map(choice => choice.effects[choice.effects.length - 1].flag), expectedFlags);
+  for (const choice of firstMeeting.choices) {
+    assert.match(choice.response, /nobody had a bad time before they even arrived/);
+    assert.match(choice.response, /The invitation can be open without asking anyone to account/);
+    assert.match(choice.response, /there is no date attached/);
+  }
+  assert.ok(firstMeeting.choices.every(choice => choice.effects.some(effect => effect.flag === "met-rohan")));
+
+  const known = youth.getRohanMainlineInviteEvent("SATURDAY", "EVENING", "nayak-home", ["met-rohan"], 2);
+  assert.deepEqual(known.choices.map(choice => choice.effects[0].flag), expectedFlags);
+  assert.equal(youth.getRohanMainlineInviteEvent("SATURDAY", "EVENING", "nayak-home", ["c2-58-complete"], 2), null);
+  assert.equal(youth.getRohanMainlineInviteEvent("SATURDAY", "EVENING", "nayak-home", ["c2-58-missed"], 2), null);
+  assert.equal(youth.getRohanMainlineInviteEvent("FRIDAY", "EVENING", "nayak-home", [], 2), null);
+  assert.equal(youth.getRohanMainlineInviteEvent("SATURDAY", "EVENING", "nayak-home", [], 3), null);
 });
 
 test("C2-55 connects Ajja's Wednesday lake walk without blocking his Friday arc", async () => {
