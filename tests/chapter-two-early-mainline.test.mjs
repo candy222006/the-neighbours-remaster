@@ -308,7 +308,7 @@ test("C2-49 connects Isha's private design exercise before the later public noti
 
   const event = get("THURSDAY", "AFTERNOON", "shetty-home", [], 2);
   assert.equal(event.id, "c2-49-isha-design-page");
-  assert.equal(event.character, "isha");
+  assert.equal(event.character, "isha-shetty");
   assert.equal(event.completeFlag, "c2-49-complete");
   assert.equal(event.requiresCharacterPresence, true);
   assert.equal(event.advancesTime, false);
@@ -428,7 +428,7 @@ test("C2-49 connects Isha's private design exercise without creating an assignme
 
   const firstMeeting = get("THURSDAY", "AFTERNOON", "shetty-home", [], 2);
   assert.equal(firstMeeting.id, "c2-49-isha-design-page");
-  assert.equal(firstMeeting.character, "isha");
+  assert.equal(firstMeeting.character, "isha-shetty");
   assert.equal(firstMeeting.speaker, "Narration");
   assert.equal(firstMeeting.requiresCharacterPresence, true);
   assert.match(firstMeeting.text, /I’m Isha\. I live here with my parents/);
