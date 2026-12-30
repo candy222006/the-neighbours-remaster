@@ -24,7 +24,7 @@ This pass connects twenty-seven additional required screenplay entries to runtim
 
 The early resolver handles C2-15/16/17/19/21/22/23/24/25/29/32/36/42/44/45/46/48/51; C2-28 resolves through `getC228MainlineEvent` as separate morning and afternoon triggers; C2-37 remains after resident arcs and the C2-13 callback. C2-26 resolves through `getRohanChapterTwoEvent` with the full screenplay, exact C2-58 first-meeting recovery, one matching callback or missed-scene recap, and a single continuation. C2-53 resolves through `getDevikaPersonalWorkBoundaryEvent` before the legacy Devika agreement event. C2-32 requires Ajja and Ajji's existing shared evening presence; C2-53 requires Devika's scheduled presence and `met-devika`. No extra low-stakes player choice, client NPC, professional task or forced romance progression was introduced.
 
-The previous ledger count of seven connected required entries is superseded by this pass: **34 of 61** are now recorded as runtime-connected, with **27** still requiring integration. This is not a claim that Chapter Two is complete or fully playable.
+The previous ledger count of seven connected required entries is superseded by this pass: **35 of 61** are now recorded as runtime-connected, with **26** still requiring integration. This is not a claim that Chapter Two is complete or fully playable.
 
 Verify game **#3756 passed** on exact head `354b3cf5b1b5814160223334dbe025538095090d`: **635/635 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3756](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52656077354).
 
@@ -2483,3 +2483,8 @@ C2-43 now distinguishes the limited plant-watering sheet established in Chapter 
 ## C2-55 runtime connection — 30 December 2026
 
 C2-55 now uses Wednesday 24 June afternoon at the lake. The original Friday slot collided with Ajja's existing Friday-afternoon lake-arc stage because the Chapter Two mainline resolver has priority over the grandparent arc. Wednesday preserves Ajja's established lake-walk schedule while leaving the Friday arc slot untouched. The runtime event is presence-gated, non-time-advancing, and uses the screenplay dialogue without adding a new player choice, relationship gain, task or recurring obligation.
+
+
+## C2-55 runtime connection — 30 December 2026
+
+C2-55 is connected at Wednesday 24 June afternoon, when Ajja is present at the lake on his established schedule. The original Friday afternoon slot was unsafe: getCharacterArcEvent resolves the Chapter Two mainline event before the grandparents' arc, so C2-55 would have hidden Ajja's existing Friday-afternoon arc stage. Moving C2-55 to Wednesday preserves that arc. The event is presence-gated, does not advance time, and adds no relationship effect or recurring obligation. C2-56 remains aligned to world week two, because the world calendar begins Monday 8 June and Chapter Two's Tuesday 16 June is world week two.
