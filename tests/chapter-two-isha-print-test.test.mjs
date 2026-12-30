@@ -43,7 +43,7 @@ test('Isha’s print test uses only her authored Shetty-home availability window
   for (const [day, period, dayIndex] of [
     ['SATURDAY', 'MORNING', 26]
   ]) {
-    const scene = youth.getIshaChapterTwoEvent(day, period, 'shetty-home', flags, 3);
+    const scene = youth.getIshaChapterTwoEvent(day, period, 'shetty-home', flags, 4);
     assert.ok(scene, day);
     assert.equal(scene.id, 'c2-isha-print-test');
     assert.ok(world.peopleAt(day, period, 'shetty-home', flags, dayIndex).some(person => person.id === 'isha-shetty'));
