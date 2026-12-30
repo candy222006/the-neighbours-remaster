@@ -1,12 +1,13 @@
 ## Latest Chapter Two runtime integration checkpoint — 30 December 2026
 
-This pass connects eleven additional required screenplay entries to runtime:
+This pass connects twelve additional required screenplay entries to runtime:
 
 - **C2-15** — Ajja's scheduled morning observation at the grandparents' home.
 - **C2-16** — Basavaraj's Tuesday tea-stall conversation, gated by his existing schedule; no relationship-system entry was added for him.
 - **C2-17** — Meera's Wednesday green-path scene, with a first-meeting recovery path and the existing acquaintance flag.
 - **C2-19** — Ananya's Friday home scene, gated by both `met-ananya` and her actual scheduled presence.
 - **C2-22** — the noticeboard draft, with exactly one C2-43 wording callback selected from recorded flags; no contact route is invented. Isha is not scheduled at the board in this window, so the Candy-only version is used.
+- **C2-23** — the Tuesday-afternoon rain observation on the green path. It is Candy-only, follows the deterministic rain day, and records no diagnosis, repair, safety assessment or bench decision.
 - **C2-24** — the after-school square observation; children remain unnamed and do not become spokespeople for the layout.
 - **C2-25** — Kavitha and Sandeep's note is recorded as neither approval nor opposition; no new reporting channel or volunteer duty is created.
 - **C2-29** — Ajji's evening conversation, gated by her existing home presence.
@@ -14,9 +15,9 @@ This pass connects eleven additional required screenplay entries to runtime:
 - **C2-37** — Tara's post-trial conversation is a separate mainline event after resident-arc and C2-13 callback priority. It uses one C2-48 callback path; if C2-48 was missed, Tara gives a brief recap. The optional Tara arc remains separate and reachable afterward.
 - **C2-48** — Tara's Friday-evening rehearsal conversation, with a first-meeting recovery path that sets `met-tara` only when needed. Rohan is not assumed to be present.
 
-The early resolver handles C2-15/16/17/19/22/24/25/29/36/48. C2-37 is deliberately resolved after the existing character arcs and C2-13 callback so it cannot swallow either. All eleven use linear continuations; no extra player-facing choice or relationship progression was invented.
+The early resolver handles C2-15/16/17/19/22/23/24/25/29/36/48. C2-37 is deliberately resolved after the existing character arcs and C2-13 callback so it cannot swallow either. All twelve use linear continuations; no extra player-facing choice or relationship progression was invented.
 
-The previous ledger count of seven connected required entries is superseded by this pass: **18 of 61** are now recorded as runtime-connected, with **43** still requiring integration. This is not a claim that Chapter Two is complete or fully playable.
+The previous ledger count of seven connected required entries is superseded by this pass: **19 of 61** are now recorded as runtime-connected, with **42** still requiring integration. This is not a claim that Chapter Two is complete or fully playable.
 
 Verify game **#3756 passed** on exact head `354b3cf5b1b5814160223334dbe025538095090d`: **635/635 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3756](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52656077354).
 
