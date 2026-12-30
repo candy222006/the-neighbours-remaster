@@ -99,6 +99,31 @@ test("C2-48 introduces Tara only when needed and does not assume Rohan is presen
   assert.equal(get("FRIDAY", "EVENING", "nayak-home", [], 3), null);
 });
 
+
+test("C2-37 uses one C2-48 callback path and leaves Tara's optional arc separate", () => {
+  const missed = get("SATURDAY", "EVENING", "square", [], 3);
+  assert.equal(missed.id, "c2-37-hour-after-first-try");
+  assert.equal(missed.character, "tara-nayak");
+  assert.equal(missed.requiresCharacterPresence, true);
+  assert.equal(missed.completeFlag, "c2-37-complete");
+  assert.match(missed.text, /I’m Tara\. I live at the Nayak house/);
+  assert.match(missed.text, /She gives a brief recap/);
+  assert.ok(missed.choices[0].effects.some(effect => effect.flag === "met-tara"));
+  assert.equal(missed.choices.length, 1);
+  assert.equal(missed.choices[0].effects.some(effect => effect.flag === "tara-arc-1-complete"), false);
+
+  const attended = get("SATURDAY", "EVENING", "square", ["met-tara", "c2-48-complete"], 3);
+  assert.match(attended.text, /brought both versions to rehearsal as planned/);
+  assert.doesNotMatch(attended.text, /I’m Tara\. I live at the Nayak house/);
+  assert.doesNotMatch(attended.text, /She gives a brief recap/);
+  assert.equal(attended.choices[0].effects.some(effect => effect.flag === "met-tara"), false);
+
+  const metButMissed = get("SATURDAY", "EVENING", "square", ["met-tara"], 3);
+  assert.match(metButMissed.text, /She gives a brief recap/);
+  assert.equal(get("SATURDAY", "EVENING", "square", ["c2-37-complete"], 3), null);
+  assert.equal(get("SATURDAY", "EVENING", "square", [], 2), null);
+});
+
 test("C2-29 is a Monday-evening home event with Ajji and remains a Candy-only observation until then", () => {
   const event = get("MONDAY", "EVENING", "home");
   assert.equal(event.id, "c2-29-edge-of-shade");
@@ -172,9 +197,9 @@ test("C2-36 leaves Candy an ordinary user rather than making him a trial organis
   assert.equal(get("FRIDAY", "AFTERNOON", "square", ["c2-36-complete"], 3), null);
 });
 
-test("the ten runtime events correspond to their canonical screenplay entries", async () => {
+test("the eleven runtime events correspond to their canonical screenplay entries", async () => {
   const screenplay = await readFile(new URL("../docs/CHAPTER-2-SCRIPT.md", import.meta.url), "utf8");
-  for (const id of ["15", "16", "17", "19", "22", "24", "25", "29", "36", "48"]) {
+  for (const id of ["15", "16", "17", "19", "22", "24", "25", "29", "36", "37", "48"]) {
     assert.ok(screenplay.includes("## C2-" + id + " —"), "missing canonical screenplay scene C2-" + id);
   }
 });
