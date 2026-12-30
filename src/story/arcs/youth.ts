@@ -885,10 +885,10 @@ export function getIshaChapterTwoEvent(
 ): CharacterArcEvent | null {
   const key: YouthKey = 'isha-shetty';
   if (
-    week < 3 ||
+    week < 4 ||
     !has(flags, 'isha-arc-3-complete') ||
-    day !== 'TUESDAY' ||
-    period !== 'AFTERNOON' ||
+    day !== 'SATURDAY' ||
+    period !== 'MORNING' ||
     locationId !== 'shetty-home' ||
     has(flags, 'c2-isha-print-test-complete')
   ) return null;
