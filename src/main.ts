@@ -18,6 +18,7 @@ import { getC228MainlineEvent } from './story/arcs/shared-space';
 import { getChapterTwoCloseEvent } from './story/chapter-two-close';
 import { getChapterTwoFinalSceneEvent } from './story/chapter-two-final-scene';
 import { getChapterTwoFamilyMidpointEvent } from './story/chapter-two-family-midpoint';
+import { getChapterTwoFirstFollowThroughEvent } from './story/chapter-two-shared-space-followthrough';
 import { getFamilyCallArcEvent } from './story/arcs/family';
 import { getFamilyCheckIns, type FamilyCheckIn, type FamilyCheckInCharacter } from './story/family-checkins';
 import { getDailySocialExchange } from './world/social-dialogue';
@@ -2690,6 +2691,20 @@ function renderDailyLife(): void {
     state.flags.push('c2-28-missed');
     save(true);
   }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex === 20 &&
+    !state.flags.includes('c2-66-complete') &&
+    !state.flags.includes('c2-66-missed') &&
+    (
+      (state.flags.includes('c2-28-complete') && state.world.periodIndex > 1) ||
+      (state.flags.includes('c2-28-missed') && state.world.periodIndex > 2)
+    )
+  ) {
+    state.flags.push('c2-66-missed');
+    save(true);
+  }
+
   const chapterTwoClose = getChapterTwoCloseEvent(state.world.dayIndex, state.flags, state.world.periodIndex);
   if (chapterTwoClose) {
     openPersonalActivity(chapterTwoClose, false);
@@ -2963,6 +2978,36 @@ function renderDailyLife(): void {
     cost.textContent = 'DOES NOT ADVANCE TIME';
     storyButton.append(label, detail, cost);
     storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoFamilyMidpoint, false));
+    activities.append(storyButton);
+  }
+
+  const chapterTwoFirstFollowThrough = getChapterTwoFirstFollowThroughEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags,
+    localPeople
+      .filter(person => person.status === 'around' &&
+        ['ananya', 'meera', 'devika', 'kiran-shetty', 'deepa-shetty'].includes(person.id) &&
+        state.flags.includes('met-' + person.id))
+      .map(person => person.id)
+  );
+  if (chapterTwoFirstFollowThrough) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoFirstFollowThrough.event.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'The square’s temporary arrangement in ordinary use.';
+    const cost = document.createElement('small');
+    cost.textContent = chapterTwoFirstFollowThrough.advancesTime
+      ? 'USES THIS PART OF THE DAY'
+      : 'DOES NOT ADVANCE TIME';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () =>
+      openPersonalActivity(chapterTwoFirstFollowThrough.event, chapterTwoFirstFollowThrough.advancesTime)
+    );
     activities.append(storyButton);
   }
 

@@ -316,6 +316,7 @@ export function getC228MainlineEvent(
       locationId: 'square',
       completeFlag: 'c2-28-complete',
       requiresCharacterPresence: false,
+      advancesTime: false,
       text: [
         'Later that afternoon, I walk into the town square on my own. I have not stayed on the green path or followed Meera. The square is busier now. A person is reading the noticeboard. Someone else is waiting near the tree. Two people approach from opposite directions and slow down as they reach the bench.',
         morningContext,

@@ -545,3 +545,71 @@ test('C2-28 afternoon accurately resumes from the morning or from a missed morni
   assert.doesNotMatch(missedMorning.text, /I remember the morning walk with Meera/);
 });
 
+
+
+test('C2-28 afternoon leaves its window open for the C2-66 follow-through', async () => {
+  const arc = await loadModule('src/story/arcs/shared-space.ts');
+  const event = arc.getC228MainlineEvent('SUNDAY', 'AFTERNOON', 'square', [], 3);
+  assert.ok(event);
+  assert.equal(event.advancesTime, false);
+});
+
+test('C2-66 follows an attended C2-28 in the same afternoon and preserves its selected outcome', async () => {
+  const follow = await loadModule('src/story/chapter-two-shared-space-followthrough.ts');
+  const result = follow.getChapterTwoFirstFollowThroughEvent(
+    20, 1, 'square', ['c2-28-complete', 'c2-28-bench-moved'], []
+  );
+  assert.ok(result);
+  assert.equal(result.event.id, 'c2-66-first-follow-through');
+  assert.equal(result.event.completeFlag, 'c2-66-complete');
+  assert.equal(result.advancesTime, true);
+  assert.match(result.event.text, /bench has shifted by a small amount/);
+  assert.doesNotMatch(result.event.text, /notice is easier to read/);
+  assert.equal(follow.getChapterTwoFirstFollowThroughEvent(
+    20, 1, 'square', ['c2-28-complete', 'c2-66-complete'], []
+  ), null);
+});
+
+test('C2-66 missed-C2-28 recovery is neutral and leaves Sunday evening open', async () => {
+  const follow = await loadModule('src/story/chapter-two-shared-space-followthrough.ts');
+  const result = follow.getChapterTwoFirstFollowThroughEvent(
+    20, 2, 'square', ['c2-28-missed'], []
+  );
+  assert.ok(result);
+  assert.equal(result.advancesTime, false);
+  assert.match(result.event.text, /I missed the earlier review/);
+  assert.doesNotMatch(result.event.text, /bench has shifted by a small amount/);
+  assert.doesNotMatch(result.event.text, /residents considered the one observation/);
+  assert.equal(follow.getChapterTwoFirstFollowThroughEvent(
+    20, 2, 'square', ['c2-28-complete'], []
+  ), null);
+});
+
+test('C2-66 only includes residents who are both known and actually present', async () => {
+  const follow = await loadModule('src/story/chapter-two-shared-space-followthrough.ts');
+  const result = follow.getChapterTwoFirstFollowThroughEvent(
+    20, 1, 'square',
+    ['c2-28-complete', 'met-ananya', 'met-meera'],
+    ['ananya', 'meera', 'devika']
+  );
+  assert.ok(result);
+  assert.match(result.event.text, /Ananya watches someone pass/);
+  assert.match(result.event.text, /Meera stands a little farther away/);
+  assert.doesNotMatch(result.event.text, /Devika reads the temporary note/);
+  const solo = follow.getChapterTwoFirstFollowThroughEvent(
+    20, 1, 'square', ['c2-28-complete', 'met-ananya'], ['ananya']
+  );
+  assert.match(solo.event.text, /Ananya watches someone pass/);
+  assert.doesNotMatch(solo.event.text, /Meera stands/);
+  const absent = follow.getChapterTwoFirstFollowThroughEvent(
+    20, 1, 'square', ['c2-28-complete'], []
+  );
+  assert.match(absent.event.text, /I do not invent a resident conversation/);
+});
+
+test('C2-66 is wired into the live free-roam story and gets a missed-window flag', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /getChapterTwoFirstFollowThroughEvent/);
+  assert.match(main, /openPersonalActivity\(chapterTwoFirstFollowThrough\.event, chapterTwoFirstFollowThrough\.advancesTime\)/);
+  assert.match(main, /c2-66-missed/);
+});
