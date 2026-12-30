@@ -309,7 +309,6 @@ let battleState: BattleState = createBattleState();
 let battleStop: (() => void) | null = null;
 let activeBattleSurface: 'computer' | 'phone' | null = null;
 let tideboundStop: (() => void) | null = null;
-let activeTideboundSurface: 'computer' | null = null;
 let battleCompletionRecorded = false;
 let activeComputerTaskId: string | null = null;
 let activeComputerLearningTargetId = '';
@@ -549,7 +548,6 @@ function renderPhoneGames(container: HTMLElement): void {
 function renderPhone(): void {
   if (activePhoneTab !== 'games') {
     if (activeBattleSurface === 'phone') stopBattleArena();
-    if (activeTideboundSurface === 'phone' && tideboundStop) { tideboundStop(); tideboundStop = null; }
   }
   renderPhoneTabs();
   $('#phone-home-view').hidden = activePhoneTab !== 'home';
@@ -4731,7 +4729,6 @@ function renderComputerArcade(container: HTMLElement): void {
 
 function renderComputerAdventure(container: HTMLElement): void {
   if (tideboundStop) { tideboundStop(); tideboundStop = null; }
-  activeTideboundSurface = 'computer';
   stopBattleArena();
 
   const showStageSelect = (): void => {
@@ -4849,7 +4846,7 @@ function renderComputerAdventure(container: HTMLElement): void {
       window.removeEventListener('keyup', keyup);
       window.removeEventListener('blur', clearInput);
       document.removeEventListener('visibilitychange', visibilityChange);
-      if (tideboundStop === stop) { tideboundStop = null; activeTideboundSurface = null; }
+      if (tideboundStop === stop) tideboundStop = null;
     };
     activeTideboundSurface = 'computer';
     tideboundStop = stop;
