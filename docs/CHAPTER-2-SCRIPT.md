@@ -150,14 +150,13 @@ The dates below are intended anchors. During implementation, availability window
 | Fri 19 Jun, evening | C2-48 — The version she hasn't sent | Tara's rehearsal process begins with a focused request for useful feedback. |
 | Sat 20 Jun, morning | C2-65 — The market under the awnings | Established Monsoon Welcome Market; ordinary seasonal town life, with Isha/Tara only if both are known and present. |
 | Sat 20 Jun, afternoon | C2-01 — A place people use differently | Existing opening anchor; preserve current route variants and presence rules. |
-| Mon 22 Jun, evening | C2-58 — The invitation he keeps rewriting | Rohan's earlier choice about a future group invitation; sets up C2-26's later unhosted game. |
-
 | Sun 21 Jun, morning | C2-45 — The time they can actually give | Kavitha and Sandeep explain their availability and create the written note later seen at the noticeboard. |
 | Sun 21 Jun, afternoon | C2-54 — The last tray isn't the last batch | Kavya makes a small-batch decision based on the bakery's actual afternoon rhythm. |
 | Sun 21 Jun, evening | C2-67 — A lake full of small lights | Established Lake Lights Evening with Ajja and Ajji; a quiet public gathering, not a spectacle. |
 | Mon 22 Jun, morning | C2-75 — The spoon in the kitchen | Candy and Ajji share breakfast company without turning it into a household duty. |
 | Mon 22 Jun, morning | C2-42 — The shade changes before the day does | Deepa's plant, shade and children's-use perspective; no gardening duty is created. |
 | Mon 22 Jun, afternoon | C2-25 — The message for people who are busy | Noticeboard update includes Devika's revised wording and Kavitha/Sandeep's note; absence is not treated as consent. |
+| Mon 22 Jun, evening | C2-58 — The invitation he keeps rewriting | Rohan's earlier choice about a future group invitation; sets up C2-26's later unhosted game. |
 | Mon 22 Jun, evening | C2-44 — A professional answer has edges | Kiran explains what observation, report and professional inspection do—and do not—mean. |
 
 | Tue 23 Jun, morning | C2-74 — The people who wait | Shankar and Basavaraj discuss public space from the perspective of people who wait and travel. |

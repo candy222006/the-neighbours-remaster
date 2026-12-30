@@ -365,9 +365,10 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 
 ### Shared-period follow-through timing
 
-Eight pairs of required scenes were found to have both events consume the same calendar period at different locations. The designated secondary follow-through in each pair was changed to a no-time story interaction, so the player can visit both locations before the period ends. The paired primary scene keeps its normal time cost. **For a route that attends both, complete the no-time secondary scene first, then travel to and complete the primary scene.** The primary scene consumes the period; reversing the order means the secondary scene is no longer available.
+Nine pairs of required scenes share a calendar period at different locations. The secondary interaction in each pair is non-advancing, allowing the player to visit both locations before the period ends; where necessary, the secondary scene was changed to no-time. The paired primary scene keeps its normal time cost. **For a route that attends both, complete the no-time secondary scene first, then travel to and complete the primary scene.** The primary scene consumes the period; reversing the order means the secondary scene is no longer available.
 
 - Mon 22 Jun morning: C2-75 (Ajji's breakfast) does not advance time; C2-42 retains its normal cost.
+- Mon 22 Jun evening: C2-58 (Rohan's invitation) does not advance time; visit the Nayak home first, then C2-44 at the Shetty home, which retains its normal cost.
 - Tue 23 Jun morning: C2-74 (Shankar's tea-stall conversation) does not advance time; C2-46 retains its normal cost.
 - Wed 24 Jun evening: C2-83 (Meera's folder follow-through) resolves first after attended C2-61 and does not advance time. The separate optional `c2-meera-photo-essay` scene remains available immediately afterwards in the same window or on a later scheduled evening; C2-20 retains its normal time cost at the Shetty home afterwards.
 - Thu 25 Jun afternoon: C2-68 (Isha's composition follow-through) does not advance time; C2-22 retains its normal cost.
@@ -390,7 +391,7 @@ The other required scenes that share a calendar period were checked against thei
 - Sun 28 Jun night: C2-82 and C2-84 are both non-advancing; C2-84 follows C2-82.
 - Wed 24 Jun evening at Meera's home: the existing optional `c2-meera-photo-essay` scene is also non-advancing. It can be completed immediately before C2-83 in the same window, after C2-61 was attended; C2-20 remains available at the Shetty home afterwards.
 
-Across all sixteen same-period groupings, the full-attendance route therefore has a valid order without changing a date or schedule. The route parser remains an editorial selected-path counter, not a runtime simulator or proof of a completed playthrough.
+Across all seventeen same-period groupings, the full-attendance route therefore has a valid order without changing a date or schedule. The route parser remains an editorial selected-path counter, not a runtime simulator or proof of a completed playthrough.
 
 ## 2. Intended main-story sequence
 
@@ -411,13 +412,13 @@ Across all sixteen same-period groupings, the full-attendance route therefore ha
 | Fri 19 Jun, evening | C2-48 | Nayak home; Tara | Tara tests how an outside listener hears the transition, keeps her competitive spark, and decides to take one precise question to rehearsal. |
 | Sat 20 Jun, morning | C2-65 | Morning market; Candy, vendors and visitors; Isha/Tara only if both known and present | Established Monsoon Welcome Market; distinct from the ordinary Tuesday market visit. |
 | Sat 20 Jun, afternoon | C2-01 | Town square; eligible met residents | Existing shared-space opening anchor. |
-| Mon 22 Jun, evening | C2-58 | Nayak home; Rohan | Earlier choice about a future group invitation; C2-26 later shows a more relaxed game with Candy. |
 | Sun 21 Jun, morning | C2-45 | Nayak home; Kavitha and Sandeep | Family availability and a written note; they check whether either can collect Tara after rehearsal without promising before checking work or her preference. |
 | Sun 21 Jun, afternoon | C2-54 | Kavya's Bakery; Kavya | Small-batch craft decision through a monsoon shower; she reads the dough and customer wait without promising an exact time. |
 | Sun 21 Jun, evening | C2-67 | Lakeside gathering area; Candy, Ajja, Ajji; neighbours only if known and present | Established Lake Lights Evening; quiet family outing and public gathering, separate from the ordinary C2-55 lake walk. |
 | Mon 22 Jun, morning | C2-75 | Grandparents' kitchen; Candy and Ajji | Quiet shared breakfast, not a chore or cooking tutorial. |
 | Mon 22 Jun, morning | C2-42 | Shetty home; Deepa | Her school-administrator perspective on student work and permission, alongside shade and children's use; no maintenance duty. |
 | Mon 22 Jun, afternoon | C2-25 | Noticeboard; Candy | Written update carries Devika's revised wording and the availability note; absence is not consent. |
+| Mon 22 Jun, evening | C2-58 | Nayak home; Rohan | Earlier choice about a future group invitation; C2-26 later shows a more relaxed game with Candy. |
 | Mon 22 Jun, evening | C2-44 | Shetty home; Kiran | Distinguish observation, report and professional inspection. |
 
 | Tue 23 Jun, morning | C2-74 | Old Junction tea stall; Candy, Basavaraj and Shankar | Shankar's retired-conductor perspective; requires a one-off Shankar tea-stall presence window, not a recurring schedule. |

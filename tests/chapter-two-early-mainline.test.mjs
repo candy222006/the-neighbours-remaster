@@ -273,10 +273,10 @@ test("C2-59 connects Meera's independent freelance scope decision before her opt
 
 test("C2-58 preserves all four Rohan invitation outcomes and completes the shared conversation", async () => {
   const world = await loadWorldModule();
-  const people = world.peopleAt("SATURDAY", "EVENING", "nayak-home", [], 12);
+  const people = world.peopleAt("MONDAY", "EVENING", "nayak-home", [], 14);
   assert.ok(people.some(person => person.id === "rohan-nayak" && person.status === "around"));
 
-  const firstMeeting = youth.getRohanMainlineInviteEvent("SATURDAY", "EVENING", "nayak-home", [], 2);
+  const firstMeeting = youth.getRohanMainlineInviteEvent("MONDAY", "EVENING", "nayak-home", [], 3);
   assert.equal(firstMeeting.id, "c2-58-rohan-invitation");
   assert.equal(firstMeeting.character, "rohan-nayak");
   assert.equal(firstMeeting.completeFlag, "c2-58-complete");
@@ -293,11 +293,12 @@ test("C2-58 preserves all four Rohan invitation outcomes and completes the share
   }
   assert.ok(firstMeeting.choices.every(choice => choice.effects.some(effect => effect.flag === "met-rohan")));
 
-  const known = youth.getRohanMainlineInviteEvent("SATURDAY", "EVENING", "nayak-home", ["met-rohan"], 2);
+  const known = youth.getRohanMainlineInviteEvent("MONDAY", "EVENING", "nayak-home", ["met-rohan"], 3);
   assert.deepEqual(known.choices.map(choice => choice.effects[0].flag), expectedFlags);
-  assert.equal(youth.getRohanMainlineInviteEvent("SATURDAY", "EVENING", "nayak-home", ["c2-58-complete"], 2), null);
-  assert.equal(youth.getRohanMainlineInviteEvent("SATURDAY", "EVENING", "nayak-home", ["c2-58-missed"], 2), null);
+  assert.equal(youth.getRohanMainlineInviteEvent("MONDAY", "EVENING", "nayak-home", ["c2-58-complete"], 3), null);
+  assert.equal(youth.getRohanMainlineInviteEvent("MONDAY", "EVENING", "nayak-home", ["c2-58-missed"], 3), null);
   assert.equal(youth.getRohanMainlineInviteEvent("FRIDAY", "EVENING", "nayak-home", [], 2), null);
+  assert.equal(youth.getRohanMainlineInviteEvent("SATURDAY", "EVENING", "nayak-home", [], 2), null, "the retired Saturday slot stays closed");
   assert.equal(youth.getRohanMainlineInviteEvent("SATURDAY", "EVENING", "nayak-home", [], 3), null);
 });
 
@@ -578,6 +579,7 @@ test("C2-44 and C2-21 preserve Kiran's scheduled presence and the single C2-44 c
   assert.equal(c244.character, "kiran-shetty");
   assert.equal(c244.speaker, "Narration");
   assert.equal(c244.requiresCharacterPresence, true);
+  assert.notEqual(c244.advancesTime, false, "C2-44 retains its normal time cost after C2-58");
   assert.match(c244.text, /I’m Kiran, Isha and Kabir’s father/);
   assert.match(c244.text, /‘Probably’ is the word that gets repeated/);
   assert.equal(c244.choices.length, 1);
