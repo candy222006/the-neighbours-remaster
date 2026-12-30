@@ -1,6 +1,6 @@
 ## Latest runtime crosswalk — Chapter Two scene connections — 30 December 2026
 
-The following numbered screenplay entries are now connected to scheduled runtime events: **C2-15, C2-16, C2-17, C2-19, C2-21, C2-22, C2-23, C2-24, C2-25, C2-26, C2-28, C2-29, C2-32, C2-36, C2-37, C2-42, C2-43, C2-44, C2-45, C2-46, C2-47, C2-48, C2-51, C2-53, C2-54, C2-55, C2-56, C2-58, C2-59, C2-60 and C2-61**.
+The following numbered screenplay entries are now connected to scheduled runtime events: **C2-15, C2-16, C2-17, C2-19, C2-21, C2-22, C2-23, C2-24, C2-25, C2-26, C2-28, C2-29, C2-32, C2-36, C2-37, C2-42, C2-43, C2-44, C2-45, C2-46, C2-47, C2-48, C2-51, C2-49, C2-50, C2-52, C2-53, C2-54, C2-55, C2-56, C2-58, C2-59, C2-60 and C2-61**.
 
 - C2-15, C2-16, C2-17, C2-19, C2-22, C2-23, C2-24, C2-25, C2-29, C2-32, C2-36 and C2-48 resolve through `getChapterTwoEarlyMainlineEvent`.
 - C2-37 resolves through `getChapterTwoTaraMainlineEvent`, after resident arcs and C2-13 callbacks. This preserves the order: unfinished Tara arc first, then the one-shot C2-13 callback, then the separate C2-37 mainline scene. C2-37 does not set `tara-arc-1-complete` and does not replace the optional Tara arc.
@@ -15,11 +15,14 @@ The following numbered screenplay entries are now connected to scheduled runtime
 - C2-59 resolves Wednesday 24 June morning at the green path through a dedicated Meera mainline event placed before her optional photo-essay arc. Meera is present on her established schedule; the event sets only `met-meera` if needed and does not invent a client identity, fee or new deadline.
 - C2-61 resolves Wednesday 17 June evening at Meera's home, only after she is already known. Its dedicated scene covers her personal monsoon photo essay; the separate optional home-essay event remains available on later evenings.
 - C2-60 resolves Saturday 27 June morning at the Shetty home. Isha and Deepa are both on their established schedules; the four design-feedback outcomes remain Isha's decision, with no chemistry or academic outcome added.
+- C2-49 resolves Thursday 18 June afternoon at the Shetty home with Isha present. Its full private design exercise is non-advancing and does not create a public assignment or grant Isha authority over the trial.
+- C2-50 resolves Tuesday 16 June afternoon at the market with Ajji, Ramesh and Leela on their established schedules. It sets only `visited-market` if absent; Ajji's separate plant-exchange arc remains available after the mainline visit.
+- C2-52 resolves Wednesday 17 June afternoon at Corner Café with Nikhil on his all-days afternoon schedule. It uses only the existing `visited-cafe` and `cafe-talked-to-nikhil` flags, with conditional first-meeting recovery and no new Nikhil relationship record.
 - C2-53 resolves through `getDevikaPersonalWorkBoundaryEvent` on Tuesday 23 June evening at Devika's home. It requires `met-devika` and her scheduled presence, uses the full personal work-boundary screenplay, and creates no relationship effect, client NPC or professional task. The legacy agreement/exception follow-ups remain separate and cannot occupy this Tuesday window.
 - C2-16 uses Basavaraj's existing tea-stall presence; no new character relationship record is introduced.
 - C2-24 keeps children unnamed; C2-25 does not turn absence into consent; C2-29 requires Ajji's presence; C2-36 does not assign Candy a volunteer or observer role.
 
-C2-54 resolves on Sunday 21 June afternoon at Kavya's Bakery. It uses Kavya's established all-days afternoon presence, sets the existing `visited-bakery` discovery flag and `bakery-talked-to-kavya` conversation flag only when absent, and adds no relationship system, job, purchase obligation or new customer. The previous ledger is superseded: **39/61 required entries are now recorded as runtime-connected; 22 remain**. This is a ledger count, not a claim of full Chapter Two integration or manual playability.
+C2-54 resolves on Sunday 21 June afternoon at Kavya's Bakery. It uses Kavya's established all-days afternoon presence, sets the existing `visited-bakery` discovery flag and `bakery-talked-to-kavya` conversation flag only when absent, and adds no relationship system, job, purchase obligation or new customer. The previous ledger is superseded: **42/61 required entries are now recorded as runtime-connected; 19 remain**. This is a ledger count, not a claim of full Chapter Two integration or manual playability.
 
 Verify game **#3756 passed** on exact head `354b3cf5b1b5814160223334dbe025538095090d`: **635/635 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3756](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52656077354).
 
@@ -328,7 +331,7 @@ Additional thematic parallels remain separate from the numbered mainline: `c2-ka
 
 ### Screenplay-only mainline candidates
 
-The remaining **22 required mainline entries** not yet connected to their dedicated numbered runtime scenes are C2-49–C2-50, C2-52, C2-57, C2-64, C2-66–C2-77 and C2-79–C2-83. Some topics already have optional runtime arc counterparts under different event IDs and availability windows; see the crosswalk below. A related runtime event does not mean the screenplay scene has been integrated verbatim or become mandatory. Their date windows are intended production anchors, not proof that a player can currently encounter the numbered scene.
+The remaining **19 required mainline entries** not yet connected to their dedicated numbered runtime scenes are C2-57, C2-64, C2-66–C2-77 and C2-79–C2-83. Some topics already have optional runtime arc counterparts under different event IDs and availability windows; see the crosswalk below. A related runtime event does not mean the screenplay scene has been integrated verbatim or become mandatory. Their date windows are intended production anchors, not proof that a player can currently encounter the numbered scene.
 
 C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-path morning segment. It now advances Kabir's model from the road-turn decision in C2-20 to a separate bus-stop/access decision; if C2-20 was missed, it gives only a brief recovery. It is not an additional mandatory stop.
 
