@@ -4713,6 +4713,25 @@ function performHomeAction(actionId: HomeHotspot['actions'][number]['id'], hotsp
   renderHomeExploration();
 }
 
+type NativeRuntimeWindow = typeof window & {
+  __handleAndroidBack?: () => string;
+  __setNativePauseReason?: (reason: string, paused: boolean) => void;
+};
+const nativeRuntimeWindow = window as NativeRuntimeWindow;
+const nativePauseReasons = new Set<string>();
+
+function isMiniGamePaused(): boolean {
+  if (document.hidden || nativePauseReasons.size > 0) return true;
+  return [...document.querySelectorAll<HTMLElement>('.modal:not([hidden])')]
+    .some(modal => modal.id !== 'phone-modal' && modal.id !== 'computer-modal');
+}
+
+nativeRuntimeWindow.__setNativePauseReason = (reason, paused) => {
+  if (paused) nativePauseReasons.add(reason);
+  else nativePauseReasons.delete(reason);
+  if (paused) window.dispatchEvent(new Event('blur'));
+};
+
 function stopBattleArena(): void { if (battleStop) { battleStop(); battleStop = null; } activeBattleSurface = null; }
 
 function renderComputerArcade(container: HTMLElement): void {
@@ -4953,7 +4972,8 @@ function renderComputerAdventure(container: HTMLElement): void {
 
     const loop = (now: number): void => {
       if (!running) return;
-      if ($('#computer-modal').hidden || activeComputerApp !== 'arcade') { stop(); return; }
+      if ($('#computer-modal').hidden || activeComputerApp !== 'arcade' || !shell.isConnected) { stop(); return; }
+      if (isMiniGamePaused()) { clearInput(); last = now; frame = requestAnimationFrame(loop); return; }
       const dt = Math.min(0.05, (now - last) / 1000 || 0);
       last = now;
       const input = {
@@ -5028,7 +5048,7 @@ function renderBattleArena(container: HTMLElement, desktop: boolean): void {
     if(battleState.ended){overlay.hidden=false;overlay.querySelector('strong')!.textContent=battleState.result==='victory'?'VICTORY':'ELIMINATED';overlay.querySelector('span')!.textContent=battleState.result==='victory'?'YOU ARE THE LAST ONE STANDING':'YOU SURVIVED '+Math.floor(battleState.elapsed)+' SECONDS';start.textContent='PLAY AGAIN';}
   };
   const aimAtNearest=()=>{const p=battleState.player;const target=battleState.bots.filter(b=>b.alive).sort((a,b)=>Math.hypot(a.x-p.x,a.y-p.y)-Math.hypot(b.x-p.x,b.y-p.y))[0];if(target){input.aimX=target.x-p.x;input.aimY=target.y-p.y;}};
-  const loop=(now:number)=>{if(!running)return;if((desktop&&$('#computer-modal').hidden)||(!desktop&&($('#phone-modal').hidden||activePhoneTab!=='games'))){stopBattleArena();return;}const dt=Math.min(.05,(now-last)/1000||0);last=now;
+  const loop=(now:number)=>{if(!running)return;if((desktop&&$('#computer-modal').hidden)||(!desktop&&($('#phone-modal').hidden||activePhoneTab!=='games'))||!shell.isConnected){stopBattleArena();return;}if(isMiniGamePaused()){releaseControls();last=now;raf=requestAnimationFrame(loop);return;}const dt=Math.min(.05,(now-last)/1000||0);last=now;
     if(desktop){
       input.moveX=(keys.has('d')||keys.has('arrowright')?1:0)-(keys.has('a')||keys.has('arrowleft')?1:0);
       input.moveY=(keys.has('s')||keys.has('arrowdown')?1:0)-(keys.has('w')||keys.has('arrowup')?1:0);const rect=canvas.getBoundingClientRect(),wx=(mouse.x-rect.left)/rect.width*canvas.width,wy=(mouse.y-rect.top)/rect.height*canvas.height;input.aimX=wx-canvas.width/2;input.aimY=wy-canvas.height/2;}
@@ -7989,37 +8009,61 @@ $('#skip-read-text').addEventListener('change', (event) => {
   if (!skipReadText) clearAutoSkipTimer();
   saveUserSettings();
 });
-document.querySelectorAll<HTMLButtonElement>('[data-close]').forEach((button) => button.addEventListener('click', () => {
-  if (button.dataset.close === 'wardrobe-modal') { closeWardrobe(); return; }
-  if (button.dataset.close === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit();
-  $('#' + button.dataset.close).hidden = true;
-  if (button.dataset.close === 'interaction-modal') restoreInspectionTarget();
-}));
-document.querySelectorAll<HTMLElement>('.modal').forEach((modal) => modal.addEventListener('click', (event) => {
-  if (event.target !== modal) return;
+function closeModalSurface(modal: HTMLElement): void {
   if (modal.id === 'wardrobe-modal') { closeWardrobe(); return; }
   if (modal.id === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit();
+  if (modal.id === 'phone-modal') {
+    if (activeBattleSurface === 'phone') stopBattleArena();
+    activePhoneTab = 'home';
+  }
+  if (modal.id === 'computer-modal') {
+    stopBattleArena();
+    if (tideboundStop) { tideboundStop(); tideboundStop = null; }
+    activeComputerApp = 'desktop';
+  }
   modal.hidden = true;
   if (modal.id === 'interaction-modal') restoreInspectionTarget();
+}
+
+function handleAndroidBack(): string {
+  const openModals = [...document.querySelectorAll<HTMLElement>('.modal:not([hidden])')];
+  const openModal = openModals[openModals.length - 1];
+  if (openModal) {
+    if (openModal.id === 'phone-modal' && activePhoneTab !== 'home') {
+      activePhoneTab = 'home';
+      renderPhone();
+      return 'handled';
+    }
+    if (openModal.id === 'computer-modal' && !$('#computer-app-view').hidden) {
+      renderComputerDesktop();
+      return 'handled';
+    }
+    closeModalSurface(openModal);
+    return 'handled';
+  }
+  if (activeCutscene) { activeCutscene.skip(); return 'handled'; }
+  if (isTyping) { finishDialogueText(); return 'handled'; }
+  if (!$('#title-screen').hidden) return 'exit';
+  if (!$('#dialogue-wrap').hidden || !$('#daily-life-screen').hidden) {
+    $('#menu-modal').hidden = false;
+    return 'handled';
+  }
+  return 'handled';
+}
+
+nativeRuntimeWindow.__handleAndroidBack = handleAndroidBack;
+
+document.querySelectorAll<HTMLButtonElement>('[data-close]').forEach((button) => button.addEventListener('click', () => {
+  const modal = document.getElementById(button.dataset.close ?? '');
+  if (modal instanceof HTMLElement) closeModalSurface(modal);
+}));
+document.querySelectorAll<HTMLElement>('.modal').forEach((modal) => modal.addEventListener('click', (event) => {
+  if (event.target === modal) closeModalSurface(modal);
 }));
 document.addEventListener('keydown', (event) => {
-  if (event.key === 'Escape' && activeCutscene) { activeCutscene.skip(); return; }
-  if (event.key === 'Escape') {
-    const openModals = [...document.querySelectorAll<HTMLElement>('.modal:not([hidden])')];
-    const openModal = openModals[openModals.length - 1];
-    if (openModal) {
-      if (openModal.id === 'wardrobe-modal') closeWardrobe();
-      else {
-        if (openModal.id === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit();
-        openModal.hidden = true;
-        if (openModal.id === 'interaction-modal') restoreInspectionTarget();
-      }
-    }
-    else if (!$('#dialogue-wrap').hidden || !$('#daily-life-screen').hidden) {
-      if (isTyping) finishDialogueText();
-      $('#menu-modal').hidden = false;
-    }
-  }
+  if (event.key !== 'Escape') return;
+  event.preventDefault();
+  handleAndroidBack();
 });
 function setupMenuCharacterStages(): void {
   const characterKeys = ['ananya', 'meera', 'devika'] as const;
