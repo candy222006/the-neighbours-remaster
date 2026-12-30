@@ -9,8 +9,8 @@ const javascript = ts.transpileModule(source, {
 }).outputText;
 const arc = await import("data:text/javascript;base64," + Buffer.from(javascript).toString("base64"));
 
-const get = (day, period, location, flags = [], week = 2) =>
-  arc.getChapterTwoEarlyMainlineEvent(day, period, location, flags, week);
+const get = (day, period, location, flags = [], week = 2, relationships = {}) =>
+  arc.getChapterTwoEarlyMainlineEvent(day, period, location, flags, week, relationships);
 const getTara = (day, period, location, flags = [], week = 3) =>
   arc.getChapterTwoTaraMainlineEvent(day, period, location, flags, week);
 
@@ -55,6 +55,45 @@ test("C2-23 is a Tuesday-afternoon Candy-only observation after the rain", () =>
   assert.equal(get("TUESDAY", "AFTERNOON", "green-path", [], 2), null);
   assert.equal(get("TUESDAY", "EVENING", "green-path", [], 3), null);
   assert.equal(get("TUESDAY", "AFTERNOON", "square", [], 3), null);
+});
+
+test("C2-45 introduces only unfamiliar Nayak adults using their existing acquaintance records", async () => {
+  const world = await loadWorldModule();
+  const people = world.peopleAt("SUNDAY", "MORNING", "nayak-home", [], 13);
+  assert.ok(people.some(person => person.id === "kavitha-nayak" && person.status === "around"));
+  assert.ok(people.some(person => person.id === "sandeep-nayak" && person.status === "around"));
+
+  const firstMeeting = get("SUNDAY", "MORNING", "nayak-home", [], 2);
+  assert.equal(firstMeeting.id, "c2-45-nayak-availability");
+  assert.equal(firstMeeting.character, "sandeep-nayak");
+  assert.equal(firstMeeting.speaker, "Narration");
+  assert.equal(firstMeeting.requiresCharacterPresence, true);
+  assert.match(firstMeeting.text, /I’m Kavitha, Rohan and Tara’s mother/);
+  assert.match(firstMeeting.text, /I’m Sandeep\. We’ve crossed paths/);
+  assert.match(firstMeeting.text, /Don't send the vehicle through water you can't judge/);
+  assert.match(firstMeeting.text, /It isn't a statement about whether I care/);
+  assert.equal(firstMeeting.choices.length, 1);
+  assert.equal(firstMeeting.choices[0].label, "Continue");
+  assert.deepEqual(firstMeeting.choices[0].effects.map(effect => effect.character).sort(), ["kavitha-nayak", "sandeep-nayak"]);
+  assert.ok(firstMeeting.choices[0].effects.every(effect => !effect.flag));
+
+  const knownKavitha = {
+    "kavitha-nayak": { familiarity: 1, trust: 0, chemistry: 0, affection: 0, respect: 0 },
+    "sandeep-nayak": { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 }
+  };
+  const oneKnown = get("SUNDAY", "MORNING", "nayak-home", [], 2, knownKavitha);
+  assert.doesNotMatch(oneKnown.text, /I’m Kavitha, Rohan and Tara’s mother/);
+  assert.match(oneKnown.text, /I’m Sandeep\. We’ve crossed paths/);
+  assert.deepEqual(oneKnown.choices[0].effects.map(effect => effect.character), ["sandeep-nayak"]);
+
+  const bothKnown = get("SUNDAY", "MORNING", "nayak-home", [], 2, {
+    "kavitha-nayak": { familiarity: 1, trust: 0, chemistry: 0, affection: 0, respect: 0 },
+    "sandeep-nayak": { familiarity: 1, trust: 0, chemistry: 0, affection: 0, respect: 0 }
+  });
+  assert.doesNotMatch(bothKnown.text, /I’m Kavitha, Rohan and Tara’s mother|I’m Sandeep\. We’ve crossed paths/);
+  assert.deepEqual(bothKnown.choices[0].effects, []);
+  assert.equal(get("SUNDAY", "MORNING", "nayak-home", ["c2-45-complete"], 2), null);
+  assert.equal(get("MONDAY", "MORNING", "nayak-home", [], 2), null);
 });
 
 test("C2-42 is a scheduled Deepa scene with privacy and care boundaries, not a gardening task", async () => {
