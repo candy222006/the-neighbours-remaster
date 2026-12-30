@@ -18,6 +18,13 @@ test("C2-45 Nayak availability scene is a dedicated mainline connection without 
   assert.doesNotMatch(matrix, /remaining \*\*33 required mainline entries\*\*.*C2-45/);
 });
 
+test("C2-45 Nayak availability scene is a dedicated mainline connection without new route flags", () => {
+  const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
+  assert.match(matrix, /\| C2-45 — The time they can actually give \| \`c2-45-nayak-availability\`/);
+  assert.match(matrix, /remaining \*\*33 required mainline entries\*\*/);
+  assert.doesNotMatch(matrix, /remaining \*\*33 required mainline entries\*\*.*C2-45/);
+});
+
 test("C2-42 Deepa scene is a dedicated privacy-and-care mainline connection", () => {
   const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
   assert.match(matrix, /\| C2-42 — The shade changes before the day does \| \`c2-42-deepa-shade-and-privacy\`/);
