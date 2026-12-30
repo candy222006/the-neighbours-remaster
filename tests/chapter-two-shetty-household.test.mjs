@@ -181,6 +181,9 @@ test('the integrated resolver gives C2-44 and C2-21 priority over the legacy Kir
   const arcs = await loadModuleGraph('src/story/arcs/index.ts');
   const keys = ['ananya', 'meera', 'devika', 'isha-shetty', 'kabir-shetty', 'kiran-shetty', 'deepa-shetty', 'rohan-nayak', 'tara-nayak', 'sandeep-nayak', 'kavitha-nayak', 'lakshmi', 'raghav', 'nandini', 'arjun', 'ajja', 'ajji'];
   const allRelationships = Object.fromEntries(keys.map(key => [key, { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 }]));
+  const c246 = arcs.getCharacterArcEvent('TUESDAY', 'MORNING', 'ananya', [], allRelationships, 3);
+  assert.ok(c246);
+  assert.equal(c246.id, 'c2-46-ananya-room-followup');
   const c251 = arcs.getCharacterArcEvent('THURSDAY', 'MORNING', 'market', [], allRelationships, 2);
   assert.ok(c251);
   assert.equal(c251.id, 'c2-51-ananya-market-brief');
