@@ -242,7 +242,7 @@ export function getKabirArcEvent(day: WorldDay, period: WorldPeriod, locationId:
   if (
     has(flags, 'c2-20-missed') &&
     !has(flags, 'c2-78-complete') &&
-    !(week === 4 && day === 'SATURDAY' && period === 'AFTERNOON' && !has(flags, 'met-kabir'))
+    !(week === 3 && day === 'SATURDAY' && period === 'AFTERNOON' && !has(flags, 'met-kabir'))
   ) return null;
   if (!has(flags, 'met-kabir')) {
     if (day !== 'SATURDAY' || period !== 'AFTERNOON' || locationId !== 'shetty-home') return null;
