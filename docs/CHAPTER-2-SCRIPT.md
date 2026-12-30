@@ -3756,7 +3756,7 @@ I say I will. Outside, the lane looks the same as it did when I entered, but I k
 
 ## C2-57 — A call that isn't a report
 
-**Provisional window:** Tuesday 30 June, evening.  
+**Provisional window:** Tuesday 23 June, evening.  
 **Location:** Grandparents' home, in the sitting room or veranda.  
 **Cast:** Lakshmi (Amma) and Nandini by phone; Candy. Appa is not assumed to join the call.  
 **Mainline role:** Give the family relationship a substantial, accessible beat during the longer stay without turning the call into a daily status report. Let Amma and Nandini have their own lives and questions. This is separate from the optional multi-stage call arcs; it does not complete or replace any of those stages.
@@ -3769,7 +3769,7 @@ I answer from the sitting room. Nandini is already beside her on the video call,
 
 **CANDY:** Temporary?
 
-**NANDINI:** You've been there just over two weeks. I need a more official title.
+**NANDINI:** You've been there just over a week. I need a more official title.
 
 Amma tells her not to start. She asks whether the call is coming through clearly and adjusts the phone so both of them fit on the screen. They are at home in Bengaluru. A half-folded cloth and a steel tumbler sit on the table beside them; the evening has not stopped just because they are calling.
 
