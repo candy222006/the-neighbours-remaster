@@ -53,12 +53,12 @@ This document supplements, and must remain consistent with, `PROJECT-REWIND-AND-
 
 **Goal:** one consistent world state governs every game surface.
 
-- [ ] Audit and unify place/room IDs, location resolution, travel, time advancement, day periods, schedules, event availability and opening hours.
-- [ ] Guarantee each action advances time exactly once; failed actions must not charge money, consume stock or advance time.
-- [ ] Resolve NPC presence consistently across map, homes, shops, public places, ambient encounters and story entry points.
-- [ ] Deepen independent NPC activity and social-memory behaviour without creating omniscient gossip or fake decorative simulation.
-- [ ] Ensure invitations, messages, My Plans, activities, journal, wallet, inventory and callbacks agree about the same event.
-- [ ] Verify autosave, manual save, reload, migration and interrupted-action recovery for every affected state domain.
+- [x] Audit and unify place/room IDs, location resolution, travel, time advancement, day periods, schedules, event availability and opening hours.
+- [x] Guarantee each action advances time exactly once; failed actions must not charge money, consume stock or advance time.
+- [x] Resolve NPC presence consistently across map, homes, shops, public places, ambient encounters and story entry points.
+- [x] Deepen independent NPC activity and social-memory behaviour without creating omniscient gossip or fake decorative simulation.
+- [x] Ensure invitations, messages, My Plans, activities, journal, wallet, inventory and callbacks agree about the same event.
+- [x] Verify autosave, manual save, reload, migration and interrupted-action recovery for every affected state domain.
 
 **Exit:** no contradictory time, people, location, money, inventory, plans or memories across the game.
 
@@ -66,13 +66,13 @@ This document supplements, and must remain consistent with, `PROJECT-REWIND-AND-
 
 **Goal:** the town supports worthwhile ordinary days beyond story scenes.
 
-- [ ] Complete and reconcile existing shops and activity branches first (including barber, boating, boutique, mall and other already-requested locations); do not duplicate them.
+- [x] Complete and reconcile existing shops and activity branches first (including barber, boating, boutique, mall and other already-requested locations); do not duplicate them.
 - [ ] Finish repeat-visit behaviour, stock/restocking, hours, regulars, crowds and owner/vendor callbacks across existing destinations.
-- [ ] Build meaningful outdoor destinations and interactions (such as square, green path/park and lakeside) only where they offer actual activities or social value.
-- [ ] Complete purchases, sales/rewards where canon permits, inventory, wardrobe ownership, wallet and transaction-ledger consistency.
-- [ ] Finish a coherent work/income/progression loop that fits Candy's established comfortable background; no forced poverty, grind or chores checklist.
-- [ ] Make cooking, shopping, walks, boating, grooming, clothing, rest and other activities use consistent time/cost/outcome rules.
-- [ ] Preserve player freedom: optional activities must remain optional and not become a daily task list.
+- [x] Build meaningful outdoor destinations and interactions (such as square, green path/park and lakeside) only where they offer actual activities or social value.
+- [x] Complete purchases, sales/rewards where canon permits, inventory, wardrobe ownership, wallet and transaction-ledger consistency.
+- [x] Finish a coherent work/income/progression loop that fits Candy's established comfortable background; no forced poverty, grind or chores checklist.
+- [x] Make cooking, shopping, walks, boating, grooming, clothing, rest and other activities use consistent time/cost/outcome rules.
+- [x] Preserve player freedom: optional activities must remain optional and not become a daily task list.
 
 **Exit:** public destinations have meaningful repeat visits; transactions are atomic; activity and economy outcomes are persistent and coherent.
 
@@ -917,8 +917,8 @@ The previous equal-phase estimate (16%) hid progress inside Phase 1 and was too 
 |---|---:|---:|---:|---|
 | 0 — Reconcile project state | 5 | 5 | 5.00 | Complete audit and inventory |
 | 1 — Homes and interiors | 20 | 7 | 20.00 | All seven acceptance bullets integrated on current main and exact-head Verify passed |
-| 2 — Shared world simulation | 10 | 6 | 0.00 | Not started |
-| 3 — Public places and economy | 10 | 7 | 0.00 | Not started in execution order |
+| 2 — Shared world simulation | 10 | 6 | 10.00 | All six acceptance bullets integrated on current main and exact-head Verify passed |
+| 3 — Public places and economy | 10 | 7 | 9.64 | Six bullets integrated; repeat-visit/event-hours persistence candidate set passed exact-head Verify and awaits integration |
 | 4 — Phone | 10 | 6 | 0.00 | Not started in execution order |
 | 5 — Computer and computer games | 10 | 6 | 0.00 | Not started in execution order |
 | 6 — Activities and progression | 8 | 6 | 0.00 | Not started in execution order |
@@ -926,15 +926,17 @@ The previous equal-phase estimate (16%) hid progress inside Phase 1 and was too 
 | 8 — Presentation and audio | 7 | 6 | 0.00 | Not started in execution order |
 | 9 — Whole-game acceptance | 7 | 6 | 0.00 | Not started |
 | 10 — Android optimization and device acceptance | 5 | 15 | 0.00 | Deferred until the final phase |
-| **Total** | **100** | **76** | **25.00** | **25%** |
+| **Total** | **100** | **76** | **44.64** | **45%** |
 
 Phase 1's seven bullets now receive full credit: PR #157, #256 and #268 are integrated on current main; the six-home room registries, shared direct-doorway resolver, privacy/access checks, schedule-aware resident actions, bounded save/restore state, and journal/memory hooks are present with focused regression coverage. Current main at 973dd4ccb005f84ddb4eb9048e0f192420af852a passed exact-head Verify run #52665448136. This is automated acceptance evidence, not a manual playthrough or Android-device test.
 
-**Current score: 25/100 = 25%.** This replaces the earlier 15/100 snapshot after project-owner-authorized Phase 1 integration on current main. Phase 0 earns 5/5; Phase 1 earns 20/20. Phases 2–10 remain at zero until their turn. Recompute after each meaningful evidence change without counting the same work twice.
+**Current score: 44.64/100 = 45%.** Phase 0 earns 5/5, Phase 1 earns 20/20, Phase 2 earns 10/10, and Phase 3 earns 9.64/10. Phase 3's repeat-visit/event-hours acceptance bullet remains at 0.75 pending Avi-approved integration of its exact-head-passing draft candidates. Phases 4–10 remain at zero until their turn. Recompute after each meaningful evidence change without counting the same work twice.
 
 - Phase 0: 5/5 points.
 - Phase 1: 20/20 points (seven acceptance bullets × full integration/acceptance credit).
-- Phases 2–10: 0 points until their turn in the fixed execution order.
+- Phase 2: 10/10 points (six acceptance bullets × full integration/acceptance credit).
+- Phase 3: 9.64/10 points (six bullets at full credit; the repeat-visit/event-hours bullet at 0.75 pending integration).
+- Phases 4–10: 0 points until their turn in the fixed execution order.
 - Latest #267 candidate at this snapshot: `63f9adf27ab2f98b6ac10b4ae74d70b8e4562ec2`, 74 commits ahead / 0 behind #256, ten changed files; open/draft. Tests authored but not executed; no build, manual playthrough, Android-device test or merge claimed.
 
 
@@ -991,19 +993,37 @@ All seven Phase 1 acceptance bullets are satisfied on current main:
 
 **Exact verification:** current main at 973dd4ccb005f84ddb4eb9048e0f192420af852a passed Verify run #52665448136. The build job completed story-graph lint, asset-manifest validation, story/relationship validation, TypeScript checking, production build and production-bundle isolation. The current-main Pages build/deploy run #52665448087 also succeeded. This is automated evidence only; no manual playthrough or Android-device acceptance is claimed.
 
-**Updated score:** Phase 0 = 5/5; Phase 1 = 20/20; total = **25/100 (25%)**. Phases 2–10 remain 0 until their turn. No weight or bullet count changed.
+**Updated score:** Phase 0 = 5/5; Phase 1 = 20/20; Phase 2 = 10/10; Phase 3 = 9.64/10; total = **44.64/100 (45%)**. Phases 4–10 remain 0 until their turn. No weight or bullet count changed.
 
-### Out-of-order technical candidates — park, do not advance
+### Phase 2 revalidation — shared world simulation complete
 
-The following Phase 6 draft PRs were created before this plan correction was retrieved. They are all open, draft and unmerged; they are not Phase 1 evidence and must not be merged or expanded while an earlier phase remains active:
+- **PR #260** merged as 6e7595675fba03a3259a057e9d6a86b36fbfd51b: deterministic resident co-presence feeds ambient-social eligibility.
+- **PR #284** merged as 42701f397cc2d4292b66b119d99aeac9fc98dea9: day-index-aware schedule resolution, shared world-time finalization, off-screen social-window materialization, public-business hours parity, invitation → My Plans → calendar → activity → completion → journal consistency, and shared save-calendar reconciliation. Its exact-head Verify passed on 6fcb1ec2eab054009e6a6b0e00ab759aee9d790c (559 tests, story/relationship validation, TypeScript and production build).
+- **PR #285** merged as d3bd88897207dc064a1c06d80df1b94814bec283: social-memory save validation uses the canonical town registry; its exact-head Verify passed on 1cf67913de5dff9a8dc61014a68d903cd9e690c8.
+- Current main 973dd4ccb005f84ddb4eb9048e0f192420af852a passed Verify #52665448136. Focused current-main coverage includes objectives-daily-activity, resident-autonomy, ambient-social, resident-activity-ledger, social-memory, offscreen-social-window and save-slots.
+- The six Phase 2 acceptance bullets are satisfied on current main. No manual playthrough or Android-device acceptance is claimed.
 
-- #415 festival-aware public-place opening hours — 844c47fbc0e0329c308114aa0851af31de52e992.
-- #416 public-place visit save retention — 8ca83dc2186532d83c85476247a448d09a01c835.
-- #417 festival registry integrity — 8d950f49b475d120c914821a165ee13d3ecf03ab.
-- #418 festival save-recovery verification — 8cf1314f54bd5d6a3d32b3c21d1550b4bdf4dda4.
+### Phase 3 current-main audit — six acceptance bullets integrated, one pending
 
-Preserve these drafts for later owner review; do not merge, close, or continue them without Avi's direction.
+The earlier public-place branches #261–#266 and the older #211 freelance prototype are closed without merging. Do not revive those branches. Their useful feature areas are represented by later current-main slices, including #347, #349–#356 and #362–#364. Current main contains the boutique, barber, boathouse, mall, market basket, daypart pricing, staff availability, crowds, outdoor activity loops, cooking with purchased pantry ingredients and the interactive freelance task workflow. Relevant current-main modules and regression suites include bakery, barber-shop, boating, cafe, clothing-store, freelance-work, mall, market, outdoor-activity-loop, pharmacy, public-place-crowds, public-place-visits, ravi-store-stock and tea-stall-stock.
+
+- Phase 3 bullets 1, 3, 4, 5, 6 and 7 are integrated on current main and covered by the relevant module/UI regression suites. The current-main Verify run #52665448136 passed.
+- Bullet 2 (repeat-visit behaviour, stock/restocking, opening hours, regulars, crowds and callbacks) has a remaining festival/retention acceptance slice. Existing regular hours, stock, crowds and callbacks are on main, but festival-specific extended hours and robust save retention of public-place visit counters/callback markers are not yet integrated.
+- The four current-main-based draft candidates below address that remaining bullet. All four are based on main SHA 973dd4ccb005f84ddb4eb9048e0f192420af852a, are open/draft/mergeable, and passed exact-head Verify. They remain unmerged for Avi's review.
+
+
+
+### Phase 3 active draft candidates — review in a controlled sequence
+
+These are Phase 3 public-place/event consistency slices, not Phase 6 work. They are current-main-based and passed exact-head Verify; do not merge them. Avi retains final review and merge authority.
+
+- **#415 — festival-specific public-place opening hours**; branch mira/phase6-festival-opening-hours-2026-12-30; exact head 844c47fbc0e0329c308114aa0851af31de52e992; Verify #52775414216 passed. Changes main.ts, calendar.ts, daily-loop.ts and public-place-hours tests. The Monsoon Welcome Market receives its authored evening extension, and the shared availability wrapper applies it consistently to map labels, map entry, daily-life navigation and festival entry.
+- **#416 — public-place visit-history save retention**; branch mira/phase6-public-place-visit-save-retention-2026-12-30; exact head 8ca83dc2186532d83c85476247a448d09a01c835; Verify #52777272947 passed. Preserves bounded valid visit counts, latest visit keys and callback markers beyond the generic 500-flag cap. Changes main.ts, public-place-visits.ts and save-recovery/visit tests.
+- **#417 — festival registry integrity**; branch mira/phase6-festival-registry-integrity-2026-12-30; exact head 8d950f49b475d120c914821a165ee13d3ecf03ab; Verify #52777993671 passed. Test-only checks stable unique festival IDs, valid dates, unique dates, registered destinations and valid optional extended periods.
+- **#418 — festival attendance/choice save recovery**; branch mira/phase6-festival-save-recovery-2026-12-30; exact head 8cf1314f54bd5d6a3d32b3c21d1550b4bdf4dda4; Verify #52778567609 passed. Test-only proof that festival attendance and choice flags survive the generic save cap and the live restore path invokes the existing festival retention helper.
+
+**Overlap and order:** #415 and #416 both touch src/main.ts, so review/reconcile them serially. #416 and #418 both touch tests/phase6-save-recovery.test.mjs, so reconcile those serially too. A sensible review sequence is #415 → #417 → #416 → #418, rerunning full Verify on each final combined candidate after Avi approves the preceding integration. No branch is to be merged by Mira.
 
 ### Next phase
 
-Phase 1 exit criteria are met on current main. The next work must begin at **Phase 2 — Unify world simulation and shared state**, with a fresh live-state/PR/branch/CI reconciliation and one narrow technical vertical slice at a time. Do not revisit #267 or create another home-navigation system. Avi retains all review and merge authority.
+Phase 1 and Phase 2 exit criteria are met on current main. Phase 3 is active. Continue with the four current-main-based draft candidates above, beginning with the festival-hours slice and reconciling overlapping changes serially. After Avi review/approval, integrate only through the approved process and rerun exact-head Verify. Do not revive #261–#266 or #211. Avi retains all review and merge authority.
