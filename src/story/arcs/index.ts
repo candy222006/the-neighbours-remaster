@@ -44,7 +44,7 @@ export function getCharacterArcEvent(
     ?? getIshaChapterTwoEvent(day, period, locationId, flags, week)
     ?? getTaraChapterTwoEvent(day, period, locationId, flags, week)
     ?? getKabirChapterTwoEvent(day, period, locationId, flags, week)
-    ?? getGrandparentCharacterArcEvent(day, period, locationId, flags)
+    ?? getGrandparentCharacterArcEvent(day, period, locationId, flags, week)
     ?? getAjjiChapterTwoEvent(day, period, locationId, flags, week)
     ?? getSharedSpaceArcEvent(day, period, locationId, flags, week)
     ?? getShettyHouseholdArcEvent(day, period, locationId, flags, week)
