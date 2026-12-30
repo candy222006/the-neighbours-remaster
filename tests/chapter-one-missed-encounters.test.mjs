@@ -731,3 +731,26 @@ test('Saturday gathering dialogue respects every Friday attendance decision', ()
   assert.ok(chapterOneStory['saturday-arrival-undecided']);
   assert.ok(chapterOneStory['saturday-arrival-reconsidered']);
 });
+
+
+test('every Thursday market approach reaches Devika’s first introduction before Chapter Two', () => {
+  const story = chapterOneStory;
+  assert.deepEqual(story['thursday-morning'].choices.map(choice => choice.next), [
+    'thursday-market', 'thursday-list', 'thursday-route'
+  ]);
+  assert.equal(story['thursday-list'].next, 'thursday-market');
+  assert.equal(story['thursday-route'].next, 'thursday-market');
+  assert.deepEqual(story['thursday-market'].choices.map(choice => choice.next), [
+    'thursday-shopping', 'thursday-awning'
+  ]);
+  assert.equal(story['thursday-awning'].next, 'thursday-shopping');
+  assert.equal(story['thursday-shopping'].next, 'thursday-market-chat');
+  assert.equal(story['thursday-market-chat'].next, 'thursday-encounter');
+  assert.deepEqual(story['thursday-encounter'].choices.map(choice => choice.next), [
+    'thursday-devika-hello', 'thursday-devika-return'
+  ]);
+  assert.equal(story['thursday-devika-hello'].next, 'thursday-devika-response');
+  assert.equal(story['thursday-devika-response'].next, 'thursday-devika-intro');
+  assert.equal(story['thursday-devika-return'].next, 'thursday-devika-intro');
+  assert.ok(story['thursday-devika-intro'].enterFlags.includes('met-devika'));
+});
