@@ -33,11 +33,11 @@ function conditionalSentences(value: string, residents: EligibleResident[]): str
   return value
     .split(/(?<=\.)\s+(?=If (?:Ananya|Meera|Devika|Kiran|Deepa) )/)
     .map(sentence => {
-      const match = sentence.match(/^If (Ananya|Meera|Devika|Kiran|Deepa) (?:is|are) (?:also )?(?:known and )?present,\s*/i);
+      const match = sentence.match(/^If (Ananya|Meera|Devika|Kiran|Deepa) (?:is|are) (?:also )?(?:known(?: to Candy)? and )?present,\s*/i);
       if (!match) return sentence;
       const id = residentId(match[1]);
       if (!id || !residents.includes(id)) return '';
-      return sentence.replace(/^If (?:Ananya|Meera|Devika|Kiran|Deepa) (?:is|are) (?:also )?(?:known and )?present,\s*/i, '');
+      return sentence.replace(/^If (?:Ananya|Meera|Devika|Kiran|Deepa) (?:is|are) (?:also )?(?:known(?: to Candy)? and )?present,\s*/i, '');
     })
     .filter(Boolean)
     .join(' ');
@@ -55,7 +55,7 @@ function selectedOutcome(paragraph: string, key: string): string {
   const line = paragraph.split('\n').find(value => value.toLowerCase().includes(key));
   if (!line) return '';
   return cleanParagraph(line)
-    .replace(/^(?:bench moved|notice improved|open patch|wait for observations):\s*/i, '')
+    .replace(/^(?:bench moved|notice improved|open patch(?: preserved)?|wait for observations|waited for more observations):\s*/i, '')
     .replace(/^- If [^,]+,\s*/i, '')
     .replace(/^If [^,]+,\s*/i, '')
     .replace(/^the resident can say\s*/i, '');
@@ -80,17 +80,17 @@ function buildText(flags: string[], residents: EligibleResident[]): string {
   else out.push('I missed the earlier review. The temporary arrangement from the original trial is still in use, but I do not assign it a new outcome or pretend I heard a discussion that I missed.');
   out.push(c228Outcome(flags, residents.length > 0));
   out.push(p[6]);
-  if (hasResident('ananya')) out.push(p[8]);
-  if (hasResident('meera')) out.push(p[10]);
-  if (hasResident('devika')) out.push(p[12]);
+  if (hasResident('ananya')) out.push(conditionalSentences(p[7], residents), p[8]);
+  if (hasResident('meera')) out.push(conditionalSentences(p[9], residents), p[10]);
+  if (hasResident('devika')) out.push(conditionalSentences(p[11], residents), p[12]);
   out.push(p[14], p[15], p[16], p[17], p[18]);
   if (residents.length) {
     out.push(attended
       ? p[20].replace(/^If Candy attended C2-28:\s*/, '')
       : 'I ask what they have noticed about the temporary arrangement since the trial began. The present resident or residents describe its current use without referring to a review I missed or claiming that a C2-28 outcome was selected.');
     out.push(p[21]);
-    if (hasResident('ananya')) out.push(p[23]);
-    if (hasResident('meera')) out.push(p[25]);
+    if (hasResident('ananya')) out.push(conditionalSentences(p[22], residents), p[23]);
+    if (hasResident('meera')) out.push(conditionalSentences(p[24], residents), p[25]);
     if (hasResident('devika')) out.push(conditionalSentences(p[26], residents));
   }
   if (residents.length >= 2) {

@@ -593,14 +593,14 @@ test('C2-66 only includes residents who are both known and actually present', as
     ['ananya', 'meera', 'devika']
   );
   assert.ok(result);
-  assert.match(result.event.text, /Ananya watches someone pass/);
-  assert.match(result.event.text, /Meera stands a little farther away/);
-  assert.doesNotMatch(result.event.text, /Devika reads the temporary note/);
+  assert.match(result.event.text, /She watches a person pass while someone else is seated/);
+  assert.match(result.event.text, /she is standing a little farther away, comparing the square with the view from the green path/);
+  assert.doesNotMatch(result.event.text, /she is reading the temporary note/);
   const solo = follow.getChapterTwoFirstFollowThroughEvent(
     20, 1, 'square', ['c2-28-complete', 'met-ananya'], ['ananya']
   );
-  assert.match(solo.event.text, /Ananya watches someone pass/);
-  assert.doesNotMatch(solo.event.text, /Meera stands/);
+  assert.match(solo.event.text, /She watches a person pass while someone else is seated/);
+  assert.doesNotMatch(solo.event.text, /Meera is standing/);
   const absent = follow.getChapterTwoFirstFollowThroughEvent(
     20, 1, 'square', ['c2-28-complete'], []
   );
@@ -661,8 +661,8 @@ test('C2-71 includes only already-known residents who are naturally present', as
     ['ananya', 'meera', 'devika']
   );
   assert.ok(result);
-  assert.match(result.event.text, /Ananya says the arrangement/);
-  assert.match(result.event.text, /Meera says her photographs/);
+  assert.match(result.event.text, /We’ve had enough ordinary days to see how the current arrangement is being used/);
+  assert.match(result.event.text, /The photographs show a few different hours/);
   assert.doesNotMatch(result.event.text, /Devika says/);
   assert.equal(result.event.choices[0].flag, 'c2-71-resident-review-heard');
 });
@@ -705,7 +705,7 @@ test('C2-66 and C2-71 retain the full authored review conversations with conditi
   assert.ok(group66);
   assert.ok(group66.event.text.length > 6000);
   assert.match(group66.event.text, /Those present agree to leave it as it is for the next few ordinary days/);
-  assert.match(group66.event.text, /They do not create a schedule for checking the square/);
+  assert.match(group66.event.text, /The residents who are present do not create a schedule for checking the square/);
   assert.doesNotMatch(group66.event.text, /Author-only|Two or more eligible residents present|If Candy attended C2-28/);
   const group71 = follow.getChapterTwoTrialConclusionEvent(
     20, 2, 'square', ['c2-28-complete','c2-28-open-patch','c2-66-complete','c2-32-complete','met-ananya','met-meera','met-devika'], ['ananya','meera','devika']
