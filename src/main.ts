@@ -5356,7 +5356,7 @@ function renderComputerWorkspace(container: HTMLElement): void {
   }
 }
 
-function renderComputerHarbour(container: HTMLElement, surface: 'computer' | 'phone' = 'computer'): void {
+function renderComputerHarbour(container: HTMLElement): void {
   const prefix = 'harbour-days-state:';
   const stored = state.flags.find(flag => flag.startsWith(prefix));
   let sim = stored
@@ -5368,24 +5368,11 @@ function renderComputerHarbour(container: HTMLElement, surface: 'computer' | 'ph
     save(true);
   };
 
-  if (surface === 'phone') container.innerHTML = '';
-  if (surface === 'phone') container.classList.add('is-phone-game-active');
-
-  if (surface === 'phone') {
-    const back = document.createElement('button');
-    back.type = 'button';
-    back.className = 'phone-harbour-back';
-    back.textContent = '← BACK TO GAMES';
-    back.setAttribute('aria-label', 'Back to phone Games library');
-    back.addEventListener('click', () => renderPhoneGames(container));
-    container.append(back);
-  }
-
-  const heading = document.createElement('div');
+    const heading = document.createElement('div');
   heading.className = 'harbour-game-heading';
   const headingCopy = document.createElement('div');
   const eyebrow = document.createElement('small');
-  eyebrow.textContent = surface === 'phone' ? 'PHONE GAME · MANAGEMENT SIMULATION' : 'COMPUTER GAME · MANAGEMENT SIMULATION';
+  eyebrow.textContent = 'COMPUTER APP · MANAGEMENT SIMULATION';
   const title = document.createElement('h2');
   title.textContent = 'Harbour Days';
   const description = document.createElement('p');
