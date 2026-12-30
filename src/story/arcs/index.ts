@@ -10,7 +10,7 @@ import { getSharedSpaceArcEvent } from './shared-space';
 import { getShettyHouseholdArcEvent } from './shetty-household';
 import { getChapterTwoCallbackEvent } from './chapter-two-callbacks';
 import { getChapterTwoEarlyMainlineEvent, getChapterTwoTaraMainlineEvent } from './chapter-two-early-mainline';
-import { getChapterTwoKavithaNotebookEvent, getChapterTwoTaraFollowThroughEvent } from '../chapter-two-late-mainline';
+import { getChapterTwoKavithaNotebookEvent, getChapterTwoTaraFollowThroughEvent, getChapterTwoKiranReportReplyEvent, getChapterTwoMeeraFolderFollowThroughEvent } from '../chapter-two-late-mainline';
 import type { CharacterArcEvent } from './types';
 
 export type CharacterRelationships = Record<CharacterKey, RelationshipStats>;
@@ -29,6 +29,7 @@ export function getCharacterArcEvent(
     ?? getMeeraArcEvent(day, period, locationId, flags, relationships.meera, week)
     ?? getMeeraPersonalEssayEvent(day, period, locationId, flags, week)
     ?? getMeeraChapterTwoEvent(day, period, locationId, flags, week)
+    ?? getChapterTwoMeeraFolderFollowThroughEvent(day, period, locationId, flags, week)
     ?? getMeeraRomanceEvent(day, period, locationId, flags, week)
     ?? getMeeraIntimateEvent(day, period, locationId, flags, week)
     ?? getDevikaArcEvent(day, period, locationId, flags, relationships.devika, week)
@@ -50,6 +51,7 @@ export function getCharacterArcEvent(
     ?? getAjjiChapterTwoEvent(day, period, locationId, flags, week)
     ?? getSharedSpaceArcEvent(day, period, locationId, flags, week)
     ?? getShettyHouseholdArcEvent(day, period, locationId, flags, week)
+    ?? getChapterTwoKiranReportReplyEvent(day, period, locationId, flags, week)
     ?? getChapterTwoCallbackEvent(day, period, locationId, flags, week)
     ?? getChapterTwoTaraMainlineEvent(day, period, locationId, flags, week)
     ?? getChapterTwoKavithaNotebookEvent(day, period, locationId, flags, relationships['kavitha-nayak'], week)

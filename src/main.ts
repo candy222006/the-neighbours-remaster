@@ -19,7 +19,7 @@ import { getChapterTwoCloseEvent } from './story/chapter-two-close';
 import { getChapterTwoFinalSceneEvent } from './story/chapter-two-final-scene';
 import { getChapterTwoFamilyMidpointEvent } from './story/chapter-two-family-midpoint';
 import { getChapterTwoFamilyEveningEvent, getChapterTwoFirstFollowThroughEvent, getChapterTwoTrialConclusionEvent } from './story/chapter-two-shared-space-followthrough';
-import { getChapterTwoAppaCallEvent, getChapterTwoIshaVersionEvent, getChapterTwoLaneWithoutLightsEvent, getChapterTwoNandiniSampleLessonEvent, getChapterTwoShankarConversationEvent, getChapterTwoAjjiKitchenMomentEvent, getChapterTwoSahanaLabelEvent, getChapterTwoAnanyaBridgeFollowThroughEvent } from './story/chapter-two-late-mainline';
+import { getChapterTwoAppaCallEvent, getChapterTwoIshaVersionEvent, getChapterTwoLaneWithoutLightsEvent, getChapterTwoNandiniSampleLessonEvent, getChapterTwoShankarConversationEvent, getChapterTwoAjjiKitchenMomentEvent, getChapterTwoSahanaLabelEvent, getChapterTwoAnanyaBridgeFollowThroughEvent, getChapterTwoSandeepDeliveryConversationEvent } from './story/chapter-two-late-mainline';
 import { getFamilyCallArcEvent } from './story/arcs/family';
 import { getFamilyCheckIns, type FamilyCheckIn, type FamilyCheckInCharacter } from './story/family-checkins';
 import { getDailySocialExchange } from './world/social-dialogue';
@@ -2828,6 +2828,36 @@ function renderDailyLife(): void {
     state.flags.push('c2-77-missed');
     save(true);
   }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex >= 14 &&
+    (state.world.dayIndex > 14 || state.world.periodIndex > 2) &&
+    !state.flags.includes('c2-80-complete') &&
+    !state.flags.includes('c2-80-missed')
+  ) {
+    state.flags.push('c2-80-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex >= 18 &&
+    (state.world.dayIndex > 18 || state.world.periodIndex > 2) &&
+    !state.flags.includes('c2-81-complete') &&
+    !state.flags.includes('c2-81-missed')
+  ) {
+    state.flags.push('c2-81-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex >= 16 &&
+    (state.world.dayIndex > 16 || state.world.periodIndex > 2) &&
+    !state.flags.includes('c2-83-complete') &&
+    !state.flags.includes('c2-83-missed')
+  ) {
+    state.flags.push('c2-83-missed');
+    save(true);
+  }
 
 
 
@@ -3132,6 +3162,30 @@ function renderDailyLife(): void {
     cost.textContent = 'USES THIS PART OF THE DAY';
     storyButton.append(label, detail, cost);
     storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoAnanyaBridge));
+    activities.append(storyButton);
+  }
+
+
+  const chapterTwoSandeepConversation = getChapterTwoSandeepDeliveryConversationEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags,
+    state.relationships['sandeep-nayak'],
+    localPeople.map(person => person.id)
+  );
+  if (chapterTwoSandeepConversation) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoSandeepConversation.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'A short conversation with Sandeep after a delivery schedule changes.';
+    const cost = document.createElement('small');
+    cost.textContent = 'DOES NOT ADVANCE TIME';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openCharacterArc(chapterTwoSandeepConversation));
     activities.append(storyButton);
   }
 

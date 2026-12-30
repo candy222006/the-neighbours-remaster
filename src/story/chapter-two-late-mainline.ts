@@ -263,3 +263,119 @@ export function getChapterTwoAnanyaBridgeFollowThroughEvent(
     'Ananya lets the children keep testing their paper bridge. I leave as a neighbour who visited, not as a helper or substitute parent.'
   );
 }
+
+
+
+/** C2-80 follows the Kiran repair event, or an earlier scene that already superseded it. */
+export function getChapterTwoKiranReportReplyEvent(
+  day: string, period: string, locationId: string, flags: string[],
+  week: number
+): CharacterArcEvent | null {
+  const prerequisiteSatisfied = has(flags, 'c2-kiran-repair-complete') ||
+    has(flags, 'c2-44-complete') || has(flags, 'c2-20-complete') || has(flags, 'c2-21-complete');
+  if (week !== 2 || day !== 'MONDAY' || period !== 'EVENING' || locationId !== 'shetty-home' ||
+      !prerequisiteSatisfied || has(flags, 'c2-80-complete') || has(flags, 'c2-80-missed')) return null;
+  const firstMeeting = !has(flags, 'met-kiran-shetty') &&
+    !has(flags, 'c2-44-complete') && !has(flags, 'c2-20-complete') && !has(flags, 'c2-21-complete');
+  const body = "First-meeting recovery: If Candy has not met Kiran because C2-44, C2-20 and C2-21 were all missed, he introduces himself before showing the reply: KIRAN: I'm Kiran Shetty. We haven't met properly. Set the existing `met-kiran-shetty` flag and first-meeting memory. Do not repeat the introduction if Candy already knows him.\n\nKiran is at the table with his phone beside a folded drawing. He has finished a call and is reading a short message. When he notices me, he turns the screen down before speaking.\n\nKIRAN: I heard back about that paving report.\n\nIf I attended C2-21, I know which photograph he means.\n\nIf I missed C2-21, Kiran explains that someone had sent a picture of an uneven paving stone near the square and asked whether it needed fixing. He says the report was passed to the people responsible for the shared space, with the location and visible condition described but no cause guessed.\n\nCANDY: Did they say what happened?\n\nKIRAN: They acknowledged it. They haven't assessed it yet.\n\nHe shows me the reply. It confirms that the location has been recorded and that the concern will be checked by the appropriate person. It does not give a date or say whether the stone needs repair.\n\nKIRAN: That's all the message can tell us. It has reached the right place. The next part is theirs.\n\nI ask whether he is going to inspect it himself.\n\nKIRAN: No. I wasn't asked to take the job, and the report doesn't make me responsible for it.\n\nHe says he is glad the person sent the photograph, because a clear location and a simple description are useful. But a report being acknowledged is not the same as an inspection being completed. He does not want the sender to tell people that the issue has been checked when nobody has done that work yet.\n\nCANDY: At least they know about it now.\n\nKIRAN: Yes. That's a real step. It just isn't the last one.\n\nHe puts the phone beside the drawing. The message has not changed what he needs to do for his own work. He has not added the square to his schedule or promised to follow up every day. If the responsible person needs a professional assessment, they can arrange one through the proper channel.\n\nI ask whether he gets frustrated when a job moves slowly.\n\nKIRAN: Of course. But frustration doesn't give me authority I don't have.\n\nHe smiles slightly. He says there are times when he can take a project from the first drawing through to completion, and times when his role is only to explain what the drawing can show. The important thing is that everyone knows which situation they are in.\n\nKIRAN: If I take responsibility for something, I want to know the scope. If I don't, I shouldn't let someone else think I have.\n\nHe folds the drawing and puts it back in his work bag. The phone stays on the table. He has no reason to keep checking the message.\n\nI ask whether the person who sent the report has been told.\n\nKIRAN: They know it was acknowledged. I didn't tell them anything beyond that.\n\nHe says the sender can ask the responsible people for an update if they need one. Kiran does not want to become the middle person between the sender and a process he does not control.\n\nHe says there is a difference between being available to explain a drawing and accepting responsibility for work that has not been scoped. If the responsible people ask him to assess the paving, they can discuss the location, measurements and terms then. Until that happens, he will not guess at the cause or tell anyone that a repair is certain.\n\nKIRAN: It is better to leave one question unanswered than to give somebody an answer that sounds official and isn't.\n\nHe does not sound annoyed. He is satisfied that the report has reached the right channel, and he is comfortable leaving the next step where it belongs.\n\nCANDY: So it isn't your job to keep everyone updated.\n\nKIRAN: Not unless I agree to that job. Being helpful doesn't mean becoming the contact point for everything.\n\nHe gets up and takes the work bag towards the other room. The conversation is over because he has something else to do, not because the report has been solved.\n\nI leave the house with the same information he has: the concern was received, and the appropriate assessment has not yet happened. It is more than silence, but less than a result.";
+  const introAnchor = 'When he notices me, he turns the screen down before speaking.\\n\\nKIRAN: I heard back about that paving report.';
+  const introduction = firstMeeting ? 'KIRAN: I’m Kiran Shetty. We haven’t met properly.\\n\\n' : '';
+  const withIntroduction = body.replace(introAnchor,
+    'When he notices me, he turns the screen down before speaking.\\n\\n' + introduction + 'KIRAN: I heard back about that paving report.');
+  const authorNote = [
+    'If I attended C2-21, I know which photograph he means.',
+    'If I missed C2-21, Kiran explains that someone had sent a picture of an uneven paving stone near the square and asked whether it needed fixing. He says the report was passed to the people responsible for the shared space, with the location and visible condition described but no cause guessed.'
+  ].join('\\n\\n');
+  const reportContext = has(flags, 'c2-21-complete')
+    ? 'I know which photograph he means.'
+    : 'Kiran explains that someone had sent a picture of an uneven paving stone near the square and asked whether it needed fixing. He says the report was passed to the people responsible for the shared space, with the location and visible condition described but no cause guessed.';
+  const text = withIntroduction.replace(authorNote, reportContext);
+  return {
+    id: 'c2-80-the-reply-to-the-report',
+    character: 'kiran-shetty',
+    speaker: 'Kiran',
+    title: 'The reply to the report',
+    locationId: 'shetty-home',
+    completeFlag: 'c2-80-complete',
+    requiresCharacterPresence: true,
+    text,
+    choices: [{
+      label: 'Continue.',
+      response: 'Kiran puts the phone away. The report has been acknowledged, but nobody has inspected the paving or promised a repair.',
+      effects: firstMeeting ? [{
+        character: 'kiran-shetty',
+        changes: { familiarity: 1, respect: 1 },
+        memory: 'Candy met Kiran Shetty at the Shetty home and heard that a paving report had been acknowledged without an inspection or repair being promised.',
+        flag: 'met-kiran-shetty'
+      }] : [{
+        character: 'kiran-shetty',
+        memory: 'Candy heard that the paving report had been acknowledged, while the actual inspection and any repair remain with the responsible people.'
+      }]
+    }]
+  };
+}
+
+/** C2-81 is a short, non-time-advancing conversation while Sandeep is home but occupied. */
+export function getChapterTwoSandeepDeliveryConversationEvent(
+  dayIndex: number, periodIndex: number, locationId: string, flags: string[],
+  relationship: Pick<RelationshipStats, 'familiarity'>, presentPeople: string[]
+): CharacterArcEvent | null {
+  if (dayIndex !== 18 || periodIndex !== 2 || locationId !== 'nayak-home' ||
+      has(flags, 'c2-81-complete') || has(flags, 'c2-81-missed') ||
+      !presentPeople.includes('sandeep-nayak')) return null;
+  const firstMeeting = relationship.familiarity <= 0;
+  const body = "First-meeting recovery: If Candy has not met Sandeep because C2-45 was missed, Sandeep introduces himself before explaining the delivery delay: SANDEEP: I'm Sandeep Nayak. I manage the logistics business from here. We haven't properly met. Record the ordinary first-meeting memory in his existing resident acquaintance record. Do not create a new persistent route flag or romance route. Omit the introduction if Candy already knows him.\n\nSandeep has a laptop open at the dining table and a small notebook beside it. A route sheet is visible on the screen, with several delivery windows marked in different colours. He is speaking quietly on the phone when I arrive.\n\nSANDEEP: Swalpa wait. Don't try to make up the time. Tell me where you are and how long the delay looks.\n\nHe listens, then asks whether the driver has a safe place to stop. The answer seems to settle something for him.\n\nSANDEEP: All right. Stay there until the rain eases. I'll move the next delivery window and let them know.\n\nHe ends the call and writes a short note beside one of the times. When he notices me, he closes the notebook halfway.\n\nSANDEEP: Sorry. Work followed me home for a few minutes.\n\nI ask whether something went wrong.\n\nSANDEEP: Nothing serious. The rain has slowed one route, and the next stop depends on it. I would rather move the schedule than ask someone to hurry through a bad patch.\n\nHe turns the laptop slightly so I can see the coloured blocks, but he does not show customer names or private details. One delivery has been moved to a later window, and another can still happen on time because it is on a different route.\n\nCANDY: Does the customer mind?\n\nSANDEEP: They may. They were expecting the earlier time. I'll tell them what changed and give them the new window. That's better than saying it will arrive soon when I don't know.\n\nHe sends a short update. It is direct and gives the customer a realistic expectation without blaming the driver or making the delay sound like someone else's fault.\n\nI ask whether this happens often during the monsoon.\n\nSANDEEP: More than usual. A route can look simple on a screen. Then a road is slow, a shop is closed for lunch or someone needs a little more time to unload. The plan has to leave room for the real day.\n\nHe says he likes the work because every route connects people who are waiting at different ends. A delivery is not finished just because a vehicle reaches the street; someone has to be ready to receive it, and the driver needs enough time to do the job properly.\n\nSANDEEP: The schedule is useful. It isn't more important than the people following it.\n\nHe closes the laptop for a moment and gets up to pour water. He asks whether I have been out in the rain much. I say I have been trying to avoid getting caught in it, though that has not always worked.\n\nSANDEEP: That's sensible. You can enjoy the monsoon without proving you can walk through every shower.\n\nHe sits again but does not reopen the laptop. The update has been sent, and the next step belongs to the people handling the route.\n\nI ask whether he ever finds it difficult to leave work alone.\n\nSANDEEP: Sometimes. If something changes, I want to know what happened. But if I keep checking every route after I've handed it to the team, I haven't really handed it to them.\n\nHe says he has learned to give people enough information and then let them do their work. He will step in if they need a decision, but he does not want to make every small change depend on him.\n\nHe gives an example from a previous busy period when two deliveries were delayed for different reasons. The team had enough information to move one window and keep the other, and he let them make that adjustment without calling him for every detail. He says that is the point of having people he trusts: they should be able to handle the ordinary decisions while he takes responsibility for the ones that genuinely need him.\n\nHe closes the notebook and leaves the schedule on the screen for the next person to update. The work has not been abandoned; it has been handed back to the people who are doing it.\n\nThe phone stays quiet. Sandeep looks at the time and says he has a few minutes before he needs to leave. He asks whether I have seen Rohan or Tara today. I say not yet.\n\nSANDEEP: They're both around. They have their own plans, though. Don't expect the whole house to be free at the same time.\n\nHe smiles. The family has learned to make space for different schedules without turning every day into a group outing. He says Kavitha sometimes wants a quiet morning, Rohan may have college work, and Tara can be in the middle of rehearsal practice even when she is not at rehearsal.\n\nSANDEEP: It's easier when nobody assumes everyone has to do the same thing.\n\nHe puts the notebook away and leaves the laptop closed. The route will be updated by the team, and the driver can continue when the conditions allow. He does not ask me to check anything or pass on a message.\n\nAs I leave, he returns to the table and picks up the glass of water. The work has not disappeared, but it is no longer the only thing in the room.";
+  const introAnchor = 'When he notices me, he closes the notebook halfway.\\n\\nSANDEEP: Sorry. Work followed me home for a few minutes.';
+  const introduction = firstMeeting ? 'SANDEEP: I’m Sandeep Nayak. I manage the logistics business from here. We haven’t properly met.\\n\\n' : '';
+  const text = body.replace(introAnchor,
+    'When he notices me, he closes the notebook halfway.\\n\\n' + introduction + 'SANDEEP: Sorry. Work followed me home for a few minutes.');
+  return {
+    id: 'c2-81-the-route-he-wont-rush',
+    character: 'sandeep-nayak',
+    speaker: 'Sandeep',
+    title: 'The route he won’t rush',
+    locationId: 'nayak-home',
+    completeFlag: 'c2-81-complete',
+    requiresCharacterPresence: false,
+    advancesTime: false,
+    text,
+    choices: [{
+      label: 'Continue.',
+      response: 'Sandeep leaves the route with the people handling it. The delivery window has changed, but nobody has been asked to rush through unsafe conditions.',
+      effects: [{
+        character: 'sandeep-nayak',
+        changes: firstMeeting ? { familiarity: 1, respect: 1 } : {},
+        memory: firstMeeting
+          ? 'Candy met Sandeep Nayak and heard how he adjusts delivery windows rather than asking drivers to rush through poor conditions.'
+          : 'Candy heard Sandeep explain how he balances delivery timing with the people following each route.'
+      }]
+    }]
+  };
+}
+
+/** C2-83 follows Meera's completed private photo-essay introduction without turning it into a publication decision. */
+export function getChapterTwoMeeraFolderFollowThroughEvent(
+  day: string, period: string, locationId: string, flags: string[], week: number
+): CharacterArcEvent | null {
+  if (week !== 3 || day !== 'WEDNESDAY' || period !== 'EVENING' || locationId !== 'meera-home' ||
+      !has(flags, 'met-meera') || !has(flags, 'c2-meera-photo-essay-complete') ||
+      has(flags, 'c2-83-complete') || has(flags, 'c2-83-missed')) return null;
+  return {
+    id: 'c2-83-the-folder-she-closes',
+    character: 'meera',
+    speaker: 'Meera',
+    title: 'The folder she closes',
+    locationId: 'meera-home',
+    completeFlag: 'c2-83-complete',
+    requiresCharacterPresence: true,
+    text: "Meera has several prints spread across the low table. They are not arranged in a finished sequence. One shows rain gathering on a window ledge, another catches a wet road after the traffic has passed, and a third is mostly the empty space beneath a tree.\n\nShe looks up when I arrive.\n\nMEERA: I was going to put these away. Then I decided I should look at them once more before I do.\n\nI ask whether she has finished the photo essay.\n\nMEERA: I don't think it wants to be finished yet.\n\nShe moves one print to the side and places another in its position. The images are from different days, not all from the same walk. Some were taken just after the rain stopped; others were taken while the sky was still dark. The sequence has a quiet rhythm, but it does not explain exactly what happened in each place.\n\nMEERA: I thought I needed a beginning, middle and end. Now I'm not sure. The rain doesn't happen in that order.\n\nShe says the working title, *Between showers*, still feels right on some days and too neat on others. It suggests a gap between two events, but the photographs are not all about waiting for the next shower. Some are about what remains after the rain has moved away.\n\nI look at the photographs without touching them. The one beneath the tree seems empty at first, but there is a small reflection in the wet ground. Meera notices where I am looking.\n\nMEERA: That's the one I keep moving.\n\nShe says she likes the space in the frame, but she worries that the reflection is too small to notice. She could crop closer, but then the tree would lose its place in the image. She has tried both versions and keeps returning to the wider one.\n\nCANDY: Maybe the reflection isn't meant to be the first thing you see.\n\nMeera looks at the print again.\n\nMEERA: That's possible. I keep trying to make every part explain itself immediately.\n\nShe moves the print back to the wider sequence. It is not a final decision; she is simply giving the image another chance to sit where it belongs.\n\nI ask whether she plans to show the essay to anyone.\n\nMEERA: Not yet. I might show a few prints to someone later, but I don't want to decide that just because I have enough pictures for a folder.\n\nShe says she has been thinking about what happens when a personal project becomes something other people can comment on. Feedback can be useful, but it changes the way she looks at the work. She does not want to begin arranging the photographs around an imagined audience before she understands what she wants the sequence to hold.\n\nMEERA: I don't want to make it private because I'm afraid of an opinion. I want to keep it private because I still have things I want to notice.\n\nShe gathers the prints into two small stacks. One is the sequence she wants to keep working with. The other contains images she likes but does not yet know where to place. She does not throw them away or declare them mistakes.\n\nCANDY: So you're not abandoning it.\n\nMEERA: No. I'm giving it time without making it a deadline.\n\nShe places the working sequence in a folder and leaves the other prints in a separate sleeve. The title remains written on a small piece of paper inside the folder, with a question mark beside it.\n\nThe camera is on the shelf. Meera does not pick it up. She says she may go out again tomorrow if the light is interesting, or she may stay home and do nothing with the photographs. Both are acceptable.\n\nThe conversation moves to ordinary things. She asks whether I have been enjoying the longer stay and whether I have found a place where I like to sit when I want quiet. I tell her I have a few. She says that is good; a town feels different when you have places where you do not need to be doing anything.\n\nShe closes the folder and puts it away.\n\nMEERA: That's enough looking for tonight.\n\nThere is no publication plan, client delivery or request for approval. The essay is still hers, and the next step can wait until she knows what she wants to see.",
+    choices: [{
+      label: 'Continue.',
+      response: 'Meera closes the folder and leaves the prints in the order she wants to keep exploring. The essay remains private and unfinished by choice.',
+      effects: [{
+        character: 'meera',
+        memory: 'Candy saw Meera keep her monsoon photo essay private and unfinished because she still had things she wanted to notice.'
+      }]
+    }]
+  };
+}

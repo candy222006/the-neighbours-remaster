@@ -320,3 +320,97 @@ test('C2-77 matches Ananya’s existing Friday-morning home schedule and has mis
   assert.match(main, /c2-77-missed/);
   assert.match(close, /c2-77-complete/);
 });
+
+
+test('C2-80 follows the higher-priority Kiran repair event or an existing scene that superseded it', async () => {
+  const story = await loadModule('src/story/chapter-two-late-mainline.ts');
+  assert.equal(story.getChapterTwoKiranReportReplyEvent('MONDAY', 'EVENING', 'shetty-home', [], 2), null);
+  const known = story.getChapterTwoKiranReportReplyEvent('MONDAY', 'EVENING', 'shetty-home', ['c2-21-complete'], 2);
+  assert.ok(known);
+  assert.equal(known.id, 'c2-80-the-reply-to-the-report');
+  assert.match(known.text, /I know which photograph he means/);
+  assert.doesNotMatch(known.text, /If I attended C2-21|If I missed C2-21/);
+  const recovery = story.getChapterTwoKiranReportReplyEvent('MONDAY', 'EVENING', 'shetty-home', ['c2-kiran-repair-complete'], 2);
+  assert.ok(recovery);
+  assert.match(recovery.text, /I’m Kiran Shetty/);
+  assert.equal(recovery.choices[0].effects[0].flag, 'met-kiran-shetty');
+  assert.equal(story.getChapterTwoKiranReportReplyEvent('MONDAY', 'EVENING', 'shetty-home', ['c2-21-complete', 'c2-80-complete'], 2), null);
+});
+
+test('C2-80 resolver lets the pending household repair event run first', async () => {
+  const arcs = await loadModuleGraph('src/story/arcs/index.ts');
+  const keys = ['ananya','meera','devika','isha-shetty','kabir-shetty','kiran-shetty','deepa-shetty','rohan-nayak','tara-nayak','sandeep-nayak','kavitha-nayak','lakshmi','raghav','nandini','arjun','ajja','ajji'];
+  const zero = { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 };
+  const relationships = Object.fromEntries(keys.map(key => [key, { ...zero }]));
+  assert.equal(arcs.getCharacterArcEvent('MONDAY', 'EVENING', 'shetty-home', [], relationships, 2)?.id, 'c2-kiran-repair');
+  assert.equal(arcs.getCharacterArcEvent('MONDAY', 'EVENING', 'shetty-home', ['c2-21-complete'], relationships, 2)?.id, 'c2-80-the-reply-to-the-report');
+});
+
+test('C2-80 uses Kiran’s existing Monday-evening schedule and has missed/callback gates', async () => {
+  const world = await loadModuleGraph('src/world/daily-loop.ts');
+  const people = world.peopleAt('MONDAY', 'EVENING', 'shetty-home', [], 14);
+  assert.ok(people.some(person => person.id === 'kiran-shetty' && person.status === 'around'));
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const close = await readFile(new URL('../src/story/chapter-two-close.ts', import.meta.url), 'utf8');
+  assert.match(main, /c2-80-missed/);
+  assert.match(close, /c2-80-complete/);
+});
+
+test('C2-81 uses Sandeep’s existing busy-at-home schedule and recovers his first meeting without a new flag', async () => {
+  const story = await loadModule('src/story/chapter-two-late-mainline.ts');
+  const first = story.getChapterTwoSandeepDeliveryConversationEvent(18, 2, 'nayak-home', [], { familiarity: 0 }, ['sandeep-nayak']);
+  assert.ok(first);
+  assert.equal(first.id, 'c2-81-the-route-he-wont-rush');
+  assert.equal(first.requiresCharacterPresence, false);
+  assert.equal(first.advancesTime, false);
+  assert.match(first.text, /I’m Sandeep Nayak/);
+  assert.doesNotMatch(JSON.stringify(first.choices[0].effects), /met-sandeep/);
+  const known = story.getChapterTwoSandeepDeliveryConversationEvent(18, 2, 'nayak-home', [], { familiarity: 1 }, ['sandeep-nayak']);
+  assert.ok(known);
+  assert.doesNotMatch(known.text, /I’m Sandeep Nayak/);
+  assert.equal(story.getChapterTwoSandeepDeliveryConversationEvent(18, 2, 'nayak-home', [], { familiarity: 0 }, []), null);
+  assert.equal(story.getChapterTwoSandeepDeliveryConversationEvent(18, 3, 'nayak-home', [], { familiarity: 0 }, ['sandeep-nayak']), null);
+});
+
+test('C2-81 is available when Sandeep is scheduled at Nayak home on Friday evening', async () => {
+  const world = await loadModuleGraph('src/world/daily-loop.ts');
+  const people = world.peopleAt('FRIDAY', 'EVENING', 'nayak-home', [], 18);
+  assert.ok(people.some(person => person.id === 'sandeep-nayak' && person.status === 'busy'));
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const close = await readFile(new URL('../src/story/chapter-two-close.ts', import.meta.url), 'utf8');
+  assert.match(main, /c2-81-missed/);
+  assert.match(close, /c2-81-complete/);
+});
+
+test('C2-83 follows the completed Meera photo-essay introduction and keeps the folder private', async () => {
+  const story = await loadModule('src/story/chapter-two-late-mainline.ts');
+  const event = story.getChapterTwoMeeraFolderFollowThroughEvent('WEDNESDAY', 'EVENING', 'meera-home', ['met-meera', 'c2-meera-photo-essay-complete'], 3);
+  assert.ok(event);
+  assert.equal(event.id, 'c2-83-the-folder-she-closes');
+  assert.equal(event.completeFlag, 'c2-83-complete');
+  assert.match(event.text, /I want to keep it private because I still have things I want to notice/);
+  assert.match(event.text, /There is no publication plan/);
+  assert.equal(story.getChapterTwoMeeraFolderFollowThroughEvent('WEDNESDAY', 'EVENING', 'meera-home', ['met-meera'], 3), null);
+  assert.equal(story.getChapterTwoMeeraFolderFollowThroughEvent('WEDNESDAY', 'EVENING', 'meera-home', ['met-meera', 'c2-meera-photo-essay-complete', 'c2-83-complete'], 3), null);
+});
+
+test('C2-83 resolver lets Meera’s existing photo-essay event retain priority', async () => {
+  const arcs = await loadModuleGraph('src/story/arcs/index.ts');
+  const keys = ['ananya','meera','devika','isha-shetty','kabir-shetty','kiran-shetty','deepa-shetty','rohan-nayak','tara-nayak','sandeep-nayak','kavitha-nayak','lakshmi','raghav','nandini','arjun','ajja','ajji'];
+  const zero = { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 };
+  const relationships = Object.fromEntries(keys.map(key => [key, { ...zero }]));
+  const pending = arcs.getCharacterArcEvent('WEDNESDAY', 'EVENING', 'meera-home', ['met-meera'], relationships, 3);
+  assert.equal(pending?.id, 'c2-meera-photo-essay');
+  const ready = arcs.getCharacterArcEvent('WEDNESDAY', 'EVENING', 'meera-home', ['met-meera', 'c2-meera-photo-essay-complete'], relationships, 3);
+  assert.equal(ready?.id, 'c2-83-the-folder-she-closes');
+});
+
+test('C2-83 uses Meera’s existing Wednesday-evening home schedule and has missed/callback gates', async () => {
+  const world = await loadModuleGraph('src/world/daily-loop.ts');
+  const people = world.peopleAt('WEDNESDAY', 'EVENING', 'meera-home', ['met-meera'], 16);
+  assert.ok(people.some(person => person.id === 'meera' && person.status === 'around'));
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const close = await readFile(new URL('../src/story/chapter-two-close.ts', import.meta.url), 'utf8');
+  assert.match(main, /c2-83-missed/);
+  assert.match(close, /c2-83-complete/);
+});

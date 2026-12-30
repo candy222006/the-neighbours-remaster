@@ -31,6 +31,16 @@ function sharedSpaceReflection(flags: string[]): string {
 function personalCallbacks(flags: string[]): string[] {
   const notes: string[] = [];
 
+  if (has(flags, 'c2-80-complete')) {
+    notes.push('Kiran showed me that the paving report had been acknowledged, but no inspection or repair had been promised. He left responsibility with the people handling the report.');
+  }
+  if (has(flags, 'c2-81-complete')) {
+    notes.push('Sandeep adjusted a delivery window rather than asking a driver to rush through poor conditions. The team kept responsibility for its own route.');
+  }
+  if (has(flags, 'c2-83-complete')) {
+    notes.push('Meera kept her monsoon photo essay private and unfinished by choice. The folder remains hers, with no publication plan or request for approval.');
+  }
+
   if (has(flags, 'c2-76-complete')) {
     notes.push('I met Sahana at the pharmacy and saw how she helps people read labels without exposing their private questions. I left without buying anything.');
   }
