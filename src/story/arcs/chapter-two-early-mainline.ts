@@ -22,7 +22,7 @@ export function getChapterTwoEarlyMainlineEvent(
   week = 1,
   relationships: Record<string, RelationshipStats> = {}
 ): CharacterArcEvent | null {
-  if (week !== 2 && week !== 3) return null;
+  if (week !== 1 && week !== 2 && week !== 3) return null;
 
 
 
@@ -100,7 +100,7 @@ export function getChapterTwoEarlyMainlineEvent(
 
 
 
-  if (week === 2 && day === 'TUESDAY' && period === 'EVENING' && locationId === 'provision' && !has(flags, 'c2-56-complete') && !has(flags, 'chapter-two-complete')) {
+  if (week === 1 && day === 'TUESDAY' && period === 'EVENING' && locationId === 'provision' && !has(flags, 'c2-56-complete') && !has(flags, 'chapter-two-complete')) {
     const discoveryEffects: CharacterArcEvent['choices'][number]['effects'] =
       has(flags, 'visited-provision') ? [] : [{ flag: 'visited-provision' }];
     return {
