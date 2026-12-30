@@ -183,3 +183,44 @@ If a critical isolated technical blocker appears before that handoff, record its
 Every bounded job must record its exact branch/head, changed files, tests actually run, exact-head CI result, remaining limitations, and one specific next action. Automated verification is not manual gameplay or Android-device acceptance. No work is considered integrated merely because a draft PR exists.
 
 **Current next-step pointer:** Wait for Avi's Chapter One/Two story-gate completion and explicit technical integration handoff. No new feature branch is authorised by this pointer.
+
+
+---
+
+## Candy's technical-only continuation direction — 30 December 2026
+
+Candy clarified that Mira's ongoing remit is **technical implementation only**. Avi's creative ownership is a boundary on what Mira may change; it is not a blanket pause on independent technical work. Continue the next distinct technical deliverable in the current canonical roadmap without waiting for story work, unless the specific technical task depends on an Avi-owned asset or decision. In that case, choose another independent technical task in the current phase.
+
+This owner clarification supersedes the earlier generic instruction above to hold all new feature implementation for the Chapter One/Two handoff. All other boundaries remain: do not touch Avi-owned story/art, do not alter Avi branches, do not make creative acceptance decisions, and do not merge.
+
+### Job 6 — Phase 6 festival-aware public-place availability: implementation complete, PR awaiting Avi's integration decision
+
+**Outcome**
+- The Monsoon Welcome Market's existing description says it stays open later than usual, but the shared business-hours resolver treated the market as closed in the evening.
+- Added typed event-specific extended opening periods to the existing festival schedule and a deterministic world-day resolver.
+- The shared main-screen availability wrapper now combines regular business hours with explicit festival extensions. The map status, map-entry guards, daily place selector, and festival entry action all use that same rule.
+- The market is open during the Monsoon Welcome Market evening only; it remains closed at night and on adjacent non-event days.
+- Known business locations fail closed if their mapped opening activity is missing.
+- No authored dialogue, story scenes, character canon, art, audio, save schema, or Android packaging changed.
+
+**Evidence**
+- Draft PR #415: https://github.com/candy222006/the-neighbours-remaster/pull/415
+- Branch: `mira/phase6-festival-opening-hours-2026-12-30`
+- Exact head: `844c47fbc0e0329c308114aa0851af31de52e992`
+- Exact-head Verify run #52775414216 passed: story graph lint, asset manifest, story/relationship validation, type-check, production build, and production-bundle leak check.
+- Focused regression coverage verifies the event evening override, no night extension, no adjacent-day extension, and consistent UI routing.
+- No manual gameplay or device acceptance is claimed.
+- PR remains draft/open/unmerged. Avi retains merge approval.
+
+### Next technical deliverable — preserve public-place visit history through save retention
+
+**Phase:** 6 — living-world continuity and persistence.
+
+**Target files:** `src/world/public-place-visits.ts`, the save-restore retention path in `src/main.ts`, and focused public-place / Phase 6 save-recovery tests.
+
+**Dependency/owner:** Mira-owned technical work; no Avi story, art, or narrative dependency.
+
+**Task:** Add bounded retention for the public-place visit-count, last-visit, and return-callback flags so they survive the generic save-flag cap. Preserve the latest valid count and visit key per public place and the latest valid callback marker per interaction key. Reject malformed records without allowing unbounded save growth.
+
+**Completion condition:** Regression tests place more than the generic flag cap ahead of these records, restore the save, and prove visit counts and one-shot return-callback state remain intact. Exact-head full Verify must pass. No merge; prepare the handoff for Avi.
+
