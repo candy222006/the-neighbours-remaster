@@ -20,6 +20,21 @@ const calendarJavascript = ts.transpileModule(calendarSource, {
 }).outputText;
 const calendar = await import("data:text/javascript;base64," + Buffer.from(calendarJavascript).toString("base64"));
 
+async function loadWorldModule() {
+  const worldSource = await readFile(new URL("../src/world/daily-loop.ts", import.meta.url), "utf8");
+  const placesSource = await readFile(new URL("../src/world/places.ts", import.meta.url), "utf8");
+  const placesJavascript = ts.transpileModule(placesSource, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  const placesUrl = "data:text/javascript;base64," + Buffer.from(placesJavascript).toString("base64");
+  let worldJavascript = ts.transpileModule(worldSource, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  worldJavascript = worldJavascript.replaceAll("'./places'", JSON.stringify(placesUrl));
+  worldJavascript = worldJavascript.replaceAll('"./places"', JSON.stringify(placesUrl));
+  return import("data:text/javascript;base64," + Buffer.from(worldJavascript).toString("base64"));
+}
+
 
 test("C2-23 is a Tuesday-afternoon Candy-only observation after the rain", () => {
   const event = get("TUESDAY", "AFTERNOON", "green-path", [], 3);
@@ -40,6 +55,29 @@ test("C2-23 is a Tuesday-afternoon Candy-only observation after the rain", () =>
   assert.equal(get("TUESDAY", "AFTERNOON", "green-path", [], 2), null);
   assert.equal(get("TUESDAY", "EVENING", "green-path", [], 3), null);
   assert.equal(get("TUESDAY", "AFTERNOON", "square", [], 3), null);
+});
+
+test("C2-32 requires the grandparents' shared Sunday-evening home window", async () => {
+  const world = await loadWorldModule();
+  const people = world.peopleAt("SUNDAY", "EVENING", "home", [], 20);
+  assert.ok(people.some(person => person.id === "ajja" && person.status === "around"));
+  assert.ok(people.some(person => person.id === "ajji" && person.status === "around"));
+
+  const event = get("SUNDAY", "EVENING", "home", [], 3);
+  assert.equal(event.id, "c2-32-grandparents-evening");
+  assert.equal(event.character, "ajja");
+  assert.equal(event.speaker, "Narration");
+  assert.equal(event.completeFlag, "c2-32-complete");
+  assert.equal(event.requiresCharacterPresence, true);
+  assert.match(event.text, /The square is nearly empty/);
+  assert.match(event.text, /\*\*AJJA:\*\* I thought we were keeping it there/);
+  assert.match(event.text, /\*\*AJJI:\*\* Wait\. Let me try the passage/);
+  assert.match(event.text, /Their different memories can stay different/);
+  assert.equal(event.choices.length, 1);
+  assert.deepEqual(event.choices[0].effects, []);
+  assert.equal(get("SUNDAY", "EVENING", "home", ["c2-32-complete"], 3), null);
+  assert.equal(get("SATURDAY", "EVENING", "home", [], 3), null);
+  assert.equal(get("SUNDAY", "EVENING", "home", [], 2), null);
 });
 
 test("C2-16 is a Tuesday-morning tea-stall event gated by Basavaraj's existing schedule", () => {
