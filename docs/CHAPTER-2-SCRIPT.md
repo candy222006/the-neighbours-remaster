@@ -2282,7 +2282,7 @@ He gives me a look that suggests this is an old argument. I ask whether they alw
 
 **AJJI:** He means the things I notice before he does.
 
-Ajja laughs and leaves the radio playing. The seat stays where it works for tonight.
+Ajja laughs and leaves the radio playing.
 
 Ajja settles back into his chair and turns the radio up by one small notch. A presenter introduces an old song. Ajja recognises it before the first notes have finished.
 
@@ -2304,7 +2304,9 @@ Before the song reaches its second verse, Ajja asks whether I remember the road.
 
 **AJJA:** I remember the rain. Maybe I've put it on the wrong trip.
 
-**AJJI:** Ayyo, that is a convenient way to defend a story when the dates have gone missing. Ajja tells her she remembers the destination differently every time too. She replies that she remembers the destination perfectly; she simply refuses to pretend the bus ride was an adventure.
+**AJJI:** Ayyo, that is a convenient way to defend a story when the dates have gone missing.
+
+Ajja tells her she remembers the destination differently every time too. She replies that she remembers the destination perfectly; she simply refuses to pretend the bus ride was an adventure.
 
 Ajja says they were tired when they arrived and went straight to the house. Ajji says they first had to find the food bag he had packed separately and then forgotten. He says it was safe; she says it was safe because she found it.
 
