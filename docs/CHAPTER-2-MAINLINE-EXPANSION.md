@@ -1,6 +1,6 @@
 ## Latest Chapter Two runtime integration checkpoint — 30 December 2026
 
-This pass connects twenty-six additional required screenplay entries to runtime:
+This pass connects twenty-seven additional required screenplay entries to runtime:
 
 - **C2-15** — Ajja's scheduled morning observation at the grandparents' home.
 - **C2-16** — Basavaraj's Tuesday tea-stall conversation, gated by his existing schedule; no relationship-system entry was added for him.
@@ -19,11 +19,12 @@ This pass connects twenty-six additional required screenplay entries to runtime:
 - **C2-48** — Tara's Friday-evening rehearsal conversation, with a first-meeting recovery path that sets `met-tara` only when needed. Rohan is not assumed to be present.
 - **C2-53** — Devika's Tuesday-evening personal work-boundary scene, using the screenplay's full dialogue and first-person narration. It is separate from C2-43's shared-space wording; the legacy agreement prompt is excluded from this window.
 - **C2-54** — Kavya's Sunday-afternoon bakery scene, using her established presence. The visit records `visited-bakery` and `bakery-talked-to-kavya` only when absent; it adds no job, purchase obligation or stock-management system.
+- **C2-56** — Ravi's Tuesday-evening provision-store scene. Ravi recognises Candy through the grandparents' long-standing connection; the visit sets the existing `visited-provision` discovery flag only when absent and creates no errand or purchase.
 - **C2-65** — the established Monsoon Welcome Market on Saturday morning. It remains a Candy-only public gathering; Ramesh is familiar only after C2-50, and the story visit sets the existing `visited-market` discovery flag if needed. No purchase or festival-completion task is added.
 
 The early resolver handles C2-15/16/17/19/21/22/23/24/25/29/32/36/42/44/45/46/48/51; C2-28 resolves through `getC228MainlineEvent` as separate morning and afternoon triggers; C2-37 remains after resident arcs and the C2-13 callback. C2-26 resolves through `getRohanChapterTwoEvent` with the full screenplay, exact C2-58 first-meeting recovery, one matching callback or missed-scene recap, and a single continuation. C2-53 resolves through `getDevikaPersonalWorkBoundaryEvent` before the legacy Devika agreement event. C2-32 requires Ajja and Ajji's existing shared evening presence; C2-53 requires Devika's scheduled presence and `met-devika`. No extra low-stakes player choice, client NPC, professional task or forced romance progression was introduced.
 
-The previous ledger count of seven connected required entries is superseded by this pass: **33 of 61** are now recorded as runtime-connected, with **28** still requiring integration. This is not a claim that Chapter Two is complete or fully playable.
+The previous ledger count of seven connected required entries is superseded by this pass: **34 of 61** are now recorded as runtime-connected, with **27** still requiring integration. This is not a claim that Chapter Two is complete or fully playable.
 
 Verify game **#3756 passed** on exact head `354b3cf5b1b5814160223334dbe025538095090d`: **635/635 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3756](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52656077354).
 
