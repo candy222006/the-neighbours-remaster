@@ -243,6 +243,81 @@ export function getChapterTwoEarlyMainlineEvent(
   }
 
 
+
+  if (week === 2 && day === 'FRIDAY' && period === 'EVENING' && locationId === 'nayak-home' && !has(flags, 'c2-48-complete')) {
+    const firstMeeting = !has(flags, 'met-tara');
+    const opening = firstMeeting
+      ? '**TARA:** I’m Tara. I live at the Nayak house. We’ve crossed paths, but I don’t think we’ve properly met.'
+      : 'Tara gives me a familiar nod, then turns the phone so I can see the two recordings.';
+    const meetingEffects = firstMeeting
+      ? [{ character: 'tara-nayak' as const, memory: 'Candy met Tara at the Nayak home after her campus performance. She shared two unfinished rehearsal transitions and explained that she wanted the group to give useful feedback without making her responsible for every version.', flag: 'met-tara' }]
+      : [];
+
+    return {
+      id: 'c2-48-version-she-hasnt-sent',
+      character: 'tara-nayak',
+      speaker: 'Tara',
+      title: 'The version she hasn’t sent',
+      locationId: 'nayak-home',
+      completeFlag: 'c2-48-complete',
+      requiresCharacterPresence: true,
+      text: [
+        'Tara has a phone propped against a stack of books. Two short audio recordings are open on the screen. She plays the first, stops it, then plays the second.',
+        'The difference is small. One version holds the transition for a moment longer. The other moves into the next section sooner.',
+        opening,
+        '**TARA:** I have listened to these so many times that I can’t tell whether either one sounds normal anymore.',
+        'She explains that the group has been trying to make the transition smoother. Everyone agrees it needs a little more space, but they have different ideas about where the pause should sit. Tara has recorded several versions at home. She has not sent them to the group because she is worried they will spend the next rehearsal discussing a detail that might disappear once everyone plays together.',
+        '**CANDY:** Why not send both?',
+        '**TARA:** Because then they’ll ask which one I prefer. I don’t know. I want them to tell me what they hear before I decide.',
+        'She says she used to send a recording only when she thought it was finished. That made feedback feel like a judgement on the whole thing. Now she is trying to share an unfinished section with one clear question, but she is not sure how to do it without making the group listen to every version she has tried.',
+        'She plays the first recording again, then the second. In the longer version, there is room to breathe before the next phrase; in the shorter one, the movement feels natural but the entrance arrives sooner.',
+        '**CANDY:** They don’t feel like two different answers. More like two ways of getting into the same next part.',
+        'Tara looks at the waveform and nods.',
+        '**TARA:** That’s what I keep missing when I listen alone. I hear the pause as a gap that needs fixing. In rehearsal, someone else might hear it as the moment they need to come in.',
+        'She turns the phone so the screen faces away from me.',
+        '**TARA:** Swalpa wait. Listen without looking. Tell me when you think the next part should begin.',
+        'She plays the longer version. I tap the table a little too early, then stop when the next phrase arrives.',
+        'Tara grins.',
+        '**TARA:** Confident. Incorrect, but confident.',
+        '**CANDY:** I was testing whether you would notice.',
+        '**TARA:** Of course. Very generous of you.',
+        'She plays the shorter version. This time I wait longer than I need to. Tara laughs, not unkindly, and taps the beat where the next part actually enters.',
+        '**TARA:** That’s the annoying bit. The recording makes you listen for the pause. In the room, somebody has to make the entrance.',
+        'She says the group has already tried the transition in two different ways. In one rehearsal, the pause felt too long because the next part was waiting for a cue that never quite arrived. In another, everyone entered so quickly that the previous phrase seemed to disappear before it had finished. Nobody was being difficult. They were listening for different things.',
+        'Tara had tried to solve both concerns by changing the length of the pause herself. Each new version made one part feel better and another part feel less certain. She had been collecting preferences instead of finding out what the group was actually trying to hear.',
+        '**CANDY:** So they were answering what they liked, not what the transition needed.',
+        '**TARA:** Exactly. And I was treating every suggestion like a competition I had to win.',
+        'She says that is the part she wants to change. She still likes the longer version. She has spent more time adjusting it, and she would probably be pleased if the group chose it. But she does not want the others to accept it just because she has arrived with the most polished recording.',
+        '**TARA:** I want to be right. I also want the piece to work. Those aren’t always the same thing.',
+        'She taps the rhythm once, marking the end of the phrase and the place where the next part begins. The group might need a clearer cue, a different balance between parts or simply another attempt with everyone listening for the same thing. A longer pause is one possible response, not automatically the right one.',
+        '**CANDY:** You can bring them the problem without bringing them a solution they have to approve.',
+        'Tara considers that, then writes a short question in the folder: *Can you hear the next entrance clearly?* Beneath it she adds: *Try both in the full arrangement before choosing.*',
+        'She puts the phone down and taps the rhythm against the table, this time without playing either recording. The phrase before the transition comes easily. She hums it once, then repeats it with a small change in emphasis.',
+        '**TARA:** This part is fine. I like this part.',
+        '**CANDY:** You sound more certain about it.',
+        '**TARA:** Because I know what I want it to do. I want it to feel like the whole group is moving together, not like everyone is waiting for me to tell them when to start.',
+        'She says she joined the group because she liked the feeling of several people finding the same rhythm. She enjoys getting a difficult passage right, and she still likes the little satisfaction of being the person who notices a mistake first. But if she spends all her time correcting the transition, she misses the part she joined for.',
+        '**TARA:** I like getting it right. I also like playing it. Sometimes I forget those are meant to happen in the same room.',
+        'She tries the phrase again, softer this time. It is not a performance and she does not ask me to judge it. She seems pleased simply to hear the part without stopping halfway through to inspect the pause.',
+        '**CANDY:** That sounded like you were enjoying it again.',
+        '**TARA:** Don’t make a big thing of it. I might become unbearable.',
+        'She grins and puts the phone away. The next rehearsal can answer the question about the transition. For now, she has remembered that the music is more than the problem she has been trying to fix.',
+        '**TARA:** That’s better than asking which one they like. At least then we’re listening for the same thing.',
+        'She says she wants to be able to bring an idea she cares about and still let someone else have a better one. If the group finds a stronger transition, she wants that to be because they have heard what it does, not because she has spent the most time defending it.',
+        'I ask whether she will be disappointed if they choose the shorter pause.',
+        '**TARA:** Maybe for five minutes. Then I’ll get over myself.',
+        'She smiles at her own answer. The recordings remain in the folder. She does not send a preview or ask for an immediate response. At the next rehearsal, she will let the group hear both excerpts in sequence and test the transition with the instruments together.',
+        'For a moment, she listens to the quiet room as though it might contain the missing entrance. Then she laughs.',
+        '**TARA:** I’m doing it again. Trying to rehearse everyone else’s part in my head.',
+        '**CANDY:** At least you caught yourself.',
+        '**TARA:** That’s progress, apparently.',
+        'She puts the phone away. The unfinished versions no longer look like evidence that she has failed to decide. They are material she can bring to the people whose timing matters.',
+        'Tara independently decides to bring both versions to rehearsal. Candy’s conversational response does not create a hidden choice or friendship flag, and the group has not chosen a final arrangement.'
+      ].join('\\n\\n'),
+      choices: continuation('Tara keeps both versions for the next rehearsal and takes one clear question to the group.', meetingEffects)
+    };
+  }
+
   if (week === 2 && day === 'MONDAY' && period === 'EVENING' && locationId === 'home' && !has(flags, 'c2-29-complete')) {
     return {
       id: 'c2-29-edge-of-shade',
