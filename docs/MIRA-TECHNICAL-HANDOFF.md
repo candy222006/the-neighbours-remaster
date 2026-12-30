@@ -22,11 +22,17 @@ This section supersedes the older "NEXT STEP FOR MIRA" for the bounded technical
 - **Limit:** No Android handset test is claimed.
 - **Target files:** `src/main.ts`, `src/style.css`, `tests/computer-adventure-ui.test.mjs`, and the per-task execution draft.
 
-### Next job — computer game completeness
-- **Next action:** Inspect the current computer Arcade and Harbour Days experience against existing game loops, desktop controls, progression, persistence and regression coverage. Identify one concrete missing or incomplete player-facing capability; write a bounded implementation contract before changing code.
-- **Target scope:** Existing computer game modules, renderers and focused tests only where evidence shows a real gap. Preserve the phone Games app and shared save behaviour.
+### Completed job — Harbour Days live forecast feedback
+- **Outcome:** The Harbour Days menu-price slider now recalculates the visitor forecast, stock recommendation/shortage and promotion hint on every `input` event. The dashboard and slider are not rebuilt while dragging, so the interaction remains continuous. The deterministic forecast model, business economics, price bounds, save state, computer and phone renderer behaviour are unchanged.
+- **Evidence:** PR [#408](https://github.com/candy222006/the-neighbours-remaster/pull/408), branch `mira/harbour-live-forecast-2026-12-30`, exact verified head `3374e143572295784783035e7df7a489f49e25ae`, squash merge `4083b8f68930530c3683b78bbbf914f9f7880a0d`. Verify run #3906 passed on that exact head: full `npm test`, story graph lint, asset checks, TypeScript/build and production-bundle validation.
+- **Limit:** No Android handset test is claimed.
+- **Target files:** `src/main.ts`, `tests/harbour-days-ui.test.mjs`, and `docs/MIRA-HARBOUR-LIVE-FORECAST-EXECUTION-DRAFT-2026-12-30.md`.
+
+### Next job — phone ecosystem completion
+- **Next action:** Inspect existing phone app flows for concrete dead ends or missing interactions, beginning with continuity between notifications, calendar, calls, contacts, messages, gallery, My Plans and computer handoffs. Select one evidence-backed gap and write a bounded implementation contract before editing.
+- **Target scope:** Existing phone app renderers and their source-of-truth world modules/tests. Reuse current state; do not duplicate objectives, reminders, notifications or authored NPC communication.
 - **Dependency / owner:** Candy's bounded technical feature-completion authorization; no story/art changes.
-- **Completion condition:** One evidence-backed player-visible improvement with regression coverage, passing exact-head full workflow and no phone regression. Do not create placeholder games or unrelated systems.
+- **Completion condition:** One concrete player-visible interaction with regression coverage, passing exact-head full workflow and no save/data duplication.
 - **Final-gate restriction:** Android packaging and real-device acceptance remain deferred.
 
 
