@@ -4,6 +4,8 @@ The following **61 required screenplay entries are connected to runtime** (C2-01
 
 This is a runtime-connection inventory, not a claim that all routes have passed playtesting. The dated route rows below remain the canonical scene windows; earlier provisional date notes later in this document are historical and are superseded by the 30 December integration notes.
 
+**C2-79 selected-path correction:** the current Sunday-morning schedule places Nikhil at Corner Café but places none of Ananya, Meera or Devika there. Runtime therefore offers the Nikhil-only café visit; the conditional three-neighbour exchange remains unreachable unless the existing schedule changes. No new schedule is added. The route counter now excludes that unreachable dialogue. Earlier 72,222 / 72,273 / 72,424 totals are superseded pending the exact-head recount.
+
 - C2-15, C2-16, C2-17, C2-19, C2-22, C2-23, C2-24, C2-25, C2-29, C2-32, C2-36 and C2-48 resolve through `getChapterTwoEarlyMainlineEvent`.
 - C2-37 resolves through `getChapterTwoTaraMainlineEvent`, after resident arcs and C2-13 callbacks. This preserves the order: unfinished Tara arc first, then the one-shot C2-13 callback, then the separate C2-37 mainline scene. C2-37 does not set `tara-arc-1-complete` and does not replace the optional Tara arc.
 - C2-48 and C2-37 share the same first-meeting recovery introduction. `met-tara` is set only if Candy has not already met Tara. C2-37 uses `c2-48-complete` to choose either the attended callback or the brief missed-scene recap, never both.

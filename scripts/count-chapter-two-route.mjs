@@ -309,6 +309,26 @@ function selectFullAttendancePath(scenes) {
     "**If at least two eligible residents are present — use the full group path:**",
     "71"
   );
+
+  // C2-79's three-neighbour café exchange is unreachable on the current schedule:
+  // Ananya, Meera and Devika have no Corner Café presence in the Sunday-morning window.
+  // Keep the Nikhil-only visit as the selected route; do not invent a one-off schedule.
+  const c279GroupStart = scenes["79"].findIndex((line) =>
+    line.startsWith("I have only just opened the menu when Ananya comes in.")
+  );
+  const c279GroupEnd = scenes["79"].findIndex((line, index) =>
+    index > c279GroupStart && line.startsWith("I remain at the table for a few minutes.")
+  );
+  if (c279GroupStart < 0 || c279GroupEnd <= c279GroupStart) {
+    throw new Error("C2-79 scheduled-neighbour exchange boundaries not found.");
+  }
+  scenes.__c279UnscheduledGroupWords = wordCount(
+    scenes["79"].slice(c279GroupStart, c279GroupEnd).join("\\n")
+  );
+  scenes["79"] = [
+    ...scenes["79"].slice(0, c279GroupStart),
+    ...scenes["79"].slice(c279GroupEnd)
+  ];
   return scenes;
 }
 
@@ -512,7 +532,9 @@ function countRoute(mode) {
     householdMemoryCatalogues: 0,
     householdMemoryWords: 0,
     c222PresenceFallbackBlocks: 1,
-    c222PresenceFallbackWords: c222FallbackWords
+    c222PresenceFallbackWords: c222FallbackWords,
+    c279UnscheduledGroupBlocks: 1,
+    c279UnscheduledGroupWords: scenes.__c279UnscheduledGroupWords
   };
   for (const id of REQUIRED) {
     const cleaned = stripAuthorText(id, scenes[id], exclusions).filter((line) =>
@@ -553,7 +575,7 @@ console.log(JSON.stringify({
   majorChoiceCount: 7,
   excludedOptionalSections: ["C2-04", "C2-13", "C2-41", "C2-63", "C2-28 morning"],
   assumptions: [
-    "All 61 required screenplay entries attended; C2-28 afternoon only. This is a maximum full-attendance model: all named eligible speakers in the C2-66 and C2-71 group paths are assumed known and naturally present. C2-01 group path, C2-12 resident-present path, C2-60 Deepa-present path, C2-66 two-or-more-resident path and C2-71 group path are selected; their mutually exclusive single-resident/Candy-only alternatives are excluded.",
+    "All 61 required screenplay entries attended; C2-28 afternoon only. This is a maximum full-attendance model: all named eligible speakers in the C2-66 and C2-71 group paths are assumed known and naturally present. The C2-79 Ananya/Meera/Devika exchange is excluded because none are scheduled at Corner Café on Sunday morning; the Nikhil-only visit is selected. C2-01 group path, C2-12 resident-present path, C2-60 Deepa-present path, C2-66 two-or-more-resident path and C2-71 group path are selected; their mutually exclusive single-resident/Candy-only alternatives are excluded.",
     "All three eligible residents are known/present at C2-01 and C2-12, so Ananya is the lead in both scenes under the priority rule.",
     "One branch selected at each of seven major choices; C2-01/C2-12, C2-28/C2-14, C2-43/C2-22, C2-47/C2-14 and C2-58/C2-26 callbacks are jointly optimised and matched.",
     "Representative uses the lower median-length branch within each matched choice group; it is not a typical-playthrough estimate.",

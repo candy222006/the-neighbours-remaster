@@ -115,6 +115,12 @@ test("Chapter Two route counter covers the required route and seven major choice
   })));
   for (const state of report.results) {
     for (const key of ["shortest", "representative", "longest"]) {
+      const cafeScene = state[key].perScene.find((scene) => scene.id === "C2-79");
+      assert.ok(cafeScene, "C2-79 must remain in the required route");
+      assert.ok(cafeScene.words < 300, "unavailable three-neighbour café dialogue must not be counted");
+      assert.equal(state[key].exclusions.c279UnscheduledGroupBlocks, 1);
+      assert.ok(state[key].exclusions.c279UnscheduledGroupWords > 0);
+
       assert.equal(state[key].perScene.length, 61);
       // 72,000–86,400 is the editorial target, not a parser assertion.
       // A low measured count must be reported honestly rather than padded. 
@@ -1087,4 +1093,15 @@ test("C2-43 uses Chapter One's real Devika introduction and no obsolete tea-stal
   assert.ok(scene.includes("not repairs or wider upkeep of the square"));
   assert.ok(scene.includes("general maintenance rota"));
   assert.ok(!scene.includes("The exception concerns a possible future voluntary arrangement, not an existing rota."));
+});
+
+
+test("C2-79 group dialogue remains excluded while no adult neighbour is scheduled at Corner Café", () => {
+  const dailyLoop = readFileSync("src/world/daily-loop.ts", "utf8");
+  const cafeResidents = dailyLoop.split(/\\r?\\n/).filter((line) =>
+    line.includes("locationId: 'cafe'") && /id: '(ananya|meera|devika)'/.test(line)
+  );
+  assert.deepEqual(cafeResidents, []);
+  const parser = readFileSync("scripts/count-chapter-two-route.mjs", "utf8");
+  assert.ok(parser.includes("C2-79's three-neighbour café exchange is unreachable on the current schedule"));
 });
