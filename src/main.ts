@@ -1,4 +1,5 @@
 import './style.css';
+import './mobile-layout.css';
 import { installDevDrawer } from './dev/dev-drawer';
 import { animateSceneEntrance } from './animation/scene-motion';
 import { animateRoomTransition } from './animation/room-transition';
@@ -255,7 +256,7 @@ app.innerHTML = `
     <div class="modal world-calendar-modal" id="calendar-modal" hidden><section class="modal-card world-calendar-card" role="dialog" aria-modal="true" aria-labelledby="calendar-month-title"><header><div><span class="map-eyebrow">THE TOWN · CALENDAR & WEATHER</span><h2 id="calendar-month-title"></h2></div><button data-close="calendar-modal" aria-label="Close calendar">×</button></header><div class="calendar-toolbar"><button id="calendar-prev" type="button" aria-label="Previous month">←</button><span id="calendar-current-date"></span><button id="calendar-next" type="button" aria-label="Next month">→</button></div><div class="calendar-weekdays"><span>MON</span><span>TUE</span><span>WED</span><span>THU</span><span>FRI</span><span>SAT</span><span>SUN</span></div><div id="calendar-grid" class="calendar-grid"></div><div id="calendar-day-detail" class="calendar-day-detail"></div><div id="calendar-upcoming" class="calendar-upcoming"></div></section></div>
     <div class="modal journal-modal" id="journal-modal" hidden><section class="modal-card journal-card" role="dialog" aria-modal="true" aria-labelledby="journal-title"><header><div><span class="map-eyebrow">CANDY · PRIVATE NOTES</span><h2 id="journal-title">Journal</h2></div><button data-close="journal-modal" aria-label="Close journal">×</button></header><div class="journal-toolbar"><span id="journal-count">0 ENTRIES</span><select id="journal-filter" aria-label="Filter journal entries"><option value="all">All entries</option><option value="story">Story</option><option value="people">People</option><option value="personal">Personal</option><option value="activity">Activities</option><option value="festival">Festivals</option></select></div><div id="journal-entry-list" class="journal-entry-list"></div></section></div>
     <div class="modal save-slots-modal" id="save-slots-modal" hidden><div class="modal-card save-slots-card" role="dialog" aria-modal="true" aria-labelledby="save-slots-title"><header><div><span class="map-eyebrow">LOCAL SAVES · FIVE SLOTS</span><h2 id="save-slots-title">Save slots</h2></div><button data-close="save-slots-modal" aria-label="Close save slots">×</button></header><p id="save-slots-note" class="small-note">Choose a saved story to continue.</p><div id="save-slot-list" class="save-slot-list"></div><footer class="save-slots-footer"><span id="save-slots-active">ACTIVE SLOT · SLOT 1</span><button type="button" data-close="save-slots-modal">CLOSE</button></footer></div></div>
-    <div class="modal menu-modal" id="menu-modal" hidden><div class="modal-card menu-card" role="dialog" aria-modal="true" aria-labelledby="menu-title"><header><h2 id="menu-title">The Neighbours</h2><button data-close="menu-modal" aria-label="Close menu">×</button></header><p class="small-note">Take a moment. Your story is saved on this device.</p><div class="menu-actions"><button id="resume-button" class="menu-action primary-menu-action">RESUME STORY <span>→</span></button><button id="menu-save-button" class="menu-action">SAVE CURRENT SLOT</button><button id="menu-save-slots-button" class="menu-action">SAVE SLOTS</button><button id="menu-calendar-button" class="menu-action">CALENDAR</button><button id="menu-journal-button" class="menu-action">JOURNAL</button><button id="menu-settings-button" class="menu-action">SETTINGS</button><button id="return-title-button" class="menu-action">RETURN TO TITLE</button></div></div></div>
+    <div class="modal menu-modal" id="menu-modal" hidden><div class="modal-card menu-card" role="dialog" aria-modal="true" aria-labelledby="menu-title"><header><h2 id="menu-title">The Neighbours</h2><button data-close="menu-modal" aria-label="Close menu">×</button></header><p class="small-note">Take a moment. Your story is saved on this device.</p><div class="menu-actions"><button id="resume-button" class="menu-action primary-menu-action">RESUME STORY <span>→</span></button><button id="menu-map-button" class="menu-action">NEIGHBOURHOOD MAP</button><button id="menu-life-button" class="menu-action">DAILY LIFE</button><button id="menu-inventory-button" class="menu-action">INVENTORY</button><button id="menu-history-button" class="menu-action">STORY LOG</button><button id="menu-people-button" class="menu-action">PEOPLE</button><button id="menu-save-button" class="menu-action">SAVE CURRENT SLOT</button><button id="menu-save-slots-button" class="menu-action">SAVE SLOTS</button><button id="menu-calendar-button" class="menu-action">CALENDAR</button><button id="menu-journal-button" class="menu-action">JOURNAL</button><button id="menu-settings-button" class="menu-action">SETTINGS</button><button id="return-title-button" class="menu-action">RETURN TO TITLE</button></div></div></div>
     <div class="modal" id="credits-modal" hidden><div class="modal-card credits-card"><header><h2>Credits</h2><button data-close="credits-modal" aria-label="Close credits">×</button></header><p><strong>THE NEIGHBOURS</strong><br>A quiet, character-driven story about familiar places and the people who make them feel like home.</p><p class="small-note">An independent original project. Story, interface and implementation are being developed for this game.</p></div></div>
     <div class="toast" id="toast" role="status"></div>
   </section>
@@ -308,7 +309,6 @@ let battleState: BattleState = createBattleState();
 let battleStop: (() => void) | null = null;
 let activeBattleSurface: 'computer' | 'phone' | null = null;
 let tideboundStop: (() => void) | null = null;
-let activeTideboundSurface: 'computer' | 'phone' | null = null;
 let battleCompletionRecorded = false;
 let activeComputerTaskId: string | null = null;
 let activeComputerLearningTargetId = '';
@@ -494,6 +494,7 @@ function renderPhoneHome(): void {
     { id: 'camera', title: 'Camera', detail: 'Save a moment from today', icon: '◎', count: 0 },
     { id: 'gallery', title: 'Gallery', detail: 'Your saved photo memories', icon: '▧', count: 0 },
     { id: 'shared', title: 'Shared', detail: 'Files between your devices', icon: '⇄', count: getComputerHandoffs(state.flags).filter(item => item.direction === 'to-phone').length },
+    { id: 'computer', title: 'Computer', detail: 'Open your offline desktop workspace', icon: '▣', count: 0 },
     { id: 'games', title: 'Games', detail: 'Offline games for your phone', icon: '▷', count: 0 }
   ] as const;
   const grid = document.createElement('div');
@@ -521,6 +522,10 @@ function renderPhoneHome(): void {
       button.append(badge);
     }
     button.addEventListener('click', () => {
+      if (app.id === 'computer') {
+        openComputer();
+        return;
+      }
       activePhoneTab = app.id;
       renderPhone();
     });
@@ -530,23 +535,19 @@ function renderPhoneHome(): void {
 }
 
 function renderPhoneGames(container: HTMLElement): void {
+  container.classList.remove('is-phone-game-active');
   if (activeBattleSurface === 'phone') stopBattleArena();
-  if (activeTideboundSurface === 'phone' && tideboundStop) { tideboundStop(); tideboundStop = null; }
   container.innerHTML = '';
-  const progress = getTideboundProgress(state.flags);
   const shell = document.createElement('section');
   shell.className = 'phone-game-library';
-  shell.innerHTML = '<header class="phone-game-library-heading"><small>OFFLINE · TOUCH-READY</small><h3>Games</h3><p>Pick up a quick game. Your progress stays in this save slot.</p></header><div class="phone-game-grid"><article class="phone-game-card"><span class="computer-arcade-tag">ACTION · SURVIVAL ARENA</span><h4>Last Stand</h4><p>Drop into the arena, gather supplies and outlast eleven opponents. Use the touch joystick, auto-targeted fire and reload controls.</p><small>REAL-TIME · OFFLINE</small><button type="button" data-phone-play-last-stand>PLAY LAST STAND</button></article><article class="phone-game-card"><span class="computer-arcade-tag">ADVENTURE · EXPLORATION</span><h4>Tidebound Trail</h4><p>Explore four coastal stages, collect signal markers, avoid tide hazards and reach the beacon.</p><small>STAGE ' + progress.unlockedLevel + ' / ' + TIDEBOUND_LEVELS.length + ' UNLOCKED · ' + progress.completedLevels.length + ' CLEARED</small><button type="button" data-phone-play-tidebound>PLAY TIDEBOUND TRAIL</button></article><article class="phone-game-card"><span class="computer-arcade-tag">MANAGEMENT · COASTAL CAFÉ</span><h4>Harbour Days</h4><p>Set your menu price, prepare supplies, improve your seaside café and review the daily results.</p><small>OFFLINE · SHARED SAVE WITH COMPUTER</small><button type="button" data-phone-play-harbour>PLAY HARBOUR DAYS</button></article></div>';
+  shell.innerHTML = '<header class="phone-game-library-heading"><small>PHONE EXCLUSIVE · TOUCH-READY</small><h3>Games</h3><p>Quick sessions designed around touch controls. Computer games live in the desktop Arcade.</p></header><div class="phone-game-grid phone-game-grid-single"><article class="phone-game-card phone-game-card-featured"><span class="computer-arcade-tag">ACTION · SURVIVAL ARENA</span><h4>Last Stand</h4><p>Drop into the arena, gather supplies and outlast eleven opponents. Built around the phone joystick, touch fire and reload controls.</p><small>REAL-TIME · OFFLINE · PHONE EDITION</small><button type="button" data-phone-play-last-stand>PLAY LAST STAND</button></article></div>';
   container.append(shell);
   shell.querySelector<HTMLButtonElement>('[data-phone-play-last-stand]')!.addEventListener('click', () => renderBattleArena(container, false));
-  shell.querySelector<HTMLButtonElement>('[data-phone-play-tidebound]')!.addEventListener('click', () => renderComputerAdventure(container, 'phone'));
-  shell.querySelector<HTMLButtonElement>('[data-phone-play-harbour]')!.addEventListener('click', () => renderComputerHarbour(container, 'phone'));
 }
 
 function renderPhone(): void {
   if (activePhoneTab !== 'games') {
     if (activeBattleSurface === 'phone') stopBattleArena();
-    if (activeTideboundSurface === 'phone' && tideboundStop) { tideboundStop(); tideboundStop = null; }
   }
   renderPhoneTabs();
   $('#phone-home-view').hidden = activePhoneTab !== 'home';
@@ -709,6 +710,10 @@ function renderPhone(): void {
 
 function openPhone(): void {
   clearAutoSkipTimer();
+  // Switching devices replaces the current environment instead of leaving it underneath.
+  $('#computer-modal').hidden = true;
+  stopBattleArena();
+  if (tideboundStop) { tideboundStop(); tideboundStop = null; }
   activePhoneTab = 'home';
   renderPhone();
   $('#phone-modal').hidden = false;
@@ -2725,7 +2730,8 @@ function updateDialogueControls(): void {
   const beat = story[state.beatId];
   const availableChoices = getAvailableChoices(beat.choices, state);
   $('#choices').hidden = isTyping;
-  $('#next-button').hidden = isTyping ? false : availableChoices.length > 0 || !beat.next;
+  // Story progression is handled by tapping the scene; keep the old control out of the UI.
+  $('#next-button').hidden = true;
   $('#next-button').textContent = isTyping ? 'SKIP TEXT　↧' : 'CONTINUE　⌄';
   $('#chapter-complete').hidden = isTyping || availableChoices.length > 0 || !!beat.next;
 }
@@ -4707,6 +4713,25 @@ function performHomeAction(actionId: HomeHotspot['actions'][number]['id'], hotsp
   renderHomeExploration();
 }
 
+type NativeRuntimeWindow = typeof window & {
+  __handleAndroidBack?: () => string;
+  __setNativePauseReason?: (reason: string, paused: boolean) => void;
+};
+const nativeRuntimeWindow = window as NativeRuntimeWindow;
+const nativePauseReasons = new Set<string>();
+
+function isMiniGamePaused(): boolean {
+  if (document.hidden || nativePauseReasons.size > 0) return true;
+  return [...document.querySelectorAll<HTMLElement>('.modal:not([hidden])')]
+    .some(modal => modal.id !== 'phone-modal' && modal.id !== 'computer-modal');
+}
+
+nativeRuntimeWindow.__setNativePauseReason = (reason, paused) => {
+  if (paused) nativePauseReasons.add(reason);
+  else nativePauseReasons.delete(reason);
+  if (paused) window.dispatchEvent(new Event('blur'));
+};
+
 function stopBattleArena(): void { if (battleStop) { battleStop(); battleStop = null; } activeBattleSurface = null; }
 
 function renderComputerArcade(container: HTMLElement): void {
@@ -4716,15 +4741,13 @@ function renderComputerArcade(container: HTMLElement): void {
   const progress = getTideboundProgress(state.flags);
   const shell = document.createElement('section');
   shell.className = 'computer-arcade-library';
-  shell.innerHTML = '<div class="computer-arcade-heading"><small>OFFLINE GAME LIBRARY</small><h3>Arcade</h3><p>Choose a game. Your progress stays in this save slot.</p></div><div class="computer-arcade-grid"><article class="computer-arcade-card"><span class="computer-arcade-tag">ACTION · BATTLE ROYALE</span><h4>Last Stand</h4><p>Drop into the arena, gather supplies and outlast eleven opponents.</p><button type="button" data-play-last-stand>PLAY LAST STAND</button></article><article class="computer-arcade-card"><span class="computer-arcade-tag">ADVENTURE · EXPLORATION</span><h4>Tidebound Trail</h4><p>Explore four coastal stages, collect signal markers, avoid tide hazards and reach the beacon.</p><p class="computer-arcade-progress">STAGE ' + progress.unlockedLevel + ' / ' + TIDEBOUND_LEVELS.length + ' UNLOCKED · ' + progress.completedLevels.length + ' CLEARED</p><button type="button" data-play-tidebound>PLAY TIDEBOUND TRAIL</button></article></div>';
+  shell.innerHTML = '<div class="computer-arcade-heading"><small>COMPUTER EXCLUSIVE · KEYBOARD & CONTROLLER</small><h3>Arcade</h3><p>Desktop games are separate from the phone library. Your progress stays in this save slot.</p></div><div class="computer-arcade-grid computer-arcade-grid-single"><article class="computer-arcade-card"><span class="computer-arcade-tag">ADVENTURE · EXPLORATION</span><h4>Tidebound Trail</h4><p>Explore four coastal stages, collect signal markers, avoid tide hazards and reach the beacon.</p><p class="computer-arcade-progress">STAGE ' + progress.unlockedLevel + ' / ' + TIDEBOUND_LEVELS.length + ' UNLOCKED · ' + progress.completedLevels.length + ' CLEARED</p><button type="button" data-play-tidebound>PLAY TIDEBOUND TRAIL</button></article></div>';
   container.append(shell);
-  shell.querySelector<HTMLButtonElement>('[data-play-last-stand]')!.addEventListener('click', () => renderBattleArena(container, true));
   shell.querySelector<HTMLButtonElement>('[data-play-tidebound]')!.addEventListener('click', () => renderComputerAdventure(container));
 }
 
-function renderComputerAdventure(container: HTMLElement, surface: 'computer' | 'phone' = 'computer'): void {
+function renderComputerAdventure(container: HTMLElement): void {
   if (tideboundStop) { tideboundStop(); tideboundStop = null; }
-  activeTideboundSurface = surface;
   stopBattleArena();
 
   const showStageSelect = (): void => {
@@ -4780,8 +4803,8 @@ function renderComputerAdventure(container: HTMLElement, surface: 'computer' | '
     const back = document.createElement('button');
     back.type = 'button';
     back.className = 'tidebound-back';
-    back.textContent = surface === 'phone' ? 'BACK TO GAMES' : 'BACK TO ARCADE';
-    back.addEventListener('click', () => surface === 'phone' ? renderPhoneGames(container) : renderComputerArcade(container));
+    back.textContent = 'BACK TO ARCADE';
+    back.addEventListener('click', () => renderComputerArcade(container));
     shell.append(back);
     container.append(shell);
   };
@@ -4842,9 +4865,8 @@ function renderComputerAdventure(container: HTMLElement, surface: 'computer' | '
       window.removeEventListener('keyup', keyup);
       window.removeEventListener('blur', clearInput);
       document.removeEventListener('visibilitychange', visibilityChange);
-      if (tideboundStop === stop) { tideboundStop = null; activeTideboundSurface = null; }
+      if (tideboundStop === stop) tideboundStop = null;
     };
-    activeTideboundSurface = surface;
     tideboundStop = stop;
 
     for (const button of shell.querySelectorAll<HTMLButtonElement>('[data-direction], [data-dash]')) {
@@ -4866,7 +4888,7 @@ function renderComputerAdventure(container: HTMLElement, surface: 'computer' | '
     }
 
     shell.querySelector<HTMLButtonElement>('[data-back-stages]')!.addEventListener('click', () => { stop(); showStageSelect(); });
-    shell.querySelector<HTMLButtonElement>('[data-back-arcade]')!.addEventListener('click', () => { stop(); surface === 'phone' ? renderPhoneGames(container) : renderComputerArcade(container); });
+    shell.querySelector<HTMLButtonElement>('[data-back-arcade]')!.addEventListener('click', () => { stop(); renderComputerArcade(container); });
     overlayBack.addEventListener('click', () => { stop(); showStageSelect(); });
 
     const draw = (): void => {
@@ -4950,7 +4972,8 @@ function renderComputerAdventure(container: HTMLElement, surface: 'computer' | '
 
     const loop = (now: number): void => {
       if (!running) return;
-      if ((surface === 'phone' && ($('#phone-modal').hidden || activePhoneTab !== 'games')) || (surface === 'computer' && ($('#computer-modal').hidden || activeComputerApp !== 'arcade'))) { stop(); return; }
+      if ($('#computer-modal').hidden || activeComputerApp !== 'arcade' || !shell.isConnected) { stop(); return; }
+      if (isMiniGamePaused()) { clearInput(); last = now; frame = requestAnimationFrame(loop); return; }
       const dt = Math.min(0.05, (now - last) / 1000 || 0);
       last = now;
       const input = {
@@ -4972,6 +4995,7 @@ function renderComputerAdventure(container: HTMLElement, surface: 'computer' | '
 
 function renderBattleArena(container: HTMLElement, desktop: boolean): void {
   stopBattleArena();
+  if (!desktop) container.classList.add('is-phone-game-active');
   activeBattleSurface = desktop ? 'computer' : 'phone';
   battleState = createBattleState((Date.now() ^ Math.floor(Math.random()*100000)) >>> 0);
   battleCompletionRecorded = false;
@@ -5024,7 +5048,7 @@ function renderBattleArena(container: HTMLElement, desktop: boolean): void {
     if(battleState.ended){overlay.hidden=false;overlay.querySelector('strong')!.textContent=battleState.result==='victory'?'VICTORY':'ELIMINATED';overlay.querySelector('span')!.textContent=battleState.result==='victory'?'YOU ARE THE LAST ONE STANDING':'YOU SURVIVED '+Math.floor(battleState.elapsed)+' SECONDS';start.textContent='PLAY AGAIN';}
   };
   const aimAtNearest=()=>{const p=battleState.player;const target=battleState.bots.filter(b=>b.alive).sort((a,b)=>Math.hypot(a.x-p.x,a.y-p.y)-Math.hypot(b.x-p.x,b.y-p.y))[0];if(target){input.aimX=target.x-p.x;input.aimY=target.y-p.y;}};
-  const loop=(now:number)=>{if(!running)return;if((desktop&&$('#computer-modal').hidden)||(!desktop&&($('#phone-modal').hidden||activePhoneTab!=='games'))){stopBattleArena();return;}const dt=Math.min(.05,(now-last)/1000||0);last=now;
+  const loop=(now:number)=>{if(!running)return;if((desktop&&$('#computer-modal').hidden)||(!desktop&&($('#phone-modal').hidden||activePhoneTab!=='games'))||!shell.isConnected){stopBattleArena();return;}if(isMiniGamePaused()){releaseControls();last=now;raf=requestAnimationFrame(loop);return;}const dt=Math.min(.05,(now-last)/1000||0);last=now;
     if(desktop){
       input.moveX=(keys.has('d')||keys.has('arrowright')?1:0)-(keys.has('a')||keys.has('arrowleft')?1:0);
       input.moveY=(keys.has('s')||keys.has('arrowdown')?1:0)-(keys.has('w')||keys.has('arrowup')?1:0);const rect=canvas.getBoundingClientRect(),wx=(mouse.x-rect.left)/rect.width*canvas.width,wy=(mouse.y-rect.top)/rect.height*canvas.height;input.aimX=wx-canvas.width/2;input.aimY=wy-canvas.height/2;}
@@ -5068,6 +5092,9 @@ function renderBattleArena(container: HTMLElement, desktop: boolean): void {
 }
 
 function openComputer(): void {
+  // Phone and computer are separate top-level environments, not stacked dialogs.
+  $('#phone-modal').hidden = true;
+  activePhoneTab = 'home';
   activeComputerApp = 'desktop';
   renderComputerDesktop();
   $('#computer-modal').hidden = false;
@@ -5100,7 +5127,7 @@ function renderComputerDesktop(): void {
     { id: 'spreadsheets', title: 'SPREADSHEETS', detail: 'Tables, plans and calculations', icon: '▦' },
     { id: 'email', title: 'EMAIL', detail: getComputerEmails(state.flags).filter(email => email.folder === 'inbox' && email.unread).length + ' unread · local mailbox', icon: '✉' },
     { id: 'harbour', title: 'HARBOUR DAYS', detail: 'Run a little seaside business', icon: '⚓' },
-    { id: 'arcade', title: 'ARCADE', detail: 'Last Stand · offline survival arena', icon: '⚔' },
+    { id: 'arcade', title: 'ARCADE', detail: 'Tidebound Trail · computer adventure', icon: '⚔' },
     { id: 'learning', title: 'LEARNING', detail: 'Offline courses and practical skills', icon: '⌑' }
   ] as const;
   for (const app of apps) {
@@ -5342,7 +5369,7 @@ function renderComputerWorkspace(container: HTMLElement): void {
   }
 }
 
-function renderComputerHarbour(container: HTMLElement, surface: 'computer' | 'phone' = 'computer'): void {
+function renderComputerHarbour(container: HTMLElement): void {
   const prefix = 'harbour-days-state:';
   const stored = state.flags.find(flag => flag.startsWith(prefix));
   let sim = stored
@@ -5354,23 +5381,11 @@ function renderComputerHarbour(container: HTMLElement, surface: 'computer' | 'ph
     save(true);
   };
 
-  if (surface === 'phone') container.innerHTML = '';
-
-  if (surface === 'phone') {
-    const back = document.createElement('button');
-    back.type = 'button';
-    back.className = 'phone-harbour-back';
-    back.textContent = '← BACK TO GAMES';
-    back.setAttribute('aria-label', 'Back to phone Games library');
-    back.addEventListener('click', () => renderPhoneGames(container));
-    container.append(back);
-  }
-
-  const heading = document.createElement('div');
+    const heading = document.createElement('div');
   heading.className = 'harbour-game-heading';
   const headingCopy = document.createElement('div');
   const eyebrow = document.createElement('small');
-  eyebrow.textContent = surface === 'phone' ? 'PHONE GAME · MANAGEMENT SIMULATION' : 'COMPUTER GAME · MANAGEMENT SIMULATION';
+  eyebrow.textContent = 'COMPUTER APP · MANAGEMENT SIMULATION';
   const title = document.createElement('h2');
   title.textContent = 'Harbour Days';
   const description = document.createElement('p');
@@ -5576,9 +5591,7 @@ function renderComputerHarbour(container: HTMLElement, surface: 'computer' | 'ph
 
     const note = document.createElement('small');
     note.className = 'harbour-game-footnote';
-    note.textContent = surface === 'phone'
-      ? 'Your café business is shared with the computer version. Its cash and upgrades do not affect your neighbourhood wallet or story progress.'
-      : 'This is a self-contained computer game. Its business cash and upgrades do not affect your neighbourhood wallet or story progress.';
+    note.textContent = 'This is a self-contained computer app. Its business cash and upgrades do not affect your neighbourhood wallet or story progress.';
     dashboard.append(note);
   };
   render();
@@ -7374,10 +7387,12 @@ function render(): void {
   $('#speaker').textContent = beat.speaker;
   $('#scene-period').textContent = beat.day ? beat.day + ' · ' + (beat.period || '') : (beat.period || '');
   const dialogue = $('#dialogue');
-  dialogue.style.fontSize = 'calc(1rem * ' + textScale + ')';
+  dialogue.style.setProperty('--dialogue-scale', String(textScale));
   startDialogueText(beat.text, state.beatId);
   const character = $('#character');
   const availableChoices = getAvailableChoices(beat.choices, state);
+  $('#dialogue-wrap').classList.toggle('is-dense', beat.text.length > 240 || availableChoices.length > 2);
+  $('#dialogue-wrap').classList.toggle('is-very-dense', beat.text.length > 380 || availableChoices.length > 4);
   // Candy is always represented through first-person narration, never as an on-screen avatar.
   character.hidden = beat.speaker === 'Narration' || beat.speaker === 'Candy';
   if (character.hidden) {
@@ -7499,6 +7514,11 @@ $('#menu-button').addEventListener('click', () => {
   }
 });
 $('#resume-button').addEventListener('click', () => { $('#menu-modal').hidden = true; });
+$('#menu-map-button').addEventListener('click', () => { $('#menu-modal').hidden = true; clearAutoSkipTimer(); selectedMapLocation = currentLocationId(); renderTownMap(); $('#town-map-modal').hidden = false; });
+$('#menu-life-button').addEventListener('click', () => { $('#menu-modal').hidden = true; if (state.mode === 'free-roam') showDailyLife(); else toast('Daily Life unlocks after the opening chapter.'); });
+$('#menu-inventory-button').addEventListener('click', () => { $('#menu-modal').hidden = true; clearAutoSkipTimer(); renderInventory(); $('#inventory-modal').hidden = false; });
+$('#menu-history-button').addEventListener('click', () => { $('#menu-modal').hidden = true; clearAutoSkipTimer(); const content = $('#history-content'); content.innerHTML = ''; state.history.forEach(line => { const p = document.createElement('p'); p.textContent = line; content.append(p); }); $('#history-modal').hidden = false; });
+$('#menu-people-button').addEventListener('click', () => { $('#menu-modal').hidden = true; clearAutoSkipTimer(); renderPeople(); $('#people-modal').hidden = false; });
 $('#menu-save-button').addEventListener('click', () => save());
 $('#menu-settings-button').addEventListener('click', () => { $('#menu-modal').hidden = true; $('#settings-modal').hidden = false; });
 $('#return-title-button').addEventListener('click', () => {
@@ -7513,6 +7533,18 @@ $('#return-title-button').addEventListener('click', () => {
 });
 $('#continue-button').addEventListener('click', () => begin(true));
 $('#next-button').addEventListener('click', advance);
+$('.stage').addEventListener('click', (event) => {
+  if (state.mode !== 'story' || $('#dialogue-wrap').hidden || !$('#title-screen').hidden || activeCutscene) return;
+  if (document.querySelector('.modal:not([hidden])')) return;
+  const target = event.target;
+  if (!(target instanceof Element)) return;
+  // Buttons and other controls keep their own actions (choices, scene hotspots, menus, etc.).
+  if (target.closest('button, a, input, select, textarea, [role="button"], [contenteditable="true"]')) return;
+  const beat = story[state.beatId];
+  if (!beat || getAvailableChoices(beat.choices, state).length > 0) return;
+  if (!isTyping && !beat.next) return;
+  advance();
+});
 $('#start-free-roam').addEventListener('click', () => {
   if (state.beatId !== 'sunday-end') return;
   if (!state.world.started) {
@@ -7964,7 +7996,7 @@ $('#history-button').addEventListener('click', () => {
 $('#people-button').addEventListener('click', () => { clearAutoSkipTimer(); renderPeople(); $('#people-modal').hidden = false; });
 $('#text-size').addEventListener('change', (event) => {
   textScale = Number((event.target as HTMLSelectElement).value);
-  $('#dialogue').style.fontSize = 'calc(1rem * ' + textScale + ')';
+  $('#dialogue').style.setProperty('--dialogue-scale', String(textScale));
   saveUserSettings();
 });
 $('#text-speed').addEventListener('change', (event) => {
@@ -7977,37 +8009,61 @@ $('#skip-read-text').addEventListener('change', (event) => {
   if (!skipReadText) clearAutoSkipTimer();
   saveUserSettings();
 });
-document.querySelectorAll<HTMLButtonElement>('[data-close]').forEach((button) => button.addEventListener('click', () => {
-  if (button.dataset.close === 'wardrobe-modal') { closeWardrobe(); return; }
-  if (button.dataset.close === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit();
-  $('#' + button.dataset.close).hidden = true;
-  if (button.dataset.close === 'interaction-modal') restoreInspectionTarget();
-}));
-document.querySelectorAll<HTMLElement>('.modal').forEach((modal) => modal.addEventListener('click', (event) => {
-  if (event.target !== modal) return;
+function closeModalSurface(modal: HTMLElement): void {
   if (modal.id === 'wardrobe-modal') { closeWardrobe(); return; }
   if (modal.id === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit();
+  if (modal.id === 'phone-modal') {
+    if (activeBattleSurface === 'phone') stopBattleArena();
+    activePhoneTab = 'home';
+  }
+  if (modal.id === 'computer-modal') {
+    stopBattleArena();
+    if (tideboundStop) { tideboundStop(); tideboundStop = null; }
+    activeComputerApp = 'desktop';
+  }
   modal.hidden = true;
   if (modal.id === 'interaction-modal') restoreInspectionTarget();
+}
+
+function handleAndroidBack(): string {
+  const openModals = [...document.querySelectorAll<HTMLElement>('.modal:not([hidden])')];
+  const openModal = openModals[openModals.length - 1];
+  if (openModal) {
+    if (openModal.id === 'phone-modal' && activePhoneTab !== 'home') {
+      activePhoneTab = 'home';
+      renderPhone();
+      return 'handled';
+    }
+    if (openModal.id === 'computer-modal' && !$('#computer-app-view').hidden) {
+      renderComputerDesktop();
+      return 'handled';
+    }
+    closeModalSurface(openModal);
+    return 'handled';
+  }
+  if (activeCutscene) { activeCutscene.skip(); return 'handled'; }
+  if (isTyping) { finishDialogueText(); return 'handled'; }
+  if (!$('#title-screen').hidden) return 'exit';
+  if (!$('#dialogue-wrap').hidden || !$('#daily-life-screen').hidden) {
+    $('#menu-modal').hidden = false;
+    return 'handled';
+  }
+  return 'handled';
+}
+
+nativeRuntimeWindow.__handleAndroidBack = handleAndroidBack;
+
+document.querySelectorAll<HTMLButtonElement>('[data-close]').forEach((button) => button.addEventListener('click', () => {
+  const modal = document.getElementById(button.dataset.close ?? '');
+  if (modal instanceof HTMLElement) closeModalSurface(modal);
+}));
+document.querySelectorAll<HTMLElement>('.modal').forEach((modal) => modal.addEventListener('click', (event) => {
+  if (event.target === modal) closeModalSurface(modal);
 }));
 document.addEventListener('keydown', (event) => {
-  if (event.key === 'Escape' && activeCutscene) { activeCutscene.skip(); return; }
-  if (event.key === 'Escape') {
-    const openModals = [...document.querySelectorAll<HTMLElement>('.modal:not([hidden])')];
-    const openModal = openModals[openModals.length - 1];
-    if (openModal) {
-      if (openModal.id === 'wardrobe-modal') closeWardrobe();
-      else {
-        if (openModal.id === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit();
-        openModal.hidden = true;
-        if (openModal.id === 'interaction-modal') restoreInspectionTarget();
-      }
-    }
-    else if (!$('#dialogue-wrap').hidden || !$('#daily-life-screen').hidden) {
-      if (isTyping) finishDialogueText();
-      $('#menu-modal').hidden = false;
-    }
-  }
+  if (event.key !== 'Escape') return;
+  event.preventDefault();
+  handleAndroidBack();
 });
 function setupMenuCharacterStages(): void {
   const characterKeys = ['ananya', 'meera', 'devika'] as const;

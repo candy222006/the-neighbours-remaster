@@ -14,22 +14,21 @@ test('the phone has a dedicated Games app in its launcher and navigation', () =>
   assert.match(main, /\$\('#phone-games-view'\)\.hidden = activePhoneTab !== 'games'/);
 });
 
-test('the phone Games app launches the existing Last Stand and Tidebound implementations', () => {
+test('the phone Games app is phone-exclusive and launches Last Stand only', () => {
   const start = main.indexOf('function renderPhoneGames');
   const end = main.indexOf('function renderPhone(): void', start);
   assert.ok(start >= 0 && end > start, 'phone Games renderer exists before phone routing');
   const games = main.slice(start, end);
   assert.match(games, /renderBattleArena\(container, false\)/);
-  assert.match(games, /renderComputerAdventure\(container, 'phone'\)/);
   assert.match(games, /Last Stand/);
-  assert.match(games, /Tidebound Trail/);
 });
 
-test('Tidebound routes back to the correct device library and stops when its app is no longer active', () => {
-  assert.match(main, /function renderComputerAdventure\(container: HTMLElement, surface: 'computer' \| 'phone' = 'computer'\)/);
-  assert.match(main, /surface === 'phone' \? renderPhoneGames\(container\) : renderComputerArcade\(container\)/);
-  assert.match(main, /activePhoneTab !== 'games'/);
+test('Tidebound is computer-only and stops when the computer Arcade is no longer active', () => {
+  assert.match(main, /function renderComputerAdventure\(container: HTMLElement\): void/);
+  assert.match(main, /back\.textContent = 'BACK TO ARCADE'/);
+  assert.match(main, /back\.addEventListener\('click', \(\) => renderComputerArcade\(container\)\)/);
   assert.match(main, /activeComputerApp !== 'arcade'/);
+  assert.doesNotMatch(main, /renderComputerAdventure\(container, 'phone'\)/);
 });
 
 test('Last Stand returns to the correct game library on both devices', () => {
@@ -48,23 +47,17 @@ test('phone games keep responsive touch controls and landscape-friendly game sur
 
 
 
-test('Harbour Days is discoverable on the phone and reuses the shared computer renderer', () => {
+test('Harbour Days remains a computer-only management app', () => {
   const start = main.indexOf('function renderPhoneGames');
   const end = main.indexOf('function renderPhone(): void', start);
   const games = main.slice(start, end);
-  assert.match(games, /Harbour Days/);
-  assert.match(games, /data-phone-play-harbour/);
-  assert.match(games, /renderComputerHarbour\(container, 'phone'\)/);
-  assert.match(main, /function renderComputerHarbour\(container: HTMLElement, surface: 'computer' \| 'phone' = 'computer'\)/);
-  assert.match(main, /surface === 'phone' \? 'PHONE GAME · MANAGEMENT SIMULATION' : 'COMPUTER GAME · MANAGEMENT SIMULATION'/);
-  assert.match(main, /if \(surface === 'phone'\) container\.innerHTML = ''/);
+  assert.doesNotMatch(games, /Harbour Days|renderComputerHarbour/);
+  assert.match(main, /function renderComputerHarbour\(container: HTMLElement\): void/);
   assert.match(main, /else if \(activeComputerApp === 'harbour'\) renderComputerHarbour\(content\)/);
 });
 
-test('Harbour Days has phone-only return navigation and coarse-pointer touch sizing', () => {
-  assert.match(main, /className = 'phone-harbour-back'/);
-  assert.match(main, /Back to phone Games library/);
-  assert.match(css, /\.phone-harbour-back/);
-  assert.match(css, /\.harbour-game-actions button,\.harbour-game-upgrade button,\.phone-harbour-back\{min-height:44px\}/);
-  assert.match(css, /\.harbour-game-price input\{min-height:44px/);
+test('Harbour Days retains its existing desktop simulation and save key', () => {
+  assert.match(main, /function renderComputerHarbour\(container: HTMLElement\): void/);
+  assert.match(main, /harbour-days-state:/);
+  assert.match(main, /else if \(activeComputerApp === 'harbour'\) renderComputerHarbour\(content\)/);
 });

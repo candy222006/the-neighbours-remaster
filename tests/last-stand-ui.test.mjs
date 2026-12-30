@@ -6,10 +6,13 @@ const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
 const css = await readFile(new URL('../src/style.css', import.meta.url), 'utf8');
 const workspace = await readFile(new URL('../src/world/computer-workspace.ts', import.meta.url), 'utf8');
 
-test('Last Stand is available from the computer desktop and workspace', () => {
-  assert.match(main, /id: 'arcade', title: 'ARCADE'/);
-  assert.match(main, /activeComputerApp === 'arcade'\) renderComputerArcade/);
-  assert.match(workspace, /id: 'arcade', title: 'Arcade'/);
+test('Last Stand is available from the phone while the computer Arcade is separate', () => {
+  const start = main.indexOf('function renderPhoneGames');
+  const end = main.indexOf('function renderPhone(): void', start);
+  assert.match(main.slice(start, end), /Last Stand/);
+  assert.doesNotMatch(main.slice(start, end), /Tidebound|Harbour Days/);
+  assert.match(main, /id: 'arcade', title: 'ARCADE', detail: 'Tidebound Trail · computer adventure'/);
+  assert.match(workspace, /id: 'arcade', title: 'Arcade', detail: 'Tidebound Trail · computer adventure'/);
 });
 
 test('Last Stand uses keyboard and mouse controls on desktop', () => {

@@ -83,6 +83,7 @@ test('wardrobe modal receives focus, restores its trigger and closes before the 
   assert.ok(main.includes('function closeWardrobe(): void'));
   assert.ok(main.includes('if (wardrobeReturnFocus?.isConnected) wardrobeReturnFocus.focus()'));
   assert.ok(main.includes("const openModal = openModals[openModals.length - 1]"));
-  assert.ok(main.includes("if (button.dataset.close === 'wardrobe-modal') { closeWardrobe(); return; }"));
   assert.ok(main.includes("if (modal.id === 'wardrobe-modal') { closeWardrobe(); return; }"));
+  assert.ok(main.includes('if (modal instanceof HTMLElement) closeModalSurface(modal)'));
+  assert.ok(main.includes('if (openModal) {'));
 });
