@@ -407,7 +407,7 @@ function getPhoneAppIndicatorCounts(): { messages: number; private: number; feed
   const privateThreads = phoneThreads.filter(thread => state.flags.includes(thread.requiresFlag) && !state.flags.includes('phone-thread-read:' + thread.id)).length;
   const posts = neighbourhoodPosts.filter(post => state.flags.includes(post.requiresFlag) && !state.flags.includes('phone-feed-seen:' + post.id)).length;
   const familyCheckIns = getFamilyCheckIns(getObjectiveDayIndex()).filter(message => !state.readMessages.includes(message.id)).length;
-  const reminders = getDuePhoneReminders(state.flags, todayIndex, currentPhoneReminderPeriod()).length;
+  const reminders = getDuePhoneReminders(state.flags, getObjectiveDayIndex(), currentPhoneReminderPeriod()).length;
   const plansToday = getScheduledObjectivesForDay(OBJECTIVES, todayIndex, dayContext)
     .filter(plan => getObjectiveStatus(plan, dayContext) === 'active').length;
   return {
