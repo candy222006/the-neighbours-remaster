@@ -247,7 +247,7 @@ app.innerHTML = `
     <div class="modal market-modal" id="market-modal" hidden><section class="market-interior" role="dialog" aria-modal="true" aria-labelledby="market-title"><header class="market-header"><div><span class="map-eyebrow">MORNING MARKET · OPEN-AIR STALLS</span><h2 id="market-title">The market is already awake</h2><p>Canvas awnings move in the breeze. Crates are stacked beside the stalls, and the air smells of wet leaves and fresh produce.</p></div><button type="button" data-close="market-modal" aria-label="Leave the market">×</button></header><section class="market-ambient-social" id="market-ambient-social" hidden aria-label="A conversation nearby" aria-live="polite"><span class="map-eyebrow">A CONVERSATION NEARBY</span><p id="market-ambient-social-text"></p><button type="button" id="market-ambient-social-join" hidden>JOIN THE CONVERSATION</button></section><nav class="market-stall-tabs" id="market-stall-tabs" aria-label="Market stalls"></nav><div class="market-layout"><aside class="market-vendor-card"><div class="market-vendor-avatar" id="market-vendor-avatar">R</div><strong id="market-vendor-name">Ramesh</strong><span id="market-vendor-role">Produce seller</span><small class="business-staff-status" id="market-vendor-status"></small><p id="market-vendor-greeting"></p><button type="button" id="market-ask-vendor">ASK WHAT’S FRESH TODAY</button><p class="market-vendor-answer" id="market-vendor-answer"></p></aside><section class="market-products-area"><span class="map-eyebrow">ON THE STALL TODAY</span><div id="market-products" class="market-products"></div></section></div><section class="market-basket" aria-label="Shopping basket"><div><span class="map-eyebrow">YOUR MARKET BASKET</span><strong id="market-basket-summary">0 items · ₹0</strong><small id="market-basket-note">The displayed daily price is the price charged at checkout.</small></div><div class="market-basket-actions"><button type="button" id="market-basket-clear">CLEAR</button><button type="button" id="market-basket-checkout" disabled>CHECK OUT</button></div></section><div class="market-wallet"><span>YOUR WALLET</span><strong id="market-wallet">₹500</strong><span>Checkout adds every item to your bag.</span></div><footer class="store-footer"><span>LOCAL PRODUCE · MORNING DELIVERIES</span><button type="button" data-close="market-modal">BACK TO TOWN MAP</button></footer></section></div>
     <div class="modal cafe-modal" id="cafe-modal" hidden><section class="cafe-interior" role="dialog" aria-modal="true" aria-labelledby="cafe-title"><header class="cafe-header"><div><span class="map-eyebrow">THE CORNER CAFÉ · COFFEE & LIGHT FOOD</span><h2 id="cafe-title">A quiet table by the window</h2><p id="cafe-header-description">The front windows are open. Cups clink softly near the counter, and the afternoon light settles across the tables.</p></div><button type="button" data-close="cafe-modal" aria-label="Leave the cafe">×</button></header><div class="cafe-layout"><section class="cafe-menu-area"><span class="map-eyebrow">SHORT MENU · MADE TO ORDER</span><section id="cafe-customer-panel" class="cafe-customer-panel" aria-live="polite"><strong id="cafe-customer-label">A QUIET MORNING</strong><p id="cafe-customer-description"></p></section><div id="cafe-menu" class="cafe-menu"></div></section><aside class="cafe-counter"><div class="cafe-owner"><div class="cafe-owner-avatar">N</div><div><strong>Nikhil</strong><span>Café owner · knows the quieter corners</span></div></div><small class="business-staff-status" id="cafe-staff-status"></small><button type="button" id="cafe-talk-button">ASK NIKHIL ABOUT THE CAFÉ</button><div class="cafe-detail"><span class="map-eyebrow">YOUR ORDER & TABLE</span><p id="cafe-detail-text">Choose something from the menu, then settle into one of the tables.</p><button type="button" id="cafe-collect-button" hidden>COLLECT YOUR ORDER</button></div><div class="cafe-seating"><span class="map-eyebrow">CHOOSE A SEAT</span><div id="cafe-seat-options"></div></div></aside></div><div class="cafe-wallet"><span>YOUR WALLET</span><strong id="cafe-wallet">₹500</strong><span>Orders are served here.</span></div><footer class="store-footer"><span>A QUIET PLACE TO PAUSE</span><button type="button" data-close="cafe-modal">BACK TO TOWN MAP</button></footer></section></div>
     <div class="modal inventory-modal" id="inventory-modal" hidden><div class="modal-card inventory-card" role="dialog" aria-modal="true" aria-labelledby="inventory-title"><header><div><span class="map-eyebrow">PERSONAL BELONGINGS</span><h2 id="inventory-title">My bag</h2></div><button data-close="inventory-modal" aria-label="Close inventory">×</button></header><section class="inventory-balance"><span>WALLET BALANCE</span><strong id="inventory-wallet">₹500</strong></section><section class="inventory-section"><h3>WHAT I'M CARRYING</h3><div id="inventory-items" class="inventory-items"><p class="inventory-empty">Your bag is empty. Nothing wrong with travelling light.</p></div></section><section class="inventory-section"><h3>RECENT TRANSACTIONS</h3><div id="inventory-transactions" class="inventory-transactions"><p class="inventory-empty">No purchases or income recorded yet.</p></div></section><footer class="inventory-footer"><span>YOUR BELONGINGS ARE SAVED WITH YOUR STORY</span><button type="button" data-close="inventory-modal">CLOSE BAG</button></footer></div></div>
-    <div class="modal phone-modal" id="phone-modal" hidden><div class="modal-card phone-card" role="dialog" aria-modal="true" aria-labelledby="phone-title"><header><div><span class="map-eyebrow">PERSONAL DEVICE · LANE NETWORK</span><h2 id="phone-title">Phone</h2></div><button data-close="phone-modal" aria-label="Close phone">×</button></header><nav class="phone-app-tabs" id="phone-app-tabs" aria-label="Phone apps"></nav><div class="phone-app-content"><section class="phone-app-view" id="phone-home-view" hidden><div id="phone-home-content" class="phone-home-content"></div></section><section class="phone-app-view" id="phone-messages-view"><div class="phone-thread"><div class="phone-thread-heading"><div class="group-avatar">L</div><div><strong>Lane Residents</strong><span>Neighbourhood group</span></div><span class="group-status">GROUP</span></div><div class="phone-messages" id="phone-messages" aria-live="polite"><p class="phone-empty">No messages yet. The neighbourhood is quiet for now.</p></div><form id="phone-message-composer" class="phone-message-composer"><label for="phone-message-draft">Write to Lane Residents</label><textarea id="phone-message-draft" rows="3" maxlength="300" placeholder="Write a message to the group…" aria-describedby="phone-message-composer-note"></textarea><div class="phone-message-composer-actions"><small id="phone-message-count">0 / 300</small><button id="phone-message-send" type="submit" disabled>SEND MESSAGE</button></div><p id="phone-message-composer-note" class="phone-message-composer-note">Your message is saved with this game slot. Neighbours reply only when a story message arrives; sending a note does not create an automatic reply.</p></form></div></section><section class="phone-app-view" id="phone-private-view" hidden><div id="phone-private-threads" class="phone-private-threads"></div></section><section class="phone-app-view" id="phone-calls-view" hidden><div id="phone-calls-content" class="phone-calls-content"></div></section><section class="phone-app-view" id="phone-feed-view" hidden><div id="phone-feed-posts" class="phone-feed-posts"></div></section><section class="phone-app-view" id="phone-contacts-view" hidden><div id="phone-contact-list" class="phone-contact-directory"></div><p class="phone-privacy-note">Your family is always here. Neighbours appear after you have exchanged a few words; private numbers are shared only when the story establishes an exchange.</p></section><section class="phone-app-view" id="phone-calendar-view" hidden><div id="phone-calendar-content" class="phone-calendar-content"></div></section><section class="phone-app-view" id="phone-notifications-view" hidden><div id="phone-notifications-content" class="phone-notifications-content"></div></section><section class="phone-app-view" id="phone-plans-view" hidden><div id="phone-plans-content" class="phone-plans-content"></div></section><section class="phone-app-view" id="phone-camera-view" hidden><div id="phone-camera-content" class="phone-camera-content"></div></section><section class="phone-app-view" id="phone-gallery-view" hidden><div id="phone-gallery-content" class="phone-gallery-content"></div></section><section class="phone-app-view" id="phone-shared-view" hidden><div id="phone-shared-content" class="phone-shared-content"></div></section></div><footer class="phone-footer"><span id="phone-footer-note">GROUP MESSAGES APPEAR AS YOUR STORY UNFOLDS</span><button type="button" data-close="phone-modal">CLOSE PHONE</button></footer></div></div>
+    <div class="modal phone-modal" id="phone-modal" hidden><div class="modal-card phone-card" role="dialog" aria-modal="true" aria-labelledby="phone-title"><header><div><span class="map-eyebrow">PERSONAL DEVICE · LANE NETWORK</span><h2 id="phone-title">Phone</h2></div><button data-close="phone-modal" aria-label="Close phone">×</button></header><nav class="phone-app-tabs" id="phone-app-tabs" aria-label="Phone apps"></nav><div class="phone-app-content"><section class="phone-app-view" id="phone-home-view" hidden><div id="phone-home-content" class="phone-home-content"></div></section><section class="phone-app-view" id="phone-messages-view"><div class="phone-thread"><div class="phone-thread-heading"><div class="group-avatar">L</div><div><strong>Lane Residents</strong><span>Neighbourhood group</span></div><span class="group-status">GROUP</span></div><div class="phone-messages" id="phone-messages" aria-live="polite"><p class="phone-empty">No messages yet. The neighbourhood is quiet for now.</p></div><form id="phone-message-composer" class="phone-message-composer"><label for="phone-message-draft">Write to Lane Residents</label><textarea id="phone-message-draft" rows="3" maxlength="300" placeholder="Write a message to the group…" aria-describedby="phone-message-composer-note"></textarea><div class="phone-message-composer-actions"><small id="phone-message-count">0 / 300</small><button id="phone-message-send" type="submit" disabled>SEND MESSAGE</button></div><p id="phone-message-composer-note" class="phone-message-composer-note">Your message is saved with this game slot. Neighbours reply only when a story message arrives; sending a note does not create an automatic reply.</p></form></div></section><section class="phone-app-view" id="phone-private-view" hidden><div id="phone-private-threads" class="phone-private-threads"></div></section><section class="phone-app-view" id="phone-calls-view" hidden><div id="phone-calls-content" class="phone-calls-content"></div></section><section class="phone-app-view" id="phone-feed-view" hidden><div id="phone-feed-posts" class="phone-feed-posts"></div></section><section class="phone-app-view" id="phone-contacts-view" hidden><div id="phone-contact-list" class="phone-contact-directory"></div><p class="phone-privacy-note">Your family is always here. Neighbours appear after you have exchanged a few words; private numbers are shared only when the story establishes an exchange.</p></section><section class="phone-app-view" id="phone-calendar-view" hidden><div id="phone-calendar-content" class="phone-calendar-content"></div></section><section class="phone-app-view" id="phone-notifications-view" hidden><div id="phone-notifications-content" class="phone-notifications-content"></div></section><section class="phone-app-view" id="phone-plans-view" hidden><div id="phone-plans-content" class="phone-plans-content"></div></section><section class="phone-app-view" id="phone-camera-view" hidden><div id="phone-camera-content" class="phone-camera-content"></div></section><section class="phone-app-view" id="phone-gallery-view" hidden><div id="phone-gallery-content" class="phone-gallery-content"></div></section><section class="phone-app-view" id="phone-shared-view" hidden><div id="phone-shared-content" class="phone-shared-content"></div></section><section class="phone-app-view" id="phone-games-view" hidden><div id="phone-games-content" class="phone-games-content"></div></section></div><footer class="phone-footer"><span id="phone-footer-note">GROUP MESSAGES APPEAR AS YOUR STORY UNFOLDS</span><button type="button" data-close="phone-modal">CLOSE PHONE</button></footer></div></div>
     <div class="modal town-life-modal" id="town-life-modal" hidden><div class="modal-card town-life-card" role="dialog" aria-modal="true" aria-labelledby="town-life-title"><header><div><span class="map-eyebrow">CHAPTER ONE · AUTHORED ROUTINES</span><h2 id="town-life-title">Who’s around</h2></div><button data-close="town-life-modal" aria-label="Close town life">×</button></header><p class="small-note">A small view of the neighbours’ established plans for this story moment. It shows authored availability, not live tracking.</p><div id="town-life-presence" class="town-life-presence"></div><footer class="phone-footer"><span>THE TOWN KEEPS ITS OWN RHYTHM</span><button type="button" data-close="town-life-modal">BACK TO STORY</button></footer></div></div>
     <div class="modal" id="history-modal" hidden><div class="modal-card"><header><h2>Dialogue history</h2><button data-close="history-modal">×</button></header><div id="history-content"></div></div></div>
     <div class="modal" id="people-modal" hidden><div class="modal-card"><header><h2>People I've met</h2><button data-close="people-modal">×</button></header><p class="small-note">A few faces are becoming familiar. The rest takes time.</p><div id="people-content"></div></div></div>
@@ -299,14 +299,16 @@ const NEIGHBOUR_HOME_LOCATIONS: { homeId: NeighbourHouseId; locationId: WorldSta
   { homeId: 'shetty-home', locationId: 'shetty-home', residentIds: ['kiran-shetty', 'deepa-shetty', 'isha-shetty', 'kabir-shetty'] },
   { homeId: 'nayak-home', locationId: 'nayak-home', residentIds: ['sandeep-nayak', 'kavitha-nayak', 'rohan-nayak', 'tara-nayak'] }
 ];
-let activePhoneTab: 'home' | 'messages' | 'private' | 'calls' | 'feed' | 'contacts' | 'calendar' | 'notifications' | 'plans' | 'camera' | 'gallery' | 'shared' = 'home';
+let activePhoneTab: 'home' | 'messages' | 'private' | 'calls' | 'feed' | 'contacts' | 'calendar' | 'notifications' | 'plans' | 'camera' | 'gallery' | 'shared' | 'games' = 'home';
 let activeComputerFolder = 'All files';
 let selectedPhoneCalendarDay = '';
 let selectedPhoneTarget: { tab: 'messages' | 'private' | 'feed' | 'calendar'; id: string } | null = null;
 let activeComputerApp: 'desktop' | 'workspace' | 'projects' | 'freelance' | 'browser' | 'files' | 'notes' | 'notebooks' | 'spreadsheets' | 'email' | 'harbour' | 'arcade' | 'learning' = 'desktop';
 let battleState: BattleState = createBattleState();
 let battleStop: (() => void) | null = null;
+let activeBattleSurface: 'computer' | 'phone' | null = null;
 let tideboundStop: (() => void) | null = null;
+let activeTideboundSurface: 'computer' | 'phone' | null = null;
 let battleCompletionRecorded = false;
 let activeComputerTaskId: string | null = null;
 let activeComputerLearningTargetId = '';
@@ -434,7 +436,8 @@ function renderPhoneTabs(): void {
     { id: 'plans', label: 'MY PLANS' },
     { id: 'camera', label: 'CAMERA' },
     { id: 'gallery', label: 'GALLERY' },
-    { id: 'shared', label: 'SHARED' }
+    { id: 'shared', label: 'SHARED' },
+    { id: 'games', label: 'GAMES' }
   ] as const;
   for (const tab of definitions) {
     const button = document.createElement('button');
@@ -486,7 +489,8 @@ function renderPhoneHome(): void {
     { id: 'plans', title: 'My Plans', detail: 'Invitations and commitments', icon: '✓', count: 0 },
     { id: 'camera', title: 'Camera', detail: 'Save a moment from today', icon: '◎', count: 0 },
     { id: 'gallery', title: 'Gallery', detail: 'Your saved photo memories', icon: '▧', count: 0 },
-    { id: 'shared', title: 'Shared', detail: 'Files between your devices', icon: '⇄', count: getComputerHandoffs(state.flags).filter(item => item.direction === 'to-phone').length }
+    { id: 'shared', title: 'Shared', detail: 'Files between your devices', icon: '⇄', count: getComputerHandoffs(state.flags).filter(item => item.direction === 'to-phone').length },
+    { id: 'games', title: 'Games', detail: 'Offline games for your phone', icon: '▷', count: 0 }
   ] as const;
   const grid = document.createElement('div');
   grid.className = 'phone-home-app-grid';
@@ -521,7 +525,24 @@ function renderPhoneHome(): void {
   container.append(grid);
 }
 
+function renderPhoneGames(container: HTMLElement): void {
+  if (activeBattleSurface === 'phone') stopBattleArena();
+  if (activeTideboundSurface === 'phone' && tideboundStop) { tideboundStop(); tideboundStop = null; }
+  container.innerHTML = '';
+  const progress = getTideboundProgress(state.flags);
+  const shell = document.createElement('section');
+  shell.className = 'phone-game-library';
+  shell.innerHTML = '<header class="phone-game-library-heading"><small>OFFLINE · TOUCH-READY</small><h3>Games</h3><p>Pick up a quick game. Your progress stays in this save slot.</p></header><div class="phone-game-grid"><article class="phone-game-card"><span class="computer-arcade-tag">ACTION · SURVIVAL ARENA</span><h4>Last Stand</h4><p>Drop into the arena, gather supplies and outlast eleven opponents. Use the touch joystick, auto-targeted fire and reload controls.</p><small>REAL-TIME · OFFLINE</small><button type="button" data-phone-play-last-stand>PLAY LAST STAND</button></article><article class="phone-game-card"><span class="computer-arcade-tag">ADVENTURE · EXPLORATION</span><h4>Tidebound Trail</h4><p>Explore four coastal stages, collect signal markers, avoid tide hazards and reach the beacon.</p><small>STAGE ' + progress.unlockedLevel + ' / ' + TIDEBOUND_LEVELS.length + ' UNLOCKED · ' + progress.completedLevels.length + ' CLEARED</small><button type="button" data-phone-play-tidebound>PLAY TIDEBOUND TRAIL</button></article></div>';
+  container.append(shell);
+  shell.querySelector<HTMLButtonElement>('[data-phone-play-last-stand]')!.addEventListener('click', () => renderBattleArena(container, false));
+  shell.querySelector<HTMLButtonElement>('[data-phone-play-tidebound]')!.addEventListener('click', () => renderComputerAdventure(container, 'phone'));
+}
+
 function renderPhone(): void {
+  if (activePhoneTab !== 'games') {
+    if (activeBattleSurface === 'phone') stopBattleArena();
+    if (activeTideboundSurface === 'phone' && tideboundStop) { tideboundStop(); tideboundStop = null; }
+  }
   renderPhoneTabs();
   $('#phone-home-view').hidden = activePhoneTab !== 'home';
   $('#phone-messages-view').hidden = activePhoneTab !== 'messages';
@@ -535,11 +556,15 @@ function renderPhone(): void {
   $('#phone-camera-view').hidden = activePhoneTab !== 'camera';
   $('#phone-gallery-view').hidden = activePhoneTab !== 'gallery';
   $('#phone-shared-view').hidden = activePhoneTab !== 'shared';
+  $('#phone-games-view').hidden = activePhoneTab !== 'games';
   const footer = $('#phone-footer-note');
 
   if (activePhoneTab === 'home') {
     footer.textContent = 'YOUR PHONE · CHOOSE AN APP';
     renderPhoneHome();
+  } else if (activePhoneTab === 'games') {
+    footer.textContent = 'OFFLINE GAMES · YOUR PROGRESS STAYS IN THIS SAVE SLOT';
+    renderPhoneGames($('#phone-games-content'));
   } else if (activePhoneTab === 'messages') {
     footer.textContent = 'GROUP MESSAGES · YOUR SENT NOTES STAY IN THIS THREAD';
     const messages = $('#phone-messages');
@@ -4677,7 +4702,7 @@ function performHomeAction(actionId: HomeHotspot['actions'][number]['id'], hotsp
   renderHomeExploration();
 }
 
-function stopBattleArena(): void { if (battleStop) { battleStop(); battleStop = null; } }
+function stopBattleArena(): void { if (battleStop) { battleStop(); battleStop = null; } activeBattleSurface = null; }
 
 function renderComputerArcade(container: HTMLElement): void {
   if (tideboundStop) { tideboundStop(); tideboundStop = null; }
@@ -4692,8 +4717,9 @@ function renderComputerArcade(container: HTMLElement): void {
   shell.querySelector<HTMLButtonElement>('[data-play-tidebound]')!.addEventListener('click', () => renderComputerAdventure(container));
 }
 
-function renderComputerAdventure(container: HTMLElement): void {
+function renderComputerAdventure(container: HTMLElement, surface: 'computer' | 'phone' = 'computer'): void {
   if (tideboundStop) { tideboundStop(); tideboundStop = null; }
+  activeTideboundSurface = surface;
   stopBattleArena();
 
   const showStageSelect = (): void => {
@@ -4749,8 +4775,8 @@ function renderComputerAdventure(container: HTMLElement): void {
     const back = document.createElement('button');
     back.type = 'button';
     back.className = 'tidebound-back';
-    back.textContent = 'BACK TO ARCADE';
-    back.addEventListener('click', () => renderComputerArcade(container));
+    back.textContent = surface === 'phone' ? 'BACK TO GAMES' : 'BACK TO ARCADE';
+    back.addEventListener('click', () => surface === 'phone' ? renderPhoneGames(container) : renderComputerArcade(container));
     shell.append(back);
     container.append(shell);
   };
@@ -4808,8 +4834,9 @@ function renderComputerAdventure(container: HTMLElement): void {
       window.removeEventListener('keydown', keydown);
       window.removeEventListener('keyup', keyup);
       window.removeEventListener('blur', clearInput);
-      if (tideboundStop === stop) tideboundStop = null;
+      if (tideboundStop === stop) { tideboundStop = null; activeTideboundSurface = null; }
     };
+    activeTideboundSurface = surface;
     tideboundStop = stop;
 
     for (const button of shell.querySelectorAll<HTMLButtonElement>('[data-direction], [data-dash]')) {
@@ -4831,7 +4858,7 @@ function renderComputerAdventure(container: HTMLElement): void {
     }
 
     shell.querySelector<HTMLButtonElement>('[data-back-stages]')!.addEventListener('click', () => { stop(); showStageSelect(); });
-    shell.querySelector<HTMLButtonElement>('[data-back-arcade]')!.addEventListener('click', () => { stop(); renderComputerArcade(container); });
+    shell.querySelector<HTMLButtonElement>('[data-back-arcade]')!.addEventListener('click', () => { stop(); surface === 'phone' ? renderPhoneGames(container) : renderComputerArcade(container); });
     overlayBack.addEventListener('click', () => { stop(); showStageSelect(); });
 
     const draw = (): void => {
@@ -4915,7 +4942,7 @@ function renderComputerAdventure(container: HTMLElement): void {
 
     const loop = (now: number): void => {
       if (!running) return;
-      if ($('#computer-modal').hidden || activeComputerApp !== 'arcade') { stop(); return; }
+      if ((surface === 'phone' && ($('#phone-modal').hidden || activePhoneTab !== 'games')) || (surface === 'computer' && ($('#computer-modal').hidden || activeComputerApp !== 'arcade'))) { stop(); return; }
       const dt = Math.min(0.05, (now - last) / 1000 || 0);
       last = now;
       const input = {
@@ -4937,6 +4964,7 @@ function renderComputerAdventure(container: HTMLElement): void {
 
 function renderBattleArena(container: HTMLElement, desktop: boolean): void {
   stopBattleArena();
+  activeBattleSurface = desktop ? 'computer' : 'phone';
   battleState = createBattleState((Date.now() ^ Math.floor(Math.random()*100000)) >>> 0);
   battleCompletionRecorded = false;
   const shell=document.createElement('section');shell.className='last-stand-shell'+(desktop?' is-desktop':'');
@@ -4944,8 +4972,9 @@ function renderBattleArena(container: HTMLElement, desktop: boolean): void {
   container.append(shell);
   const backToArcade = shell.querySelector<HTMLButtonElement>('[data-arcade-back]');
   if (backToArcade) {
-    backToArcade.hidden = !desktop;
-    backToArcade.addEventListener('click', () => { stopBattleArena(); renderComputerArcade(container); });
+    backToArcade.hidden = false;
+    backToArcade.textContent = desktop ? 'BACK TO ARCADE' : 'BACK TO GAMES';
+    backToArcade.addEventListener('click', () => { stopBattleArena(); desktop ? renderComputerArcade(container) : renderPhoneGames(container); });
   }
   const canvas=shell.querySelector('canvas')!,ctx=canvas.getContext('2d')!;
   const overlay=shell.querySelector<HTMLElement>('[data-overlay]')!,start=shell.querySelector<HTMLButtonElement>('[data-start]')!;
@@ -4987,7 +5016,7 @@ function renderBattleArena(container: HTMLElement, desktop: boolean): void {
     if(battleState.ended){overlay.hidden=false;overlay.querySelector('strong')!.textContent=battleState.result==='victory'?'VICTORY':'ELIMINATED';overlay.querySelector('span')!.textContent=battleState.result==='victory'?'YOU ARE THE LAST ONE STANDING':'YOU SURVIVED '+Math.floor(battleState.elapsed)+' SECONDS';start.textContent='PLAY AGAIN';}
   };
   const aimAtNearest=()=>{const p=battleState.player;const target=battleState.bots.filter(b=>b.alive).sort((a,b)=>Math.hypot(a.x-p.x,a.y-p.y)-Math.hypot(b.x-p.x,b.y-p.y))[0];if(target){input.aimX=target.x-p.x;input.aimY=target.y-p.y;}};
-  const loop=(now:number)=>{if(!running)return;if((desktop&&$('#computer-modal').hidden)||(!desktop&&$('#phone-modal').hidden)){stopBattleArena();return;}const dt=Math.min(.05,(now-last)/1000||0);last=now;
+  const loop=(now:number)=>{if(!running)return;if((desktop&&$('#computer-modal').hidden)||(!desktop&&($('#phone-modal').hidden||activePhoneTab!=='games'))){stopBattleArena();return;}const dt=Math.min(.05,(now-last)/1000||0);last=now;
     if(desktop){
       input.moveX=(keys.has('d')||keys.has('arrowright')?1:0)-(keys.has('a')||keys.has('arrowleft')?1:0);
       input.moveY=(keys.has('s')||keys.has('arrowdown')?1:0)-(keys.has('w')||keys.has('arrowup')?1:0);const rect=canvas.getBoundingClientRect(),wx=(mouse.x-rect.left)/rect.width*canvas.width,wy=(mouse.y-rect.top)/rect.height*canvas.height;input.aimX=wx-canvas.width/2;input.aimY=wy-canvas.height/2;}
@@ -4998,7 +5027,7 @@ function renderBattleArena(container: HTMLElement, desktop: boolean): void {
       const summary = battleState.result === 'victory'
         ? 'Won Last Stand with ' + battleState.kills + ' eliminations.'
         : 'Played Last Stand for ' + Math.floor(battleState.elapsed) + ' seconds with ' + battleState.kills + ' eliminations.';
-      state.history.push('Computer — Last Stand — ' + summary);
+      state.history.push((desktop ? 'Computer' : 'Phone') + ' — Last Stand — ' + summary);
       recordJournalEntry('personal', 'Last Stand', summary);
       save(true);
     }
@@ -5038,6 +5067,7 @@ function openComputer(): void {
 
 function renderComputerDesktop(): void {
   stopBattleArena();
+  if (tideboundStop) { tideboundStop(); tideboundStop = null; }
   activeComputerTaskId = null;
   activeComputerApp = 'desktop';
   activeComputerNoteId = null;
