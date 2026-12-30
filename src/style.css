@@ -1269,6 +1269,11 @@
 .harbour-game-history-row .is-positive{color:#3e6b49}
 .harbour-game-history-row .is-negative{color:#9b5143}
 @media(max-width:620px){.harbour-game-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.harbour-game-upgrades{grid-template-columns:1fr}.harbour-game-heading{padding:14px}.harbour-game-heading h2{font-size:24px}.harbour-game-mark{width:44px;height:44px;font-size:22px}}
+.phone-harbour-back{display:block;width:100%;margin:0 0 10px;padding:10px 12px;border:1px solid #526b50;background:#f0eddf;color:#405341;text-align:left;font-size:9px;font-weight:900;letter-spacing:.1em}
+@media (hover: none) and (pointer: coarse){
+  .harbour-game-actions button,.harbour-game-upgrade button,.phone-harbour-back{min-height:44px}
+  .harbour-game-price input{min-height:44px;touch-action:pan-y}
+}
 .harbour-game-history-row{grid-template-columns:minmax(55px,.7fr) minmax(90px,1fr) auto}
 
 
