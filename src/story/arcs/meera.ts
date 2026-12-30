@@ -108,6 +108,9 @@ export function getMeeraArcEvent(
   const has = (flag: string) => flags.includes(flag);
   const atPath = locationId === 'green-path' && period === 'MORNING' && pathDays.includes(day);
   const atTea = locationId === 'tea' && period === 'EVENING' && teaDays.includes(day);
+  // C2-17 owns this one Chapter Two morning; do not let the generic first-meeting
+  // recovery or the next photography-arc beat replace its consent-method scene.
+  if (week === 2 && day === 'WEDNESDAY' && period === 'MORNING' && locationId === 'green-path') return null;
   if (has('meera-arc-complete')) return null;
   if (!has('met-meera')) {
     if (week < 2 || !atPath) return null;
