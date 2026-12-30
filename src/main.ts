@@ -309,7 +309,7 @@ let battleState: BattleState = createBattleState();
 let battleStop: (() => void) | null = null;
 let activeBattleSurface: 'computer' | 'phone' | null = null;
 let tideboundStop: (() => void) | null = null;
-let activeTideboundSurface: 'computer' | 'phone' | null = null;
+let activeTideboundSurface: 'computer' | null = null;
 let battleCompletionRecorded = false;
 let activeComputerTaskId: string | null = null;
 let activeComputerLearningTargetId = '';
@@ -538,7 +538,6 @@ function renderPhoneHome(): void {
 function renderPhoneGames(container: HTMLElement): void {
   container.classList.remove('is-phone-game-active');
   if (activeBattleSurface === 'phone') stopBattleArena();
-  if (activeTideboundSurface === 'phone' && tideboundStop) { tideboundStop(); tideboundStop = null; }
   container.innerHTML = '';
   const shell = document.createElement('section');
   shell.className = 'phone-game-library';
@@ -4730,10 +4729,9 @@ function renderComputerArcade(container: HTMLElement): void {
   shell.querySelector<HTMLButtonElement>('[data-play-tidebound]')!.addEventListener('click', () => renderComputerAdventure(container));
 }
 
-function renderComputerAdventure(container: HTMLElement, surface: 'computer' | 'phone' = 'computer'): void {
-  if (surface === 'phone') container.classList.add('is-phone-game-active');
+function renderComputerAdventure(container: HTMLElement): void {
   if (tideboundStop) { tideboundStop(); tideboundStop = null; }
-  activeTideboundSurface = surface;
+  activeTideboundSurface = 'computer';
   stopBattleArena();
 
   const showStageSelect = (): void => {
@@ -4789,14 +4787,13 @@ function renderComputerAdventure(container: HTMLElement, surface: 'computer' | '
     const back = document.createElement('button');
     back.type = 'button';
     back.className = 'tidebound-back';
-    back.textContent = surface === 'phone' ? 'BACK TO GAMES' : 'BACK TO ARCADE';
-    back.addEventListener('click', () => surface === 'phone' ? renderPhoneGames(container) : renderComputerArcade(container));
+    back.textContent = 'BACK TO ARCADE';
+    back.addEventListener('click', () => renderComputerArcade(container));
     shell.append(back);
     container.append(shell);
   };
 
   const startLevel = (levelId: number): void => {
-    if (surface === 'phone') container.classList.add('is-phone-game-active');
     state.flags = setTideboundLastLevel(state.flags, levelId);
     save(true);
     renderRun(levelId);
@@ -4854,7 +4851,7 @@ function renderComputerAdventure(container: HTMLElement, surface: 'computer' | '
       document.removeEventListener('visibilitychange', visibilityChange);
       if (tideboundStop === stop) { tideboundStop = null; activeTideboundSurface = null; }
     };
-    activeTideboundSurface = surface;
+    activeTideboundSurface = 'computer';
     tideboundStop = stop;
 
     for (const button of shell.querySelectorAll<HTMLButtonElement>('[data-direction], [data-dash]')) {
@@ -4876,7 +4873,7 @@ function renderComputerAdventure(container: HTMLElement, surface: 'computer' | '
     }
 
     shell.querySelector<HTMLButtonElement>('[data-back-stages]')!.addEventListener('click', () => { stop(); showStageSelect(); });
-    shell.querySelector<HTMLButtonElement>('[data-back-arcade]')!.addEventListener('click', () => { stop(); surface === 'phone' ? renderPhoneGames(container) : renderComputerArcade(container); });
+    shell.querySelector<HTMLButtonElement>('[data-back-arcade]')!.addEventListener('click', () => { stop(); renderComputerArcade(container); });
     overlayBack.addEventListener('click', () => { stop(); showStageSelect(); });
 
     const draw = (): void => {
@@ -4960,7 +4957,7 @@ function renderComputerAdventure(container: HTMLElement, surface: 'computer' | '
 
     const loop = (now: number): void => {
       if (!running) return;
-      if ((surface === 'phone' && ($('#phone-modal').hidden || activePhoneTab !== 'games')) || (surface === 'computer' && ($('#computer-modal').hidden || activeComputerApp !== 'arcade'))) { stop(); return; }
+      if ($('#computer-modal').hidden || activeComputerApp !== 'arcade') { stop(); return; }
       const dt = Math.min(0.05, (now - last) / 1000 || 0);
       last = now;
       const input = {
