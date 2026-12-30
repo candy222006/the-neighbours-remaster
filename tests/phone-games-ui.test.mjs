@@ -35,7 +35,7 @@ test('Tidebound routes back to the correct device library and stops when its app
 test('Last Stand returns to the correct game library on both devices', () => {
   assert.match(main, /function renderBattleArena\(container: HTMLElement, desktop: boolean\)/);
   assert.match(main, /desktop \? renderComputerArcade\(container\) : renderPhoneGames\(container\)/);
-  assert.match(main, /Phone — Last Stand —/);
+  assert.match(main, /\(desktop \? 'Computer' : 'Phone'\) \+ ' — Last Stand — '/);
 });
 
 test('phone games keep responsive touch controls and landscape-friendly game surfaces', () => {
