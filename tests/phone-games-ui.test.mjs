@@ -55,7 +55,8 @@ test('Harbour Days remains a computer-only management app', () => {
   assert.match(main, /else if \(activeComputerApp === 'harbour'\) renderComputerHarbour\(content\)/);
 });
 
-test('Harbour Days has desktop renderer and save restoration', () => {
-  assert.match(main, /className = 'phone-harbour-back'/);
-  assert.match(main, /Back to phone Games library/);
+test('Harbour Days retains its existing desktop simulation and save key', () => {
+  assert.match(main, /function renderComputerHarbour\(container: HTMLElement\): void/);
+  assert.match(main, /harbour-days-state:/);
+  assert.match(main, /else if \(activeComputerApp === 'harbour'\) renderComputerHarbour\(content\)/);
 });
