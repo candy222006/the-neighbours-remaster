@@ -329,10 +329,12 @@ test('C2-80 follows the higher-priority Kiran repair event or an existing scene 
   assert.ok(known);
   assert.equal(known.id, 'c2-80-the-reply-to-the-report');
   assert.match(known.text, /I know which photograph he means/);
+  assert.doesNotMatch(known.text, /First-meeting recovery|If I attended C2-21|If I missed C2-21/);
   assert.doesNotMatch(known.text, /If I attended C2-21|If I missed C2-21/);
   const recovery = story.getChapterTwoKiranReportReplyEvent('MONDAY', 'EVENING', 'shetty-home', ['c2-kiran-repair-complete'], 2);
   assert.ok(recovery);
   assert.match(recovery.text, /I’m Kiran Shetty/);
+  assert.doesNotMatch(recovery.text, /First-meeting recovery|Set the existing/);
   assert.equal(recovery.choices[0].effects[0].flag, 'met-kiran-shetty');
   assert.equal(story.getChapterTwoKiranReportReplyEvent('MONDAY', 'EVENING', 'shetty-home', ['c2-21-complete', 'c2-80-complete'], 2), null);
 });
@@ -364,6 +366,7 @@ test('C2-81 uses Sandeep’s existing busy-at-home schedule and recovers his fir
   assert.equal(first.requiresCharacterPresence, false);
   assert.equal(first.advancesTime, false);
   assert.match(first.text, /I’m Sandeep Nayak/);
+  assert.doesNotMatch(first.text, /First-meeting recovery|Record the ordinary first-meeting memory/);
   assert.doesNotMatch(JSON.stringify(first.choices[0].effects), /met-sandeep/);
   const known = story.getChapterTwoSandeepDeliveryConversationEvent(18, 2, 'nayak-home', [], { familiarity: 1 }, ['sandeep-nayak']);
   assert.ok(known);
@@ -425,11 +428,13 @@ test('C2-79 preserves the café fallback, known-neighbour gate and existing disc
   assert.equal(fallback.choices[0].flag, 'cafe-talked-to-nikhil');
   assert.deepEqual(fallback.completionFlags, ['visited-cafe']);
   assert.match(fallback.text, /I'm Nikhil. I run the café/);
+  assert.doesNotMatch(fallback.text, /First-meeting recovery|Attendance gate|Do not imply he recognises/);
   assert.doesNotMatch(fallback.text, /Ananya comes in|Meera arrives|Devika arrives/);
   assert.match(fallback.text, /The morning has been pleasant/);
   const known = story.getChapterTwoCafeTableMomentEvent(20, 0, 'cafe', ['cafe-talked-to-nikhil'], ['nikhil-cafe-owner']);
   assert.ok(known);
   assert.match(known.text, /NIKHIL: Same table\?/);
+  assert.doesNotMatch(known.text, /First-meeting recovery|Attendance gate/);
   assert.doesNotMatch(known.text, /I'm Nikhil/);
   const group = story.getChapterTwoCafeTableMomentEvent(20, 0, 'cafe', ['met-ananya','met-meera','met-devika'], ['nikhil-cafe-owner','ananya','meera','devika']);
   assert.ok(group);
@@ -469,6 +474,7 @@ test('C2-82 requires both grandparents at home after the evening window and cond
   assert.equal(missedLake.id, 'c2-82-the-evening-that-stays-ordinary');
   assert.equal(missedLake.completeFlag, 'c2-82-complete');
   assert.doesNotMatch(missedLake.text, /crowd thinned|lake evening/);
+  assert.doesNotMatch(missedLake.text, /\n{4,}/);
   const attendedLake = story.getChapterTwoVerandaFamilyPauseEvent(20, 3, 'home', ['c2-67-complete'], ['ajja','ajji']);
   assert.match(attendedLake.text, /crowd thinned/);
   assert.match(attendedLake.text, /longer path/);
