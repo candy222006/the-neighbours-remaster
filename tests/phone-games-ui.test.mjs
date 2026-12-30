@@ -23,11 +23,12 @@ test('the phone Games app is phone-exclusive and launches Last Stand only', () =
   assert.match(games, /Last Stand/);
 });
 
-test('Tidebound routes back to the correct device library and stops when its app is no longer active', () => {
-  assert.match(main, /function renderComputerAdventure\(container: HTMLElement, surface: 'computer' \| 'phone' = 'computer'\)/);
-  assert.match(main, /surface === 'phone' \? renderPhoneGames\(container\) : renderComputerArcade\(container\)/);
-  assert.match(main, /activePhoneTab !== 'games'/);
+test('Tidebound is computer-only and stops when the computer Arcade is no longer active', () => {
+  assert.match(main, /function renderComputerAdventure\(container: HTMLElement\): void/);
+  assert.match(main, /back\.textContent = 'BACK TO ARCADE'/);
+  assert.match(main, /back\.addEventListener\('click', \(\) => renderComputerArcade\(container\)\)/);
   assert.match(main, /activeComputerApp !== 'arcade'/);
+  assert.doesNotMatch(main, /renderComputerAdventure\(container, 'phone'\)/);
 });
 
 test('Last Stand returns to the correct game library on both devices', () => {
