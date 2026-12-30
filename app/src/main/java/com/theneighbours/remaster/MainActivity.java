@@ -29,7 +29,8 @@ import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.core.content.FileProvider;
-import android.graphics.Insets;
+import androidx.core.graphics.Insets;
+import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
 import androidx.core.view.WindowInsetsControllerCompat;
@@ -75,7 +76,7 @@ public final class MainActivity extends Activity {
         container = new FrameLayout(this);
         container.setFocusableInTouchMode(true);
         container.setBackgroundColor(Color.rgb(16, 24, 19));
-        container.setOnApplyWindowInsetsListener((view, windowInsets) -> {
+        ViewCompat.setOnApplyWindowInsetsListener(container, (view, windowInsets) -> {
             Insets safe = windowInsets.getInsets(WindowInsetsCompat.Type.systemBars()
                     | WindowInsetsCompat.Type.displayCutout());
             safeInsetLeft = safe.left;
