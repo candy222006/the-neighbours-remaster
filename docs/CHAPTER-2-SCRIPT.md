@@ -1757,9 +1757,9 @@ Rohan has a controller beside him, but the screen is paused. He is scrolling thr
 
 **ROHAN:** I keep making plans that need a spreadsheet.
 
-I ask what happened to the game night.
+I ask whether he still wants to have everyone over again.
 
-**ROHAN:** Nothing happened. That's the problem. I planned it so carefully that I spent the whole evening checking whether everyone was having fun.
+**ROHAN:** I do. I just don't want to spend the whole evening checking whether everyone is having fun.
 
 He puts the phone down and leans back.
 
