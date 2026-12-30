@@ -89,7 +89,7 @@ export function getChapterTwoCloseEvent(
     opening,
     sharedSpaceReflection(flags),
     ...notes,
-    'There are still things nobody has settled. That does not make the week unfinished. The people here will keep making their own decisions tomorrow, whether I am there to see them or not.'
+    'There are still things nobody has settled. That does not make these two weeks unfinished. The people here will keep making their own decisions tomorrow, whether I am there to see them or not.'
   ].join('\n\n');
 
   return {
@@ -99,7 +99,7 @@ export function getChapterTwoCloseEvent(
     completeFlag: 'chapter-two-complete',
     text,
     choices: [{
-      label: 'Let the week settle before moving on.',
+      label: 'Let the two weeks settle before moving on.',
       response: 'I let the date change without pretending everything is finished. The square will keep being used, and the people here will keep making small decisions. I can carry the moments that mattered without deciding what they all have to mean.',
       flag: 'chapter-two-close-acknowledged'
     }]
