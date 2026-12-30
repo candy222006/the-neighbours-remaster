@@ -77,7 +77,7 @@ export function getAjjaArcEvent(day: WorldDay, period: WorldPeriod, locationId: 
   return null;
 }
 
-export function getAjjiArcEvent(day: WorldDay, period: WorldPeriod, locationId: LocationId, flags: string[]): CharacterArcEvent | null {
+export function getAjjiArcEvent(day: WorldDay, period: WorldPeriod, locationId: LocationId, flags: string[], week: number = 1): CharacterArcEvent | null {
   const key: GrandparentKey = 'ajji';
   if (!has(flags, 'ajji-arc-1-complete')) {
     if (day !== 'TUESDAY' || period !== 'AFTERNOON' || locationId !== 'market') return null;
@@ -116,7 +116,7 @@ export function getAjjiArcEvent(day: WorldDay, period: WorldPeriod, locationId: 
       ]);
   }
   if (!has(flags, 'ajji-arc-4-complete')) {
-    if (day !== 'SUNDAY' || period !== 'AFTERNOON' || locationId !== 'home') return null;
+    if (week < 3 || day !== 'SUNDAY' || period !== 'EVENING' || locationId !== 'home') return null;
     const callback = has(flags, 'ajji-arc-keep-jasmine') ? 'The jasmine she kept is on the veranda, in the place she chose for it.'
       : has(flags, 'ajji-arc-ready-cuttings') ? 'She has a small tray ready for the next exchange, with only the cuttings that have rooted properly.'
       : 'The exchange went smoothly, and she has kept the care notes for the next time.';
@@ -130,9 +130,9 @@ export function getAjjiArcEvent(day: WorldDay, period: WorldPeriod, locationId: 
   return null;
 }
 
-export function getGrandparentCharacterArcEvent(day: WorldDay, period: WorldPeriod, locationId: LocationId, flags: string[]): CharacterArcEvent | null {
+export function getGrandparentCharacterArcEvent(day: WorldDay, period: WorldPeriod, locationId: LocationId, flags: string[], week: number = 1): CharacterArcEvent | null {
   return getAjjaArcEvent(day, period, locationId, flags)
-    ?? getAjjiArcEvent(day, period, locationId, flags);
+    ?? getAjjiArcEvent(day, period, locationId, flags, week);
 }
 
 
