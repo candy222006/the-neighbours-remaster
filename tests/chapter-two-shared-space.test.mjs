@@ -433,7 +433,7 @@ test('C2-28 afternoon is the four-outcome mainline choice with safe morning fall
 });
 
 test('C2-28 resolves independently of named-resident presence and its missed window is guarded', async () => {
-  const arcs = await loadModuleGraph('src/story/arcs/index.ts');
+  const shared = await loadModuleGraph('src/story/arcs/shared-space.ts');
   const keys = [
     'ananya', 'meera', 'devika', 'isha-shetty', 'kabir-shetty',
     'kiran-shetty', 'deepa-shetty', 'rohan-nayak', 'tara-nayak',
@@ -442,12 +442,12 @@ test('C2-28 resolves independently of named-resident presence and its missed win
   ];
   const zero = { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 };
   const relationships = Object.fromEntries(keys.map(key => [key, zero]));
-  const morning = arcs.getCharacterArcEvent(
-    'SUNDAY', 'MORNING', 'green-path', ['__meera-present'], relationships, 3
+  const morning = shared.getC228MainlineEvent(
+    'SUNDAY', 'MORNING', 'green-path', ['__meera-present'], 3
   );
   assert.equal(morning?.id, 'c2-28-morning-quiet-view');
-  const afternoon = arcs.getCharacterArcEvent(
-    'SUNDAY', 'AFTERNOON', 'square', [], relationships, 3
+  const afternoon = shared.getC228MainlineEvent(
+    'SUNDAY', 'AFTERNOON', 'square', [], 3
   );
   assert.equal(afternoon?.id, 'c2-28-busy-square-observation');
 
