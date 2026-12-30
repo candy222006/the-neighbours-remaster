@@ -2,15 +2,14 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 
-test('the computer arcade offers Last Stand and Tidebound Trail without replacing existing games', async () => {
+test('the computer Arcade is separate from the phone library and offers Tidebound Trail', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   const arcadeStart = main.indexOf('function renderComputerArcade');
   const battleStart = main.indexOf('function renderBattleArena', arcadeStart);
   const arcade = main.slice(arcadeStart, battleStart);
-  assert.match(arcade, /Last Stand/);
   assert.match(arcade, /Tidebound Trail/);
-  assert.match(arcade, /renderBattleArena\(container, true\)/);
   assert.match(arcade, /renderComputerAdventure\(container\)/);
+  assert.doesNotMatch(arcade, /Last Stand|data-play-last-stand/);
   assert.match(main, /else if \(activeComputerApp === 'harbour'\) renderComputerHarbour\(content\)/);
 });
 
