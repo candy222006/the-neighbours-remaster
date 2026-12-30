@@ -3777,10 +3777,15 @@ function renderDailyLife(): void {
     const festivalAction = $<HTMLButtonElement>('#daily-festival-action');
     const visitedFlag = 'festival-' + festival.id + '-' + currentDate.getFullYear() + '-visited';
     const alreadyVisited = state.flags.includes(visitedFlag);
-    festivalAction.disabled = alreadyVisited;
-    festivalAction.textContent = alreadyVisited ? 'EVENT RECORDED' : state.world.locationId === festival.locationId ? 'TAKE PART' : 'GO TO EVENT';
+    const festivalPlaceOpen = isPublicPlaceOpen(festival.locationId, period, state.world.dayIndex);
+    festivalAction.disabled = alreadyVisited || festivalPlaceOpen === false;
+    festivalAction.textContent = alreadyVisited
+      ? 'EVENT RECORDED'
+      : festivalPlaceOpen === false
+        ? 'EVENT CLOSED NOW'
+        : state.world.locationId === festival.locationId ? 'TAKE PART' : 'GO TO EVENT';
     festivalAction.onclick = () => {
-      if (alreadyVisited) return;
+      if (alreadyVisited || isPublicPlaceOpen(festival.locationId, currentWorldPeriod(state.world), state.world.dayIndex) === false) return;
       if (state.world.locationId !== festival.locationId) {
         state.world = travelToPlace(state.world, festival.locationId);
         save(true);
