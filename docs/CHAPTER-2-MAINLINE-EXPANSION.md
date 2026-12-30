@@ -24,7 +24,7 @@ This pass connects twenty-seven additional required screenplay entries to runtim
 
 The early resolver handles C2-15/16/17/19/21/22/23/24/25/29/32/36/42/44/45/46/48/51; C2-28 resolves through `getC228MainlineEvent` as separate morning and afternoon triggers; C2-37 remains after resident arcs and the C2-13 callback. C2-26 resolves through `getRohanChapterTwoEvent` with the full screenplay, exact C2-58 first-meeting recovery, one matching callback or missed-scene recap, and a single continuation. C2-53 resolves through `getDevikaPersonalWorkBoundaryEvent` before the legacy Devika agreement event. C2-32 requires Ajja and Ajji's existing shared evening presence; C2-53 requires Devika's scheduled presence and `met-devika`. No extra low-stakes player choice, client NPC, professional task or forced romance progression was introduced.
 
-The previous ledger count of seven connected required entries is superseded by this pass: **38 of 61** are now recorded as runtime-connected, with **23** still requiring integration. This is not a claim that Chapter Two is complete or fully playable.
+The previous ledger count of seven connected required entries is superseded by this pass: **39 of 61** are now recorded as runtime-connected, with **22** still requiring integration. This is not a claim that Chapter Two is complete or fully playable.
 
 Verify game **#3756 passed** on exact head `354b3cf5b1b5814160223334dbe025538095090d`: **635/635 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3756](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52656077354).
 
@@ -2493,3 +2493,8 @@ C2-55 is connected at Wednesday 24 June afternoon, when Ajja is present at the l
 ## C2-58 / C2-59 / C2-60 runtime completion — 30 December 2026
 
 C2-58 now carries the complete shared conversation after each of its four mutually exclusive invitation choices, and it is gated on Rohan's scheduled presence. C2-60 is gated on Isha's scheduled presence; Deepa's existing Saturday-morning schedule supplies the established mother-daughter exchange and first-meeting recovery. C2-59 is connected at Wednesday 24 June morning through a dedicated Meera mainline event. It is resolved before the optional Meera photo-essay arc so the required freelance-scope scene cannot be hidden by an unfinished optional stage. Its only first-meeting effect is the existing met-meera memory; no client identity, fee, deadline or additional work obligation is invented. The connected-entry ledger is now 38 of 61, with 23 remaining; this is not a claim of full route verification or manual playability.
+
+
+## C2-61 runtime connection — 30 December 2026
+
+C2-61 now resolves as its own Wednesday 17 June evening visit at Meera's home, only after the existing met-meera flag is present. It carries the full personal monsoon photo-essay conversation from the screenplay and does not assume Candy attended C2-17; prior familiarity is enough. The dedicated event is resolved before the separate optional home photo-essay event, which remains available on a later home evening. C2-61 creates no new relationship effect, client task, publication obligation or additional player choice. The connected-entry ledger is now 39 of 61, with 22 remaining; no full-route or device-playthrough claim is made.
