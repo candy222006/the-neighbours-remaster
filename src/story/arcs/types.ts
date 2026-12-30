@@ -8,7 +8,7 @@ export type CharacterArcChoice = {
 
 export type CharacterArcEvent = {
   id: string;
-  character: CharacterKey;
+  character: CharacterKey | 'basavaraj-tea-regular';
   speaker: string;
   title: string;
   locationId: LocationId;
