@@ -205,3 +205,21 @@ test('the integrated resolver preserves Meera’s existing arc priority and expo
   assert.ok(missed);
   assert.equal(missed.id, 'c2-47-meera-photo-consent-missed');
 });
+
+
+test('C2-61 is distinct from Meera’s existing Chapter Two photo-essay arc', async () => {
+  const arc = await loadModule('src/story/arcs/meera.ts');
+  const personalEssay = arc.getMeeraPersonalEssayEvent('WEDNESDAY', 'EVENING', 'meera-home', ['met-meera'], 2);
+  assert.ok(personalEssay);
+  assert.equal(personalEssay.id, 'c2-61-meera-personal-photo-essay');
+  assert.equal(personalEssay.completeFlag, 'c2-61-complete');
+  assert.equal(personalEssay.requiresCharacterPresence, true);
+  assert.equal(arc.getMeeraPersonalEssayEvent('WEDNESDAY', 'EVENING', 'meera-home', [], 2), null);
+  assert.equal(arc.getMeeraPersonalEssayEvent('WEDNESDAY', 'EVENING', 'meera-home', ['met-meera', 'c2-61-complete'], 2), null);
+
+  const separateArc = arc.getMeeraChapterTwoEvent('MONDAY', 'EVENING', 'meera-home', ['met-meera'], 2);
+  assert.ok(separateArc);
+  assert.equal(separateArc.id, 'c2-meera-photo-essay');
+  assert.notEqual(separateArc.completeFlag, personalEssay.completeFlag,
+    'the two photo-essay threads must not share or substitute completion flags');
+});
