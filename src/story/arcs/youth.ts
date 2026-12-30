@@ -709,7 +709,7 @@ export function getRohanChapterTwoEvent(
       "“Exactly. One round was enough.”",
       "He unpauses after I reach the doorway. The second controller is still charged.",
       "“It's here if you feel like another round some other time.”"
-    ].filter(Boolean).join('\\n\\n'),
+    ].filter(Boolean).join('\n\n'),
     choices: [{
       label: 'Continue.',
       response: 'The evening stays an ordinary shared game, not a commitment to become a regular player. Rohan can keep playing at his own pace.',

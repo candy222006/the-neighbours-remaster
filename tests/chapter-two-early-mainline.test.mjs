@@ -20,6 +20,10 @@ const getTara = (day, period, location, flags = [], week = 3) =>
   arc.getChapterTwoTaraMainlineEvent(day, period, location, flags, week);
 
 const youthSource = await readFile(new URL("../src/story/arcs/youth.ts", import.meta.url), "utf8");
+test("Youth story dialogue uses real paragraph breaks", () => {
+  const escapedSeparator = String.fromCharCode(92).repeat(2) + "n" + String.fromCharCode(92).repeat(2) + "n";
+  assert.equal(youthSource.includes(escapedSeparator), false);
+});
 const youthJavascript = ts.transpileModule(youthSource, {
   compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
 }).outputText;
