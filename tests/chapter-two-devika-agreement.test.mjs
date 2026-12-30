@@ -88,7 +88,11 @@ test('C2-43 replaces the old C2-06 and C2-11 Devika encounters', async () => {
   assert.ok(event);
   assert.equal(event.id, 'c2-43-devika-agreement-boundary');
   assert.equal(event.completeFlag, 'c2-43-complete');
+  assert.equal(event.speaker, 'Narration');
   assert.equal(event.choices.length, 4);
+  assert.match(event.text, /Devika has a draft open on her tablet/);
+  assert.match(event.text, /An exception is not a loophole if the arrangement was never compulsory/);
+  assert.match(event.text, /No resident is expected to carry out repairs/);
   assert.equal(arc.getDevikaMainlineEvent('THURSDAY', 'EVENING', 'devika-home', [], 2), null);
   assert.equal(arc.getDevikaMainlineEvent('THURSDAY', 'EVENING', 'devika-home', ['met-devika', 'c2-43-missed'], 2), null);
 
