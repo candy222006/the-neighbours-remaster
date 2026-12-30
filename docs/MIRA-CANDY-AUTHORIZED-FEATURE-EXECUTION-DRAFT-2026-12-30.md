@@ -137,3 +137,49 @@ Evidence:
 The feature-completion and automated cross-system acceptance jobs are complete. Android packaging/build/install and physical-device acceptance remain unperformed. Outstanding checks include real handset portrait/landscape rotation, touch feel, background/foreground lifecycle, cold offline launch, persistence after force-close/reopen, and device-level reduced-motion settings.
 
 Next owner action: Candy to decide/arrange the final Android build and physical-device acceptance. If Mira is asked to prepare the package, inspect the current Android project/toolchain and required signing configuration first; do not invent credentials or publish a release.
+
+
+---
+
+## Current governing direction — 30 December 2026
+
+This section supersedes any earlier generic continuation instruction in this draft where it conflicts with the current Avi-owned master execution plan and the latest project handoff. This document records Mira's technical execution; it is not a competing product roadmap.
+
+### Authority and ownership
+
+- Candy remains project owner and final authority.
+- Avi owns project delivery direction, story, dialogue, character arcs, narrative integration timing, visual direction/art production, cross-system product acceptance and merge approval.
+- Mira owns only the technical implementation specifically assigned or authorised within Avi's current plan: technical architecture, implementation, persistence, regression coverage, build evidence and handoffs.
+- The earlier generic statement that Mira may merge her own work is superseded. Mira must not merge; Avi retains merge approval.
+- Do not modify Avi's story branches, story files, dialogue, beat IDs, choices, arcs, narrative documents, character assets or environment art.
+
+### Current V1 story gate
+
+Avi's current execution sequence is Chapter One, then Chapter Two. These are active Avi-owned deliverables (PRs #371 and #283). Mira must not edit, rebase, transplant or otherwise alter either branch.
+
+Until Avi completes the story gates and provides an explicit technical integration handoff, Mira must not start new feature expansion, free-roam/point-and-click integration, environment rendering, character-art processing or audio work. Existing audio work remains paused. Only a critical, isolated technical blocker that is necessary to keep the current game functioning may be addressed during this hold.
+
+### Existing technical work — do not duplicate
+
+- **Title/loading asset delivery:** PR #400 already implements the isolated path/bundling fix. Exact head `678f3c33abb1512d90b6f13abe84b351084caec1`; Verify run #3201 completed successfully on that exact head. The PR remains open/draft/unmerged and is ready for Avi's integration decision. Do not recreate or extend this fix without new evidence.
+- **Android planning build:** PR #414 remains an experimental planning build, open/draft/unmerged. Candy reported remaining problems and asked to revisit them with Avi. Preserve it unchanged; do not merge or continue Android work without a new explicit assignment.
+- Jobs 1–5 in this draft (phone Games entry, mobile game usability, computer game feedback, phone ecosystem badge continuity, and cross-system automated acceptance) are recorded as completed in the execution history above. Do not repeat them.
+
+### Next action for Mira
+
+**Hold new feature implementation until Avi provides the Chapter One/Two integration handoff.** When that handoff arrives:
+
+1. Fetch the live exact heads and current main before acting.
+2. Use a clean branch from the then-current main.
+3. Integrate only Avi-approved story material and keep edits outside Avi-owned authored files.
+4. Implement only the necessary technical runtime contracts and regression tests.
+5. Run the full required verification on the exact resulting head.
+6. Prepare a precise handoff for Avi; do not merge.
+
+If a critical isolated technical blocker appears before that handoff, record its concrete player-facing impact and evidence, fix only that blocker on a separate branch, and stop at a review-ready handoff.
+
+### Completion and reporting
+
+Every bounded job must record its exact branch/head, changed files, tests actually run, exact-head CI result, remaining limitations, and one specific next action. Automated verification is not manual gameplay or Android-device acceptance. No work is considered integrated merely because a draft PR exists.
+
+**Current next-step pointer:** Wait for Avi's Chapter One/Two story-gate completion and explicit technical integration handoff. No new feature branch is authorised by this pointer.
