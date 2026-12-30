@@ -66,7 +66,7 @@ test('outdoor observation controls record a journal entry and never advance worl
   assert.match(main, /getOutdoorObservation\(place\.id\)/);
   assert.match(main, /recordJournalEntry\('personal', 'Outdoor observation · ' \+ outdoorObservation\.label/);
   assert.match(main, /recordOutdoorObservation\(state\.flags, place\.id\)/);
-  assert.match(main, /retainOutdoorObservationFlags\(rawFlags, restoredFlagsWithPlayerMessages\)/);
+  assert.match(main, /retainOutdoorObservationFlags\(rawFlags, restoredFlagsWithPublicPlaceVisits\)/);
   assert.match(main, /observationButton\.disabled = observed/);
   assert.doesNotMatch(main.slice(main.indexOf('const outdoorObservation ='), main.indexOf("if (place.id === 'home')")), /advanceWorldTime|advanceTime/);
 });
