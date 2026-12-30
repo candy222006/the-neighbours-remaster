@@ -102,7 +102,7 @@ export function getChapterTwoEarlyMainlineEvent(
 
 
 
-  if (week === 2 && day === 'WEDNESDAY' && period === 'AFTERNOON' && locationId === 'lake' && !has(flags, 'c2-55-complete') && !has(flags, 'chapter-two-complete')) {
+  if (week === 3 && day === 'WEDNESDAY' && period === 'AFTERNOON' && locationId === 'lake' && !has(flags, 'c2-55-complete') && !has(flags, 'chapter-two-complete')) {
     return {
       id: 'c2-55-ajjas-lake-walk',
       character: 'ajja',
