@@ -135,6 +135,12 @@ test('Kiran’s choices preserve the difference between advice, a visual check a
   assert.match(event.choices[1].response, /not a professional inspection/);
 });
 
+test('legacy Deepa shade scene yields to C2-42 after the numbered scene completes', async () => {
+  const arc = await loadModule('src/story/arcs/shetty-household.ts');
+  assert.equal(arc.getShettyHouseholdArcEvent('MONDAY', 'MORNING', 'shetty-home', [], 2)?.id, 'c2-deepa-shade');
+  assert.equal(arc.getShettyHouseholdArcEvent('MONDAY', 'MORNING', 'shetty-home', ['c2-42-complete'], 3), null);
+});
+
 test('legacy Kiran repair arc yields to the numbered C2-44, C2-20 and C2-21 scenes', async () => {
   const arc = await loadModule('src/story/arcs/shetty-household.ts');
   assert.equal(arc.getShettyHouseholdArcEvent('MONDAY', 'EVENING', 'shetty-home', ['c2-44-complete'], 3), null);
@@ -175,6 +181,9 @@ test('the integrated resolver gives C2-44 and C2-21 priority over the legacy Kir
   const arcs = await loadModuleGraph('src/story/arcs/index.ts');
   const keys = ['ananya', 'meera', 'devika', 'isha-shetty', 'kabir-shetty', 'kiran-shetty', 'deepa-shetty', 'rohan-nayak', 'tara-nayak', 'sandeep-nayak', 'kavitha-nayak', 'lakshmi', 'raghav', 'nandini', 'arjun', 'ajja', 'ajji'];
   const allRelationships = Object.fromEntries(keys.map(key => [key, { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 }]));
+  const c242 = arcs.getCharacterArcEvent('MONDAY', 'MORNING', 'shetty-home', [], allRelationships, 3);
+  assert.ok(c242);
+  assert.equal(c242.id, 'c2-42-deepa-shade-and-privacy');
   const c244 = arcs.getCharacterArcEvent('MONDAY', 'EVENING', 'shetty-home', [], allRelationships, 3);
   assert.ok(c244);
   assert.equal(c244.id, 'c2-44-kiran-professional-boundary');
