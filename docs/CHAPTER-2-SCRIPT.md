@@ -5639,9 +5639,9 @@ She carries the notebook inside. The conversation has not become a biology lesso
 **Provisional window:** Sunday 28 June, evening, after the first follow-through.
 **Location:** Town square.  
 **Cast:** Candy; Ananya, Meera, Devika and Deepa only if each is already known and naturally present. No one is summoned to complete the group.  
-**Mainline role:** Give the shared-space story a proportionate conclusion after another week of ordinary use. The residents decide what to retain for now, but do not declare the square permanently finished or assign ongoing duties.
+**Mainline role:** Give the shared-space story a proportionate conclusion after the first follow-through and a day of ordinary use. The residents decide what to retain for now, but do not declare the square permanently finished or assign ongoing duties.
 
-The square has had another week to settle around the temporary arrangement. The notice remains temporary, the bench is still available to anyone who wants to sit, and the open patch remains available for passing, pausing or play. Nothing looks newly built or permanently fixed.
+The square has had a day of ordinary use around the temporary arrangement. The notice remains temporary, the bench is still available to anyone who wants to sit, and the open patch remains available for passing, pausing or play. Nothing looks newly built or permanently fixed.
 
 I approach the noticeboard. The temporary arrangement is visible from the path, whether anyone is there to discuss it or not. If Ananya is known and present, she has the two layout sketches folded in her notebook. If Meera is known and present, she has a small set of photographs from different days, all framed around the space rather than the people using it. If Devika is known and present, she has the latest wording of the temporary note. The material that is present is useful, but none of it provides a finished answer.
 
@@ -5658,7 +5658,7 @@ A person arrives from the lane, reads the note and walks towards the shop. Anoth
 - **If the bench was moved slightly:** The bench has shifted slightly. The change opens room near the turn, though the seat receives less shade at this hour.
 - **If the notice was improved:** The bench remains in its original position. The notice is easier to read from the green-path approach.
 - **If the open patch was preserved:** The open area remains free of furniture and permanent markings. People pass through, pause and play there at different times.
-- **If the residents waited for more observations:** The arrangement remains unchanged after the extra week of observation. No physical adjustment was made.
+- **If the residents waited for more observations:** The arrangement remains unchanged after the first follow-through period. No physical adjustment was made.
 
 **Author-only fallback:**
 
@@ -5715,7 +5715,7 @@ The residents leave separately; one heads towards the market lane while another 
 - **Bench moved:** The resident notes that the small shift opened room near the turn but reduced the shade over the seat at this hour.
 - **Notice improved:** The resident says the bench stayed where it was and the notice is now easier to read from the green-path approach.
 - **Open patch preserved:** The resident says the open area remains unassigned and continues to serve people passing through or stopping briefly.
-- **Waited for more observations:** The resident says the arrangement stayed unchanged during the extra week and remains temporary.
+- **Waited for more observations:** The resident says the arrangement stayed unchanged through the first follow-through and remains temporary.
 
 **Author-only fallback:**
 
