@@ -401,6 +401,9 @@ test('C2-28 afternoon is the four-outcome mainline choice with safe morning fall
   assert.equal(attended.completeFlag, 'c2-28-complete');
   assert.equal(attended.requiresCharacterPresence, false);
   assert.match(attended.text, /I remember the morning walk with Meera/);
+  assert.equal(attended.text.split('“So they’re still trying it?”').length - 1, 1);
+  assert.equal(attended.text.split('I say that is how I understand it.').length - 1, 1);
+  assert.equal(attended.text.split('“If they’re still comparing things, what do you think the residents should try next?”').length - 1, 1);
   assert.equal(attended.choices.length, 4);
 
   const expected = [
