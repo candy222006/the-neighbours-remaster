@@ -91,11 +91,11 @@ export function getKabirMainlineEvent(
   flags: string[],
   week: number
 ): CharacterArcEvent | null {
-  // C2-78 is deferred post-chapter material; V1 closes after Sunday 28 June.
+  // C2-78 is retained in V1 on Saturday 27 June; no week-four continuation is allowed.
   if (week >= 4) return null;
   const key: YouthKey = 'kabir-shetty';
   if (
-    week === 4 &&
+    week === 3 &&
     day === 'SATURDAY' &&
     period === 'AFTERNOON' &&
     locationId === 'shetty-home' &&
