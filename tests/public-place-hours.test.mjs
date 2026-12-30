@@ -85,18 +85,18 @@ test('homes and open-air destinations do not inherit shop opening hours', () => 
 
 test('the town map labels public businesses and prevents entering them while closed in free-roam', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  assert.match(main, /const openNow = isPublicPlaceOpenAtWorldTime\(place\.id, period\)/);
-  assert.match(main, /state\.mode === 'free-roam' \? isPublicPlaceOpenAtWorldTime\(location\.id, currentWorldPeriod\(state\.world\)\) : null/);
-  assert.match(main, /state\.mode === 'free-roam' \? isPublicPlaceOpenAtWorldTime\(selected\.id, currentWorldPeriod\(state\.world\)\) : null/);
+  assert.match(main, /const openNow = isPublicPlaceOpen\(place\.id, period\)/);
+  assert.match(main, /state\.mode === 'free-roam' \? isPublicPlaceOpen\(location\.id, currentWorldPeriod\(state\.world\)\) : null/);
+  assert.match(main, /state\.mode === 'free-roam' \? isPublicPlaceOpen\(selected\.id, currentWorldPeriod\(state\.world\)\) : null/);
   assert.match(main, /visitButton\.disabled = !canVisitMarket \|\| closedNow/);
   assert.match(main, /result\.activity\.id === 'visit-store'.*visited-provision/);
   assert.match(main, /state\.flags\.includes\('visited-provision'\) \|\| state\.beatId === 'tuesday-shop'/);
   assert.match(main, /CLOSED RIGHT NOW · COME BACK LATER/);
-  assert.match(main, /function isPublicPlaceOpenAtWorldTime\([\s\S]*?const regularHours = isPublicPlaceOpen\(locationId, period\)/);
+  assert.match(main, /function isPublicPlaceOpen\([\s\S]*?const regularHours = isRegularPublicPlaceOpen\(locationId, period\)/);
   assert.match(main, /hasFestivalOpeningOverride\(locationId, period, state\.world\.dayIndex\)/);
-  assert.equal((main.match(/isPublicPlaceOpen\(/g) ?? []).length, 1,
-    'all UI entry points must use the shared event-aware availability helper');
-  assert.match(main, /const festivalPlaceOpen = isPublicPlaceOpenAtWorldTime\(festival\.locationId, period\)/);
+  assert.equal((main.match(/isRegularPublicPlaceOpen\(/g) ?? []).length, 1,
+    'the base business-hours resolver is called only by the shared event-aware wrapper');
+  assert.match(main, /const festivalPlaceOpen = isPublicPlaceOpen\(festival\.locationId, period\)/);
   assert.match(main, /festivalAction\.disabled = alreadyVisited \|\| festivalPlaceOpen === false/);
-  assert.match(main, /isPublicPlaceOpenAtWorldTime\(festival\.locationId, currentWorldPeriod\(state\.world\)\) === false/);
+  assert.match(main, /isPublicPlaceOpen\(festival\.locationId, currentWorldPeriod\(state\.world\)\) === false/);
 });
