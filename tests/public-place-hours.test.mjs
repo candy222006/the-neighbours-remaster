@@ -100,4 +100,7 @@ test('the town map labels public businesses and prevents entering them while clo
   assert.match(main, /result\.activity\.id === 'visit-store'.*visited-provision/);
   assert.match(main, /state\.flags\.includes\('visited-provision'\) \|\| state\.beatId === 'tuesday-shop'/);
   assert.match(main, /CLOSED RIGHT NOW · COME BACK LATER/);
+  assert.match(main, /const festivalPlaceOpen = isPublicPlaceOpen\(festival\.locationId, period, state\.world\.dayIndex\)/);
+  assert.match(main, /festivalAction\.disabled = alreadyVisited \|\| festivalPlaceOpen === false/);
+  assert.match(main, /isPublicPlaceOpen\(festival\.locationId, currentWorldPeriod\(state\.world\), state\.world\.dayIndex\) === false/);
 });
