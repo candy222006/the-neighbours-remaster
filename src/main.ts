@@ -5114,7 +5114,7 @@ function renderComputerDesktop(): void {
     { id: 'spreadsheets', title: 'SPREADSHEETS', detail: 'Tables, plans and calculations', icon: '▦' },
     { id: 'email', title: 'EMAIL', detail: getComputerEmails(state.flags).filter(email => email.folder === 'inbox' && email.unread).length + ' unread · local mailbox', icon: '✉' },
     { id: 'harbour', title: 'HARBOUR DAYS', detail: 'Run a little seaside business', icon: '⚓' },
-    { id: 'arcade', title: 'ARCADE', detail: 'Last Stand · offline survival arena', icon: '⚔' },
+    { id: 'arcade', title: 'ARCADE', detail: 'Tidebound Trail · computer adventure', icon: '⚔' },
     { id: 'learning', title: 'LEARNING', detail: 'Offline courses and practical skills', icon: '⌑' }
   ] as const;
   for (const app of apps) {
