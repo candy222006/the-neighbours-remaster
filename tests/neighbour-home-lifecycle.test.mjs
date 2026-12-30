@@ -5,16 +5,21 @@ import { readFile } from 'node:fs/promises';
 const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
 
 test('every home-exploration dismissal ends the visit before closing the panel', () => {
+  const closeHelperStart = main.indexOf('function closeModalSurface(modal: HTMLElement): void');
+  const closeHelperEnd = main.indexOf('\nfunction handleAndroidBack()', closeHelperStart);
+  const closeHelper = main.slice(closeHelperStart, closeHelperEnd);
+  assert.match(closeHelper, /modal\.id === 'home-exploration-modal' && activeNeighbourVisit\) leaveNeighbourHomeVisit\(\)/);
+  assert.match(closeHelper, /modal\.hidden = true/);
+
   const closeHandler = main.slice(main.indexOf("document.querySelectorAll<HTMLButtonElement>('[data-close]')"), main.indexOf("document.querySelectorAll<HTMLElement>('.modal')"));
-  assert.match(closeHandler, /button\.dataset\.close === 'home-exploration-modal' && activeNeighbourVisit\) leaveNeighbourHomeVisit\(\)/);
+  assert.match(closeHandler, /closeModalSurface\(modal\)/);
 
   const backdropHandler = main.slice(main.indexOf("document.querySelectorAll<HTMLElement>('.modal')"), main.indexOf("document.addEventListener('keydown'"));
-  assert.match(backdropHandler, /modal\.id === 'home-exploration-modal' && activeNeighbourVisit\) leaveNeighbourHomeVisit\(\)/);
+  assert.match(backdropHandler, /event\.target === modal\) closeModalSurface\(modal\)/);
 
-  const escapeHandler = main.slice(main.indexOf("document.addEventListener('keydown'"), main.indexOf('loadUserSettings();'));
-  assert.match(escapeHandler, /openModal\.id === 'home-exploration-modal' && activeNeighbourVisit\) leaveNeighbourHomeVisit\(\)/);
+  const escapeHandler = main.slice(main.indexOf('function handleAndroidBack(): string'), main.indexOf('nativeRuntimeWindow.__handleAndroidBack'));
+  assert.match(escapeHandler, /closeModalSurface\(openModal\)/);
 });
-
 test('leaving a neighbour home clears the active visit and returns to the lane before saving', () => {
   const leaveStart = main.indexOf('function leaveNeighbourHomeVisit(): void');
   const leaveEnd = main.indexOf('\n}\n', leaveStart) + 3;
