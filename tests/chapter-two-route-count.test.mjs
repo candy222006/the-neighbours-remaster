@@ -16,7 +16,8 @@ test("C2-26 and C2-32 are dedicated connections, not remaining screenplay-only e
   assert.match(matrix, /\| C2-26 — A game without a host \| \`c2-26-rohan-game-without-host\`/);
   assert.match(matrix, /\| C2-32 — The hour when nobody stops \| \`c2-32-grandparents-evening\`/);
   assert.match(matrix, /remaining \*\*39 required mainline entries\*\*/);
-  assert.doesNotMatch(matrix, /remaining \*\*39 required mainline entries\*\*[^\\n]*C2-26|remaining \*\*39 required mainline entries\*\*[^\\n]*C2-32/);
+  assert.doesNotMatch(matrix, /remaining \\*\\*39 required mainline entries\\*\\*.*C2-26/);
+  assert.doesNotMatch(matrix, /remaining \\*\\*39 required mainline entries\\*\\*.*C2-32/);
 });
 
 test("C2-53 route matrix maps to the personal work-boundary scene, not the old exception event", () => {
