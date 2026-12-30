@@ -114,7 +114,7 @@ test("C2-24 keeps the after-school children unnamed and their game their own", (
   assert.equal(event.requiresCharacterPresence, false);
   assert.match(event.text, /The children are not following a plan/);
   assert.match(event.text, /The game has changed because another child wanted to join/);
-  assert.match(event.text, /not a lesson about inclusion/);
+  assert.match(event.text, /not become a lesson about inclusion/);
   assert.equal(event.choices.length, 1);
   assert.equal(get("WEDNESDAY", "AFTERNOON", "square", ["c2-24-complete"], 3), null);
 });
