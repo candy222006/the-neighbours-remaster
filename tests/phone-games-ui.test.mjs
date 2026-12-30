@@ -50,7 +50,8 @@ test('Harbour Days remains a computer-only management app', () => {
   const start = main.indexOf('function renderPhoneGames');
   const end = main.indexOf('function renderPhone(): void', start);
   const games = main.slice(start, end);
-  assert.match(main, /function renderComputerHarbour\(container: HTMLElement, surface: 'computer' \| 'phone' = 'computer'\)/);
+  assert.doesNotMatch(games, /Harbour Days|renderComputerHarbour/);
+  assert.match(main, /function renderComputerHarbour\(container: HTMLElement\): void/);
   assert.match(main, /else if \(activeComputerApp === 'harbour'\) renderComputerHarbour\(content\)/);
 });
 
