@@ -209,9 +209,14 @@ test('C2-60 is Isha’s four-choice coursework scene with Isha and Deepa first-m
     null,
     'the optional print test must not compete with C2-60'
   );
-  assert.ok(
+  assert.equal(
     youth.getIshaChapterTwoEvent('TUESDAY', 'AFTERNOON', 'shetty-home', ['isha-arc-3-complete'], 3),
-    'the optional print test remains available on its separate Tuesday window'
+    null,
+    'the optional print test no longer competes with Isha’s final Tuesday arc stage'
+  );
+  assert.ok(
+    youth.getIshaChapterTwoEvent('SATURDAY', 'MORNING', 'shetty-home', ['isha-arc-3-complete'], 4),
+    'the optional print test is available in the later Saturday window'
   );
 
   const arcs = await loadModuleGraph('src/story/arcs/index.ts');
