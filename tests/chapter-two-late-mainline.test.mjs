@@ -414,3 +414,84 @@ test('C2-83 uses Meera’s existing Wednesday-evening home schedule and has miss
   assert.match(main, /c2-83-missed/);
   assert.match(close, /c2-83-complete/);
 });
+
+
+test('C2-79 preserves the café fallback, known-neighbour gate and existing discovery flags', async () => {
+  const story = await loadModule('src/story/chapter-two-late-mainline.ts');
+  const fallback = story.getChapterTwoCafeTableMomentEvent(20, 0, 'cafe', [], ['nikhil-cafe-owner']);
+  assert.ok(fallback);
+  assert.equal(fallback.id, 'c2-79-a-table-between-errands');
+  assert.equal(fallback.completeFlag, 'c2-79-complete');
+  assert.equal(fallback.choices[0].flag, 'cafe-talked-to-nikhil');
+  assert.deepEqual(fallback.completionFlags, ['visited-cafe']);
+  assert.match(fallback.text, /I'm Nikhil. I run the café/);
+  assert.doesNotMatch(fallback.text, /Ananya comes in|Meera arrives|Devika arrives/);
+  assert.match(fallback.text, /The morning has been pleasant/);
+  const known = story.getChapterTwoCafeTableMomentEvent(20, 0, 'cafe', ['cafe-talked-to-nikhil'], ['nikhil-cafe-owner']);
+  assert.ok(known);
+  assert.match(known.text, /NIKHIL: Same table\?/);
+  assert.doesNotMatch(known.text, /I'm Nikhil/);
+  const group = story.getChapterTwoCafeTableMomentEvent(20, 0, 'cafe', ['met-ananya','met-meera','met-devika'], ['nikhil-cafe-owner','ananya','meera','devika']);
+  assert.ok(group);
+  assert.match(group.text, /Ananya comes in/);
+  assert.match(group.text, /Meera arrives/);
+  assert.match(group.text, /Devika arrives/);
+  assert.match(group.text, /What have they been building\?/);
+  const familiarBridge = story.getChapterTwoCafeTableMomentEvent(20, 0, 'cafe', ['met-ananya','met-meera','met-devika','c2-46-complete'], ['nikhil-cafe-owner','ananya','meera','devika']);
+  assert.match(familiarBridge.text, /another engineering project/);
+  assert.equal(story.getChapterTwoCafeTableMomentEvent(20, 1, 'cafe', [], ['nikhil-cafe-owner']), null);
+  assert.equal(story.getChapterTwoCafeTableMomentEvent(20, 0, 'cafe', [], []), null);
+});
+
+test('C2-79 completion applies café discovery, Nikhil acquaintance and scene completion without duplicates', async () => {
+  const story = await loadModule('src/story/chapter-two-late-mainline.ts');
+  const event = story.getChapterTwoCafeTableMomentEvent(20, 0, 'cafe', [], ['nikhil-cafe-owner']);
+  const activities = await loadModule('src/world/personal-activities.ts');
+  const flags = ['visited-cafe'];
+  activities.applyPersonalActivityCompletionFlags(flags, event, event.choices[0]);
+  assert.deepEqual(new Set(flags), new Set(['visited-cafe','cafe-talked-to-nikhil','c2-79-complete']));
+});
+
+test('C2-79 matches Nikhil’s existing Sunday-morning café schedule and has missed/callback gates', async () => {
+  const world = await loadModuleGraph('src/world/daily-loop.ts');
+  const people = world.peopleAt('SUNDAY', 'MORNING', 'cafe', [], 20);
+  assert.ok(people.some(person => person.id === 'nikhil-cafe-owner' && person.status === 'around'));
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const close = await readFile(new URL('../src/story/chapter-two-close.ts', import.meta.url), 'utf8');
+  assert.match(main, /c2-79-missed/);
+  assert.match(close, /c2-79-complete/);
+});
+
+test('C2-82 requires both grandparents at home after the evening window and conditionally recalls Lake Lights', async () => {
+  const story = await loadModule('src/story/chapter-two-late-mainline.ts');
+  const missedLake = story.getChapterTwoVerandaFamilyPauseEvent(20, 3, 'home', [], ['ajja','ajji']);
+  assert.ok(missedLake);
+  assert.equal(missedLake.id, 'c2-82-the-evening-that-stays-ordinary');
+  assert.equal(missedLake.completeFlag, 'c2-82-complete');
+  assert.doesNotMatch(missedLake.text, /crowd thinned|lake evening/);
+  const attendedLake = story.getChapterTwoVerandaFamilyPauseEvent(20, 3, 'home', ['c2-67-complete'], ['ajja','ajji']);
+  assert.match(attendedLake.text, /crowd thinned/);
+  assert.match(attendedLake.text, /longer path/);
+  assert.equal(story.getChapterTwoVerandaFamilyPauseEvent(20, 3, 'home', [], ['ajja']), null);
+  assert.equal(story.getChapterTwoVerandaFamilyPauseEvent(20, 2, 'home', [], ['ajja','ajji']), null);
+});
+
+test('C2-82 uses the existing Sunday-night home schedule and does not advance the period', async () => {
+  const world = await loadModuleGraph('src/world/daily-loop.ts');
+  const people = world.peopleAt('SUNDAY', 'NIGHT', 'home', [], 20);
+  assert.ok(people.some(person => person.id === 'ajja'));
+  assert.ok(people.some(person => person.id === 'ajji'));
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const close = await readFile(new URL('../src/story/chapter-two-close.ts', import.meta.url), 'utf8');
+  assert.match(main, /openPersonalActivity\(chapterTwoVerandaFamilyPause, false\)/);
+  assert.match(main, /c2-82-missed/);
+  assert.match(close, /c2-82-complete/);
+});
+
+test('C2-84 final book scene cannot precede the Sunday-night family pause', async () => {
+  const final = await loadModule('src/story/chapter-two-final-scene.ts');
+  assert.equal(final.getChapterTwoFinalSceneEvent(20, 3, 'home', []), null);
+  const event = final.getChapterTwoFinalSceneEvent(20, 3, 'home', ['c2-82-complete']);
+  assert.ok(event);
+  assert.equal(event.id, 'c2-84-book-on-shelf');
+});

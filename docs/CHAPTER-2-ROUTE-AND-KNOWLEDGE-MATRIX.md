@@ -1,6 +1,6 @@
 ## Latest runtime crosswalk — Chapter Two scene connections — 30 December 2026
 
-The following numbered screenplay entries are now connected to scheduled runtime events: **C2-15, C2-16, C2-17, C2-19, C2-21, C2-22, C2-23, C2-24, C2-25, C2-26, C2-28, C2-29, C2-32, C2-36, C2-37, C2-42, C2-43, C2-44, C2-45, C2-46, C2-47, C2-48, C2-51, C2-49, C2-50, C2-52, C2-53, C2-54, C2-55, C2-56, C2-58, C2-59, C2-57, C2-60, C2-61 and C2-67, C2-69, C2-70, C2-73, C2-74, C2-75, C2-76, C2-77, C2-80, C2-81 and C2-83**.
+The following numbered screenplay entries are now connected to scheduled runtime events: **C2-15, C2-16, C2-17, C2-19, C2-21, C2-22, C2-23, C2-24, C2-25, C2-26, C2-28, C2-29, C2-32, C2-36, C2-37, C2-42, C2-43, C2-44, C2-45, C2-46, C2-47, C2-48, C2-51, C2-49, C2-50, C2-52, C2-53, C2-54, C2-55, C2-56, C2-58, C2-59, C2-57, C2-60, C2-61 and C2-67, C2-69, C2-70, C2-73, C2-74, C2-75, C2-76, C2-77, C2-79, C2-80, C2-81, C2-82, C2-83 and C2-84**.
 
 - C2-15, C2-16, C2-17, C2-19, C2-22, C2-23, C2-24, C2-25, C2-29, C2-32, C2-36 and C2-48 resolve through `getChapterTwoEarlyMainlineEvent`.
 - C2-37 resolves through `getChapterTwoTaraMainlineEvent`, after resident arcs and C2-13 callbacks. This preserves the order: unfinished Tara arc first, then the one-shot C2-13 callback, then the separate C2-37 mainline scene. C2-37 does not set `tara-arc-1-complete` and does not replace the optional Tara arc.
@@ -333,7 +333,7 @@ Additional thematic parallels remain separate from the numbered mainline: `c2-ka
 
 ### Screenplay-only mainline candidates
 
-The remaining **2 required mainline entries** not yet connected to their dedicated numbered runtime scenes are C2-79 and C2-82. Some topics already have optional runtime arc counterparts under different event IDs and availability windows; see the crosswalk below. A related runtime event does not mean the screenplay scene has been integrated verbatim or become mandatory. Their date windows are intended production anchors, not proof that a player can currently encounter the numbered scene.
+No required numbered mainline entries remain unconnected to dedicated runtime scenes. This is a source-inventory milestone only; route accessibility and full chapter verification remain separate gates. Some topics already have optional runtime arc counterparts under different event IDs and availability windows; see the crosswalk below. A related runtime event does not mean the screenplay scene has been integrated verbatim or become mandatory. Their date windows are intended production anchors, not proof that a player can currently encounter the numbered scene.
 
 C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-path morning segment. It now advances Kabir's model from the road-turn decision in C2-20 to a separate bus-stop/access decision; if C2-20 was missed, it gives only a brief recovery. It is not an additional mandatory stop.
 
@@ -1151,3 +1151,12 @@ C2-81 is available Friday 26 June evening at the Nayak home when Sandeep's exist
 ## C2-83 Meera's private photo-essay follow-through runtime integration — 30 December 2026
 
 C2-83 is returned after Meera's existing Chapter Two photo-essay event in the resolver. It requires both `met-meera` and `c2-meera-photo-essay-complete`, plus Meera's scheduled Wednesday-evening home presence. If the photo-essay event is still pending, it retains priority; if either prerequisite is absent, C2-83 and its callback are omitted. The scene creates no publication milestone or editorial role for Candy.
+
+
+## C2-79 Corner Café social pause runtime integration — 30 December 2026
+
+C2-79 is available Sunday 28 June morning at Corner Café while Nikhil is already scheduled behind the counter. The café visit and closing reflection remain available with Nikhil alone; the Ananya/Meera/Devika exchange appears only if all three are already known and naturally present. The earlier paper-bridge callback is replaced only when both C2-46 and C2-77 were missed. Completion sets the existing `visited-cafe` and `cafe-talked-to-nikhil` flags alongside `c2-79-complete`; no new Nikhil-specific flag or recurring gathering is created.
+
+## C2-82 Sunday-night family pause and C2-84 sequence — 30 December 2026
+
+C2-82 is available only at the grandparents' home during the Sunday-night period, after the ordinary Sunday-evening household window, and only while both Ajja and Ajji are scheduled there. It does not advance time. Its Lake Lights callback is attendance-gated. C2-84 is now gated behind `c2-82-complete`, ensuring the veranda conversation precedes the final book-on-shelf scene in the same night. If C2-82 is missed by leaving the night period, C2-84 is not offered later as though the sequence occurred.

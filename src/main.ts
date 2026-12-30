@@ -19,7 +19,7 @@ import { getChapterTwoCloseEvent } from './story/chapter-two-close';
 import { getChapterTwoFinalSceneEvent } from './story/chapter-two-final-scene';
 import { getChapterTwoFamilyMidpointEvent } from './story/chapter-two-family-midpoint';
 import { getChapterTwoFamilyEveningEvent, getChapterTwoFirstFollowThroughEvent, getChapterTwoTrialConclusionEvent } from './story/chapter-two-shared-space-followthrough';
-import { getChapterTwoAppaCallEvent, getChapterTwoIshaVersionEvent, getChapterTwoLaneWithoutLightsEvent, getChapterTwoNandiniSampleLessonEvent, getChapterTwoShankarConversationEvent, getChapterTwoAjjiKitchenMomentEvent, getChapterTwoSahanaLabelEvent, getChapterTwoAnanyaBridgeFollowThroughEvent, getChapterTwoSandeepDeliveryConversationEvent } from './story/chapter-two-late-mainline';
+import { getChapterTwoAppaCallEvent, getChapterTwoIshaVersionEvent, getChapterTwoLaneWithoutLightsEvent, getChapterTwoNandiniSampleLessonEvent, getChapterTwoShankarConversationEvent, getChapterTwoAjjiKitchenMomentEvent, getChapterTwoSahanaLabelEvent, getChapterTwoAnanyaBridgeFollowThroughEvent, getChapterTwoSandeepDeliveryConversationEvent, getChapterTwoCafeTableMomentEvent, getChapterTwoVerandaFamilyPauseEvent } from './story/chapter-two-late-mainline';
 import { getFamilyCallArcEvent } from './story/arcs/family';
 import { getFamilyCheckIns, type FamilyCheckIn, type FamilyCheckInCharacter } from './story/family-checkins';
 import { getDailySocialExchange } from './world/social-dialogue';
@@ -2850,6 +2850,25 @@ function renderDailyLife(): void {
   }
   if (
     state.mode === 'free-roam' &&
+    state.world.dayIndex >= 20 &&
+    (state.world.dayIndex > 20 || state.world.periodIndex > 0) &&
+    !state.flags.includes('c2-79-complete') &&
+    !state.flags.includes('c2-79-missed')
+  ) {
+    state.flags.push('c2-79-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex > 20 &&
+    !state.flags.includes('c2-82-complete') &&
+    !state.flags.includes('c2-82-missed')
+  ) {
+    state.flags.push('c2-82-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
     state.world.dayIndex >= 16 &&
     (state.world.dayIndex > 16 || state.world.periodIndex > 2) &&
     !state.flags.includes('c2-83-complete') &&
@@ -3096,6 +3115,29 @@ function renderDailyLife(): void {
     activities.append(button);
   }
 
+
+  const chapterTwoVerandaFamilyPause = getChapterTwoVerandaFamilyPauseEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags,
+    localPeople.map(person => person.id)
+  );
+  if (chapterTwoVerandaFamilyPause) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoVerandaFamilyPause.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'An ordinary Sunday-night conversation with Ajja and Ajji.';
+    const cost = document.createElement('small');
+    cost.textContent = 'DOES NOT ADVANCE TIME';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoVerandaFamilyPause, false));
+    activities.append(storyButton);
+  }
+
   const chapterTwoFinalScene = getChapterTwoFinalSceneEvent(
     state.world.dayIndex,
     state.world.periodIndex,
@@ -3165,6 +3207,29 @@ function renderDailyLife(): void {
     activities.append(storyButton);
   }
 
+
+
+  const chapterTwoCafeTableMoment = getChapterTwoCafeTableMomentEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags,
+    localPeople.filter(person => person.status === 'around').map(person => person.id)
+  );
+  if (chapterTwoCafeTableMoment) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoCafeTableMoment.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'A quiet café pause between errands.';
+    const cost = document.createElement('small');
+    cost.textContent = 'USES THIS PART OF THE DAY';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoCafeTableMoment));
+    activities.append(storyButton);
+  }
 
   const chapterTwoSandeepConversation = getChapterTwoSandeepDeliveryConversationEvent(
     state.world.dayIndex,

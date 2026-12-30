@@ -31,6 +31,13 @@ function sharedSpaceReflection(flags: string[]): string {
 function personalCallbacks(flags: string[]): string[] {
   const notes: string[] = [];
 
+  if (has(flags, 'c2-79-complete')) {
+    notes.push('If I spent the morning at Corner Café, I remember taking a quiet pause between errands. Nikhil let me settle without turning the visit into an appointment or asking me to join a plan. The café carried on around me, and I left with no new obligation.');
+  }
+  if (has(flags, 'c2-82-complete')) {
+    notes.push('If I sat with Ajja and Ajji on the last Sunday evening, I remember that nobody treated it as a farewell. They had their own plans for Monday, and I could enjoy being there without promising when I would return.');
+  }
+
   if (has(flags, 'c2-80-complete')) {
     notes.push('Kiran showed me that the paving report had been acknowledged, but no inspection or repair had been promised. He left responsibility with the people handling the report.');
   }

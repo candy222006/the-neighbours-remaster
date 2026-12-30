@@ -9,6 +9,7 @@ export type PersonalActivityEvent = {
   title: string;
   category?: 'personal' | 'activity' | 'festival';
   completeFlag?: string;
+  completionFlags?: string[];
   text: string;
   choices: PersonalActivityChoice[];
 };
@@ -179,9 +180,12 @@ export function getPersonalActivityEvent(activityId: string): PersonalActivityEv
 /** Apply a personal activity's selected and completion flags exactly once. */
 export function applyPersonalActivityCompletionFlags(
   flags: string[],
-  event: Pick<PersonalActivityEvent, 'completeFlag'>,
+  event: Pick<PersonalActivityEvent, 'completeFlag' | 'completionFlags'>,
   choice: Pick<PersonalActivityChoice, 'flag'>
 ): void {
   if (!flags.includes(choice.flag)) flags.push(choice.flag);
   if (event.completeFlag && !flags.includes(event.completeFlag)) flags.push(event.completeFlag);
+  for (const flag of event.completionFlags ?? []) {
+    if (!flags.includes(flag)) flags.push(flag);
+  }
 }

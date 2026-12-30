@@ -19,6 +19,7 @@ export function getChapterTwoFinalSceneEvent(
     dayIndex !== 20 ||
     periodIndex !== 3 ||
     locationId !== 'home' ||
+    !has(flags, 'c2-82-complete') ||
     has(flags, 'c2-84-complete') ||
     has(flags, 'chapter-two-complete')
   ) return null;
