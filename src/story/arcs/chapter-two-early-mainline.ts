@@ -113,6 +113,7 @@ export function getChapterTwoEarlyMainlineEvent(
         "It shows one paving stone near the edge of the square. The angle is close enough to show that the surface is uneven, but it does not show what lies beneath it.",
         "“Someone sent this because the stone looks loose. They want to know whether it needs fixing.”",
         "He turns the phone towards me, then puts it down.",
+        c244Callback,
         "“What can we actually say from this picture?”",
         "I look again. The edge of the paving stone is raised slightly. The surrounding surface is partly visible, but the photograph is close and cuts off the rest of the path.",
         "“The stone looks uneven near the edge. That's all I can tell.”",
