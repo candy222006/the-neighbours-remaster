@@ -367,5 +367,5 @@ Hand off the Phase 3 candidate sequence #415–#419 to Avi for review. Reconcile
 - Exact head: 32c0eea882df7e1fac2c5b869d0dd714be75f909
 - Scope: map every daily activity performed inside a public destination to that destination's visit ledger; include all three paid boathouse trips; call the visit helper in the boat-trip branch only after successful payment. Same-day/period deduplication remains the source of truth.
 - Changed files: src/main.ts and tests/public-place-visits.test.mjs.
-- Verify run #52801487830 is in progress. Do not claim it passed until GitHub reports success.
+- Verify run #52801487830 passed: 879 tests, 0 failures; story graph lint, asset manifest, story/relationship validation, TypeScript, production build and production-bundle isolation all passed.
 - This candidate does not overlap the save-retention file changes in #416/#419. It can be reviewed before those candidates.
