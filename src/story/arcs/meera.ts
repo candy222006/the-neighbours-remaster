@@ -117,6 +117,42 @@ export function getMeeraMainlineConsentEvent(
   };
 }
 
+
+export function getMeeraMainlineConsentMissedEvent(
+  day: WorldDay,
+  period: WorldPeriod,
+  locationId: LocationId,
+  flags: string[],
+  week: number
+): CharacterArcEvent | null {
+  const has = (flag: string) => flags.includes(flag);
+  const windowPassed = week > 3 || (
+    week === 3 && (
+      (day === 'FRIDAY' && period !== 'MORNING') ||
+      day === 'SATURDAY' ||
+      day === 'SUNDAY'
+    )
+  );
+  if (!windowPassed || has('c2-47-complete') || has('c2-47-missed') || has('chapter-two-complete')) {
+    return null;
+  }
+  return {
+    id: 'c2-47-meera-photo-consent-missed',
+    character: 'meera',
+    speaker: 'Narration',
+    title: 'A photograph kept private',
+    locationId,
+    completeFlag: 'c2-47-missed',
+    requiresCharacterPresence: false,
+    text: 'I did not catch Meera during her green-path walk. I cannot treat the missed conversation as permission. The uncertain photograph stays private for now; the two empty-space images can document the temporary layout without claiming what residents thought.',
+    choices: continuation('The consent decision remains Meera’s. The safe default is privacy, not assumed approval.', [
+      { flag: 'c2-47-private-folder' },
+      { flag: 'meera-arc-privacy-first' },
+      { flag: 'meera-arc-2-complete' }
+    ])
+  };
+}
+
 export function getMeeraChapterTwoEvent(
   day: WorldDay,
   period: WorldPeriod,
