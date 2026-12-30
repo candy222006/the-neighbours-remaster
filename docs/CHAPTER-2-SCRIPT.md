@@ -189,7 +189,7 @@ The dates below are intended anchors. During implementation, availability window
 | Sat 27 Jun, afternoon | C2-12 — A week on the ground | Existing trial anchor; retain all four participation outcomes. |
 | Sat 27 Jun, evening | C2-73 — The sample lesson | Nandini evaluates a real course sample and keeps the decision hers. |
 | Sat 27 Jun, evening | C2-37 — The hour after the first try | Tara and Candy discuss one modest observation after rehearsal and Tara's decision to stop revising alone. |
-| Sun 28 Jun, morning | C2-28 — Quiet-view segment, or optional C2-41 — The road Kabir wants to keep | Green-path route may include Meera; Shetty-home alternative gives Deepa and Kabir a child-led household scene. Both complete within the morning period. |
+| Sun 28 Jun, morning | C2-28 — Quiet-view segment, or optional C2-41 — The path to the stop | Green-path route may include Meera; Shetty-home alternative gives Deepa and Kabir a child-led household scene. Both complete within the morning period. |
 | Sun 28 Jun, morning | C2-79 — A table between errands | A café visit; the full neighbour exchange occurs only if all three women are known and present. |
 | Sun 28 Jun, afternoon | C2-28 — Busy-view segment | Candy's independent square visit can run even if the morning segment was missed; a noticeboard note supplies a truthful recap. |
 | Sun 28 Jun, afternoon (evening if C2-28 missed) | C2-66 — The first follow-through | If C2-28 was attended, show only its selected limited next step; if missed, show the neutral current-state path without assigning an outcome. Keep the arrangement temporary and resident-owned. |
@@ -3945,102 +3945,73 @@ The call ends with no new plan. I put the phone down and listen to the house. Aj
 
 **Continuity:** This is a one-time mainline family conversation, separate from the optional multi-stage calls. It does not set any optional call-stage flags, promise a family visit date, or assume Appa joined. Amma and Nandini retain their own independent plans. The later Chapter Four visit remains subject to its established schedule and is not guaranteed by this conversation.
 
-## C2-41 — Where the bus should stop
+## C2-41 — The path to the stop
 
 **Provisional window:** Sunday 28 June, morning; optional alternative to the green-path morning segment of C2-28.  
 **Location:** Shetty home.  
 **Cast:** Deepa and Kabir, both scheduled at home during the morning.  
-**Route role:** Optional household route for players who spend the morning with the Shetty family instead of visiting Meera on the green path. This is a follow-up to Kabir's road work, not a second version of the same road-width problem. It advances his own model by one decision while remaining understandable if C2-20 was missed.
+**Route role:** Optional household route for players who spend the morning with the Shetty family instead of visiting Meera on the green path. This is a later continuation of Kabir's model after the bus-stop card in C2-78, not another decision about where to place the stop. It focuses on how people reach the waiting place while keeping the bus route clear.
 
-**First-meeting recovery:** If Candy has not met Deepa, she introduces herself before joining the conversation: **DEEPA:** I'm Deepa, Isha and Kabir's mother. If Candy has not met Kabir, he introduces himself when he shows the model: **KABIR:** I'm Kabir. This is my town. Set the existing `met-deepa-shetty` and `met-kabir` flags and first-meeting memories only for the unfamiliar residents; do not replay either introduction if that resident is already known. If C2-20 or C2-42 was missed, this scene must still identify the people present without claiming Candy attended the earlier encounter.
+**First-meeting recovery:** If Candy has not met Deepa, she introduces herself before joining the conversation: **DEEPA:** I'm Deepa, Isha and Kabir's mother. If Candy has not met Kabir, he introduces himself when he shows the model: **KABIR:** I'm Kabir. This is my town. Set the existing `met-deepa-shetty` and `met-kabir` flags and first-meeting memories only for unfamiliar residents; do not replay either introduction if that resident is already known. C2-41 is a later recovery opportunity if earlier meetings were missed; it is not a prerequisite for the Saturday C2-78 scene.
 
-Kabir has put the cardboard town back together. The road now turns past the tree without swallowing the open patch. The small paper bus can reach both buildings. A new piece of card sits beside the road, still blank.
+Kabir has put the cardboard town back together. The road bends around the tree, and the paper bus can reach both buildings. A small stop card sits beside the road, still loose rather than glued to the base.
 
-Deepa is sorting a few things on the veranda table. She glances at the model when Kabir moves the bus from one building to the other.
+Deepa is sorting a few things on the veranda table. She glances at the model when Kabir moves one of the paper figures from a building towards the stop.
 
-**DEEPA:** You've left a space beside the road.
+**DEEPA:** You have kept the stop where you can move it.
 
-**KABIR:** The bus needs to stop somewhere.
+**KABIR:** I don't know if people can get there yet.
 
-If Candy saw C2-20, Kabir says the bus can make the turn now and he has started thinking about where it should stop. If Candy missed that scene, Kabir gives a short explanation: he changed the bend so the bus can reach both buildings without taking away the open patch. He does not repeat the earlier test or ask Candy to approve it.
+If Candy attended C2-78, Kabir remembers showing him the loose stop card and says he has been thinking about the figure that could not reach it easily. If Candy missed C2-78, he explains that he made a small card for the bus to stop beside the road, but has not worked out the walking route. Do not imply Candy saw the earlier test.
 
-He places the blank piece beside the road.
+If Candy saw C2-20, the road already turns around the tree and leaves the open patch available. If that scene was missed, Kabir briefly explains that he changed the bend so the bus can reach both buildings without taking the tree's space. He does not repeat the road-width test.
 
-**KABIR:** I thought it could go here. But then the people have to cross the road.
+He places one figure beside the second building and another near the stop.
 
-Deepa asks him to show where the paper figures are coming from. Kabir places two folded figures near the buildings and moves one towards the bus stop. The figure reaches the road, but the bus is in the way.
+**KABIR:** The bus can come here. But this person has to get across the whole town.
 
-**DEEPA:** Is the stop in the wrong place, or does the person need another way to reach it?
+Deepa asks him to show where the person would walk. Kabir lays a narrow strip of card from the building towards the stop. It crosses the bus's turning space.
 
-Kabir looks at the model. He moves the stop closer to the building. The figure can reach it more easily, but the bus now blocks the narrow turn.
+**DEEPA:** What happens if the bus comes through while someone is walking there?
 
-**KABIR:** If I move it here, the bus can't turn properly.
+Kabir moves the bus along the road. It catches the strip and pushes it aside. He tries the strip closer to the tree, but then the figure has to pass through the open patch.
 
-He moves it back.
+**KABIR:** I don't want the road to go through the tree. And I don't want people to walk where the bus turns.
 
-I ask whether the stop has to be beside the road.
+He takes another strip and places it beside the road instead of across it. The figure can follow the edge, but the path ends before it reaches the waiting place.
 
-**KABIR:** The bus has to stop near the road. The people don't have to stand in the road.
+Deepa asks whether the path needs to be straight. Kabir looks at the model and bends the strip around the open patch. The figure can reach the stop without crossing the bus's turning space. He tests it from the other building, then moves the bus through the bend again.
 
-Deepa nods. She asks him to show where someone would wait if they arrived before the bus. Kabir puts one figure near the open patch and another beside the building. He says one person can wait under the tree, but the other may be coming from the far side of the model.
+**KABIR:** It works from here too. The path is longer, but the bus can still turn.
 
-He takes the blank card and holds it over two possible positions.
-
-**DEEPA:** Which place gives them a way to wait without blocking somebody who is walking through?
-
-Kabir does not answer immediately. He moves the figures again. The model is small enough that every change affects something else.
+He checks the open patch. It remains mostly clear, and the tree has not moved. The path is only a strip of card; he can change it if he finds a better route.
 
 **FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
-- **Ask who needs to use it.**  
-  Kabir says the bus is for anyone in his town, not only the people who live near the first building. He moves the stop a little closer to the centre so the two figures do not have to cross the whole model. He still needs to make a path from the second building.
+- **Ask whether the path works for both buildings.**  
+  Kabir tests the figure from each side and notices that one route is still awkward. He shifts the strip slightly and tries again.
+- **Ask what happens when two people arrive together.**  
+  Kabir places a second figure beside the first. They can wait without standing in the road, though he wants to make the waiting space a little wider.
+- **Let him test the route without suggesting a layout.**  
+  Deepa watches as Kabir moves the bus and both figures through the model. He adjusts the strip himself and leaves it loose.
 
-- **Ask where someone can wait without standing in the road.**  
-  Kabir puts the stop near the open patch, then makes a small waiting area beside it. Deepa asks whether that leaves enough room for someone to walk past. He shifts the card until the figures can stand beside the route rather than on it.
+Kabir takes a pencil and marks a small line where the path meets the waiting place. He does not name the stop or glue anything down. The bus route, path and open patch can still change independently.
 
-- **Suggest putting the stop beside the building.**  
-  Kabir tests it. The figure reaches the stop easily, but the bus has to turn too sharply and the other building is harder to reach. He moves it back and says that position solves one problem while creating another.
+**KABIR:** I think people can get there now. I still have to see if the bus can come back the other way.
 
-- **Let Kabir test both places without suggesting one.**  
-  Deepa asks him to move the figures through each version. Kabir tries the route twice, then leaves the card between the two positions while he thinks. He does not need to decide immediately.
-
-Kabir finds a small strip of cardboard and lays it beside the road. It becomes a path from the second building to the waiting area. The figures can reach the stop without crossing the bus's turning space. It is not a finished design, but he can explain why he put the pieces there.
-
-**KABIR:** Now the bus can stop, and people can get there.
-
-Deepa asks whether he wants to label the stop. Kabir says he might, but he has not decided what to call it. He writes a small question mark on the blank card and places it beside the road.
-
-I ask whether the town is finished now.
-
-**KABIR:** No. I still want a bridge. But the bus stop can stay like this for now.
-
-Deepa smiles. She does not tell him that the model is complete or turn the bridge into homework. She says he can leave the pieces where they are as long as they are not in the way of the people using the room. Kabir gathers the loose scraps into a box but leaves the road and bus stop in place.
+Deepa says he can test that another day. She does not turn the unfinished model into homework or ask him to complete it for anyone. Kabir puts the figures beside the model and leaves the path where it is.
 
 He asks whether the model should look exactly like the real town.
 
 **KABIR:** A little. But I can change things.
 
-Deepa says that is the point of making a model. It can borrow ideas from a real place without having to copy every part of it. The model can help Kabir think about where people wait and how they move, but it cannot prove that one arrangement will work for everyone outside.
+Deepa says that is the point of making a model. It can help him think about where people move without proving that one arrangement will work for everyone outside. If Candy mentions the square, she keeps the distinction clear: Kabir's model is his own town, not a vote or a design instruction for the residents.
 
-If Candy mentions the square, Deepa keeps the distinction clear. Kabir's model is his own town. The residents can notice a useful question in it without treating the cardboard as a vote or a design instruction.
+The scene ends with Kabir keeping ownership of the next test. Deepa has helped him think about access without taking over. Candy has joined the conversation without becoming the person who approves the model.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+If the player takes this route instead of C2-28's green-path morning segment, the afternoon C2-28 review remains available. It may include a neutral note that the residents have heard a child's perspective about reaching a waiting place, but it must not claim Kabir's model proves anything about the real square. The scene does not determine the residents' bench decision or create a public maintenance responsibility.
 
-- **Tell Kabir the route is easy to follow now.**  
-  He smiles and says he wants to add the name when he thinks of one. The stop stays where it is for the moment.
-- **Ask what he might build next.**  
-  **KABIR:** Maybe the bridge. Or the road to the other side.  
-  He says he will decide after he has looked at the model again.
-- **Say he can change the stop later if the town grows.**  
-  Kabir nods. He likes that the model does not have to be finished all at once.
-- **Leave him and Deepa to continue.**  
-  Deepa asks whether he wants to keep the blank card or put it away. Kabir leaves it beside the road so he will remember the question.
-
-The scene ends with Kabir keeping ownership of the next decision. Deepa has helped him think through access without taking over. Candy has joined the conversation without becoming the person who approves the model.
-
-If the player takes this route instead of C2-28's green-path morning segment, the afternoon C2-28 review remains available. It may include a neutral note that the residents have heard a child's perspective about waiting space and access, but it must not claim Kabir's model proves anything about the real square. If C2-20 was missed, this scene still stands on its own; if C2-20 was seen, this scene advances from the completed road-turn decision to the separate bus-stop decision.
-
-**Continuity and consequence:** This is an optional Sunday-morning household scene, not an additional mandatory stop. Deepa and Kabir are both scheduled at the Shetty home. Kabir remains the author of his model; Deepa asks questions and gives him room to explain. The scene does not repeat the road-width test from C2-20, determine the residents' bench decision or turn the model into a design tool for the real square.
+**Continuity and consequence:** C2-41 follows the Saturday C2-78 bus-stop-card scene in story chronology, but remains optional and can be missed. It advances the model from testing the loose stop to testing the pedestrian path from the second building. If C2-78 was missed, Kabir explains the card without claiming Candy saw it. If C2-20 was missed, he briefly explains the existing road bend. Deepa and Kabir remain the authors of their own household conversation; no player choice, task or deadline is created.
 
 ## C2-58 — The invitation he keeps rewriting
 
@@ -6387,7 +6358,7 @@ I leave with the sound of another paper fold behind me. The house is busy in its
 **Cast:** Kabir and Candy. No other resident is required for this visit.  
 **Mainline role:** Give Kabir a small, child-led continuation of his model-town idea. He finds a way to test the stop without making the whole road depend on one fixed answer.
 
-**First-meeting priority:** If Candy has not met Kabir because C2-20 and optional C2-41 were both missed, let the existing `kabir-first-meeting` event run first in this Saturday-afternoon window. Once it sets `met-kabir`, C2-78 can follow in the same window; do not duplicate the introduction or create a second flag. If either earlier scene was attended, no first-meeting event is needed.
+**First-meeting priority:** If Candy has not met Kabir after C2-20, let the existing `kabir-first-meeting` event run first in this Saturday-afternoon window. Once it sets `met-kabir`, C2-78 can follow in the same window; do not duplicate the introduction or create a second flag. C2-41 occurs the following morning and is not a prerequisite for this scene. If C2-20 was missed and C2-78 is also missed, optional C2-41 can still introduce Kabir on Sunday.
 
 Kabir has brought the cardboard town back to the table. The bus is beside the road, and a small rectangle of card lies near the open patch.
 
@@ -6463,7 +6434,7 @@ I look without touching. The small card is simple, and the sign is slightly croo
 
 He says it as though that is the best part. The model can change because he is still thinking about it. Nobody has asked him to finish it for the adults.
 
-**Continuity:** This is Kabir's own model-town project, not a design of the real square or a child-sized version of the residents' trial. Kabir tests the stop from both directions and keeps the loose card movable; Candy can ask a question but does not decide the layout. If C2-20 and optional C2-41 were both missed, use the first-meeting recovery and existing `met-kabir` memory before the model conversation; otherwise do not replay the introduction. If C2-20 was missed, Kabir supplies enough context to make the current model understandable without claiming Candy saw an earlier version. No task, deadline or adult responsibility is created.
+**Continuity:** This is Kabir's own model-town project, not a design of the real square or a child-sized version of the residents' trial. Kabir tests the stop from both directions and keeps the loose card movable; Candy can ask a question but does not decide the layout. If C2-20 was missed and Kabir is still unknown, use the existing `kabir-first-meeting` event before C2-78; C2-41 is a later optional recovery only if the Saturday visit is also missed. Do not replay an introduction for a resident Candy already knows. If C2-20 was missed, Kabir supplies enough context to make the current model understandable without claiming Candy saw an earlier version. No task, deadline or adult responsibility is created.
 
 ---
 

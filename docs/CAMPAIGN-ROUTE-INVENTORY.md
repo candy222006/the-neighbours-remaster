@@ -386,7 +386,7 @@ Verify game run #2681 passed the route-counter test, all 690 tests, TypeScript a
 
 ## Kabir first-meeting / optional callback distinction — 28 December 2026
 
-The earlier Saturday-afternoon Kabir first meeting is separate from C2-07. If it is missed, required C2-20 supplies the introduction. C2-07 / `c2-kabir-bridge` is a later optional week-three callback and must not suppress C2-12's Saturday 27 June afternoon square review.
+The earlier Saturday-afternoon Kabir first meeting is separate from C2-07. If it is missed, required C2-20 supplies the introduction. If C2-20 is also missed, the existing `kabir-first-meeting` recovery runs before C2-78 on Saturday 27 June; if that visit is missed too, optional C2-41 can introduce Kabir on Sunday morning. C2-07 / `c2-kabir-bridge` is a separate legacy optional week-three callback and must not suppress C2-12's Saturday 27 June afternoon square review.
 
 
 ## C2-84 player-facing book retrieval — 29 December 2026

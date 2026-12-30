@@ -263,7 +263,7 @@ Historical checkpoint only: the then-current author-only recovery exclusions wer
 
 ## C2-78 acquaintance recovery — 29 December 2026
 
-If Candy missed both C2-20 and optional C2-41, the existing `kabir-first-meeting` event runs first in C2-78's Saturday-afternoon window. Once it sets `met-kabir`, C2-78 follows in the same window without repeating the introduction or creating another flag. If either earlier scene was attended, no first-meeting event is needed. This priority note is author-only and excluded from selected-path word counts.
+If Candy has not met Kabir after C2-20, the existing `kabir-first-meeting` event runs first in C2-78's Saturday-afternoon window. C2-41 occurs the following morning and is not a prerequisite. If C2-20 and C2-78 are both missed, optional C2-41 can introduce Kabir on Sunday. Known residents receive no duplicate introduction.
 
 ---
 
@@ -361,7 +361,7 @@ Additional thematic parallels remain separate from the numbered mainline: `c2-ka
 
 No required numbered mainline entries remain unconnected to dedicated runtime scenes. This is a source-inventory milestone only; route accessibility and full chapter verification remain separate gates. Some topics already have optional runtime arc counterparts under different event IDs and availability windows; see the crosswalk below. A related runtime event does not mean the screenplay scene has been integrated verbatim or become mandatory. Their date windows are intended production anchors, not proof that a player can currently encounter the numbered scene.
 
-C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-path morning segment. It now advances Kabir's model from the road-turn decision in C2-20 to a separate bus-stop/access decision; if C2-20 was missed, it gives only a brief recovery. It is not an additional mandatory stop.
+C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-path morning segment. It follows C2-78's Saturday bus-stop-card scene and advances Kabir's model from the loose stop to a pedestrian path from the second building. If C2-78 was missed, he explains the card without claiming Candy saw it; if C2-20 was missed, he briefly recaps the road bend. It remains optional and does not displace C2-28 afternoon.
 
 ### Shared-period follow-through timing
 
@@ -565,7 +565,7 @@ C2-57 is a phone conversation with Lakshmi and Nandini; neither needs to be phys
 
 ## 9. Duplicate-beat correction — Kabir's model
 
-C2-20 remains the mainline scene in which Kabir tests the road bend with Kiran's questions. C2-41 is now a genuinely later, optional step: the road already works well enough for the bus to pass, and Kabir is deciding where the bus stop and waiting path should go. If C2-20 was missed, C2-41 provides a brief explanation of the current model state without replaying the earlier road-width problem. The optional route therefore adds a distinct child-led decision instead of repeating the same scene.
+C2-20 remains the mainline scene in which Kabir tests the road bend with Kiran's questions. C2-78, on Saturday 27 June, advances to the loose bus-stop card and its visibility from both directions. C2-41 follows on Sunday 28 June and is a genuinely later optional step: Kabir tests how a pedestrian path reaches the waiting place without crossing the bus's turning space. If C2-78 was missed, he explains the loose card without claiming Candy saw the earlier scene. If C2-20 was missed, he gives a brief road-bend recovery. The optional route therefore adds a distinct child-led access test instead of repeating the stop-placement decision.
 
 
 ## 10. Preliminary route-path estimate — explicit choices only

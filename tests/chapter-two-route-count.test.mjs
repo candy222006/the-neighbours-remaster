@@ -156,6 +156,18 @@ test("Chapter Two route counter covers the required route and seven major choice
 });
 
 
+test("C2-41 follows C2-78 and advances the pedestrian path rather than repeating stop placement", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene41 = sceneById(screenplay, "41");
+  const scene78 = sceneById(screenplay, "78");
+  assert.match(scene41, /follows the Saturday C2-78 bus-stop-card scene/);
+  assert.match(scene41, /pedestrian path from the second building/);
+  assert.match(scene41, /If C2-78 was missed/);
+  assert.doesNotMatch(scene41, /where the bus should stop|deciding where the bus stop/i);
+  assert.match(scene78, /C2-41 occurs the following morning and is not a prerequisite/);
+  assert.doesNotMatch(scene78, /because C2-20 and optional C2-41 were both missed/);
+});
+
 test("C2-14 Ananya reflection is gated by her optional design-arc flags and excluded from mainline count", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const parser = readFileSync("scripts/count-chapter-two-route.mjs", "utf8");
