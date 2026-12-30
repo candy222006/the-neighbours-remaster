@@ -357,7 +357,7 @@ export const chapterOneStory: Story = {
     period: 'NIGHT',
     background: 'living-room',
     next: 'day-end',
-    text: "'hiige helabeku! innondu svalpa.' Ajji serves a little more, then sits down at last. The conversation drifts to the rain, the price of vegetables and a small leak near the back step that Ajja says he has already fixed. Ajji disagrees with the word fixed. 'neevu ondu batte kattidre repair agutta?' He says it is holding perfectly well. She gives me a look as if asking me to judge. I stay diplomatically quiet. 'sari, ninu hosadagi bandiddiiya. innu namma jagalakke judge agabeda,' she says, smiling."
+    text: "'hiige helabeku! innondu svalpa.' Ajji serves a little more, then sits down at last. The conversation drifts to the rain, the price of vegetables and a small leak near the back step that Ajja says he has already fixed. Ajji disagrees with the word fixed. 'ninu ondu batte kattidre repair agutta?' He says it is holding perfectly well. She gives me a look as if asking me to judge. I stay diplomatically quiet. 'sari, ninu hosadagi bandiddiiya. innu namma jagalakke judge agabeda,' she says, smiling."
   },
   'day-end': {
     speaker: 'Narration',
@@ -381,7 +381,7 @@ export const chapterOneStory: Story = {
   },
   "tuesday-breakfast-help": {
     speaker: "Narration", background: "living-room", day: "TUESDAY", period: "MORNING", next: "tuesday-lane",
-    text: "'Ayyo, ninu sahaya maadtiya? Sari, ee dabbige svalpa tindi haaku.' I put a few snacks into the tin while Ajji wraps the parcel she is sending to my aunt. She asks whether I slept comfortably. When I say I did, she mentions that the fan made a noise last night and says she will ask someone to look at it. 'neevu banda mele manege matte svalpa gaddala bandide,' she says, sounding pleased rather than inconvenienced. She folds the parcel in newspaper, then hands me the shopping list and reminds me not to forget it."
+    text: "'Ayyo, ninu sahaya maadtiya? Sari, ee dabbige svalpa tindi haaku.' I put a few snacks into the tin while Ajji wraps the parcel she is sending to my aunt. She asks whether I slept comfortably. When I say I did, she mentions that the fan made a noise last night and says she will ask someone to look at it. 'ninu banda mele manege matte kale bandide,' she says, sounding pleased rather than inconvenienced. She folds the parcel in newspaper, then hands me the shopping list and reminds me not to forget it."
   },
   "tuesday-breakfast-chat": {
     speaker: "Narration", background: "living-room", day: "TUESDAY", period: "MORNING", next: "tuesday-lane",
@@ -389,7 +389,7 @@ export const chapterOneStory: Story = {
   },
   "tuesday-shop-followup": {
     speaker: "Narration", background: "shop", day: "TUESDAY", period: "MORNING", next: "tuesday-tea",
-    text: "He gathers the things from the shelf, having remembered the list the first time. 'nimma ajji yavaglu idee brand tagootaare. Last time she said the packet was smaller. I told her everything is getting smaller except the price.' He weighs the coriander, shakes off the loose leaves and adds a little extra. I ask whether he has been here long. 'nanna tande shurumaadiddu. I was shorter than that counter when I first started helping.' He taps the wooden edge as if it were an old friend. The shop used to sell fewer packaged goods and more things weighed out by hand. The shelves have changed, but the old wooden counter has not. 'People come in for one thing and remember three more while they are standing here. That is why I keep a pencil behind the register.' He writes Ajji’s usual items on a small slip, folds it and puts it beside the till. 'Next time, bring this. I will still ask what you forgot.'"
+    text: "He gathers the things from the shelf, having remembered the list the first time. 'nimma ajji yavaglu ide brand tagootaare. Last time she said the packet was smaller. I told her everything is getting smaller except the price.' He weighs the coriander, shakes off the loose leaves and adds a little extra. I ask whether he has been here long. 'nanna tande shurumaadiddu. I was shorter than that counter when I first started helping.' He taps the wooden edge as if it were an old friend. The shop used to sell fewer packaged goods and more things weighed out by hand. The shelves have changed, but the old wooden counter has not. 'People come in for one thing and remember three more while they are standing here. That is why I keep a pencil behind the register.' He writes Ajji’s usual items on a small slip, folds it and puts it beside the till. 'Next time, bring this. I will still ask what you forgot.'"
   },
   "tuesday-regulars-chat": {
     speaker: "Narration", background: "tea-stall", day: "TUESDAY", period: "MORNING", next: "tuesday-ananya",
@@ -959,7 +959,7 @@ export const chapterOneStory: Story = {
     day: 'FRIDAY',
     period: 'MORNING',
     next: 'friday-noticeboard',
-    text: "'oodalu pustaka beka, illa nanna paper oodtiiyaa? eradu svalpa boor agabahudu.' Ajja shifts the folded paper towards me. We spend a quiet half-hour reading different things, occasionally pointing out a headline. He reads the local page first, then the sports section, then returns to the same paragraph as if it has changed while he was away. I find an article about a road closure and ask whether it affects the market route. He says it should not, unless the workers leave the barriers in the wrong place again. When I ask whether he always reads the paper in this order, he says the order depends on how irritating the headlines are. Ajji calls from the kitchen to ask whether either of us wants coffee. Ajja answers yes before I can decide. He folds the paper carefully and says, 'See? This is why reading at home is better. Someone eventually brings coffee.'"
+    text: "'oodalu pustaka beka, illa nanna paper oodtiiyaa? eradu odidre ninage bejaar aagabahudu.' Ajja shifts the folded paper towards me. We spend a quiet half-hour reading different things, occasionally pointing out a headline. He reads the local page first, then the sports section, then returns to the same paragraph as if it has changed while he was away. I find an article about a road closure and ask whether it affects the market route. He says it should not, unless the workers leave the barriers in the wrong place again. When I ask whether he always reads the paper in this order, he says the order depends on how irritating the headlines are. Ajji calls from the kitchen to ask whether either of us wants coffee. Ajja answers yes before I can decide. He folds the paper carefully and says, 'See? This is why reading at home is better. Someone eventually brings coffee.'"
   },
   'friday-garden': {
     speaker: "Narration",
@@ -967,7 +967,7 @@ export const chapterOneStory: Story = {
     day: 'FRIDAY',
     period: 'MORNING',
     next: 'friday-garden-ananya',
-    text: "'aa kundige svalpa neeru haaku. jasti beda, beeru koleyutte.' Ajji shows me which plants need attention and which ones are fine. The work is simple, and she talks as we go—about a neighbour’s new plant, the rain, and a shop that has changed owners."
+    text: "'aa kundige svalpa neeru haaku. jasti beda, beru koleyutte.' Ajji shows me which plants need attention and which ones are fine. The work is simple, and she talks as we go—about a neighbour’s new plant, the rain, and a shop that has changed owners."
   },
   'friday-path': {
     speaker: 'Narration',
@@ -1155,7 +1155,7 @@ export const chapterOneStory: Story = {
     background: 'veranda',
     day: 'SATURDAY',
     period: 'AFTERNOON',
-    text: "Ajja and Ajji return with the unhurried look of people who have done a little work and spoken to twice as many people as they expected. Ajja sets a small packet of biscuits on the table. 'chaha ulidittu. ninagu tandiddeve.' There is a faint streak of soil near his wrist. Ajji puts her bag down and asks whether the house was too quiet without them. 'chennagittu. svalpa kelasa aytu, svalpa janara jote matadidevu,' Ajja says. The corner has been cleared, the new plants are in, and somebody has already volunteered to water them next week. The account is interrupted twice by small corrections from Ajji, who remembers which neighbour brought the extra gloves and who forgot to take their umbrella home.",
+    text: "Ajja and Ajji return with the unhurried look of people who have done a little work and spoken to twice as many people as they expected. Ajja sets a small packet of biscuits on the table. 'ninagagi chaha tandiddive.' There is a faint streak of soil near his wrist. Ajji puts her bag down and asks whether the house was too quiet without them. 'chennagittu. svalpa kelasa aytu, svalpa janara jote matadidevu,' Ajja says. The corner has been cleared, the new plants are in, and somebody has already volunteered to water them next week. The account is interrupted twice by small corrections from Ajji, who remembers which neighbour brought the extra gloves and who forgot to take their umbrella home.",
     choices: [
       { label: 'Ask what changed at the shared corner.', next: 'saturday-home-return-work' },
       { label: 'Ask who came by and what everyone talked about.', next: 'saturday-home-return-people' },
