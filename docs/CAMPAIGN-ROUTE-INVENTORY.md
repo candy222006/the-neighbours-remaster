@@ -1,9 +1,10 @@
 ## Latest verified Chapter Two checkpoint — 31 December 2026
 
-- Exact PR #283 source/test head: `0515cd9fab98175efd2a8d3c43227bed118d8244`. Verify game **#52834353603 passed**: **745/745 tests**, story/relationship validation, TypeScript checking and Vite production build.
-- The 745th test is a C2-75 regression covering Ajji's Monday-morning schedule, actual presence, one-time completion/missed suppression and runtime/close wiring. The existing scene, schedule, story flags and choice count are unchanged.
-- The route parser on that exact run reports **72,067 shortest / 72,146 representative / 72,260 longest** across 61 required entries and seven major choices under its documented full-attendance/full-cast assumptions. This remains an editorial selected-path estimate, not measured playtime.
-- PR #283 is still open, draft and unmerged. No merge/rebase, manual playthrough, Android test or APK readiness is claimed.
+- Exact PR #283 head: `72af9b3068665a3d57c018f5fae3feb3f14cf058`. Verify game [#52840588725](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52840588725) passed: **750/750 tests**, story/relationship validation, TypeScript checking and Vite production build.
+- The selected-path parser reports **72,067 shortest / 72,146 representative / 72,260 longest** across 61 required entries and seven major choices under full-attendance/full-cast assumptions. These are editorial estimates, not measured playtime or a typical-route prediction.
+- All sixteen same-date/period groupings have been audited; the eight shared-period follow-throughs that must not consume the period have source-level regression coverage.
+- The runtime crosswalk records 61/61 required entries connected. This does not establish manual route playability, exhaustive accessibility or measured runtime.
+- PR #283 remains open, draft and unmerged. No merge/rebase, manual playthrough, Android test or APK readiness is claimed.
 
 ---
 
