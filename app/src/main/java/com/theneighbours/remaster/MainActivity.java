@@ -175,6 +175,11 @@ public final class MainActivity extends Activity {
         final int inset = preferences.getInt("edgeInset", 0);
         final int nav = preferences.getInt("navScale", 100);
         final boolean debug = preferences.getBoolean("debugOutlines", false);
+        String editorCss = "#app{zoom:var(--tn-ui-scale)}html{font-size:calc(16px * var(--tn-text-scale))}"
+                + ".vn-shell{padding-left:var(--tn-edge-inset);padding-right:var(--tn-edge-inset)}"
+                + ".topbar,.bottom-bar{min-height:calc(52px * var(--tn-nav-scale))}"
+                + ".topbar nav button{font-size:calc(9px * var(--tn-nav-scale))}"
+                + (debug ? "*{outline:1px dashed #ff4b4b66!important;outline-offset:-1px}" : "");
         String script = "(function(){"
                 + "const root=document.documentElement;"
                 + "root.style.setProperty('--tn-ui-scale','" + (ui / 100.0) + "');"
@@ -183,12 +188,7 @@ public final class MainActivity extends Activity {
                 + "root.style.setProperty('--tn-nav-scale','" + (nav / 100.0) + "');"
                 + "let s=document.getElementById('tn-layout-editor-style');"
                 + "if(!s){s=document.createElement('style');s.id='tn-layout-editor-style';document.head.appendChild(s);}"
-                + "s.textContent='#app{zoom:var(--tn-ui-scale)}html{font-size:calc(16px * var(--tn-text-scale))}"
-                + ".vn-shell{padding-left:var(--tn-edge-inset);padding-right:var(--tn-edge-inset)}"
-                + ".topbar,.bottom-bar{min-height:calc(52px * var(--tn-nav-scale))}"
-                + ".topbar nav button{font-size:calc(9px * var(--tn-nav-scale))}'"
-                + "+(" + debug + " ? "+'*{outline:1px dashed #ff4b4b66!important;outline-offset:-1px}'" : "+'*{outline:none!important}'")
-                + ";return true;})()";
+                + "s.textContent=" + JSONObject.quote(editorCss) + ";return true;})()";
         webView.evaluateJavascript(script, null);
     }
 
