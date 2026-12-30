@@ -502,23 +502,26 @@ The date/location anchors in Section 2 were checked against the master screenpla
 
 ## 5. Route-length boundary
 
-The current screenplay contains **63 top-level scene headings**: 61 required mainline entries and two optional sections (C2-41 and C2-63). The dated route matrix contains 63 rows: 61 required entries plus the optional C2-28 morning segment and C2-41 alternate. C2-63 remains optional and unscheduled. Exact-head Verify **#3413 passed on branch head `9519a70cbd0de8135f1272894a2bd904e32ecd3c`** with **608/608 tests**, story/relationship validation, TypeScript and production build. The selected-path totals are **71,815 shortest / 71,888 representative / 72,008 longest player-facing words** under full-attendance/full-cast assumptions. The shortest path is 185 words below the 72,000-word editorial floor. This is a selected-path screenplay estimate, not measured playtime or proof of runtime integration.
+The current screenplay contains **63 top-level scene headings**: 61 required mainline entries and two optional sections (C2-41 and C2-63). The dated route matrix contains 63 rows: 61 required entries plus the optional C2-28 morning segment and C2-41 alternate. C2-63 remains optional and unscheduled.
 
-The counter jointly matches C2-01 with its C2-12 carry-forward; C2-12 choice/outcome with the C2-14 reflection; C2-28 choice/outcome with its C2-14 callback; C2-43 with the C2-22 wording callback; C2-47 with its C2-14 callback; and C2-58 with the C2-26 invitation callback. It selects one branch at each of seven major choices, assumes all three eligible residents are known/present at C2-01/C2-12 (so Ananya leads both), and counts one recorded C2-57 prologue-motivation callback. The representative figure is the lower median-length branch per matched choice group, not a typical route.
+The exact-head selected-path parser reports **72,067 shortest / 72,146 representative / 72,260 longest** player-facing words across the 61 required entries and seven major choices, under full-attendance/full-cast assumptions. The shortest route clears the 72,000-word editorial floor by **67 words**. At 240 WPM these text estimates are approximately 5 h 00 min / 5 h 01 min / 5 h 01 min. The representative value is the lower median-length branch per matched choice group, not a prediction of a typical playthrough.
 
-The approved Chapter Two target remains **72,000–86,400 player-facing main-story words** at 240 words per minute. The 185-word shortfall is not a reason to add filler; the final story gate is based on narrative quality, route continuity and playability, not a round number. Do not claim measured runtime without a timed story-only playthrough.
+The parser jointly matches C2-01 with its C2-12 carry-forward; C2-12 choice/outcome with the C2-14 reflection; C2-28 choice/outcome with its C2-14 callback; C2-43 with the C2-22 wording callback; C2-47 with its C2-14 callback; and C2-58 with the C2-26 invitation callback. It selects one branch at each of the seven approved major choices and assumes the relevant named residents are known and naturally present where the full-attendance route requires them.
 
+The selected-path count excludes author-only first-meeting recovery and attendance instructions, optional C2-04/C2-13/C2-41/C2-63 content, the alternate C2-28 morning segment, and the separate Meera photo-essay arc prerequisite prose required before C2-83. These are editorial route-text estimates, not measured runtime, a typical-playthrough prediction, or proof that every route has been manually played.
+
+Exact-head Verify game **#52839310695** passed on source/test head `e8cc60b14068dd0b2ad4607e975eeb4c028d532b`: **750/750 tests**, story/relationship validation, TypeScript checking and Vite production build. The production build retains a non-blocking large-chunk warning. No timed story-only playthrough, Android-device test or APK build is claimed.
 
 ## 6. Next editorial pass
 
-1. **Completed:** Chronological read across all 61 required entries, checking resident knowledge, first meetings, schedule windows, location transitions, callbacks, voice, pacing and distinct character progression. No new route-blocking contradiction was found. Keep the review open only for specific defects, not endless line-by-line micro-polish.
-2. Reconcile scene-to-runtime counterparts and resolver collisions without changing Mira-owned systems. Runtime implementation remains deferred until Chapters One and Two both pass story gates.
-3. Preserve the shared-square outcomes and resident ownership; Candy must not become the organiser or acquire unearned duties.
-4. Keep the seven existing major choices: C2-01, C2-12, C2-28, C2-43, C2-47, C2-58 and C2-60. Preserve their matched callbacks and distinct outcomes; do not add routine low-stakes prompts.
-5. Recount the selected path after substantive story changes. The shortest route is 192 words below the nominal 72,000-word floor; do not pad mechanically or trim solely to optimise the count.
-6. Do not claim actual playtime without a timed story-only playthrough. Keep optional/recovery content separate from the required route.
-7. Keep Chapter Two as the only active story scope; do not begin Chapter Three, gameplay integration or APK work before both Chapters One and Two pass their gates.
+1. **Completed:** The 61 required entries and 63 dated rows have been checked for date/weekday agreement and screenplay/matrix order parity. All sixteen same-date/period groupings were audited. Eight pairs required source-level non-time corrections; the route documents now list the no-time interactions before their time-consuming counterparts. Regression tests protect both chronology parity and the twelve explicit same-period ordering constraints.
+2. **Completed:** The seven approved major choices, their matched callbacks, first-meeting recovery paths, resident-knowledge boundaries and C2-14 attendance-gated memories have been checked against the screenplay and runtime source. The 61/61 crosswalk is a source-integration inventory, not a manual-playability claim.
+3. **Completed:** The selected-path parser was reconciled with the 61-entry route and current choice outcomes. Preserve the current estimate; do not pad the story mechanically or treat the word count as measured runtime.
+4. **Remaining story gates:** combined route/accessibility review across missed and full-attendance paths; a timed story-only playthrough; and fluent native-speaker review of Romanised Kannada. Static tests cannot replace these editorial/player checks.
+5. Preserve the shared-square outcomes and resident ownership; Candy must not become the organiser or acquire unearned duties.
+6. Keep Chapter Two as the only active story scope. Do not begin Chapter Three, additional gameplay integration, environment-art work or APK work before the story gates for Chapters One and Two pass and the project owner lifts the hold.
 
+**Historical checkpoint note:** Sections below this point retain dated implementation/history notes. When they conflict with this current route-length boundary or the latest verification checkpoint at the top of this document, the current checkpoint and the canonical dated route rows in Section 2 take precedence.
 
 ## 7. Schedule verification — 27 December 2026
 
