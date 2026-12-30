@@ -126,15 +126,14 @@ test("C2-60 requires Isha and Deepa's scheduled presence and preserves Isha's fo
   assert.equal(youth.getIshaMainlineDesignEvent("SATURDAY", "MORNING", "shetty-home", [], 2), null);
 });
 
-test("C2-78 remains deferred and cannot run after the two-week chapter boundary", () => {
-  assert.equal(
-    youth.getKabirMainlineEvent("SATURDAY", "AFTERNOON", "shetty-home", ["met-kabir"], 4),
-    null
-  );
-  assert.equal(
-    youth.getKabirMainlineEvent("SATURDAY", "AFTERNOON", "shetty-home", ["met-kabir", "chapter-two-complete"], 4),
-    null
-  );
+test("C2-78 connects Kabir's movable bus-stop card inside the two-week window", () => {
+  const event = youth.getKabirMainlineEvent("SATURDAY", "AFTERNOON", "shetty-home", ["met-kabir"], 3);
+  assert.equal(event.id, "c2-78-kabir-stop-card");
+  assert.equal(event.locationId, "shetty-home");
+  assert.equal(event.completeFlag, "c2-78-complete");
+  assert.match(event.text, /The stop is not attached to the cardboard base/);
+  assert.equal(youth.getKabirMainlineEvent("SATURDAY", "AFTERNOON", "shetty-home", ["met-kabir"], 4), null);
+  assert.equal(youth.getKabirMainlineEvent("SATURDAY", "AFTERNOON", "shetty-home", ["met-kabir", "chapter-two-complete"], 3), null);
 });
 
 test("C2-67 connects the existing Lake Lights Evening without spawning unavailable neighbours", async () => {
