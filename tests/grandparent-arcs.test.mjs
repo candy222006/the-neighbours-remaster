@@ -83,7 +83,7 @@ test('each recurring grandparent scene carries their Kannada-English family voic
 
 test('grandparent story moments are available at their authored schedule locations', () => {
   for (const path of paths) {
-    for (const [day, period, location] of path.steps) {
+    for (const [day, period, location, , , , week = 1] of path.steps) {
       const people = world.peopleAt(day, period, location, [], week === 3 ? 20 : 0);
       assert.ok(people.some(person => person.id === path.key && person.status === 'around'),
         path.name + ' is not scheduled at ' + day + ' ' + period + ' ' + location);
