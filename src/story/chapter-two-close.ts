@@ -32,7 +32,7 @@ function personalCallbacks(flags: string[]): string[] {
   const notes: string[] = [];
 
   if (has(flags, 'c2-84-complete')) {
-    notes.push('The book is on the shelf now. I had not finished it, and I did not need to finish it that morning. It was a small choice to make room for something I wanted to keep reading, not a promise to stay.');
+    notes.push('The book is on the shelf now. I had not finished it, and I did not need to finish it that night. It was a small choice to make room for something I wanted to keep reading, not a promise to stay.');
   }
 
   if (
