@@ -108,6 +108,14 @@ Evidence:
 - PR #406 merged as `6b11f503fd98c156a8d76578920173e75980f365`; exact-head Verify run #3881 passed the full workflow.
 - No Android handset test or packaging is claimed.
 
+### Job 3 — Computer game completeness: completed
+
+The Harbour Days price slider now refreshes the visitor forecast, stock recommendation/shortage and promotion hint live on every input event without rebuilding the dashboard or interrupting the drag. The existing deterministic forecast, business economics, price rules, save state and phone/computer rendering are unchanged.
+
+Evidence:
+- PR #408 merged as `4083b8f68930530c3683b78bbbf914f9f7880a0d`; exact-head Verify run #3906 passed the full workflow.
+- No Android handset test or packaging is claimed.
+
 ### Current next task
 
-Proceed to Job 3: inspect computer game completeness across the existing Arcade and Harbour Days experience—game loops, desktop controls, progression, persistence and tests. Select one evidence-backed missing or incomplete player-facing capability, write a bounded implementation contract, and preserve the phone Games app and shared save behaviour. Do not add placeholder games or unrelated systems.
+Proceed to Job 4: inspect existing phone app flows for concrete dead ends or missing interactions. Prioritise continuity between notifications, calendar, calls, contacts, messages, gallery, My Plans and computer handoffs. Reuse existing source-of-truth state and avoid duplicating objectives, reminders, notifications or authored NPC communication. Select one evidence-backed gap, write a bounded implementation contract, and preserve existing save behaviour.
