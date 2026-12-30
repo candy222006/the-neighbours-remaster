@@ -188,3 +188,41 @@ test('C2-73 is exposed by the daily story UI, missed after its evening, and reca
   assert.match(main, /openPersonalActivity\(chapterTwoNandiniSampleLesson\)/);
   assert.match(close, /c2-73-complete/);
 });
+
+
+test('C2-74 requires both existing tea-stall regulars and uses the C2-16 missed-introduction recovery in the correct order', async () => {
+  const story = await loadModule('src/story/chapter-two-late-mainline.ts');
+  const present = ['basavaraj-tea-regular', 'shankar-tea-regular'];
+  const missed = story.getChapterTwoShankarConversationEvent(15, 0, 'tea', [], present);
+  assert.ok(missed);
+  assert.equal(missed.id, 'c2-74-the-people-who-wait');
+  assert.equal(missed.completeFlag, 'c2-74-complete');
+  const shankarIntro = missed.text.indexOf('SHANKAR: This is Basavaraj.');
+  const basavarajIntro = missed.text.indexOf('BASAVARAJ: I’m Basavaraj.');
+  const greeting = missed.text.indexOf('BASAVARAJ: Come, sit.');
+  assert.ok(shankarIntro >= 0 && shankarIntro < basavarajIntro && basavarajIntro < greeting);
+  const attended = story.getChapterTwoShankarConversationEvent(15, 0, 'tea', ['c2-16-complete'], present);
+  assert.ok(attended);
+  assert.doesNotMatch(attended.text, /This is Basavaraj/);
+  assert.doesNotMatch(attended.text, /I’m Basavaraj/);
+  assert.ok(attended.text.includes('BASAVARAJ: Come, sit.'));
+  assert.equal(story.getChapterTwoShankarConversationEvent(15, 0, 'tea', [], ['basavaraj-tea-regular']), null);
+  assert.equal(story.getChapterTwoShankarConversationEvent(15, 1, 'tea', [], present), null);
+  assert.equal(story.getChapterTwoShankarConversationEvent(15, 0, 'tea', ['c2-74-complete'], present), null);
+});
+
+test('C2-74 has Shankar present only for the authored Tuesday 23 June morning window', async () => {
+  const world = await loadModuleGraph('src/world/daily-loop.ts');
+  const people = world.peopleAt('TUESDAY', 'MORNING', 'tea', [], 15);
+  assert.ok(people.some(person => person.id === 'basavaraj-tea-regular' && person.status === 'around'));
+  assert.ok(people.some(person => person.id === 'shankar-tea-regular' && person.status === 'around'));
+  const nextTuesday = world.peopleAt('TUESDAY', 'MORNING', 'tea', [], 22);
+  assert.ok(!nextTuesday.some(person => person.id === 'shankar-tea-regular'));
+});
+
+test('C2-74 missed window and C2-14 callback are attendance-gated', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const close = await readFile(new URL('../src/story/chapter-two-close.ts', import.meta.url), 'utf8');
+  assert.match(main, /c2-74-missed/);
+  assert.match(close, /c2-74-complete/);
+});

@@ -165,6 +165,7 @@ export const WEEKLY_SCHEDULE: ScheduledPerson[] = [
 
   { id: 'shankar-tea-regular', name: 'Shankar', role: 'Retired bus conductor', activity: 'Reading the local paper over his morning tea; he still notices every small change to the bus routes', locationId: 'tea', status: 'around', days: ['MONDAY', 'WEDNESDAY', 'FRIDAY', 'SUNDAY'], periods: ['MORNING'] },
   { id: 'shankar-tea-regular', name: 'Shankar', role: 'Retired bus conductor', activity: 'Stopping by after his Saturday errands, usually with the paper folded under his arm', locationId: 'tea', status: 'around', days: ['SATURDAY'], periods: ['AFTERNOON'] },
+  { id: 'shankar-tea-regular', name: 'Shankar', role: 'Retired bus conductor', activity: 'Reading the local paper over tea with Basavaraj for a one-time conversation', locationId: 'tea', status: 'around', days: ['TUESDAY'], periods: ['MORNING'], availableOnDayIndex: 15 },
   { id: 'basavaraj-tea-regular', name: 'Basavaraj', role: 'Auto-rickshaw driver', activity: 'Taking a quick tea between the morning school and market trips', locationId: 'tea', status: 'around', days: ['TUESDAY', 'THURSDAY', 'SATURDAY'], periods: ['MORNING'] },
   { id: 'basavaraj-tea-regular', name: 'Basavaraj', role: 'Auto-rickshaw driver', activity: 'Pausing after the evening rush before heading home', locationId: 'tea', status: 'around', days: ['MONDAY', 'TUESDAY', 'THURSDAY', 'FRIDAY', 'SUNDAY'], periods: ['EVENING'] },
 

@@ -2550,3 +2550,8 @@ The Saturday-morning field-notebook scene is now connected through the normal ch
 ## C2-73 Nandini sample-lesson follow-up runtime integration — 30 December 2026
 
 The full screenplay is connected as a Saturday-evening home story moment. It remains separate from the optional family-call arc, uses one continuation, consumes the evening, records a missed window after the evening closes, and supplies an attendance-only C2-14 callback. The course decision stays with Nandini; no task or enrolment is imposed on Candy.
+
+
+## C2-74 Shankar tea-stall conversation runtime integration — 30 December 2026
+
+The full C2-74 conversation is connected as a Tuesday-morning tea-stall story moment. It requires the existing Basavaraj and Shankar schedule records; Shankar's only schedule adjustment is a single-day exception for this date. The missed-C2-16 introduction is ordered before Basavaraj's ordinary greeting, while attended players receive no duplicate introduction. The scene is one-time, has no player task or new acquaintance system, and supplies an attendance-only C2-14 callback.

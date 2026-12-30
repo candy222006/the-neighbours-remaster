@@ -31,6 +31,10 @@ function sharedSpaceReflection(flags: string[]): string {
 function personalCallbacks(flags: string[]): string[] {
   const notes: string[] = [];
 
+  if (has(flags, 'c2-74-complete')) {
+    notes.push('Shankar described the small routines of people who wait at bus stops. I heard his perspective alongside Basavaraj; it did not turn into a transport task or a new responsibility.');
+  }
+
   if (has(flags, 'c2-73-complete')) {
     notes.push('Nandini tried the course sample, found the weekly commitment less flexible than she expected, and chose to compare one more course before deciding. The choice remained hers; no enrolment or visit date was made.');
   }
