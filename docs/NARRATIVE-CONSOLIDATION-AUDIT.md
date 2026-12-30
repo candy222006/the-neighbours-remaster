@@ -1,3 +1,13 @@
+## Chapter Two close callbacks and schedule reconciliation — 31 December 2026
+
+- PR #283's verified source/test head is `4a346c6144d47db7cb7d5246b1c9429fdece0ee4`. Verify game **#52824298187 passed** with **740/740 tests**, story/relationship validation, TypeScript checking and Vite production build.
+- Restored C2-14's attendance-gated runtime memories for C2-28, C2-47, C2-61, C2-57, C2-20, C2-67, C2-65 and C2-46 using their existing completion/outcome flags. C2-28 and C2-47 use only the selected outcome. C2-66's callback now distinguishes the attended C2-28 review from a missed review and never assigns an outcome Candy did not witness.
+- The generic Ananya design reflection is now explicitly gated by her existing optional design-arc flags and excluded from the required-mainline route counter. The exact selected-path estimate is **72,035 shortest / 72,114 representative / 72,228 longest** across 61 required entries and seven major choices; full-attendance/full-cast editorial estimate, not measured playtime. The shortest clears the 72,000-word floor by 35 words.
+- C2-79 remains Nikhil-only on the current Sunday-morning schedule. The three-neighbour exchange is unreachable and excluded from the count; the screenplay and matrix forbid adding a one-off café presence window.
+- No new scene, flag, choice, schedule, task or gameplay system was added. The new tests cover every C2-28/C2-47 outcome, the C2-66 attended/missed callback, the other restored memories, and the C2-79 schedule distinction.
+
+---
+
 ## C2-79 café attendance reconciled with the live schedule — 31 December 2026
 
 The final Chapter Two schedule comparison found that the dated matrix row still described a one-off Corner Café presence window for Ananya, Meera and Devika, while the current schedule audit and runtime contain no such window. The current Sunday-morning playable scene is Candy's visit with Nikhil; the three-neighbour exchange is unreachable on the current schedule and remains excluded from the selected-path count. The screenplay now says explicitly not to add a one-off presence window or recurring gathering, and the route matrix row now names Candy and Nikhil only. Added a regression test requiring the screenplay and matrix to agree. No runtime code, NPC schedule, route, flag, choice or gameplay system changed.
