@@ -1,6 +1,7 @@
 ## Chapter Two close callbacks and schedule reconciliation — 31 December 2026
 
-- PR #283's verified source/test head is 6261cb5f382de4cb9b6a938e40d8d5c212d17af7. Verify game #52827254259 passed with **742/742 tests**, story/relationship validation, TypeScript checking and Vite production build.
+- PR #283's verified source/test head is 099476753cdee9134233f6628985bf3a31dd356a. Verify game #52829547182 passed with **743/743 tests**, story/relationship validation, TypeScript checking and Vite production build.
+- Added a final-night route regression: if C2-82 is missed, C2-84 correctly remains unavailable because it follows that family pause, but C2-14 still closes Chapter Two on Monday. This verifies the optional final-night chain cannot strand the chapter. Exact-head CI passed; no runtime behavior changed.
 - Restored C2-14's attendance-gated runtime memories for C2-28, C2-47, C2-61, C2-57, C2-20, C2-67, C2-65, C2-46 and C2-32 using existing completion/outcome flags. C2-28 and C2-47 use only the selected outcome. C2-66's close callback distinguishes an attended C2-28 review from a missed review and never assigns an outcome Candy did not witness.
 - C2-66's missed-C2-28 path shifts to the Sunday-evening window; its attended-C2-28 path remains Sunday afternoon. C2-66 and C2-71 are available on Candy-only paths. Resident dialogue is conditional on already-known residents being naturally present; no one-off resident-presence window is required.
 - The C2-32 veranda-seat callback is represented in the screenplay and guarded by its existing c2-32-complete flag. Ananya's generic design reflection is explicitly gated by her existing optional design-arc flags and excluded from the required-mainline route counter.
