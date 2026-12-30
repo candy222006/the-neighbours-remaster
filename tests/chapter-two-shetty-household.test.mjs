@@ -173,10 +173,12 @@ test('the integrated arc resolver exposes Deepa and Kiran after established stor
 
 test('the integrated resolver gives C2-44 and C2-21 priority over the legacy Kiran arc', async () => {
   const arcs = await loadModuleGraph('src/story/arcs/index.ts');
-  const c244 = arcs.getCharacterArcEvent('MONDAY', 'EVENING', 'shetty-home', [], relationships, 3);
+  const keys = ['ananya', 'meera', 'devika', 'isha-shetty', 'kabir-shetty', 'kiran-shetty', 'deepa-shetty', 'rohan-nayak', 'tara-nayak', 'sandeep-nayak', 'kavitha-nayak', 'lakshmi', 'raghav', 'nandini', 'arjun', 'ajja', 'ajji'];
+  const allRelationships = Object.fromEntries(keys.map(key => [key, { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 }]));
+  const c244 = arcs.getCharacterArcEvent('MONDAY', 'EVENING', 'shetty-home', [], allRelationships, 3);
   assert.ok(c244);
   assert.equal(c244.id, 'c2-44-kiran-professional-boundary');
-  const c221 = arcs.getCharacterArcEvent('FRIDAY', 'EVENING', 'shetty-home', ['met-kiran-shetty', 'c2-44-complete'], relationships, 3);
+  const c221 = arcs.getCharacterArcEvent('FRIDAY', 'EVENING', 'shetty-home', ['met-kiran-shetty', 'c2-44-complete'], allRelationships, 3);
   assert.ok(c221);
   assert.equal(c221.id, 'c2-21-kiran-report-boundary');
 });
