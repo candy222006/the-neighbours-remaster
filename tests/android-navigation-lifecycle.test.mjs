@@ -4,6 +4,8 @@ import { readFile } from 'node:fs/promises';
 
 const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
 const activity = await readFile(new URL('../app/src/main/java/com/theneighbours/remaster/MainActivity.java', import.meta.url), 'utf8');
+const gradle = await readFile(new URL('../app/build.gradle', import.meta.url), 'utf8');
+const workflow = await readFile(new URL('../.github/workflows/android-debug-apk.yml', import.meta.url), 'utf8');
 
 test('Android Back closes the top layer before leaving its parent environment', () => {
   assert.match(main, /function handleAndroidBack\(\): string/);
@@ -49,4 +51,20 @@ test('native activity and layout editor pause the game runtime while covering th
   assert.match(activity, /setWebRuntimePauseReason\("activity", false\)/);
   assert.match(activity, /setWebRuntimePauseReason\("layout-editor", true\)/);
   assert.match(activity, /setWebRuntimePauseReason\("layout-editor", false\)/);
+});
+
+test('the APK is explicitly packaged as a separate planning build, not the old debug prototype', () => {
+  assert.match(gradle, /planning\s*\{[\s\S]*?applicationIdSuffix "\.planning"/);
+  assert.match(gradle, /versionNameSuffix "-planning"/);
+  assert.match(workflow, /name: Android planning build/);
+  assert.match(workflow, /:app:assemblePlanning/);
+  assert.match(workflow, /the-neighbours-planning-build/);
+  assert.match(workflow, /app\/build\/outputs\/apk\/planning\/app-planning\.apk/);
+});
+
+test('layout profiles preserve the draggable editor position', () => {
+  assert.match(activity, /json\.put\("editorX"/);
+  assert.match(activity, /json\.put\("editorY"/);
+  assert.match(activity, /putInt\("editorX", clamp\(json\.optInt\("editorX"/);
+  assert.match(activity, /putInt\("editorY", clamp\(json\.optInt\("editorY"/);
 });
