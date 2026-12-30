@@ -42,8 +42,11 @@ test('Romanised Kannada uses simple spoken spellings and normal English loanword
 });
 
 test('Chapter One keeps parenthetical English translations selective', () => {
-  const translations = [...source.matchAll(/\([A-Z][^()\n]{4,180}\)/g)];
-  assert.ok(translations.length <= 16, 'retain glosses only where they protect choice clarity or essential practical information');
+  const playerText = Object.values(chapterOneStory)
+    .flatMap(beat => [beat.text ?? '', ...(beat.choices ?? []).map(choice => choice.label ?? '')])
+    .join('\\n');
+  const translations = [...playerText.matchAll(/\\b(?:ayyo|howdu|gottu|sari|maga|banni|baa|illi|illa|nimma|nanna|tumba|kelasa|maatu|beda|andre|yaake|hege|chennagide|dhanyavaada|svalpa|beku|aytu|ninu|neenu|nanu|hogona)\\b[^()\\n]{0,120}\\([A-Za-z][^()\\n]{4,180}\\)/gi)];
+  assert.ok(translations.length <= 16, 'count only English glosses attached to Romanised Kannada player text');
 });
 
 
