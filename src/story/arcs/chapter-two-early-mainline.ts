@@ -511,7 +511,7 @@ export function getChapterTwoTaraMainlineEvent(
   flags: string[],
   week: number
 ): CharacterArcEvent | null {
-  if (week === 3 && day === 'SATURDAY' && period === 'EVENING' && locationId === 'square' && !has(flags, 'c2-37-complete')) {
+  if (week === 3 && day === 'SATURDAY' && period === 'EVENING' && locationId === 'square' && !has(flags, 'chapter-two-complete') && !has(flags, 'c2-37-complete')) {
     const firstMeeting = !has(flags, 'met-tara');
     const opening = firstMeeting
       ? '**TARA:** I’m Tara. I live at the Nayak house. We’ve crossed paths, but I don’t think we’ve properly met.'
