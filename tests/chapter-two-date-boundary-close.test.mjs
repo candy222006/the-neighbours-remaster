@@ -421,6 +421,33 @@ test('C2-14 restores attended mainline callbacks and preserves their selected ou
   assert.match(attended.text, /client-room follow-up/);
 });
 
+test('C2-14 selects exactly the recorded C2-28 and C2-47 outcomes', async () => {
+  const close = await loadModuleGraph('src/story/chapter-two-close.ts');
+  const c228 = [
+    ['c2-28-bench-moved', /small, reversible adjustment/, /bench stayed where it was|unassigned|Nothing new was moved/],
+    ['c2-28-notice-improved', /bench stayed where it was/, /small, reversible adjustment|unassigned|Nothing new was moved/],
+    ['c2-28-open-patch', /left that part of the square unassigned/, /small, reversible adjustment|bench stayed where it was|Nothing new was moved/],
+    ['c2-28-wait-for-observations', /Nothing new was moved or rewritten/, /small, reversible adjustment|bench stayed where it was|unassigned/]
+  ];
+  for (const [flag, expected, other] of c228) {
+    const event = close.getChapterTwoCloseEvent(21, ['c2-28-complete', flag], 1);
+    assert.match(event.text, expected);
+    assert.doesNotMatch(event.text, other);
+  }
+
+  const c247 = [
+    ['c2-47-private-folder', /third print going into its own sleeve/, /testing the crop|left the possibility open|willing to wait/],
+    ['c2-47-crop-review', /Meera testing the crop/, /third print going into its own sleeve|left the possibility open|willing to wait/],
+    ['c2-47-ask-if-natural', /left the possibility open/, /third print going into its own sleeve|testing the crop|willing to wait/],
+    ['c2-47-hold-unpublished', /willing to wait/, /third print going into its own sleeve|testing the crop|left the possibility open/]
+  ];
+  for (const [flag, expected, other] of c247) {
+    const event = close.getChapterTwoCloseEvent(21, ['c2-47-complete', flag], 1);
+    assert.match(event.text, expected);
+    assert.doesNotMatch(event.text, other);
+  }
+});
+
 test('C2-14 is a non-NPC, no-extra-time personal journal event', async () => {
   const close = await loadModuleGraph('src/story/chapter-two-close.ts');
   const event = close.getChapterTwoCloseEvent(21, [], 1);
