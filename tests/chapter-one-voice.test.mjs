@@ -10,6 +10,19 @@ const javascript = ts.transpileModule(source, {
 }).outputText;
 const { chapterOneStory } = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
 
+test('Ajji uses familiar ninu consistently and her garden, reading and tea lines sound natural', () => {
+  const text = Object.values(chapterOneStory).map(beat => beat.text ?? '').join(' ');
+  assert.match(text, /beru koleyutte/i);
+  assert.doesNotMatch(text, /beeru koleyutte/i);
+  assert.match(text, /ide brand/i);
+  assert.doesNotMatch(text, /idee brand/i);
+  assert.match(text, /ninu ondu batte kattidre repair agutta/i);
+  assert.match(text, /ninu banda mele manege matte kale bandide/i);
+  assert.match(text, /eradu odidre ninage bejaar aagabahudu/i);
+  assert.match(text, /ninagagi chaha tandiddive/i);
+  assert.doesNotMatch(text, /\\bneevu\\b/i, 'Ajji addresses Candy with familiar singular ninu, not polite neevu');
+});
+
 test('Romanised Kannada uses simple spoken spellings and normal English loanwords', () => {
   const playerText = Object.values(chapterOneStory)
     .flatMap(beat => [beat.text ?? '', ...(beat.choices ?? []).map(choice => choice.label ?? '')])
