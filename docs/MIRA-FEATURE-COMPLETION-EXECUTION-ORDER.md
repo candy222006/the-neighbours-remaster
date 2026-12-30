@@ -39,13 +39,13 @@ This document supplements, and must remain consistent with, `PROJECT-REWIND-AND-
 
 **Goal:** make the six canonical homes coherent, explorable places with meaningful room-level interactions.
 
-- [ ] Reconcile the existing connected-neighbour-interiors work (including PR #157 and its dependencies) before duplicating room navigation.
-- [ ] Finish connected movement, doorway transitions, access/invitation rules and room registry validation across all six homes.
-- [ ] Finish distinct, character-grounded room layouts and interactions for the grandparents, Ananya, Devika, Meera, Shetty and Nayak households.
-- [ ] Complete the grandparents' home expansion, including the entrance, dining room and garden additions currently proposed in PR #256, after checking it against the connected-room implementation.
-- [ ] Make hotspots perform coherent existing actions; ensure room access and actions respect who is home, schedules, privacy and time.
-- [ ] Persist only meaningful player-caused household changes and verify save/load behaviour.
-- [ ] Connect household interactions to the journal/memory systems where appropriate, without inventing story or dialogue.
+- [x] Reconcile the existing connected-neighbour-interiors work (including PR #157 and its dependencies) before duplicating room navigation.
+- [x] Finish connected movement, doorway transitions, access/invitation rules and room registry validation across all six homes.
+- [x] Finish distinct, character-grounded room layouts and interactions for the grandparents, Ananya, Devika, Meera, Shetty and Nayak households.
+- [x] Complete the grandparents' home expansion, including the entrance, dining room and garden additions currently proposed in PR #256, after checking it against the connected-room implementation.
+- [x] Make hotspots perform coherent existing actions; ensure room access and actions respect who is home, schedules, privacy and time.
+- [x] Persist only meaningful player-caused household changes and verify save/load behaviour.
+- [x] Connect household interactions to the journal/memory systems where appropriate, without inventing story or dialogue.
 
 **Exit:** all six homes have valid connected room graphs, meaningful interactions, correct access rules, schedule-aware residents and tested persistence where needed.
 
@@ -173,7 +173,7 @@ Mira's role is systems support, integration and regression testing only. Avi own
 
 At the time this plan was written, the following known work exists in open or stacked branches/PRs. Refresh status before relying on it; branch names and PR numbers are pointers, not proof of completion.
 
-- **Homes/interiors:** connected-neighbour-interiors / PR #157 is merged (exact-head CI #52018349585 passed); grandparents' expansion PR #256 is open and its exact-head Verify run #52126462129 passed.
+- **Homes/interiors:** PR #157 (connected neighbour interiors), PR #256 (seven-room grandparents' expansion), and PR #268 (shared room navigation and visit lifecycle) are merged. PR #267 is closed without merging; its useful behaviour was reconciled through #268 and is present on current main. Do not revive or build on the stale #267 branch.
 - **Phone:** PRs #230, #233, #234 and #238.
 - **Computer:** PRs #239–#244.
 - **Battle royale phone game:** PR #236 foundation and PR #247 Android controls.
@@ -916,7 +916,7 @@ The previous equal-phase estimate (16%) hid progress inside Phase 1 and was too 
 | Phase | Weight | Acceptance bullets | Current earned points | Current status |
 |---|---:|---:|---:|---|
 | 0 — Reconcile project state | 5 | 5 | 5.00 | Complete audit and inventory |
-| 1 — Homes and interiors | 20 | 7 | 10.00 | Seven implementation areas have source-audited candidates; verification/integration remains pending |
+| 1 — Homes and interiors | 20 | 7 | 20.00 | All seven acceptance bullets integrated on current main and exact-head Verify passed |
 | 2 — Shared world simulation | 10 | 6 | 0.00 | Not started |
 | 3 — Public places and economy | 10 | 7 | 0.00 | Not started in execution order |
 | 4 — Phone | 10 | 6 | 0.00 | Not started in execution order |
@@ -926,14 +926,14 @@ The previous equal-phase estimate (16%) hid progress inside Phase 1 and was too 
 | 8 — Presentation and audio | 7 | 6 | 0.00 | Not started in execution order |
 | 9 — Whole-game acceptance | 7 | 6 | 0.00 | Not started |
 | 10 — Android optimization and device acceptance | 5 | 15 | 0.00 | Deferred until the final phase |
-| **Total** | **100** | **76** | **15.00** | **15%** |
+| **Total** | **100** | **76** | **25.00** | **25%** |
 
-Phase 1's current half-credit is intentionally provisional: the connected-room candidate, six-home layouts/interactions, grandparents expansion dependency, schedule-aware action handling, save/restore and journal/memory hooks are present and source-inspected in the active candidate. Its tests have not been executed on this exact head, and the stacked changes have not been integrated by Avi. Therefore none of those seven bullets receives the 0.75 or 1.0 stage yet. The next real progress movement comes from executed exact-head verification (up to 0.75 per bullet), followed by Avi-approved integration and acceptance (the remaining credit).
+Phase 1's seven bullets now receive full credit: PR #157, #256 and #268 are integrated on current main; the six-home room registries, shared direct-doorway resolver, privacy/access checks, schedule-aware resident actions, bounded save/restore state, and journal/memory hooks are present with focused regression coverage. Current main at 973dd4ccb005f84ddb4eb9048e0f192420af852a passed exact-head Verify run #52665448136. This is automated acceptance evidence, not a manual playthrough or Android-device test.
 
-**Current score: 15/100 = 15%.** This replaces the earlier coarse 16% estimate; the one-point recalibration is not a loss of work. It is a more honest accounting system that exposes the difference between implemented candidates, verified changes and integrated acceptance. Recompute this scorecard after each meaningful evidence change, without counting the same work twice.
+**Current score: 25/100 = 25%.** This replaces the earlier 15/100 snapshot after Avi-approved Phase 1 integration on current main. Phase 0 earns 5/5; Phase 1 earns 20/20. Phases 2–10 remain at zero until their turn. Recompute after each meaningful evidence change without counting the same work twice.
 
 - Phase 0: 5/5 points.
-- Phase 1: 10/20 points (seven acceptance bullets × half-credit).
+- Phase 1: 20/20 points (seven acceptance bullets × full integration/acceptance credit).
 - Phases 2–10: 0 points until their turn in the fixed execution order.
 - Latest #267 candidate at this snapshot: `63f9adf27ab2f98b6ac10b4ae74d70b8e4562ec2`, 74 commits ahead / 0 behind #256, ten changed files; open/draft. Tests authored but not executed; no build, manual playthrough, Android-device test or merge claimed.
 
@@ -946,3 +946,62 @@ The six-home directory parity check covered the five neighbour homes because the
 - Source-level inspection of the schedule found multiple home/around entries for both residents. The test is authored but not executed; this source check does not claim the Node test suite passed.
 - Latest #267 exact head: `63f9adf27ab2f98b6ac10b4ae74d70b8e4562ec2`; 74 commits ahead / 0 behind #256; ten changed files; open/draft.
 - The deliverable-weighted overall roadmap score remains 15%; adding unexecuted regression coverage does not earn verification credit.
+
+
+---
+
+## Avi's execution correction and Phase 1 revalidation — 30 Dec 2026
+
+Avi's latest direction on PR #257 supersedes the historical Phase 1 candidate snapshots above. The ten-phase structure and ownership boundaries remain approved. The earliest-incomplete-phase rule remains mandatory; refresh current main, open PRs, branch heads and exact-head CI before each slice. Do not treat a stale branch or an authored test as integrated evidence.
+
+### Current repository baseline and home-branch reconciliation
+
+- **Current main:** 973dd4ccb005f84ddb4eb9048e0f192420af852a.
+- **PR #157:** merged as 2a451a8591b46cce14cb5f28373ab1239aac3b60.
+- **PR #256:** merged as 52dce6f92dbd75f24c3495c99b6ab5daaa1534a0; grandparents' home has seven connected rooms, including entrance, dining room and garden.
+- **PR #268:** merged as 35f3a1750a5ea116c37327bc6e81cdfcae4e3cca; this is the current-main integration of shared room navigation, access enforcement, active neighbour-home visit lifecycle, save/restore, resident-dependent actions and regression coverage.
+- **PR #267:** closed without merging. Its latest head was 95934cc3571b01e685034541434ee0e4679a611e; the branch compares as diverged from current main (133 commits ahead / 277 behind) and must not be revived or used as a base.
+
+### PR #267 useful-behaviour reconciliation result
+
+A read-only comparison of the closed #267 branch against current main, including its file list and relevant source/test patches, found no remaining Phase 1 runtime slice that needs to be ported:
+
+- Shared direct-room navigation and room graph validation are present in src/world/room-navigation.ts and tests/room-navigation.test.mjs.
+- Neighbour-home visit snapshots, household visit high-water counters, normalized invitation access, critical-flag retention, resident requirements, action timing and day rollover are present in src/world/neighbour-home-visits.ts, src/main.ts, and the neighbour-home lifecycle/visit tests.
+- Grandparents' home inspection and plant-care persistence, contextual room actions, keepsake/inventory descriptions and the seven-room graph are present in src/world/home-rooms.ts and tests/home-rooms.test.mjs.
+- Six-home identity, resident schedule parity, direct-doorway access, and distinct room/activity signatures are covered by the current room-navigation and neighbour-home test suites.
+- The #267 pet-room type/test additions are already identical to current main. Its three new-room CSS selectors for entrance, dining room and garden are also present in current src/style.css.
+- The no-board/card/puzzle constraint is protected by the current neighbour-home regression test; the authored Shetty building activity and Nayak craft activity remain non-board activities.
+
+Therefore, no fresh port from #267 is justified. Its unique useful work is already represented on current main; its stale branch remains closed.
+
+### Phase 1 acceptance and scorecard
+
+All seven Phase 1 acceptance bullets are satisfied on current main:
+
+1. Connected-neighbour-interiors foundation and dependencies reconciled (#157 and #268 merged).
+2. Shared direct-doorway movement, reciprocal room graphs, access/invitation/family-only rules and registry validation integrated across the six homes.
+3. Distinct authored room layouts and meaningful household hotspots/interactions retained across the six homes.
+4. Grandparents' home expansion integrated (#256 merged).
+5. Hotspot actions enforce resident presence, named-resident requirements, privacy, schedules and correct time costs; failed actions do not consume time or mutate state.
+6. Active visits, visit numbering, daily action limits, inspections, plant care and relevant household state survive save/load and bounded flag retention.
+7. Successful household actions connect to the existing journal/memory mechanisms without Mira editing authored story or dialogue.
+
+**Exact verification:** current main at 973dd4ccb005f84ddb4eb9048e0f192420af852a passed Verify run #52665448136. The build job completed story-graph lint, asset-manifest validation, story/relationship validation, TypeScript checking, production build and production-bundle isolation. The current-main Pages build/deploy run #52665448087 also succeeded. This is automated evidence only; no manual playthrough or Android-device acceptance is claimed.
+
+**Updated score:** Phase 0 = 5/5; Phase 1 = 20/20; total = **25/100 (25%)**. Phases 2–10 remain 0 until their turn. No weight or bullet count changed.
+
+### Out-of-order technical candidates — park, do not advance
+
+The following Phase 6 draft PRs were created before this plan correction was retrieved. They are all open, draft and unmerged; they are not Phase 1 evidence and must not be merged or expanded while an earlier phase remains active:
+
+- #415 festival-aware public-place opening hours — 844c47fbc0e0329c308114aa0851af31de52e992.
+- #416 public-place visit save retention — 8ca83dc2186532d83c85476247a448d09a01c835.
+- #417 festival registry integrity — 8d950f49b475d120c914821a165ee13d3ecf03ab.
+- #418 festival save-recovery verification — 8cf1314f54bd5d6a3d32b3c21d1550b4bdf4dda4.
+
+Preserve these drafts for later owner review; do not merge, close, or continue them without Avi's direction.
+
+### Next phase
+
+Phase 1 exit criteria are met on current main. The next work must begin at **Phase 2 — Unify world simulation and shared state**, with a fresh live-state/PR/branch/CI reconciliation and one narrow technical vertical slice at a time. Do not revisit #267 or create another home-navigation system. Avi retains all review and merge authority.
