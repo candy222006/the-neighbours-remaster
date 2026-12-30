@@ -117,3 +117,47 @@ test('C2-72 is wired independently and only its attended path reaches the C2-14 
   assert.match(main, /c2-72-missed/);
   assert.match(close, /c2-72-complete/);
 });
+
+
+test('C2-70 uses Kavitha’s existing acquaintance record and preserves her independent notebook scene', async () => {
+  const story = await loadModule('src/story/chapter-two-late-mainline.ts');
+  const firstMeeting = story.getChapterTwoKavithaNotebookEvent('SATURDAY', 'MORNING', 'nayak-home', [], { familiarity: 0 }, 3);
+  assert.ok(firstMeeting);
+  assert.equal(firstMeeting.id, 'c2-70-names-in-the-notebook');
+  assert.equal(firstMeeting.completeFlag, 'c2-70-complete');
+  assert.match(firstMeeting.text, /I’m Kavitha, Rohan and Tara’s mother/);
+  assert.match(firstMeeting.text, /These are mine/);
+  assert.match(firstMeeting.text, /A tidy page can still be wrong/);
+  assert.equal(firstMeeting.choices.length, 1);
+  assert.equal(firstMeeting.choices[0].effects[0].flag, undefined);
+  assert.equal(firstMeeting.choices[0].effects[0].changes.familiarity, 1);
+  const known = story.getChapterTwoKavithaNotebookEvent('SATURDAY', 'MORNING', 'nayak-home', [], { familiarity: 1 }, 3);
+  assert.ok(known);
+  assert.doesNotMatch(known.text, /I’m Kavitha/);
+  assert.equal(known.choices[0].effects[0].changes.familiarity, undefined);
+  assert.equal(story.getChapterTwoKavithaNotebookEvent('SATURDAY', 'MORNING', 'nayak-home', ['c2-70-complete'], { familiarity: 0 }, 3), null);
+});
+
+test('C2-70 is returned by the integrated resolver in Kavitha’s real Saturday-morning window', async () => {
+  const arcs = await loadModuleGraph('src/story/arcs/index.ts');
+  const keys = ['ananya','meera','devika','isha-shetty','kabir-shetty','kiran-shetty','deepa-shetty','rohan-nayak','tara-nayak','sandeep-nayak','kavitha-nayak','lakshmi','raghav','nandini','arjun','ajja','ajji'];
+  const zero = { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 };
+  const relationships = Object.fromEntries(keys.map(key => [key, { ...zero }]));
+  const event = arcs.getCharacterArcEvent('SATURDAY', 'MORNING', 'nayak-home', [], relationships, 3);
+  assert.equal(event?.id, 'c2-70-names-in-the-notebook');
+  assert.equal(event?.character, 'kavitha-nayak');
+  assert.equal(event?.requiresCharacterPresence, true);
+});
+
+test('the existing schedule places Kavitha at Nayak home on Saturday morning', async () => {
+  const world = await loadModuleGraph('src/world/daily-loop.ts');
+  const people = world.peopleAt('SATURDAY', 'MORNING', 'nayak-home', [], 19);
+  assert.ok(people.some(person => person.id === 'kavitha-nayak' && person.status === 'around'));
+});
+
+test('C2-70 missed window and C2-14 callback are attendance-gated', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const close = await readFile(new URL('../src/story/chapter-two-close.ts', import.meta.url), 'utf8');
+  assert.match(main, /c2-70-missed/);
+  assert.match(close, /c2-70-complete/);
+});

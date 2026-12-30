@@ -2540,3 +2540,8 @@ C2-68 now plays Thursday afternoon at Shetty home only when Isha is already know
 ## C2-72 Appa call runtime integration — 30 December 2026
 
 The one-time Thursday-evening call with Raghav is now available at the grandparents' home. It does not route through the Lakshmi/Nandini family-call handler, does not join C2-57 and makes no promise about a visit date. Attendance and missed-window flags protect the C2-14 callback without adding a recurring contact system.
+
+
+## C2-70 Kavitha notebook runtime integration — 30 December 2026
+
+The Saturday-morning field-notebook scene is now connected through the normal character-arc resolver and requires Kavitha's existing home presence. A missed first meeting is recovered through the existing `kavitha-nayak` familiarity record; if she is already known, no duplicate introduction is shown. No new acquaintance flag, collection mechanic or player task is added.

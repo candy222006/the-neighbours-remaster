@@ -31,6 +31,10 @@ function sharedSpaceReflection(flags: string[]): string {
 function personalCallbacks(flags: string[]): string[] {
   const notes: string[] = [];
 
+  if (has(flags, 'c2-70-complete')) {
+    notes.push('Kavitha showed me the field notebook she keeps for her own interest in biology. She did not turn it into a lesson or ask me to collect anything.');
+  }
+
   if (has(flags, 'c2-72-complete')) {
     notes.push('Appa and I had a direct, ordinary conversation during the longer stay. He missed me without asking me to return or promising a visit date.');
   }

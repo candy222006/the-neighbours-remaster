@@ -333,7 +333,7 @@ Additional thematic parallels remain separate from the numbered mainline: `c2-ka
 
 ### Screenplay-only mainline candidates
 
-The remaining **12 required mainline entries** not yet connected to their dedicated numbered runtime scenes are C2-69, C2-70, C2-73–C2-77 and C2-79–C2-83. Some topics already have optional runtime arc counterparts under different event IDs and availability windows; see the crosswalk below. A related runtime event does not mean the screenplay scene has been integrated verbatim or become mandatory. Their date windows are intended production anchors, not proof that a player can currently encounter the numbered scene.
+The remaining **11 required mainline entries** not yet connected to their dedicated numbered runtime scenes are C2-69, C2-73–C2-77 and C2-79–C2-83. Some topics already have optional runtime arc counterparts under different event IDs and availability windows; see the crosswalk below. A related runtime event does not mean the screenplay scene has been integrated verbatim or become mandatory. Their date windows are intended production anchors, not proof that a player can currently encounter the numbered scene.
 
 C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-path morning segment. It now advances Kabir's model from the road-turn decision in C2-20 to a separate bus-stop/access decision; if C2-20 was missed, it gives only a brief recovery. It is not an additional mandatory stop.
 
@@ -1104,3 +1104,8 @@ The C2-66 Candy-only path now distinguishes the observation Candy offered during
 ## C2-72 Appa call runtime integration — 30 December 2026
 
 C2-72 is now a one-time personal activity at the grandparents' home on Thursday 25 June evening. It is a direct call with Raghav, separate from C2-57's conversation with Amma and Nandini and separate from the existing Lakshmi/Nandini phone-call arc. It creates no visit date, daily-contact obligation or family task. The C2-14 callback is attendance-gated.
+
+
+## C2-70 Kavitha notebook runtime integration — 30 December 2026
+
+C2-70 is now a Saturday-morning Nayak-home character scene. It requires Kavitha to be naturally present. If Candy has not met her, she introduces herself and the scene records familiarity in the existing `kavitha-nayak` relationship record; if C2-45 already established familiarity, the introduction is omitted. No new `met-*` flag or hobby/collection system is created. The scene has one continuation, and its C2-14 callback is attendance-gated.

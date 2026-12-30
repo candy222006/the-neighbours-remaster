@@ -1,4 +1,6 @@
 import type { PersonalActivityEvent } from '../world/personal-activities';
+import type { CharacterArcEvent } from './arcs/types';
+import type { RelationshipStats } from './types';
 
 const has = (flags: string[], flag: string): boolean => flags.includes(flag);
 
@@ -79,4 +81,38 @@ export function getChapterTwoAppaCallEvent(
     'c2-72-appa-call-heard',
     'Appa returns to his work without making a plan for my return. The call has made the distance feel ordinary for a while.'
   );
+}
+
+
+export function getChapterTwoKavithaNotebookEvent(
+  day: string, period: string, locationId: string, flags: string[],
+  relationship: Pick<RelationshipStats, 'familiarity'>, week: number
+): CharacterArcEvent | null {
+  if (week !== 3 || day !== 'SATURDAY' || period !== 'MORNING' || locationId !== 'nayak-home' ||
+      has(flags, 'c2-70-complete') || has(flags, 'c2-70-missed')) return null;
+  const firstMeeting = relationship.familiarity <= 0;
+  const opening = firstMeeting
+    ? 'Kavitha looks up from the notebook. “I’m Kavitha, Rohan and Tara’s mother. I don’t think we’ve properly met.” I introduce myself.\n\n'
+    : '';
+  return {
+    id: 'c2-70-names-in-the-notebook',
+    character: 'kavitha-nayak',
+    speaker: 'Kavitha',
+    title: 'The names in the notebook',
+    locationId: 'nayak-home',
+    completeFlag: 'c2-70-complete',
+    requiresCharacterPresence: true,
+    text: opening + "Kavitha has a notebook open on the veranda table. Several leaves are pressed between sheets of paper, each one separated by a small strip of tissue. A pencil lies beside the page, and a glass of water has been pushed towards the far corner to keep it away from the paper.\n\nShe looks up when I approach.\n\nKAVITHA: I'm sorting these before I forget which day they came from.\n\nI ask whether they are for school.\n\nKAVITHA: Some of them were. These are mine.\n\nShe turns the notebook so I can see. Each leaf has a date and a short note beside it. Some entries describe where she found it; others mention how the edges changed after a few days of rain. The handwriting is neat but not decorative. A few pages have corrections where she has changed a plant name or added a question mark.\n\nKAVITHA: I used to keep these for lessons. Then I realised I was collecting them even when I had no class that needed them.\n\nShe picks up one of the thinner leaves by its stem. It has dried flatter than the others, and one edge has curled slightly.\n\nKAVITHA: This one looked ordinary when I found it. After it dried, the veins became much easier to see.\n\nI look more closely. The lines are fine and uneven, branching from the centre towards the edge.\n\nCANDY: It looks different from when it was fresh.\n\nKAVITHA: It is different. Pressing it preserves one stage. It doesn't preserve the whole plant.\n\nShe says that is one of the things she tries to explain to students. A specimen can be useful, but it is not the same as watching something grow. A leaf in a notebook cannot show the way it moved in the wind or how its colour changed after rain. The record is still valuable; it simply answers a smaller question.\n\nShe turns to another page. This one has a small sketch beside the pressed leaf. The sketch is less precise than the specimen, but it includes the shape of the branch and the way the leaves were arranged.\n\nKAVITHA: I drew this before I pressed it. I wanted to remember where it sat on the branch.\n\nI ask whether she enjoys drawing.\n\nKAVITHA: I'm not very good at it. That's probably why I still do it.\n\nShe says she likes the part of biology that begins before someone knows the correct name. A student notices that one leaf is rougher than another, or that a flower closes when the light changes. The question comes first; the vocabulary follows. She does not mind teaching the names, but she wants students to have something they are curious about before the lesson becomes a list.\n\nKAVITHA: If they remember one thing because they noticed it themselves, I don't have to keep asking them to remember it.\n\nShe closes the notebook halfway, then opens it again to a page near the back. There is a gap where she has left space for another specimen.\n\nCANDY: Are you going to fill that one?\n\nKAVITHA: Maybe. I don't collect something just because there is an empty space.\n\nShe says it with a small smile. The notebook is not an assignment, and she does not need to complete it. Some pages have more detail than others. A few entries remain questions because she has not found a reliable answer.\n\nShe asks whether I still watch science videos. I tell her I do, especially when a small question leads to something I had not expected to learn.\n\nKAVITHA: That's a good way to start. Just don't let the video convince you that you understand the whole subject in ten minutes.\n\nI laugh. She says she watches short explanations too, but she likes checking what they leave out. A clear diagram can make a process easier to understand, but it can also hide how many conditions affect it in real life.\n\nShe turns one page back and points to a note about the same plant seen in two different places. The leaves are similar, but the light and soil around them were not. She has not written a conclusion because she would need more observations.\n\nKAVITHA: I can write down what I saw. I don't have to pretend I know why it happened.\n\nI notice one entry where the first label has been crossed out but is still readable. The new note beside it is shorter, with a question mark at the end.\n\nCANDY: You changed the name?\n\nKAVITHA: I changed my mind about the name. I wrote the first one because the leaf smelled familiar. Then I looked at how the leaves joined the stem. It didn't fit.\n\nShe says she used to erase the first label and write the correction neatly. Later she realised that removed the useful part: what she had noticed first and what made her check again.\n\nKAVITHA: Now I leave the mistake where I can see it. It reminds me what I need to verify next time.\n\nI ask whether she minds having an unfinished page.\n\nKAVITHA: Only when I want the notebook to look tidy. A tidy page can still be wrong.\n\nShe smiles and turns to another entry. This one has no pressed leaf, only a small drawing and a note about where it grew. She explains that she does not take a specimen every time. If there is only one plant, or if she wants to remember how it sits among the others, she sketches it and leaves it where it is. The drawing is not enough to identify it later, but it keeps the shape of the place in her memory.\n\nKAVITHA: Sometimes the best thing to collect is a note.\n\nThe remark sounds like something she has learned by doing it, not something she prepared for a class.\n\nThe sentence is practical rather than grand. She returns the leaf to its paper sleeve and closes the notebook.\n\nA breeze moves through the veranda. The edge of the tissue lifts, and Kavitha places the notebook on top of it until the air settles.\n\nKAVITHA: I should put these away before the humidity decides to join the lesson.\n\nShe gathers the pencil and the loose sheets. I offer to move the glass, but she has already picked it up.\n\nKAVITHA: I've got it. You can keep your hands free.\n\nShe carries the notebook inside. The conversation has not become a biology lesson, and I have not been given anything to collect or complete. It has simply shown me something she keeps for herself: a record of details that interest her, even when nobody has asked her to teach them.",
+    choices: [{
+      label: 'Continue.',
+      response: 'Kavitha closes the notebook and carries it inside. It remains a private record of details she wants to understand, not an assignment or a task for me.',
+      effects: [{
+        character: 'kavitha-nayak',
+        changes: firstMeeting ? { familiarity: 1, respect: 1 } : {},
+        memory: firstMeeting
+          ? 'Candy met Kavitha at the Nayak home and heard about the field notebook she keeps for her own interest in biology.'
+          : 'Candy heard about Kavitha’s private field notebook and her habit of keeping observations, corrections and unanswered questions together.'
+      }]
+    }]
+  };
 }
