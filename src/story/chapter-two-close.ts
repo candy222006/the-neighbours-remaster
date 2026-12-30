@@ -31,6 +31,13 @@ function sharedSpaceReflection(flags: string[]): string {
 function personalCallbacks(flags: string[]): string[] {
   const notes: string[] = [];
 
+  if (has(flags, 'c2-76-complete')) {
+    notes.push('I met Sahana at the pharmacy and saw how she helps people read labels without exposing their private questions. I left without buying anything.');
+  }
+  if (has(flags, 'c2-77-complete')) {
+    notes.push('I visited Ananya while her children tested their paper bridge. I was a neighbour sharing the room, not a helper or substitute parent.');
+  }
+
   if (has(flags, 'c2-75-complete')) {
     notes.push('Ajji and I shared breakfast in the kitchen. She kept the meal and her own routine in her hands; I was simply company for a little of the morning.');
   }

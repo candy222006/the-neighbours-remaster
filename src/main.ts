@@ -19,7 +19,7 @@ import { getChapterTwoCloseEvent } from './story/chapter-two-close';
 import { getChapterTwoFinalSceneEvent } from './story/chapter-two-final-scene';
 import { getChapterTwoFamilyMidpointEvent } from './story/chapter-two-family-midpoint';
 import { getChapterTwoFamilyEveningEvent, getChapterTwoFirstFollowThroughEvent, getChapterTwoTrialConclusionEvent } from './story/chapter-two-shared-space-followthrough';
-import { getChapterTwoAppaCallEvent, getChapterTwoIshaVersionEvent, getChapterTwoLaneWithoutLightsEvent, getChapterTwoNandiniSampleLessonEvent, getChapterTwoShankarConversationEvent, getChapterTwoAjjiKitchenMomentEvent } from './story/chapter-two-late-mainline';
+import { getChapterTwoAppaCallEvent, getChapterTwoIshaVersionEvent, getChapterTwoLaneWithoutLightsEvent, getChapterTwoNandiniSampleLessonEvent, getChapterTwoShankarConversationEvent, getChapterTwoAjjiKitchenMomentEvent, getChapterTwoSahanaLabelEvent, getChapterTwoAnanyaBridgeFollowThroughEvent } from './story/chapter-two-late-mainline';
 import { getFamilyCallArcEvent } from './story/arcs/family';
 import { getFamilyCheckIns, type FamilyCheckIn, type FamilyCheckInCharacter } from './story/family-checkins';
 import { getDailySocialExchange } from './world/social-dialogue';
@@ -2808,6 +2808,26 @@ function renderDailyLife(): void {
     state.flags.push('c2-75-missed');
     save(true);
   }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex >= 16 &&
+    (state.world.dayIndex > 16 || state.world.periodIndex > 0) &&
+    !state.flags.includes('c2-76-complete') &&
+    !state.flags.includes('c2-76-missed')
+  ) {
+    state.flags.push('c2-76-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex >= 18 &&
+    (state.world.dayIndex > 18 || state.world.periodIndex > 0) &&
+    !state.flags.includes('c2-77-complete') &&
+    !state.flags.includes('c2-77-missed')
+  ) {
+    state.flags.push('c2-77-missed');
+    save(true);
+  }
 
 
 
@@ -3069,6 +3089,51 @@ function renderDailyLife(): void {
 
 
 
+
+
+  const chapterTwoSahanaLabel = getChapterTwoSahanaLabelEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags,
+    localPeople.filter(person => person.status === 'around').map(person => person.id)
+  );
+  if (chapterTwoSahanaLabel) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoSahanaLabel.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'A quiet first conversation with Sahana at the pharmacy.';
+    const cost = document.createElement('small');
+    cost.textContent = 'USES THIS PART OF THE DAY';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoSahanaLabel));
+    activities.append(storyButton);
+  }
+
+  const chapterTwoAnanyaBridge = getChapterTwoAnanyaBridgeFollowThroughEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags,
+    localPeople.filter(person => person.status === 'around').map(person => person.id)
+  );
+  if (chapterTwoAnanyaBridge) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoAnanyaBridge.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'A neighbourly visit while Ananya’s children test their paper bridge.';
+    const cost = document.createElement('small');
+    cost.textContent = 'USES THIS PART OF THE DAY';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoAnanyaBridge));
+    activities.append(storyButton);
+  }
 
   const chapterTwoAjjiKitchenMoment = getChapterTwoAjjiKitchenMomentEvent(
     state.world.dayIndex,

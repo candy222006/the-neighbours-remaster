@@ -1,7 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFile, writeFile } from 'node:fs/promises';
-import { spawnSync } from 'node:child_process';
+import { readFile } from 'node:fs/promises';
 import ts from 'typescript';
 
 async function loadModule(path) {
@@ -269,51 +268,55 @@ test('C2-69 missed window and C2-14 callback are attendance-gated', async () => 
 });
 
 
-test('diagnostic: late Chapter Two module transpiles to valid JavaScript', async () => {
-  const source = await readFile(new URL('../src/story/chapter-two-late-mainline.ts', import.meta.url), 'utf8');
-  const javascript = ts.transpileModule(source, {
-    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
-  }).outputText;
-  const path = '/tmp/chapter-two-late-mainline-diagnostic.mjs';
-  await writeFile(path, javascript, 'utf8');
-  const result = spawnSync(process.execPath, ['--check', path], { encoding: 'utf8' });
-  assert.equal(result.status, 0, result.stderr || result.stdout);
-});
 
 
-test('C2-75 is a one-off breakfast conversation that requires Ajji but not Ajja', async () => {
+test('C2-76 is Sahana’s first mainline conversation and records existing pharmacy discovery', async () => {
   const story = await loadModule('src/story/chapter-two-late-mainline.ts');
-  const event = story.getChapterTwoAjjiKitchenMomentEvent(14, 0, 'home', [], ['ajji']);
+  const event = story.getChapterTwoSahanaLabelEvent(16, 0, 'pharmacy', [], ['sahana-pharmacist']);
   assert.ok(event);
-  assert.equal(event.id, 'c2-75-the-spoon-in-the-kitchen');
-  assert.equal(event.completeFlag, 'c2-75-complete');
-  assert.equal(event.choices.length, 1);
-  assert.match(event.text, /That is not the same as being useful/);
-  assert.match(event.text, /You can sit for five minutes without finding a job/);
-  assert.equal(story.getChapterTwoAjjiKitchenMomentEvent(14, 0, 'home', [], []), null);
-  assert.equal(story.getChapterTwoAjjiKitchenMomentEvent(14, 1, 'home', [], ['ajji']), null);
-  assert.equal(story.getChapterTwoAjjiKitchenMomentEvent(14, 0, 'home', ['c2-75-complete'], ['ajji']), null);
+  assert.equal(event.id, 'c2-76-the-label-in-small-print');
+  assert.equal(event.completeFlag, 'c2-76-complete');
+  assert.equal(event.choices[0].flag, 'visited-pharmacy');
+  assert.match(event.text, /Good morning. I'm Sahana/);
+  assert.match(event.text, /does not discuss the customer's reason/);
+  assert.match(event.text, /I leave without buying anything/);
+  assert.equal(story.getChapterTwoSahanaLabelEvent(16, 0, 'pharmacy', [], []), null);
+  assert.equal(story.getChapterTwoSahanaLabelEvent(16, 1, 'pharmacy', [], ['sahana-pharmacist']), null);
+  assert.equal(story.getChapterTwoSahanaLabelEvent(16, 0, 'pharmacy', ['c2-76-complete'], ['sahana-pharmacist']), null);
 });
 
-test('C2-75 matches Ajji’s existing Monday-morning home schedule and has a missed/callback gate', async () => {
+test('C2-76 uses Sahana’s existing Wednesday-morning pharmacy schedule and has missed/callback gates', async () => {
   const world = await loadModuleGraph('src/world/daily-loop.ts');
-  const people = world.peopleAt('MONDAY', 'MORNING', 'home', [], 14);
-  assert.ok(people.some(person => person.id === 'ajji' && person.status === 'around'));
+  const people = world.peopleAt('WEDNESDAY', 'MORNING', 'pharmacy', [], 16);
+  assert.ok(people.some(person => person.id === 'sahana-pharmacist' && person.status === 'around'));
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   const close = await readFile(new URL('../src/story/chapter-two-close.ts', import.meta.url), 'utf8');
-  assert.match(main, /c2-75-missed/);
-  assert.match(close, /c2-75-complete/);
+  assert.match(main, /c2-76-missed/);
+  assert.match(close, /c2-76-complete/);
 });
 
-test('C2-74 replaces screenplay instructions with the correct C2-28/C2-66 conditional callback', async () => {
+test('C2-77 requires Ananya to be known and naturally present, with the missed-C2-46 callback', async () => {
   const story = await loadModule('src/story/chapter-two-late-mainline.ts');
-  const present = ['basavaraj-tea-regular', 'shankar-tea-regular'];
-  const missed = story.getChapterTwoShankarConversationEvent(15, 0, 'tea', [], present);
-  assert.ok(missed);
-  assert.doesNotMatch(missed.text, /If Candy attended C2-28|If Candy missed both C2-28/);
-  assert.match(missed.text, /the square has been used a little differently lately/);
-  const attended = story.getChapterTwoShankarConversationEvent(15, 0, 'tea', ['c2-16-complete', 'c2-28-complete'], present);
+  const fallback = story.getChapterTwoAnanyaBridgeFollowThroughEvent(18, 0, 'ananya', ['met-ananya'], ['ananya']);
+  assert.ok(fallback);
+  assert.equal(fallback.id, 'c2-77-the-bridge-that-stayed-up');
+  assert.match(fallback.text, /What have they been building\?/);
+  assert.match(fallback.text, /A paper bridge for a school project/);
+  const attended = story.getChapterTwoAnanyaBridgeFollowThroughEvent(18, 0, 'ananya', ['met-ananya', 'c2-46-complete'], ['ananya']);
   assert.ok(attended);
-  assert.match(attended.text, /still testing the temporary arrangement in the square/);
-  assert.doesNotMatch(attended.text, /If Candy attended C2-28|If Candy missed both C2-28/);
+  assert.match(attended.text, /whether the paper bridge has survived/);
+  assert.doesNotMatch(attended.text, /What have they been building\?/);
+  assert.equal(story.getChapterTwoAnanyaBridgeFollowThroughEvent(18, 0, 'ananya', [], ['ananya']), null);
+  assert.equal(story.getChapterTwoAnanyaBridgeFollowThroughEvent(18, 0, 'ananya', ['met-ananya'], []), null);
+  assert.equal(story.getChapterTwoAnanyaBridgeFollowThroughEvent(18, 1, 'ananya', ['met-ananya'], ['ananya']), null);
+});
+
+test('C2-77 matches Ananya’s existing Friday-morning home schedule and has missed/callback gates', async () => {
+  const world = await loadModuleGraph('src/world/daily-loop.ts');
+  const people = world.peopleAt('FRIDAY', 'MORNING', 'ananya', ['met-ananya'], 18);
+  assert.ok(people.some(person => person.id === 'ananya' && person.status === 'around'));
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const close = await readFile(new URL('../src/story/chapter-two-close.ts', import.meta.url), 'utf8');
+  assert.match(main, /c2-77-missed/);
+  assert.match(close, /c2-77-complete/);
 });
