@@ -33,3 +33,22 @@ test('the shared-period timing note preserves all eight authored date/location p
     'C2-72', 'C2-26', 'C2-77', 'C2-47', 'C2-78', 'C2-12', 'C2-73', 'C2-37'
   ]) assert.ok(matrix.includes(pair), pair + ' must remain in the documented calendar');
 });
+
+
+test('same-period travel and non-advancing personal activities preserve the shared window', async () => {
+  const main = await read('src/main.ts');
+  assert.match(
+    main,
+    /function openPersonalActivity\(event: PersonalActivityEvent, advanceTime = true\): void/
+  );
+  assert.match(
+    main,
+    /if \(state\.mode === 'free-roam' && advanceTime\) advanceWorldTimeWithinNeighbourHomeVisit\(\)/
+  );
+
+  const loop = await read('src/world/daily-loop.ts');
+  assert.match(
+    loop,
+    /export function travelToPlace\(state: WorldState, locationId: LocationId\): WorldState \{\s*return \{ \.\.\.state, locationId \};\s*\}/
+  );
+});
