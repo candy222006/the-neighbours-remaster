@@ -381,7 +381,8 @@ export function getChapterTwoMeeraFolderFollowThroughEvent(
   day: string, period: string, locationId: string, flags: string[], week: number
 ): CharacterArcEvent | null {
   if (week !== 3 || day !== 'WEDNESDAY' || period !== 'EVENING' || locationId !== 'meera-home' ||
-      !has(flags, 'met-meera') || !has(flags, 'c2-meera-photo-essay-complete') ||
+      !has(flags, 'met-meera') || !has(flags, 'c2-61-complete') ||
+      !has(flags, 'c2-meera-photo-essay-complete') ||
       has(flags, 'c2-83-complete') || has(flags, 'c2-83-missed')) return null;
   return {
     id: 'c2-83-the-folder-she-closes',
