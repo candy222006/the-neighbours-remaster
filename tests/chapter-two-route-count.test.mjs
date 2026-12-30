@@ -240,10 +240,10 @@ test("C2-14 C2-66 callback respects the C2-28 route and resident presence", () =
   assert.ok(!callback.includes("the residents had begun only the small next step they chose"));
 });
 
-test("C2-14 date boundary follows the final Monday-morning scene", () => {
+test("C2-14 date boundary follows the final Sunday-night scene", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const closing = sceneById(screenplay, "14");
-  assert.ok(closing.includes("Monday 6 July, later morning, after C2-84"));
+  assert.ok(closing.includes("Monday 29 June, date-boundary transition after Sunday 28 June and C2-84"));
   assert.ok(closing.includes("**C2-84 book-shelf callback — include only if Candy attended C2-84; otherwise omit this paragraph:**"));
   assert.ok(closing.includes("if Candy missed C2-84, omit that paragraph and do not claim the book was moved onto the shelf"));
 });
@@ -373,15 +373,15 @@ test("C2-64 power-cut atmosphere remains ordinary and grounded", () => {
 });
 
 
-test("Chapter Two metadata and closing reflection match its three-week chronology", () => {
+test("Chapter Two metadata and closing reflection match its two-week chronology", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const opening = screenplay.slice(0, screenplay.indexOf("## Chapter-level choice map"));
   const closing = sceneById(screenplay, "14");
-  assert.ok(opening.includes("Monday 15 June–Monday 6 July 2026 (three weeks)."));
-  assert.ok(opening.includes("The chapter is a three-week slice, not a promise of three weeks"));
-  assert.ok(!opening.includes("two-week"));
-  assert.ok(closing.includes("I spent three weeks nearby"));
-  assert.ok(closing.includes("that does not make these three weeks unfinished"));
+  assert.ok(opening.includes("Monday 15 June–Sunday 28 June 2026 (two weeks)."));
+  assert.ok(opening.includes("The chapter is a two-week slice, not a promise of two weeks"));
+  assert.ok(!opening.includes("three-week"));
+  assert.ok(closing.includes("I spent two weeks nearby"));
+  assert.ok(closing.includes("that does not make these two weeks unfinished"));
   assert.ok(!closing.includes("that does not make the week unfinished"));
   assert.ok(closing.includes("Let the three weeks settle before moving on."));
   assert.ok(!closing.includes("I spent two weeks nearby"));
@@ -522,24 +522,24 @@ test("Chapter Two playable-order map matches the full three-week screenplay chro
     "| Mon 29 Jun, morning | C2-75 — The spoon in the kitchen",
     "| Mon 29 Jun, afternoon | C2-66 — The first follow-through",
     "| Mon 29 Jun, evening | C2-80 — The reply to the report",
-    "| Tue 30 Jun, morning | C2-74 — The people who wait",
-    "| Tue 30 Jun, evening | C2-57 — A call that isn't a report",
-    "| Wed 1 Jul, morning | C2-76 — The label in small print",
-    "| Wed 1 Jul, afternoon | C2-69 — The version the group kept",
-    "| Wed 1 Jul, evening | C2-83 — The folder she closes",
-    "| Wed 1 Jul, night | C2-64 — The lane without lights",
-    "| Thu 2 Jul, afternoon | C2-68 — The version she sent",
-    "| Thu 2 Jul, evening | C2-72 — A call from Appa",
-    "| Fri 3 Jul, morning | C2-77 — The bridge that stayed up",
-    "| Fri 3 Jul, evening | C2-81 — The route he won't rush",
-    "| Sat 4 Jul, morning | C2-70 — The names in the notebook",
-    "| Sat 4 Jul, afternoon | C2-78 — The stop on a separate card",
-    "| Sat 4 Jul, evening | C2-73 — The sample lesson",
-    "| Sun 5 Jul, morning | C2-79 — A table between errands",
-    "| Sun 5 Jul, afternoon | C2-71 — What the trial leaves behind",
-    "| Sun 5 Jul, night | C2-82 — The evening that stays ordinary",
-    "| Mon 6 Jul, morning | C2-84 — The book on the shelf",
-    "| Mon 6 Jul, later morning | C2-14 — The next week begins"
+    "| Tue 23 Jun, morning | C2-74 — The people who wait",
+    "| Tue 23 Jun, evening | C2-57 — A call that isn't a report",
+    "| Wed 24 Jun, morning | C2-76 — The label in small print",
+    "| Wed 24 Jun, afternoon | C2-69 — The version the group kept",
+    "| Wed 24 Jun, evening | C2-83 — The folder she closes",
+    "| Wed 24 Jun, night | C2-64 — The lane without lights",
+    "| Thu 25 Jun, afternoon | C2-68 — The version she sent",
+    "| Thu 25 Jun, evening | C2-72 — A call from Appa",
+    "| Fri 26 Jun, morning | C2-77 — The bridge that stayed up",
+    "| Fri 26 Jun, evening | C2-81 — The route he won't rush",
+    "| Sat 27 Jun, morning | C2-70 — The names in the notebook",
+    "| Sat 27 Jun, afternoon | C2-78 — The stop on a separate card",
+    "| Sat 27 Jun, evening | C2-73 — The sample lesson",
+    "| Sun 28 Jun, morning | C2-79 — A table between errands",
+    "| Sun 28 Jun, evening | C2-71 — What the trial leaves behind",
+    "| Sun 28 Jun, night | C2-82 — The evening that stays ordinary",
+    "| Sun 28 Jun, night | C2-84 — The book on the shelf",
+    "| Mon 29 Jun, date boundary | C2-14 — The next week begins"
 
 
 
@@ -573,16 +573,16 @@ test("Chapter Two third-week windows respect established character availability"
   assert.ok(scene("64").includes("**Provisional window:** Wednesday 1 July, night."));
   assert.ok(scene("68").includes("**Provisional window:** Thursday 2 July, afternoon."));
   assert.ok(scene("68").includes("`met-isha` and `isha-arc-3-complete`"));
-  assert.ok(scene("77").includes("**Provisional window:** Friday 3 July, morning."));
-  assert.ok(scene("81").includes("**Provisional window:** Friday 3 July, evening."));
-  assert.ok(scene("69").includes("**Provisional window:** Wednesday 1 July, afternoon."));
+  assert.ok(scene("77").includes("**Provisional window:** Friday 26 June, morning."));
+  assert.ok(scene("81").includes("**Provisional window:** Friday 26 June, evening."));
+  assert.ok(scene("69").includes("**Provisional window:** Wednesday 24 June, afternoon."));
   assert.ok(scene("69").includes("this Wednesday-afternoon window"));
-  assert.ok(scene("72").includes("**Provisional window:** Thursday 2 July, evening."));
-  assert.ok(scene("75").includes("**Provisional window:** Monday 29 June, morning."));
-  assert.ok(scene("80").includes("**Provisional window:** Monday 29 June, evening."));
+  assert.ok(scene("72").includes("**Provisional window:** Thursday 25 June, evening."));
+  assert.ok(scene("75").includes("**Provisional window:** Monday 22 June, morning."));
+  assert.ok(scene("80").includes("**Provisional window:** Monday 22 June, evening."));
   assert.ok(scene("80").includes("c2-kiran-repair-complete"));
-  assert.ok(scene("82").includes("**Provisional window:** Sunday 5 July, night."));
-  assert.ok(scene("83").includes("**Provisional window:** Wednesday 1 July, evening."));
+  assert.ok(scene("82").includes("**Provisional window:** Sunday 28 June, night."));
+  assert.ok(scene("83").includes("**Provisional window:** Wednesday 24 June, evening."));
   assert.ok(scene("83").includes("c2-meera-photo-essay-complete"));
   assert.ok(scene("83").includes("omit C2-83 and its C2-14 callback"));
   assert.ok(scene("83").includes("There is no missed-C2-61 recovery within C2-83"));
@@ -623,7 +623,7 @@ test("C2-77 requires an established acquaintance before Ananya's home visit", ()
   const start = screenplay.indexOf("## C2-77 —");
   const end = screenplay.indexOf("\n## C2-78 —", start + 5);
   const scene = screenplay.slice(start, end);
-  assert.ok(scene.includes("**Provisional window:** Friday 3 July, morning."));
+  assert.ok(scene.includes("**Provisional window:** Friday 26 June, morning."));
   assert.ok(scene.includes("requires the existing `met-ananya` flag"));
   assert.ok(scene.includes("omit C2-77 and its C2-14 callback"));
   assert.ok(scene.includes("If Candy missed C2-46 but has met Ananya"));
@@ -633,7 +633,7 @@ test("C2-77 requires an established acquaintance before Ananya's home visit", ()
 test("C2-81 uses Sandeep's established Friday-evening home window", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const scene = sceneById(screenplay, "81");
-  assert.ok(scene.includes("**Provisional window:** Friday 3 July, evening."));
+  assert.ok(scene.includes("**Provisional window:** Friday 26 June, evening."));
   assert.ok(scene.includes("**Location:** Nayak home, dining area."));
   assert.ok(scene.includes("**Cast:** Sandeep and Candy."));
 });
@@ -641,7 +641,7 @@ test("C2-81 uses Sandeep's established Friday-evening home window", () => {
 test("C2-78 uses Kabir's Saturday window and defers to his existing first-meeting event", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const scene = sceneById(screenplay, "78");
-  assert.ok(scene.includes("**Provisional window:** Saturday 4 July, afternoon."));
+  assert.ok(scene.includes("**Provisional window:** Saturday 27 June, afternoon."));
   assert.ok(scene.includes("**Cast:** Kabir and Candy. No other resident is required for this visit."));
   assert.ok(!/\\bKiran\\b|\\bKIRAN\\b/.test(scene));
   assert.ok(scene.includes("**First-meeting priority:**"));
@@ -678,9 +678,9 @@ test("C2-63 remains unscheduled because every remaining Meera home evening is oc
     "C2-44 (Monday 22 June)",
     "C2-20 (Wednesday 24 June)",
     "C2-21 (Friday 26 June)",
-    "C2-80 or its higher-priority Kiran household event (Monday 29 June)",
-    "C2-83 or its higher-priority Meera prerequisite event (Wednesday 1 July)",
-    "C2-81 (Friday 3 July)"
+    "C2-80 or its higher-priority Kiran household event (Monday 22 June)",
+    "C2-83 or its higher-priority Meera prerequisite event (Wednesday 24 June)",
+    "C2-81 (Friday 26 June)"
   ]) {
     assert.ok(scene.includes(occupiedWindow), "C2-63 screenplay audit must include " + occupiedWindow);
   }
@@ -691,9 +691,9 @@ test("C2-63 remains unscheduled because every remaining Meera home evening is oc
     "C2-44 (22 June)",
     "C2-20 (24 June)",
     "C2-21 (26 June)",
-    "C2-80 or its higher-priority Kiran household event (Monday 29 June)",
-    "C2-83 or its higher-priority Meera prerequisite event (Wednesday 1 July)",
-    "C2-81 (Friday 3 July)"
+    "C2-80 or its higher-priority Kiran household event (Monday 22 June)",
+    "C2-83 or its higher-priority Meera prerequisite event (Wednesday 24 June)",
+    "C2-81 (Friday 26 June)"
   ]) {
     assert.ok(matrix.includes(occupiedWindow), "C2-63 route-matrix audit must include " + occupiedWindow);
   }
@@ -728,11 +728,11 @@ test("Chapter Two route matrix matches the screenplay chronology and closing sce
   });
   assert.equal(datedRows.length, 63);
   assert.deepEqual(keys, [...keys].sort((a, b) => a - b));
-  assert.ok(sequence.includes("| Tue 30 Jun, morning | C2-74"));
-  assert.ok(sequence.includes("| Tue 30 Jun, evening | C2-57"));
-  assert.ok(sequence.includes("| Mon 6 Jul, later morning | C2-14"));
-  assert.ok(sequence.indexOf("| Mon 6 Jul, morning | C2-84") < sequence.indexOf("| Mon 6 Jul, later morning | C2-14"));
-  assert.ok(screenplay.includes("The canonical three-week route is the dated 61-scene progression"));
+  assert.ok(sequence.includes("| Tue 23 Jun, morning | C2-74"));
+  assert.ok(sequence.includes("| Tue 23 Jun, evening | C2-57"));
+  assert.ok(sequence.includes("| Mon 29 Jun, date boundary | C2-14"));
+  assert.ok(sequence.indexOf("| Sun 28 Jun, night | C2-84") < sequence.indexOf("| Mon 29 Jun, date boundary | C2-14"));
+  assert.ok(screenplay.includes("The V1 two-week route is the dated 61-scene progression"));
   assert.ok(matrix.includes("The 63 dated rows represent 61 required scene IDs plus two optional/alternate entries"));
   assert.ok(screenplay.includes("The current Chapter Two screenplay has **61 required mainline entries**"));
   assert.ok(matrix.includes("C2-63 remains screenplay-only and excluded from the 61-entry mainline route count"));
