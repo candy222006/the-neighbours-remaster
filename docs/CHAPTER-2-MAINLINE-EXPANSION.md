@@ -1,5 +1,7 @@
 ## Latest Chapter Two runtime integration checkpoint — 30 December 2026 (all required entries connected)
 
+**C2-66/C2-71 screenplay-parity update:** the two shared-space follow-through events now use the full authored scene paragraphs, with C2-28 outcome selection, C2-66 attendance memory, and the screenplay's two-resident / one-resident / no-resident paths applied at runtime. Resident-specific dialogue is filtered by both prior acquaintance and actual presence; Kiran is not added to C2-71's cast. Writer-only instructions and alternative branches are not shown to the player.
+
 **The runtime integration ledger is now 61/61 required screenplay entries connected.** This supersedes the older 44/61 checkpoint and its “17 remaining” statement below. The screenplay contains 63 top-level headings: 61 required entries plus optional C2-41 and C2-63. C2-28 morning is an alternate segment, not an additional required entry.
 
 The final late-chapter integrations now include:

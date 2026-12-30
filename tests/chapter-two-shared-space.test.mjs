@@ -695,3 +695,35 @@ test('C2-66 does not claim to know how residents weighed Candy’s earlier obser
   assert.doesNotMatch(result.event.text, /The residents considered the one observation/);
   assert.doesNotMatch(result.event.text, /residents have not decided whether that trade-off/);
 });
+
+
+test('C2-66 and C2-71 retain the full authored review conversations with conditional resident presence', async () => {
+  const follow = await loadModule('src/story/chapter-two-shared-space-followthrough.ts');
+  const group66 = follow.getChapterTwoFirstFollowThroughEvent(
+    20, 1, 'square', ['c2-28-complete','c2-28-bench-moved','met-ananya','met-meera','met-devika'], ['ananya','meera','devika']
+  );
+  assert.ok(group66);
+  assert.ok(group66.event.text.length > 6000);
+  assert.match(group66.event.text, /The residents do not immediately agree/);
+  assert.match(group66.event.text, /The paving concern remains separate from the layout discussion/);
+  assert.doesNotMatch(group66.event.text, /Author-only|Two or more eligible residents present|If Candy attended C2-28/);
+  const group71 = follow.getChapterTwoTrialConclusionEvent(
+    20, 2, 'square', ['c2-28-complete','c2-28-open-patch','c2-66-complete','c2-32-complete','met-ananya','met-meera','met-devika'], ['ananya','meera','devika']
+  );
+  assert.ok(group71);
+  assert.ok(group71.event.text.length > 5000);
+  assert.match(group71.event.text, /The residents compare what they have seen/);
+  assert.match(group71.event.text, /Nobody asks me to approve the wording/);
+  assert.doesNotMatch(group71.event.text, /Author-only|Two or more eligible residents present|If Candy attended C2-28/);
+});
+
+test('C2-71 excludes Kiran from its resident cast and uses a single-resident version when only one eligible neighbour is present', async () => {
+  const follow = await loadModule('src/story/chapter-two-shared-space-followthrough.ts');
+  const single = follow.getChapterTwoTrialConclusionEvent(
+    20, 2, 'square', ['c2-28-complete','c2-28-bench-moved','c2-32-complete','met-ananya','met-kiran-shetty'], ['ananya','kiran-shetty']
+  );
+  assert.ok(single);
+  assert.match(single.event.text, /ANANYA:/);
+  assert.doesNotMatch(single.event.text, /Kiran/);
+  assert.doesNotMatch(single.event.text, /The residents compare what they have seen/);
+});
