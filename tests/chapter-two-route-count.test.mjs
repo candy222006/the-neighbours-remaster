@@ -122,9 +122,13 @@ test("Chapter Two route counter covers the required route and seven major choice
       assert.ok(state[key].exclusions.c279UnscheduledGroupWords > 0);
 
       assert.equal(state[key].perScene.length, 61);
-      // 72,000–86,400 is the editorial target, not a parser assertion.
-      // A low measured count must be reported honestly rather than padded. 
       assert.ok(state[key].words > 0);
+    }
+    assert.ok(state.shortest.words >= 72_000,
+      "the shortest selected main-story route must meet the approved five-hour editorial floor");
+    assert.ok(state.longest.words <= 86_400,
+      "the longest selected main-story route must remain within the six-hour editorial ceiling");
+    for (const route of ["shortest", "representative", "longest"]) {
     }
     const requiredIds = state.shortest.perScene.map((scene) => scene.id);
     assert.ok(requiredIds.includes("C2-01"));

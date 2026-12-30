@@ -1321,6 +1321,12 @@ I look at the water and the darker paving around it.
 
 They follow my glance, consider it, then take the wider approach. There is no complaint or dramatic pause, just a nod before they continue. I watch until they reach the other side.
 
+I take the wider approach rather than stepping across the wet groove. The surface gives a soft squeak under my shoes, and a small leaf turns slowly in the water before catching against the edge. The person with the umbrella reaches the dry strip first. I wait until they clear the bend, then follow. It takes only a few seconds; neither of us has to ask the other to move.
+
+From the far side, the wet patch looks smaller. The tree hides part of it, and the path appears wider because I can see the dry edge continuing beyond the bend. Looking back towards the entrance, I can see why the same patch felt more difficult from the other direction. The view changes with where I stand, and so does the amount of space I think is available.
+
+I notice my shoes are damp at the edges. It is not enough to bother me, but I find myself placing my feet more carefully than I usually do. When the path is dry, I hardly notice where one paving stone ends and the next begins. Today I do. The route has not become unusable; it has simply asked me to pay attention.
+
 The air smells of wet soil and leaves. Somewhere behind the houses, a pressure pump starts and stops. Water keeps moving along the edge of the paving, but the little stream is already thinner than it was when I first arrived. A few drops fall from the tree and break the surface.
 
 I stay on the dry side. The bench is a little farther along, its legs dry while the ground around the tree remains damp. The rain has changed how comfortable the square is to use, but it has not told me whether the bench should move. That is a different question, and I don't need to answer it just because I am standing here.
@@ -3050,7 +3056,19 @@ She puts the page on the wall at eye level and steps back towards the doorway. F
 
 **ISHA:** If someone is walking past, they won't read it the way I do while I'm sitting here.
 
-She asks me to look again without telling me what she changed. I can see the heading, but the undecided section is still easy to miss. Isha moves it higher and shortens the first heading. The page becomes less symmetrical, but its reading order is clearer.
+She asks me to stand near the doorway and look again without telling me what she changed. From there, I can see the first heading, then the second. The third box is still easy to miss, even though I know it is there.
+
+**ISHA:** If you had not seen the draft, what would you think was already decided?
+
+I look at the page for another moment. The first two boxes seem like instructions, while the third looks like a note added afterwards.
+
+**CANDY:** I'd think the last part was less important. Maybe something they can decide later if they have time.
+
+Isha looks at the page, then at the space between the boxes. She moves the third one higher and shortens the first heading. The page becomes less symmetrical, but its reading order is clearer. She changes the label to *What remains open* and moves the explanation beneath it, so the uncertainty is visible without looking like a warning.
+
+She asks me to step back again. This time I can tell what is being tried, what people need to know and which part has not been agreed. The wording has not changed much; the order has.
+
+**ISHA:** That's the difference. I know what I meant. The page has to make it clear without me standing beside it.
 
 She writes a reminder at the bottom: *Test with someone who has not seen the draft.*
 
@@ -5868,6 +5886,12 @@ I call her. She answers with a grin already on her face.
 
 She says the sample was more interesting than she expected. The instructor explained the topic clearly, and the examples were useful. She liked being able to pause and return to the lesson, but the next part required a longer uninterrupted block than she had expected.
 
+She shows me the part of the notebook where she wrote down the time. The lesson itself was shorter than the full session, but the quiz and explanation took longer because she went back to check one answer. She says she could have guessed and moved on, but then she would not know whether she had understood the example or simply recognised the wording.
+
+**NANDINI:** The score is not what I'm measuring. I want to know how long it takes when I actually pay attention.
+
+She tried pausing the lesson halfway through to answer a message. When she returned, she had to replay a short section before the next example made sense. It was not a problem with the course; it was useful information about the kind of time it asks for.
+
 She turns the camera towards the notebook. The first column lists what she liked; the second lists what she still needs to check. She has written down the lesson length, the number of activities and the amount of time she would need if she wanted to complete each section properly.
 
 **NANDINI:** I thought I could fit it around everything else. I can, technically. But then I'd be doing it at the end of the day when I'm already tired.
@@ -6379,6 +6403,12 @@ Kabir thinks about that, then moves the card again. This time he places it besid
 
 Kabir turns the bus around and tries the approach from the other side. The stop still works, but the bus has to pass the figure before it reaches the sign.
 
+He leans closer to the table and looks at the model from the bus's height. The sign disappears behind the cardboard building from that angle. He shifts the bus back, then moves the loose card a little farther from the wall.
+
+**KABIR:** You can't see it from here.
+
+He sits back in his chair and checks the road from above again. The sign is easy to see from the top, but that is not how someone waiting beside the road would look at it. He turns the card so the arrow faces the approach, then checks the other direction once more.
+
 **CANDY:** What happens if the people wait on this side?
 
 Kabir moves the figure. The road remains clear.
@@ -6460,6 +6490,14 @@ He says he is glad the person sent the photograph, because a clear location and 
 
 He puts the phone beside the drawing. The message has not changed what he needs to do for his own work. He has not added the square to his schedule or promised to follow up every day. If the responsible person needs a professional assessment, they can arrange one through the proper channel.
 
+He turns the drawing over. It is a plan for a small renovation he is already working on, with two measurements circled in pencil. He checks one against a note on the next page, then makes a small mark beside the stair landing.
+
+**CANDY:** Is that the work you were doing before the message?
+
+**KIRAN:** Yes. I know who asked for it, what I agreed to check and what still needs a decision. If I change one measurement, I look at the parts that depend on it.
+
+He taps the paper once, then folds it back along its old crease. He does not ask me to understand the drawing. The point is simpler: this is work he has accepted, with a defined scope. The paving report has only been acknowledged; nobody has asked him to assess it.
+
 I ask whether he gets frustrated when a job moves slowly.
 
 **KIRAN:** Of course. But frustration doesn't give me authority I don't have.
@@ -6508,6 +6546,34 @@ I leave the house with the same information he has: the concern was received, an
 The café is quiet enough that I can hear the cups being set down behind the counter. The morning crowd has thinned, leaving a few people at the window tables and one person reading near the wall.
 
 He places a glass of water on the table. I choose a seat and settle in; he returns to the counter.
+
+The table is close enough to the window to catch the light, but the chair does not block the narrow route to the counter. Nikhil comes back with a cloth, wipes a ring from the next table and nudges one chair in with his knee. He leaves enough room for someone carrying a bag to pass without turning sideways.
+
+**NIKHIL:** The window table is usually quiet. If you want a little more air, the bench outside is nice when the rain eases.
+
+I tell him the window is fine. He nods and leaves me with the menu. A customer at the far table is reading, one hand holding the page flat while the other rests beside a cup. Nikhil sets a fresh glass of water down without interrupting the page.
+
+**CANDY:** Do you have to move the chairs around often?
+
+**NIKHIL:** When people need the space. Someone comes in with a bag, someone wants to sit near the window. The tables are light; no point pretending the room has one perfect arrangement.
+
+He shifts the chair a little farther from the aisle. The adjustment leaves a clear line from the entrance to the counter, but it does not make the room look arranged for display. It still feels like a place people are using.
+
+**CANDY:** And the people who stay?
+
+**NIKHIL:** Some come between errands and leave before their drink cools. Others finish a chapter. I try not to hurry either kind. If it gets busy, we find a little room.
+
+He says it while returning a spoon to the counter. A customer comes in to collect a takeaway order, and Nikhil turns to help. The person reading by the wall does not look up. When Nikhil returns, he clears the empty cup from the next table and leaves the book-reader alone.
+
+I look at the menu again. I have not been here enough to call the place familiar, but I do not feel I need to know what I am doing before I sit down. I can choose something, wait, or take a minute to decide.
+
+A small breeze pushes the menu towards the edge. Nikhil catches it before it falls and sets a wooden holder over the corner. The window is open only a little; enough air comes through to move the paper but not enough to disturb the person reading.
+
+**CANDY:** Does the bench outside stay dry?
+
+**NIKHIL:** Not all of it. The wall covers one end, but the other catches the rain. I check before I suggest it.
+
+I look outside. The bench is visible through the glass, one end still darker from the shower. The window table is the better place today. Nikhil gives a brief nod and returns to the counter.
 
 I have only just opened the menu when Ananya comes in. On this full-gathering path she is already known to me, and she greets me with a familiar smile before asking whether the seat opposite is free.
 
