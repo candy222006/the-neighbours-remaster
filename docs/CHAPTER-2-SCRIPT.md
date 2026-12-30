@@ -3566,7 +3566,7 @@ I take the packet of biscuits and move towards the door. Behind me, Kavya sets t
 
 ## C2-55 — The walk that can turn back early
 
-**Provisional window:** Friday 19 June, afternoon.  
+**Provisional window:** Wednesday 24 June, afternoon.  
 **Location:** Lake walking path.  
 **Cast:** Ajja; Candy. Other walkers remain unnamed and incidental.  
 **Mainline role:** Let Candy join one of Ajja's established lake walks and see a part of his life that does not revolve around hosting family. The walk has no destination or task to complete.
