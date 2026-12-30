@@ -4436,6 +4436,8 @@ She puts it back in its envelope. The remaining prints are a beginning, not a fi
 
 **MEERA:** Maybe rain isn't the subject. Maybe it's just what makes the changes easier to notice. I don't want to name it before I know what it is.
 
+I ask whether she wants the photographs to tell a story.
+
 **MEERA:** Not necessarily. But if I arrange them as if one thing caused the next, people will read a story I haven't actually seen.
 
 She points to the road image. It was taken after the rain had stopped, but the people who cleared the water and moved the chairs were not the same people in the other photographs. She cannot claim that one action led to another. The pictures can sit together because they share a feeling, not because they document one continuous event.
