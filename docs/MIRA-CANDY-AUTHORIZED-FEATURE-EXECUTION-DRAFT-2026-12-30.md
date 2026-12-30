@@ -124,6 +124,16 @@ Evidence:
 - PR #410 merged as `e587cc5dfc15b65202d637489d23399981388fd6`; exact-head Verify run #3923 passed the full workflow.
 - No Android handset test or packaging is claimed.
 
-### Current next task
+### Job 5 — Cross-system acceptance: completed
 
-Proceed to Job 5: cross-system acceptance of the phone and computer systems together. Verify save/load, app routing, world-clock behaviour, journal/history, offline use, narrow landscape layouts and reduced-motion/accessibility fallbacks. Document any device-only checks that remain unperformed. Fix only regressions or dead ends that block acceptance; do not change Avi-owned story or art.
+Added explicit acceptance coverage for phone reminder and computer-device-handoff save restoration, short-landscape phone app scrolling, Last Stand landscape sizing, Tidebound coarse-pointer controls, reduced-motion fallback and in-game calendar timing. Existing suites also cover save-slot migration/recovery, reminder lifecycle, My Plans/calendar/objective transitions, family calls and journal history, player messages, offline local browser routes/search, and two-way computer/phone handoffs.
+
+Evidence:
+- PR #412 merged as `33a9eef83d0c362e26a5d16ed01a565911b369eb`; exact-head Verify run #3929 passed the full workflow.
+- No Android package, physical handset test or release is claimed.
+
+### Final delivery gate — still open
+
+The feature-completion and automated cross-system acceptance jobs are complete. Android packaging/build/install and physical-device acceptance remain unperformed. Outstanding checks include real handset portrait/landscape rotation, touch feel, background/foreground lifecycle, cold offline launch, persistence after force-close/reopen, and device-level reduced-motion settings.
+
+Next owner action: Candy to decide/arrange the final Android build and physical-device acceptance. If Mira is asked to prepare the package, inspect the current Android project/toolchain and required signing configuration first; do not invent credentials or publish a release.
