@@ -14,9 +14,16 @@ const get = (day, period, location, flags = [], week = 2) =>
 const getTara = (day, period, location, flags = [], week = 3) =>
   arc.getChapterTwoTaraMainlineEvent(day, period, location, flags, week);
 
+const calendarSource = await readFile(new URL("../src/world/calendar.ts", import.meta.url), "utf8");
+const calendarJavascript = ts.transpileModule(calendarSource, {
+  compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+}).outputText;
+const calendar = await import("data:text/javascript;base64," + Buffer.from(calendarJavascript).toString("base64"));
+
 
 test("C2-23 is a Tuesday-afternoon Candy-only observation after the rain", () => {
   const event = get("TUESDAY", "AFTERNOON", "green-path", [], 3);
+  assert.equal(calendar.getWeatherForDate(new Date(2026, 5, 23)).condition, "rain", "the authored afternoon follows the deterministic rain day");
   assert.equal(event.id, "c2-23-rain-changes-route");
   assert.equal(event.character, "candy");
   assert.equal(event.speaker, "Narration");
