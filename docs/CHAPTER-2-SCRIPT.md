@@ -1515,7 +1515,7 @@ Ajja is on the veranda with the newspaper folded beside him. His glasses are off
 
 **AJJA:** You went to the Shetty house?
 
-I tell him I went to see Kabir's model. The bridge has moved again, and Kabir is trying to make room for the tree.
+I tell him I went to see Kabir's model. The bus can make the turn past the tree now, and Kabir is still deciding what to do with the open patch.
 
 Ajja smiles.
 
