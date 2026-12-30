@@ -26,6 +26,12 @@ const meeraJavascript = ts.transpileModule(meeraSource, {
 }).outputText;
 const meera = await import("data:text/javascript;base64," + Buffer.from(meeraJavascript).toString("base64"));
 
+const grandparentsSource = await readFile(new URL("../src/story/arcs/grandparents.ts", import.meta.url), "utf8");
+const grandparentsJavascript = ts.transpileModule(grandparentsSource, {
+  compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+}).outputText;
+const grandparents = await import("data:text/javascript;base64," + Buffer.from(grandparentsJavascript).toString("base64"));
+
 const calendarSource = await readFile(new URL("../src/world/calendar.ts", import.meta.url), "utf8");
 const calendarJavascript = ts.transpileModule(calendarSource, {
   compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
@@ -209,6 +215,79 @@ test("C2-58 preserves all four Rohan invitation outcomes and completes the share
   assert.equal(youth.getRohanMainlineInviteEvent("SATURDAY", "EVENING", "nayak-home", ["c2-58-missed"], 2), null);
   assert.equal(youth.getRohanMainlineInviteEvent("FRIDAY", "EVENING", "nayak-home", [], 2), null);
   assert.equal(youth.getRohanMainlineInviteEvent("SATURDAY", "EVENING", "nayak-home", [], 3), null);
+});
+
+test("C2-49 connects Isha's private design exercise before the later public notice test", async () => {
+  const world = await loadWorldModule();
+  const people = world.peopleAt("THURSDAY", "AFTERNOON", "shetty-home", [], 10);
+  assert.ok(people.some(person => person.id === "isha-shetty" && person.status === "around"));
+
+  const event = get("THURSDAY", "AFTERNOON", "shetty-home", [], 2);
+  assert.equal(event.id, "c2-49-isha-design-page");
+  assert.equal(event.character, "isha");
+  assert.equal(event.completeFlag, "c2-49-complete");
+  assert.equal(event.requiresCharacterPresence, true);
+  assert.equal(event.advancesTime, false);
+  assert.match(event.text, /I’m Isha/);
+  assert.match(event.text, /I can make a blank space look intentional/);
+  assert.equal(event.choices.length, 1);
+  assert.deepEqual(event.choices[0].effects.map(effect => effect.flag), ["met-isha"]);
+  const known = get("THURSDAY", "AFTERNOON", "shetty-home", ["met-isha"], 2);
+  assert.deepEqual(known.choices[0].effects, []);
+  assert.equal(get("THURSDAY", "AFTERNOON", "shetty-home", ["c2-49-complete"], 2), null);
+  assert.equal(get("FRIDAY", "AFTERNOON", "shetty-home", [], 2), null);
+});
+
+test("C2-50 connects Ajji's shared market outing without consuming her optional arc", async () => {
+  const world = await loadWorldModule();
+  const people = world.peopleAt("TUESDAY", "AFTERNOON", "market", [], 8);
+  assert.ok(people.some(person => person.id === "ajji" && person.status === "around"));
+  assert.ok(people.some(person => person.id === "ramesh-market-vendor" && person.status === "around"));
+  assert.ok(people.some(person => person.id === "leela-market-vendor" && person.status === "busy"));
+
+  const event = get("TUESDAY", "AFTERNOON", "market", [], 2);
+  assert.equal(event.id, "c2-50-ajji-market-outing");
+  assert.equal(event.character, "ajji");
+  assert.equal(event.completeFlag, "c2-50-complete");
+  assert.equal(event.requiresCharacterPresence, true);
+  assert.equal(event.advancesTime, false);
+  assert.match(event.text, /The list doesn't know what the vegetables look like today/);
+  assert.match(event.text, /Buying something is easy\. Using it properly is the part that matters/);
+  assert.equal(event.choices.length, 1);
+  assert.deepEqual(event.choices[0].effects.map(effect => effect.flag), ["visited-market"]);
+  const known = get("TUESDAY", "AFTERNOON", "market", ["visited-market"], 2);
+  assert.deepEqual(known.choices[0].effects, []);
+  assert.equal(get("TUESDAY", "AFTERNOON", "market", ["c2-50-complete"], 2), null);
+
+  const ajjiArcStillAvailable = grandparents.getAjjiArcEvent("TUESDAY", "AFTERNOON", "market", ["c2-50-complete", "visited-market"]);
+  assert.equal(ajjiArcStillAvailable.id, "ajji-arc-cuttings");
+  const resolver = await readFile(new URL("../src/story/arcs/index.ts", import.meta.url), "utf8");
+  assert.ok(resolver.indexOf("?? getChapterTwoEarlyMainlineEvent") < resolver.indexOf("?? getGrandparentCharacterArcEvent"));
+});
+
+test("C2-52 connects Nikhil's first café visit using only existing discovery and conversation flags", async () => {
+  const world = await loadWorldModule();
+  const people = world.peopleAt("WEDNESDAY", "AFTERNOON", "cafe", [], 9);
+  assert.ok(people.some(person => person.id === "nikhil-cafe-owner" && person.status === "around"));
+
+  const firstVisit = get("WEDNESDAY", "AFTERNOON", "cafe", [], 2);
+  assert.equal(firstVisit.id, "c2-52-nikhil-window-table");
+  assert.equal(firstVisit.character, "candy");
+  assert.equal(firstVisit.locationId, "cafe");
+  assert.equal(firstVisit.completeFlag, "c2-52-complete");
+  assert.equal(firstVisit.advancesTime, false);
+  assert.match(firstVisit.text, /I’m Nikhil, by the way/);
+  assert.equal(firstVisit.choices.length, 1);
+  assert.deepEqual(firstVisit.choices[0].effects.map(effect => effect.flag), ["visited-cafe", "cafe-talked-to-nikhil"]);
+
+  const known = get("WEDNESDAY", "AFTERNOON", "cafe", ["visited-cafe", "cafe-talked-to-nikhil"], 2);
+  assert.doesNotMatch(known.text, /I’m Nikhil, by the way/);
+  assert.deepEqual(known.choices[0].effects, []);
+  const discoveredOnly = get("WEDNESDAY", "AFTERNOON", "cafe", ["visited-cafe"], 2);
+  assert.deepEqual(discoveredOnly.choices[0].effects.map(effect => effect.flag), ["cafe-talked-to-nikhil"]);
+  assert.equal(get("WEDNESDAY", "AFTERNOON", "cafe", ["c2-52-complete"], 2), null);
+  assert.equal(get("WEDNESDAY", "MORNING", "cafe", [], 2), null);
+  assert.equal(get("WEDNESDAY", "AFTERNOON", "cafe", [], 3), null);
 });
 
 test("C2-55 connects Ajja's Wednesday lake walk without blocking his Friday arc", async () => {
