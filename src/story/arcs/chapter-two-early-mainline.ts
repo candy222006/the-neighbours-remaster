@@ -100,6 +100,59 @@ export function getChapterTwoEarlyMainlineEvent(
 
 
 
+
+
+  if (week === 2 && day === 'WEDNESDAY' && period === 'AFTERNOON' && locationId === 'lake' && !has(flags, 'c2-55-complete') && !has(flags, 'chapter-two-complete')) {
+    return {
+      id: 'c2-55-ajjas-lake-walk',
+      character: 'ajja',
+      speaker: 'Srinivasa',
+      title: 'The walk that can turn back early',
+      locationId: 'lake',
+      completeFlag: 'c2-55-complete',
+      requiresCharacterPresence: true,
+      advancesTime: false,
+      text: [
+        "Ajja is already near the gate when I come out. He has his walking shoes on and a folded handkerchief tucked into one pocket.",
+        "**AJJA:** I'm going as far as the lake. You can come if you feel like it.",
+        "He says it as an invitation, not a plan he expects me to accept. I fall into step beside him.",
+        "The road is still quiet. A scooter passes near the junction, and someone is sweeping the front of a shop. Ajja walks at a steady pace without checking whether I am behind him.",
+        "When we reach the lake path, the water is pale under the afternoon light. A few people are already walking. One man stands near the railing with a paper cup. Two women pass in the opposite direction, talking about something that happened at a school. A cyclist slows near the bend and rings the bell once before passing.",
+        "Ajja nods to one of the walkers. The man nods back but does not stop.",
+        "**CANDY:** Do you know him?",
+        "**AJJA:** I've seen him here for years. I know his face. I don't know what he does for a living.",
+        "They sometimes exchange a few words, usually about the weather or the path. That is enough for Ajja; recognising someone does not mean either person owes the other a conversation.",
+        "We continue along the water. Ajja points out a section where the path becomes uneven after heavy rain. He usually steps around it, but he does not know whether it has been repaired recently.",
+        "**AJJA:** I come here to walk. If I notice something, I can mention it to the right person. I don't need to turn every walk into an inspection.",
+        "I ask whether he comes here every day. He says he usually walks on Monday, Wednesday and Friday, with Sunday when the week allows. If he slept badly, the weather is unpleasant or something else needs doing, he stays home or changes the day.",
+        "When he first retired, he kept leaving the house at the same hour he used to. The walk was quieter then, and he would come home before the shops had properly opened. After a while he shifted it later. He liked seeing the lake in the afternoon, and there was no reason to keep following a workday clock once work had stopped.",
+        "**AJJA:** Took me a while to stop checking the time as if somebody was waiting for me.",
+        "He says it with a small shrug, then slows near a bench. A woman is sitting there with a small bag on her lap. Ajja waits until she looks up before asking whether the other end is free.",
+        "She says it is. He sits down, leaving a comfortable space between them. I remain standing for a moment, then sit on the low wall nearby.",
+        "The woman recognises Ajja and asks whether he has been walking less. He says he has been walking the same amount, but she may have changed her timing. She laughs and says she has been coming later because the mornings have been cooler.",
+        "They exchange a few ordinary remarks. She asks whether his grandson is visiting. Ajja says I am staying with them for a longer stretch this time. She looks at me and says I have grown since the last time she saw me. I do not know whether she remembers me or is simply being polite.",
+        "**WOMAN:** Did you used to come here with him?",
+        "I say I remember the water and the walk more clearly than the people. She says that is fair; the path looks different when you are small. She started coming regularly after her work hours changed. Some weeks she comes often; other weeks she misses several days.",
+        "Ajja lets the conversation settle without trying to keep it going. The woman checks her phone, puts it away and stands. She says she might see him later in the week. Ajja says perhaps and wishes her a good afternoon. She continues along the path.",
+        "When she has gone, I ask Ajja whether they know each other well.",
+        "**AJJA:** We've spoken here for years. Sometimes she comes earlier, sometimes later. I know her face and the kind of weather she complains about. That's about it.",
+        "He smiles. There are a few people he recognises along the path. Some stop for a conversation; others only nod. He does not seem disappointed when a familiar person is absent. Today, he had not expected to meet anyone in particular.",
+        "I ask whether he would miss the conversations if they stopped meeting.",
+        "**AJJA:** Yes, probably. I would wonder where they had gone. But I wouldn't go looking for them.",
+        "He says the woman has her own work and family, and he has his own day. They happen to use the same path. If they meet, they talk; if they do not, there is still the water and the walk.",
+        "He adjusts the handkerchief in his pocket and looks back towards the lake. A person turns back, a cyclist slows, someone pauses to tie a shoe and then continues. Ajja watches for a moment, then stands when he is ready.",
+        "We reach the point where the path curves back towards the road. Ajja asks whether I want to continue to the far end or turn back. We walk a little farther, then stop near the railing. A bird moves across the water and disappears behind the reeds. Ajja does not try to identify it. He says he used to know more of the local birds, but he has forgotten a few names.",
+        "We stand for a few minutes, then turn back without making the extra distance feel like an achievement. On the way home, Ajja asks whether I liked the walk. I say it was quieter than I expected.",
+        "**AJJA:** It depends on the hour. Some days there are more people. Some days you hardly see anyone.",
+        "He likes being able to come here without arranging to meet someone. If he sees a familiar face, he says hello. If nobody is around, the walk is still worth doing.",
+        "I ask whether he ever gets bored of the same route.",
+        "**AJJA:** Sometimes. Then I take the other side. I don't need to invent a new life every Wednesday.",
+        "He says the lake is not a place he has to show me. It is simply somewhere he goes. If I want to come again, I can. If I prefer another part of town, that is fine too.",
+        "When we reach the gate, he checks the time and says he will read the newspaper before dinner. I have seen a small part of his routine, and he has let me join it without turning it into a special occasion."
+      ].join('\\n\\n'),
+      choices: continuation('Ajja says the walk can stay an ordinary part of his week. I can join him another time if I want to.', [])
+    };
+  }
   if (week === 2 && day === 'TUESDAY' && period === 'EVENING' && locationId === 'provision' && !has(flags, 'c2-56-complete') && !has(flags, 'chapter-two-complete')) {
     const discoveryEffects: CharacterArcEvent['choices'][number]['effects'] =
       has(flags, 'visited-provision') ? [] : [{ flag: 'visited-provision' }];
