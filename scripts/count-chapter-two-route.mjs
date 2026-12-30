@@ -96,7 +96,26 @@ function stripAuthorText(id, scene, exclusions) {
   let inFirstMeetingRecovery = false;
   let recoveryContentStarted = false;
   let inHouseholdMemory = false;
+  let inOptionalAnanyaCallback = false;
+  let optionalAnanyaCallbackContentStarted = false;
   for (const line of scene) {
+    if (inOptionalAnanyaCallback) {
+      if (line.trim() === "") {
+        if (optionalAnanyaCallbackContentStarted) {
+          inOptionalAnanyaCallback = false;
+          optionalAnanyaCallbackContentStarted = false;
+        }
+        continue;
+      }
+      optionalAnanyaCallbackContentStarted = true;
+      exclusions.optionalArcCallbackWords += wordCount(line);
+      continue;
+    }
+    if (line.startsWith("**C2-14 Ananya design-arc callback — include only if Candy has met Ananya")) {
+      exclusions.optionalArcCallbackBlocks += 1;
+      inOptionalAnanyaCallback = true;
+      continue;
+    }
     if (id === "12" && line.startsWith("When the relevant household-memory flag")) {
       exclusions.householdMemoryCatalogues += 1;
       exclusions.householdMemoryWords += wordCount(line);
@@ -534,7 +553,9 @@ function countRoute(mode) {
     c222PresenceFallbackBlocks: 1,
     c222PresenceFallbackWords: c222FallbackWords,
     c279UnscheduledGroupBlocks: 1,
-    c279UnscheduledGroupWords: scenes.__c279UnscheduledGroupWords
+    c279UnscheduledGroupWords: scenes.__c279UnscheduledGroupWords,
+    optionalArcCallbackBlocks: 0,
+    optionalArcCallbackWords: 0
   };
   for (const id of REQUIRED) {
     const cleaned = stripAuthorText(id, scenes[id], exclusions).filter((line) =>
