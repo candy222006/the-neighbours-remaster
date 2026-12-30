@@ -4818,6 +4818,7 @@ function renderComputerAdventure(container: HTMLElement, surface: 'computer' | '
     let frame = 0;
 
     const clearInput = (): void => { keys.clear(); touchDirections.clear(); touchDash = false; };
+    const visibilityChange = (): void => { if (document.hidden) clearInput(); };
     const keydown = (event: KeyboardEvent): void => {
       const key = event.key.toLowerCase();
       if (['arrowup', 'arrowdown', 'arrowleft', 'arrowright', ' '].includes(key)) event.preventDefault();
@@ -4827,6 +4828,7 @@ function renderComputerAdventure(container: HTMLElement, surface: 'computer' | '
     window.addEventListener('keydown', keydown);
     window.addEventListener('keyup', keyup);
     window.addEventListener('blur', clearInput);
+    document.addEventListener('visibilitychange', visibilityChange);
 
     const stop = (): void => {
       if (!running) return;
@@ -4835,6 +4837,7 @@ function renderComputerAdventure(container: HTMLElement, surface: 'computer' | '
       window.removeEventListener('keydown', keydown);
       window.removeEventListener('keyup', keyup);
       window.removeEventListener('blur', clearInput);
+      document.removeEventListener('visibilitychange', visibilityChange);
       if (tideboundStop === stop) { tideboundStop = null; activeTideboundSurface = null; }
     };
     activeTideboundSurface = surface;
