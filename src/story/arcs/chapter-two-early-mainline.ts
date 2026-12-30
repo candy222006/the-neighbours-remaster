@@ -28,6 +28,127 @@ export function getChapterTwoEarlyMainlineEvent(
 
 
 
+
+
+  if (week === 3 && day === 'MONDAY' && period === 'EVENING' && locationId === 'shetty-home' && !has(flags, 'c2-44-complete') && !has(flags, 'chapter-two-complete')) {
+    const opening = has(flags, 'met-kiran-shetty')
+      ? ''
+      : 'Kiran turns from the drawing. “I’m Kiran, Isha and Kabir’s father. I don’t think we’ve properly met.” I introduce myself.';
+    const introductionEffects = has(flags, 'met-kiran-shetty')
+      ? []
+      : [{
+          character: 'kiran-shetty',
+          changes: { familiarity: 1, respect: 1 },
+          memory: 'Candy met Kiran while he was explaining the limits of what a photograph can establish about a site.',
+          flag: 'met-kiran-shetty'
+        }];
+    return {
+      id: 'c2-44-kiran-professional-boundary',
+      character: 'kiran-shetty',
+      speaker: 'Narration',
+      title: 'A professional answer has edges',
+      locationId: 'shetty-home',
+      completeFlag: 'c2-44-complete',
+      requiresCharacterPresence: true,
+      text: [
+        opening,
+        "Kiran has a folded site plan on the table, a ruler beside it. He is checking work for a client before a site visit tomorrow. His phone vibrates once, face down.",
+        "He notices Candy looking at the drawing.",
+        "“Not the square. This one is for a site visit tomorrow.”",
+        "He turns the page. A small mark near the edge shows where a client noticed a surface change. The photograph is clear enough to show the change, but not its cause.",
+        "“A photograph can tell me where to look. It can't always tell me what I'm looking at.”",
+        "The client wants to know whether the change is cosmetic so they can decide whether to postpone work. Kiran understands the pressure to give a quick answer, but a confident guess could be repeated as an assurance that the surface is safe.",
+        "“Can't you usually tell from experience?”",
+        "“Experience helps me know what questions to ask. It doesn't make the missing information appear.”",
+        "He separates noticing a concern, making a preliminary observation and carrying out a professional inspection. A neighbour can record where something was seen and what happened. That is not the same as testing the surface, identifying the cause or deciding what repair is needed. The responsible person must arrange whatever qualified inspection the issue requires.",
+        "Kiran has learned this boundary through awkward conversations. Someone asks him to look at a problem; he offers an observation, then later hears that he supposedly agreed to fix it. He does not blame people for wanting certainty, but he has to correct the promise before it grows.",
+        "He points to an arrow on the plan. It records the direction water was seen moving. It does not identify where the water began.",
+        "“If I draw the arrow too confidently, people may think I've found the source. I haven't. I've recorded what was visible.”",
+        "I study the mark.",
+        "“It shows where the water was moving, not where it started.”",
+        "Kiran nods. The surface is uneven too, but neither detail proves the cause. The useful first question is what someone actually saw, and when. The next question belongs to whoever is qualified to inspect it.",
+        "His phone vibrates again. The client has repeated the request for confirmation that the change is only cosmetic. Kiran reads the message, opens a reply and types that it is probably superficial. He looks at the photograph once more, then deletes the sentence.",
+        "“‘Probably’ is the word that gets repeated as ‘he said it was fine.’”",
+        "He writes again: the photograph shows a visible surface change, but does not establish its cause or whether an underlying issue is present. He can discuss a site visit and the scope of an inspection separately; he cannot certify the condition from an image. He reads the reply aloud, checking that it claims no more than he knows.",
+        "“It sounds less reassuring than the answer they wanted.”",
+        "“It is less reassuring than a guess. It is more useful than one.”",
+        "He sends it. The question remains open until someone with the right responsibility can inspect the site. Kiran says a boundary is not a way to avoid helping. It makes the help accurate: he will describe an observation as an observation, explain what an inspection covers if he carries one out, and refer the issue elsewhere when it belongs to another specialist.",
+        "“People can decide what to do with an honest limit. They can't make a good decision with a promise I had no basis to give.”",
+        "He does not ask Candy to remember the wording or repeat it to anyone. He closes the plan and puts it beside his work bag.",
+        "I tell him I've mostly been passing through the square. I haven't noticed anything I could describe confidently.",
+        "Kiran accepts that without asking me to monitor the place. If I notice something later, I can say what I saw and when; I do not need to investigate it. He has no wish to make residents afraid to use the square. A concern should be reported and assessed, but ordinary use should continue unless the responsible person says otherwise.",
+        "“The point is to be careful about what we know, not to make people afraid of what we don't.”",
+        "He returns to his site plan. The workday has not ended just because he is home, but he is beginning to put it away. He tells Candy he can ask a question if he is genuinely curious; he does not want the square to become a second job."
+      ].filter(Boolean).join('\\n\\n'),
+      choices: continuation('Kiran returns to the site plan. The useful answer is the accurate one, and the responsibility stays with the people qualified to act.', introductionEffects)
+    };
+  }
+
+  if (week === 3 && day === 'FRIDAY' && period === 'EVENING' && locationId === 'shetty-home' && !has(flags, 'c2-21-complete') && !has(flags, 'chapter-two-complete')) {
+    const opening = has(flags, 'met-kiran-shetty')
+      ? ''
+      : 'Kiran looks up from the photograph. “I’m Kiran Shetty. I live here with my family. I don’t think we’ve properly met.” I introduce myself.';
+    const c244Callback = has(flags, 'c2-44-complete')
+      ? '“We spoke about this before. A photograph shows the surface; it doesn’t tell us what’s underneath.”'
+      : '“This image shows an uneven surface. It doesn’t tell us the cause or whether anyone has inspected it.”';
+    const introductionEffects = has(flags, 'met-kiran-shetty')
+      ? []
+      : [{
+          character: 'kiran-shetty',
+          changes: { familiarity: 1, respect: 1 },
+          memory: 'Candy met Kiran while discussing a photograph of an uneven paving stone without inventing a cause or a repair.',
+          flag: 'met-kiran-shetty'
+        }];
+    return {
+      id: 'c2-21-kiran-report-boundary',
+      character: 'kiran-shetty',
+      speaker: 'Narration',
+      title: 'The work that cannot be promised',
+      locationId: 'shetty-home',
+      completeFlag: 'c2-21-complete',
+      requiresCharacterPresence: true,
+      text: [
+        opening,
+        "Kiran has returned from a site visit. His work bag is beside the chair, and a rolled drawing is tucked under one arm. A photograph is open on his phone.",
+        "It shows one paving stone near the edge of the square. The angle is close enough to show that the surface is uneven, but it does not show what lies beneath it.",
+        "“Someone sent this because the stone looks loose. They want to know whether it needs fixing.”",
+        "He turns the phone towards me, then puts it down.",
+        "“What can we actually say from this picture?”",
+        "I look again. The edge of the paving stone is raised slightly. The surrounding surface is partly visible, but the photograph is close and cuts off the rest of the path.",
+        "“The stone looks uneven near the edge. That's all I can tell.”",
+        "Kiran nods.",
+        "“Good. That's a useful report. We don't need to add a reason we haven't checked.”",
+        "The person who noticed it has already done the useful part: identified the location and sent a picture. There is no need to step on the stone repeatedly, lift it or test it.",
+        "A message appears beneath the photograph. The sender asks whether Kiran can come and fix it when he has time.",
+        "Kiran takes a moment before replying.",
+        "“This is where a friendly answer can become a promise.”",
+        "He says he can help make the report clear, but he cannot accept a repair from a photograph or let the sender tell others that the paving has been inspected. He writes down the location, the visible uneven edge and when it was noticed. He leaves the cause blank.",
+        "“Should the report ask someone to inspect it?”",
+        "“It can ask for an assessment. It shouldn't say that I've accepted the work.”",
+        "He adds a request for whoever is responsible for the square to decide what assessment is appropriate. If a temporary warning is needed, they can arrange one for that exact spot. Kiran does not put up a barrier or label the whole path unsafe.",
+        "The sender replies that they understand the distinction. No repair or inspection has been agreed.",
+        "I ask whether Kiran is worried the sender will take it personally.",
+        "“They may be disappointed. That's different from being wronged. I'd rather explain the limit now than let them rely on a promise I didn't make.”",
+        "He puts the phone face down and returns to the rolled drawing.",
+        "“Does it get tiring, having to explain that?”",
+        "“Sometimes. But I don't want to become the person everyone waits for before they can report something. They can tell the right person and carry on with their day.”",
+        "He has experience with building work, but that does not make him the inspector for every shared place in town. If he accepts a task, he wants to know exactly what it includes and who has agreed to it. He does not ask me to check the square or follow up on the report. The concern has been described and passed on; it has not become a repair, a safety certificate or a maintenance rota.",
+        "He tells me about a small consultancy job where a drawing showed enough clearance for a doorway, but the first visit revealed that people carrying equipment had to turn awkwardly around a cabinet. The measurements were not wrong. They simply had not answered the question about how the room would be used.",
+        "“We changed the layout after seeing the route in person. Nobody had made a mistake. We had only been looking at one part of the problem.”",
+        "“So you have to know what the picture can answer before you decide what it means.”",
+        "“Yes. And sometimes the honest answer is that it gives us the next question, not the conclusion.”",
+        "I ask whether he ever misses the days when he could simply fix something without explaining the limits first.",
+        "He smiles.",
+        "“I still fix things when they're mine to fix. At home, if a hinge is loose, I don't need a committee. But a shared place is different. The person who notices a problem, the person who assesses it and the person who pays for a repair may not be the same person.”",
+        "He gathers the rolled drawing and puts it beside his work bag. The evening is moving on, and he has no reason to turn one photograph into an entire work session. He has described what is visible, refused to invent a cause and left the next decision with the people who have authority to make it.",
+        "“So the useful answer is sometimes just the accurate one.”",
+        "“That's usually where the useful answer starts.”",
+        "The phone stays face down. The report has not vanished, but it has stopped being an undefined favour waiting for Kiran to accept it. He returns to his drawing, and I leave him to finish the work that is actually his."
+      ].filter(Boolean).join('\\n\\n'),
+      choices: continuation('The report has been described and passed on. It has not become a repair, an inspection or a promise.', introductionEffects)
+    };
+  }
+
   if (week === 3 && day === 'SUNDAY' && period === 'EVENING' && locationId === 'home' && !has(flags, 'c2-32-complete')) {
     return {
       id: 'c2-32-grandparents-evening',
