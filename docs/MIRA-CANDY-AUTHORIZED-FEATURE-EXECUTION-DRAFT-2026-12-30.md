@@ -330,7 +330,8 @@ This addendum supersedes the earlier generic Chapter One/Two global hold and the
 - Phase 0: 5/5 complete.
 - Phase 1: 20/20 complete on current main. PRs #157, #256 and #268 are merged; #267 is closed unmerged and has no remaining unique runtime behaviour to port.
 - Phase 2: 10/10 complete on current main. PRs #260, #284 and #285 are merged; current tests cover resident co-presence, day-index-aware schedules, time finalization, off-screen social activity/memory, cross-system invitation-to-plan consistency and save-calendar reconciliation.
-- Phase 3: active. The four prior Jobs 6–9 (#415–#418) are Phase 3 public-place/event consistency candidates, not Phase 6 work. Their branch names retain the earlier phase6- prefix as historical identifiers only. All four remain draft/open/unmerged and passed exact-head Verify:
+- Current weighted score: 44.29/100 (44%). Phase 3 bullets 2 and 3 are each at 0.75 pending Avi review/integration.
+- Phase 3: active. Jobs 6–10 (#415–#419) are Phase 3 public-place/event/outdoor persistence candidates, not Phase 6 work. Their branch names retain the earlier phase6- prefix as historical identifiers only. All four remain draft/open/unmerged and passed exact-head Verify:
   - #415 head 844c47fbc0e0329c308114aa0851af31de52e992; Verify #52775414216 — festival-specific opening hours.
   - #416 head 8ca83dc2186532d83c85476247a448d09a01c835; Verify #52777272947 — public-place visit-history retention.
   - #417 head 8d950f49b475d120c914821a165ee13d3ecf03ab; Verify #52777993671 — festival registry integrity.
@@ -348,4 +349,12 @@ This addendum supersedes the earlier generic Chapter One/Two global hold and the
 - #419 shares the restore insertion in src/main.ts with #416. Reconcile it on the resulting main after Avi approves the earlier visit-retention integration.
 
 ### Next action
-Finish exact-head verification for #419, update PR #257 and this execution log with the result, then hand off the Phase 3 candidate sequence to Avi. Do not start Phase 4, Phase 6 or Android packaging early. No PR merge by Mira.
+Hand off the Phase 3 candidate sequence #415–#419 to Avi for review. Reconcile #416 before #419 because they overlap in src/main.ts and restore-source tests; rerun exact-head Verify on the final combined candidate after each approved integration. Do not start Phase 4, Phase 6 or Android packaging early. No PR merge by Mira.
+
+
+### Job 10 — Phase 3 outdoor observation save retention: exact-head verification passed
+
+- PR #419 remains draft/open/unmerged. Exact head d4b9062e5a3a8cb822f99c3da3abcaef25bff52c.
+- Verify run #52792699610 passed after updating three restore-source assertions that still expected the previous flags variable name.
+- The helper preserves all six known outdoor observation flags beyond the generic save cap, discards malformed/unknown markers and deduplicates. The live restore path calls the helper.
+- This is Phase 3 outdoor-world persistence, not Phase 6. It overlaps PR #416 and must be reconciled after that candidate's review/integration.
