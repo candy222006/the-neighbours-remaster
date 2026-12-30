@@ -301,6 +301,127 @@ export function getChapterTwoEarlyMainlineEvent(
     };
   }
 
+  if (week === 2 && day === 'TUESDAY' && period === 'AFTERNOON' && locationId === 'market' && !has(flags, 'c2-50-complete') && !has(flags, 'chapter-two-complete')) {
+    const discoveryEffects: CharacterArcEvent['choices'][number]['effects'] = has(flags, 'visited-market')
+      ? []
+      : [{ flag: 'visited-market' }];
+    return {
+      id: 'c2-50-ajji-market-outing',
+      character: 'ajji',
+      speaker: 'Saraswathi',
+      title: 'The list Ajji already knows',
+      locationId: 'market',
+      completeFlag: 'c2-50-complete',
+      requiresCharacterPresence: true,
+      advancesTime: false,
+      text: [
+        "Ajji is already near the gate when I come downstairs. She has a cloth bag folded over one arm and a small purse tucked into the other.",
+        "**AJJI:** If you're coming, come now. I want to check what is left before Leela packs up.",
+        "She says it lightly, as if the market is a place she visits often enough that the timing is part of her afternoon. I ask whether she has a list.",
+        "She taps the side of her purse.",
+        "**AJJI:** Ayyo, I have a list. I also have eyes. The list doesn't know what the vegetables look like today.",
+        "On the way, she tells me what she expects to buy, but the order changes as she remembers what is already at home. She is not asking me to carry the bag or keep track of the prices. She wants company, and she seems happy to explain the small decisions as they occur.",
+        "The market is easing towards its quieter afternoon stretch. Ramesh is serving customers and weighing produce at his stall. Leela is packing the last bundles and checking the greens at the next one. A man near the entrance is negotiating over a basket of bananas while a child waits beside him, looking at a packet of biscuits.",
+        "Ajji greets Leela by name. They exchange a quick remark about the weather and a relative who has been away. Leela asks whether Ajji is buying for the whole household today. Ajji says only for the next couple of meals. Leela nods and continues packing a bundle for the customer waiting beside her.",
+        "Leela glances at me as she ties the paper around the greens.",
+        "**LEELA:** Is this your grandson? He's grown.",
+        "Ajji says yes. Leela smiles, says hello, and turns back to the next customer. She is busy, but the greeting is familiar enough to make it clear that Ajji has been coming here for years.",
+        "Ajji checks the greens, turns one bunch over and sets it back.",
+        "**AJJI:** These are fresh, but I don't need this much.",
+        "Leela says she can make a smaller bundle. She unties the larger one, separates the leaves that have begun to soften at the edges and checks the stems before folding the paper around the amount Ajji asked for. The movement is quick and practiced; she keeps the fresher leaves together rather than pressing everything into one tight packet.",
+        "**LEELA:** I used to make the same size for everyone. Then half the people would tell me it was too much, and the other half would ask why I had made it so small.",
+        "Ajji smiles. She says the quantity depends on how many people are eating and what else is already in the kitchen. Leela says she has learned to ask instead of guessing. Some customers want enough for two meals; others want only what they can finish that evening. She does not treat a smaller purchase as a complaint or a larger one as a better sale.",
+        "Ajji asks whether the leaves will keep until the following day. Leela says they will if kept wrapped in a damp cloth. Ajji nods and chooses the smaller amount.",
+        "I ask why she did not simply buy the first bunch.",
+        "**AJJI:** Because we would have thrown some away. Buying something is easy. Using it properly is the part that matters.",
+        "At Ramesh's stall, the tomatoes are larger than she expected. She picks up two, checks their firmness and puts one back. Ramesh says the smaller ones are better for today's meal, while the larger ones will keep a little longer. Ajji asks whether that is because of the batch or because he wants to sell the larger ones first. Ramesh laughs and points out the softer skin on one of the smaller tomatoes. She checks it herself and chooses a few.",
+        "**RAMESH:** You ask the same question every time.",
+        "**AJJI:** Because the answer changes every time.",
+        "Ramesh says that is fair. He moves the remaining tomatoes into a shallower tray so they are easier to see. He does not insist that she buy more.",
+        "The list in her purse is still folded. She has not needed to open it.",
+        "**CANDY:** Then why bring the list?",
+        "**AJJI:** So I remember what we are low on. Not so I stop thinking.",
+        "She says she used to make a longer list when the household was busier. Now she buys less at a time. Some things are easier to get fresh, and some things are not worth carrying home if nobody has asked for them. She has learned to leave a stall without buying anything, even when the seller knows her.",
+        "A familiar vendor offers her a little extra coriander. Ajji thanks her but says the smaller bundle is enough. The vendor laughs and says she has become very exact. Ajji replies that she has always been exact; people only notice when she says no.",
+        "We move towards the fruit stalls. Ajji pauses at a display of guavas. She presses one gently and asks the seller which ones will be ready today and which need another day. He points out a smaller pile. She chooses two from it. Ramesh tells her the softer one should be eaten first. Ajji says she knows, then asks him to tell her again next week when she inevitably forgets.",
+        "**AJJI:** If I buy the ones that need another day, I have to remember them tomorrow. I would rather buy what we can eat now.",
+        "She asks whether I want anything from the market. I say I can carry the bag, but she tells me to walk beside her instead of trying to take everything. At the first stall she chooses something familiar, then pauses at another display and asks the vendor which variety is easiest to eat today. She does not turn the choice into a challenge. If I want to try it, we can bring a small amount home; if not, she has already found what she came for.",
+        "At the next stall, Ajji notices that the price of a familiar item has changed. She asks Ramesh whether the quality is different or whether the price has simply gone up. He says the supply has been uneven. She considers it, buys a smaller quantity and says she will see how it lasts.",
+        "**CANDY:** Does it bother you having to change what you buy?",
+        "**AJJI:** Why would I mind? The market changes. I change what I bring home. That's ordinary.",
+        "She says she does not need every visit to be exactly the same. Some days she finds what she wants quickly. Other days she comes home without one thing and makes something else. The kitchen is not a fixed plan that the market must obey.",
+        "On the way back, she asks whether the market feels different from the one I remember. I say I remember the colours and the noise more clearly than the stalls themselves.",
+        "**AJJI:** You were smaller. You mostly watched the people and asked for something sweet.",
+        "She remembers that I used to walk a little ahead, then turn around to check whether she was still behind me. She says I stopped doing that once I became familiar with the route. I do not remember the exact moment.",
+        "**AJJI:** You don't have to remember every visit. I remember enough for both of us.",
+        "She does not make the line sentimental. She is watching the road while she says it, checking for a scooter before crossing.",
+        "When we reach the house, she puts the bag on the kitchen counter and begins sorting what needs to be washed first. She does not ask me to unpack everything. I put one small thing away when she points to the shelf, then leave her to continue at her own pace.",
+        "She takes the folded list from her purse and checks it. One item is still missing. She looks at the kitchen shelf, considers what is already there and crosses it off.",
+        "**AJJI:** We can manage without it today.",
+        "The list goes back into the purse. The visit has not changed her routine or made me responsible for it. I have simply seen how much of her ordinary knowledge lives in small decisions she makes without announcing them. I also know two names now that I used to pass without noticing: Ramesh, who remembers the produce by the batch, and Leela, who knows how much Ajji will actually use."
+      ].join('\n\n'),
+      choices: continuation('The visit counts as discovering the market. Ajji keeps her own list and routine; Candy has not been assigned an errand or household duty.', discoveryEffects)
+    };
+  }
+
+  if (week === 2 && day === 'WEDNESDAY' && period === 'AFTERNOON' && locationId === 'cafe' && !has(flags, 'c2-52-complete') && !has(flags, 'chapter-two-complete')) {
+    const opening = has(flags, 'cafe-talked-to-nikhil')
+      ? ''
+      : 'Nikhil glances over. “I’m Nikhil, by the way. I run the café.” I give him my name.';
+    const discoveryEffects: CharacterArcEvent['choices'][number]['effects'] = [
+      ...(!has(flags, 'visited-cafe') ? [{ flag: 'visited-cafe' }] : []),
+      ...(!has(flags, 'cafe-talked-to-nikhil') ? [{ flag: 'cafe-talked-to-nikhil' }] : [])
+    ];
+    return {
+      id: 'c2-52-nikhil-window-table',
+      character: 'candy',
+      speaker: 'Narration',
+      title: 'The window table changes hands',
+      locationId: 'cafe',
+      completeFlag: 'c2-52-complete',
+      requiresCharacterPresence: false,
+      advancesTime: false,
+      text: [
+        "The café is cooler than the lane outside. The ceiling fan turns slowly above the tables, and the smell of coffee sits beneath the sharper scent of something toasted. A spoon taps once against a glass near the counter.",
+        "Nikhil is clearing a small table by the window. A book lies open beside an almost-empty glass. He lifts the glass, checks the table and leaves the book where it is.",
+        "**NIKHIL:** She's just stepped out to take a call. Asked me to keep an eye on the book for a minute.",
+        opening,
+        "He says it because I am looking at the empty chair, not because he expects me to wait. There are other tables free: one near the counter, one against the side wall and a smaller one where the fan reaches only when it turns in the right direction.",
+        "A customer comes in behind me and looks at the window table. Nikhil explains that the person who was sitting there will probably be back shortly. He does not tell the customer to wait. The man glances at the side-wall table and says that one will do.",
+        "Nikhil clears a few crumbs, brings over a glass of water and returns to the counter. The customer unfolds a newspaper. Nobody has had to decide who deserves the better seat.",
+        "I take the smaller table near the counter. It is not the most comfortable place in the room, but it gives me a view of the entrance and leaves the quieter tables free. Nikhil brings the menu and lets me read it without standing over me.",
+        "The woman returns while I am still deciding. She thanks him, slides into the window seat and checks the page where she left off. The customer at the side wall has already opened his newspaper. The two people have found different places without needing a rule about who should move.",
+        "**NIKHIL:** What can I get you?",
+        "I order a drink and ask whether the window table is always the most popular.",
+        "**NIKHIL:** Depends on the hour. In the morning people want to be near the door so they can leave quickly. In the afternoon they like the light. In the evening, families sometimes push two tables together and then spend five minutes deciding who sits where.",
+        "He says he remembers a few preferences, but he does not keep a fixed list. Some people like the window because they can watch the lane. Others choose the side wall because they would rather not feel as though the whole room can hear them. A table can be someone's favourite without becoming theirs.",
+        "A customer near the counter asks whether the bakery delivery has arrived. Nikhil says it has not, but he expects it later. The customer asks him to keep one item aside if it comes. Nikhil says he can try, but he will not promise to hold it indefinitely. The customer laughs and says that is fair.",
+        "**CANDY:** Do you remember what everyone orders?",
+        "**NIKHIL:** Some people make it easy. Same thing, same time, same table. Others change their mind when they see the menu. I remember what helps, not every detail.",
+        "He says the difficult part is not that people want different things. That is normal. It becomes difficult when someone expects him to know what they want without asking, or assumes that a small favour will remain available all afternoon.",
+        "He gives the counter a quick wipe, then checks the water jug. It is nearly empty. He fills it and places it back where customers can reach it. The work is small and continuous: clearing a glass, answering a question, noticing when a table needs another chair. He does not describe any of it as special.",
+        "I ask whether he ever gets tired of the requests.",
+        "**NIKHIL:** Of course. Usually when three people ask for three different things at once. But that's the job. I get more tired when someone is unhappy and refuses to tell me why.",
+        "He says he would rather hear that the fan is too strong or the tea is too sweet. Those are things he can understand. He cannot do much with a person who sits quietly, says everything is fine and then leaves annoyed.",
+        "A customer at the side wall raises a hand. Nikhil goes over, listens, then looks at the glass on the table.",
+        "**CUSTOMER:** It's a little sweeter than I expected.",
+        "**NIKHIL:** Would you like me to make another?",
+        "The customer looks at the drink, considers it and says it is already more than half-finished. They are not asking for a replacement; they only wanted to mention it.",
+        "Nikhil asks whether the problem is the sweetness or the strength. The customer says the tea itself is fine, just a little less sugar next time. Nikhil nods and repeats the preference back, making sure he has understood. He does not promise that he will recognise the customer or remember the request every time. He says they can mention it when they order, and he will make it that way.",
+        "**NIKHIL:** Better to ask than guess. If I make it less sweet without checking, someone else will tell me I've ruined their tea.",
+        "The woman by the window turns a page. Nikhil glances towards her table, then looks away again. He says some people come in because they want a little conversation; others only want somewhere to sit and read. He tries to stay available without making a quiet customer feel as though they have to keep responding to him.",
+        "**NIKHIL:** If they need something, they can ask. If they don't, the table is doing its job.",
+        "The woman by the window closes her book. She puts the glass on the tray and thanks Nikhil again for keeping her place. He nods, takes the tray and clears the table after she leaves. The newspaper customer is still reading. Someone else comes in and chooses the window seat without asking whether it is the best one.",
+        "I finish my drink. Nikhil asks whether I want another or whether I am heading out. There is no pressure in the question; he is checking whether to leave the table as it is or clear it.",
+        "**CANDY:** I'm heading out.",
+        "**NIKHIL:** All right. Come by when you feel like it.",
+        "He collects the glass and returns to the counter. I have not become a regular in one afternoon. I know his name, the café's quieter table and the fact that the window seat is not promised to anyone. That is enough to make the place feel less unfamiliar the next time I pass it.",
+        "As I step outside, the heat feels stronger than it did when I came in. Through the window, the customer with the newspaper has moved to the table near the counter. Someone else is sitting where he was. The café keeps changing hands in small ways, without making a ceremony of any of them."
+      ].filter(Boolean).join('\n\n'),
+      choices: continuation('The café remains a place Candy can return to without claiming a particular table or Nikhil’s time.', discoveryEffects)
+    };
+  }
+
   if (week === 2 && day === 'THURSDAY' && period === 'AFTERNOON' && locationId === 'shetty-home' && !has(flags, 'c2-49-complete') && !has(flags, 'chapter-two-complete')) {
     const opening = has(flags, 'met-isha')
       ? ''
@@ -320,6 +441,7 @@ export function getChapterTwoEarlyMainlineEvent(
       locationId: 'shetty-home',
       completeFlag: 'c2-49-complete',
       requiresCharacterPresence: true,
+      advancesTime: false,
       text: [
         opening,
         "Isha has a sheet of paper on the table with three blocks of text and a few lines around them. She has not written the words yet. She is comparing the space each block might need.",
