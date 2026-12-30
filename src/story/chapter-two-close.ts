@@ -139,8 +139,8 @@ function personalCallbacks(flags: string[]): string[] {
 
 /**
  * C2-14 is a date-boundary transition, not an NPC event. It is returned once
- * after C2-84 completes on Monday 6 July 2026, or after its morning window
- * has passed if the player misses it. The transition never consumes another period.
+ * after the final Sunday 28 June night window has passed, whether C2-84
+ * was attended or missed. The transition never consumes another period.
  */
 export function getChapterTwoCloseEvent(
   dayIndex: number,

@@ -428,6 +428,7 @@ test('C2-79 preserves the café fallback, known-neighbour gate and existing disc
   assert.equal(fallback.choices[0].flag, 'cafe-talked-to-nikhil');
   assert.deepEqual(fallback.completionFlags, ['visited-cafe']);
   assert.match(fallback.text, /I'm Nikhil. I run the café/);
+  assert.doesNotMatch(fallback.text, /\\\\n/);
   assert.doesNotMatch(fallback.text, /First-meeting recovery|Attendance gate|Do not imply he recognises/);
   assert.doesNotMatch(fallback.text, /Ananya comes in|Meera arrives|Devika arrives/);
   assert.match(fallback.text, /The morning has been pleasant/);
@@ -478,6 +479,9 @@ test('C2-82 requires both grandparents at home after the evening window and cond
   const attendedLake = story.getChapterTwoVerandaFamilyPauseEvent(20, 3, 'home', ['c2-67-complete'], ['ajja','ajji']);
   assert.match(attendedLake.text, /crowd thinned/);
   assert.match(attendedLake.text, /longer path/);
+  assert.doesNotMatch(missedLake.text, /If I missed C2-67|crowd thinned|lake evening/);
+  assert.match(missedLake.text, /ordinary lake walk instead/);
+  assert.doesNotMatch(missedLake.text, /\\\\n/);
   assert.equal(story.getChapterTwoVerandaFamilyPauseEvent(20, 3, 'home', [], ['ajja']), null);
   assert.equal(story.getChapterTwoVerandaFamilyPauseEvent(20, 2, 'home', [], ['ajja','ajji']), null);
 });

@@ -1,6 +1,6 @@
 # Chapter Two — The Shape of Ordinary Days
 
-**Status:** Expanded Chapter Two screenplay under story review; V1 remains a two-week campaign from Monday 15 June through Sunday 28 June 2026. The current 61-entry route is being reconciled to that fixed boundary; 44 entries are already runtime-connected and 17 remain to be integrated. C2-84 is the final scheduled scene on Sunday 28 June night, followed by the C2-14 date-boundary close on Monday 29 June. The route remains unmerged and is not a claim of full verification or APK readiness.
+**Status:** Chapter Two's 61 required screenplay entries are connected to runtime; the route remains under continuity and playability verification. V1 is a two-week campaign from Monday 15 June through Sunday 28 June 2026. C2-84 is the final scheduled scene on Sunday 28 June night, followed by the C2-14 date-boundary close on Monday 29 June. Runtime connection is not a claim that every route has passed playtesting, CI or Android-device verification; the route remains unmerged and no APK readiness is claimed.
 **Campaign window:** Monday 15 June–Sunday 28 June 2026 (two weeks).  
 **Perspective:** First-person Candy POV.  
 **Primary thread:** Residents negotiate a practical, sustainable way to care for the shared square and green path.  
