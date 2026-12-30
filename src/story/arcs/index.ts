@@ -1,7 +1,7 @@
 import type { CharacterKey, LocationId, RelationshipStats } from '../types';
 import type { WorldDay, WorldPeriod } from '../../world/daily-loop';
 import { getAnanyaArcEvent } from './ananya';
-import { getMeeraMainlineConsentEvent, getMeeraMainlineConsentMissedEvent, getMeeraArcEvent, getMeeraChapterTwoEvent } from './meera';
+import { getMeeraFreelanceScopeEvent, getMeeraMainlineConsentEvent, getMeeraMainlineConsentMissedEvent, getMeeraArcEvent, getMeeraChapterTwoEvent } from './meera';
 import { getMeeraRomanceEvent, getMeeraIntimateEvent } from './meera-romance';
 import { getDevikaArcEvent, getDevikaMainlineEvent, getDevikaPersonalWorkBoundaryEvent, getDevikaChapterTwoEvent, getDevikaExceptionEvent } from './devika';
 import { getYouthCharacterArcEvent, getIshaMainlineDesignEvent, getIshaChapterTwoEvent, getTaraChapterTwoEvent, getKabirChapterTwoEvent, getRohanMainlineInviteEvent, getRohanChapterTwoEvent, getKabirMainlineEvent } from './youth';
@@ -24,6 +24,7 @@ export function getCharacterArcEvent(
 ): CharacterArcEvent | null {
   return getAnanyaArcEvent(day, period, locationId, flags, relationships.ananya, week)
     ?? getMeeraMainlineConsentEvent(day, period, locationId, flags, week)
+    ?? getMeeraFreelanceScopeEvent(day, period, locationId, flags, week)
     ?? getMeeraArcEvent(day, period, locationId, flags, relationships.meera, week)
     ?? getMeeraChapterTwoEvent(day, period, locationId, flags, week)
     ?? getMeeraRomanceEvent(day, period, locationId, flags, week)
