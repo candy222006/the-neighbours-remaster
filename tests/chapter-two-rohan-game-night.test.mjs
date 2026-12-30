@@ -52,7 +52,8 @@ test('C2-58 is available at the Nayak home and recovers Rohan’s first meeting'
   assert.equal(event.id, 'c2-58-rohan-invitation');
   assert.equal(event.completeFlag, 'c2-58-complete');
   assert.equal(event.choices.length, 4);
-  assert.match(event.text, /I’m Rohan/);
+  assert.equal(event.speaker, 'Narration');
+  assert.match(event.text, /I’m Rohan\. You’re staying with your grandparents, right\? I don’t think we’ve properly met\./);
   assert.ok(event.choices.every(choice => choice.effects.some(effect => effect.flag === 'met-rohan')));
   assert.ok(world.peopleAt('SATURDAY', 'EVENING', 'nayak-home', [], 12)
     .some(person => person.id === 'rohan-nayak' && person.status === 'around'));
@@ -91,8 +92,14 @@ test('C2-26 is a no-host game follow-up with one continue and conditional C2-58 
   assert.ok(event);
   assert.equal(event.id, 'c2-26-rohan-game-without-host');
   assert.equal(event.completeFlag, 'c2-26-complete');
+  assert.equal(event.speaker, 'Narration');
+  assert.equal(event.requiresCharacterPresence, true);
   assert.equal(event.choices.length, 1);
-  assert.match(event.text, /I’m Rohan/);
+  assert.equal(event.choices[0].label, 'Continue.');
+  assert.match(event.text, /I’m Rohan\. You’re staying with your grandparents, right\? I don’t think we’ve properly met\./);
+  assert.match(event.text, /A character on the screen reaches a fork in a narrow path/);
+  assert.match(event.text, /Maybe I miss the routine more than the game/);
+  assert.match(event.text, /The second controller is still charged/);
   assert.ok(event.choices[0].effects.some(effect => effect.flag === 'met-rohan'));
   assert.ok(world.peopleAt('THURSDAY', 'EVENING', 'nayak-home', [], 17)
     .some(person => person.id === 'rohan-nayak' && person.status === 'around'));
@@ -109,7 +116,7 @@ test('C2-26 is a no-host game follow-up with one continue and conditional C2-58 
   const missed = arc.getRohanChapterTwoEvent('THURSDAY', 'EVENING', 'nayak-home', ['c2-58-missed'], 3);
   assert.ok(missed);
   assert.doesNotMatch(missed.text, /I kept the invitation to one game/);
-  assert.match(missed.text, /He had a list of games/);
+  assert.match(missed.text, /I had a list of games/);
 
   assert.equal(arc.getRohanChapterTwoEvent('MONDAY', 'EVENING', 'nayak-home', ['met-rohan'], 3), null);
   assert.equal(arc.getRohanChapterTwoEvent('THURSDAY', 'EVENING', 'nayak-home', ['met-rohan', 'c2-26-complete'], 3), null);
