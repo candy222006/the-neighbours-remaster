@@ -1,6 +1,6 @@
-## Latest runtime crosswalk — nineteen additional Chapter Two scenes — 30 December 2026
+## Latest runtime crosswalk — twenty additional Chapter Two scenes — 30 December 2026
 
-The following numbered screenplay entries are now connected to scheduled runtime events: **C2-15, C2-16, C2-17, C2-19, C2-21, C2-22, C2-23, C2-24, C2-25, C2-26, C2-28, C2-29, C2-32, C2-36, C2-37, C2-43, C2-44, C2-48 and C2-53**.
+The following numbered screenplay entries are now connected to scheduled runtime events: **C2-15, C2-16, C2-17, C2-19, C2-21, C2-22, C2-23, C2-24, C2-25, C2-26, C2-28, C2-29, C2-32, C2-36, C2-37, C2-42, C2-43, C2-44, C2-48 and C2-53**.
 
 - C2-15, C2-16, C2-17, C2-19, C2-22, C2-23, C2-24, C2-25, C2-29, C2-32, C2-36 and C2-48 resolve through `getChapterTwoEarlyMainlineEvent`.
 - C2-37 resolves through `getChapterTwoTaraMainlineEvent`, after resident arcs and C2-13 callbacks. This preserves the order: unfinished Tara arc first, then the one-shot C2-13 callback, then the separate C2-37 mainline scene. C2-37 does not set `tara-arc-1-complete` and does not replace the optional Tara arc.
@@ -13,7 +13,7 @@ The following numbered screenplay entries are now connected to scheduled runtime
 - C2-16 uses Basavaraj's existing tea-stall presence; no new character relationship record is introduced.
 - C2-24 keeps children unnamed; C2-25 does not turn absence into consent; C2-29 requires Ajji's presence; C2-36 does not assign Candy a volunteer or observer role.
 
-The previous seven-of-61 ledger is superseded: **26/61 required entries are now recorded as runtime-connected; 35 remain**. This is a ledger count, not a claim of full Chapter Two integration or manual playability.
+The previous seven-of-61 ledger is superseded: **27/61 required entries are now recorded as runtime-connected; 34 remain**. This is a ledger count, not a claim of full Chapter Two integration or manual playability.
 
 Verify game **#3756 passed** on exact head `354b3cf5b1b5814160223334dbe025538095090d`: **635/635 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3756](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52656077354).
 
@@ -306,6 +306,7 @@ The free-roam character resolver returns the first available event in its priori
 | C2-26 — A game without a host | `c2-26-rohan-game-without-host` | Nayak home, Thursday 25 June evening (week 3); requires Rohan's scheduled presence. | Dedicated mainline scene using the full screenplay, exact C2-58 first-meeting recovery, one matching callback or missed-scene recap, and a single continuation. It records the shared game without making Candy a regular player. |
 | C2-32 — The hour when nobody stops | `c2-32-grandparents-evening` | Grandparents' home, Sunday 28 June evening (week 3); Ajja and Ajji are both on their existing home schedules. | Dedicated mainline family scene; one continuation, no new furniture system, player chore or relationship progression. |
 | C2-42 — Deepa's shade perspective | `c2-deepa-shade` | Shetty home, any morning from week 2, until completed. | Existing optional runtime counterpart. The screenplay's Monday date is not a hard runtime appointment. |
+| C2-42 — The shade changes before the day does | `c2-42-deepa-shade-and-privacy` | Shetty home, Monday 22 June morning (week 3); requires Deepa's scheduled presence. | Dedicated mainline scene with first-meeting recovery if needed. Preserves school-drawing privacy and realistic plant-care boundaries; the legacy `c2-deepa-shade` event is suppressed after completion. |
 | C2-43 — Devika's agreement wording | `c2-devika-agreement` | Devika's home, Tuesday or Thursday evening from week 2; requires `met-devika`. | Existing optional runtime counterpart. Do not schedule it if Devika has not been introduced. |
 | C2-43 — What an agreement can actually promise | `c2-43-devika-agreement-boundary` | Devika's home, Thursday 18 June evening (week 2); requires `met-devika` and her scheduled presence. | Dedicated four-outcome mainline scene. The wording stays voluntary and does not assign repairs, money collection or coordinator authority; the earlier C2-06/C2-11 source scenes remain consolidated here. |
 | C2-44 — Kiran's professional boundary | `c2-44-kiran-professional-boundary` | Shetty home, Monday 22 June evening (week 3); requires Kiran's scheduled presence. | Dedicated mainline scene with first-meeting recovery if needed. The legacy `c2-kiran-repair` remains optional only when the numbered Kiran scenes are missed; it is suppressed after C2-44, C2-20 or C2-21 completes. |
@@ -314,11 +315,11 @@ The free-roam character resolver returns the first available event in its priori
 | C2-60 — Isha's print test | `c2-isha-print-test` | Shetty home, Tuesday/Thursday afternoon or Saturday morning from week 3; requires `isha-arc-3-complete`. | Existing optional runtime counterpart. It is not available merely because Candy read the notice. |
 | C2-61 — Meera's independent monsoon essay | `c2-meera-photo-essay` | Meera's home, Monday/Wednesday/Friday evenings from week 2; requires `met-meera`. | The current runtime counterpart is optional, but this screenplay scene is part of the Chapter Two mainline. If the visit is missed, Chapter Three introduces the developing project without claiming Candy saw these prints. |
 
-Additional thematic parallels remain separate from the numbered mainline: `c2-kabir-bridge` is a week-3-or-later Saturday-afternoon Shetty-home event; `c2-rohan-game-night` is a separate week-3-or-later Monday/Thursday-evening Nayak-home event and is not the now-integrated C2-26 scene; and `c2-tara-rehearsal-message` remains a week-3-or-later Monday/Wednesday/Thursday-afternoon Nayak-home event. C2-44 and C2-21 now own their numbered Kiran windows; the legacy `c2-kiran-repair` is suppressed after any of those mainline scenes completes.
+Additional thematic parallels remain separate from the numbered mainline: `c2-kabir-bridge` is a week-3-or-later Saturday-afternoon Shetty-home event; `c2-rohan-game-night` is a separate week-3-or-later Monday/Thursday-evening Nayak-home event and is not the now-integrated C2-26 scene; `c2-tara-rehearsal-message` remains a week-3-or-later Monday/Wednesday/Thursday-afternoon Nayak-home event; and `c2-deepa-shade` remains an optional fallback only if C2-42 is missed. C2-44 and C2-21 now own their numbered Kiran windows; the legacy `c2-kiran-repair` is suppressed after any of those mainline scenes completes.
 
 ### Screenplay-only mainline candidates
 
-The remaining **35 required mainline entries** not yet connected to their dedicated numbered runtime scenes are C2-42, C2-45–C2-47, C2-49–C2-52, C2-54–C2-61, C2-64–C2-77 and C2-79–C2-83. Some topics already have optional runtime arc counterparts under different event IDs and availability windows; see the crosswalk below. A related runtime event does not mean the screenplay scene has been integrated verbatim or become mandatory. Their date windows are intended production anchors, not proof that a player can currently encounter the numbered scene.
+The remaining **34 required mainline entries** not yet connected to their dedicated numbered runtime scenes are C2-45–C2-47, C2-49–C2-52, C2-54–C2-61, C2-64–C2-77 and C2-79–C2-83. Some topics already have optional runtime arc counterparts under different event IDs and availability windows; see the crosswalk below. A related runtime event does not mean the screenplay scene has been integrated verbatim or become mandatory. Their date windows are intended production anchors, not proof that a player can currently encounter the numbered scene.
 
 C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-path morning segment. It now advances Kabir's model from the road-turn decision in C2-20 to a separate bus-stop/access decision; if C2-20 was missed, it gives only a brief recovery. It is not an additional mandatory stop.
 
