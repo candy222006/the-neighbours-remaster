@@ -155,18 +155,12 @@ export function getAjjiChapterTwoEvent(
   ) return null;
 
   const plantHistory = has(flags, 'ajji-arc-3-complete')
-    ? 'The market exchange has already happened, and the jasmine she kept for the veranda is still there. The cutting for the square is a different one.'
+    ? 'The little market exchange is already behind her, but these are separate cuttings she has been tending at home.'
     : has(flags, 'ajji-arc-2-complete')
-      ? 'She has already decided that the exchange should stay small and that people should take only what they can care for.'
+      ? 'She has kept the exchange small, with no register and no timetable.'
       : has(flags, 'ajji-arc-1-complete')
-        ? has(flags, 'ajji-arc-own-plants')
-          ? 'She has kept a jasmine and a kitchen herb for herself before deciding what else she can share.'
-          : 'She has already chosen a few cuttings she is comfortable sharing.'
-        : 'She is still deciding which cuttings she can spare without emptying her own pots.';
-
-  const request = has(flags, 'met-deepa-shetty')
-    ? 'Deepa asked whether I would bring a few cuttings if they decide to put something near the square.'
-    : 'Deepa from the Shetty house asked whether I would bring a few cuttings if they decide to put something near the square.';
+        ? 'She has already chosen which plants she wants to keep for herself.'
+        : 'She has been tending these cuttings on the veranda, waiting until each one is ready.';
 
   return scene(
     'c2-ajji-cuttings',
@@ -175,25 +169,21 @@ export function getAjjiChapterTwoEvent(
     'A few cuttings, no committee',
     'home',
     'c2-ajji-cuttings-complete',
-    'Ajji has put three small pots beside the veranda rail. A folded sheet of paper is tucked beneath one of them so it will not blow away. ' +
-      plantHistory + ' ' + request +
-      ' “I told her I can bring a few. I am not starting a register.” She says it with the mild satisfaction of someone who has already prevented a task from becoming larger than it needs to be.',
+    'Ajji has put three small cuttings on the veranda table. One is in a glass of water, another is wrapped in a damp cloth, and the third is already in a small pot with fresh soil. She checks the leaves before deciding where each one should go. ' +
+      plantHistory +
+      ' “This one is doing well. The other one needs another day.” She asks whether I want a cutting, but says I should take it only if I actually want to look after it. She does not want a plant to become another obligation. I ask whether she gives them away often. “When I have enough. I do not cut a plant just because someone asks once.” She likes seeing a plant settle into a new pot and may ask how it is doing later, but she will not come to inspect it. ' +
+      'The conversation turns to the square. She has heard people are discussing the shade and the bench. Plants might make one corner pleasant, but they also take up space and need water. “I can look after the plants here because I know where they are. I can move them when the light changes. The square is different.” She might offer one small cutting if residents choose a suitable place and someone genuinely agrees to care for it; she will not promise daily watering or bring several pots to make the place look finished. She points to the strongest roots and explains the light it needs. “Maybe one for the square, if there is a place and someone has actually agreed to look after it. Not because an empty corner makes people uncomfortable.” She adds that the tree already gives useful shade. If I cannot look after a plant, I should not take one; I can enjoy hers without owning one. ' +
+      'Ajja passes through and asks whether the plants are being given away again. Ajji says only one, and only if I want it. He admits he once forgot to water a cutting. “I remember,” she says, which is why she has not offered him another. They laugh. She returns the remaining cuttings to their usual place. The square layout remains undecided, and she has not joined a committee or promised public maintenance.',
     [
       {
-        label: 'Ask which cutting she would be happiest to share.',
-        response: '“The hardy one. It has taken well to the veranda, and I can spare a cutting without giving away the plant I want to keep.”',
-        effects: effects(key, { familiarity: 1, respect: 1 }, 'Candy asked Saraswathi which of her cuttings she would be happiest to share with the square.', 'c2-ajji-share')
+        label: 'Accept the cutting and look after it at home.',
+        response: 'Ajji wraps the roots carefully and explains where to place it for the first few days. She gives me the basic care information, without assigning a daily schedule.',
+        effects: effects(key, {}, 'Candy accepted one of Ajji’s cuttings as a personal household detail, separate from any public-square planting.', 'c2-ajji-personal-cutting-accepted')
       },
       {
-        label: 'Ask whether the square should have plants at all.',
-        response: '“Plants are lovely, but only if someone actually wants to care for them. A pot is not decoration once it needs watering.”',
-        effects: effects(key, { trust: 1, respect: 1 }, 'Candy and Saraswathi discussed adding plants only when someone is willing to care for them.', 'c2-ajji-practical')
-      },
-      {
-        label: 'Tell her it is good that she has kept the exchange small.',
-        response: '“A small thing can still be a nice thing. I would rather bring three healthy cuttings than promise twenty.”',
-        effects: effects(key, { familiarity: 1, trust: 1 }, 'Candy supported Saraswathi in offering a small contribution without becoming responsible for the whole arrangement.', 'c2-ajji-small')
+        label: 'Leave the cutting with Ajji.',
+        response: 'Ajji puts it back in its pot without disappointment. “You can enjoy looking at mine without owning one.”',
+        effects: effects(key, {}, 'Candy declined Ajji’s cutting because he was unsure he could care for it; Ajji was perfectly comfortable keeping it.', 'c2-ajji-personal-cutting-declined')
       }
     ]
-  );
-}
+  );}

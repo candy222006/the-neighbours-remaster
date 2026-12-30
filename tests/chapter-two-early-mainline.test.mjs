@@ -218,6 +218,19 @@ test("C2-57 connects the ordinary family video call inside the two-week chapter"
   assert.equal(get("TUESDAY", "EVENING", "home", [], 2), null);
   const ajjiOptional = grandparents.getAjjiChapterTwoEvent("TUESDAY", "EVENING", "home", ["c2-57-complete"], 3);
   assert.equal(ajjiOptional.id, "c2-ajji-cuttings");
+  assert.match(ajjiOptional.text, /asks whether I want a cutting/);
+  assert.match(ajjiOptional.text, /The square layout remains undecided/);
+  assert.doesNotMatch(ajjiOptional.text, /Deepa asked|bring a few cuttings|starting a register/);
+  assert.deepEqual(ajjiOptional.choices.map(choice => choice.label), [
+    "Accept the cutting and look after it at home.",
+    "Leave the cutting with Ajji."
+  ]);
+  assert.equal(ajjiOptional.choices[0].effects[0].flag, "c2-ajji-personal-cutting-accepted");
+  assert.equal(ajjiOptional.choices[1].effects[0].flag, "c2-ajji-personal-cutting-declined");
+  assert.deepEqual(ajjiOptional.choices[0].effects[0].changes, {});
+  assert.deepEqual(ajjiOptional.choices[1].effects[0].changes, {});
+  assert.equal(grandparents.getAjjiChapterTwoEvent("MONDAY", "EVENING", "home", [], 3), null);
+  assert.equal(grandparents.getAjjiChapterTwoEvent("TUESDAY", "AFTERNOON", "home", [], 3), null);
   const resolver = await readFile(new URL("../src/story/arcs/index.ts", import.meta.url), "utf8");
   assert.ok(resolver.indexOf("?? getChapterTwoEarlyMainlineEvent") < resolver.indexOf("?? getAjjiChapterTwoEvent"));
 });
