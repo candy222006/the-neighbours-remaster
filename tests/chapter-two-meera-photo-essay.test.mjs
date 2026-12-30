@@ -199,4 +199,8 @@ test('the integrated resolver preserves Meera’s existing arc priority and expo
   );
   assert.ok(mainline);
   assert.equal(mainline.id, 'c2-47-meera-photo-consent');
+
+  const missed = arcs.getCharacterArcEvent('FRIDAY', 'AFTERNOON', 'green-path', ['met-meera'], relationships, 3);
+  assert.ok(missed);
+  assert.equal(missed.id, 'c2-47-meera-photo-consent-missed');
 });
