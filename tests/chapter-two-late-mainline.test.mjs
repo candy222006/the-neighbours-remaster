@@ -322,30 +322,33 @@ test('C2-77 matches Ananya’s existing Friday-morning home schedule and has mis
 });
 
 
-test('C2-80 follows the higher-priority Kiran repair event or an existing scene that superseded it', async () => {
+test('C2-80 uses the Monday 22 June window and only earlier Kiran prerequisites', async () => {
   const story = await loadModule('src/story/chapter-two-late-mainline.ts');
-  assert.equal(story.getChapterTwoKiranReportReplyEvent('MONDAY', 'EVENING', 'shetty-home', [], 2), null);
-  const known = story.getChapterTwoKiranReportReplyEvent('MONDAY', 'EVENING', 'shetty-home', ['c2-21-complete'], 2);
-  assert.ok(known);
-  assert.equal(known.id, 'c2-80-the-reply-to-the-report');
-  assert.match(known.text, /I know which photograph he means/);
-  assert.doesNotMatch(known.text, /First-meeting recovery|If I attended C2-21|If I missed C2-21/);
-  assert.doesNotMatch(known.text, /If I attended C2-21|If I missed C2-21/);
-  const recovery = story.getChapterTwoKiranReportReplyEvent('MONDAY', 'EVENING', 'shetty-home', ['c2-kiran-repair-complete'], 2);
-  assert.ok(recovery);
-  assert.match(recovery.text, /I’m Kiran Shetty/);
-  assert.doesNotMatch(recovery.text, /First-meeting recovery|Set the existing/);
-  assert.equal(recovery.choices[0].effects[0].flag, 'met-kiran-shetty');
-  assert.equal(story.getChapterTwoKiranReportReplyEvent('MONDAY', 'EVENING', 'shetty-home', ['c2-21-complete', 'c2-80-complete'], 2), null);
+  assert.equal(story.getChapterTwoKiranReportReplyEvent('MONDAY', 'EVENING', 'shetty-home', ['c2-44-complete'], 2), null);
+  assert.equal(story.getChapterTwoKiranReportReplyEvent('MONDAY', 'EVENING', 'shetty-home', ['c2-21-complete'], 3), null);
+
+  const afterRepair = story.getChapterTwoKiranReportReplyEvent('MONDAY', 'EVENING', 'shetty-home', ['c2-kiran-repair-complete'], 3);
+  assert.ok(afterRepair);
+  assert.equal(afterRepair.id, 'c2-80-the-reply-to-the-report');
+  assert.match(afterRepair.text, /I remember the loose paving stone near the tree/);
+  assert.doesNotMatch(afterRepair.text, /C2-21|I’m Kiran Shetty/);
+  assert.doesNotMatch(JSON.stringify(afterRepair.choices[0].effects), /met-kiran-shetty/);
+
+  const afterBoundary = story.getChapterTwoKiranReportReplyEvent('MONDAY', 'EVENING', 'shetty-home', ['c2-44-complete'], 3);
+  assert.ok(afterBoundary);
+  assert.match(afterBoundary.text, /someone had sent a picture of an uneven paving stone/);
+  assert.doesNotMatch(afterBoundary.text, /C2-21|I’m Kiran Shetty/);
+  assert.doesNotMatch(JSON.stringify(afterBoundary.choices[0].effects), /met-kiran-shetty/);
+  assert.equal(story.getChapterTwoKiranReportReplyEvent('MONDAY', 'EVENING', 'shetty-home', ['c2-44-complete', 'c2-80-complete'], 3), null);
 });
 
-test('C2-80 resolver lets the pending household repair event run first', async () => {
+test('C2-80 follows C2-44 in the same Monday-evening window without advancing time', async () => {
   const arcs = await loadModuleGraph('src/story/arcs/index.ts');
   const keys = ['ananya','meera','devika','isha-shetty','kabir-shetty','kiran-shetty','deepa-shetty','rohan-nayak','tara-nayak','sandeep-nayak','kavitha-nayak','lakshmi','raghav','nandini','arjun','ajja','ajji'];
   const zero = { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 };
   const relationships = Object.fromEntries(keys.map(key => [key, { ...zero }]));
-  assert.equal(arcs.getCharacterArcEvent('MONDAY', 'EVENING', 'shetty-home', [], relationships, 2)?.id, 'c2-kiran-repair');
-  assert.equal(arcs.getCharacterArcEvent('MONDAY', 'EVENING', 'shetty-home', ['c2-21-complete'], relationships, 2)?.id, 'c2-80-the-reply-to-the-report');
+  assert.equal(arcs.getCharacterArcEvent('MONDAY', 'EVENING', 'shetty-home', [], relationships, 3)?.id, 'c2-44-kiran-professional-boundary');
+  assert.equal(arcs.getCharacterArcEvent('MONDAY', 'EVENING', 'shetty-home', ['c2-44-complete'], relationships, 3)?.id, 'c2-80-the-reply-to-the-report');
 });
 
 test('C2-80 uses Kiran’s existing Monday-evening schedule and has missed/callback gates', async () => {
@@ -354,6 +357,7 @@ test('C2-80 uses Kiran’s existing Monday-evening schedule and has missed/callb
   assert.ok(people.some(person => person.id === 'kiran-shetty' && person.status === 'around'));
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   const close = await readFile(new URL('../src/story/chapter-two-close.ts', import.meta.url), 'utf8');
+  assert.match(main, /state\.world\.dayIndex >= 14/);
   assert.match(main, /c2-80-missed/);
   assert.match(close, /c2-80-complete/);
 });

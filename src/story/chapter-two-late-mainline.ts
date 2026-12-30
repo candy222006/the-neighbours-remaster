@@ -266,30 +266,58 @@ export function getChapterTwoAnanyaBridgeFollowThroughEvent(
 
 
 
-/** C2-80 follows the Kiran repair event, or an earlier scene that already superseded it. */
+/** C2-80 is the Monday-evening follow-through to the earlier Kiran repair/report thread. C2-21 is a separate later report. */
 export function getChapterTwoKiranReportReplyEvent(
   day: string, period: string, locationId: string, flags: string[],
   week: number
 ): CharacterArcEvent | null {
-  const prerequisiteSatisfied = has(flags, 'c2-kiran-repair-complete') ||
-    has(flags, 'c2-44-complete') || has(flags, 'c2-20-complete') || has(flags, 'c2-21-complete');
-  if (week !== 2 || day !== 'MONDAY' || period !== 'EVENING' || locationId !== 'shetty-home' ||
+  const prerequisiteSatisfied = has(flags, 'c2-kiran-repair-complete') || has(flags, 'c2-44-complete');
+  if (week !== 3 || day !== 'MONDAY' || period !== 'EVENING' || locationId !== 'shetty-home' ||
       !prerequisiteSatisfied || has(flags, 'c2-80-complete') || has(flags, 'c2-80-missed')) return null;
-  const firstMeeting = !has(flags, 'met-kiran-shetty') &&
-    !has(flags, 'c2-44-complete') && !has(flags, 'c2-20-complete') && !has(flags, 'c2-21-complete');
-  const body = "Kiran is at the table with his phone beside a folded drawing. He has finished a call and is reading a short message. When he notices me, he turns the screen down before speaking.\n\nKIRAN: I heard back about that paving report.\n\nIf I attended C2-21, I know which photograph he means.\n\nIf I missed C2-21, Kiran explains that someone had sent a picture of an uneven paving stone near the square and asked whether it needed fixing. He says the report was passed to the people responsible for the shared space, with the location and visible condition described but no cause guessed.\n\nCANDY: Did they say what happened?\n\nKIRAN: They acknowledged it. They haven't assessed it yet.\n\nHe shows me the reply. It confirms that the location has been recorded and that the concern will be checked by the appropriate person. It does not give a date or say whether the stone needs repair.\n\nKIRAN: That's all the message can tell us. It has reached the right place. The next part is theirs.\n\nI ask whether he is going to inspect it himself.\n\nKIRAN: No. I wasn't asked to take the job, and the report doesn't make me responsible for it.\n\nHe says he is glad the person sent the photograph, because a clear location and a simple description are useful. But a report being acknowledged is not the same as an inspection being completed. He does not want the sender to tell people that the issue has been checked when nobody has done that work yet.\n\nCANDY: At least they know about it now.\n\nKIRAN: Yes. That's a real step. It just isn't the last one.\n\nHe puts the phone beside the drawing. The message has not changed what he needs to do for his own work. He has not added the square to his schedule or promised to follow up every day. If the responsible person needs a professional assessment, they can arrange one through the proper channel.\n\nI ask whether he gets frustrated when a job moves slowly.\n\nKIRAN: Of course. But frustration doesn't give me authority I don't have.\n\nHe smiles slightly. He says there are times when he can take a project from the first drawing through to completion, and times when his role is only to explain what the drawing can show. The important thing is that everyone knows which situation they are in.\n\nKIRAN: If I take responsibility for something, I want to know the scope. If I don't, I shouldn't let someone else think I have.\n\nHe folds the drawing and puts it back in his work bag. The phone stays on the table. He has no reason to keep checking the message.\n\nI ask whether the person who sent the report has been told.\n\nKIRAN: They know it was acknowledged. I didn't tell them anything beyond that.\n\nHe says the sender can ask the responsible people for an update if they need one. Kiran does not want to become the middle person between the sender and a process he does not control.\n\nHe says there is a difference between being available to explain a drawing and accepting responsibility for work that has not been scoped. If the responsible people ask him to assess the paving, they can discuss the location, measurements and terms then. Until that happens, he will not guess at the cause or tell anyone that a repair is certain.\n\nKIRAN: It is better to leave one question unanswered than to give somebody an answer that sounds official and isn't.\n\nHe does not sound annoyed. He is satisfied that the report has reached the right channel, and he is comfortable leaving the next step where it belongs.\n\nCANDY: So it isn't your job to keep everyone updated.\n\nKIRAN: Not unless I agree to that job. Being helpful doesn't mean becoming the contact point for everything.\n\nHe gets up and takes the work bag towards the other room. The conversation is over because he has something else to do, not because the report has been solved.\n\nI leave the house with the same information he has: the concern was received, and the appropriate assessment has not yet happened. It is more than silence, but less than a result.";
-  const introAnchor = 'When he notices me, he turns the screen down before speaking.\n\nKIRAN: I heard back about that paving report.';
-  const introduction = firstMeeting ? 'KIRAN: I’m Kiran Shetty. We haven’t met properly.\n\n' : '';
-  const withIntroduction = body.replace(introAnchor,
-    'When he notices me, he turns the screen down before speaking.\n\n' + introduction + 'KIRAN: I heard back about that paving report.');
-  const authorNote = [
-    'If I attended C2-21, I know which photograph he means.',
-    'If I missed C2-21, Kiran explains that someone had sent a picture of an uneven paving stone near the square and asked whether it needed fixing. He says the report was passed to the people responsible for the shared space, with the location and visible condition described but no cause guessed.'
+
+  const body = [
+    "Kiran is at the table with his phone beside a folded drawing. He has finished a call and is reading a short message. When he notices me, he turns the screen down before speaking.",
+    "KIRAN: I heard back about that paving report.",
+    "If I attended the earlier Kiran repair conversation, I remember the loose paving stone near the tree.",
+    "If I missed it, Kiran explains that someone had sent a picture of an uneven paving stone near the square and asked whether it needed fixing. He says the report was passed to the people responsible for the shared space, with the location and visible condition described but no cause guessed.",
+    "CANDY: Did they say what happened?",
+    "KIRAN: They acknowledged it. They haven't assessed it yet.",
+    "He shows me the reply. It confirms that the location has been recorded and that the concern will be checked by the appropriate person. It does not give a date or say whether the stone needs repair.",
+    "KIRAN: That's all the message can tell us. It has reached the right place. The next part is theirs.",
+    "I ask whether he is going to inspect it himself.",
+    "KIRAN: No. I wasn't asked to take the job, and the report doesn't make me responsible for it.",
+    "He says he is glad the person sent the photograph, because a clear location and a simple description are useful. But a report being acknowledged is not the same as an inspection being completed. He does not want the sender to tell people that the issue has been checked when nobody has done that work yet.",
+    "CANDY: At least they know about it now.",
+    "KIRAN: Yes. That's a real step. It just isn't the last one.",
+    "He puts the phone beside the drawing. The message has not changed what he needs to do for his own work. He has not added the square to his schedule or promised to follow up every day. If the responsible person needs a professional assessment, they can arrange one through the proper channel.",
+    "He turns the drawing over. It is a plan for a small renovation he is already working on, with two measurements circled in pencil. He checks one against a note on the next page, then makes a small mark beside the stair landing.",
+    "CANDY: Is that the work you were doing before the message?",
+    "KIRAN: Yes. I know who asked for it, what I agreed to check and what still needs a decision. If I change one measurement, I look at the parts that depend on it.",
+    "He taps the paper once, then folds it back along its old crease. He does not ask me to understand the drawing. The point is simpler: this is work he has accepted, with a defined scope. The paving report has only been acknowledged; nobody has asked him to assess it.",
+    "I ask whether he gets frustrated when a job moves slowly.",
+    "KIRAN: Of course. But frustration doesn't give me authority I don't have.",
+    "He smiles slightly. He says there are times when he can take a project from the first drawing through to completion, and times when his role is only to explain what the drawing can show. The important thing is that everyone knows which situation they are in.",
+    "KIRAN: If I take responsibility for something, I want to know the scope. If I don't, I shouldn't let someone else think I have.",
+    "He folds the drawing and puts it back in his work bag. The phone stays on the table. He has no reason to keep checking the message.",
+    "I ask whether the person who sent the report has been told.",
+    "KIRAN: They know it was acknowledged. I didn't tell them anything beyond that.",
+    "He says the sender can ask the responsible people for an update if they need one. Kiran does not want to become the middle person between the sender and a process he does not control.",
+    "He says there is a difference between being available to explain a drawing and accepting responsibility for work that has not been scoped. If the responsible people ask him to assess the paving, they can discuss the location, measurements and terms then. Until that happens, he will not guess at the cause or tell anyone that a repair is certain.",
+    "KIRAN: It is better to leave one question unanswered than to give somebody an answer that sounds official and isn't.",
+    "He does not sound annoyed. He is satisfied that the report has reached the right channel, and he is comfortable leaving the next step where it belongs.",
+    "CANDY: So it isn't your job to keep everyone updated.",
+    "KIRAN: Not unless I agree to that job. Being helpful doesn't mean becoming the contact point for everything.",
+    "He gets up and takes the work bag towards the other room. The conversation is over because he has something else to do, not because the report has been solved.",
+    "I leave the house with the same information he has: the concern was received, and the appropriate assessment has not yet happened. It is more than silence, but less than a result."
   ].join('\n\n');
-  const reportContext = has(flags, 'c2-21-complete')
-    ? 'I know which photograph he means.'
-    : 'Kiran explains that someone had sent a picture of an uneven paving stone near the square and asked whether it needed fixing. He says the report was passed to the people responsible for the shared space, with the location and visible condition described but no cause guessed.';
-  const text = withIntroduction.replace(authorNote, reportContext);
+  const authorNote = [
+    "If I attended the earlier Kiran repair conversation, I remember the loose paving stone near the tree.",
+    "If I missed it, Kiran explains that someone had sent a picture of an uneven paving stone near the square and asked whether it needed fixing. He says the report was passed to the people responsible for the shared space, with the location and visible condition described but no cause guessed."
+  ].join('\n\n');
+  const reportContext = has(flags, 'c2-kiran-repair-complete')
+    ? "I remember the loose paving stone near the tree from our earlier conversation."
+    : "Kiran explains that someone had sent a picture of an uneven paving stone near the square and asked whether it needed fixing. He says the report was passed to the people responsible for the shared space, with the location and visible condition described but no cause guessed.";
+  const text = body.replace(authorNote, reportContext);
   return {
     id: 'c2-80-the-reply-to-the-report',
     character: 'kiran-shetty',
@@ -302,14 +330,9 @@ export function getChapterTwoKiranReportReplyEvent(
     choices: [{
       label: 'Continue.',
       response: 'Kiran puts the phone away. The report has been acknowledged, but nobody has inspected the paving or promised a repair.',
-      effects: firstMeeting ? [{
+      effects: [{
         character: 'kiran-shetty',
-        changes: { familiarity: 1, respect: 1 },
-        memory: 'Candy met Kiran Shetty at the Shetty home and heard that a paving report had been acknowledged without an inspection or repair being promised.',
-        flag: 'met-kiran-shetty'
-      }] : [{
-        character: 'kiran-shetty',
-        memory: 'Candy heard that the paving report had been acknowledged, while the actual inspection and any repair remain with the responsible people.'
+        memory: 'Candy heard that the earlier paving concern had been acknowledged, while the actual inspection and any repair remain with the responsible people.'
       }]
     }]
   };
