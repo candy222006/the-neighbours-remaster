@@ -495,6 +495,7 @@ function renderPhoneHome(): void {
     { id: 'camera', title: 'Camera', detail: 'Save a moment from today', icon: '◎', count: 0 },
     { id: 'gallery', title: 'Gallery', detail: 'Your saved photo memories', icon: '▧', count: 0 },
     { id: 'shared', title: 'Shared', detail: 'Files between your devices', icon: '⇄', count: getComputerHandoffs(state.flags).filter(item => item.direction === 'to-phone').length },
+    { id: 'computer', title: 'Computer', detail: 'Open your offline desktop workspace', icon: '▣', count: 0 },
     { id: 'games', title: 'Games', detail: 'Offline games for your phone', icon: '▷', count: 0 }
   ] as const;
   const grid = document.createElement('div');
@@ -522,6 +523,10 @@ function renderPhoneHome(): void {
       button.append(badge);
     }
     button.addEventListener('click', () => {
+      if (app.id === 'computer') {
+        openComputer();
+        return;
+      }
       activePhoneTab = app.id;
       renderPhone();
     });
