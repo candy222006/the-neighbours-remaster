@@ -1,6 +1,6 @@
 ## Latest Chapter Two runtime integration checkpoint — 30 December 2026
 
-This pass connects eighteen additional required screenplay entries to runtime:
+This pass connects nineteen additional required screenplay entries to runtime:
 
 - **C2-15** — Ajja's scheduled morning observation at the grandparents' home.
 - **C2-16** — Basavaraj's Tuesday tea-stall conversation, gated by his existing schedule; no relationship-system entry was added for him.
@@ -21,7 +21,7 @@ This pass connects eighteen additional required screenplay entries to runtime:
 
 The early resolver handles C2-15/16/17/19/21/22/23/24/25/29/32/36/44/48; C2-28 resolves through `getC228MainlineEvent` as separate morning and afternoon triggers; C2-37 remains after resident arcs and the C2-13 callback. C2-26 resolves through `getRohanChapterTwoEvent` with the full screenplay, exact C2-58 first-meeting recovery, one matching callback or missed-scene recap, and a single continuation. C2-53 resolves through `getDevikaPersonalWorkBoundaryEvent` before the legacy Devika agreement event. C2-32 requires Ajja and Ajji's existing shared evening presence; C2-53 requires Devika's scheduled presence and `met-devika`. No extra low-stakes player choice, client NPC, professional task or forced romance progression was introduced.
 
-The previous ledger count of seven connected required entries is superseded by this pass: **25 of 61** are now recorded as runtime-connected, with **36** still requiring integration. This is not a claim that Chapter Two is complete or fully playable.
+The previous ledger count of seven connected required entries is superseded by this pass: **26 of 61** are now recorded as runtime-connected, with **35** still requiring integration. This is not a claim that Chapter Two is complete or fully playable.
 
 Verify game **#3756 passed** on exact head `354b3cf5b1b5814160223334dbe025538095090d`: **635/635 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3756](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52656077354).
 
