@@ -3424,7 +3424,7 @@ She reads another few lines while I finish my tea. The silence does not feel lik
 
 Before I leave, her phone lights up once. She glances at it. It is only a reminder she set for the next morning.
 
-**DEVIKA:** Aaytu. Tomorrow is soon enough.
+**DEVIKA:** Aytu. Tomorrow is soon enough.
 
 She puts the phone aside and returns to her tea. The work is still there, but the evening belongs to something else now.
 
