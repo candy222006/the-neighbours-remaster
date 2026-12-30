@@ -230,7 +230,14 @@ test('all shared-space choices store a distinct outcome without romance or cross
 test('the main arc resolver keeps the shared-space event after all established character arcs', async () => {
   const index = await readFile(new URL('../src/story/arcs/index.ts', import.meta.url), 'utf8');
   assert.match(index, /import \{ getSharedSpaceArcEvent \} from '\.\/shared-space'/);
-  assert.match(index, /getGrandparentCharacterArcEvent\(day, period, locationId, flags\)\s*\?\? getAjjiChapterTwoEvent\(day, period, locationId, flags, week\)\s*\?\? getSharedSpaceArcEvent\(day, period, locationId, flags, week\)/);
+  const grandparentPriority = index.indexOf('const grandparentEvent = getGrandparentCharacterArcEvent');
+  const ajjiChapterTwoPriority = index.indexOf('?? getAjjiChapterTwoEvent');
+  const sharedSpacePriority = index.indexOf('?? getSharedSpaceArcEvent');
+  const shettyHouseholdPriority = index.indexOf('?? getShettyHouseholdArcEvent');
+  assert.ok(grandparentPriority >= 0);
+  assert.ok(ajjiChapterTwoPriority > grandparentPriority);
+  assert.ok(sharedSpacePriority > ajjiChapterTwoPriority);
+  assert.ok(shettyHouseholdPriority > sharedSpacePriority);
 });
 
 test('the new event uses Saturday afternoon and leaves Ananya’s Saturday-morning scene intact', async () => {
@@ -661,7 +668,8 @@ test('C2-71 includes only already-known residents who are naturally present', as
     ['ananya', 'meera', 'devika']
   );
   assert.ok(result);
-  assert.match(result.event.text, /We’ve had enough ordinary days to see how the current arrangement is being used/);
+  assert.match(result.event.text, /The square has had a day of ordinary use around the temporary arrangement/);
+  assert.match(result.event.text, /The ordinary moments show what happens when nobody is thinking about the trial/);
   assert.match(result.event.text, /The photographs show a few different hours/);
   assert.doesNotMatch(result.event.text, /Devika says/);
   assert.equal(result.event.choices[0].flag, 'c2-71-resident-review-heard');

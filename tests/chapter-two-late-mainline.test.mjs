@@ -66,7 +66,7 @@ test('C2-68 follows Isha’s completed arc in her existing Thursday-afternoon ho
   assert.equal(event.completeFlag, 'c2-68-complete');
   assert.match(event.text, /I sent one/);
   assert.match(event.text, /the revised version to the classmate/);
-  assert.match(event.text, /I wanted to notice the pause/);
+  assert.match(event.text, /I wanted them to notice the pause/);
   assert.match(event.text, /The decision is hers to settle/);
   assert.equal(event.choices.length, 1);
   assert.equal(story.getChapterTwoIshaVersionEvent(17, 1, 'shetty-home', ['isha-arc-3-complete'], true), null);
