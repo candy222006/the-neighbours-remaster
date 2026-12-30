@@ -505,3 +505,22 @@ test('C2-84 final book scene cannot precede the Sunday-night family pause', asyn
   assert.ok(event);
   assert.equal(event.id, 'c2-84-book-on-shelf');
 });
+
+test('C2-84 preserves the attended and missed C2-62 book-location paths and full reflective ending', async () => {
+  const final = await loadModule('src/story/chapter-two-final-scene.ts');
+  const attended = final.getChapterTwoFinalSceneEvent(20, 3, 'home', ['c2-82-complete', 'c2-62-complete']);
+  const missed = final.getChapterTwoFinalSceneEvent(20, 3, 'home', ['c2-82-complete']);
+  assert.ok(attended);
+  assert.ok(missed);
+  assert.match(attended.text, /I find it in the drawer where I put it after the family conversation/);
+  assert.match(attended.text, /I remember Ajja’s story about how I used to bring the book packed/);
+  assert.match(attended.text, /“Good. It was taking up space in the drawer\.”/);
+  assert.match(missed.text, /I find it in the bag where I left it after arriving/);
+  assert.doesNotMatch(missed.text, /I find it in the drawer where I put it/);
+  assert.doesNotMatch(missed.text, /I remember Ajja’s story about how I used to bring the book packed/);
+  assert.doesNotMatch(missed.text, /taking up space in the drawer/);
+  assert.match(attended.text, /I can be comfortable here without making a decision about the future/);
+  assert.match(missed.text, /I can be comfortable here without making a decision about the future/);
+  assert.match(attended.text, /For now, the book has a place, and I have a morning/);
+  assert.match(missed.text, /For now, the book has a place, and I have a morning/);
+});
