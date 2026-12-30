@@ -8,7 +8,6 @@ This pass connects fifteen additional required screenplay entries to runtime:
 - **C2-19** — Ananya's Friday home scene, gated by both `met-ananya` and her actual scheduled presence.
 - **C2-22** — the noticeboard draft, with exactly one C2-43 wording callback selected from recorded flags; no contact route is invented. Isha is not scheduled at the board in this window, so the Candy-only version is used.
 - **C2-23** — the Tuesday-afternoon rain observation on the green path. It is Candy-only, follows the deterministic rain day, and records no diagnosis, repair, safety assessment or bench decision.
-- **C2-53** — Devika's Tuesday-evening personal work-boundary scene, using the screenplay's full dialogue and first-person narration. It is separate from C2-43's shared-space wording; the legacy agreement prompt is excluded from this window.
 - **C2-24** — the after-school square observation; children remain unnamed and do not become spokespeople for the layout.
 - **C2-25** — Kavitha and Sandeep's note is recorded as neither approval nor opposition; no new reporting channel or volunteer duty is created.
 - **C2-26** — Rohan's full no-host game scene, with the exact C2-58 first-meeting recovery, one matching invitation callback or missed-scene recap, and no extra low-stakes player choice.
@@ -17,8 +16,9 @@ This pass connects fifteen additional required screenplay entries to runtime:
 - **C2-36** — the pre-trial visit keeps Candy an ordinary user, not an organiser or assigned observer.
 - **C2-37** — Tara's post-trial conversation is a separate mainline event after resident-arc and C2-13 callback priority. It uses one C2-48 callback path; if C2-48 was missed, Tara gives a brief recap. The optional Tara arc remains separate and reachable afterward.
 - **C2-48** — Tara's Friday-evening rehearsal conversation, with a first-meeting recovery path that sets `met-tara` only when needed. Rohan is not assumed to be present.
+- **C2-53** — Devika's Tuesday-evening personal work-boundary scene, using the screenplay's full dialogue and first-person narration. It is separate from C2-43's shared-space wording; the legacy agreement prompt is excluded from this window.
 
-The early resolver handles C2-15/16/17/19/22/23/24/25/29/32/36/48; C2-37 remains after resident arcs and C2-13 callback; C2-53 resolves through `getDevikaPersonalWorkBoundaryEvent` before the legacy Devika agreement event; C2-32 resolves through the early mainline resolver with Ajja present and the scheduled Ajji home presence confirmed. C2-53 requires Devika's scheduled presence and `met-devika`, adds no relationship effect and does not create a client NPC or professional task. No new major choice or forced relationship progression was invented.
+The early resolver handles C2-15/16/17/19/22/23/24/25/29/32/36/48; C2-37 remains after resident arcs and the C2-13 callback. C2-26 resolves through `getRohanChapterTwoEvent` with the full screenplay, exact C2-58 first-meeting recovery, one matching callback or missed-scene recap, and a single continuation. C2-53 resolves through `getDevikaPersonalWorkBoundaryEvent` before the legacy Devika agreement event. C2-32 requires Ajja and Ajji's existing shared evening presence; C2-53 requires Devika's scheduled presence and `met-devika`. No extra low-stakes player choice, client NPC, professional task or forced romance progression was introduced.
 
 The previous ledger count of seven connected required entries is superseded by this pass: **22 of 61** are now recorded as runtime-connected, with **39** still requiring integration. This is not a claim that Chapter Two is complete or fully playable.
 
