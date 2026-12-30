@@ -96,6 +96,59 @@ export function getChapterTwoEarlyMainlineEvent(
     };
   }
 
+
+
+  if (week === 2 && day === 'THURSDAY' && period === 'AFTERNOON' && locationId === 'shetty-home' && !has(flags, 'c2-49-complete') && !has(flags, 'chapter-two-complete')) {
+    const opening = has(flags, 'met-isha')
+      ? ''
+      : 'Isha looks up from the paper. “I’m Isha. I live here with my parents. You’re staying with your grandparents, right? I don’t think we’ve properly met.” I introduce myself.';
+    const introductionEffects = has(flags, 'met-isha')
+      ? []
+      : effect(
+          { familiarity: 1, respect: 1 },
+          'Candy met Isha while she was testing how a notice layout communicates what is known and what remains undecided.',
+          'met-isha'
+        );
+    return {
+      id: 'c2-49-isha-design-page',
+      character: 'isha',
+      speaker: 'Narration',
+      title: 'The page before the notice',
+      locationId: 'shetty-home',
+      completeFlag: 'c2-49-complete',
+      requiresCharacterPresence: true,
+      text: [
+        opening,
+        "Isha has a sheet of paper on the table with three blocks of text and a few lines around them. She has not written the words yet. She is comparing the space each block might need.",
+        "“I know what I want the page to say. I don't know what someone will read first.”",
+        "She has been looking at the noticeboard near the square. Some sheets are easy to read up close but not from the path; others have large headings and tiny details. She has not been asked to redesign it. She is thinking about how she would approach the problem if the residents wanted help.",
+        "“Would you make a new notice?”",
+        "“Not until I know what it needs to say. I don't want to make a beautiful page for information nobody has agreed on.”",
+        "She draws three boxes:\n- What is being tried.\n- What people should know while using it.\n- What has not yet been decided.",
+        "The third box is the difficult one. She draws a thin line beneath it, then erases the line. It makes the unfinished information look like a footnote.",
+        "“I keep putting the uncertain bit at the bottom because I don't know how to make it look important without making it look like a warning.”",
+        "She tries placing the boxes side by side. The layout looks balanced, but it also makes all three pieces of information seem equally settled. After studying it, she writes a small heading above the third box: *Still being decided*. The first two boxes explain the current situation; the third shows where certainty ends.",
+        "“If I make the page look complete, people might think the decision is complete too.”",
+        "She says visual hierarchy is not decoration. A large heading can make a temporary suggestion sound official, while a tiny note can make an important limitation look optional.",
+        "“So the page can accidentally sound more certain than the person who wrote it.”",
+        "“Exactly. And then everyone blames the words, even though the layout helped create the misunderstanding.”",
+        "She takes a photograph of the rough page for her own reference, then puts the phone down. She is not sending it to anyone. The exercise is about learning how the page behaves, not offering the residents a finished design.",
+        "I ask which version she prefers.",
+        "“The boxes are easier to scan, but I like giving the undecided part its own heading. I need to see whether both can work without making the page crowded.”",
+        "She places the drafts beside each other. The difference gives her a clearer test: can someone understand what is happening, what people need to know and what remains open without confusing one for another?",
+        "She does not want to turn the neighbourhood notice into a portfolio piece. The square belongs to the people who use it. If the residents ask for help later, she can show them a draft and listen to what they need. Until then, the exercise remains hers.",
+        "“I can make a blank space look intentional. I can't make an undecided answer true.”",
+        "She puts the page on the wall at eye level and steps back towards the doorway. From the table, the boxes looked balanced. From here, the heading is easy to see but the third box nearly disappears.",
+        "“If someone is walking past, they won't read it the way I do while I'm sitting here.”",
+        "She asks me to look again without telling me what she changed. I can see the heading, but the undecided section is still easy to miss. Isha moves it higher and shortens the first heading. The page becomes less symmetrical, but its reading order is clearer.",
+        "She writes a reminder at the bottom: *Test with someone who has not seen the draft.*",
+        "“I'd rather hear that it's confusing while it's still easy to change than after someone has printed twenty copies.”",
+        "She slides the sheet into her folder. It is not a public notice and has not been approved by anyone. She has found a useful way to test information before making it attractive, and she may keep practising even if the residents never ask her to help."
+      ].filter(Boolean).join('\\n\\n'),
+      choices: continuation('Isha slides the draft into her folder. It remains her private exercise; the residents have not assigned her a redesign or approved a notice.', introductionEffects)
+    };
+  }
+
   if (week === 2 && day === 'SUNDAY' && period === 'MORNING' && locationId === 'nayak-home' && !has(flags, 'c2-45-complete') && !has(flags, 'chapter-two-complete')) {
     const kavithaKnown = (relationships['kavitha-nayak']?.familiarity ?? 0) > 0;
     const sandeepKnown = (relationships['sandeep-nayak']?.familiarity ?? 0) > 0;
