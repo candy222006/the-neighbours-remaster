@@ -752,7 +752,7 @@ test("Chapter Two route matrix matches the screenplay chronology and closing sce
   const datedRows = [...sequence.matchAll(/^\| (?:Mon|Tue|Wed|Thu|Fri|Sat|Sun) (\d{1,2}) (Jun|Jul), ([^|]+) \|/gm)];
   const keys = datedRows.map(match => {
     const day = Number(match[1]) + (match[2] === "Jul" ? 30 : 0);
-    const period = match[3].trim();
+    const period = match[3].trim().replace(' (evening if C2-28 missed)', '');
     const rank = period === "morning" ? 0 : period === "morning (alternate)" ? 0.1 : period === "later morning" ? 1 : period === "afternoon" ? 2 : period === "evening" ? 3 : period === "night" ? 4 : 9;
     return day * 10 + rank;
   });
