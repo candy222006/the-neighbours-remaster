@@ -269,7 +269,7 @@ export function getC228MainlineEvent(
     const meeraEffects: ChoiceEffect[] = meeraPresent
       ? [
           ...(!metMeera ? effect('meera', { familiarity: 1, respect: 1 }, 'Candy met Meera during the quiet green-path walk and heard her distinguish an empty photograph from a space being used.', 'met-meera') : []),
-          effect('meera', { familiarity: 1, respect: 1 }, 'Candy and Meera compared the quiet view from the green path without treating a photograph as proof of how the square works.', 'c2-28-morning-meera-present')
+          ...effect('meera', { familiarity: 1, respect: 1 }, 'Candy and Meera compared the quiet view from the green path without treating a photograph as proof of how the square works.', 'c2-28-morning-meera-present')
         ]
       : [];
     return {
