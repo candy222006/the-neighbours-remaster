@@ -14,61 +14,68 @@ function sceneById(screenplay, id) {
 test("C2-51 Ananya market scene is a dedicated mainline connection", () => {
   const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
   assert.match(matrix, /\| C2-51 — The sample in the daylight \| \`c2-51-ananya-market-brief\`/);
-  assert.match(matrix, /remaining \*\*32 required mainline entries\*\*/);
-  assert.doesNotMatch(matrix, /remaining \*\*32 required mainline entries\*\*.*C2-51/);
+  assert.match(matrix, /remaining \*\*31 required mainline entries\*\*/);
+  assert.doesNotMatch(matrix, /remaining \*\*31 required mainline entries\*\*.*C2-51/);
+});
+
+test("C2-46 Ananya room follow-up is a dedicated mainline connection", () => {
+  const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
+  assert.match(matrix, /\| C2-46 — A room that has to be lived in \| \`c2-46-ananya-room-followup\`/);
+  assert.match(matrix, /remaining \*\*31 required mainline entries\*\*/);
+  assert.doesNotMatch(matrix, /remaining \*\*31 required mainline entries\*\*.*C2-46/);
 });
 
 test("C2-45 Nayak availability scene is a dedicated mainline connection without new route flags", () => {
   const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
   assert.match(matrix, /\| C2-45 — The time they can actually give \| \`c2-45-nayak-availability\`/);
-  assert.match(matrix, /remaining \*\*32 required mainline entries\*\*/);
-  assert.doesNotMatch(matrix, /remaining \*\*32 required mainline entries\*\*.*C2-45/);
+  assert.match(matrix, /remaining \*\*31 required mainline entries\*\*/);
+  assert.doesNotMatch(matrix, /remaining \*\*31 required mainline entries\*\*.*C2-45/);
 });
 
 test("C2-45 Nayak availability scene is a dedicated mainline connection without new route flags", () => {
   const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
   assert.match(matrix, /\| C2-45 — The time they can actually give \| \`c2-45-nayak-availability\`/);
-  assert.match(matrix, /remaining \*\*32 required mainline entries\*\*/);
-  assert.doesNotMatch(matrix, /remaining \*\*32 required mainline entries\*\*.*C2-45/);
+  assert.match(matrix, /remaining \*\*31 required mainline entries\*\*/);
+  assert.doesNotMatch(matrix, /remaining \*\*31 required mainline entries\*\*.*C2-45/);
 });
 
 test("C2-42 Deepa scene is a dedicated privacy-and-care mainline connection", () => {
   const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
   assert.match(matrix, /\| C2-42 — The shade changes before the day does \| \`c2-42-deepa-shade-and-privacy\`/);
-  assert.match(matrix, /remaining \*\*32 required mainline entries\*\*/);
-  assert.doesNotMatch(matrix, /remaining \*\*32 required mainline entries\*\*.*C2-42/);
+  assert.match(matrix, /remaining \*\*31 required mainline entries\*\*/);
+  assert.doesNotMatch(matrix, /remaining \*\*31 required mainline entries\*\*.*C2-42/);
 });
 
 test("C2-43 Devika agreement scene is a dedicated four-outcome mainline connection", () => {
   const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
   assert.match(matrix, /\| C2-43 — What an agreement can actually promise \| \`c2-43-devika-agreement-boundary\`/);
-  assert.match(matrix, /remaining \*\*32 required mainline entries\*\*/);
-  assert.doesNotMatch(matrix, /remaining \*\*32 required mainline entries\*\*.*C2-43/);
+  assert.match(matrix, /remaining \*\*31 required mainline entries\*\*/);
+  assert.doesNotMatch(matrix, /remaining \*\*31 required mainline entries\*\*.*C2-43/);
 });
 
 test("C2-28 two-period mainline scene is connected and not in the remaining list", () => {
   const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
   assert.match(matrix, /\| C2-28 — Two hours, two different squares \| \`c2-28-morning-quiet-view\` \/ \`c2-28-busy-square-observation\`/);
-  assert.match(matrix, /remaining \*\*32 required mainline entries\*\*/);
-  assert.doesNotMatch(matrix, /remaining \*\*32 required mainline entries\*\*.*C2-28/);
+  assert.match(matrix, /remaining \*\*31 required mainline entries\*\*/);
+  assert.doesNotMatch(matrix, /remaining \*\*31 required mainline entries\*\*.*C2-28/);
 });
 
 test("C2-21 and C2-44 Kiran scenes are dedicated mainline connections", () => {
   const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
   assert.match(matrix, /\| C2-21 — The work that cannot be promised \| \`c2-21-kiran-report-boundary\`/);
   assert.match(matrix, /\| C2-44 — Kiran's professional boundary \| \`c2-44-kiran-professional-boundary\`/);
-  assert.match(matrix, /remaining \*\*32 required mainline entries\*\*/);
-  assert.doesNotMatch(matrix, /remaining \*\*32 required mainline entries\*\*.*C2-21/);
-  assert.doesNotMatch(matrix, /remaining \*\*32 required mainline entries\*\*.*C2-44/);
+  assert.match(matrix, /remaining \*\*31 required mainline entries\*\*/);
+  assert.doesNotMatch(matrix, /remaining \*\*31 required mainline entries\*\*.*C2-21/);
+  assert.doesNotMatch(matrix, /remaining \*\*31 required mainline entries\*\*.*C2-44/);
 });
 
 test("C2-26 and C2-32 are dedicated connections, not remaining screenplay-only entries", () => {
   const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
   assert.match(matrix, /\| C2-26 — A game without a host \| \`c2-26-rohan-game-without-host\`/);
   assert.match(matrix, /\| C2-32 — The hour when nobody stops \| \`c2-32-grandparents-evening\`/);
-  assert.match(matrix, /remaining \*\*32 required mainline entries\*\*/);
-  assert.doesNotMatch(matrix, /remaining \*\*32 required mainline entries\*\*.*C2-26/);
-  assert.doesNotMatch(matrix, /remaining \*\*32 required mainline entries\*\*.*C2-32/);
+  assert.match(matrix, /remaining \*\*31 required mainline entries\*\*/);
+  assert.doesNotMatch(matrix, /remaining \*\*31 required mainline entries\*\*.*C2-26/);
+  assert.doesNotMatch(matrix, /remaining \*\*31 required mainline entries\*\*.*C2-32/);
 });
 
 test("C2-53 route matrix maps to the personal work-boundary scene, not the old exception event", () => {
