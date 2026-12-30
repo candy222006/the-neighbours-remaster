@@ -4726,6 +4726,7 @@ function renderComputerArcade(container: HTMLElement): void {
 }
 
 function renderComputerAdventure(container: HTMLElement, surface: 'computer' | 'phone' = 'computer'): void {
+  if (surface === 'phone') container.classList.add('is-phone-game-active');
   if (tideboundStop) { tideboundStop(); tideboundStop = null; }
   activeTideboundSurface = surface;
   stopBattleArena();
