@@ -110,7 +110,7 @@ export const WEEKLY_SCHEDULE: ScheduledPerson[] = [
   { id: 'ajja', name: 'Srinivasa (Ajja)', role: 'Retired', activity: 'Taking his usual walk by the lake', locationId: 'lake', status: 'around', days: ['MONDAY', 'WEDNESDAY', 'FRIDAY', 'SUNDAY'], periods: ['AFTERNOON'] },
   { id: 'ajja', name: 'Srinivasa (Ajja)', role: 'Retired', activity: 'Attending the established Lake Lights Evening with Saraswathi', locationId: 'lake', status: 'around', days: ['SUNDAY'], periods: ['EVENING'], availableOnDayIndex: 13 },
   { id: 'ajji', name: 'Saraswathi (Ajji)', role: 'Homemaker', activity: 'Attending the established Lake Lights Evening with Srinivasa', locationId: 'lake', status: 'around', days: ['SUNDAY'], periods: ['EVENING'], availableOnDayIndex: 13 },
-  { id: 'ajja', name: 'Srinivasa (Ajja)', role: 'Retired', activity: 'Listening to the radio on the veranda', locationId: 'home', status: 'around', days: allDays, periods: ['EVENING'] },
+  { id: 'ajja', name: 'Srinivasa (Ajja)', role: 'Retired', activity: 'Listening to the radio on the veranda', locationId: 'home', status: 'around', days: allDays, periods: ['EVENING'], blockedOnDayIndex: 13 },
   { id: 'ajja', name: 'Srinivasa (Ajja)', role: 'Retired', activity: 'Settling in for the night', locationId: 'home', status: 'busy', days: allDays, periods: ['NIGHT'] },
   { id: 'ajja', name: 'Srinivasa (Ajja)', role: 'Retired', activity: 'Reading or tending to a small repair at home', locationId: 'home', status: 'busy', days: ['TUESDAY', 'THURSDAY', 'SATURDAY'], periods: ['AFTERNOON'] },
   { id: 'ajji', name: 'Saraswathi (Ajji)', role: 'Homemaker', activity: 'Preparing breakfast and sorting out the day', locationId: 'home', status: 'around', days: allDays, periods: ['MORNING'] },
@@ -241,7 +241,7 @@ export function activitiesAt(locationId: LocationId, period: WorldPeriod, flags:
 function isScheduledPersonAvailable(person: ScheduledPerson, flags: string[], dayIndex?: number): boolean {
   if (person.availableOnDayIndex !== undefined && person.availableOnDayIndex !== dayIndex) return false;
   if (person.blockedOnDayIndex !== undefined) {
-    if (person.blockedOnDayIndex === dayIndex && person.blockedByFlag && flags.includes(person.blockedByFlag)) return false;
+    if (person.blockedOnDayIndex === dayIndex && (!person.blockedByFlag || flags.includes(person.blockedByFlag))) return false;
   } else if (person.blockedByFlag && flags.includes(person.blockedByFlag)) {
     return false;
   }
