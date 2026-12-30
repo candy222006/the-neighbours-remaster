@@ -57,6 +57,43 @@ test("C2-23 is a Tuesday-afternoon Candy-only observation after the rain", () =>
   assert.equal(get("TUESDAY", "AFTERNOON", "square", [], 3), null);
 });
 
+test("C2-44 and C2-21 preserve Kiran's scheduled presence and the single C2-44 callback", async () => {
+  const world = await loadWorldModule();
+  const mondayPeople = world.peopleAt("MONDAY", "EVENING", "shetty-home", [], 14);
+  const fridayPeople = world.peopleAt("FRIDAY", "EVENING", "shetty-home", [], 18);
+  assert.ok(mondayPeople.some(person => person.id === "kiran-shetty" && person.status === "around"));
+  assert.ok(fridayPeople.some(person => person.id === "kiran-shetty" && person.status === "around"));
+
+  const c244 = get("MONDAY", "EVENING", "shetty-home", [], 3);
+  assert.equal(c244.id, "c2-44-kiran-professional-boundary");
+  assert.equal(c244.character, "kiran-shetty");
+  assert.equal(c244.speaker, "Narration");
+  assert.equal(c244.requiresCharacterPresence, true);
+  assert.match(c244.text, /I’m Kiran, Isha and Kabir’s father/);
+  assert.match(c244.text, /‘Probably’ is the word that gets repeated/);
+  assert.equal(c244.choices.length, 1);
+  assert.equal(c244.choices[0].label, "Continue");
+  assert.ok(c244.choices[0].effects.some(effect => effect.flag === "met-kiran-shetty"));
+  assert.equal(get("MONDAY", "EVENING", "shetty-home", ["c2-44-complete"], 3), null);
+
+  const attended = get("FRIDAY", "EVENING", "shetty-home", ["met-kiran-shetty", "c2-44-complete"], 3);
+  assert.equal(attended.id, "c2-21-kiran-report-boundary");
+  assert.equal(attended.requiresCharacterPresence, true);
+  assert.match(attended.text, /We spoke about this before\. A photograph shows the surface/);
+  assert.doesNotMatch(attended.text, /This image shows an uneven surface/);
+  assert.equal(attended.choices.length, 1);
+  assert.deepEqual(attended.choices[0].effects, []);
+
+  const missed = get("FRIDAY", "EVENING", "shetty-home", ["met-kiran-shetty"], 3);
+  assert.match(missed.text, /This image shows an uneven surface/);
+  assert.doesNotMatch(missed.text, /We spoke about this before/);
+  const firstMeeting = get("FRIDAY", "EVENING", "shetty-home", [], 3);
+  assert.match(firstMeeting.text, /I’m Kiran Shetty\. I live here with my family/);
+  assert.ok(firstMeeting.choices[0].effects.some(effect => effect.flag === "met-kiran-shetty"));
+  assert.equal(get("THURSDAY", "EVENING", "shetty-home", [], 3), null);
+  assert.equal(get("FRIDAY", "EVENING", "shetty-home", ["c2-21-complete"], 3), null);
+});
+
 test("C2-32 requires the grandparents' shared Sunday-evening home window", async () => {
   const world = await loadWorldModule();
   const people = world.peopleAt("SUNDAY", "EVENING", "home", [], 20);
