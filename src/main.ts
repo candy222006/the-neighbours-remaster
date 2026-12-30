@@ -2729,6 +2729,7 @@ function updateDialogueControls(): void {
   $('#choices').hidden = isTyping;
   // Story progression is handled by tapping the scene; keep the old control out of the UI.
   $('#next-button').hidden = true;
+  $('#next-button').textContent = isTyping ? 'SKIP TEXT　↧' : 'CONTINUE　⌄';
   $('#chapter-complete').hidden = isTyping || availableChoices.length > 0 || !!beat.next;
 }
 
