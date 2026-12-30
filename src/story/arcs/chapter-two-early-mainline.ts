@@ -24,6 +24,38 @@ export function getChapterTwoEarlyMainlineEvent(
   if (week !== 2 && week !== 3) return null;
 
 
+
+
+  if (week === 3 && day === 'TUESDAY' && period === 'AFTERNOON' && locationId === 'green-path' && !has(flags, 'c2-23-complete')) {
+    return {
+      id: 'c2-23-rain-changes-route',
+      character: 'candy',
+      speaker: 'Narration',
+      title: 'The rain changes the route',
+      locationId: 'green-path',
+      completeFlag: 'c2-23-complete',
+      requiresCharacterPresence: false,
+      text: [
+        "The rain has stopped, but the path is still dark with water. Drops fall from the leaves at uneven intervals. Near the bend, a shallow stream crosses the edge of the paving and disappears into the soil beside the green strip.",
+        "I slow down before reaching it. The wet patch is not especially wide, but it changes the route. The dry strip on the other side is narrow, and someone coming from the opposite direction would have to choose where to pass.",
+        "A cyclist approaches, eases off the pedals and takes the wider turn. A little later, someone with a folded umbrella waits beneath the tree until a scooter has passed on the road. The movements are small and unremarkable. Still, the path feels different from the one I crossed yesterday.",
+        "The person with the umbrella glances towards me, then at the shallow stream.",
+        "**PASSER-BY:** Is it deep there?",
+        "I look at the water and the darker paving around it.",
+        "**CANDY:** I can't tell from here. The strip beyond the bend looks drier, though.",
+        "They follow my glance, consider it, then take the wider approach. There is no complaint or dramatic pause, just a nod before they continue. I watch until they reach the other side.",
+        "The air smells of wet soil and leaves. Somewhere behind the houses, a pressure pump starts and stops. Water keeps moving along the edge of the paving, but the little stream is already thinner than it was when I first arrived. A few drops fall from the tree and break the surface.",
+        "I stay on the dry side. The bench is a little farther along, its legs dry while the ground around the tree remains damp. The rain has changed how comfortable the square is to use, but it has not told me whether the bench should move. That is a different question, and I don't need to answer it just because I am standing here.",
+        "A bus passes on the road beyond the lane. Its tyres send a brief hiss across the wet surface. For a moment, the smell of rain becomes sharper, then fades again. I notice that I have stopped looking at the square as one arrangement. The route, the tree and the bench each feel different depending on where I am standing and what the weather has left behind.",
+        "I think about the drawings Ananya showed me. A dry plan can show the width of a route and the position of a bench. It cannot show exactly how water will travel after a particular shower. Meera's photographs could record the wet patch, but a frame would only hold one moment. Neither would tell me where the water came from.",
+        "At the entrance, I pause and look back. The wet patch has begun to shrink at the edges, though a narrow line of water still follows the shallow groove. By evening it may be gone. Tomorrow's rain, if there is any, may leave it somewhere else.",
+        "My phone is already in my hand. I put it away; a picture would preserve the wet paving, not the passer-by's reason for waiting or the feel of the surface beneath their shoes.",
+        "Nothing has been settled by this afternoon. The square continues around me: someone crosses near the wall, another pauses beneath the tree, and a child calls from somewhere beyond the green strip. I have learned only that rain changes a route temporarily, and noticing that difference does not tell me its cause."
+      ].join('\\n\\n'),
+      choices: continuation('I leave the afternoon as an observation, not a diagnosis or a decision. The rain changed how the route felt; it did not tell me what should be moved or repaired.')
+    };
+  }
+
   if (week === 2 && day === 'TUESDAY' && period === 'MORNING' && locationId === 'tea' && !has(flags, 'c2-16-complete')) {
     return {
       id: 'c2-16-route-people-take',
