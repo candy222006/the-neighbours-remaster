@@ -1035,7 +1035,7 @@ export function getChapterTwoEarlyMainlineEvent(
         "He gives me a look that suggests this is an old argument. I ask whether they always disagree about small things.",
         "**AJJA:** Only the important ones.",
         "**AJJI:** He means the things I notice before he does.",
-        "Ajja laughs and leaves the radio playing. The seat stays where it works for tonight.",
+        "Ajja laughs and leaves the radio playing.",
         "Ajja settles back into his chair and turns the radio up by one small notch. A presenter introduces an old song. Ajja recognises it before the first notes have finished.",
         "**AJJA:** This one used to come on when we were travelling.",
         "Ajji pauses in the doorway.",
