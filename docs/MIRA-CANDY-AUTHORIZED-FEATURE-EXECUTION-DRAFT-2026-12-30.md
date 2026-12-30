@@ -254,3 +254,31 @@ This owner clarification supersedes the earlier generic instruction above to hol
 **Task:** Validate that every scheduled town festival references a registered location, uses a valid calendar date, has a unique event ID/date, and declares only valid world periods for any extended opening hours. Keep this as a registry-integrity check; do not rewrite event descriptions or creative content.
 
 **Completion condition:** Regression tests fail on unknown destinations, duplicate festival dates/IDs, invalid dates or invalid period names; exact-head full Verify passes.
+
+
+### Job 8 — Phase 6 festival schedule registry integrity: implementation complete, PR awaiting Avi's integration decision
+
+**Outcome**
+- Added test-only validation that all town festivals have stable unique slug IDs, valid calendar dates, unique month/day pairs, and registered town destinations.
+- Verifies every scheduled date resolves to exactly its own festival.
+- If event-specific opening periods are present, verifies the list is non-empty, contains no duplicates, and uses only canonical world periods.
+- No festival descriptions, event choices, or other creative data changed.
+
+**Evidence**
+- Draft PR #417: https://github.com/candy222006/the-neighbours-remaster/pull/417
+- Branch: `mira/phase6-festival-registry-integrity-2026-12-30`
+- Exact head: `8d950f49b475d120c914821a165ee13d3ecf03ab`
+- Exact-head Verify run #52777993671 passed: story graph lint, asset manifest, story/relationship validation, type-check, production build, and production-bundle leak check.
+- PR remains draft/open/unmerged. Avi retains merge approval.
+
+### Next technical deliverable — verify festival attendance and choice flags survive save restoration
+
+**Phase:** 6 — persistent event consequences and save recovery.
+
+**Target:** `tests/phase6-save-recovery.test.mjs`, `src/world/calendar.ts` retention helper, and the existing `restoreSave()` pipeline only if a defect is found.
+
+**Dependency/owner:** Mira-owned technical verification; no Avi narrative edits.
+
+**Task:** Add an integration regression proving festival attendance and choice flags survive the generic 500-flag save cap through the existing `retainFestivalActivityFlags()` restore path, and that unrelated non-festival flags are not misclassified.
+
+**Completion condition:** Tests exercise actual festival flags beyond the generic cap and confirm they remain in the restored flag set; exact-head full Verify passes. Only change runtime code if the regression exposes a real defect.
