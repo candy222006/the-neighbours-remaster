@@ -57,6 +57,31 @@ test("C2-23 is a Tuesday-afternoon Candy-only observation after the rain", () =>
   assert.equal(get("TUESDAY", "AFTERNOON", "square", [], 3), null);
 });
 
+test("C2-49 connects Isha's private design exercise without creating an assignment", async () => {
+  const world = await loadWorldModule();
+  const people = world.peopleAt("THURSDAY", "AFTERNOON", "shetty-home", [], 10);
+  assert.ok(people.some(person => person.id === "isha-shetty" && person.status === "around"));
+
+  const firstMeeting = get("THURSDAY", "AFTERNOON", "shetty-home", [], 2);
+  assert.equal(firstMeeting.id, "c2-49-isha-design-page");
+  assert.equal(firstMeeting.character, "isha");
+  assert.equal(firstMeeting.speaker, "Narration");
+  assert.equal(firstMeeting.requiresCharacterPresence, true);
+  assert.match(firstMeeting.text, /I’m Isha\. I live here with my parents/);
+  assert.match(firstMeeting.text, /I don't want to make a beautiful page for information nobody has agreed on/);
+  assert.match(firstMeeting.text, /I can make a blank space look intentional/);
+  assert.match(firstMeeting.text, /Test with someone who has not seen the draft/);
+  assert.equal(firstMeeting.choices.length, 1);
+  assert.equal(firstMeeting.choices[0].label, "Continue");
+  assert.ok(firstMeeting.choices[0].effects.some(effect => effect.flag === "met-isha"));
+
+  const known = get("THURSDAY", "AFTERNOON", "shetty-home", ["met-isha"], 2);
+  assert.doesNotMatch(known.text, /I’m Isha\. I live here with my parents/);
+  assert.deepEqual(known.choices[0].effects, []);
+  assert.equal(get("THURSDAY", "AFTERNOON", "shetty-home", ["c2-49-complete"], 2), null);
+  assert.equal(get("FRIDAY", "AFTERNOON", "shetty-home", [], 2), null);
+});
+
 test("C2-46 remains reachable after a missed C2-51 and recovers Ananya's first meeting", async () => {
   const world = await loadWorldModule();
   const unknownPresence = world.peopleAt("TUESDAY", "MORNING", "ananya", [], 15);
