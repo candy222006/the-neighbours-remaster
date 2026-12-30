@@ -1,3 +1,15 @@
+## Early Chapter Two runtime integration checkpoint — 30 December 2026
+
+- Connected **C2-15**, **C2-17** and **C2-19** to scheduled runtime events in `src/story/arcs/chapter-two-early-mainline.ts`.
+- C2-15 is available at the grandparents' home on Monday 15 June morning when Ajja is present. It preserves his own limited view of the square and does not turn his optional lake-walk invitation into a task.
+- C2-17 is available on the green path on Wednesday 17 June morning when Meera is present. The missed-introduction path introduces her and records `met-meera`; the known path uses the familiar greeting. The generic Meera recovery/arc event is suppressed only in this reserved window so it cannot replace the authored mainline scene.
+- C2-19 is available at Ananya's home on Friday 19 June morning only when `met-ananya` is already present and Ananya is actually around. It is not exposed as a Candy-only fallback.
+- These are linear scene continuations, not three new player-facing choices. The existing resident-arc priority order is preserved.
+- Verify game **#3732 passed** on exact source/test head `51c30d9287cc895a0b493cb010bb2005e3c04bd5`: **627/627 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3732](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52653487297).
+- The previous ledger recorded seven required entries as runtime-connected; this pass adds three more, bringing that recorded count to **10 of 61**. The remaining **51** still require integration. Chapter Two is not yet fully runtime-integrated or playtested.
+
+---
+
 ## Latest Chapter Two runtime integration checkpoint — 30 December 2026
 
 - C2-20, C2-62, C2-78 and C2-84 are now connected to runtime. C2-20's missed-window route is recovered through the existing first-meeting event before C2-78 in the same Saturday afternoon; C2-62 is gated on C2-20 and provides the book-location state used by C2-84. C2-14 follows C2-84 or the final morning window if C2-84 was missed.
