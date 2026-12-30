@@ -838,3 +838,15 @@ test("the early mainline runtime events correspond to their canonical screenplay
     assert.ok(screenplay.includes("## C2-" + id + " —"), "missing canonical screenplay scene C2-" + id);
   }
 });
+
+
+test("C2-17 and C2-19 recovery/knowledge gates match the residents' actual calendar presence", async () => {
+  const world = await loadWorldModule();
+  const meera = world.peopleAt("WEDNESDAY", "MORNING", "green-path", [], 9);
+  assert.ok(meera.some(person => person.id === "meera" && person.status === "around"),
+    "Meera must actually be present for the Week Two first-meeting recovery at C2-17");
+
+  const ananya = world.peopleAt("FRIDAY", "MORNING", "ananya", ["met-ananya"], 11);
+  assert.ok(ananya.some(person => person.id === "ananya" && person.status === "around"),
+    "Ananya must actually be present for C2-19 after her Chapter One introduction");
+});
