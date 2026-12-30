@@ -31,13 +31,13 @@ function residentId(name: string): EligibleResident | null {
 
 function conditionalSentences(value: string, residents: EligibleResident[]): string {
   return value
-    .split(/(?<=\\.)\\s+(?=If (?:Ananya|Meera|Devika|Kiran|Deepa) )/)
+    .split(/(?<=\.)\s+(?=If (?:Ananya|Meera|Devika|Kiran|Deepa) )/)
     .map(sentence => {
-      const match = sentence.match(/^If (Ananya|Meera|Devika|Kiran|Deepa) (?:is|are) (?:also )?(?:known and )?present,\\s*/i);
+      const match = sentence.match(/^If (Ananya|Meera|Devika|Kiran|Deepa) (?:is|are) (?:also )?(?:known and )?present,\s*/i);
       if (!match) return sentence;
       const id = residentId(match[1]);
       if (!id || !residents.includes(id)) return '';
-      return sentence.replace(/^If (?:Ananya|Meera|Devika|Kiran|Deepa) (?:is|are) (?:also )?(?:known and )?present,\\s*/i, '');
+      return sentence.replace(/^If (?:Ananya|Meera|Devika|Kiran|Deepa) (?:is|are) (?:also )?(?:known and )?present,\s*/i, '');
     })
     .filter(Boolean)
     .join(' ');
@@ -55,10 +55,10 @@ function selectedOutcome(paragraph: string, key: string): string {
   const line = paragraph.split('\n').find(value => value.toLowerCase().includes(key));
   if (!line) return '';
   return cleanParagraph(line)
-    .replace(/^(?:bench moved|notice improved|open patch|wait for observations):\\s*/i, '')
-    .replace(/^- If [^,]+,\\s*/i, '')
-    .replace(/^If [^,]+,\\s*/i, '')
-    .replace(/^the resident can say\\s*/i, '');
+    .replace(/^(?:bench moved|notice improved|open patch|wait for observations):\s*/i, '')
+    .replace(/^- If [^,]+,\s*/i, '')
+    .replace(/^If [^,]+,\s*/i, '')
+    .replace(/^the resident can say\s*/i, '');
 }
 
 function c228Outcome(flags: string[], residentsPresent: boolean): string {
@@ -75,7 +75,7 @@ function buildText(flags: string[], residents: EligibleResident[]): string {
   const attended = has(flags, 'c2-28-complete');
   const hasResident = (id: EligibleResident) => residents.includes(id);
   const out: string[] = [p[0]];
-  if (attended && residents.length) out.push(p[1].replace(/^If Candy attended C2-28:\\s*/, ''));
+  if (attended && residents.length) out.push(p[1].replace(/^If Candy attended C2-28:\s*/, ''));
   else if (attended) out.push('I remember offering one observation during my earlier visit. It was one view, not an instruction. I cannot tell from the arrangement alone how the residents weighed it.');
   else out.push('I missed the earlier review. The temporary arrangement from the original trial is still in use, but I do not assign it a new outcome or pretend I heard a discussion that I missed.');
   out.push(c228Outcome(flags, residents.length > 0));
@@ -86,7 +86,7 @@ function buildText(flags: string[], residents: EligibleResident[]): string {
   out.push(p[14], p[15], p[16], p[17], p[18]);
   if (residents.length) {
     out.push(attended
-      ? p[20].replace(/^If Candy attended C2-28:\\s*/, '')
+      ? p[20].replace(/^If Candy attended C2-28:\s*/, '')
       : 'I ask what they have noticed about the temporary arrangement since the trial began. The present resident or residents describe its current use without referring to a review I missed or claiming that a C2-28 outcome was selected.');
     out.push(p[21]);
     if (hasResident('ananya')) out.push(p[23]);
@@ -154,7 +154,7 @@ function buildTrialConclusionText(flags: string[], residents: ConclusionResident
   else out.push('I missed the earlier review. The original temporary arrangement has continued in ordinary use. I do not assign a C2-28 outcome or claim to know what the residents decided.');
   out.push(p[10], p[11]);
   if (residents.length >= 2) {
-    if (attended) out.push(p[13].replace(/^If Candy attended C2-28:\\s*/, ''));
+    if (attended) out.push(p[13].replace(/^If Candy attended C2-28:\s*/, ''));
     if (hasResident('ananya')) out.push(conditionalSentences(p[14], residents));
     if (hasResident('meera')) out.push(conditionalSentences(p[15], residents));
     if (hasResident('devika')) out.push(conditionalSentences(p[16], residents));
@@ -167,7 +167,7 @@ function buildTrialConclusionText(flags: string[], residents: ConclusionResident
   } else if (residents.length === 1) {
     if (attended) {
       out.push(selectedOutcome(C2_71_PARAGRAPHS[34], c228OutcomeKey(flags) ?? ''));
-      out.push(p[37].replace(/^If Candy attended C2-28:\\s*/, ''));
+      out.push(p[37].replace(/^If Candy attended C2-28:\s*/, ''));
     } else {
       out.push('The resident describes the original temporary arrangement as it stands now. No new C2-28 outcome is attributed to the residents, and nobody speaks as though I attended a review I missed.');
     }
