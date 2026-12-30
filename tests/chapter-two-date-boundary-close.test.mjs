@@ -407,7 +407,7 @@ test('C2-14 restores attended mainline callbacks and preserves their selected ou
     'c2-20-complete', 'c2-67-complete',
     'c2-65-complete', 'c2-46-complete',
     'c2-80-missed'
-  ], 1);
+  ], 3);
   assert.match(attended.text, /The man who spoke with me passed my observation along/);
   assert.match(attended.text, /small, reversible adjustment/);
   assert.doesNotMatch(attended.text, /The bench stayed where it was/);
