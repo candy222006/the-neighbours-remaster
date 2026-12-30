@@ -1,3 +1,17 @@
+## Latest Chapter Two runtime integration update — 30 December 2026
+
+Eleven additional required Chapter Two entries are now connected to runtime: C2-15, C2-16, C2-17, C2-19, C2-22, C2-24, C2-25, C2-29, C2-36, C2-37 and C2-48. The work preserves scheduled presence, first-meeting recovery and the distinction between resident conversations and Candy-only observations. It adds no new player-facing choice or forced relationship progression.
+
+C2-37 is deliberately resolved after resident arcs and the C2-13 callback. This keeps the existing Tara arc and one-shot callback intact, then exposes the separate mainline scene. C2-48 and C2-37 share one first-meeting introduction; C2-37 chooses either the attended C2-48 callback or the missed-scene recap. C2-16 uses Basavaraj's existing tea-stall schedule without adding him to the relationship system. C2-22 selects the correct C2-43 wording callback from recorded flags and does not invent a contact route.
+
+The previous seven-of-61 runtime inventory is superseded: the current ledger records **18 of 61** required entries as connected, with **43 still requiring integration**. Chapter Two remains incomplete and is not claimed to be fully playable. No timed playthrough, Android-device test or APK build is claimed.
+
+Verify game **#3756 passed** on exact head `354b3cf5b1b5814160223334dbe025538095090d`: **635/635 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3756](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52656077354).
+
+PR #283 remains open, draft and unmerged.
+
+---
+
 ## Current Chapter Two runtime integration update — 30 December 2026
 
 The early mainline scenes C2-15, C2-17 and C2-19 are now connected to scheduled runtime events. C2-15 requires Ajja at the grandparents' home; C2-17 requires Meera on the green path and preserves the missed-first-meeting route; C2-19 requires Candy to have already met Ananya and requires her scheduled presence at home. Each is a linear continuation rather than an added player-facing choice. The generic Meera arc is reserved away from C2-17's exact window so the dedicated scene is not pre-empted.
