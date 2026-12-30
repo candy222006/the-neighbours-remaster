@@ -29,6 +29,6 @@ test('Harbour Days refreshes forecast during slider input without rebuilding the
 });
 
 test('Harbour Days keeps the computer renderer as its default surface', () => {
-  assert.match(main, /function renderComputerHarbour\(container: HTMLElement, surface: 'computer' \| 'phone' = 'computer'\)/);
+  assert.match(main, /function renderComputerHarbour\(container: HTMLElement\)/);
   assert.match(main, /else if \(activeComputerApp === 'harbour'\) renderComputerHarbour\(content\)/);
 });
