@@ -91,7 +91,7 @@ export function getShettyHouseholdArcEvent(
   if (locationId !== 'shetty-home' || week < 2) return null;
 
   // Deepa is present every morning; the scene remains available on later mornings if missed.
-  if (period === 'MORNING' && !has(flags, 'c2-deepa-shade-complete')) {
+  if (period === 'MORNING' && !has(flags, 'c2-deepa-shade-complete') && !has(flags, 'c2-42-complete')) {
     return deepaEvent();
   }
 
