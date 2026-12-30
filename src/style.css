@@ -1806,3 +1806,23 @@
 .phone-game-card button{min-height:44px;padding:10px 12px;border:1px solid #526b50;background:#526b50;color:#fffdf2;font-size:9px;font-weight:900;letter-spacing:.08em;touch-action:manipulation}
 @media(max-width:620px){.phone-game-grid{grid-template-columns:1fr}.phone-game-card{padding:12px}.phone-game-card button{width:100%}}
 @media(prefers-reduced-motion:reduce){.phone-game-card button{transition:none}}
+
+/* Android landscape phones: support both landscape grips and keep short screens usable. */
+@media (orientation:landscape) and (max-height:520px) {
+  .modal { padding:8px; }
+  .modal-card {
+    width:min(900px,100%);
+    max-height:calc(100dvh - 16px);
+    border-color:transparent;
+  }
+  .title-menu-panel { border-left:0; }
+  .topbar { min-width:0; gap:10px; }
+  .topbar nav {
+    min-width:0;
+    max-width:72%;
+    overflow-x:auto;
+    overscroll-behavior-x:contain;
+    scrollbar-width:none;
+  }
+  .topbar nav::-webkit-scrollbar { display:none; }
+}
