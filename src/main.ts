@@ -1,4 +1,5 @@
 import './style.css';
+import './mobile-layout.css';
 import { installDevDrawer } from './dev/dev-drawer';
 import { animateSceneEntrance } from './animation/scene-motion';
 import { animateRoomTransition } from './animation/room-transition';
