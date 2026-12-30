@@ -5365,10 +5365,8 @@ function renderComputerHarbour(container: HTMLElement, surface: 'computer' | 'ph
     save(true);
   };
 
-  if (surface === 'phone') {
-    container.classList.add('is-phone-game-active');
-    container.innerHTML = '';
-  }
+  if (surface === 'phone') container.innerHTML = '';
+  if (surface === 'phone') container.classList.add('is-phone-game-active');
 
   if (surface === 'phone') {
     const back = document.createElement('button');
