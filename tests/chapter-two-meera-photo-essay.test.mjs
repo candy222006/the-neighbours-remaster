@@ -140,7 +140,13 @@ test('C2-47 preserves the full photo-consent scene, callback order and four dist
   assert.match(event.choices[1].response, /removes the part of the path that helps explain the route/);
   assert.match(event.choices[2].response, /she will not search for the person/);
   assert.match(event.choices[3].response, /publish a smaller, honest selection later/);
-  assert.match(event.text, /Meera mentions that she sent Isha a picture of the draft caption/);
+  assert.doesNotMatch(event.text, /Meera mentions that she sent Isha a picture of the draft caption/);
+  for (const choice of event.choices) {
+    const captionEnd = choice.response.indexOf('The caption is not final');
+    const ishaCallback = choice.response.indexOf('Meera mentions that she sent Isha a picture of the draft caption');
+    const factualBoundary = choice.response.indexOf('I can say what the photograph shows');
+    assert.ok(captionEnd >= 0 && ishaCallback > captionEnd && factualBoundary > ishaCallback, 'the C2-49 callback belongs after the caption is drafted and before Meera restates the photo boundary');
+  }
   for (const choice of event.choices) {
     assert.match(choice.response, /Keeping something and using it are different decisions/);
     assert.match(choice.response, /I can say what the photograph shows/);
