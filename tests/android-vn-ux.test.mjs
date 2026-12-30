@@ -31,10 +31,13 @@ test('gameplay menu exposes essential navigation and all menu actions have handl
 
 test('dense dialogue and choice scenes use an expanded landscape reader', () => {
   assert.match(main, /classList\.toggle\('is-dense', beat\.text\.length > 240 \|\| availableChoices\.length > 2\)/);
-  assert.match(main, /classList\.toggle\('is-very-dense', beat\.text\.length > 520 \|\| availableChoices\.length > 4\)/);
+  assert.match(main, /classList\.toggle\('is-very-dense', beat\.text\.length > 380 \|\| availableChoices\.length > 4\)/);
   assert.match(mobile, /\.dialogue-wrap\.is-dense\s*\{\s*max-height:\s*74dvh/);
-  assert.match(mobile, /\.dialogue-wrap\.is-very-dense\s*\{\s*max-height:\s*86dvh/);
+  assert.match(mobile, /\.dialogue-wrap\.is-very-dense\s*\{\s*max-height:\s*90dvh/);
   assert.match(mobile, /\.dialogue-wrap\.is-dense #dialogue\s*\{\s*font-size:/);
+  assert.match(main, /dialogue\.style\.setProperty\('--dialogue-scale', String\(textScale\)\)/);
+  assert.match(mobile, /var\(--dialogue-scale, 1\)/);
+  assert.match(mobile, /\.dialogue-wrap\.is-very-dense #choices\s*\{\s*grid-template-columns: repeat\(2/);
 });
 
 test('landscape topbar keeps Phone and Menu visible while routing secondary actions through Menu', () => {
