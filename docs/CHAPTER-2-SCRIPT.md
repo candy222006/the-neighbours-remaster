@@ -3265,7 +3265,7 @@ The café is cooler than the lane outside. The ceiling fan turns slowly above th
 
 Nikhil is clearing a small table by the window. A book lies open beside an almost-empty glass. He lifts the glass, checks the table and leaves the book where it is.
 
-**NIKHIL:** She's just stepped out to take a call. Asked me to keep an eye on the book for a minute.
+**NIKHIL:** The woman at the window table has stepped out to take a call. She asked me to keep an eye on her book for a minute.
 
 He says it because I am looking at the empty chair, not because he expects me to wait. There are other tables free: one near the counter, one against the side wall and a smaller one where the fan reaches only when it turns in the right direction.
 
