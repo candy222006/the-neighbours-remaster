@@ -98,6 +98,90 @@ export function getChapterTwoEarlyMainlineEvent(
 
 
 
+
+  if (week === 2 && day === 'SUNDAY' && period === 'AFTERNOON' && locationId === 'bakery' && !has(flags, 'c2-54-complete') && !has(flags, 'chapter-two-complete')) {
+    const kavyaKnown = has(flags, 'bakery-talked-to-kavya');
+    const opening = kavyaKnown ? '' : "**KAVYA:** I'm Kavya, by the way. I run this bakery.";
+    const discoveryEffects: CharacterArcEvent['choices'][number]['effects'] = [
+      ...(!has(flags, 'visited-bakery') ? [{ flag: 'visited-bakery' }] : []),
+      ...(!kavyaKnown ? [{ flag: 'bakery-talked-to-kavya' }] : [])
+    ];
+    return {
+      id: 'c2-54-kavya-bakery-afternoon',
+      character: 'candy',
+      speaker: 'Narration',
+      title: "The last tray isn't the last batch",
+      locationId: 'bakery',
+      completeFlag: 'c2-54-complete',
+      requiresCharacterPresence: false,
+      advancesTime: false,
+      text: [
+        "The bakery is warm near the ovens and cooler by the front window. A tray of small buns sits behind the glass. There are only a few left, and Kavya has placed a small card beside them rather than taking the tray away.",
+        "She is writing in a pad when I step inside.",
+        "**KAVYA:** If you're looking at the buns, there are still a few. If you're looking at the empty space beside them, that's tomorrow's problem.",
+        opening,
+        "She says it with a quick smile. I ask whether she is making another batch.",
+        "**KAVYA:** I haven't decided. The morning was busy. The afternoon is quieter, but not finished.",
+        "A customer near the door asks whether there will be more buns later. Kavya says she might make a smaller batch, but she cannot promise until she has checked how much time the dough needs and what else is left to prepare. The customer says she may come back if there are any, then leaves without asking Kavya to hold one.",
+        "Kavya watches the door close, then looks at the tray again.",
+        "**KAVYA:** That's one person who might come back. It's useful to know, but it isn't the same as knowing how many people will want them.",
+        "She turns the pad around. It has a few short notes: what she baked in the morning, what sold, what remains and which items people asked about. It is not a complicated ledger. She keeps it because the tray in front of her can look almost empty while the notes remind her how quickly the morning moved.",
+        "She says the morning crowd is different from the afternoon crowd. Some people want something they can eat while walking. Others come after lunch and buy a small packet to take home. The same item can sell quickly one day and sit untouched the next.",
+        "**KAVYA:** I used to think a popular item would always be popular at the same hour. It doesn't work like that.",
+        "**CANDY:** You could just make a lot. People will buy them.",
+        "**KAVYA:** Maybe. Or I'll be eating buns for two days and pretending that's a business plan.",
+        "She checks the time needed for another batch against the remaining work. The dough needs time, and she does not want to prepare more than she can sell while it is fresh. A full second tray would be a guess made too early. A smaller one would leave room for the customer who asked without turning that single question into a guarantee.",
+        "A customer comes in and asks whether the coconut biscuits are fresh. Kavya says they were made that morning. The customer buys a small packet and leaves. Kavya makes a note, then looks at me.",
+        "**KAVYA:** Are you taking something home, or just checking what survived the morning?",
+        "I say I should take something for the house. She points to the coconut biscuits. They came out later than the buns, so they are the freshest item on the counter. I ask whether there will be more tomorrow. She says probably, but she will decide after checking what is left at closing. She packs a small packet without insisting that I buy more.",
+        "By then, she has settled on a smaller second batch of buns. The people who asked may return, and there is still enough afternoon for a short bake. She writes the quantity on the pad.",
+        "**KAVYA:** A smaller batch gives me room to be wrong without throwing away half the work.",
+        "She says the decision is not only about money. She dislikes wasting ingredients and time. If she makes too little, someone may miss out; if she makes too much, the food is no longer at its best the next day. There is no perfect number, so she adjusts the next batch to what she has actually seen.",
+        "I ask whether she enjoys the busy mornings more than the quiet afternoons.",
+        "**KAVYA:** They're different. In the morning, I move quickly. In the afternoon, I can finish one thing properly before the next person comes in.",
+        "She turns the small card beside the tray so it faces the entrance again. The remaining buns are still available, but nobody has been promised another batch. She moves the tray away from the front display so she can clear the counter and prepare the dough.",
+        "Before I leave, she asks whether the biscuits are for me or for the house. I say they are for the house, and she wraps them so they do not get crushed. The next customer arrives before I reach the door. Kavya turns to them with the same quick attention she gave me. The bakery continues, and the next batch is her decision to make.",
+        "A little later, the customer who asked about the buns returns. She looks at the tray and notices that the remaining pieces have been moved away from the front.",
+        "**CUSTOMER:** I thought you might have made another batch.",
+        "**KAVYA:** I have started one. It won't be ready immediately.",
+        "The customer glances at the small card, then asks whether Kavya can keep two aside when they are done. Kavya looks towards the oven and checks the time written in her pad.",
+        "**KAVYA:** I can tell you when they're ready if you're still here. I can't promise to hold them until evening.",
+        "The customer considers this, then says she may come back after finishing an errand. Kavya nods. She has not refused the request; she has explained what she can realistically offer. When the customer leaves again, Kavya writes a small mark beside the batch note. It is a reminder of interest, not a guaranteed sale.",
+        "I ask whether she could have promised to keep the buns aside.",
+        "**KAVYA:** I could say the words. Then I'd have to remember who asked, how many, when they're coming and whether the batch is ready. If I promise too much, I spend the afternoon managing promises instead of baking.",
+        "She checks the dough. It has begun to rise, but it needs more time. She does not press it down or rush the next step because a customer may return. The batch has its own timing, and the oven has other work to do before it can take the buns.",
+        "I ask whether she ever gets the quantity exactly right.",
+        "**KAVYA:** No. If I get it right every day, I'll start believing I can predict people. That's when I'll make a ridiculous amount.",
+        "The first tray has cooled enough to move. Kavya breaks one bun open, checks the centre and sets it on a small plate.",
+        "**KAVYA:** This one is right. The next batch might need a little less time because the oven is holding heat.",
+        "**CANDY:** You check every batch like that?",
+        "**KAVYA:** Not every piece. I check enough to know whether the oven is behaving the way I expected.",
+        "She says the written recipe gives her a starting point, but the room temperature, the dough and the oven do not behave exactly the same every day. If she follows the timer without looking, she can get a tray that is technically finished but not the texture she wanted. She has learned to notice the smell before the colour gets too dark, and to check the centre rather than trusting the surface.",
+        "**KAVYA:** A recipe helps me repeat something. It doesn't do the looking for me.",
+        "She writes a short note beside the batch time: *check centre before the last minute*. It is not a new recipe or a special item. It is a reminder about what this oven has done today. The next batch can use the same ingredients and still need a slightly different finish.",
+        "I ask whether customers notice the difference.",
+        "**KAVYA:** Some do. Some only know they like it. That's enough. I don't need to explain the oven to everyone who buys a biscuit.",
+        "She puts the checked bun aside for herself and wipes the small plate. The work returns to its ordinary pace. She has made one adjustment because she saw something, not because a customer demanded a different product.",
+        "The light outside changes before I reach the door. A thin grey band moves across the window, then the first heavy drops strike the awning. The sound grows quickly, turning the street into a soft blur of water and moving leaves. Kavya glances towards the entrance and shifts the tray farther from the open side of the counter. She does it without rushing; the rain is sudden, but she has seen this kind of afternoon before.",
+        "**KAVYA:** There it is. The sky waited until I started the next batch.",
+        "She checks that the front mat is not curling up where water is blowing in. The walkway remains clear, and she moves one small display card away from the edge so it will not get damp. Outside, a scooter slows near the bakery and continues when the rider sees the rain has become heavier. Someone under the awning folds an umbrella that has turned inside out, gives it a small shake and waits for the road to ease.",
+        "The air inside changes. The warmth near the oven is still there, but the open door brings in the smell of wet dust and leaves. Kavya checks the dough again. It has risen, but the surface feels softer than it did earlier.",
+        "**CANDY:** Does the rain change the batch?",
+        "**KAVYA:** The rain doesn't change the recipe. The air can change how the dough behaves. I watch it, then decide whether it needs more time.",
+        "She presses one fingertip lightly into the dough and watches how quickly the mark settles. **KAVYA:** If I keep changing the recipe every time the weather changes, I'll never know what actually helped. First I check what the dough is doing. Then I change one thing if I need to.",
+        "She leaves the tray where it is and closes the oven door. The rain is loud enough that the customer outside has to lean closer when asking whether the buns are ready. Kavya tells her they need a little longer. The customer says she can wait under the awning for a few minutes, then asks whether she should come back later.",
+        "**KAVYA:** You can wait if you like. I won't ask you to stay. I'll tell you when they're ready, but I can't promise the rain will stop before then.",
+        "The customer nods and returns to the shelter. Kavya does not keep looking at the door to see whether she is still there. She checks the oven, wipes a small patch of water from the counter and finishes the task she had already started.",
+        "I ask whether the rain usually brings more people into the bakery.",
+        "**KAVYA:** Sometimes. Some people come in because they were already nearby. Others wait until it passes. One shower isn't a forecast.",
+        "A few minutes later, the customer under the awning checks the road and decides to leave before the rain becomes heavier again. She waves through the glass. Kavya raises a hand in reply, then returns to the oven. The batch is still rising. Nobody has been disappointed by a promise she never made.",
+        "The shower eases as quickly as it arrived. Water runs along the edge of the road, carrying a few leaves towards the drain. Kavya waits until the entrance is no longer being sprayed before moving the tray back to its usual place. She checks the dough once more and decides it needs a little longer. The decision is small, but it belongs to what she can see now, not to what she expected when the afternoon began.",
+        "I take the packet of biscuits and move towards the door. Behind me, Kavya sets the next tray in place and checks the timer. The bakery's rhythm is made of decisions that look small from the counter: what to bake, when to stop, what to promise and what to leave open. She is not trying to make every customer happy in advance. She is trying to make good food without pretending she can know exactly what the day will bring.",
+      ].filter(Boolean).join('\\n\\n'),
+      choices: continuation('Kavya keeps the batch decision with herself. The visit records the bakery and the conversation without creating a purchase obligation or a job for Candy.', discoveryEffects)
+    };
+  }
+
   if (week === 2 && day === 'THURSDAY' && period === 'AFTERNOON' && locationId === 'shetty-home' && !has(flags, 'c2-49-complete') && !has(flags, 'chapter-two-complete')) {
     const opening = has(flags, 'met-isha')
       ? ''
