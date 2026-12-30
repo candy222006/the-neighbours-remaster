@@ -34,12 +34,16 @@ This section supersedes the older "NEXT STEP FOR MIRA" for the bounded technical
 - **Limit:** No Android handset test is claimed.
 - **Target files:** `src/main.ts`, `tests/phone-notification-badges.test.mjs`, and the per-task execution draft.
 
-### Next job — cross-system acceptance
-- **Next action:** Verify the phone and computer systems together: save/load, app routing, world-clock behaviour, journal/history, offline use, narrow landscape layouts and reduced-motion/accessibility fallbacks. Document any device-only checks that remain unperformed.
-- **Target scope:** Existing phone/computer systems and their integration tests; fix only regressions or dead ends that block acceptance. Preserve Avi-owned story and art.
-- **Dependency / owner:** Candy's bounded technical feature-completion authorization; no story/art changes.
-- **Completion condition:** Automated cross-system coverage passes on the exact final head; all remaining device-only checks are clearly documented and not claimed as performed.
-- **Final-gate restriction:** Android packaging and real-device acceptance remain deferred.
+### Completed job — phone/computer cross-system acceptance
+- **Outcome:** Added explicit acceptance coverage for phone reminder and computer-device-handoff save restoration, short-landscape phone app scrolling, Last Stand landscape sizing, Tidebound coarse-pointer controls, reduced-motion fallback and in-game calendar timing. Existing suites also cover save-slot migration/recovery, reminder lifecycle, My Plans/calendar/objective transitions, family calls and journal history, player messages, offline local browser routes/search, and two-way computer/phone handoffs.
+- **Evidence:** PR [#412](https://github.com/candy222006/the-neighbours-remaster/pull/412), branch `mira/cross-system-acceptance-2026-12-30`, exact verified head `3c274c28909f5af3d33043031a88892825f39bd1`, squash merge `33a9eef83d0c362e26a5d16ed01a565911b369eb`. Verify run #3929 passed on that exact head: full `npm test`, story graph lint, asset checks, TypeScript/build and production-bundle validation.
+- **Automated acceptance result:** Passed for the tested browser/runtime paths. No runtime feature changes were required for this final acceptance slice.
+
+### Remaining final delivery gate — Android packaging and physical-device acceptance
+- **Not performed:** Android packaging/build/install, physical handset testing, portrait/landscape rotation, real touch feel, background/foreground lifecycle, cold offline launch, persistence after force-close/reopen, and device-level reduced-motion settings.
+- **Next action:** Candy to decide/arrange the final Android build and physical-device acceptance. If Mira is asked to prepare the package, first inspect the current Android project/toolchain and required signing configuration; do not invent credentials or publish a release.
+- **Status:** Feature-completion and automated cross-system acceptance jobs are complete. Device-only acceptance remains open and must not be described as passed.
+- **Ownership:** Candy owns the final delivery decision. No Avi-owned story or art changes are required for this gate.
 
 
 **Updated:** 29 December 2026  
