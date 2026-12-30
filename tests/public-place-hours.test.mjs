@@ -16,6 +16,13 @@ async function loadModule(path) {
     const placesUrl = 'data:text/javascript;base64,' + Buffer.from(placesJavascript).toString('base64');
     javascript = javascript.replaceAll("'./places'", JSON.stringify(placesUrl));
     javascript = javascript.replaceAll('"./places"', JSON.stringify(placesUrl));
+    const calendarSource = await readFile(new URL('../src/world/calendar.ts', import.meta.url), 'utf8');
+    const calendarJavascript = ts.transpileModule(calendarSource, {
+      compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+    }).outputText;
+    const calendarUrl = 'data:text/javascript;base64,' + Buffer.from(calendarJavascript).toString('base64');
+    javascript = javascript.replaceAll("'./calendar'", JSON.stringify(calendarUrl));
+    javascript = javascript.replaceAll('"./calendar"', JSON.stringify(calendarUrl));
   }
   return import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
 }
@@ -47,6 +54,17 @@ test('public business opening windows follow the authored daily activity periods
       );
     }
   }
+});
+
+test('the Monsoon Welcome Market keeps the market open for its scheduled evening event only', () => {
+  // WORLD_START_DATE is 8 June 2026; the Monsoon Welcome Market is 20 June.
+  const festivalDayIndex = 12;
+  assert.equal(world.isPublicPlaceOpen('market', 'AFTERNOON', festivalDayIndex), true);
+  assert.equal(world.isPublicPlaceOpen('market', 'EVENING', festivalDayIndex), true);
+  assert.equal(world.isPublicPlaceOpen('market', 'NIGHT', festivalDayIndex), false);
+  assert.equal(world.isPublicPlaceOpen('market', 'EVENING', festivalDayIndex + 1), false);
+  assert.equal(world.isPublicPlaceOpen('market', 'EVENING'), false,
+    'callers without a world day must not receive an ungrounded event override');
 });
 
 test('the market closes earlier while neighbourhood businesses close at night', () => {
