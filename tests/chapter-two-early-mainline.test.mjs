@@ -134,7 +134,7 @@ test("C2-59 connects Meera's independent freelance scope decision before her opt
   assert.equal(firstMeeting.advancesTime, false);
   assert.match(firstMeeting.text, /I’m Meera/);
   assert.match(firstMeeting.text, /The original agreement was for a small set of images/);
-  assert.match(firstMeeting.text, /a separate estimate once we’ve confirmed the timing/);
+  assert.match(firstMeeting.text, /a separate estimate once we've confirmed the timing/);
   assert.equal(firstMeeting.choices.length, 1);
   assert.deepEqual(firstMeeting.choices[0].effects.map(effect => effect.flag), ["met-meera"]);
   assert.doesNotMatch(firstMeeting.text, /₹|\b\d{4}\b/);
