@@ -401,17 +401,21 @@ function currentPhoneReminderPeriod(): Exclude<PhoneReminderPeriod, 'ANYTIME'> {
 }
 
 function getPhoneAppIndicatorCounts(): { messages: number; private: number; feed: number; calendar: number; notifications: number } {
+  const todayIndex = getObjectiveDayIndex();
+  const dayContext = { flags: state.flags, dayIndex: todayIndex };
   const messages = unlockedPhoneMessages().filter(message => !state.readMessages.includes(message.id)).length;
   const privateThreads = phoneThreads.filter(thread => state.flags.includes(thread.requiresFlag) && !state.flags.includes('phone-thread-read:' + thread.id)).length;
   const posts = neighbourhoodPosts.filter(post => state.flags.includes(post.requiresFlag) && !state.flags.includes('phone-feed-seen:' + post.id)).length;
-  const familyCheckIns = getFamilyCheckIns(getObjectiveDayIndex()).filter(message => !state.readMessages.includes(message.id)).length;
-  const reminders = getDuePhoneReminders(state.flags, getObjectiveDayIndex(), currentPhoneReminderPeriod()).length;
+  const familyCheckIns = getFamilyCheckIns(todayIndex).filter(message => !state.readMessages.includes(message.id)).length;
+  const reminders = getDuePhoneReminders(state.flags, todayIndex, currentPhoneReminderPeriod()).length;
+  const plansToday = getScheduledObjectivesForDay(OBJECTIVES, todayIndex, dayContext)
+    .filter(plan => getObjectiveStatus(plan, dayContext) === 'active').length;
   return {
     messages,
     private: privateThreads + familyCheckIns,
     feed: posts,
-    calendar: reminders,
-    notifications: messages + privateThreads + familyCheckIns + posts + reminders
+    calendar: reminders + plansToday,
+    notifications: messages + privateThreads + familyCheckIns + posts + reminders + plansToday
   };
 }
 
