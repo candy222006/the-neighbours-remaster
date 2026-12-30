@@ -867,27 +867,27 @@ export function getIshaMainlineDesignEvent(
     'Before I leave, she turns the scrap sheet around so the roofline is upside down. The marks beneath it now look like a row of small commas.',
     '“That’s interesting. I might keep that version. Or I might hate it tomorrow.”',
     'She puts the sheet beneath her notebook instead of throwing it away.'
-  ].join('\\n\\n');
+  ].join('\n\n');
 
   const choices: CharacterArcChoice[] = [
     {
       label: 'Describe what catches your eye first, without choosing a winner.',
-      response: 'I mention the dark roofline, the scattered marks and the large quiet space, without ranking the designs. Isha asks whether that first impression matches the feeling of waiting for rain to pass. She writes down the observation, but does not treat it as an instruction.' + deepaResponse + '\\n\\n' + sharedAfterChoice,
+      response: 'I mention the dark roofline, the scattered marks and the large quiet space, without ranking the designs. Isha asks whether that first impression matches the feeling of waiting for rain to pass. She writes down the observation, but does not treat it as an instruction.' + deepaResponse + '\n\n' + sharedAfterChoice,
       effects: [...sharedIntroductions, ...effect(key, { familiarity: 1, respect: 1 }, 'Candy described his first impression of Isha’s three coursework designs without choosing a winner.', 'c2-60-first-impression')]
     },
     {
       label: 'Ask what she wants the viewer to feel before reading the words.',
-      response: 'Isha describes the brief pause between the sound of rain and the moment it starts again. Saying it aloud makes her realise that the orderly first version feels too much like a timetable. She keeps it as a reference for spacing, not as the design she will submit.' + deepaResponse + '\\n\\n' + sharedAfterChoice,
+      response: 'Isha describes the brief pause between the sound of rain and the moment it starts again. Saying it aloud makes her realise that the orderly first version feels too much like a timetable. She keeps it as a reference for spacing, not as the design she will submit.' + deepaResponse + '\n\n' + sharedAfterChoice,
       effects: [...sharedIntroductions, ...effect(key, { trust: 1, respect: 1 }, 'Candy asked Isha what she wanted the viewer to feel before reading the words.', 'c2-60-emotion')]
     },
     {
       label: 'Ask whether the page still makes sense from the doorway.',
-      response: 'She carries the print to the doorway and holds it at arm’s length. The small marks disappear, leaving only the roofline and heading. She decides the relationship between those two elements needs another test; she does not simply enlarge everything.' + deepaResponse + '\\n\\n' + sharedAfterChoice,
+      response: 'She carries the print to the doorway and holds it at arm’s length. The small marks disappear, leaving only the roofline and heading. She decides the relationship between those two elements needs another test; she does not simply enlarge everything.' + deepaResponse + '\n\n' + sharedAfterChoice,
       effects: [...sharedIntroductions, ...effect(key, { familiarity: 1, respect: 1 }, 'Candy asked Isha to test whether the page still made sense from the doorway.', 'c2-60-doorway')]
     },
     {
       label: 'Tell her you would rather not pretend to be the judge.',
-      response: 'Isha nods. “Fair. I don’t need somebody to pick the prettiest one.” She explains the idea in her own words, then notices that the third version has the most room for the pause she wants to show. She keeps the decision to herself.' + deepaResponse + '\\n\\n' + sharedAfterChoice,
+      response: 'Isha nods. “Fair. I don’t need somebody to pick the prettiest one.” She explains the idea in her own words, then notices that the third version has the most room for the pause she wants to show. She keeps the decision to herself.' + deepaResponse + '\n\n' + sharedAfterChoice,
       effects: [...sharedIntroductions, ...effect(key, { trust: 1, respect: 1 }, 'Candy declined to judge Isha’s coursework and left the final design decision with her.', 'c2-60-no-judgment')]
     }
   ];

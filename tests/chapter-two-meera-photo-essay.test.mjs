@@ -161,7 +161,8 @@ test('C2-47 uses one missed callback path and retains a privacy-first missed out
   const missedC217 = arc.getMeeraMainlineConsentEvent('FRIDAY', 'MORNING', 'green-path', ['met-meera'], 3);
   assert.match(missedC217.text, /I’ve been recording the temporary layout from the same viewpoints/);
   assert.doesNotMatch(missedC217.text, /You remember the empty-layout frame I took from the green path/);
-  assert.match(missedC217.text, /Meera says she may ask someone who thinks about page layout to look at the caption later/);
+  assert.doesNotMatch(missedC217.text, /Meera says she may ask someone who thinks about page layout to look at the caption later/);
+  assert.match(missedC217.choices[0].response, /Meera says she may ask someone who thinks about page layout to look at the caption later/);
   assert.doesNotMatch(missedC217.text, /sent Isha a picture of the draft caption/);
   assert.doesNotMatch(missedC217.choices[0].response, /sent Isha a picture of the draft caption/);
 

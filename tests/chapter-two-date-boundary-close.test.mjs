@@ -151,7 +151,8 @@ test('C2-47 is the four-choice Meera consent scene with first-meeting and later 
   assert.ok(knownMeera);
   assert.doesNotMatch(knownMeera.text, /I’m Meera/);
   assert.match(knownMeera.text, /You remember the empty-layout frame I took from the green path/);
-  assert.match(knownMeera.text, /Isha a picture of the draft caption/);
+  assert.doesNotMatch(knownMeera.text, /Isha a picture of the draft caption/);
+  assert.match(knownMeera.choices[0].response, /Meera mentions that she sent Isha a picture of the draft caption/);
 
   const oldConsent = meera.getMeeraArcEvent(
     'THURSDAY', 'EVENING', 'tea',
