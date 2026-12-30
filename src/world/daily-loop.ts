@@ -115,7 +115,7 @@ export const WEEKLY_SCHEDULE: ScheduledPerson[] = [
   { id: 'ajja', name: 'Srinivasa (Ajja)', role: 'Retired', activity: 'Reading or tending to a small repair at home', locationId: 'home', status: 'busy', days: ['TUESDAY', 'THURSDAY', 'SATURDAY'], periods: ['AFTERNOON'] },
   { id: 'ajji', name: 'Saraswathi (Ajji)', role: 'Homemaker', activity: 'Preparing breakfast and sorting out the day', locationId: 'home', status: 'around', days: allDays, periods: ['MORNING'] },
   { id: 'ajji', name: 'Saraswathi (Ajji)', role: 'Homemaker', activity: 'Picking up groceries and household supplies', locationId: 'market', status: 'around', days: ['TUESDAY', 'THURSDAY', 'SATURDAY'], periods: ['AFTERNOON'] },
-  { id: 'ajji', name: 'Saraswathi (Ajji)', role: 'Homemaker', activity: 'Watering the plants before dinner', locationId: 'home', status: 'around', days: allDays, periods: ['EVENING'] },
+  { id: 'ajji', name: 'Saraswathi (Ajji)', role: 'Homemaker', activity: 'Watering the plants before dinner', locationId: 'home', status: 'around', days: allDays, periods: ['EVENING'], blockedOnDayIndex: 13 },
   { id: 'ajji', name: 'Saraswathi (Ajji)', role: 'Homemaker', activity: 'Finishing the last small chores before bed', locationId: 'home', status: 'busy', days: allDays, periods: ['NIGHT'] },
   { id: 'ajji', name: 'Saraswathi (Ajji)', role: 'Homemaker', activity: 'Sorting household things at home', locationId: 'home', status: 'busy', days: ['MONDAY', 'WEDNESDAY', 'FRIDAY', 'SUNDAY'], periods: ['AFTERNOON'] },
   { id: 'ananya', name: 'Ananya Rao', role: 'Interior designer', activity: 'At home reviewing a client-room arrangement', locationId: 'ananya', status: 'around', days: ['TUESDAY'], periods: ['MORNING'], availableOnDayIndex: 15, blockedByFlag: 'met-ananya' },
