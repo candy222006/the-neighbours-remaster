@@ -353,7 +353,7 @@ test("Kavitha's field notebook preserves a correction rather than pretending cer
 test("C2-14 screenplay ends before author-only route-count history", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const closing = sceneById(screenplay, "14");
-  assert.ok(closing.includes("**Continuity:** C2-14 is a date-boundary transition"));
+  assert.ok(closing.includes("**Continuity:** C2-14 is the date-boundary transition on Monday 29 June."));
   assert.ok(!closing.includes("## Current 61-entry route-count checkpoint"));
   assert.ok(!closing.includes("## Historical 40-entry Chapter Two route-count baseline"));
   assert.ok(!closing.includes("## Historical pre-third-week expansion status"));
@@ -536,7 +536,7 @@ test("Chapter Two playable-order map matches the full two-week screenplay chrono
     "| Sun 21 Jun, evening | C2-67 — A lake full of small lights",
     "| Mon 22 Jun, morning | C2-75 — The spoon in the kitchen",
     "| Sun 28 Jun, afternoon | C2-66 — The first follow-through",
-    "| Mon 22 Jun, evening | C2-80 — The reply to the report",
+    "| Mon 29 Jun, evening | C2-80 — The reply to the report",
     "| Tue 23 Jun, morning | C2-74 — The people who wait",
     "| Tue 23 Jun, evening | C2-57 — A call that isn't a report",
     "| Wed 24 Jun, morning | C2-76 — The label in small print",
@@ -567,7 +567,8 @@ test("Chapter Two playable-order map matches the full two-week screenplay chrono
   for (const row of rows) assert.ok(map.includes(row), `missing chronology row: ${row}`);
   assert.ok(!map.includes("| Sun 21 Jun, evening | C2-57"));
   assert.ok(!map.includes("\\n| Sat 20 Jun, afternoon"));
-  assert.ok(map.indexOf("C2-84 — The book on the shelf") < map.indexOf("C2-14 — The next week begins"));
+  assert.ok(map.indexOf("C2-84 — The book on the shelf") < map.indexOf("C2-80 — The reply to the report"));
+  assert.ok(map.indexOf("C2-80 — The reply to the report") < map.indexOf("C2-14 — The next week begins"));
 });
 
 

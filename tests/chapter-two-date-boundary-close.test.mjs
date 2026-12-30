@@ -44,8 +44,8 @@ test('C2-14 follows the final Sunday-night C2-84 window, and only once', async (
   assert.ok(afterReply, 'the close follows a completed C2-80 on Monday night');
   const afterMissedReply = close.getChapterTwoCloseEvent(21, ['c2-84-complete', 'c2-21-complete', 'c2-80-missed'], 3);
   assert.ok(afterMissedReply, 'the close also follows the missed-scene fallback');
-  assert.match(afterReply.text, /Kiran’s report received an acknowledgement/);
-  assert.doesNotMatch(afterMissedReply.text, /Kiran’s report received an acknowledgement/);
+  assert.match(afterReply.text, /Kiran showed me that the paving report had been acknowledged/);
+  assert.doesNotMatch(afterMissedReply.text, /Kiran showed me that the paving report had been acknowledged/);
   assert.equal(close.getChapterTwoCloseEvent(21, ['chapter-two-complete']), null);
 
 });
