@@ -1,5 +1,25 @@
 # Mira — Current Technical Handoff
 
+## Current Candy-authorized technical execution — 30 December 2026
+
+This section supersedes the older "NEXT STEP FOR MIRA" for the bounded technical feature-completion work Candy explicitly authorized on 30 December. Avi continues to own authored story, dialogue, character canon and artwork; no such content is being edited here.
+
+### Completed job — dedicated phone Games entry
+- **Outcome:** Added a discoverable phone Games app reusing the existing Last Stand and Tidebound Trail runners, with device-specific return navigation and lifecycle cleanup. Desktop Arcade remains available.
+- **Evidence:** PR [#403](https://github.com/candy222006/the-neighbours-remaster/pull/403), branch `mira/phone-games-app-2026-12-30`, exact verified head `f4c70fec720bf3e28bb19e8e8d3166b90806b91d`, squash merge `bdb2f62caa711ec0a6bb8fca2b3ae3ae885a7177`. Verify run #3807 passed all workflow steps, including `npm test`, story graph lint, asset checks, typecheck/build and production-bundle validation.
+- **Limit:** No Android handset test is claimed.
+
+### Active job — add Harbour Days to phone Games
+- **Outcome so far:** Source inspection confirmed the existing deterministic Harbour Days simulation and `harbour-days-state:` save flag can be reused. A bounded implementation is in draft PR [#404](https://github.com/candy222006/the-neighbours-remaster/pull/404), branch `mira/phone-harbour-days-2026-12-30`. It adds a third phone card, phone-only return navigation, shared-save messaging and coarse-pointer 44px controls while preserving the computer entry and default renderer behaviour.
+- **Remaining / blocker:** Exact-final-head CI is pending. Do not merge until the final PR head passes the full workflow and the PR remains mergeable.
+- **Target files:** `src/main.ts`, `src/style.css`, `tests/phone-games-ui.test.mjs`, this handoff and the per-task execution draft.
+- **Next action:** Finish the exact-head verification for PR #404; if all checks pass, mark ready, re-fetch its exact head and merge using an expected-head SHA. If checks fail, fix only the bounded regression and rerun.
+- **Dependency / owner:** Candy's 30 December authorization covers this technical feature slice and Mira-owned merge after successful verification. No Avi-owned story/art dependency.
+
+### Next job after Harbour Days
+Inspect concrete mobile-game usability/depth gaps in the existing games, starting from current main and the accepted feature plan. Do not add placeholder games or invent unrelated game systems. Keep Android packaging and real-device acceptance at the final delivery gate.
+
+
 **Updated:** 29 December 2026  
 **Repository:** `candy222006/the-neighbours-remaster`
 
