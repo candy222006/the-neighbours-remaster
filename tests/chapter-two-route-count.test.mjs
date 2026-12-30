@@ -745,7 +745,7 @@ test("Chapter Two route matrix matches the screenplay chronology and closing sce
   assert.ok(sequence.includes("| Tue 23 Jun, evening | C2-57"));
   assert.ok(sequence.includes("| Mon 29 Jun, date boundary | C2-14"));
   assert.ok(sequence.indexOf("| Sun 28 Jun, night | C2-84") < sequence.indexOf("| Mon 29 Jun, date boundary | C2-14"));
-  assert.ok(screenplay.includes("The V1 two-week route is the dated 61-scene progression"));
+  assert.ok(screenplay.includes("The canonical two-week route is the dated 61-scene progression"));
   assert.ok(matrix.includes("The 63 dated rows represent 61 required scene IDs plus two optional/alternate entries"));
   assert.ok(screenplay.includes("The current Chapter Two screenplay has **61 required mainline entries**"));
   assert.ok(matrix.includes("C2-63 remains screenplay-only and excluded from the 61-entry mainline route count"));
