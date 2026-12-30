@@ -156,6 +156,16 @@ test("Chapter Two route counter covers the required route and seven major choice
 });
 
 
+test("C2-14 Ananya reflection is gated by her optional design-arc flags and excluded from mainline count", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const parser = readFileSync("scripts/count-chapter-two-route.mjs", "utf8");
+  const closing = sceneById(screenplay, "14");
+  assert.ok(closing.includes("C2-14 Ananya design-arc callback — include only if Candy has met Ananya"));
+  assert.ok(closing.includes("`ananya-arc-1-complete`, `ananya-arc-crossed-boundary` or `ananya-arc-complete`"));
+  assert.ok(parser.includes("optionalArcCallbackBlocks"));
+  assert.ok(parser.includes("optionalArcCallbackWords"));
+});
+
 test("C2-46 client-room callback is attendance-gated and kept distinct from the shared-square scene", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const parser = readFileSync("scripts/count-chapter-two-route.mjs", "utf8");
