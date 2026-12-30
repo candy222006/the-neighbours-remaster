@@ -740,6 +740,9 @@ test('C2-66 and C2-71 matrix rows do not invent resident-presence requirements',
   const matrix = await readFile(new URL('../docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md', import.meta.url), 'utf8');
   const c266 = matrix.split('\n').find(line => line.startsWith('| Sun 28 Jun, afternoon | C2-66 |'));
   const c271 = matrix.split('\n').find(line => line.startsWith('| Sun 28 Jun, evening | C2-71 |'));
+  assert.ok(c266?.startsWith('| Sun 28 Jun, afternoon (evening if C2-28 missed) | C2-66 |'));
+  const screenplay = await readFile(new URL('../docs/CHAPTER-2-SCRIPT.md', import.meta.url), 'utf8');
+  assert.ok(screenplay.includes('afternoon after C2-28; if C2-28 was missed, the neutral follow-through shifts to the evening window.'));
   assert.ok(c266?.includes('The scene remains available on the Candy-only path'));
   assert.ok(c266?.includes('No special presence window or recurring meeting is required'));
   assert.ok(c271?.includes('The scene is available without residents'));
