@@ -46,6 +46,19 @@ test('C2-14 follows the final Sunday-night C2-84 window, and only once', async (
   assert.ok(afterMissedReply, 'the close also follows the missed-scene fallback');
   assert.match(afterReply.text, /Kiran showed me that the paving report had been acknowledged/);
   assert.doesNotMatch(afterMissedReply.text, /Kiran showed me that the paving report had been acknowledged/);
+  const privateOpeningClose = close.getChapterTwoCloseEvent(21, [
+    'c2-shared-space-1-complete', 'c2-shared-space-1-private'
+  ]);
+  assert.match(privateOpeningClose.text, /kept my thoughts to myself/);
+  assert.doesNotMatch(privateOpeningClose.text, /first conversation about the square/);
+
+  const privateTrialClose = close.getChapterTwoCloseEvent(21, [
+    'c2-shared-space-1-complete', 'c2-shared-space-1-private',
+    'c2-shared-space-2-complete', 'c2-shared-space-2-private', 'c2-trial-private-shade'
+  ]);
+  assert.match(privateTrialClose.text, /privately preferred keeping a shaded place to sit/);
+  assert.doesNotMatch(privateTrialClose.text, /The residents kept the route clear/);
+
   assert.equal(close.getChapterTwoCloseEvent(21, ['chapter-two-complete']), null);
 
 });

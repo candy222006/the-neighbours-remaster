@@ -6,6 +6,13 @@ function has(flags: string[], flag: string): boolean {
 
 function sharedSpaceReflection(flags: string[]): string {
   if (has(flags, 'c2-shared-space-2-complete')) {
+    if (has(flags, 'c2-shared-space-2-private')) {
+      if (has(flags, 'c2-trial-private-clear-path')) return 'I privately preferred keeping the route clear. That remained my own observation; the residents made their decisions without relying on it.';
+      if (has(flags, 'c2-trial-private-shade')) return 'I privately preferred keeping a shaded place to sit while leaving the route open. I did not communicate that preference or ask anyone to follow it.';
+      if (has(flags, 'c2-trial-private-compare')) return 'I would have liked to compare both layouts at different times, but I kept that thought to myself. The residents chose their own next step.';
+      if (has(flags, 'c2-trial-private-observer')) return 'I left the decision with the residents and did not take part in their discussion. The square remained theirs to shape.';
+      return 'I observed the temporary arrangement on my own. I did not take part in a resident decision or communicate a preference.';
+    }
     if (has(flags, 'c2-trial-clear-path')) {
       return 'The residents kept the route clear and moved the bench out of the way. The square is still ordinary, but it is easier to pass through without asking someone to move.';
     }
@@ -22,6 +29,7 @@ function sharedSpaceReflection(flags: string[]): string {
   }
 
   if (has(flags, 'c2-shared-space-1-complete')) {
+    if (has(flags, 'c2-shared-space-1-private')) return 'I stopped at the square and kept my thoughts to myself. I was not part of a resident conversation, and I do not know what they decided after I left.';
     return 'I was there for the first conversation about the square, but I missed the later trial. I do not know which arrangement the residents kept, and I will not pretend I saw a decision I was not there for.';
   }
 

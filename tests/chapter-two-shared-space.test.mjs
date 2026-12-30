@@ -86,7 +86,27 @@ test('the shared-space scene selects only a resident Candy has already met', asy
     assert.equal(event.character, scenario.expected);
     for (const name of scenario.absent) assert.equal(event.text.includes(name), false);
   }
-  assert.equal(arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', [], 2), null);
+  const privateOpening = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', [], 2);
+  assert.ok(privateOpening);
+  assert.equal(privateOpening.character, 'candy');
+  assert.equal(privateOpening.requiresCharacterPresence, false);
+  assert.doesNotMatch(privateOpening.text, /Ananya|Meera|Devika/);
+  assert.ok(privateOpening.choices.every(choice =>
+    choice.effects.some(effect => effect.flag === 'c2-shared-space-1-private') &&
+    !choice.effects.some(effect => effect.flag.startsWith('c2-participation-'))
+  ));
+  const privateTrial = arc.getSharedSpaceArcEvent(
+    'SATURDAY', 'AFTERNOON', 'square', ['c2-shared-space-1-complete', 'c2-shared-space-1-private'], 3
+  );
+  assert.ok(privateTrial);
+  assert.equal(privateTrial.character, 'candy');
+  assert.equal(privateTrial.requiresCharacterPresence, false);
+  assert.doesNotMatch(privateTrial.text, /Ananya|Meera|Devika/);
+  assert.match(privateTrial.text, /I kept my thoughts private/);
+  assert.ok(privateTrial.choices.every(choice =>
+    choice.effects.some(effect => effect.flag === 'c2-shared-space-2-private') &&
+    !choice.effects.some(effect => ['c2-trial-clear-path', 'c2-trial-shade', 'c2-trial-compare', 'c2-trial-observer'].includes(effect.flag))
+  ));
 });
 
 

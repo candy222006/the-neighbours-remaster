@@ -45,6 +45,13 @@ test('C2-01 reaches the shared-space opening through the integrated resolver at 
   assert.equal(event.id, 'c2-shared-space-opening');
   assert.ok(['ananya', 'meera', 'devika'].includes(event.character));
 
+  const privatePath = arcs.getCharacterArcEvent(
+    'SATURDAY', 'AFTERNOON', 'square', [], relationships, 2
+  );
+  assert.equal(privatePath?.id, 'c2-shared-space-opening');
+  assert.equal(privatePath?.character, 'candy');
+  assert.equal(privatePath?.requiresCharacterPresence, false);
+
   const people = world.peopleAt('SATURDAY', 'AFTERNOON', 'square', flags, 12);
   for (const id of ['ananya', 'meera', 'devika']) {
     assert.ok(people.some(person => person.id === id && person.status === 'around'), id + ' must be around');

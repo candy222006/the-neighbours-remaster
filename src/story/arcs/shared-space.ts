@@ -60,6 +60,37 @@ function sharedResidentDialogue(flags: string[], stage: 'opening' | 'trial'): st
   return lines.join(' ');
 }
 
+function privateOpeningChoices(): CharacterArcChoice[] {
+  return [
+    { label: 'Ask what people find inconvenient when they actually use the space.', response: 'I keep that as a private observation. I have not asked anyone or shared the thought.', effects: [{ flag: 'c2-shared-space-1-private' }] },
+    { label: 'Consider trying one small change for a week before agreeing to anything permanent.', response: 'A reversible trial seems worth considering, but I have not proposed it to anyone.', effects: [{ flag: 'c2-shared-space-1-private' }] },
+    { label: 'Acknowledge that I am still getting used to the place.', response: 'I am still learning how the square works. I keep that uncertainty to myself rather than pretending I know what residents should do.', effects: [{ flag: 'c2-shared-space-1-private' }] }
+  ];
+}
+
+function privateTrialChoices(): CharacterArcChoice[] {
+  const marker = 'c2-shared-space-2-private';
+  return [
+    { label: 'Keep the clear path as the first priority.', response: 'Privately, I think the clear route matters most. That is my own view, not a recommendation the residents have heard.', effects: [{ flag: marker }, { flag: 'c2-trial-private-clear-path' }] },
+    { label: 'Keep a shaded sitting place, with the path marked clearly around it.', response: 'Privately, I would preserve the shaded seat while keeping the route open. I have not asked anyone to follow that preference.', effects: [{ flag: marker }, { flag: 'c2-trial-private-shade' }] },
+    { label: 'Compare both layouts on different days before deciding.', response: 'Privately, I would want to see both arrangements at different times. I have not suggested a comparison to the residents.', effects: [{ flag: marker }, { flag: 'c2-trial-private-compare' }] },
+    { label: 'Stay out of the decision and let the residents choose.', response: 'I leave the decision with the people who use the square. I have not taken part in their discussion or communicated a preference.', effects: [{ flag: marker }, { flag: 'c2-trial-private-observer' }] }
+  ];
+}
+
+function privateTrialText(flags: string[]): string {
+  const priorVisit = has(flags, 'c2-shared-space-1-private')
+    ? 'I was here for an earlier look at the square, but I kept my thoughts to myself. The arrangement now reflects work the residents have done independently; it is not a response to a suggestion I made.'
+    : 'I have not been part of the residents’ earlier discussion. I can see the temporary arrangement, but I do not know who proposed each detail or what was agreed.';
+  return [
+    'The square is in ordinary use. The bench can still be moved, the route remains open, and the notice describes the arrangement as temporary.',
+    priorVisit,
+    'I walk the route from the entrance and then approach from the green path. The bench feels closer from one angle than the other. A person carrying a bag would need a little more room near the turn, while the shade makes the seat useful when the sun reaches the open side.',
+    'The open patch has not been filled simply to make the square look finished. I can see why the residents have left the layout adjustable. One visit cannot tell me what they should decide, and I have no reason to turn my private impression into an instruction.',
+    'I leave the square as I found it. The temporary arrangement remains in the residents’ hands.'
+  ].join('\\n\\n');
+}
+
 function openingText(flags: string[]): string {
 
   const lead = leadFor(flags) ?? 'ananya';
@@ -128,11 +159,13 @@ function openingChoices(lead: SharedSpaceLead): CharacterArcChoice[] {
 }
 
 function trialText(flags: string[]): string {
-  const callback = has(flags, 'c2-participation-trial')
-    ? 'The chalk marks are still visible from the first conversation. The bench has been moved just enough to test the walking line, and nobody has fixed anything permanently.'
-    : has(flags, 'c2-participation-listened')
-      ? 'The residents have kept the notes from the first conversation. The practical concerns are written in the words people used, not rewritten as a design brief.'
-      : 'The residents have continued the discussion since our first conversation. A few small changes have been tried, and the square looks a little different from last week.';
+  const callback = has(flags, 'c2-shared-space-1-private')
+    ? 'The residents have continued their own discussion since my earlier visit. I kept my thoughts private, so the arrangement reflects their decisions rather than a suggestion from me.'
+    : has(flags, 'c2-participation-trial')
+      ? 'The chalk marks are still visible from the first conversation. The bench has been moved just enough to test the walking line, and nobody has fixed anything permanently.'
+      : has(flags, 'c2-participation-listened')
+        ? 'The residents have kept the notes from the first conversation. The practical concerns are written in the words people used, not rewritten as a design brief.'
+        : 'The residents have continued the discussion since our first conversation. A few small changes have been tried, and the square looks a little different from last week.';
 
   const observations = [
     has(flags, 'met-ananya') ? 'Ananya checks the distance between the bench and the path, then steps back to see it from the entrance.' : '',
@@ -371,34 +404,61 @@ export function getSharedSpaceArcEvent(
   if (has(flags, 'chapter-two-complete')) return null;
   if (day !== 'SATURDAY' || period !== 'AFTERNOON' || locationId !== 'square') return null;
   const lead = leadFor(flags);
-  if (!lead) return null;
 
   if (!has(flags, 'c2-shared-space-1-complete')) {
     if (week < 2) return null;
-    return {
-      id: 'c2-shared-space-opening',
-      character: lead as CharacterKey,
-      speaker: speakerFor(lead),
-      title: 'A place people use differently',
-      locationId: 'square',
-      completeFlag: 'c2-shared-space-1-complete',
-      text: openingText(flags),
-      choices: openingChoices(lead)
-    };
+    return lead
+      ? {
+          id: 'c2-shared-space-opening',
+          character: lead as CharacterKey,
+          speaker: speakerFor(lead),
+          title: 'A place people use differently',
+          locationId: 'square',
+          completeFlag: 'c2-shared-space-1-complete',
+          text: openingText(flags),
+          choices: openingChoices(lead)
+        }
+      : {
+          id: 'c2-shared-space-opening',
+          character: 'candy',
+          speaker: 'Narration',
+          title: 'A place people use differently',
+          locationId: 'square',
+          completeFlag: 'c2-shared-space-1-complete',
+          requiresCharacterPresence: false,
+          text: [
+            'The square is busy this afternoon. A child balances a paper cup on the low wall while a cyclist slows near the bend. The bench, tree and noticeboard are all being used in ordinary ways.',
+            'I do not see anyone I know well enough to join in a conversation. I watch how people pass the bench, where they pause and how the noticeboard sits beside the entrance. I can form an impression, but I have not spoken to a resident or changed anyone’s plan.',
+            'The square belongs to the people who use it every day. I can notice what works for me without pretending that my view is a decision.'
+          ].join('\\n\\n'),
+          choices: privateOpeningChoices()
+        };
   }
 
   if (!has(flags, 'c2-shared-space-2-complete')) {
     if (week < 3) return null;
-    return {
-      id: 'c2-shared-space-trial',
-      character: lead as CharacterKey,
-      speaker: speakerFor(lead),
-      title: 'A week on the ground',
-      locationId: 'square',
-      completeFlag: 'c2-shared-space-2-complete',
-      text: trialText(flags),
-      choices: trialChoices(lead)
-    };
+    return lead
+      ? {
+          id: 'c2-shared-space-trial',
+          character: lead as CharacterKey,
+          speaker: speakerFor(lead),
+          title: 'A week on the ground',
+          locationId: 'square',
+          completeFlag: 'c2-shared-space-2-complete',
+          text: trialText(flags),
+          choices: trialChoices(lead)
+        }
+      : {
+          id: 'c2-shared-space-trial',
+          character: 'candy',
+          speaker: 'Narration',
+          title: 'A week on the ground',
+          locationId: 'square',
+          completeFlag: 'c2-shared-space-2-complete',
+          requiresCharacterPresence: false,
+          text: privateTrialText(flags),
+          choices: privateTrialChoices()
+        };
   }
 
   return null;
