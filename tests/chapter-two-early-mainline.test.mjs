@@ -80,6 +80,28 @@ test("C2-56 connects Ravi's established provision store without creating a purch
   assert.equal(get("TUESDAY", "EVENING", "provision", [], 3), null, "the 16 June scene must not reappear in Week 3");
 });
 
+test("C2-55 connects Ajja's Wednesday lake walk without blocking his Friday arc", async () => {
+  const world = await loadWorldModule();
+  const people = world.peopleAt("WEDNESDAY", "AFTERNOON", "lake", [], 16);
+  assert.ok(people.some(person => person.id === "ajja" && person.status === "around"));
+
+  const event = get("WEDNESDAY", "AFTERNOON", "lake", [], 2);
+  assert.equal(event.id, "c2-55-ajjas-lake-walk");
+  assert.equal(event.character, "ajja");
+  assert.equal(event.locationId, "lake");
+  assert.equal(event.completeFlag, "c2-55-complete");
+  assert.equal(event.requiresCharacterPresence, true);
+  assert.equal(event.advancesTime, false);
+  assert.match(event.text, /I'm going as far as the lake/);
+  assert.match(event.text, /I don't need to turn every walk into an inspection/);
+  assert.match(event.text, /I wouldn't go looking for them/);
+  assert.equal(event.choices.length, 1);
+  assert.deepEqual(event.choices[0].effects, []);
+  assert.equal(get("WEDNESDAY", "AFTERNOON", "lake", ["c2-55-complete"], 2), null);
+  assert.equal(get("FRIDAY", "AFTERNOON", "lake", [], 2), null, "the original Friday slot stays available to Ajja's existing arc");
+  assert.equal(get("WEDNESDAY", "AFTERNOON", "lake", [], 3), null);
+});
+
 test("C2-54 connects Kavya's Sunday bakery scene and records only existing discovery/conversation flags", async () => {
   const world = await loadWorldModule();
   const people = world.peopleAt("SUNDAY", "AFTERNOON", "bakery", [], 10);
@@ -517,7 +539,7 @@ test("C2-65 connects the established Saturday market without inventing attendanc
 
 test("the early mainline runtime events correspond to their canonical screenplay entries", async () => {
   const screenplay = await readFile(new URL("../docs/CHAPTER-2-SCRIPT.md", import.meta.url), "utf8");
-  for (const id of ["15", "16", "17", "19", "21", "22", "23", "24", "25", "29", "32", "36", "42", "44", "45", "46", "48", "51", "56", "65"]) {
+  for (const id of ["15", "16", "17", "19", "21", "22", "23", "24", "25", "29", "32", "36", "42", "44", "45", "46", "48", "51", "55", "56", "65"]) {
     assert.ok(screenplay.includes("## C2-" + id + " —"), "missing canonical screenplay scene C2-" + id);
   }
 });
