@@ -773,7 +773,7 @@ C2-15, C2-16, C2-17, C2-19 and C2-29 no longer contain writer-only response menu
 
 ## Mainline dialogue-variation consolidation complete — 28 December 2026
 
-All 28 writer-only variation blocks included in the normal-route audit have been consolidated into continuous prose/dialogue across the mainline scenes. Five remaining blocks belong only to optional/legacy scenes C2-04, C2-41 and C2-61 and remain outside the normal-route word target. No routine conversational variant is a player prompt; the chapter still has seven major choices.
+All 28 writer-only variation blocks included in the normal-route audit have been consolidated into continuous prose/dialogue across the mainline scenes. Two remaining blocks belong only to optional scenes C2-04 and C2-41 and remain outside the normal-route word target. No routine conversational variant is a player prompt; the chapter still has seven major choices.
 
 The additive route estimate recorded above is superseded. Recalculate the 40-entry normal route from the current unified screenplay, counting one branch at each major choice, excluding the three optional/alternate entries and continuity/author notes, and including only the intended C2-28 afternoon segment.
 
