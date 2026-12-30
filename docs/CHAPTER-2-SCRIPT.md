@@ -5297,7 +5297,7 @@ When I go inside, the lamp is still on the table. Ajji tells me to switch it off
 
 ## C2-66 — The first follow-through
 
-**Provisional window:** Sunday 28 June, afternoon, after the C2-28 town-square segment.
+**Provisional window:** Sunday 28 June, afternoon after C2-28; if C2-28 was missed, the neutral follow-through shifts to the evening window.
 **Location:** Town square.  
 **Cast:** Candy; residents who are already known and actually present. No resident is forced into the scene to explain the outcome.  
 **Mainline role:** Show the first ordinary consequence of the residents' ongoing temporary trial and, when Candy attended C2-28, the limited next step selected there. The residents begin that step without treating it as a final layout decision. If Candy missed C2-28, the scene supplies only the current visible state and does not claim he heard the earlier discussion or that a new step was selected.
