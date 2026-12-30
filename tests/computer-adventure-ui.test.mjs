@@ -33,7 +33,7 @@ test('Tidebound has keyboard and touch controls, exit/resume and saved stage pro
   assert.match(main, /activeComputerApp !== 'arcade' && tideboundStop/);
 });
 
-test('Last Stand returns to the correct game library on desktop and phone', async () => {
+test('Last Stand is launched only from the phone game library', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   const start = main.indexOf('function renderBattleArena');
   const end = main.indexOf('function renderComputerApp', start);
@@ -42,6 +42,9 @@ test('Last Stand returns to the correct game library on desktop and phone', asyn
   assert.match(battle, /backToArcade\.hidden = false/);
   assert.match(battle, /desktop \? 'BACK TO ARCADE' : 'BACK TO GAMES'/);
   assert.match(battle, /desktop \? renderComputerArcade\(container\) : renderPhoneGames\(container\)/);
+  const arcadeStart = main.indexOf('function renderComputerArcade');
+  const arcadeEnd = main.indexOf('function renderBattleArena', arcadeStart);
+  assert.doesNotMatch(main.slice(arcadeStart, arcadeEnd), /renderBattleArena|Last Stand/);
 });
 
 
