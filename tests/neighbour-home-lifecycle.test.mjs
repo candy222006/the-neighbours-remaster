@@ -262,5 +262,5 @@ test('save restoration retains validated recent plant-care state beyond the gene
   const restoreEnd = main.indexOf('\nfunction load()', restoreStart);
   const restore = main.slice(restoreStart, restoreEnd);
   assert.match(restore, /retainHomePlantCareFlags\(rawFlags,[\s\S]*?restoredWorld\.dayIndex\)/);
-  assert.match(restore, /flags: restoredFlagsWithPlayerMessages/);
+  assert.match(restore, /flags: restoredFlagsWithOutdoorObservations/);
 });
