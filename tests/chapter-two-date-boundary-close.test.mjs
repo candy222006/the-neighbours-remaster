@@ -388,6 +388,39 @@ test('named personal callbacks appear only when both meeting and supporting arc 
   assert.match(supported.text, /Ananya’s sketches/);
 });
 
+test('C2-14 restores attended mainline callbacks and preserves their selected outcomes', async () => {
+  const close = await loadModuleGraph('src/story/chapter-two-close.ts');
+  const noAttendance = close.getChapterTwoCloseEvent(21, [], 1);
+  assert.doesNotMatch(noAttendance.text, /The man who spoke with me passed my observation along/);
+  assert.doesNotMatch(noAttendance.text, /third print going into its own sleeve/);
+  assert.doesNotMatch(noAttendance.text, /Between showers/);
+  assert.doesNotMatch(noAttendance.text, /Amma and Nandini on the call/);
+  assert.doesNotMatch(noAttendance.text, /Kabir was building his model/);
+  assert.doesNotMatch(noAttendance.text, /lamps set back from the water/);
+  assert.doesNotMatch(noAttendance.text, /Monsoon Welcome Market/);
+  assert.doesNotMatch(noAttendance.text, /client-room follow-up/);
+
+  const attended = close.getChapterTwoCloseEvent(21, [
+    'c2-28-complete', 'c2-28-bench-moved',
+    'c2-47-complete', 'c2-47-private-folder',
+    'c2-61-complete', 'c2-57-complete',
+    'c2-20-complete', 'c2-67-complete',
+    'c2-65-complete', 'c2-46-complete',
+    'c2-80-missed'
+  ], 1);
+  assert.match(attended.text, /The man who spoke with me passed my observation along/);
+  assert.match(attended.text, /small, reversible adjustment/);
+  assert.doesNotMatch(attended.text, /The bench stayed where it was/);
+  assert.match(attended.text, /third print going into its own sleeve/);
+  assert.doesNotMatch(attended.text, /Meera testing the crop/);
+  assert.match(attended.text, /Between showers/);
+  assert.match(attended.text, /Amma and Nandini on the call/);
+  assert.match(attended.text, /Kabir was building his model/);
+  assert.match(attended.text, /lamps set back from the water/);
+  assert.match(attended.text, /Monsoon Welcome Market/);
+  assert.match(attended.text, /client-room follow-up/);
+});
+
 test('C2-14 is a non-NPC, no-extra-time personal journal event', async () => {
   const close = await loadModuleGraph('src/story/chapter-two-close.ts');
   const event = close.getChapterTwoCloseEvent(21, [], 1);
