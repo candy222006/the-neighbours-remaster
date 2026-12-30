@@ -193,7 +193,7 @@ The dates below are intended anchors. During implementation, availability window
 | Sun 28 Jun, morning | C2-28 — Quiet-view segment, or optional C2-41 — The road Kabir wants to keep | Green-path route may include Meera; Shetty-home alternative gives Deepa and Kabir a child-led household scene. Both complete within the morning period. |
 | Sun 28 Jun, morning | C2-79 — A table between errands | A café visit; the full neighbour exchange occurs only if all three women are known and present. |
 | Sun 28 Jun, afternoon | C2-28 — Busy-view segment | Candy's independent square visit can run even if the morning segment was missed; a noticeboard note supplies a truthful recap. |
-| Sun 28 Jun, afternoon | C2-66 — The first follow-through | Begin only the limited next step selected at C2-28; keep it temporary and resident-owned. |
+| Sun 28 Jun, afternoon (evening if C2-28 missed) | C2-66 — The first follow-through | If C2-28 was attended, show only its selected limited next step; if missed, show the neutral current-state path without assigning an outcome. Keep the arrangement temporary and resident-owned. |
 | Sun 28 Jun, evening | C2-32 — The hour when nobody stops | Ajja and Ajji share an ordinary quiet evening with Candy on the veranda. |
 | Sun 28 Jun, evening | C2-71 — What the trial leaves behind | Residents keep the current temporary arrangement proportionate; Candy's knowledge follows actual attendance. |
 | Sun 28 Jun, night | C2-82 — The evening that stays ordinary | Family pause without a farewell or a demand that Candy decide how long to stay. |
