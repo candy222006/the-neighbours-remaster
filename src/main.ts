@@ -532,10 +532,11 @@ function renderPhoneGames(container: HTMLElement): void {
   const progress = getTideboundProgress(state.flags);
   const shell = document.createElement('section');
   shell.className = 'phone-game-library';
-  shell.innerHTML = '<header class="phone-game-library-heading"><small>OFFLINE · TOUCH-READY</small><h3>Games</h3><p>Pick up a quick game. Your progress stays in this save slot.</p></header><div class="phone-game-grid"><article class="phone-game-card"><span class="computer-arcade-tag">ACTION · SURVIVAL ARENA</span><h4>Last Stand</h4><p>Drop into the arena, gather supplies and outlast eleven opponents. Use the touch joystick, auto-targeted fire and reload controls.</p><small>REAL-TIME · OFFLINE</small><button type="button" data-phone-play-last-stand>PLAY LAST STAND</button></article><article class="phone-game-card"><span class="computer-arcade-tag">ADVENTURE · EXPLORATION</span><h4>Tidebound Trail</h4><p>Explore four coastal stages, collect signal markers, avoid tide hazards and reach the beacon.</p><small>STAGE ' + progress.unlockedLevel + ' / ' + TIDEBOUND_LEVELS.length + ' UNLOCKED · ' + progress.completedLevels.length + ' CLEARED</small><button type="button" data-phone-play-tidebound>PLAY TIDEBOUND TRAIL</button></article></div>';
+  shell.innerHTML = '<header class="phone-game-library-heading"><small>OFFLINE · TOUCH-READY</small><h3>Games</h3><p>Pick up a quick game. Your progress stays in this save slot.</p></header><div class="phone-game-grid"><article class="phone-game-card"><span class="computer-arcade-tag">ACTION · SURVIVAL ARENA</span><h4>Last Stand</h4><p>Drop into the arena, gather supplies and outlast eleven opponents. Use the touch joystick, auto-targeted fire and reload controls.</p><small>REAL-TIME · OFFLINE</small><button type="button" data-phone-play-last-stand>PLAY LAST STAND</button></article><article class="phone-game-card"><span class="computer-arcade-tag">ADVENTURE · EXPLORATION</span><h4>Tidebound Trail</h4><p>Explore four coastal stages, collect signal markers, avoid tide hazards and reach the beacon.</p><small>STAGE ' + progress.unlockedLevel + ' / ' + TIDEBOUND_LEVELS.length + ' UNLOCKED · ' + progress.completedLevels.length + ' CLEARED</small><button type="button" data-phone-play-tidebound>PLAY TIDEBOUND TRAIL</button></article><article class="phone-game-card"><span class="computer-arcade-tag">MANAGEMENT · COASTAL CAFÉ</span><h4>Harbour Days</h4><p>Set your menu price, prepare supplies, improve your seaside café and review the daily results.</p><small>OFFLINE · SHARED SAVE WITH COMPUTER</small><button type="button" data-phone-play-harbour>PLAY HARBOUR DAYS</button></article></div>';
   container.append(shell);
   shell.querySelector<HTMLButtonElement>('[data-phone-play-last-stand]')!.addEventListener('click', () => renderBattleArena(container, false));
   shell.querySelector<HTMLButtonElement>('[data-phone-play-tidebound]')!.addEventListener('click', () => renderComputerAdventure(container, 'phone'));
+  shell.querySelector<HTMLButtonElement>('[data-phone-play-harbour]')!.addEventListener('click', () => renderComputerHarbour(container, 'phone'));
 }
 
 function renderPhone(): void {
@@ -5334,7 +5335,7 @@ function renderComputerWorkspace(container: HTMLElement): void {
   }
 }
 
-function renderComputerHarbour(container: HTMLElement): void {
+function renderComputerHarbour(container: HTMLElement, surface: 'computer' | 'phone' = 'computer'): void {
   const prefix = 'harbour-days-state:';
   const stored = state.flags.find(flag => flag.startsWith(prefix));
   let sim = stored
@@ -5346,11 +5347,23 @@ function renderComputerHarbour(container: HTMLElement): void {
     save(true);
   };
 
+  if (surface === 'phone') container.innerHTML = '';
+
+  if (surface === 'phone') {
+    const back = document.createElement('button');
+    back.type = 'button';
+    back.className = 'phone-harbour-back';
+    back.textContent = '← BACK TO GAMES';
+    back.setAttribute('aria-label', 'Back to phone Games library');
+    back.addEventListener('click', () => renderPhoneGames(container));
+    container.append(back);
+  }
+
   const heading = document.createElement('div');
   heading.className = 'harbour-game-heading';
   const headingCopy = document.createElement('div');
   const eyebrow = document.createElement('small');
-  eyebrow.textContent = 'COMPUTER GAME · MANAGEMENT SIMULATION';
+  eyebrow.textContent = surface === 'phone' ? 'PHONE GAME · MANAGEMENT SIMULATION' : 'COMPUTER GAME · MANAGEMENT SIMULATION';
   const title = document.createElement('h2');
   title.textContent = 'Harbour Days';
   const description = document.createElement('p');
@@ -5552,7 +5565,9 @@ function renderComputerHarbour(container: HTMLElement): void {
 
     const note = document.createElement('small');
     note.className = 'harbour-game-footnote';
-    note.textContent = 'This is a self-contained computer game. Its business cash and upgrades do not affect your neighbourhood wallet or story progress.';
+    note.textContent = surface === 'phone'
+      ? 'Your café business is shared with the computer version. Its cash and upgrades do not affect your neighbourhood wallet or story progress.'
+      : 'This is a self-contained computer game. Its business cash and upgrades do not affect your neighbourhood wallet or story progress.';
     dashboard.append(note);
   };
   render();
