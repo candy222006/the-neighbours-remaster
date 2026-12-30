@@ -1,6 +1,6 @@
-## Latest runtime crosswalk — thirteen additional Chapter Two scenes — 30 December 2026
+## Latest runtime crosswalk — fourteen additional Chapter Two scenes — 30 December 2026
 
-The following numbered screenplay entries are now connected to scheduled runtime events: **C2-15, C2-16, C2-17, C2-19, C2-22, C2-23, C2-24, C2-25, C2-29, C2-36, C2-37, C2-48 and C2-53**.
+The following numbered screenplay entries are now connected to scheduled runtime events: **C2-15, C2-16, C2-17, C2-19, C2-22, C2-23, C2-24, C2-25, C2-29, C2-32, C2-36, C2-37, C2-48 and C2-53**.
 
 - C2-15, C2-16, C2-17, C2-19, C2-22, C2-23, C2-24, C2-25, C2-29, C2-36 and C2-48 resolve through `getChapterTwoEarlyMainlineEvent`.
 - C2-37 resolves through `getChapterTwoTaraMainlineEvent`, after resident arcs and C2-13 callbacks. This preserves the order: unfinished Tara arc first, then the one-shot C2-13 callback, then the separate C2-37 mainline scene. C2-37 does not set `tara-arc-1-complete` and does not replace the optional Tara arc.
@@ -8,11 +8,12 @@ The following numbered screenplay entries are now connected to scheduled runtime
 - C2-17's missed-introduction path sets the existing Meera acquaintance flag. C2-19 requires `met-ananya` and Ananya's scheduled presence.
 - C2-22 selects one C2-43 wording callback from the recorded Devika flags. It does not invent a maintenance contact route; Isha is not scheduled at the noticeboard in this window.
 - C2-23 is a Candy-only Tuesday-afternoon green-path observation on the deterministic rain day. It records temporary route conditions only and creates no diagnosis, repair, safety or bench decision.
+- C2-32 resolves on Sunday 28 June evening at the grandparents' home. Ajja and Ajji are both present on their existing schedules; the scene is a single family conversation with no new chore or relationship effect.
 - C2-53 resolves through `getDevikaPersonalWorkBoundaryEvent` on Tuesday 23 June evening at Devika's home. It requires `met-devika` and her scheduled presence, uses the full personal work-boundary screenplay, and creates no relationship effect, client NPC or professional task. The legacy agreement/exception follow-ups remain separate and cannot occupy this Tuesday window.
 - C2-16 uses Basavaraj's existing tea-stall presence; no new character relationship record is introduced.
 - C2-24 keeps children unnamed; C2-25 does not turn absence into consent; C2-29 requires Ajji's presence; C2-36 does not assign Candy a volunteer or observer role.
 
-The previous seven-of-61 ledger is superseded: **20/61 required entries are now recorded as runtime-connected; 41 remain**. This is a ledger count, not a claim of full Chapter Two integration or manual playability.
+The previous seven-of-61 ledger is superseded: **21/61 required entries are now recorded as runtime-connected; 40 remain**. This is a ledger count, not a claim of full Chapter Two integration or manual playability.
 
 Verify game **#3756 passed** on exact head `354b3cf5b1b5814160223334dbe025538095090d`: **635/635 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3756](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52656077354).
 
@@ -312,7 +313,7 @@ Additional thematic parallels have different windows and must not be mistaken fo
 
 ### Screenplay-only mainline candidates
 
-C2-15–C2-17, C2-19–C2-26, C2-28–C2-29, C2-32, C2-36–C2-37 and C2-42–C2-62 are the current additional mainline screenplay draft. They are **not implemented as one continuous, numbered mainline sequence**. Some topics already have optional runtime arc counterparts under different event IDs and availability windows; see the crosswalk below. A related runtime event does not mean the screenplay scene has been integrated verbatim or become mandatory. Their date windows are intended production anchors, not proof that a player can currently encounter the numbered scene.
+The remaining **40 required mainline entries** not yet connected to their dedicated numbered runtime scenes are C2-21, C2-26, C2-28, C2-42–C2-47, C2-49–C2-61, C2-64–C2-77 and C2-79–C2-83. Some topics already have optional runtime arc counterparts under different event IDs and availability windows; see the crosswalk below. A related runtime event does not mean the screenplay scene has been integrated verbatim or become mandatory. Their date windows are intended production anchors, not proof that a player can currently encounter the numbered scene.
 
 C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-path morning segment. It now advances Kabir's model from the road-turn decision in C2-20 to a separate bus-stop/access decision; if C2-20 was missed, it gives only a brief recovery. It is not an additional mandatory stop.
 
