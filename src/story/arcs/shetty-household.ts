@@ -100,7 +100,10 @@ export function getShettyHouseholdArcEvent(
   if (
     period === 'EVENING' &&
     ['MONDAY', 'WEDNESDAY', 'FRIDAY'].includes(day) &&
-    !has(flags, 'c2-kiran-repair-complete')
+    !has(flags, 'c2-kiran-repair-complete') &&
+    !has(flags, 'c2-44-complete') &&
+    !has(flags, 'c2-20-complete') &&
+    !has(flags, 'c2-21-complete')
   ) {
     return kiranEvent();
   }
