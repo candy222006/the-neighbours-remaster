@@ -78,6 +78,27 @@ test("C2-19 is gated by Ananya's existing acquaintance flag and her scheduled ho
 });
 
 
+
+test("C2-48 introduces Tara only when needed and does not assume Rohan is present", () => {
+  const unknown = get("FRIDAY", "EVENING", "nayak-home");
+  assert.equal(unknown.id, "c2-48-version-she-hasnt-sent");
+  assert.equal(unknown.character, "tara-nayak");
+  assert.equal(unknown.requiresCharacterPresence, true);
+  assert.equal(unknown.completeFlag, "c2-48-complete");
+  assert.match(unknown.text, /I’m Tara\. I live at the Nayak house/);
+  assert.match(unknown.text, /I want them to tell me what they hear before I decide/);
+  assert.match(unknown.text, /Try both in the full arrangement before choosing/);
+  assert.doesNotMatch(unknown.text, /Rohan/);
+  assert.ok(unknown.choices[0].effects.some(effect => effect.flag === "met-tara"));
+
+  const known = get("FRIDAY", "EVENING", "nayak-home", ["met-tara"]);
+  assert.doesNotMatch(known.text, /I’m Tara\. I live at the Nayak house/);
+  assert.equal(known.choices[0].effects.some(effect => effect.flag === "met-tara"), false);
+  assert.equal(get("FRIDAY", "AFTERNOON", "nayak-home"), null);
+  assert.equal(get("FRIDAY", "EVENING", "nayak-home", ["c2-48-complete"]), null);
+  assert.equal(get("FRIDAY", "EVENING", "nayak-home", [], 3), null);
+});
+
 test("C2-29 is a Monday-evening home event with Ajji and remains a Candy-only observation until then", () => {
   const event = get("MONDAY", "EVENING", "home");
   assert.equal(event.id, "c2-29-edge-of-shade");
@@ -151,9 +172,9 @@ test("C2-36 leaves Candy an ordinary user rather than making him a trial organis
   assert.equal(get("FRIDAY", "AFTERNOON", "square", ["c2-36-complete"], 3), null);
 });
 
-test("the nine runtime events correspond to their canonical screenplay entries", async () => {
+test("the ten runtime events correspond to their canonical screenplay entries", async () => {
   const screenplay = await readFile(new URL("../docs/CHAPTER-2-SCRIPT.md", import.meta.url), "utf8");
-  for (const id of ["15", "16", "17", "19", "22", "24", "25", "29", "36"]) {
+  for (const id of ["15", "16", "17", "19", "22", "24", "25", "29", "36", "48"]) {
     assert.ok(screenplay.includes("## C2-" + id + " —"), "missing canonical screenplay scene C2-" + id);
   }
 });
