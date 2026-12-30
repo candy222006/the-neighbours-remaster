@@ -1,6 +1,6 @@
 # Chapter Two — The Shape of Ordinary Days
 
-**Status:** Expanded Chapter Two screenplay under story review; V1 scope is Monday 15 June–Sunday 28 June 2026. The 44 in-scope mainline entries are connected through their dedicated runtime events. C2-84 is the final scheduled scene on Sunday 28 June night; C2-14 is the date-boundary close after the world moves to Monday 29 June. Seventeen post-boundary candidates (C2-64, C2-66, C2-68–C2-77 and C2-79–C2-83) remain in this document for later consideration but are deferred and are not part of V1. PR #283 remains open, draft and unmerged; exact-head CI is pending. This is not a full-route or APK claim.
+**Status:** Expanded Chapter Two screenplay under story review; V1 scope is Monday 15 June–Sunday 28 June 2026. The 43 in-scope mainline entries are connected through their dedicated runtime events. C2-84 is the final scheduled scene on Sunday 28 June night; C2-14 is the date-boundary close after the world moves to Monday 29 June. Eighteen post-boundary candidates (C2-64, C2-66, C2-68–C2-78 and C2-79–C2-83) remain in this document for later consideration but are deferred and are not part of V1. PR #283 remains open, draft and unmerged; exact-head CI is pending. This is not a full-route or APK claim.
 **Campaign window:** Monday 15 June–Sunday 28 June 2026 (two weeks).  
 **Perspective:** First-person Candy POV.  
 **Primary thread:** Residents negotiate a practical, sustainable way to care for the shared square and green path.  
@@ -6344,7 +6344,7 @@ I leave with the sound of another paper fold behind me. The house is busy in its
 
 ## C2-78 — The stop on a separate card
 
-**Provisional window:** Saturday 4 July, afternoon.  
+**Provisional window:** Deferred post-chapter candidate — not part of the V1 Chapter Two mainline.  
 **Location:** Shetty home.  
 **Cast:** Kabir and Candy. No other resident is required for this visit.  
 **Mainline role:** Give Kabir a small, child-led continuation of his model-town idea. He finds a way to test the stop without making the whole road depend on one fixed answer.
@@ -6951,7 +6951,7 @@ The date has moved on, but the neighbourhood has not turned into something else 
 
 **Personal callbacks — include only when the supporting acquaintance and arc flags exist:**
 
-- If C2-84 was completed: The book is on the shelf now. I had not finished it, and I did not need to finish it that morning. It was a small choice to make room for something I wanted to keep reading, not a promise to stay.
+- If C2-84 was completed: The book is on the shelf now. I had not finished it, and I did not need to finish it that night. It was a small choice to make room for something I wanted to keep reading, not a promise to stay.
 - If I met Meera and her privacy or consent arc was meaningfully established: Meera's photographs left me paying attention to the people behind an image, not only the frame. Asking before including someone matters as much as choosing what to show.
 - If I met Devika and her boundary or agreement arc was meaningfully established: Devika kept returning to the difference between explaining a rule and deciding it for someone else. A shared arrangement only works when the people living with it have a say.
 - If I met Ananya and her design arc was meaningfully established: Ananya's sketches made me look at the square as a place people actually move through and use, not just a shape that looks good on paper.
