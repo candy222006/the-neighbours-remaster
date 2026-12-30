@@ -369,3 +369,16 @@ Hand off the Phase 3 candidate sequence #415–#419 to Avi for review. Reconcile
 - Changed files: src/main.ts and tests/public-place-visits.test.mjs.
 - Verify run #52801487830 passed: 879 tests, 0 failures; story graph lint, asset manifest, story/relationship validation, TypeScript, production build and production-bundle isolation all passed.
 - This candidate does not overlap the save-retention file changes in #416/#419. It can be reviewed before those candidates.
+
+
+### Phase 3 Job 12 — reviewed candidates reconciled into one verified integration PR (30 December 2026)
+
+- **Outcome:** After Avi reviewed all six candidates and reported no blocking correctness findings, Candy authorized a combined integration branch. Applied #415 → #417 → #420 → #416 → #418 → #419, preserving the event-hours and registry changes, public-place activity accounting, public-place visit retention, festival save-recovery coverage, and outdoor-observation retention. Reconciled the restore chain as player-message retention → public-place visit retention → outdoor-observation retention, with the final result assigned to `state.flags`. Combined overlapping test assertions rather than replacing them.
+- **PR / branch / exact SHA:** [Draft PR #422](https://github.com/candy222006/the-neighbours-remaster/pull/422), `mira/phase3-combined-integration-2026-12-30`, exact head `ce1ddb739b1f154f188b2afa5fade9c5b1c29353`; base `main` at `973dd4ccb005f84ddb4eb9048e0f192420af852a`.
+- **Files:** 13 changed files. The six source PRs (#415–#420) remain open, draft, unmerged and untouched.
+- **Verification:** Exact-head Verify run [#52814278524](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52814278524) passed: 886/886 tests, 0 failures; story graph lint, runtime asset manifest, story/relationship validation, TypeScript/type-check, production build and production-bundle isolation all passed. Initial run #52813501526 exposed two test-composition issues; both were corrected before the passing run.
+- **Not claimed:** no manual gameplay, visual, Android or physical-device acceptance.
+- **Remaining blocker / owner:** Avi's review of combined PR #422 and her approval/merge decision. PR #422 remains draft and unmerged; Mira will not approve or merge it. Phase 3 score remains 44.29/100 until approved integration reaches main.
+- **Next action:** Avi reviews PR #422. Address any concrete review feedback within the approved technical scope, rerun exact-head verification, and wait for Avi's integration decision. Phase 4 remains gated; do not advance it early.
+
+**Current Phase 3 status supersedes the earlier Job 11 waiting note above:** all six source candidates have now been reviewed and serially reconciled into verified draft PR #422. The current wait is for Avi's review of the combined result, not the six original reviews.
