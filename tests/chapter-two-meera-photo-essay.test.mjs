@@ -255,6 +255,13 @@ test('C2-83 is available in its mainline window without the optional Meera arc',
   assert.equal(optionalEssayAfter.advancesTime, false);
 });
 
+test('the route matrix keeps C2-83 independent of the optional Meera photo-essay arc', async () => {
+  const matrix = await readFile(new URL('../docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md', import.meta.url), 'utf8');
+  assert.match(matrix, /C2-83 now requires only `met-meera` and `c2-61-complete`/);
+  assert.match(matrix, /It does not require completion of the separate optional `c2-meera-photo-essay` arc/);
+  assert.doesNotMatch(matrix, /C2-83 is included only after C2-61 completes its photo-essay arc/);
+});
+
 test('the integrated resolver presents C2-61 before Meera’s separate photo-essay arc', async () => {
   const arcs = await loadModuleGraph('src/story/arcs/index.ts');
   const keys = ['ananya', 'meera', 'devika', 'isha-shetty', 'kabir-shetty', 'kiran-shetty', 'deepa-shetty', 'rohan-nayak', 'tara-nayak', 'sandeep-nayak', 'kavitha-nayak', 'lakshmi', 'raghav', 'nandini', 'arjun', 'ajja', 'ajji'];

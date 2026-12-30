@@ -1094,7 +1094,7 @@ Corrected the missed-C2-42 path so Deepa introduces herself by her own name befo
 ## Final route-count qualification — 29 December 2026
 
 - The final audited count is **71,709 shortest / 71,782 representative / 71,902 longest** across 61 required entries and seven major choices. The earlier 72,091 and 71,733 estimates are superseded by the final author-label and attendance-path cleanup.
-- The count is a maximum full-attendance model: all eligible named speakers in the C2-66/C2-71 group paths are assumed known and naturally present; Chapter One/earlier Chapter Two acquaintance flags are already established; first-meeting recovery alternatives are excluded; C2-83 is included only after C2-61 completes its photo-essay arc; C2-80 is included only after the separate Kiran household event completes.
+- The count is a maximum full-attendance model: all eligible named speakers in the C2-66/C2-71 group paths are assumed known and naturally present; Chapter One/earlier Chapter Two acquaintance flags are already established; first-meeting recovery alternatives are excluded; C2-83 is included only after C2-61 completes; the separate optional Meera photo-essay arc is not a prerequisite; C2-80 is included only after the separate Kiran household event completes.
 - The shortest path is 291 words below the nominal 72,000-word editorial floor, or approximately 4 h 59 min at 240 WPM. No filler has been added to hit a round target. This is not a measured runtime or Android playthrough.
 - Verify game **#3299 passed** on exact head `c3d828127752d372870b9e11f9544fb20b664686`: **597/597 tests**, story/relationship validation, TypeScript and production build succeeded.
 
@@ -1210,7 +1210,7 @@ C2-81 is available Friday 26 June evening at the Nayak home when Sandeep's exist
 
 ## C2-83 Meera's private photo-essay follow-through runtime integration — 30 December 2026
 
-C2-83 is returned after Meera's existing Chapter Two photo-essay event in the resolver. It requires `met-meera`, attendance of the separate personal monsoon-essay scene C2-61 (`c2-61-complete`), and completion of the existing Meera photo-essay arc (`c2-meera-photo-essay-complete`), plus Meera's scheduled Wednesday-evening home presence. If C2-61 was missed or the existing photo-essay event is still pending, it retains priority and C2-83 plus its callback are omitted. The scene creates no publication milestone or editorial role for Candy.
+C2-83 requires `met-meera`, attendance of the separate personal monsoon-essay scene C2-61 (`c2-61-complete`), and Meera's scheduled Wednesday-evening home presence. It does not require completion of the separate optional `c2-meera-photo-essay` arc. The resolver presents C2-83 first in the Wednesday 24 June evening window; because it does not advance time, the optional arc remains available immediately afterwards or on a later home evening. If C2-61 was missed, C2-83 and its C2-14 callback are omitted. The scene creates no publication milestone or editorial role for Candy.
 
 
 ## C2-79 Corner Café social pause runtime integration — 30 December 2026
