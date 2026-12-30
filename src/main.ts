@@ -5404,20 +5404,23 @@ function renderComputerHarbour(container: HTMLElement, surface: 'computer' | 'ph
     }
     dashboard.append(stats);
 
-    const forecast = getHarbourForecast(sim);
     const forecastPanel = document.createElement('section');
     forecastPanel.className = 'harbour-game-forecast';
     const forecastTitle = document.createElement('strong');
     forecastTitle.textContent = 'Next opening · demand forecast';
     const forecastText = document.createElement('p');
-    forecastText.textContent = forecast.visitors + ' likely visitors · ' + forecast.stockNeeded
-      + ' portions recommended · ' + (forecast.stockGap > 0
-        ? forecast.stockGap + ' more portions needed'
-        : 'current stock should cover demand');
     const forecastHint = document.createElement('small');
-    forecastHint.textContent = forecast.promotion
-      ? 'Today’s promotion is included in the estimate.'
-      : 'Forecast updates when you change price, stock, reputation or promotion.';
+    const updateForecast = (): void => {
+      const forecast = getHarbourForecast(sim);
+      forecastText.textContent = forecast.visitors + ' likely visitors · ' + forecast.stockNeeded
+        + ' portions recommended · ' + (forecast.stockGap > 0
+          ? forecast.stockGap + ' more portions needed'
+          : 'current stock should cover demand');
+      forecastHint.textContent = forecast.promotion
+        ? 'Today’s promotion is included in the estimate.'
+        : 'Forecast updates when you change price, stock, reputation or promotion.';
+    };
+    updateForecast();
     forecastPanel.append(forecastTitle, forecastText, forecastHint);
     dashboard.append(forecastPanel);
 
@@ -5445,6 +5448,7 @@ function renderComputerHarbour(container: HTMLElement, surface: 'computer' | 'ph
     slider.addEventListener('input', () => {
       sim = setHarbourPrice(sim, Number(slider.value));
       priceValue.textContent = '₹' + sim.price;
+      updateForecast();
       persist();
     });
     priceRow.append(priceLabel, priceValue, slider);
