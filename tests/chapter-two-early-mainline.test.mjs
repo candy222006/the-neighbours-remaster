@@ -69,7 +69,7 @@ test("C2-29 is a Monday-evening home event with Ajji and remains a Candy-only ob
   assert.equal(event.completeFlag, "c2-29-complete");
   assert.match(event.text, /Neither asks for the bench to be moved/);
   assert.match(event.text, /I have not made anything or finished a task/);
-  assert.match(event.text, /Sari, ba\\. Oota ready/);
+  assert.match(event.text, /Sari, ba\. Oota ready/);
   assert.equal(event.choices.length, 1, "the scene is linear and creates no new activity choice");
   assert.equal(get("MONDAY", "EVENING", "home", ["c2-29-complete"]), null);
   assert.equal(get("TUESDAY", "EVENING", "home"), null);
