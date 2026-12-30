@@ -367,7 +367,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 
 ### Shared-period follow-through timing
 
-Eight pairs of required scenes occupy the same calendar period at different locations. The designated secondary follow-through in each pair is a no-time story interaction, so the player can visit both locations before the period ends. The paired primary scene keeps its normal time cost: **For a route that attends both, complete the no-time secondary scene first, then travel to and complete the primary scene.** The primary scene consumes the period; reversing the order means the secondary scene is no longer available.
+Eight pairs of required scenes were found to have both events consume the same calendar period at different locations. The designated secondary follow-through in each pair was changed to a no-time story interaction, so the player can visit both locations before the period ends. The paired primary scene keeps its normal time cost. **For a route that attends both, complete the no-time secondary scene first, then travel to and complete the primary scene.** The primary scene consumes the period; reversing the order means the secondary scene is no longer available.
 
 - Mon 22 Jun morning: C2-75 (Ajji's breakfast) does not advance time; C2-42 retains its normal cost.
 - Tue 23 Jun morning: C2-74 (Shankar's tea-stall conversation) does not advance time; C2-46 retains its normal cost.
@@ -379,6 +379,19 @@ Eight pairs of required scenes occupy the same calendar period at different loca
 - Sat 27 Jun evening: C2-73 (Nandini's sample-lesson call) does not advance time; C2-37 retains its normal cost.
 
 These are event-level time-cost adjustments only. Dates, periods, locations, character-presence gates, story text, and the seven approved major choices remain unchanged.
+
+The other required scenes that share a calendar period were checked against their existing time costs and prerequisite order. They do not require further timing changes:
+
+- Wed 24 Jun afternoon: C2-55 and C2-69 are no-time interactions; complete both before C2-24, which keeps its normal time cost. If Tara is not yet known, her first-meeting recovery is also non-advancing in this Wednesday window and must precede C2-69.
+- Fri 26 Jun evening: C2-81 is non-advancing and can precede C2-21.
+- Tue 23 Jun evening: C2-57 is non-advancing and can precede C2-53.
+- Wed 24 Jun morning: C2-59 is non-advancing and can precede C2-76.
+- Sat 27 Jun morning: C2-60 is non-advancing and can precede C2-70.
+- Wed 24 Jun night: C2-62 and C2-64 are both non-advancing; C2-62 remains gated on the attended C2-20 scene.
+- Sun 28 Jun evening: C2-32 and C2-71 are both non-advancing; C2-71 follows C2-32's completion or missed marker.
+- Sun 28 Jun night: C2-82 and C2-84 are both non-advancing; C2-84 follows C2-82.
+
+Across all sixteen same-period groupings, the full-attendance route therefore has a valid order without changing a date or schedule. The route parser remains an editorial selected-path counter, not a runtime simulator or proof of a completed playthrough.
 
 ## 2. Intended main-story sequence
 
