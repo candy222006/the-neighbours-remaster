@@ -4,14 +4,14 @@ This directory contains the native Android wrapper for THE NEIGHBOURS. It packag
 
 ## App behaviour
 
-- Landscape-only launcher activity.
+- Landscape launcher with an in-app Orientation & Layout Editor: automatic two-sided landscape, forced left/right landscape, live UI/text scaling, edge insets, navigation sizing and optional debug outlines.
 - Local production assets served through AndroidX WebKit's `WebViewAssetLoader` using a local HTTPS origin, so Vite's ES modules load correctly without relying on `file://` module behaviour.
 - JavaScript and DOM storage enabled for the existing game runtime and save slots; file access and mixed-content loading are disabled.
-- Android system-bar and display-cutout insets are applied to the WebView container.
+- Android system-bar and display-cutout insets are applied to the WebView container. A floating **EDIT LAYOUT** control opens the native editor without leaving the game.
 - Android Back dispatches Escape to the game, allowing its existing modal/menu handling to run. At the title screen, Back sends the task to the background.
-- WebView timers are paused and resumed with the Activity lifecycle.
+- WebView timers are paused and resumed with the Activity lifecycle. Editor settings persist in app preferences across restarts.
 
-## Build an installable debug APK
+## Orientation & Layout Editor\n\nOpen **EDIT LAYOUT** from the in-game floating control. Choose auto landscape (both directions), landscape left or landscape right; adjust overall UI scale, text size, side inset and navigation sizing; and toggle diagnostic outlines. Changes preview immediately and save automatically.\n\nUse **SAVE PROFILE & SHARE FILE** to create `neighbours-layout-profile.json` and send it through Android's share sheet (for example, attach it in a ChatGPT conversation). The profile is also kept in the app's Documents folder. Use **IMPORT A SAVED PROFILE** to load a previously exported JSON profile on this or another install. The editor includes a reset control.\n\n## Build an installable debug APK
 
 The **Android debug APK** GitHub Actions workflow builds the web game, stages its production files under `app/src/main/assets/www`, assembles the Android app and uploads `app-debug.apk` as the `the-neighbours-android-debug` artifact.
 
