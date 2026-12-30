@@ -1,6 +1,6 @@
 ## Latest Chapter Two runtime integration checkpoint — 30 December 2026
 
-This pass connects seventeen additional required screenplay entries to runtime:
+This pass connects eighteen additional required screenplay entries to runtime:
 
 - **C2-15** — Ajja's scheduled morning observation at the grandparents' home.
 - **C2-16** — Basavaraj's Tuesday tea-stall conversation, gated by his existing schedule; no relationship-system entry was added for him.
@@ -11,6 +11,7 @@ This pass connects seventeen additional required screenplay entries to runtime:
 - **C2-24** — the after-school square observation; children remain unnamed and do not become spokespeople for the layout.
 - **C2-25** — Kavitha and Sandeep's note is recorded as neither approval nor opposition; no new reporting channel or volunteer duty is created.
 - **C2-26** — Rohan's full no-host game scene, with the exact C2-58 first-meeting recovery, one matching invitation callback or missed-scene recap, and no extra low-stakes player choice.
+- **C2-28** — both separate Sunday segments: the no-time-cost quiet morning view and the independent afternoon square scene with the four preserved major outcomes. The afternoon includes the unnamed passer-by exchange without creating a contact route or monitoring duty.
 - **C2-29** — Ajji's evening conversation, gated by her existing home presence.
 - **C2-32** — the Sunday-evening grandparents' veranda scene, available only in their shared scheduled home window. It preserves their independent voices and creates no new chore or relationship progression.
 - **C2-36** — the pre-trial visit keeps Candy an ordinary user, not an organiser or assigned observer.
@@ -18,9 +19,9 @@ This pass connects seventeen additional required screenplay entries to runtime:
 - **C2-48** — Tara's Friday-evening rehearsal conversation, with a first-meeting recovery path that sets `met-tara` only when needed. Rohan is not assumed to be present.
 - **C2-53** — Devika's Tuesday-evening personal work-boundary scene, using the screenplay's full dialogue and first-person narration. It is separate from C2-43's shared-space wording; the legacy agreement prompt is excluded from this window.
 
-The early resolver handles C2-15/16/17/19/21/22/23/24/25/29/32/36/44/48; C2-37 remains after resident arcs and the C2-13 callback. C2-26 resolves through `getRohanChapterTwoEvent` with the full screenplay, exact C2-58 first-meeting recovery, one matching callback or missed-scene recap, and a single continuation. C2-53 resolves through `getDevikaPersonalWorkBoundaryEvent` before the legacy Devika agreement event. C2-32 requires Ajja and Ajji's existing shared evening presence; C2-53 requires Devika's scheduled presence and `met-devika`. No extra low-stakes player choice, client NPC, professional task or forced romance progression was introduced.
+The early resolver handles C2-15/16/17/19/21/22/23/24/25/29/32/36/44/48; C2-28 resolves through `getC228MainlineEvent` as separate morning and afternoon triggers; C2-37 remains after resident arcs and the C2-13 callback. C2-26 resolves through `getRohanChapterTwoEvent` with the full screenplay, exact C2-58 first-meeting recovery, one matching callback or missed-scene recap, and a single continuation. C2-53 resolves through `getDevikaPersonalWorkBoundaryEvent` before the legacy Devika agreement event. C2-32 requires Ajja and Ajji's existing shared evening presence; C2-53 requires Devika's scheduled presence and `met-devika`. No extra low-stakes player choice, client NPC, professional task or forced romance progression was introduced.
 
-The previous ledger count of seven connected required entries is superseded by this pass: **24 of 61** are now recorded as runtime-connected, with **37** still requiring integration. This is not a claim that Chapter Two is complete or fully playable.
+The previous ledger count of seven connected required entries is superseded by this pass: **25 of 61** are now recorded as runtime-connected, with **36** still requiring integration. This is not a claim that Chapter Two is complete or fully playable.
 
 Verify game **#3756 passed** on exact head `354b3cf5b1b5814160223334dbe025538095090d`: **635/635 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3756](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52656077354).
 
