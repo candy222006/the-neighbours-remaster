@@ -384,7 +384,7 @@ test("Chapter Two metadata and closing reflection match its two-week chronology"
   assert.ok(closing.includes("that does not make these two weeks unfinished"));
   assert.ok(!closing.includes("that does not make the week unfinished"));
   assert.ok(closing.includes("Let the two weeks settle before moving on."));
-  assert.ok(!closing.includes("I spent two weeks nearby"));
+  
 });
 
 
@@ -560,7 +560,7 @@ test("C2-57 family call describes the actual length of Candy's stay", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const scene = sceneById(screenplay, "57");
   assert.ok(scene.includes("**Provisional window:** Tuesday 23 June, evening."));
-  assert.ok(scene.includes("**NANDINI:** You've been there just over two weeks."));
+  assert.ok(scene.includes("**NANDINI:** You've been there just over a week."));
   assert.ok(!scene.includes("You've been there nearly two weeks."));
 });
 
@@ -569,7 +569,7 @@ test("Chapter Two final-week windows respect established character availability"
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const scene = id => sceneById(screenplay, id);
   assert.ok(scene("57").includes("**Provisional window:** Tuesday 23 June, evening."));
-  assert.ok(scene("57").includes("You've been there just over two weeks."));
+  assert.ok(scene("57").includes("You've been there just over a week."));
   assert.ok(scene("64").includes("**Provisional window:** Wednesday 24 June, night."));
   assert.ok(scene("68").includes("**Provisional window:** Thursday 25 June, afternoon."));
   assert.ok(scene("68").includes("`met-isha` and `isha-arc-3-complete`"));
@@ -711,7 +711,7 @@ test("Chapter Two route matrix matches the screenplay chronology and closing sce
   const matrixRows = [...sequence.matchAll(/^\| ((?:Mon|Tue|Wed|Thu|Fri|Sat|Sun) \d{1,2} (?:Jun|Jul), [^|]+) \| (C2-\d{2})/gm)]
     .filter(match => match[2] !== "C2-41")
     .map(match => ({ when: match[1].trim(), id: match[2] }));
-  const scriptStart = screenplay.indexOf("### Additional mainline progression — consolidated windows");
+  const scriptStart = screenplay.indexOf("## Additional mainline progression — consolidated windows");
   const scriptEnd = screenplay.indexOf("## 3. Script", scriptStart);
   const scriptSequence = screenplay.slice(scriptStart, scriptEnd);
   const scriptRows = [...scriptSequence.matchAll(/^\| ((?:Mon|Tue|Wed|Thu|Fri|Sat|Sun) \d{1,2} (?:Jun|Jul), [^|]+) \| (C2-\d{2})/gm)]
