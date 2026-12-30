@@ -542,25 +542,44 @@ export function getRohanMainlineInviteEvent(
   const introductionEffects = has(flags, 'met-rohan')
     ? []
     : effect(key, { familiarity: 1, respect: 1 }, 'Candy met Rohan while he was rewriting a low-pressure invitation to a small game night.', 'met-rohan');
+  const sharedEnding = [
+    'Whichever approach he chooses, Rohan reads the message once more. He does not add a second explanation. If he sends it, the replies can arrive when people have time. If he leaves it unsent, the evening remains his and he can decide another day.',
+    '“I think I was trying to make sure nobody had a bad time before they even arrived.”',
+    'I say nobody can promise that. Someone might dislike the game, get a call or leave early; none of those things means the evening failed.',
+    'He likes bringing different friends into the same room. He just does not want to spend the whole evening watching them for signs that they are bored.',
+    'I tell him I sometimes wait too long before joining a conversation because I cannot tell whether people are already in the middle of something. It is easier when somebody makes the invitation ordinary, without making it sound as if my arrival will change the whole evening.',
+    'Rohan thinks about that. He says he has done the opposite: he tries to make the invitation so complete that nobody has to wonder what they are walking into. He had not considered that too much explanation could make a casual evening feel like something people have to prepare for.',
+    "“Maybe the message only needs to say what I\'m doing. People can decide whether they want to be part of it.”",
+    'I say that sounds easier to answer than a list of things everyone is expected to enjoy. He nods, then looks at the draft again. Even if someone comes for one round and leaves, that does not mean the invitation failed. It means they had time for one round.',
+    'I tell him I would rather know that I can come by without having to stay until the end. Rohan says that is the kind of thing he can make clear without turning the message into a set of rules. The invitation can be open without asking anyone to account for how long they stay.',
+    'He does not ask me to promise I will come. We are talking about how to invite people, not arranging a date for me. The thought seems to take some weight off the draft. He can say he wants to play, let people answer when they can and allow the evening to become whatever it becomes.',
+    'The controller is still beside him. He picks it up, checks the battery and puts it down again.',
+    '“I still want to play something. I just do not need to turn tonight into a test run for the next group evening.”',
+    "We talk for a little while about the games he actually enjoys, rather than the ones he listed because he thought someone else might prefer them. He admits that he had almost forgotten to choose something for himself. The controller stays beside him; tonight\'s visit does not need to become a second game night.",
+    'Before Candy leaves, Rohan checks the draft one last time. He has either sent a simpler invitation, asked a friend to choose one part, removed the schedule or left it unsent. He does not ask Candy to monitor the replies or help organise the evening.',
+    '“If it happens, it happens. If it does not, I will still see people.”',
+    'He says it more to himself than to me. Then he puts the phone away and asks whether Candy wants to come by again sometime. The question is open; there is no date attached.'
+  ].join('\\n\\n');
+
   const choices: CharacterArcChoice[] = [
     {
       label: 'Keep one game and leave the rest for later.',
-      response: '“Tell them what you want to play first. If somebody wants something else, you can decide when they get there.” Rohan removes the backup list. He keeps one game he actually wants to play and adds that people can bring another suggestion if they feel like it. The invitation becomes shorter without pretending everyone will want the same thing. He reads it once more and leaves the rest for the evening itself.',
+      response: '“Tell them what you want to play first. If somebody wants something else, you can decide when they get there.” Rohan removes the backup list. He keeps one game he actually wants to play and adds that people can bring another suggestion if they feel like it. The invitation becomes shorter without pretending everyone will want the same thing. He reads it once more and leaves the rest for the evening itself.' + '\\n\\n' + sharedEnding,
       effects: [...introductionEffects, ...effect(key, { familiarity: 1, respect: 1 }, 'Candy suggested keeping one game in Rohan’s invitation and leaving other choices for later.', 'r2-invite-one-game')]
     },
     {
       label: 'Ask one friend to choose the second game.',
-      response: '“You don’t have to be the person who picks every round. Ask someone else what they want to play.” Rohan considers it, then adds a line asking one of the regulars to bring a choice. He says he likes having something to look forward to, but he does not need to control every part of the evening. The invitation now shares one small decision instead of assigning him every detail.',
+      response: '“You don’t have to be the person who picks every round. Ask someone else what they want to play.” Rohan considers it, then adds a line asking one of the regulars to bring a choice. He says he likes having something to look forward to, but he does not need to control every part of the evening. The invitation now shares one small decision instead of assigning him every detail.' + '\\n\\n' + sharedEnding,
       effects: [...introductionEffects, ...effect(key, { trust: 1, respect: 1 }, 'Candy suggested asking one friend to choose the second game rather than carrying every decision alone.', 'r2-invite-delegate')]
     },
     {
       label: 'Remove the start-to-finish schedule.',
-      response: '“Give them a time to arrive. Don’t decide when every round has to end.” Rohan deletes the round timings and keeps a simple start time. He leaves the end open. If someone needs to leave early, they can; if the group wants to keep playing, they can decide then. He stops trying to solve the whole evening before anyone has replied.',
+      response: '“Give them a time to arrive. Don’t decide when every round has to end.” Rohan deletes the round timings and keeps a simple start time. He leaves the end open. If someone needs to leave early, they can; if the group wants to keep playing, they can decide then. He stops trying to solve the whole evening before anyone has replied.' + '\\n\\n' + sharedEnding,
       effects: [...introductionEffects, ...effect(key, { familiarity: 1, trust: 1 }, 'Candy suggested removing the round-by-round schedule and leaving the evening open.', 'r2-invite-open-time')]
     },
     {
       label: 'Leave the draft unsent tonight.',
-      response: '“You can wait until you actually feel like inviting people. It doesn’t have to happen because you wrote the message.” Rohan locks the phone and puts it beside the controller. He says he still wants to see the group, but he does not want to turn the invitation into another thing he has to finish before he can relax. The draft can stay there until he is ready.',
+      response: '“You can wait until you actually feel like inviting people. It doesn’t have to happen because you wrote the message.” Rohan locks the phone and puts it beside the controller. He says he still wants to see the group, but he does not want to turn the invitation into another thing he has to finish before he can relax. The draft can stay there until he is ready.' + '\\n\\n' + sharedEnding,
       effects: [...introductionEffects, ...effect(key, { trust: 1, familiarity: 1 }, 'Candy supported Rohan in leaving the invitation unsent until he genuinely wanted to send it.', 'r2-invite-unsent')]
     }
   ];
@@ -572,6 +591,8 @@ export function getRohanMainlineInviteEvent(
     title: 'The invitation he keeps rewriting',
     locationId: 'nayak-home',
     completeFlag: 'c2-58-complete',
+    requiresCharacterPresence: true,
+    advancesTime: false,
     text,
     choices
   };
