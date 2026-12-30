@@ -7374,7 +7374,7 @@ function render(): void {
   const character = $('#character');
   const availableChoices = getAvailableChoices(beat.choices, state);
   $('#dialogue-wrap').classList.toggle('is-dense', beat.text.length > 240 || availableChoices.length > 2);
-  $('#dialogue-wrap').classList.toggle('is-very-dense', beat.text.length > 520 || availableChoices.length > 4);
+  $('#dialogue-wrap').classList.toggle('is-very-dense', beat.text.length > 380 || availableChoices.length > 4);
   // Candy is always represented through first-person narration, never as an on-screen avatar.
   character.hidden = beat.speaker === 'Narration' || beat.speaker === 'Candy';
   if (character.hidden) {
