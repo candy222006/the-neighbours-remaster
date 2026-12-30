@@ -328,7 +328,10 @@ export function getC228MainlineEvent(
         '“So they’re still trying it?”',
         'I say that is how I understand it. The note describes what the residents are observing, not a final decision. He nods and says he sometimes sits there after walking back from the market. The shade reaches the bench at a useful time, but he has also had to move his bag when people pass close behind him.',
         '“If they’re still comparing things, what do you think the residents should try next?”',
-        'I can offer one observation, not settle the layout. There is no formal contact route and no expectation that I keep collecting comments.',
+        '“So they’re still trying it?”',
+        'I say that is how I understand it. The note describes what the residents are observing, not a final decision. He nods and says he sometimes sits there after walking back from the market. The shade reaches the bench at a useful time, but he has also had to move his bag when people pass close behind him.',
+        '“If they’re still comparing things, what do you think the residents should try next?”',
+        'I tell him I can offer one observation, not settle the layout. There is no formal contact route and no expectation that I keep collecting comments.',
         'A little later, a woman arrives with a folded umbrella while a child rides a small bicycle in a slow loop around the open patch. The child turns before reaching the bench, then pauses near the tree. The woman waits without calling across the square; when the child starts again, she moves towards the path. The patch gives the bicycle room to turn and lets the woman wait without standing in the walking line. A few minutes later, both have moved on.',
         'The shade remains useful, the open patch is usable, and the route still asks people to make small adjustments. One afternoon cannot settle whether the bench should move, the notice should change position or the arrangement should simply remain in place longer. It can show why those questions should stay separate.'
       ].join('\n\n'),
