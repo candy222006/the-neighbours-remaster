@@ -54,7 +54,7 @@ test("C2-19 is gated by Ananya's existing acquaintance flag and her scheduled ho
   assert.equal(event.completeFlag, "c2-19-complete");
   assert.match(event.text, /A person doesn’t arrive from a drawing/);
   assert.match(event.text, /I’d have an opinion\. I don’t have to win/);
-  assert.match(event.text, /She will not ask Candy to carry them or explain them on her behalf/);
+  assert.match(event.text, /she will not ask Candy to carry them or explain them on her behalf/i);
   assert.equal(event.choices.length, 1, "the scene is linear and does not add a major choice");
   assert.equal(get("THURSDAY", "MORNING", "ananya", ["met-ananya"]), null);
   assert.equal(get("FRIDAY", "MORNING", "ananya", ["met-ananya", "c2-19-complete"]), null);
