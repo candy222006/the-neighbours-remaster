@@ -2576,7 +2576,7 @@ He returns to his site plan. The workday has not ended just because he is home, 
 ---
 ## C2-45 — The time they can actually give
 
-**First-meeting recovery:** If Candy has not met Kavitha and/or Sandeep, introduce only the unfamiliar adult before the work conversation begins. If both are unfamiliar, Kavitha says, **KAVITHA:** I'm Kavitha, Rohan and Tara's mother. Rohan mentioned you were staying with your grandparents. Sandeep adds, **SANDEEP:** I'm Sandeep. We've crossed paths, but I don't think we've properly met. Record the ordinary first-meeting memories in their existing resident acquaintance records; do not create a new romance route or persistent route flag. If Candy already knows one adult, only the other introduces themself.
+**First-meeting recovery:** If Candy has not met Kavitha and/or Sandeep, introduce only the unfamiliar adult before the work conversation begins. If both are unfamiliar, Kavitha says, **KAVITHA:** I'm Kavitha, Rohan and Tara's mother. You're staying with your grandparents, aren't you? Sandeep adds, **SANDEEP:** I'm Sandeep. We've crossed paths, but I don't think we've properly met. Record the ordinary first-meeting memories in their existing resident acquaintance records; do not create a new romance route or persistent route flag. If Candy already knows one adult, only the other introduces themself.
 
 **Provisional window:** Sunday 21 June, morning.  
 **Location:** Nayak home.  
