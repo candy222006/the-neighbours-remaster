@@ -60,7 +60,7 @@ test("C2-23 is a Tuesday-afternoon Candy-only observation after the rain", () =>
 
 
 test("C2-56 connects Ravi's established provision store without creating a purchase or errand", () => {
-  const event = get("TUESDAY", "EVENING", "provision", [], 1);
+  const event = get("TUESDAY", "EVENING", "provision", [], 2);
   assert.equal(event.id, "c2-56-ravi-remembers-the-house");
   assert.equal(event.character, "candy");
   assert.equal(event.locationId, "provision");
@@ -71,13 +71,13 @@ test("C2-56 connects Ravi's established provision store without creating a purch
   assert.match(event.text, /I leave without buying anything/);
   assert.equal(event.choices.length, 1);
   assert.deepEqual(event.choices[0].effects.map(effect => effect.flag), ["visited-provision"]);
-  const known = get("TUESDAY", "EVENING", "provision", ["visited-provision"], 1);
+  const known = get("TUESDAY", "EVENING", "provision", ["visited-provision"], 2);
   assert.deepEqual(known.choices[0].effects, []);
-  assert.equal(get("TUESDAY", "EVENING", "provision", ["c2-56-complete"], 1), null);
-  assert.equal(get("TUESDAY", "AFTERNOON", "provision", [], 1), null);
-  assert.equal(get("WEDNESDAY", "EVENING", "provision", [], 1), null);
-  assert.equal(get("TUESDAY", "EVENING", "market", [], 1), null);
-  assert.equal(get("TUESDAY", "EVENING", "provision", [], 2), null, "the 16 June scene must not reappear in Week 2");
+  assert.equal(get("TUESDAY", "EVENING", "provision", ["c2-56-complete"], 2), null);
+  assert.equal(get("TUESDAY", "AFTERNOON", "provision", [], 2), null);
+  assert.equal(get("WEDNESDAY", "EVENING", "provision", [], 2), null);
+  assert.equal(get("TUESDAY", "EVENING", "market", [], 2, null);
+  assert.equal(get("TUESDAY", "EVENING", "provision", [], 3), null, "the 16 June scene must not reappear in Week 3");
 });
 
 test("C2-54 connects Kavya's Sunday bakery scene and records only existing discovery/conversation flags", async () => {
