@@ -31,6 +31,51 @@ function sharedSpaceReflection(flags: string[]): string {
 function personalCallbacks(flags: string[]): string[] {
   const notes: string[] = [];
 
+  if (has(flags, 'c2-28-complete')) {
+    notes.push('The man who spoke with me passed my observation along; the residents considered it but made their own choice.');
+    if (has(flags, 'c2-28-bench-moved')) {
+      notes.push('I remember that the next step was a small, reversible adjustment and another look at the walking route. The seat might lose a little shade, but the residents wanted to see what changed before deciding anything further.');
+    } else if (has(flags, 'c2-28-notice-improved')) {
+      notes.push('The bench stayed where it was. The next step was to make the temporary arrangement easier to understand from the green-path approach, without confusing a visibility problem with a layout problem.');
+    } else if (has(flags, 'c2-28-open-patch')) {
+      notes.push('They left that part of the square unassigned. It could remain useful for passing, pausing or play without being filled just to make the plan look complete.');
+    } else if (has(flags, 'c2-28-wait-for-observations')) {
+      notes.push('Nothing new was moved or rewritten. The current arrangement remained temporary while people continued using it in ordinary ways.');
+    }
+  }
+
+  if (has(flags, 'c2-47-complete')) {
+    if (has(flags, 'c2-47-private-folder')) {
+      notes.push('I remember the third print going into its own sleeve while the two empty-space views stayed in the working folder. Meera did not have to use the most striking image to make the sequence honest.');
+    } else if (has(flags, 'c2-47-crop-review')) {
+      notes.push('I remember Meera testing the crop and deciding that it removed the part of the path that made the photograph useful. The original stayed private; the empty-space views carried the record.');
+    } else if (has(flags, 'c2-47-ask-if-natural')) {
+      notes.push('I remember that Meera left the possibility open without searching for the person or making publication depend on a yes. The image remained private unless a natural opportunity arose.');
+    } else if (has(flags, 'c2-47-hold-unpublished')) {
+      notes.push('I remember that Meera was willing to wait, but she did not let one uncertain photograph make the two appropriate images unusable. A smaller, honest selection remained possible.');
+    }
+  }
+
+  if (has(flags, 'c2-61-complete')) {
+    notes.push('I remember Meera’s provisional working title, *Between showers*. She had not decided whether the sequence would become anything public, and she was still free to change its order. The title belonged to her work, not to a promise she had made to me.');
+  }
+
+  if (has(flags, 'c2-57-complete')) {
+    notes.push('If I spoke with Amma and Nandini on the call, I remember that Nandini was comparing the course with the time she actually had, not deciding from the description alone. She had not enrolled, and I do not assume that she has now. The decision remains hers.');
+  }
+
+  if (has(flags, 'c2-20-complete')) {
+    notes.push('If I visited the Shetty home while Kabir was building his model, I remember that he left the bus-stop question open. He could test the turning space, but he had not decided where people should wait. It was his model, and he could change it.');
+  }
+
+  if (has(flags, 'c2-67-complete')) {
+    notes.push('If I went to the lake with Ajja and Ajji, I remember the lamps set back from the water and the small groups sharing the path. The evening was a gathering, not a performance; when we left, the lake was still there in its ordinary darkness.');
+  }
+
+  if (has(flags, 'c2-65-complete')) {
+    notes.push('If I walked through the Monsoon Welcome Market, I remember the stalls under the awnings and how the town felt busier without becoming unfamiliar. People browsed, vendors served the next customers, and the market carried on without everyone needing to gather in one place.');
+  }
+
   if (has(flags, 'c2-79-complete')) {
     notes.push('If I spent the morning at Corner Café, I remember taking a quiet pause between errands. Nikhil let me settle without turning the visit into an appointment or asking me to join a plan. The café carried on around me, and I left with no new obligation.');
   }
@@ -44,6 +89,10 @@ function personalCallbacks(flags: string[]): string[] {
   if (has(flags, 'c2-81-complete')) {
     notes.push('Sandeep adjusted a delivery window rather than asking a driver to rush through poor conditions. The team kept responsibility for its own route.');
   }
+  if (has(flags, 'c2-46-complete')) {
+    notes.push('If I visited Ananya for the client-room follow-up, I remember that the client tried moving the chair before waiting for a finished drawing. The route became easier to use, but the corner still needed a lighting check. Ananya left that next decision with the people who live in the room; the project was not finished just because one adjustment helped.');
+  }
+
   if (has(flags, 'c2-83-complete')) {
     notes.push('Meera kept her monsoon photo essay private and unfinished by choice. The folder remains hers, with no publication plan or request for approval.');
   }
