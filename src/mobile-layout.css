@@ -180,7 +180,7 @@ button:focus-visible, select:focus-visible {
 #dialogue {
   max-width: none;
   min-height: 0;
-  font-size: clamp(13px, 1.65vw, 16px);
+  font-size: calc(clamp(13px, 1.65vw, 16px) * var(--dialogue-scale, 1));
   line-height: 1.48;
 }
 #next-button {
@@ -331,7 +331,7 @@ button:focus-visible, select:focus-visible {
   .portrait-placeholder { width: clamp(76px, 11vw, 112px); }
   .dialogue-wrap { padding-bottom: max(6px, var(--phone-safe-bottom)); }
   .dialogue-panel { padding: 9px 13px 7px; }
-  #dialogue { font-size: clamp(12px, 1.45vw, 14px); line-height: 1.4; }
+  #dialogue { font-size: calc(clamp(12px, 1.45vw, 14px) * var(--dialogue-scale, 1)); line-height: 1.4; }
   .speaker-row { margin-bottom: 4px; }
   #next-button { min-height: 32px; margin-top: 2px; }
   .choice-button { min-height: 38px; margin-top: 5px; padding-top: 8px; padding-bottom: 8px; }
@@ -822,7 +822,7 @@ button:focus-visible, select:focus-visible {
   }
 
   .dialogue-wrap.is-dense #dialogue {
-    font-size: clamp(10px, 1.15vw, 12px);
+    font-size: calc(clamp(10px, 1.15vw, 12px) * min(var(--dialogue-scale, 1), 1.12));
     line-height: 1.24;
   }
 
@@ -846,7 +846,7 @@ button:focus-visible, select:focus-visible {
   }
 
   .dialogue-wrap.is-very-dense #dialogue {
-    font-size: 10px;
+    font-size: calc(10px * min(var(--dialogue-scale, 1), 1.05));
     line-height: 1.2;
   }
 
