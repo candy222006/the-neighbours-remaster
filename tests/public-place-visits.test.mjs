@@ -81,7 +81,10 @@ test('public-place visit history survives the generic save cap and normalizes ma
     'public-place-last-visit:provision:43:0',
     'public-place-last-visit:provision:42:9',
     'public-place-return-callback:bad key:4',
-    'public-place-return-callback:invalid-count:1'
+    'public-place-return-callback:invalid-count:1',
+    'public-place-visits:provision:',
+    'public-place-last-visit:provision::1',
+    'public-place-return-callback:empty-count:'
   ];
   const retained = visits.retainPublicPlaceVisitFlags(rawFlags, rawFlags.slice(0, 500), 42);
 
