@@ -1,6 +1,6 @@
 ## Latest runtime crosswalk — Chapter Two scene connections — 30 December 2026
 
-The following numbered screenplay entries are now connected to scheduled runtime events: **C2-15, C2-16, C2-17, C2-19, C2-21, C2-22, C2-23, C2-24, C2-25, C2-26, C2-28, C2-29, C2-32, C2-36, C2-37, C2-42, C2-43, C2-44, C2-45, C2-46, C2-47, C2-48, C2-51, C2-53, C2-54, C2-55, C2-56, C2-58, C2-59 and C2-60**.
+The following numbered screenplay entries are now connected to scheduled runtime events: **C2-15, C2-16, C2-17, C2-19, C2-21, C2-22, C2-23, C2-24, C2-25, C2-26, C2-28, C2-29, C2-32, C2-36, C2-37, C2-42, C2-43, C2-44, C2-45, C2-46, C2-47, C2-48, C2-51, C2-53, C2-54, C2-55, C2-56, C2-58, C2-59, C2-60 and C2-61**.
 
 - C2-15, C2-16, C2-17, C2-19, C2-22, C2-23, C2-24, C2-25, C2-29, C2-32, C2-36 and C2-48 resolve through `getChapterTwoEarlyMainlineEvent`.
 - C2-37 resolves through `getChapterTwoTaraMainlineEvent`, after resident arcs and C2-13 callbacks. This preserves the order: unfinished Tara arc first, then the one-shot C2-13 callback, then the separate C2-37 mainline scene. C2-37 does not set `tara-arc-1-complete` and does not replace the optional Tara arc.
@@ -13,12 +13,13 @@ The following numbered screenplay entries are now connected to scheduled runtime
 - C2-56 resolves Tuesday 16 June evening at Ravi Stores in world week two (15–21 June). It sets only the existing `visited-provision` discovery flag if absent and creates no purchase obligation.
 - C2-58 resolves Saturday 20 June evening at the Nayak home through Rohan's dedicated mainline event. Its four invitation outcomes remain mutually exclusive; each now carries the complete shared ending, and the scene is gated on Rohan's scheduled presence.
 - C2-59 resolves Wednesday 24 June morning at the green path through a dedicated Meera mainline event placed before her optional photo-essay arc. Meera is present on her established schedule; the event sets only `met-meera` if needed and does not invent a client identity, fee or new deadline.
+- C2-61 resolves Wednesday 17 June evening at Meera's home, only after she is already known. Its dedicated scene covers her personal monsoon photo essay; the separate optional home-essay event remains available on later evenings.
 - C2-60 resolves Saturday 27 June morning at the Shetty home. Isha and Deepa are both on their established schedules; the four design-feedback outcomes remain Isha's decision, with no chemistry or academic outcome added.
 - C2-53 resolves through `getDevikaPersonalWorkBoundaryEvent` on Tuesday 23 June evening at Devika's home. It requires `met-devika` and her scheduled presence, uses the full personal work-boundary screenplay, and creates no relationship effect, client NPC or professional task. The legacy agreement/exception follow-ups remain separate and cannot occupy this Tuesday window.
 - C2-16 uses Basavaraj's existing tea-stall presence; no new character relationship record is introduced.
 - C2-24 keeps children unnamed; C2-25 does not turn absence into consent; C2-29 requires Ajji's presence; C2-36 does not assign Candy a volunteer or observer role.
 
-C2-54 resolves on Sunday 21 June afternoon at Kavya's Bakery. It uses Kavya's established all-days afternoon presence, sets the existing `visited-bakery` discovery flag and `bakery-talked-to-kavya` conversation flag only when absent, and adds no relationship system, job, purchase obligation or new customer. The previous ledger is superseded: **38/61 required entries are now recorded as runtime-connected; 23 remain**. This is a ledger count, not a claim of full Chapter Two integration or manual playability.
+C2-54 resolves on Sunday 21 June afternoon at Kavya's Bakery. It uses Kavya's established all-days afternoon presence, sets the existing `visited-bakery` discovery flag and `bakery-talked-to-kavya` conversation flag only when absent, and adds no relationship system, job, purchase obligation or new customer. The previous ledger is superseded: **39/61 required entries are now recorded as runtime-connected; 22 remain**. This is a ledger count, not a claim of full Chapter Two integration or manual playability.
 
 Verify game **#3756 passed** on exact head `354b3cf5b1b5814160223334dbe025538095090d`: **635/635 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3756](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52656077354).
 
@@ -327,7 +328,7 @@ Additional thematic parallels remain separate from the numbered mainline: `c2-ka
 
 ### Screenplay-only mainline candidates
 
-The remaining **23 required mainline entries** not yet connected to their dedicated numbered runtime scenes are C2-49–C2-50, C2-52, C2-57, C2-61, C2-64, C2-66–C2-77 and C2-79–C2-83. Some topics already have optional runtime arc counterparts under different event IDs and availability windows; see the crosswalk below. A related runtime event does not mean the screenplay scene has been integrated verbatim or become mandatory. Their date windows are intended production anchors, not proof that a player can currently encounter the numbered scene.
+The remaining **22 required mainline entries** not yet connected to their dedicated numbered runtime scenes are C2-49–C2-50, C2-52, C2-57, C2-64, C2-66–C2-77 and C2-79–C2-83. Some topics already have optional runtime arc counterparts under different event IDs and availability windows; see the crosswalk below. A related runtime event does not mean the screenplay scene has been integrated verbatim or become mandatory. Their date windows are intended production anchors, not proof that a player can currently encounter the numbered scene.
 
 C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-path morning segment. It now advances Kabir's model from the road-turn decision in C2-20 to a separate bus-stop/access decision; if C2-20 was missed, it gives only a brief recovery. It is not an additional mandatory stop.
 
@@ -695,7 +696,7 @@ C2-53 and C2-42 were reviewed against their existing character arcs. Both alread
 
 ## C2-62 and resident-scene expansion batch — 28 December 2026
 
-The scene map now contains **42 rows: 40 required normal-route entries plus two optional/alternate rows** (C2-28 morning and C2-41 alternate). C2-61 is a required screenplay scene even though its current runtime counterpart is optional. C2-62 is a required, self-contained family midpoint on Wednesday 24 June night, after C2-20; it adds no player choice and requires no optional scene. Five existing mainline scenes (C2-43, C2-47, C2-55, C2-58 and C2-60) also gained 1,635 words of unbranched character-led material.
+The scene map now contains **42 rows: 40 required normal-route entries plus two optional/alternate rows** (C2-28 morning and C2-41 alternate). C2-61 now has a dedicated required runtime event; the separate optional Meera photo-essay arc remains available on later home evenings. C2-62 is a required, self-contained family midpoint on Wednesday 24 June night, after C2-20; it adds no player choice and requires no optional scene. Five existing mainline scenes (C2-43, C2-47, C2-55, C2-58 and C2-60) also gained 1,635 words of unbranched character-led material.
 
 The full-section inventory increases by 3,417 words to **53,988** across the counted screenplay material; this is not a player-route length. The prior selected-path parser result predates this batch and the later dialogue consolidation, so no current shortest/representative/longest estimate is claimed here. The next route audit must count the 40 required route entries, choose one branch at each major decision, and exclude the three optional/alternate entries. The 72,000-word minimum remains unverified and must not be closed with optional encounters, chores or repeated shared-square explanations.
 
