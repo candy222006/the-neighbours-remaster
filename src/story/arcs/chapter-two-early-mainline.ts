@@ -149,7 +149,7 @@ export function getChapterTwoEarlyMainlineEvent(
         "**AJJA:** Sometimes. Then I take the other side. I don't need to invent a new life every Wednesday.",
         "He says the lake is not a place he has to show me. It is simply somewhere he goes. If I want to come again, I can. If I prefer another part of town, that is fine too.",
         "When we reach the gate, he checks the time and says he will read the newspaper before dinner. I have seen a small part of his routine, and he has let me join it without turning it into a special occasion."
-      ].join('\\n\\n'),
+      ].join('\n\n'),
       choices: continuation('Ajja says the walk can stay an ordinary part of his week. I can join him another time if I want to.', [])
     };
   }
