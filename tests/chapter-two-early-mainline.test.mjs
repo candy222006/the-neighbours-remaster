@@ -816,6 +816,8 @@ test("C2-36 leaves Candy an ordinary user rather than making him a trial organis
   assert.equal(event.requiresCharacterPresence, false);
   assert.match(event.text, /The notice describes tomorrow’s temporary trial/);
   assert.match(event.text, /I could try to explain what the residents should do with that comment, but I do not know enough/);
+  assert.match(event.text, /I sit again, this time leaving the bag beside my feet rather than across the bench/);
+  assert.match(event.text, /Ananya’s drawings made the trade-off visible; sitting and standing here lets me test it from inside/);
   assert.match(event.text, /I am here as an ordinary user, not an organiser or an assigned observer/);
   assert.equal(event.choices.length, 1);
   assert.equal(get("FRIDAY", "AFTERNOON", "square", ["c2-36-complete"], 3), null);
