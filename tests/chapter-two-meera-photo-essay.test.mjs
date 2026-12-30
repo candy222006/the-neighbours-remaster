@@ -114,6 +114,69 @@ test('Meera’s three sequence choices store separate memories and non-romantic 
   }
 });
 
+test('C2-47 preserves the full photo-consent scene, callback order and four distinct outcomes', async () => {
+  const arc = await loadModule('src/story/arcs/meera.ts');
+  const event = arc.getMeeraMainlineConsentEvent(
+    'FRIDAY', 'MORNING', 'green-path',
+    ['met-meera', 'c2-17-complete', 'c2-49-complete'], 3
+  );
+  assert.ok(event);
+  assert.equal(event.id, 'c2-47-meera-photo-consent');
+  assert.equal(event.speaker, 'Narration');
+  assert.equal(event.completeFlag, 'c2-47-complete');
+  assert.match(event.text, /One print shows the bench from the entrance/);
+  assert.match(event.text, /being in a public place means being available for use/);
+  assert.match(event.text, /consent after the fact can be awkward/);
+  assert.match(event.text, /You remember the empty-layout frame I took from the green path/);
+  assert.doesNotMatch(event.text, /I’ve been recording the temporary layout from the same viewpoints/);
+  assert.equal(event.choices.length, 4);
+  assert.deepEqual(event.choices.map(choice => choice.label), [
+    'Keep it in the private folder and use the empty-space photographs.',
+    'Crop the person out, then review the composition again.',
+    'Ask the person for permission if she naturally sees them again.',
+    'Leave the whole sequence unpublished until she is sure.'
+  ]);
+  assert.match(event.choices[0].response, /She marks the third print not for publication/);
+  assert.match(event.choices[1].response, /removes the part of the path that helps explain the route/);
+  assert.match(event.choices[2].response, /she will not search for the person/);
+  assert.match(event.choices[3].response, /publish a smaller, honest selection later/);
+  for (const choice of event.choices) {
+    assert.match(choice.response, /Keeping something and using it are different decisions/);
+    assert.match(choice.response, /I can say what the photograph shows/);
+    assert.match(choice.response, /Isha mentions|Meera says she may ask someone who thinks about page layout/);
+    assert.ok(choice.effects.some(effect => effect.flag === 'meera-arc-2-complete'));
+    assert.ok(choice.effects.some(effect => effect.flag === 'c2-47-consent-respected'));
+    assert.equal(choice.effects.some(effect => /resident.*(approval|consent)|blanket-consent/i.test(effect.flag ?? '')), false);
+  }
+});
+
+test('C2-47 uses one missed callback path and retains a privacy-first missed outcome', async () => {
+  const arc = await loadModule('src/story/arcs/meera.ts');
+  const missedC217 = arc.getMeeraMainlineConsentEvent('FRIDAY', 'MORNING', 'green-path', ['met-meera'], 3);
+  assert.match(missedC217.text, /I’ve been recording the temporary layout from the same viewpoints/);
+  assert.doesNotMatch(missedC217.text, /You remember the empty-layout frame I took from the green path/);
+  assert.match(missedC217.choices[0].response, /she may ask someone who thinks about page layout later/);
+  assert.doesNotMatch(missedC217.choices[0].response, /sent Isha a picture of the draft caption/);
+
+  const firstMeeting = arc.getMeeraMainlineConsentEvent('FRIDAY', 'MORNING', 'green-path', [], 3);
+  assert.match(firstMeeting.text, /I’m Meera\. I take photographs for work, mostly freelance/);
+  assert.ok(firstMeeting.choices[0].effects.some(effect => effect.flag === 'met-meera'));
+
+  assert.equal(arc.getMeeraMainlineConsentMissedEvent('FRIDAY', 'MORNING', 'home', [], 3), null);
+  const missed = arc.getMeeraMainlineConsentMissedEvent('FRIDAY', 'AFTERNOON', 'home', [], 3);
+  assert.ok(missed);
+  assert.equal(missed.id, 'c2-47-meera-photo-consent-missed');
+  assert.equal(missed.requiresCharacterPresence, false);
+  assert.equal(missed.completeFlag, 'c2-47-missed');
+  assert.match(missed.text, /cannot treat the missed conversation as permission/);
+  assert.ok(missed.choices[0].effects.some(effect => effect.flag === 'c2-47-private-folder'));
+  assert.ok(missed.choices[0].effects.some(effect => effect.flag === 'meera-arc-privacy-first'));
+  assert.ok(missed.choices[0].effects.some(effect => effect.flag === 'meera-arc-2-complete'));
+  assert.equal(missed.choices[0].effects.some(effect => effect.flag === 'c2-47-consent-respected'), false);
+  assert.equal(arc.getMeeraMainlineConsentMissedEvent('FRIDAY', 'AFTERNOON', 'home', ['c2-47-missed'], 3), null);
+  assert.equal(arc.getMeeraMainlineConsentMissedEvent('FRIDAY', 'AFTERNOON', 'home', ['c2-47-complete'], 3), null);
+});
+
 test('the integrated resolver preserves Meera’s existing arc priority and exposes the Chapter Two home scene', async () => {
   const arcs = await loadModuleGraph('src/story/arcs/index.ts');
   const keys = [
