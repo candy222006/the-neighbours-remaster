@@ -5961,7 +5961,17 @@ I put the phone down. The evening continues around me. I can be interested in wh
 
 The tea stall is quieter than it was when I first came here. The kettle is still working, but the chairs near the wall are mostly empty. Basavaraj is sitting with a glass of tea, his helmet on the chair beside him. An older man is reading the newspaper at the table near the window.
 
-Basavaraj looks up when I arrive.
+**If Candy missed C2-16:** Shankar looks up from the newspaper and gestures towards Basavaraj.
+
+**SHANKAR:** This is Basavaraj. He drives an auto around town.
+
+**BASAVARAJ:** I'm Basavaraj. We haven't properly met.
+
+He gives me a brief nod, then moves his helmet off the chair beside him.
+
+**BASAVARAJ:** Come, sit. The morning hasn't become too busy yet.
+
+**If Candy attended C2-16:** Basavaraj looks up when I arrive.
 
 **BASAVARAJ:** Come, sit. The morning hasn't become too busy yet.
 
