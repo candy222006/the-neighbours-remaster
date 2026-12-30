@@ -1118,3 +1118,14 @@ test("C2-79 group dialogue remains excluded while no adult neighbour is schedule
   const parser = readFileSync("scripts/count-chapter-two-route.mjs", "utf8");
   assert.ok(parser.includes("C2-79's three-neighbour café exchange is unreachable on the current schedule"));
 });
+
+test("C2-79 matrix and screenplay agree that the current route is Nikhil-only", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
+  const scene = sceneById(screenplay, "79");
+  assert.ok(scene.includes("The current playable route is therefore Candy's café visit with Nikhil"));
+  assert.ok(scene.includes("Do not add a one-off presence window or recurring group meeting"));
+  assert.ok(matrix.includes("| Sun 28 Jun, morning | C2-79 | Corner Café; Candy and Nikhil. Ananya, Meera and Devika are not scheduled there."));
+  assert.ok(matrix.includes("the conditional three-neighbour exchange is excluded from the current route and word count"));
+  assert.ok(!matrix.includes("requires a one-off café presence window for the three neighbours"));
+});
