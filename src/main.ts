@@ -5571,9 +5571,7 @@ function renderComputerHarbour(container: HTMLElement): void {
 
     const note = document.createElement('small');
     note.className = 'harbour-game-footnote';
-    note.textContent = surface === 'phone'
-      ? 'Your café business is shared with the computer version. Its cash and upgrades do not affect your neighbourhood wallet or story progress.'
-      : 'This is a self-contained computer game. Its business cash and upgrades do not affect your neighbourhood wallet or story progress.';
+    note.textContent = 'This is a self-contained computer app. Its business cash and upgrades do not affect your neighbourhood wallet or story progress.';
     dashboard.append(note);
   };
   render();
