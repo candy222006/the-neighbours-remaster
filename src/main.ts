@@ -27,7 +27,7 @@ import { canJoinAmbientConversation, resolveAmbientSocialConversation, resolveAm
 import { emptySocialMemoryState, normalizeSocialMemoryState, rememberSocialConversation, type SocialMemoryState } from './world/social-memory';
 import { emptyResidentActivityState, getLatestPublicResidentActivity, normalizeResidentActivityState, recordResidentActivityWindow, type ResidentActivityState } from './world/resident-activity-ledger';
 import { copyForwardSaveSlots, writeSaveSlot } from './world/save-slots';
-import { getPublicPlaceVisitCount, hasPublicPlaceReturnCallback, markPublicPlaceReturnCallback, recordPublicPlaceVisit, type PublicPlaceId } from './world/public-place-visits';
+import { getPublicPlaceVisitCount, hasPublicPlaceReturnCallback, markPublicPlaceReturnCallback, recordPublicPlaceVisit, retainPublicPlaceVisitFlags, type PublicPlaceId } from './world/public-place-visits';
 import { getPublicPlaceCrowdSummary } from './world/public-place-crowds';
 import { migrateAnanyaChapterFlags } from './story/arcs/ananya';
 import type { CharacterArcEvent } from './story/arcs/types';
@@ -2868,6 +2868,7 @@ function restoreSave(raw: string): boolean {
     const restoredFlagsWithRaviStoreStock = retainRaviStoreStockFlags(rawFlags, restoredFlags, restoredWorld.dayIndex);
     const restoredFlagsWithTeaStallStock = retainTeaStallStockFlags(rawFlags, restoredFlagsWithRaviStoreStock, restoredWorld.dayIndex);
     const restoredFlagsWithPlayerMessages = retainPlayerPhoneMessageFlags(rawFlags, restoredFlagsWithTeaStallStock);
+    const restoredFlagsWithPublicPlaceVisits = retainPublicPlaceVisitFlags(rawFlags, restoredFlagsWithPlayerMessages, restoredWorld.dayIndex);
     state = {
       version: 12,
       mode: candidate.mode === 'free-roam' ? 'free-roam' : 'story',
@@ -2930,7 +2931,7 @@ function restoreSave(raw: string): boolean {
         ajja: memoriesFor('ajja'),
         ajji: memoriesFor('ajji')
       },
-      flags: restoredFlagsWithPlayerMessages,
+      flags: restoredFlagsWithPublicPlaceVisits,
       neighbourHomeVisitNumbers: normalizeNeighbourHomeVisitNumbers(candidate.neighbourHomeVisitNumbers, restoredFlagsWithTeaStallStock)
     };
     const savedVisit = state.mode === 'free-roam' && restoredWorld.started
