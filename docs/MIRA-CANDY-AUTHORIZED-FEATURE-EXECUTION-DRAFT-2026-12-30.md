@@ -100,6 +100,14 @@ Evidence:
 - PR #404 merged as `93f09fb3838e4fc3f1da92720a4777c6665ab64f`; exact-head Verify run #3856 passed the full workflow.
 - No Android handset test or packaging is claimed.
 
+### Job 2 — Mobile game usability/depth: completed
+
+Tidebound Trail's touch controls now meet the 44px coarse-pointer target standard, including D-pad, stage, game-action, back and overlay buttons. Its held keyboard/touch input is cleared when the document becomes hidden, and the visibility listener is removed when a run stops. Desktop dimensions and the existing level, movement, dash, hazard, progression and save rules are unchanged.
+
+Evidence:
+- PR #406 merged as `6b11f503fd98c156a8d76578920173e75980f365`; exact-head Verify run #3881 passed the full workflow.
+- No Android handset test or packaging is claimed.
+
 ### Current next task
 
-Proceed to Job 2: inspect Last Stand and Tidebound Trail for concrete mobile usability/depth gaps in their existing loops, controls, progression and feedback. Select one evidence-backed gap, write a bounded implementation contract, and preserve desktop behaviour. Do not invent unrelated systems or add placeholder games.
+Proceed to Job 3: inspect computer game completeness across the existing Arcade and Harbour Days experience—game loops, desktop controls, progression, persistence and tests. Select one evidence-backed missing or incomplete player-facing capability, write a bounded implementation contract, and preserve the phone Games app and shared save behaviour. Do not add placeholder games or unrelated systems.
