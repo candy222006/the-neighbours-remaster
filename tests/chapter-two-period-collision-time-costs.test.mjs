@@ -52,3 +52,23 @@ test('same-period travel and non-advancing personal activities preserve the shar
     /export function travelToPlace\(state: WorldState, locationId: LocationId\): WorldState \{\s*return \{ \.\.\.state, locationId \};\s*\}/
   );
 });
+
+test('the dated route table lists non-time interactions before time-consuming scenes in shared periods', async () => {
+  const matrix = await read('docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md');
+  const route = matrix.slice(matrix.indexOf('## 2. Intended main-story sequence'));
+  const rows = route.split(/\r?\n/).filter(line => /^\| (Mon|Tue|Wed|Thu|Fri|Sat|Sun) \d{2} Jun/.test(line));
+  const indexOfScene = id => rows.findIndex(line => line.includes('| C2-' + id + ' |'));
+  const orderedBefore = [
+    ['75', '42'], ['74', '46'], ['55', '24'], ['69', '24'],
+    ['83', '20'], ['68', '22'], ['72', '26'], ['77', '47'],
+    ['57', '53'], ['81', '21'], ['78', '12'], ['73', '37']
+  ];
+  for (const [first, later] of orderedBefore) {
+    const firstIndex = indexOfScene(first);
+    const laterIndex = indexOfScene(later);
+    assert.ok(firstIndex >= 0, 'missing C2-' + first + ' from dated route');
+    assert.ok(laterIndex >= 0, 'missing C2-' + later + ' from dated route');
+    assert.ok(firstIndex < laterIndex,
+      'C2-' + first + ' must be listed before C2-' + later + ' so the shared period remains available');
+  }
+});
