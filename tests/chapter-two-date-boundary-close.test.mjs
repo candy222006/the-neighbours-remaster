@@ -483,3 +483,20 @@ test('C2-14 is a non-NPC, no-extra-time personal journal event', async () => {
   assert.match(main, /function openPersonalActivity\(event: PersonalActivityEvent, advanceTime = true\)/);
   assert.match(main, /state\.mode === 'free-roam' && advanceTime/);
 });
+
+test('the final-night family pause may be missed without blocking the date-boundary close', async () => {
+  const finalScene = await loadModuleGraph('src/story/chapter-two-final-scene.ts');
+  const close = await loadModuleGraph('src/story/chapter-two-close.ts');
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+
+  assert.equal(
+    finalScene.getChapterTwoFinalSceneEvent(20, 3, 'home', ['c2-82-missed']),
+    null,
+    'C2-84 must not appear when the required Sunday-night C2-82 family pause was missed'
+  );
+  assert.match(main, /state\.world\.dayIndex > 20[\s\S]*?c2-82-missed/);
+  assert.ok(
+    close.getChapterTwoCloseEvent(21, ['c2-82-missed']),
+    'C2-14 must still close Chapter Two on Monday when C2-82 and therefore C2-84 were missed'
+  );
+});
