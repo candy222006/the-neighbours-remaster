@@ -282,3 +282,31 @@ This owner clarification supersedes the earlier generic instruction above to hol
 **Task:** Add an integration regression proving festival attendance and choice flags survive the generic 500-flag save cap through the existing `retainFestivalActivityFlags()` restore path, and that unrelated non-festival flags are not misclassified.
 
 **Completion condition:** Tests exercise actual festival flags beyond the generic cap and confirm they remain in the restored flag set; exact-head full Verify passes. Only change runtime code if the regression exposes a real defect.
+
+
+### Job 9 — Phase 6 festival save-recovery verification: implementation complete, PR awaiting Avi's integration decision
+
+**Outcome**
+- Added regression coverage proving festival attendance and choice flags beyond the generic 500-flag window survive the existing `retainFestivalActivityFlags()` restore path.
+- Verified unrelated late flags are not accidentally classified as festival state.
+- Added a live `restoreSave()` source assertion for the festival retention helper.
+- No runtime code or creative festival data changed.
+
+**Evidence**
+- Draft PR #418: https://github.com/candy222006/the-neighbours-remaster/pull/418
+- Branch: `mira/phase6-festival-save-recovery-2026-12-30`
+- Exact head: `8cf1314f54bd5d6a3d32b3c21d1550b4bdf4dda4`
+- Exact-head Verify run #52778567609 passed: story graph lint, asset manifest, story/relationship validation, type-check, production build, and production-bundle leak check.
+- PR remains draft/open/unmerged. Avi retains merge approval.
+
+### Next technical deliverable — preserve outdoor observation flags through save retention
+
+**Phase:** 6 — persistent outdoor-world consequences and save recovery.
+
+**Target:** `src/world/outdoor-interactions.ts`, the `restoreSave()` retention pipeline in `src/main.ts`, `tests/outdoor-interactions.test.mjs`, and Phase 6 save-recovery tests.
+
+**Dependency/owner:** Mira-owned technical work; no Avi narrative or art dependency.
+
+**Task:** Add a bounded retention helper for the six known `outdoor-observation:v1:` flags and integrate it into save restoration. Preserve valid known observations beyond the generic 500-flag cap; discard unknown or malformed observation flags.
+
+**Completion condition:** Regression tests place valid observations after 500 unrelated flags, verify all six known observation flags survive, reject unknown locations, and prove the live restore path calls the helper. Exact-head full Verify passes.
