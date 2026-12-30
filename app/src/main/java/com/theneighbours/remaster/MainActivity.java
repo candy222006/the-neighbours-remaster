@@ -27,10 +27,9 @@ import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.core.content.FileProvider;
-import androidx.core.graphics.Insets;
-import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
+import androidx.core.view.WindowInsetsControllerCompat;
 import androidx.webkit.WebViewAssetLoader;
 import androidx.webkit.WebViewClientCompat;
 
@@ -64,13 +63,13 @@ public final class MainActivity extends Activity {
 
         container = new FrameLayout(this);
         container.setFocusableInTouchMode(true);
-        ViewCompat.setOnApplyWindowInsetsListener(container, (view, windowInsets) -> {
-            Insets safe = windowInsets.getInsets(
-                    WindowInsetsCompat.Type.systemBars()
-                            | WindowInsetsCompat.Type.displayCutout());
-            view.setPadding(safe.left, safe.top, safe.right, safe.bottom);
-            return WindowInsetsCompat.CONSUMED;
-        });
+        container.setBackgroundColor(Color.rgb(16, 24, 19));
+        if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.P) {
+            android.view.WindowManager.LayoutParams windowAttributes = getWindow().getAttributes();
+            windowAttributes.layoutInDisplayCutoutMode =
+                    android.view.WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES;
+            getWindow().setAttributes(windowAttributes);
+        }
 
         WebViewAssetLoader assetLoader = new WebViewAssetLoader.Builder()
                 .addPathHandler("/assets/", new WebViewAssetLoader.AssetsPathHandler(this))
@@ -133,9 +132,23 @@ public final class MainActivity extends Activity {
         container.addView(editorButton, editParams);
 
         setContentView(container);
-        ViewCompat.requestApplyInsets(container);
         applyOrientation();
+        hideSystemBars();
         webView.loadUrl(START_URL);
+    }
+
+    private void hideSystemBars() {
+        WindowInsetsControllerCompat controller =
+                WindowCompat.getInsetsController(getWindow(), getWindow().getDecorView());
+        controller.setSystemBarsBehavior(
+                WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE);
+        controller.hide(WindowInsetsCompat.Type.systemBars());
+    }
+
+    @Override
+    public void onWindowFocusChanged(boolean hasFocus) {
+        super.onWindowFocusChanged(hasFocus);
+        if (hasFocus) hideSystemBars();
     }
 
     private int dp(float value) {
@@ -429,6 +442,7 @@ public final class MainActivity extends Activity {
 
     @Override protected void onResume() {
         super.onResume();
+        hideSystemBars();
         if (webView != null) { webView.resumeTimers(); webView.onResume(); }
     }
 
