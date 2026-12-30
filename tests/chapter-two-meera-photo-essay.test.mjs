@@ -223,3 +223,16 @@ test('C2-61 is distinct from Meera’s existing Chapter Two photo-essay arc', as
   assert.notEqual(separateArc.completeFlag, personalEssay.completeFlag,
     'the two photo-essay threads must not share or substitute completion flags');
 });
+
+
+test('the integrated resolver presents C2-61 before Meera’s separate photo-essay arc', async () => {
+  const arcs = await loadModuleGraph('src/story/arcs/index.ts');
+  const keys = ['ananya', 'meera', 'devika', 'isha-shetty', 'kabir-shetty', 'kiran-shetty', 'deepa-shetty', 'rohan-nayak', 'tara-nayak', 'sandeep-nayak', 'kavitha-nayak', 'lakshmi', 'raghav', 'nandini', 'arjun', 'ajja', 'ajji'];
+  const zero = { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 };
+  const relationships = Object.fromEntries(keys.map(key => [key, { ...zero }]));
+  const first = arcs.getCharacterArcEvent('WEDNESDAY', 'EVENING', 'meera-home', ['met-meera'], relationships, 2);
+  assert.equal(first?.id, 'c2-61-meera-personal-photo-essay');
+  const afterC261 = arcs.getCharacterArcEvent('WEDNESDAY', 'EVENING', 'meera-home', ['met-meera', 'c2-61-complete'], relationships, 2);
+  assert.equal(afterC261?.id, 'c2-meera-photo-essay',
+    'the distinct existing Meera arc becomes available after the dedicated C2-61 scene completes');
+});
