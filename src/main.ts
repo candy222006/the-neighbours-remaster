@@ -7515,7 +7515,8 @@ $('#return-title-button').addEventListener('click', () => {
 $('#continue-button').addEventListener('click', () => begin(true));
 $('#next-button').addEventListener('click', advance);
 $('.stage').addEventListener('click', (event) => {
-  if (state.mode !== 'story' || $('#dialogue-wrap').hidden || !$('#title-screen').hidden) return;
+  if (state.mode !== 'story' || $('#dialogue-wrap').hidden || !$('#title-screen').hidden || activeCutscene) return;
+  if (document.querySelector('.modal:not([hidden])')) return;
   const target = event.target;
   if (!(target instanceof Element)) return;
   // Buttons and other controls keep their own actions (choices, scene hotspots, menus, etc.).
