@@ -57,6 +57,32 @@ test("C2-23 is a Tuesday-afternoon Candy-only observation after the rain", () =>
   assert.equal(get("TUESDAY", "AFTERNOON", "square", [], 3), null);
 });
 
+
+test("C2-54 connects Kavya's Sunday bakery scene and records only existing discovery/conversation flags", async () => {
+  const world = await loadWorldModule();
+  const people = world.peopleAt("SUNDAY", "AFTERNOON", "bakery", [], 10);
+  assert.ok(people.some(person => person.id === "kavya-baker" && person.status === "around"));
+  const event = get("SUNDAY", "AFTERNOON", "bakery", [], 2);
+  assert.equal(event.id, "c2-54-kavya-bakery-afternoon");
+  assert.equal(event.character, "candy");
+  assert.equal(event.locationId, "bakery");
+  assert.equal(event.completeFlag, "c2-54-complete");
+  assert.equal(event.advancesTime, false);
+  assert.match(event.text, /The last tray isn't the last batch/);
+  assert.match(event.text, /I'm Kavya, by the way/);
+  assert.match(event.text, /The rain doesn't change the recipe/);
+  assert.match(event.text, /A recipe helps me repeat something/);
+  assert.equal(event.choices.length, 1);
+  assert.deepEqual(event.choices[0].effects.map(effect => effect.flag), ["visited-bakery", "bakery-talked-to-kavya"]);
+  const known = get("SUNDAY", "AFTERNOON", "bakery", ["visited-bakery", "bakery-talked-to-kavya"], 2);
+  assert.equal(known.id, "c2-54-kavya-bakery-afternoon");
+  assert.doesNotMatch(known.text, /I'm Kavya, by the way/);
+  assert.deepEqual(known.choices[0].effects, []);
+  assert.equal(get("SUNDAY", "AFTERNOON", "bakery", ["c2-54-complete"], 2), null);
+  assert.equal(get("SUNDAY", "AFTERNOON", "bakery", [], 3), null);
+  assert.equal(get("SUNDAY", "AFTERNOON", "market", [], 2), null);
+});
+
 test("C2-49 connects Isha's private design exercise without creating an assignment", async () => {
   const world = await loadWorldModule();
   const people = world.peopleAt("THURSDAY", "AFTERNOON", "shetty-home", [], 10);
