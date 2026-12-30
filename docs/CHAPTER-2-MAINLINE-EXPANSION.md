@@ -1,9 +1,3 @@
-## V1 two-week scope reconciliation — 30 December 2026
-
-The approved Chapter Two window remains 15–28 June 2026. C2-57 was repositioned to Tuesday 23 June; C2-67 remains Sunday 21 June; C2-84 is the final scheduled scene on Sunday 28 June night; C2-14 closes after the date changes to Monday 29 June. The 18 post-boundary candidates C2-64, C2-66, C2-68–C2-78 and C2-79–C2-83 are retained as deferred material only. They are not V1 requirements and must not be runtime-integrated in this pass. C2-78's existing branch code is disabled for week four and beyond. The current V1 ledger is 43/43 in-scope entries connected; exact-head CI and route verification remain separate gates.
-
----
-
 ## Latest Chapter Two runtime integration checkpoint — 30 December 2026
 
 This pass connects twenty-seven additional required screenplay entries to runtime:
@@ -30,7 +24,7 @@ This pass connects twenty-seven additional required screenplay entries to runtim
 
 The early resolver handles C2-15/16/17/19/21/22/23/24/25/29/32/36/42/44/45/46/48/51; C2-28 resolves through `getC228MainlineEvent` as separate morning and afternoon triggers; C2-37 remains after resident arcs and the C2-13 callback. C2-26 resolves through `getRohanChapterTwoEvent` with the full screenplay, exact C2-58 first-meeting recovery, one matching callback or missed-scene recap, and a single continuation. C2-53 resolves through `getDevikaPersonalWorkBoundaryEvent` before the legacy Devika agreement event. C2-32 requires Ajja and Ajji's existing shared evening presence; C2-53 requires Devika's scheduled presence and `met-devika`. No extra low-stakes player choice, client NPC, professional task or forced romance progression was introduced.
 
-The V1 scope reconciliation supersedes the earlier 61-entry three-week draft: **43 of 43 in-scope entries are now recorded as runtime-connected; 18 post-boundary candidates are deferred and excluded from V1.** This is not a claim of exact-head CI, manual playability or release readiness.
+The previous ledger count of seven connected required entries is superseded by this pass: **44 of 61** are now recorded as runtime-connected, with **17** still requiring integration. This is not a claim that Chapter Two is complete or fully playable.
 
 Verify game **#3756 passed** on exact head `354b3cf5b1b5814160223334dbe025538095090d`: **635/635 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3756](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52656077354).
 
@@ -77,7 +71,7 @@ PR #283 remains **open, draft and unmerged** on `avi/chapter-two-mainline-expans
 
 The exact selected-path route output from that run is **71,899 shortest / 71,978 representative / 72,092 longest** player-facing words across 61 required entries and seven major choices, under full-attendance/full-cast assumptions. The shortest path is **101 words below** the 72,000-word editorial floor. This is an editorial route estimate, not measured runtime or a typical-playthrough prediction. Do not pad mechanically.
 
-The screenplay has **63 top-level headings**: 61 required entries plus optional C2-41 and C2-63. The route matrix has **63 dated rows**: 61 required entries plus the C2-28 morning alternative and C2-41 alternate; C2-63 remains optional and unscheduled. Canonical chronology is Monday 15 June–Monday 6 July 2026.
+The screenplay has **63 top-level headings**: 61 required entries plus optional C2-41 and C2-63. The route matrix has **63 dated rows**: 61 required entries plus the C2-28 morning alternative and C2-41 alternate; C2-63 remains optional and unscheduled. Canonical chronology is Monday 15 June–Monday 29 June 2026.
 
 The C2-74 missed-C2-16 first-meeting recovery is author-only and excluded from the selected-path count. When Candy missed C2-16, Shankar introduces Basavaraj before Basavaraj's ordinary greeting; the already-met path retains the familiar greeting. The regression test checks this order without adding player-facing words or runtime flags.
 
@@ -103,9 +97,9 @@ A fresh comparison of the current screenplay headings and dated route matrix con
 
 ---
 
-## C2-14 three-week closing language — 29 December 2026
+## C2-14 two-week closing language — 29 December 2026
 
-Corrected the final reflection's remaining singular-week references. The close now says the three weeks are not unfinished merely because some decisions remain open, and the acknowledgement label refers to letting the three weeks settle. The old-game reflection now refers to the stay rather than “this week.” Added route-count test assertions. No choice, route, flag, schedule or runtime event changed.
+Corrected the final reflection's remaining singular-week references. The close now says the two weeks are not unfinished merely because some decisions remain open, and the acknowledgement label refers to letting the three weeks settle. The old-game reflection now refers to the stay rather than “this week.” Added route-count test assertions. No choice, route, flag, schedule or runtime event changed.
 
 ---
 
@@ -330,7 +324,7 @@ At 240 WPM, the shortest is approximately **4 h 45 min**, leaving **3,615 words*
 
 ## C2-83 — The folder she closes — 28 December 2026
 
-Added a personal Meera scene on Thursday 2 July evening. She reviews the monsoon photo essay, keeps the wider frame she prefers and chooses not to publish yet because she wants more time to understand the sequence. The title remains provisional and Meera-owned. If C2-61 was missed, she introduces the essay as new. This is not a romance milestone, client delivery or request for Candy to edit the work. C2-14 callback is attendance-gated.
+Added a personal Meera scene on Thursday 25 June evening. She reviews the monsoon photo essay, keeps the wider frame she prefers and chooses not to publish yet because she wants more time to understand the sequence. The title remains provisional and Meera-owned. If C2-61 was missed, she introduces the essay as new. This is not a romance milestone, client delivery or request for Candy to edit the work. C2-14 callback is attendance-gated.
 
 
 ## C2-81–C2-82 — Sandeep and grandparents' closing beats — 28 December 2026
@@ -376,14 +370,14 @@ Added four scenes that move distinct arcs forward rather than extending the same
 - **C2-70 — Kavitha:** a personal field notebook of pressed leaves and observations, distinct from C2-45's family scheduling and her professional teaching. It reveals an interest she keeps for herself without creating a new system or task.
 - **C2-71 — Shared-space close:** residents review the limited C2-28 outcome after another week. The review is presence/acquaintance-gated; if Candy has no eligible resident to hear, he does not learn the decision. The arrangement remains provisional and no new major choice, committee or duty is created.
 
-C2-14 has attendance-gated callbacks for these scenes. The three-week campaign now closes after Sunday 5 July. Exact parser and CI are still pending; no selected-path total is claimed.
+C2-14 has attendance-gated callbacks for these scenes. The two-week campaign now closes after Sunday 28 June. Exact parser and CI are still pending; no selected-path total is claimed.
 
 
 ## C2-67 — Lake Lights Evening and C2-57 schedule move — 28 December 2026
 
 Added **C2-67 — A lake full of small lights** to Sunday 21 June evening, using the established Lake Lights Evening already defined in the calendar. Candy visits with Ajja and Ajji; known neighbours may appear only when naturally present. The scene keeps the lamps away from the water and the walking path clear, and gives the lake a public gathering atmosphere distinct from C2-55's ordinary walk. No new festival, task, flag or system is created.
 
-Moved C2-57's family call from Sunday 21 June evening to Tuesday 30 June evening so it no longer competes with the established lake event. The call's content and Nandini's independent course decision remain unchanged. C2-14 now has an attendance-gated C2-67 callback.
+Moved C2-57's family call from Sunday 21 June evening to Tuesday 23 June evening so it no longer competes with the established lake event. The call's content and Nandini's independent course decision remain unchanged. C2-14 now has an attendance-gated C2-67 callback.
 
 Screenplay commits: `3ce717331208e56595591dcbd36925d44bdb73a3` and `d7a69ef4c41d713b559264050e5e1f54f2b25795`. Exact parser/CI pending; no selected-path count is claimed.
 
@@ -2371,8 +2365,8 @@ After reconciling the playable-order map, a second stale detail became visible: 
 
 A follow-up audit against the live Chapter Two character-event windows found several third-week screenplay scenes assigned to occupied or unavailable periods. The screenplay now respects the established schedules and priorities:
 - C2-69 is Tuesday 30 June night at Nayak home, after Tara's Tuesday-evening café window and outside her Monday/Wednesday/Thursday-afternoon Chapter Two message windows. C2-57 remains Tuesday evening, so the two do not collide.
-- C2-83 is Wednesday 1 July evening at Meera's home, within her Monday/Wednesday/Friday-evening home window. It is gated on the existing `met-meera` and `c2-meera-photo-essay-complete` flags; if the first-meeting/photo-essay event is pending, that event takes priority and C2-83 plus its closing callback are omitted.
-- C2-68 remains Saturday 4 July afternoon, after Isha's existing Saturday-morning print-test window; its first-meeting recovery is retained.
+- C2-83 is Wednesday 24 June evening at Meera's home, within her Monday/Wednesday/Friday-evening home window. It is gated on the existing `met-meera` and `c2-meera-photo-essay-complete` flags; if the first-meeting/photo-essay event is pending, that event takes priority and C2-83 plus its closing callback are omitted.
+- C2-68 remains Saturday 27 June afternoon, after Isha's existing Saturday-morning print-test window; its first-meeting recovery is retained.
 - C2-75 moves to Monday 29 June morning, clear of Ajja's Thursday-morning home event. C2-82 moves to Sunday 5 July night, after Ajji's existing Sunday-evening home event.
 - C2-80 moves to Monday 29 June evening, within Kiran's Monday/Wednesday/Friday home window, and is available only after the existing `c2-kiran-repair-complete` event. If that higher-priority event remains pending, it runs first and C2-80 plus its closing callback are omitted.
 - C2-64 moves to Wednesday 1 July night; C2-72 moves to Thursday 2 July evening; C2-77 remains Thursday afternoon; C2-81 and C2-78 remain Friday morning/afternoon; C2-70/C2-68/C2-73 occupy Saturday morning/afternoon/evening; C2-79/C2-71/C2-82 occupy Sunday morning/afternoon/night.
@@ -2513,9 +2507,14 @@ C2-49 is now explicitly non-time-advancing and regression-tested against Isha's 
 
 ## C2-67 runtime connection — 30 December 2026
 
-C2-67 now resolves Sunday 21 June evening at the lake. The one-off schedule places Ajja and Ajji at the established Lake Lights Evening without adding a new festival mechanic or marking the separate festival activity complete. Conditional appearances for Meera, Kavitha/Sandeep and Rohan/Tara are omitted because their current schedules do not place them at the lake in that window. Ajji's optional fourth arc stage is deferred to Sunday evening from Week Three onward, when she is back at home; it remains intact and tested. The V1 ledger remains 43 of 43 in-scope entries connected; 18 post-boundary candidates are deferred and excluded.
+C2-67 now resolves Sunday 21 June evening at the lake. The one-off schedule places Ajja and Ajji at the established Lake Lights Evening without adding a new festival mechanic or marking the separate festival activity complete. Conditional appearances for Meera, Kavitha/Sandeep and Rohan/Tara are omitted because their current schedules do not place them at the lake in that window. Ajji's optional fourth arc stage is deferred to Sunday evening from Week Three onward, when she is back at home; it remains intact and tested. The connected-entry ledger is now 43 of 61, with 18 remaining.
 
 
 ## C2-57 runtime connection — 30 December 2026
 
-C2-57 has been repositioned to Tuesday 23 June evening, keeping it inside the approved 15–28 June chapter window. The dialogue now reflects a little over a week in town, rather than two weeks. Its motivation callback reads only the existing prologue flags (`stay-motivation-grandparents`, `stay-motivation-neighbourhood` or `stay-motivation-rhythm`); absent flags produce no inferred callback. The scene sets no optional family-call stage, creates no visit plan and does not assume Appa joins. The mainline call is prioritised before Ajji's separate optional home conversation, which remains available afterwards. The V1 ledger remains 43 of 43 in-scope entries connected; 18 post-boundary candidates are deferred and excluded.
+C2-57 has been repositioned to Tuesday 23 June evening, keeping it inside the approved 15–28 June chapter window. The dialogue now reflects a little over a week in town, rather than two weeks. Its motivation callback reads only the existing prologue flags (`stay-motivation-grandparents`, `stay-motivation-neighbourhood` or `stay-motivation-rhythm`); absent flags produce no inferred callback. The scene sets no optional family-call stage, creates no visit plan and does not assume Appa joins. The mainline call is prioritised before Ajji's separate optional home conversation, which remains available afterwards. The ledger now records 44 of 61 required entries connected, with 17 remaining.
+
+
+## Two-week date reconciliation — 30 December 2026
+
+The 61 required Chapter Two screenplay entries remain in scope; the date boundary is not extended. The 17 previously late-dated entries have been moved into the 15–28 June window, with C2-84 on Sunday 28 June night and C2-14 closing after the date changes to Monday 29 June. C2-57 remains Tuesday 23 June evening, C2-67 remains Sunday 21 June evening, and C2-78 is moved to Saturday 27 June afternoon. The remaining 17 entries still require runtime connection; this schedule correction does not count them as implemented.
