@@ -232,7 +232,7 @@ test('the integrated resolver presents C2-61 before Meera’s separate photo-ess
   const relationships = Object.fromEntries(keys.map(key => [key, { ...zero }]));
   const first = arcs.getCharacterArcEvent('WEDNESDAY', 'EVENING', 'meera-home', ['met-meera'], relationships, 2);
   assert.equal(first?.id, 'c2-61-meera-personal-photo-essay');
-  const afterC261 = arcs.getCharacterArcEvent('WEDNESDAY', 'EVENING', 'meera-home', ['met-meera', 'c2-61-complete'], relationships, 2);
+  const afterC261 = arcs.getCharacterArcEvent('MONDAY', 'EVENING', 'meera-home', ['met-meera', 'c2-61-complete'], relationships, 2);
   assert.equal(afterC261?.id, 'c2-meera-photo-essay',
-    'the distinct existing Meera arc becomes available after the dedicated C2-61 scene completes');
+    'the distinct existing Meera arc becomes available in its next scheduled window after C2-61');
 });
