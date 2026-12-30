@@ -7028,6 +7028,8 @@ If I attended C2-61, I remember Meera's provisional working title, *Between show
 
 If Devika's boundary or agreement work was part of my time here, I remember the difference between explaining a rule and deciding it for someone else. A shared arrangement only works when the people living with it have a say.
 
+**C2-14 Ananya design-arc callback — include only if Candy has met Ananya and one of `ananya-arc-1-complete`, `ananya-arc-crossed-boundary` or `ananya-arc-complete` is present; otherwise omit this paragraph:**
+
 If Ananya's design work was part of my time here, her sketches have made me look at the square as a place people actually move through and use, not just a shape that looks good on paper.
 
 **C2-57 family-call callback — include only if Candy attended C2-57; otherwise omit this paragraph:**
