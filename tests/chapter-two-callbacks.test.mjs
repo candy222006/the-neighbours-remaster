@@ -139,6 +139,11 @@ test('the integrated resolver exposes a callback only after the existing arc has
   ];
   const event = arcs.getCharacterArcEvent('SATURDAY', 'EVENING', 'square', flags, relationships, 3);
   assert.equal(event.id, 'c2-13-tara');
+
+  const afterCallback = arcs.getCharacterArcEvent(
+    'SATURDAY', 'EVENING', 'square', [...flags, 'c2-13-tara-complete'], relationships, 3
+  );
+  assert.equal(afterCallback.id, 'c2-37-hour-after-first-try');
 });
 
 
