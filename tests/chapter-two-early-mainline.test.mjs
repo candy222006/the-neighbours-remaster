@@ -437,7 +437,7 @@ test("C2-49 connects Isha's private design exercise without creating an assignme
   assert.match(firstMeeting.text, /Test with someone who has not seen the draft/);
   assert.equal(firstMeeting.choices.length, 1);
   assert.equal(firstMeeting.choices[0].label, "Continue");
-  assert.ok(firstMeeting.choices[0].effects.some(effect => effect.flag === "met-isha"));
+  assert.ok(firstMeeting.choices[0].effects.some(effect => effect.character === "isha-shetty" && effect.flag === "met-isha"));
 
   const known = get("THURSDAY", "AFTERNOON", "shetty-home", ["met-isha"], 2);
   assert.doesNotMatch(known.text, /I’m Isha\. I live here with my parents/);
