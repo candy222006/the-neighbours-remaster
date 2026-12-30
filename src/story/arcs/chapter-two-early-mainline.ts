@@ -1,0 +1,180 @@
+import type { LocationId } from '../types';
+import type { WorldDay, WorldPeriod } from '../../world/daily-loop';
+import type { CharacterArcEvent } from './types';
+
+function has(flags: string[], flag: string): boolean {
+  return flags.includes(flag);
+}
+
+function continuation(response: string, effects: CharacterArcEvent['choices'][number]['effects'] = []) {
+  return [{ label: 'Continue', response, effects }];
+}
+
+/**
+ * Early Chapter Two screenplay scenes that need their own scheduled runtime
+ * beats. These are linear continuations, not additional player-facing choices.
+ */
+export function getChapterTwoEarlyMainlineEvent(
+  day: WorldDay,
+  period: WorldPeriod,
+  locationId: LocationId,
+  flags: string[],
+  week = 1
+): CharacterArcEvent | null {
+  if (week !== 2 || period !== 'MORNING') return null;
+
+  if (day === 'MONDAY' && locationId === 'home' && !has(flags, 'c2-15-complete')) {
+    return {
+      id: 'c2-15-ajjas-morning-observation',
+      character: 'ajja',
+      speaker: 'Ajja',
+      title: 'The hour before the square fills',
+      locationId: 'home',
+      completeFlag: 'c2-15-complete',
+      requiresCharacterPresence: true,
+      text: [
+        'I leave the house after breakfast, when the lane has started to wake properly but the heat has not settled over it yet. A scooter passes the gate. Somewhere behind one of the compound walls, a pressure cooker releases a short hiss. The square is quiet enough that I can hear the leaves moving above the bench.',
+        'The bench is mostly in shade. From where I stand, the path beside it looks wide enough for someone to pass without slowing down. The open patch near the low wall is empty. A paper cup has been left near the base of the tree, and a thin line of water from somebody’s watering can darkens the edge of the paving.',
+        'I sit for a minute, not because I need the bench but because I want to see what the place looks like when nobody is using it. A little later, a woman carrying two full shopping bags slows beside a cyclist who has stopped near the bend. She shifts one bag and takes the narrow strip beside the bench. The bag brushes the edge. She turns her shoulder slightly, gets through and continues towards the lane.',
+        'Nothing dramatic happens. Nobody argues. The cyclist moves on a moment later. The square becomes quiet again.',
+        'A man comes from the lane and sits on the bench. He leaves enough room for someone to pass, but his bag rests near the edge. A woman approaches carrying a folded umbrella. She waits until he lifts the bag onto his lap, then walks through without changing direction. A child later runs across the open patch and stops near the tree. The same place has felt narrow to one person, comfortable to another and irrelevant to someone who only crossed the open patch.',
+        'I cannot tell whether the woman with the shopping bags found the detour irritating, whether she takes that route every day, or whether the cyclist happened to stop in an awkward place. I do not know if the bench made the path difficult or if the timing did. I have watched two people use the same space in different ways; I have not proved that the bench always blocks the route.',
+        'At home, Ajja is in his usual chair with the newspaper open. He has not been to the square this morning; he is keeping an eye on the lane from the veranda between pages.',
+        '**AJJA:** You saw one person having to change direction?',
+        'I describe the shopping bags, the cyclist and the narrow space beside the bench. I tell him the path looked wide when I first arrived.',
+        '**AJJA:** And then it wasn’t wide enough for the two of them at the same time.',
+        'He asks whether the woman had to stop completely. I say she slowed down, moved a bag and went around.',
+        '**AJJA:** All right. That is more useful than saying she couldn’t pass. She did pass. She also had to adjust.',
+        'He asks if I think the bench should move. I have not thought far enough ahead to know.',
+        '**AJJA:** I use it sometimes after my walk. I like being able to sit where I can see the lane. But I don’t want my morning convenience to become everybody else’s rule.',
+        'He usually sees the square before it fills. He goes out when the air is cooler and returns before the school traffic becomes busy. The people who use the square later may have a different experience. He does not want to speak for them, and he does not want me to turn one observation into a verdict.',
+        '**AJJA:** If you had seen the same thing three mornings in a row, that would be three observations. Still not a final answer, but at least you would know it wasn’t only one awkward moment.',
+        'He admits that he likes the bench and that his own preference can colour what he notices. If someone sits comfortably, he remembers that; if somebody has to move around it, he might decide they were in a hurry. He is still going to use the bench, but he is willing to describe his own routine rather than speak for everyone.',
+        'He remembers taking me to the lake when I was younger. I remember the birds, but not the pauses between one place and the next. He remembers waiting while I watched them cross the water. Neither version has to replace the other.',
+        '**AJJA:** I remember what I saw. You don’t have to remember it the same way.',
+        'I tell him I still do not know whether the awkward moment happens often or whether the cyclist simply stopped in an inconvenient place. He nods. The uncertainty is part of what I need to remember, not a reason to invent an answer.',
+        '**CANDY:** Would you want the residents to check the same spot at a busier hour?',
+        '**AJJA:** Yes. We shouldn’t decide from the quiet hour alone. But I won’t turn my walk into an inspection. If I happen to pass later, I may notice something. Someone who uses the square at that hour may have a better view than I do.',
+        'He says the two accounts can both be true. The man could sit comfortably, and the woman could still have to change direction when the path narrowed. One awkward moment does not prove the whole arrangement has failed; one comfortable moment does not prove it works for everyone.',
+        '**CANDY:** Would you miss the bench if it moved?',
+        '**AJJA:** A little. I like the shade there after my walk, but I could find another place to sit.',
+        'He says that if a resident asks, he will describe where he uses the bench, not where it should go. The residents can listen to different accounts without making one cancel the other. I tell him I am not sure I have enough experience to offer an opinion yet.',
+        '**AJJA:** That’s all right. You don’t have to have an opinion about every corner just because you’re staying here.',
+        'He asks whether I want to join him on another lake walk. He usually goes Monday, Wednesday, Friday and Sunday afternoons, but he will not wait at the door if I have other plans.',
+        '**AJJA:** We can walk without discussing the square, you know.',
+        'I say that sounds possible.',
+        '**AJJA:** Good. I was beginning to think every conversation this week would be about that bench.',
+        'The lane has grown louder by the time I step into the veranda. The observation remains small. It has not become a complaint, a measurement or a decision. It gives the residents a reason to look again, and gives me a first glimpse of how differently a familiar place can be experienced.'
+      ].join('\n\n'),
+      choices: continuation('I leave the observation as it is: useful, limited and not a verdict. Ajja’s preference for the bench remains his own, and his lake walk invitation stays open.')
+    };
+  }
+
+  if (day === 'WEDNESDAY' && locationId === 'green-path' && !has(flags, 'c2-17-complete')) {
+    const firstMeeting = !has(flags, 'met-meera');
+    const introduction = firstMeeting
+      ? '**MEERA:** I’m Meera. I take photographs for work, mostly freelance. You’re staying with Srinivasa uncle, right? I have seen you around, but we haven’t properly met.'
+      : '**MEERA:** You came back to the green path. Either you like the shade or you’re beginning to suspect this is where the interesting things happen.';
+    const meetingEffects = firstMeeting
+      ? [{ character: 'meera' as const, changes: { familiarity: 1, respect: 1 }, memory: 'Candy met Meera on the green path while she was considering how to document the shared square without turning people into unasked-for subjects.', flag: 'met-meera' }]
+      : [];
+
+    return {
+      id: 'c2-17-meera-photograph-can-wait',
+      character: 'meera',
+      speaker: 'Meera',
+      title: 'A photograph can wait',
+      locationId: 'green-path',
+      completeFlag: 'c2-17-complete',
+      requiresCharacterPresence: true,
+      text: [
+        'The green path is cooler than the lane. The trees hold the morning shade close to the ground, and a narrow line of rainwater runs through the channel beside the wall. A bicycle leans near the bend.',
+        'I notice a camera before I notice the person holding it. Meera stands just beyond the tree’s shade with the camera lowered in one hand. The lens cap is still on. She has chosen a place where she can see the bench and most of the walking path without standing in anyone’s way. She is looking at the space, not through the viewfinder.',
+        introduction,
+        'She gestures towards the path. “I was going to take a photograph of the layout. I haven’t decided whether I should.” She turns the camera screen towards me. Two pictures are visible. The first is an empty view of the bench and path, taken earlier in the morning. The second includes a person crossing near the edge of the frame. Their face is not clear, but their presence changes the feeling of the image.',
+        '**MEERA:** The first one shows where things were. The second one looks more like the place feels when people are here. But I don’t know whether that person would want to become part of my picture.',
+        'She is not asking whether the person supports the temporary trial. Those are different questions. Someone might agree with the bench arrangement and still not want to be photographed. Someone might agree to a photograph and still dislike the arrangement.',
+        '**MEERA:** Ayyo, I don’t want the picture to answer a question nobody asked the person in it.',
+        'I ask whether she could simply photograph the space when it is empty.',
+        '**MEERA:** Yes. But then I have to be honest about what the picture shows. An empty square at one moment doesn’t mean nobody uses it. It means I took the picture when nobody happened to be in that part of the frame.',
+        'She says the residents want a small record of how the shared space looks during the trial, especially if the bench or the open patch changes. It is not a formal report and it is not a vote. Meera offered to take a few consistent photographs because she already carries a camera and knows how to keep the viewpoint steady.',
+        'She lifts the camera again, but does not take another picture. Instead, she shifts half a step to the left and studies the screen. A bright patch of water near the wall catches the light and pulls attention away from the bench. From this angle, the path looks wider than it did a moment ago. She moves back to the original position.',
+        '**CANDY:** You’re checking the frame even though you already know where you want to stand.',
+        '**MEERA:** The place is the same. The picture isn’t. A little change in light can make one thing look more important than it is.',
+        'She says that keeping a viewpoint steady does not mean pretending the conditions are identical. The weather, shade and people will change. The useful comparison is that the camera is looking from the same place, so those changes can be seen rather than hidden.',
+        '**MEERA:** A cleaner picture isn’t always a clearer one.',
+        'She points to the line where the paving meets the green strip. It is not the most attractive part of the frame, but it helps show where the walking route begins. If she crops it out, the bench becomes more prominent and the space looks simpler than it is. She keeps the wider composition.',
+        '**MEERA:** I can show where the bench was. I can show the shade. I can show whether the path looks clear from this angle. I cannot show that everyone agrees with the arrangement.',
+        'A cyclist passes, followed by two people walking in the opposite direction. Meera waits until they have gone before checking the view again. She does not ask anyone to repeat the walk or move aside for the camera.',
+        '**MEERA:** I can take another one from the same place. If the bench moves, the difference will be visible. If it doesn’t, that is useful to know too.',
+        'I suggest a fixed viewpoint and a clear date-and-time note so people can compare the physical arrangement without guessing when the photograph was taken.',
+        '**MEERA:** That gives the photographs a fair purpose. They can show what changed, not tell people what to think about it.',
+        'I add that anyone recognisable in a frame should be asked before the image is used, and that agreeing to a photograph should not be treated as agreeing with the trial itself.',
+        '**MEERA:** Yes. Those are two different questions. I can ask someone whether they are comfortable being photographed, but I can’t turn that into approval of the layout.',
+        'She says that if she wants to include a recognisable person later, she will explain where the image may appear and ask directly. A casual smile or a lack of objection will not count as permission.',
+        '**CANDY:** And you don’t need to photograph the discussion to show what the layout looks like.',
+        '**MEERA:** Exactly. The residents can speak for themselves. The camera doesn’t need to sit between them.',
+        'She decides to take one empty-layout photograph from the same position. She records the time, camera angle and weather in her notebook, keeping the frame wide enough to show the walking route even if the bench is not the most attractive part of the composition. The second image stays in her private working folder. It may help her remember the morning, but it will not be used to make a claim about how people feel.',
+        '**CANDY:** Are you disappointed about leaving the stronger frame unused?',
+        '**MEERA:** A little. It has more life in it. But I don’t want somebody else’s ordinary morning to become decoration just because the composition works.',
+        'She checks that the lens cap is back in her pocket, then lowers the camera. She does not write a caption yet; she wants to see what the later photographs actually show before deciding how to describe the sequence.',
+        '**MEERA:** I can keep a record without turning it into a verdict.',
+        'She mentions that she has another set of photographs at home, taken around town after the rain. They are personal work, not part of the square record or a client delivery. She plans to sort through them later that evening and says I can stop by if I am around. She leaves it as an open invitation, not an appointment I have to keep.'
+      ].join('\n\n'),
+      choices: continuation('Meera keeps the wider, empty-layout frame for comparison. The image with the passer-by stays private, and her consent decision remains hers.', meetingEffects)
+    };
+  }
+
+  if (day === 'FRIDAY' && locationId === 'ananya' && has(flags, 'met-ananya') && !has(flags, 'c2-19-complete')) {
+    return {
+      id: 'c2-19-ananya-drawing-from-entrance',
+      character: 'ananya',
+      speaker: 'Ananya',
+      title: 'The drawing from the entrance',
+      locationId: 'ananya',
+      completeFlag: 'c2-19-complete',
+      requiresCharacterPresence: true,
+      text: [
+        'Ananya has two sheets on the table. Neither is marked final. One keeps the bench closer to the tree, where the shade reaches it earlier. The other moves it farther from the walking line, but leaves the seat exposed for part of the afternoon.',
+        'The room is clearly used for more than one thing. A pencil case and water bottle have been moved to the far end; a child’s drawing is held to the refrigerator with a magnet. A school notebook and folded fabric remain near the wall. The table has been cleared just enough for the client drawings.',
+        '**ANANYA:** It becomes a homework table again when everyone gets back. I have a little window before the afternoon starts.',
+        'Her phone lights with a message. The client’s return time has shifted again because of work travel. She puts the phone face down. She has learned not to promise the children a plan around a travel time that may change, but they still make ordinary plans and adjust if needed. It is not a problem she is asking me to solve.',
+        'She turns the drawings towards me. The first shows the square from the residential entrance; the second, from the green path. The bench, noticeboard and walking line are visible in both, but the tree and bench overlap in the second view.',
+        '**ANANYA:** I could make either one look convincing if I only showed you the drawing.',
+        'From the entrance, the open patch seems generous. From the green path, the bench appears closer to the turn. The measurements have not changed; the first thing a person notices has.',
+        '**ANANYA:** A person doesn’t arrive from a drawing. They arrive from somewhere.',
+        'She says she has learned how easy it is to make a room look calm on a plan. A chair can move three centimetres on paper; someone carrying a laundry basket cannot always move three centimetres sideways in real life. A doorway may meet its measurement and still feel awkward when two people meet there.',
+        '**ANANYA:** A drawing is useful because it lets you test an idea before you move anything. It becomes a problem when people treat it as if it has already tested the idea for them.',
+        'She points to the two bench positions. The shaded one is comfortable for someone sitting there. The farther one leaves more room for people walking through, but the seat loses some shade later in the day. Neither option solves every use.',
+        'I ask which she prefers.',
+        '**ANANYA:** I think the route should stay comfortable when the bench is occupied, even if the seat loses some shade later. But I don’t want the residents to mistake my preference for a guarantee.',
+        'She writes two questions beneath the sketches: can someone pass comfortably while the bench is occupied, and is there still a useful place to pause when the shade moves? The trial should answer them through ordinary use, not staged demonstrations.',
+        'A phone vibrates. Ananya glances at it.',
+        '**ANANYA:** I have about twenty minutes before my next call. Enough time to show you this, not enough time to redesign the whole square.',
+        'She mentions a client who wanted a room to feel larger without removing furniture. They changed the route through the room instead of changing the number of things in it.',
+        '**ANANYA:** People sometimes ask for more space when what they need is a better way through the space they have.',
+        'Then she looks back at the drawings.',
+        '**ANANYA:** That’s not automatically the answer here. The square isn’t a living room. People aren’t in it for the same reasons or for the same length of time.',
+        'I ask whether she would be disappointed if the residents chose the option she likes less.',
+        '**ANANYA:** I’d have an opinion. I don’t have to win.',
+        'She says a recommendation should be clear enough to question. Hiding her preference would make the options seem identical; presenting it as the only sensible choice would make the decision appear settled before the residents had tested anything.',
+        'She asks me to stand near the doorway and look again. From there, the second drawing is easier to understand. She writes “Ananya’s recommendation” beside it and adds the loss-of-shade trade-off. Her preference is visible, but it is not disguised as a measurement or a decision made by everyone.',
+        'She lays tracing paper over the drawings and marks two approach lines, one from the residential entrance and one from the green path. They meet near the bench. A small paper rectangle represents the seat. Moving it farther from the tree opens the walking line but reduces the shaded area; moving it back improves the shade and brings the approach lines closer together.',
+        '**ANANYA:** There. I can make one problem smaller by making another one bigger.',
+        'I ask whether there is a position that avoids the trade-off.',
+        '**ANANYA:** Maybe. But if I keep searching for a perfect position on paper, I’ll start believing it exists. The trial is there because the drawing can’t tell us how people actually move.',
+        'She writes the two practical questions again in a shorter form: what happens when someone is sitting and another person passes from the green-path side; and whether the shaded seat remains useful when the afternoon sun moves. Beneath them she adds: “Do not ask people to repeat a movement for the drawing.”',
+        '**ANANYA:** I don’t want to make someone carry a bag through the same gap five times just so I can feel certain.',
+        'The tracing paper makes the uncertainty visible; it does not solve it. Ananya folds it between the drawings and puts everything in a clear sleeve. She will bring the pages to the residents at the next review, but she will not ask Candy to carry them or explain them on her behalf.',
+        '**ANANYA:** If someone disagrees with the drawing, I want them to tell me what they actually need from the space. Not just which line they dislike.',
+        'Her phone vibrates again. She replies, closes the sketchbook and gathers her things.',
+        '**ANANYA:** That’s my twenty minutes gone. Very efficient. I managed to discuss a bench and avoid finishing my client work.',
+        'She has chosen to take the break. Now she is returning to her own day.',
+        'The drawings stay in their sleeve. They are ready to be tested, not ready to be obeyed.'
+      ].join('\n\n'),
+      choices: continuation('I leave Ananya’s drawings with her. Her professional preference is clear, but the residents still own the decision and the trial.')
+    };
+  }
+
+  return null;
+}
