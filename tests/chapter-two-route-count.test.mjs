@@ -499,8 +499,10 @@ test("C2-76 introduces the scheduled pharmacist by name", () => {
 test("C2-79 does not force a partial or unacquainted neighbour gathering", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const scene = sceneById(screenplay, "79");
-  assert.ok(scene.includes("Use the full neighbour exchange from Ananya's arrival through the three departures only if all three women are already known and naturally present"));
-  assert.ok(scene.includes("If any one is unknown or unavailable, omit the named-neighbour exchange rather than forcing a partial group."));
+  assert.ok(scene.includes("The current Sunday-morning schedule places Nikhil at Corner Café but does not place Ananya, Meera or Devika there."));
+  assert.ok(scene.includes("the named-neighbour exchange below is excluded from the current route and selected-path count."));
+  assert.ok(scene.includes("Do not add a one-off presence window or recurring group meeting"));
+  assert.ok(scene.includes("if any one is unknown or unavailable, omit the entire exchange rather than forcing a partial group."));
   assert.ok(scene.includes("On this full-gathering path she is already known to me"));
   assert.ok(!scene.includes("If she is not known, she remains an unnamed customer"));
   assert.ok(!scene.includes("If Devika is known and naturally present, she arrives"));
