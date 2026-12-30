@@ -68,6 +68,47 @@ test('return callbacks begin on the second visit and are one-shot per interactio
   assert.deepEqual(visits.markPublicPlaceReturnCallback('sahana', 3, nextSeen), nextSeen);
 });
 
+test('public-place visit history survives the generic save cap and normalizes malformed duplicates', () => {
+  const first = visits.recordPublicPlaceVisit('provision', 42, 0, []);
+  const second = visits.recordPublicPlaceVisit('provision', 42, 1, first.flags);
+  const callbackFlags = visits.markPublicPlaceReturnCallback('provision-ravi', second.visitCount, second.flags);
+  const rawFlags = [
+    ...Array.from({ length: 520 }, (_, index) => 'older-flag:' + index),
+    ...callbackFlags,
+    'public-place-visits:provision:1',
+    'public-place-visits:unknown-place:99',
+    'public-place-visits:bakery:-2',
+    'public-place-last-visit:provision:43:0',
+    'public-place-last-visit:provision:42:9',
+    'public-place-return-callback:bad key:4',
+    'public-place-return-callback:invalid-count:1',
+    'public-place-visits:provision:',
+    'public-place-last-visit:provision::1',
+    'public-place-return-callback:empty-count:'
+  ];
+  const retained = visits.retainPublicPlaceVisitFlags(rawFlags, rawFlags.slice(0, 500), 42);
+
+  assert.equal(visits.getPublicPlaceVisitCount('provision', retained), 2);
+  assert.equal(retained.includes('public-place-last-visit:provision:42:1'), true);
+  assert.equal(retained.some(flag => flag.includes('unknown-place') || flag.includes('bad key')), false);
+  assert.equal(retained.includes('public-place-last-visit:provision:43:0'), false);
+  assert.equal(visits.hasPublicPlaceReturnCallback('provision-ravi', 2, retained), true);
+  assert.equal(retained.filter(flag => flag.startsWith('public-place-visits:provision:')).length, 1);
+  assert.equal(retained.filter(flag => flag.startsWith('public-place-last-visit:provision:')).length, 1);
+});
+
+test('public-place return callback retention is bounded and keeps the latest marker per interaction', () => {
+  const rawFlags = [
+    ...Array.from({ length: 105 }, (_, index) => 'public-place-return-callback:interaction-' + index + ':' + (index + 2)),
+    'public-place-return-callback:interaction-0:2',
+    'public-place-return-callback:interaction-0:200'
+  ];
+  const retained = visits.retainPublicPlaceVisitFlags(rawFlags, [], 10);
+  const callbacks = retained.filter(flag => flag.startsWith('public-place-return-callback:'));
+  assert.equal(callbacks.length, 100);
+  assert.ok(callbacks.includes('public-place-return-callback:interaction-0:200'));
+});
+
 test('different vendor interactions keep independent return-callback markers', () => {
   const flags = visits.markPublicPlaceReturnCallback('market-produce', 2, []);
   const next = visits.markPublicPlaceReturnCallback('market-spices', 2, flags);
@@ -111,4 +152,44 @@ test('Ravi Stores and the tea stall do not replay first-visit arrival copy on re
   assert.ok(main.includes("PUBLIC_PLACE_ARRIVAL_DETAILS.tea[firstTeaStallVisit ? 'first' : 'returning']"));
   assert.ok(main.includes('PUBLIC_PLACE_ARRIVAL_DETAILS.tea.returning'));
   assert.ok(main.includes("PUBLIC_PLACE_ARRIVAL_DETAILS.provision[firstStoreMapVisit ? 'first' : 'returning']"));
+});
+
+
+test('every daily activity performed inside a public destination updates that destination visit ledger', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const daily = await readFile(new URL('../src/world/daily-loop.ts', import.meta.url), 'utf8');
+  const activityBlock = daily.slice(
+    daily.indexOf('export const WORLD_ACTIVITIES: DailyActivity[] = ['),
+    daily.indexOf('export const WEEKLY_SCHEDULE:', daily.indexOf('export const WORLD_ACTIVITIES: DailyActivity[] = ['))
+  );
+  assert.ok(activityBlock.length > 0, 'daily activity registry should be found');
+  const activities = [...activityBlock.matchAll(/\{ id: '([^']+)'[^\n]*locationId: '([^']+)'/g)]
+    .map(match => ({ id: match[1], locationId: match[2] }));
+  const publicPlaces = new Set([
+    'provision', 'tea', 'bakery', 'pharmacy', 'market', 'cafe',
+    'clothing-store', 'boutique', 'barber-shop', 'boathouse', 'mall'
+  ]);
+  const mappingBlock = main.match(/const placeByActivity: Record<string, PublicPlaceId> = \{([\s\S]*?)\n  \};/)?.[1];
+  assert.ok(mappingBlock, 'public-place activity mapping should exist');
+  const mapping = Object.fromEntries([...mappingBlock.matchAll(/'([^']+)': '([^']+)'/g)]
+    .map(match => [match[1], match[2]]));
+  const missing = activities.filter(activity =>
+    publicPlaces.has(activity.locationId) && mapping[activity.id] !== activity.locationId
+  );
+  assert.deepEqual(missing, [], 'every public-place daily activity should record against its own destination');
+
+  const boatBranch = main.slice(main.indexOf('const boatTrip = BOAT_TRIPS.find'), main.indexOf('const mallExperience =', main.indexOf('const boatTrip = BOAT_TRIPS.find')));
+  assert.match(boatBranch, /if \(!purchase\.ok\)[\s\S]*?recordPublicPlaceActivityVisit\(result\.activity\.id\)/,
+    'paid boat trips should record the visit only after a successful purchase');
+});
+
+test('map entry and an activity in the same period remain one visit, while a later activity period records a return', () => {
+  const entered = visits.recordPublicPlaceVisit('boathouse', 11, 0, []);
+  const samePeriodActivity = visits.recordPublicPlaceVisit('boathouse', 11, 0, entered.flags);
+  const laterActivity = visits.recordPublicPlaceVisit('boathouse', 11, 1, samePeriodActivity.flags);
+  assert.equal(entered.visitCount, 1);
+  assert.equal(samePeriodActivity.visitCount, 1);
+  assert.equal(samePeriodActivity.recorded, false);
+  assert.equal(laterActivity.visitCount, 2);
+  assert.equal(laterActivity.recorded, true);
 });
