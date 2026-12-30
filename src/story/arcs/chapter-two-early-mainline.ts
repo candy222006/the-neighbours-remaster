@@ -301,6 +301,65 @@ export function getChapterTwoEarlyMainlineEvent(
     };
   }
 
+  if (week === 2 && day === 'SUNDAY' && period === 'EVENING' && locationId === 'lake' && !has(flags, 'c2-67-complete') && !has(flags, 'chapter-two-complete')) {
+    return {
+      id: 'c2-67-lake-lights-evening',
+      character: 'ajja',
+      speaker: 'Narration',
+      title: 'A lake full of small lights',
+      locationId: 'lake',
+      completeFlag: 'c2-67-complete',
+      requiresCharacterPresence: true,
+      advancesTime: false,
+      text: [
+        "The road to the lake is busier than it was when Ajja and I walked here earlier in the week. People are arriving in small groups, some carrying folded mats and others with food containers tucked into cloth bags. The lamps are already being placed along the path, set back from the water so that the light reaches the ground without shining directly across the lake.",
+        "Ajji walks beside me, keeping her pace steady. Ajja has brought a light shawl over one shoulder, though the evening is still warm.",
+        "**AJJI:** You said it would be a short walk.",
+        "**AJJA:** It is a short walk.",
+        "**AJJI:** You said that before the last turn too.",
+        "He smiles and keeps going. I stay beside Ajji as the path opens towards the water.",
+        "The lake looks different under the lamps. The surface is dark where the trees cover it, then catches a broken line of light where the water is open. A few food stalls have been set up near the wider part of the path. Someone is playing soft music through a small speaker, quiet enough that people can talk without raising their voices.",
+        "There is no stage announcement telling everyone where to stand. The organisers have left the walking path open and placed the lamps away from the water. Families spread out along the grass, while other people remain near the food stalls or walk slowly around the edge.",
+        "Ajja pauses near the railing. He looks at the lights for a while without saying anything.",
+        "**CANDY:** Is this the same route you take on your usual walk?",
+        "**AJJA:** Mostly. Today there are more people, so I take the wider side.",
+        "He points towards a gap between two groups. Someone carrying a tray passes through it, and the people nearby move aside without being asked.",
+        "**AJJA:** The path is the same. The way people use it changes.",
+        "Ajji gives him a small look.",
+        "**AJJI:** Don't start measuring the whole lake now.",
+        "**AJJA:** I was only looking.",
+        "**AJJI:** You can look after you've had something to eat.",
+        "She has already noticed a stall selling warm snacks. We follow her towards it.",
+        "The vendor is serving small portions in paper cups. Ajji asks what is fresh, listens to the answer and chooses something that can be shared. She hands me the first piece before taking one herself.",
+        "**AJJI:** Try it while it's hot.",
+        "The snack is crisp and lightly spiced. I tell her it is good, and she says that is why she bought it. Ajja takes one and says it would be better with tea. Ajji replies that he can have tea when they get home.",
+        "A little farther along, a group of children are arranging small battery lamps on the grass. An adult asks them to keep the lights away from the water. They shift the lamps closer to the path, where they make a soft line between the trees and the open area. The children are satisfied with the new arrangement and return to deciding which lamp is brightest.",
+        "**MEERA:** The water is doing most of the work tonight.",
+        "**CANDY:** No camera?",
+        "**MEERA:** I have it. I'm deciding whether I want to use it.",
+        "She lifts the camera, checks the view, then lowers it again.",
+        "**MEERA:** The lamps are easy to photograph. The people are harder. I don't want to turn someone's evening into the background of mine.",
+        "She smiles, not disappointed. The moment does not need a photograph to count as something she noticed.",
+        "The lake remains open around the gathering. Some people sit on the grass, some walk, and others stay near the stalls. A few lamps tremble when the breeze crosses the water. The music changes to a slower song, and a couple near the railing begins moving in time with it without making a performance of the moment.",
+        "I stand beside Ajja and watch the reflections. The lights do not form a perfect line. They break where the water moves, then join again farther along. The lake is not brighter everywhere; it is simply easier to see certain parts of it.",
+        "**AJJA:** You can come here on an ordinary evening too. It doesn't always need all this.",
+        "**CANDY:** I know.",
+        "**AJJA:** Good. Then you won't think the lake only belongs to a festival.",
+        "He says it lightly and turns towards the path. Ajji is already a few steps ahead, checking whether there is somewhere to sit before they go back.",
+        "We find a place near the edge of the grass. The lamps are bright enough to see the path, but not so bright that the water loses its darkness. Ajji settles beside me and takes the last piece of snack from the paper cup.",
+        "**AJJI:** Next time we come, we should bring something from home.",
+        "**AJJA:** Next time we can decide when there is a next time.",
+        "She looks at him.",
+        "**AJJI:** You always leave the planning until later.",
+        "**AJJA:** It seems to work.",
+        "Their exchange is familiar and easy. Neither is making a promise about another visit. They are simply enjoying the evening they have.",
+        "I look around once more. The lake is full of small groups and separate conversations. Nobody needs to know everyone else to share the same place. The lamps will be taken away later, the stalls will close and the path will return to its ordinary quiet. For now, it is enough that people have come out to spend an evening near the water.",
+        "We leave before the crowd begins to thin. Ajja takes the wider path back, and Ajji reminds him that the road is not going anywhere. He says he knows, but he keeps the slower pace."
+      ].join('\n\n'),
+      choices: continuation('The Lake Lights gathering remains a separate public activity. This story scene creates no festival task, purchase or festival-completion flag.', [])
+    };
+  }
+
   if (week === 2 && day === 'TUESDAY' && period === 'AFTERNOON' && locationId === 'market' && !has(flags, 'c2-50-complete') && !has(flags, 'chapter-two-complete')) {
     const discoveryEffects: CharacterArcEvent['choices'][number]['effects'] = has(flags, 'visited-market')
       ? []
