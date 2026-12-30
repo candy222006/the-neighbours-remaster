@@ -1,6 +1,6 @@
 ## Latest Chapter Two runtime integration checkpoint — 30 December 2026
 
-This pass connects thirteen additional required screenplay entries to runtime:
+This pass connects fourteen additional required screenplay entries to runtime:
 
 - **C2-15** — Ajja's scheduled morning observation at the grandparents' home.
 - **C2-16** — Basavaraj's Tuesday tea-stall conversation, gated by his existing schedule; no relationship-system entry was added for him.
@@ -12,13 +12,14 @@ This pass connects thirteen additional required screenplay entries to runtime:
 - **C2-24** — the after-school square observation; children remain unnamed and do not become spokespeople for the layout.
 - **C2-25** — Kavitha and Sandeep's note is recorded as neither approval nor opposition; no new reporting channel or volunteer duty is created.
 - **C2-29** — Ajji's evening conversation, gated by her existing home presence.
+- **C2-32** — the Sunday-evening grandparents' veranda scene, available only in their shared scheduled home window. It preserves their independent voices and creates no new chore or relationship progression.
 - **C2-36** — the pre-trial visit keeps Candy an ordinary user, not an organiser or assigned observer.
 - **C2-37** — Tara's post-trial conversation is a separate mainline event after resident-arc and C2-13 callback priority. It uses one C2-48 callback path; if C2-48 was missed, Tara gives a brief recap. The optional Tara arc remains separate and reachable afterward.
 - **C2-48** — Tara's Friday-evening rehearsal conversation, with a first-meeting recovery path that sets `met-tara` only when needed. Rohan is not assumed to be present.
 
-The early resolver handles C2-15/16/17/19/22/23/24/25/29/36/48; C2-37 remains after resident arcs and C2-13 callback; C2-53 resolves through `getDevikaPersonalWorkBoundaryEvent` before the legacy Devika agreement event. C2-53 requires Devika's scheduled presence and `met-devika`, adds no relationship effect and does not create a client NPC or professional task. No new major choice or forced relationship progression was invented.
+The early resolver handles C2-15/16/17/19/22/23/24/25/29/36/48; C2-37 remains after resident arcs and C2-13 callback; C2-53 resolves through `getDevikaPersonalWorkBoundaryEvent` before the legacy Devika agreement event; C2-32 resolves through the early mainline resolver with Ajja present and the scheduled Ajji home presence confirmed. C2-53 requires Devika's scheduled presence and `met-devika`, adds no relationship effect and does not create a client NPC or professional task. No new major choice or forced relationship progression was invented.
 
-The previous ledger count of seven connected required entries is superseded by this pass: **20 of 61** are now recorded as runtime-connected, with **41** still requiring integration. This is not a claim that Chapter Two is complete or fully playable.
+The previous ledger count of seven connected required entries is superseded by this pass: **21 of 61** are now recorded as runtime-connected, with **40** still requiring integration. This is not a claim that Chapter Two is complete or fully playable.
 
 Verify game **#3756 passed** on exact head `354b3cf5b1b5814160223334dbe025538095090d`: **635/635 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3756](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52656077354).
 
