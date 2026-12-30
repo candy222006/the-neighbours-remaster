@@ -116,7 +116,7 @@ export function getAjjiArcEvent(day: WorldDay, period: WorldPeriod, locationId: 
       ]);
   }
   if (!has(flags, 'ajji-arc-4-complete')) {
-    if (day !== 'SUNDAY' || period !== 'EVENING' || locationId !== 'home') return null;
+    if (day !== 'SUNDAY' || period !== 'AFTERNOON' || locationId !== 'home') return null;
     const callback = has(flags, 'ajji-arc-keep-jasmine') ? 'The jasmine she kept is on the veranda, in the place she chose for it.'
       : has(flags, 'ajji-arc-ready-cuttings') ? 'She has a small tray ready for the next exchange, with only the cuttings that have rooted properly.'
       : 'The exchange went smoothly, and she has kept the care notes for the next time.';
