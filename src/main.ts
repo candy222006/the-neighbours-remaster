@@ -27,7 +27,7 @@ import { canJoinAmbientConversation, resolveAmbientSocialConversation, resolveAm
 import { emptySocialMemoryState, normalizeSocialMemoryState, rememberSocialConversation, type SocialMemoryState } from './world/social-memory';
 import { emptyResidentActivityState, getLatestPublicResidentActivity, normalizeResidentActivityState, recordResidentActivityWindow, type ResidentActivityState } from './world/resident-activity-ledger';
 import { copyForwardSaveSlots, writeSaveSlot } from './world/save-slots';
-import { getPublicPlaceVisitCount, hasPublicPlaceReturnCallback, markPublicPlaceReturnCallback, recordPublicPlaceVisit, type PublicPlaceId } from './world/public-place-visits';
+import { getPublicPlaceVisitCount, hasPublicPlaceReturnCallback, markPublicPlaceReturnCallback, recordPublicPlaceVisit, retainPublicPlaceVisitFlags, type PublicPlaceId } from './world/public-place-visits';
 import { getPublicPlaceCrowdSummary } from './world/public-place-crowds';
 import { migrateAnanyaChapterFlags } from './story/arcs/ananya';
 import type { CharacterArcEvent } from './story/arcs/types';
@@ -40,7 +40,7 @@ import { BOAT_TRIPS, purchaseBoatTrip } from './world/boating';
 import { MALL_EXPERIENCES, purchaseMallExperience } from './world/mall';
 import { getScheduledResidentAvailability } from './world/resident-autonomy';
 import { getTownPresence } from './story/routines';
-import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople, currentWorldDay, currentWorldPeriod, isPublicPlaceOpen, normalizeWorldState, peopleAt, performDailyActivity, reconcileWorldCalendar, retainDailyActivityFlags, travelToPlace, WORLD_DAYS } from './world/daily-loop';
+import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople, currentWorldDay, currentWorldPeriod, isPublicPlaceOpen as isRegularPublicPlaceOpen, normalizeWorldState, peopleAt, performDailyActivity, reconcileWorldCalendar, retainDailyActivityFlags, travelToPlace, WORLD_DAYS } from './world/daily-loop';
 import { applyPersonalActivityCompletionFlags, getPersonalActivityEvent, retainPersonalActivityFlags } from './world/personal-activities';
 import { getAvailableCookingChoiceFlags, prepareCookingChoice } from './world/kitchen-cooking';
 import { getPrivateTimeSummary, recordPrivateTimeSession, retainPrivateTimeState } from './world/private-time';
@@ -57,7 +57,7 @@ import { getOutdoorActivityEvent } from './world/outdoor-activity-loop';
 import { getTownSquareActivityEvent } from './world/town-square-activity-loop';
 import { getLakesideActivityEvent } from './world/lakeside-activity-loop';
 import { getLaneActivityEvent } from './world/lane-activity-loop';
-import { getOutdoorObservation, getOutdoorObservationFlag, hasOutdoorObservation, recordOutdoorObservation } from './world/outdoor-interactions';
+import { getOutdoorObservation, getOutdoorObservationFlag, hasOutdoorObservation, recordOutdoorObservation, retainOutdoorObservationFlags } from './world/outdoor-interactions';
 import { getPeriodsUntilMorning } from './world/sleep';
 import { getRoomNavigationOptions, resolveRoomNavigation } from './world/room-navigation';
 import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWardrobeState, WARDROBE_OUTFITS, type WardrobeState } from './world/wardrobe';
@@ -82,7 +82,7 @@ import { CAFE_PRODUCTS, CAFE_SEATS, getCafeCustomerPresence, getCafeProduct, get
 import type { HomeHotspot, HomeRoom } from './world/home-rooms';
 import type { PersonalActivityEvent } from './world/personal-activities';
 import type { WorldState, VisiblePerson } from './world/daily-loop';
-import { formatWorldDate, formatWorldMonth, getFestivalActivityEvent, getFestivalsForDate, getUpcomingFestivals, getWeatherForDate, getWorldDate, retainFestivalActivityFlags, WORLD_START_DATE } from './world/calendar';
+import { formatWorldDate, formatWorldMonth, getFestivalActivityEvent, getFestivalsForDate, getUpcomingFestivals, getWeatherForDate, getWorldDate, hasFestivalOpeningOverride, retainFestivalActivityFlags, WORLD_START_DATE } from './world/calendar';
 import type { EconomyState } from './story/types';
 
 const PUBLIC_PLACE_ARRIVAL_DETAILS = {
@@ -2095,6 +2095,15 @@ function renderMarket(): void {
   clearBasket.disabled = itemCount === 0;
   clearBasket.onclick = () => { marketBasket = {}; renderMarket(); };
 }
+function isPublicPlaceOpen(
+  locationId: Parameters<typeof isRegularPublicPlaceOpen>[0],
+  period: Parameters<typeof isRegularPublicPlaceOpen>[1]
+): boolean | null {
+  const regularHours = isRegularPublicPlaceOpen(locationId, period);
+  if (regularHours !== false) return regularHours;
+  return hasFestivalOpeningOverride(locationId, period, state.world.dayIndex);
+}
+
 function recordPublicPlaceVisitNow(placeId: PublicPlaceId): number {
   const result = recordPublicPlaceVisit(placeId, state.world.dayIndex, state.world.periodIndex, state.flags);
   state.flags = result.flags;
@@ -2110,13 +2119,24 @@ function recordPublicPlaceActivityVisit(activityId: string): void {
     'visit-store': 'provision',
     'tea-break': 'tea',
     'visit-bakery': 'bakery',
+    'browse-bakery-counter': 'bakery',
     'visit-pharmacy': 'pharmacy',
+    'browse-pharmacy-shelves': 'pharmacy',
     'visit-clothing-store': 'clothing-store',
+    'browse-clothing-racks': 'clothing-store',
     'visit-market': 'market',
+    'browse-market': 'market',
+    'browse-market-stalls': 'market',
     'visit-cafe': 'cafe',
+    'settle-at-cafe': 'cafe',
     'visit-boutique': 'boutique',
+    'browse-boutique': 'boutique',
     'visit-barber-shop': 'barber-shop',
+    'browse-barber-menu': 'barber-shop',
     'visit-boathouse': 'boathouse',
+    'boat-shoreline-loop': 'boathouse',
+    'boat-reed-bed-drift': 'boathouse',
+    'boat-lake-circuit': 'boathouse',
     'visit-mall': 'mall',
     'mall-matinee': 'mall',
     'mall-arcade-session': 'mall',
@@ -2868,6 +2888,8 @@ function restoreSave(raw: string): boolean {
     const restoredFlagsWithRaviStoreStock = retainRaviStoreStockFlags(rawFlags, restoredFlags, restoredWorld.dayIndex);
     const restoredFlagsWithTeaStallStock = retainTeaStallStockFlags(rawFlags, restoredFlagsWithRaviStoreStock, restoredWorld.dayIndex);
     const restoredFlagsWithPlayerMessages = retainPlayerPhoneMessageFlags(rawFlags, restoredFlagsWithTeaStallStock);
+    const restoredFlagsWithPublicPlaceVisits = retainPublicPlaceVisitFlags(rawFlags, restoredFlagsWithPlayerMessages, restoredWorld.dayIndex);
+    const restoredFlagsWithOutdoorObservations = retainOutdoorObservationFlags(rawFlags, restoredFlagsWithPublicPlaceVisits);
     state = {
       version: 12,
       mode: candidate.mode === 'free-roam' ? 'free-roam' : 'story',
@@ -2930,7 +2952,7 @@ function restoreSave(raw: string): boolean {
         ajja: memoriesFor('ajja'),
         ajji: memoriesFor('ajji')
       },
-      flags: restoredFlagsWithPlayerMessages,
+      flags: restoredFlagsWithOutdoorObservations,
       neighbourHomeVisitNumbers: normalizeNeighbourHomeVisitNumbers(candidate.neighbourHomeVisitNumbers, restoredFlagsWithTeaStallStock)
     };
     const savedVisit = state.mode === 'free-roam' && restoredWorld.started
@@ -3777,10 +3799,15 @@ function renderDailyLife(): void {
     const festivalAction = $<HTMLButtonElement>('#daily-festival-action');
     const visitedFlag = 'festival-' + festival.id + '-' + currentDate.getFullYear() + '-visited';
     const alreadyVisited = state.flags.includes(visitedFlag);
-    festivalAction.disabled = alreadyVisited;
-    festivalAction.textContent = alreadyVisited ? 'EVENT RECORDED' : state.world.locationId === festival.locationId ? 'TAKE PART' : 'GO TO EVENT';
+    const festivalPlaceOpen = isPublicPlaceOpen(festival.locationId, period);
+    festivalAction.disabled = alreadyVisited || festivalPlaceOpen === false;
+    festivalAction.textContent = alreadyVisited
+      ? 'EVENT RECORDED'
+      : festivalPlaceOpen === false
+        ? 'EVENT CLOSED NOW'
+        : state.world.locationId === festival.locationId ? 'TAKE PART' : 'GO TO EVENT';
     festivalAction.onclick = () => {
-      if (alreadyVisited) return;
+      if (alreadyVisited || isPublicPlaceOpen(festival.locationId, currentWorldPeriod(state.world)) === false) return;
       if (state.world.locationId !== festival.locationId) {
         state.world = travelToPlace(state.world, festival.locationId);
         save(true);
@@ -3947,6 +3974,7 @@ function renderDailyLife(): void {
       if (boatTrip) {
         const purchase = purchaseBoatTrip(state.economy, boatTrip.id);
         if (!purchase.ok) { toast(purchase.reason === 'insufficient-funds' ? 'Not enough cash for that boat trip.' : 'That boat trip is unavailable.'); return; }
+        recordPublicPlaceActivityVisit(result.activity.id);
         state.world = result.state;
         state.economy = purchase.economy;
         state.history.push(day + ' · ' + period + ' — ' + result.activity.label + '. ' + purchase.trip.resultText);
