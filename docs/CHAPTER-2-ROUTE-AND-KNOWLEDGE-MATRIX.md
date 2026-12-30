@@ -1,6 +1,8 @@
 ## Latest runtime crosswalk — Chapter Two scene connections — 30 December 2026
 
-The following numbered screenplay entries are now connected to scheduled runtime events: **C2-15, C2-16, C2-17, C2-19, C2-21, C2-22, C2-23, C2-24, C2-25, C2-26, C2-28, C2-29, C2-32, C2-36, C2-37, C2-42, C2-43, C2-44, C2-45, C2-46, C2-47, C2-48, C2-51, C2-49, C2-50, C2-52, C2-53, C2-54, C2-55, C2-56, C2-58, C2-59, C2-57, C2-60, C2-61 and C2-67, C2-69, C2-70, C2-73, C2-74, C2-75, C2-76, C2-77, C2-79, C2-80, C2-81, C2-82, C2-83 and C2-84**.
+The following **61 required screenplay entries are connected to runtime** (C2-01, C2-12 and C2-14 use their dedicated story/close handlers rather than ordinary resident-scene modules): **C2-01, C2-12, C2-14, C2-15, C2-16, C2-17, C2-19, C2-20, C2-21, C2-22, C2-23, C2-24, C2-25, C2-26, C2-28, C2-29, C2-32, C2-36, C2-37, C2-42, C2-43, C2-44, C2-45, C2-46, C2-47, C2-48, C2-49, C2-50, C2-51, C2-52, C2-53, C2-54, C2-55, C2-56, C2-57, C2-58, C2-59, C2-60, C2-61, C2-62, C2-64, C2-65, C2-66, C2-67, C2-68, C2-69, C2-70, C2-71, C2-72, C2-73, C2-74, C2-75, C2-76, C2-77, C2-78, C2-79, C2-80, C2-81, C2-82, C2-83 and C2-84**.
+
+This is a runtime-connection inventory, not a claim that all routes have passed playtesting. The dated route rows below remain the canonical scene windows; earlier provisional date notes later in this document are historical and are superseded by the 30 December integration notes.
 
 - C2-15, C2-16, C2-17, C2-19, C2-22, C2-23, C2-24, C2-25, C2-29, C2-32, C2-36 and C2-48 resolve through `getChapterTwoEarlyMainlineEvent`.
 - C2-37 resolves through `getChapterTwoTaraMainlineEvent`, after resident arcs and C2-13 callbacks. This preserves the order: unfinished Tara arc first, then the one-shot C2-13 callback, then the separate C2-37 mainline scene. C2-37 does not set `tara-arc-1-complete` and does not replace the optional Tara arc.

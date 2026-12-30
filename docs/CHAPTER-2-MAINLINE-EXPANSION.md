@@ -1,3 +1,20 @@
+## Latest Chapter Two runtime integration checkpoint — 30 December 2026 (all required entries connected)
+
+**The runtime integration ledger is now 61/61 required screenplay entries connected.** This supersedes the older 44/61 checkpoint and its “17 remaining” statement below. The screenplay contains 63 top-level headings: 61 required entries plus optional C2-41 and C2-63. C2-28 morning is an alternate segment, not an additional required entry.
+
+The final late-chapter integrations now include:
+
+- C2-64, C2-66, C2-68, C2-69, C2-70, C2-71, C2-72, C2-73, C2-74 and C2-75, preserving their authored dates, resident-presence gates and existing character/event priorities.
+- C2-76 Sahana's first pharmacy conversation and C2-77 Ananya's family follow-through, with existing discovery/acquaintance state and no purchase, tutoring or child-care duty.
+- C2-79 the Corner Café pause, with the named neighbour exchange only when Ananya, Meera and Devika are all known and naturally present; C2-80 Kiran's report reply only after the higher-priority household prerequisite; C2-81 Sandeep's delivery conversation using his existing acquaintance record; C2-82 the Sunday-night grandparents' pause; and C2-83 Meera's private photo-essay follow-through.
+- C2-82 does not advance the night period, and C2-84 is gated behind its completion so the family scene precedes the final book-on-shelf scene. C2-14 then closes the chapter after the world date moves beyond Sunday 28 June, on Monday 29 June.
+
+The route-count test asserts all 61 required entries and the seven approved major choices. “Runtime-connected” means an event or dedicated story handler is wired into the runtime; it does **not** by itself certify every route as playable. Verify game run #4119 was pending on source/test head `8718194599290c3229c5aa721e323907351e6123` when this checkpoint was prepared. The latest documentation-only refresh does not change runtime code or tests; its exact-head verification remains separate.
+
+**Still outstanding:** successful exact-head CI, final continuity/accessibility review, and a timed story-only playthrough. No manual playthrough, Android-device test or APK build is claimed. PR #283 remains open, draft and unmerged. Chapter Three and gameplay integration remain out of scope.
+
+---
+
 ## Latest Chapter Two runtime integration checkpoint — 30 December 2026
 
 This pass connects twenty-seven additional required screenplay entries to runtime:
