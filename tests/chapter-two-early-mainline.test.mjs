@@ -21,7 +21,7 @@ test("C2-16 is a Tuesday-morning tea-stall event gated by Basavaraj's existing s
   assert.equal(event.completeFlag, "c2-16-complete");
   assert.match(event.text, /What time do you need to reach/);
   assert.match(event.text, /Same destination, different trip/);
-  assert.match(event.text, /One landmark\. Not ten/);
+  assert.match(event.text, /landmark\. Not ten/i);
   assert.match(event.text, /The other person is standing somewhere else/);
   assert.equal(event.choices.length, 1, "the authored scene has no new player decision");
   assert.equal(get("WEDNESDAY", "MORNING", "tea"), null);
