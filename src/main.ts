@@ -19,7 +19,7 @@ import { getChapterTwoCloseEvent } from './story/chapter-two-close';
 import { getChapterTwoFinalSceneEvent } from './story/chapter-two-final-scene';
 import { getChapterTwoFamilyMidpointEvent } from './story/chapter-two-family-midpoint';
 import { getChapterTwoFamilyEveningEvent, getChapterTwoFirstFollowThroughEvent, getChapterTwoTrialConclusionEvent } from './story/chapter-two-shared-space-followthrough';
-import { getChapterTwoAppaCallEvent, getChapterTwoIshaVersionEvent, getChapterTwoLaneWithoutLightsEvent, getChapterTwoNandiniSampleLessonEvent, getChapterTwoShankarConversationEvent } from './story/chapter-two-late-mainline';
+import { getChapterTwoAppaCallEvent, getChapterTwoIshaVersionEvent, getChapterTwoLaneWithoutLightsEvent, getChapterTwoNandiniSampleLessonEvent, getChapterTwoShankarConversationEvent, getChapterTwoAjjiKitchenMomentEvent } from './story/chapter-two-late-mainline';
 import { getFamilyCallArcEvent } from './story/arcs/family';
 import { getFamilyCheckIns, type FamilyCheckIn, type FamilyCheckInCharacter } from './story/family-checkins';
 import { getDailySocialExchange } from './world/social-dialogue';
@@ -2798,6 +2798,16 @@ function renderDailyLife(): void {
     state.flags.push('c2-69-missed');
     save(true);
   }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex >= 14 &&
+    (state.world.dayIndex > 14 || state.world.periodIndex > 0) &&
+    !state.flags.includes('c2-75-complete') &&
+    !state.flags.includes('c2-75-missed')
+  ) {
+    state.flags.push('c2-75-missed');
+    save(true);
+  }
 
 
 
@@ -3058,6 +3068,29 @@ function renderDailyLife(): void {
   }
 
 
+
+
+  const chapterTwoAjjiKitchenMoment = getChapterTwoAjjiKitchenMomentEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags,
+    localPeople.filter(person => person.status === 'around').map(person => person.id)
+  );
+  if (chapterTwoAjjiKitchenMoment) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoAjjiKitchenMoment.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'A quiet breakfast with Ajji.';
+    const cost = document.createElement('small');
+    cost.textContent = 'USES THIS PART OF THE DAY';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoAjjiKitchenMoment));
+    activities.append(storyButton);
+  }
 
   const chapterTwoShankarConversation = getChapterTwoShankarConversationEvent(
     state.world.dayIndex,

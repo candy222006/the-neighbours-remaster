@@ -31,6 +31,10 @@ function sharedSpaceReflection(flags: string[]): string {
 function personalCallbacks(flags: string[]): string[] {
   const notes: string[] = [];
 
+  if (has(flags, 'c2-75-complete')) {
+    notes.push('Ajji and I shared breakfast in the kitchen. She kept the meal and her own routine in her hands; I was simply company for a little of the morning.');
+  }
+
   if (has(flags, 'c2-69-complete')) {
     notes.push('Tara and her group kept the phrase she wanted while changing the cue around it. They can test the shared transition again; it was not declared a final performance arrangement.');
   }
