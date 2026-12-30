@@ -108,6 +108,8 @@ export const WEEKLY_SCHEDULE: ScheduledPerson[] = [
   { id: 'kavya-baker', name: 'Kavya', role: 'Baker', activity: 'Wiping down the counter and packing the last orders', locationId: 'bakery', status: 'busy', days: allDays, periods: ['EVENING'] },
   { id: 'ajja', name: 'Srinivasa (Ajja)', role: 'Retired', activity: 'Reading the paper and keeping an eye on the lane', locationId: 'home', status: 'around', days: allDays, periods: ['MORNING'] },
   { id: 'ajja', name: 'Srinivasa (Ajja)', role: 'Retired', activity: 'Taking his usual walk by the lake', locationId: 'lake', status: 'around', days: ['MONDAY', 'WEDNESDAY', 'FRIDAY', 'SUNDAY'], periods: ['AFTERNOON'] },
+  { id: 'ajja', name: 'Srinivasa (Ajja)', role: 'Retired', activity: 'Attending the established Lake Lights Evening with Saraswathi', locationId: 'lake', status: 'around', days: ['SUNDAY'], periods: ['EVENING'], availableOnDayIndex: 13 },
+  { id: 'ajji', name: 'Saraswathi (Ajji)', role: 'Homemaker', activity: 'Attending the established Lake Lights Evening with Srinivasa', locationId: 'lake', status: 'around', days: ['SUNDAY'], periods: ['EVENING'], availableOnDayIndex: 13 },
   { id: 'ajja', name: 'Srinivasa (Ajja)', role: 'Retired', activity: 'Listening to the radio on the veranda', locationId: 'home', status: 'around', days: allDays, periods: ['EVENING'] },
   { id: 'ajja', name: 'Srinivasa (Ajja)', role: 'Retired', activity: 'Settling in for the night', locationId: 'home', status: 'busy', days: allDays, periods: ['NIGHT'] },
   { id: 'ajja', name: 'Srinivasa (Ajja)', role: 'Retired', activity: 'Reading or tending to a small repair at home', locationId: 'home', status: 'busy', days: ['TUESDAY', 'THURSDAY', 'SATURDAY'], periods: ['AFTERNOON'] },
