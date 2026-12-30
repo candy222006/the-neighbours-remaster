@@ -231,6 +231,17 @@ export function getChapterTwoCloseEvent(
     opening,
     sharedSpaceReflection(flags),
     ...notes,
+    'My phone lights up on the desk. Arjun has sent a message.',
+    '**ARJUN:** Still playing that same game, or have you finally escaped?',
+    'I smile at the screen. I tell him I stopped playing it a while ago. I had kept returning because it was familiar, even after the fun had thinned out.',
+    '**ARJUN:** You were loyal to that thing for years. I thought you\'d be playing it when you were forty.',
+    '**CANDY:** At this rate, I\'ll be forty before I find something else.',
+    'He replies with a laughing emoji, then asks whether I have found another game. I tell him not really. I have been trying a few things, but nothing has settled into a routine.',
+    '**ARJUN:** No rush. You don\'t have to replace one habit with another just to fill the space.',
+    'I read that twice. It sounds more thoughtful than I expect from him, which probably means he will make a joke about it in the next message.',
+    '**CANDY:** Since when did you become sensible?',
+    '**ARJUN:** Don\'t tell anyone. It will ruin my reputation.',
+    'I put the phone down before the conversation turns into another round of teasing. There is no plan to play together or a promise to find something new. It is enough to know he thought to ask. The old game can remain something I used to play; I do not need to make its absence into a problem that must be solved during this stay.',
     'There are still things nobody has settled. That does not make these two weeks unfinished. The people here will keep making their own decisions tomorrow, whether I am there to see them or not.'
   ].join('\n\n');
 

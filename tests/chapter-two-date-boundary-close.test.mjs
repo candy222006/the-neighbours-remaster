@@ -34,6 +34,11 @@ test('C2-14 follows the final Sunday-night C2-84 window, and only once', async (
   assert.equal(attended.completeFlag, 'chapter-two-complete');
   assert.equal(attended.category, 'personal');
   assert.match(attended.text, /Monday, 29 June/);
+  assert.match(attended.text, /ARJUN: Still playing that same game, or have you finally escaped/);
+  assert.match(attended.text, /You were loyal to that thing for years/);
+  assert.match(attended.text, /No rush\. You don't have to replace one habit with another/);
+  assert.match(attended.text, /The old game can remain something I used to play/);
+  assert.equal(attended.choices.length, 1, 'the Arjun exchange must not add another player choice');
   assert.match(attended.text, /The book is on the shelf now/);
   const missed = close.getChapterTwoCloseEvent(21, []);
   assert.ok(missed, 'a missed C2-84 should still close after Sunday 28 June');
