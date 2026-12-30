@@ -1,20 +1,20 @@
 # Chapter Two — The Shape of Ordinary Days
 
-**Status:** Expanded Chapter Two screenplay under story review; not locked canon and not yet integrated as a complete 61-entry runtime route. C2-15, C2-16, C2-17, C2-19, C2-20, C2-21, C2-22, C2-23, C2-24, C2-25, C2-26, C2-28, C2-29, C2-32, C2-36, C2-37, C2-42, C2-43, C2-44, C2-45, C2-46, C2-47, C2-48, C2-51, C2-53, C2-54, C2-55, C2-56, C2-49, C2-50, C2-52, C2-58, C2-59, C2-60, C2-57, C2-61, C2-62, C2-67, C2-65, C2-78 and C2-84 are connected through their dedicated runtime events, alongside the existing C2-01, C2-12 and C2-14 anchors. The current ledger records 44 of 61 required mainline entries as connected; 17 still require controlled runtime integration. Chapter Two is not yet a complete runtime route. PR #283 remains open, draft and unmerged. This branch makes no full-route runtime or APK claim.  
-**Campaign window:** Monday 15 June–Monday 6 July 2026 (three weeks).  
+**Status:** Expanded Chapter Two screenplay under story review; V1 scope is Monday 15 June–Sunday 28 June 2026. The 44 in-scope mainline entries are connected through their dedicated runtime events. C2-84 is the final scheduled scene on Sunday 28 June night; C2-14 is the date-boundary close after the world moves to Monday 29 June. Seventeen post-boundary candidates (C2-64, C2-66, C2-68–C2-77 and C2-79–C2-83) remain in this document for later consideration but are deferred and are not part of V1. PR #283 remains open, draft and unmerged; exact-head CI is pending. This is not a full-route or APK claim.
+**Campaign window:** Monday 15 June–Sunday 28 June 2026 (two weeks).  
 **Perspective:** First-person Candy POV.  
 **Primary thread:** Residents negotiate a practical, sustainable way to care for the shared square and green path.  
 **Design authority:** `GAME-DESIGN.md`, `WORLD-BIBLE.md`, `CHARACTER-BIBLE.md`, the Kannada-English voice guide and the merged long-form campaign proposal.
 
-This chapter is deliberately quieter than an arrival story. It should not manufacture a crisis simply to fill the three-week stay. The change is that Candy now recognises routines, people recognise him, and residents begin making plans in front of him without making him the centre of those plans.
+This chapter is deliberately quieter than an arrival story. It should not manufacture a crisis simply to fill the two-week stay. The change is that Candy now recognises routines, people recognise him, and residents begin making plans in front of him without making him the centre of those plans.
 
-The chapter is a three-week slice, not a promise of three weeks packed with mandatory dialogue. The player should be able to spend days at home, visit one person repeatedly, follow a single thread, or miss several scenes and still reach a coherent ending.
+The chapter is a two-week slice, not a promise of two weeks packed with mandatory dialogue. The player should be able to spend days at home, visit one person repeatedly, follow a single thread, or miss several scenes and still reach a coherent ending.
 
 ---
 
 ## Chapter-level choice map — 28 December 2026
 
-Keep seven player-facing dialogue-choice moments across this three-week chapter, including the two existing shared-space anchors:
+Keep seven player-facing dialogue-choice moments across this two-week chapter, including the two existing shared-space anchors:
 
 - **C2-01 — A place people use differently:** the opening perspective choice. It establishes how Candy contributes to the residents' first conversation without making him responsible for the square.
 - **C2-12 — A week on the ground:** the central reversible trial outcome. It shapes what residents try next while preserving their ownership of the space.
@@ -112,7 +112,7 @@ All three are valid. The first two may produce different details in the final ar
 
 The dates below are intended anchors. During implementation, availability windows must be reconciled against `WEEKLY_SCHEDULE` and the current arc priority order. If a slot collides with an existing character event, move the new scene to another valid window rather than suppressing the established scene.
 
-**Scope note:** The first table in this section records the original runtime event anchors only. The canonical three-week route is the dated 61-scene progression in the “Additional mainline progression — consolidated windows” table below. That dated table contains 62 visit rows because C2-28 has separate morning and afternoon segments; the optional C2-41 alternate is listed separately in the route matrix.
+**Scope note:** The V1 Chapter Two route is the two-week period 15–28 June. Its 44 in-scope mainline entries are runtime-connected. The 17 post-boundary candidates listed later in this document are deferred material, not required V1 scenes. C2-84 is the final scheduled scene on Sunday 28 June night; C2-14 closes after the date changes to Monday 29 June. C2-28 has separate morning and afternoon segments; the optional C2-41 alternate remains separate.
 
 | ID | Intended window | Place / present character | Purpose | Required outcome |
 |---|---|---|---|---|
@@ -129,7 +129,7 @@ The dates below are intended anchors. During implementation, availability window
 | C2-11 | Week 3, Thursday evening | Devika's home; Devika | A resident challenges the draft arrangement | Disagreement remembered without hostility |
 | C2-12 | Week 3, Saturday afternoon | Town square; available core residents | Trial arrangement and resident discussion | Trial result |
 | C2-13 | Week 3, Saturday evening–Sunday evening | Existing locations; optional individual callbacks | Let the player revisit people and see independent progress | No mandatory exposition |
-| C2-14 | Date-boundary transition on Monday 6 July, after C2-84 | No NPC event; conditional first-person narration and journal update | Quiet three-week chapter close | Chapter completion |
+| C2-14 | Date-boundary transition on Monday 29 June, after Sunday 28 June and C2-84 | No NPC event; conditional first-person narration and journal update | Quiet two-week chapter close | Chapter completion |
 
 ### Additional mainline progression — consolidated windows
 
@@ -202,13 +202,13 @@ The dates below are intended anchors. During implementation, availability window
 
 **Optional alternate route:** C2-41 is a Sunday-morning Shetty-home scene with Deepa and Kabir. It is an alternative to the green-path morning segment of C2-28, not an extra mandatory stop. The Sunday-afternoon C2-28 segment remains independently available after either morning choice.
 
-The scene map is a production sequence, not a rigid checklist. C2-13 remains optional; C2-04 remains an optional family beat, consistent with its current runtime status. The earlier C2-02, C2-03, C2-05, C2-06, C2-07, C2-08, C2-09, C2-10 and C2-11 source scenes are integrated into the longer mainline scenes listed below; do not schedule them separately. The original expansion units, C2-42 through C2-62, and the later C2-64 through C2-84 additions form the current 61-entry required screenplay route; C2-41 remains an optional alternate to the C2-28 morning segment. The date-boundary close is Monday 6 July, after C2-84. C2-65 and C2-67 use the already established Monsoon Welcome Market and Lake Lights Evening; they do not create new festivals. C2-14 is the only chapter-completion transition. C2-01 and C2-12 remain the shared-space anchors and C2-14 is the date-boundary transition. The cast in C2-01 and C2-12 must be assembled only from residents who are actually visible and available and whom Candy has already met. Never write a character into the scene just because the outline names them. If only one eligible neighbour is present, use that character as the lead and let the others' contributions arrive through a later, properly attributed update. If the player never visits the square, the residents still reach a modest arrangement; the observer closing must not invent Candy's attendance or knowledge.
+The scene map is a production sequence, not a rigid checklist. C2-13 remains optional; C2-04 remains an optional family beat, consistent with its current runtime status. The earlier C2-02, C2-03, C2-05, C2-06, C2-07, C2-08, C2-09, C2-10 and C2-11 source scenes are integrated into the longer mainline scenes listed below; do not schedule them separately. The 44 in-scope V1 entries comprise the original expansion units and the in-window C2-65, C2-67 and C2-84 scenes, alongside the legacy anchors. C2-64, C2-66, C2-68–C2-77 and C2-79–C2-83 are deferred post-boundary candidates, not required V1 mainline. C2-41 remains an optional alternate to the C2-28 morning segment. C2-84 is the final scheduled scene on Sunday 28 June night; C2-14 closes after the date changes to Monday 29 June. C2-65 and C2-67 use the already established Monsoon Welcome Market and Lake Lights Evening; they do not create new festivals. C2-14 is the only chapter-completion transition. C2-01 and C2-12 remain the shared-space anchors and C2-14 is the date-boundary transition. The cast in C2-01 and C2-12 must be assembled only from residents who are actually visible and available and whom Candy has already met. Never write a character into the scene just because the outline names them. If only one eligible neighbour is present, use that character as the lead and let the others' contributions arrive through a later, properly attributed update. If the player never visits the square, the residents still reach a modest arrangement; the observer closing must not invent Candy's attendance or knowledge.
 
 ---
 
 ## Mainline expansion draft — 27 December 2026
 
-Historical expansion note — 27 December 2026. The original 16 standalone schedule-aware scene units (C2-15–C2-17, C2-19–C2-26, C2-28–C2-29, C2-32, C2-36 and C2-37) were the first expansion batch. Their source/candidate notes remain in [`CHAPTER-2-MAINLINE-EXPANSION.md`](CHAPTER-2-MAINLINE-EXPANSION.md); the current playable-order map above and the 61-entry master screenplay supersede this earlier inventory. C2-18 was integrated into C2-22; C2-27, C2-30, C2-31, C2-33, C2-34, C2-35, C2-38 and C2-39 remain integration notes; C2-40 was an integration note for the original C2-14 close. The current screenplay route is intended to support **5–6 hours of player-facing main authored story**, but its route estimate is not measured runtime and the additional scenes are not automatically runtime triggers. C2-28 remains split into morning and afternoon segments with safe recovery if either is missed. Runtime authority remains the implemented story in `src/story`; this screenplay is the narrative master, not proof that all 61 entries are playable.
+Historical expansion note — 27 December 2026. The original 16 standalone schedule-aware scene units (C2-15–C2-17, C2-19–C2-26, C2-28–C2-29, C2-32, C2-36 and C2-37) were the first expansion batch. Their source/candidate notes remain in [`CHAPTER-2-MAINLINE-EXPANSION.md`](CHAPTER-2-MAINLINE-EXPANSION.md); the current playable-order map above and the 61-entry master screenplay supersede this earlier inventory. C2-18 was integrated into C2-22; C2-27, C2-30, C2-31, C2-33, C2-34, C2-35, C2-38 and C2-39 remain integration notes; C2-40 was an integration note for the original C2-14 close. The two-week V1 screenplay route is intended to support **5–6 hours of player-facing main authored story**, but its route estimate is not measured runtime and the additional scenes are not automatically runtime triggers. C2-28 remains split into morning and afternoon segments with safe recovery if either is missed. Runtime authority remains the implemented story in `src/story`; this screenplay is the narrative master, not proof that all 61 entries are playable.
 
 ## 3. Script
 
@@ -4663,7 +4663,7 @@ Chapter Two is not ready to call playable until:
 
 The current Chapter Two screenplay has **61 required mainline entries** and two optional top-level sections (C2-41 and C2-63). C2-04 and C2-13 are optional legacy sections outside the required route; C2-28 morning is an optional alternate segment. The seven major player choices remain C2-01, C2-12, C2-28, C2-43, C2-47, C2-58 and C2-60.
 
-The route counter assumes full attendance across all **61 required entries** and all three eligible residents already known and present at C2-01/C2-12. Under the established priority rule, Ananya leads both scenes; only her lead-specific dialogue is counted, while all eligible individual/pair resident exchanges remain available. The C2-01 choice is paired with its matching C2-12 carry-forward. C2-12's choice, local outcome and C2-14 reflection are jointly matched. C2-28's choice, local outcome and C2-14 callback are jointly matched. C2-43 is paired with its C2-22 wording callback; C2-47 with its C2-14 outcome callback; and C2-58 with its C2-26 invitation callback. C2-60 is the seventh independent choice.
+The route counter assumes full attendance across all **44 in-scope V1 entries** and all three eligible residents already known and present at C2-01/C2-12. Under the established priority rule, Ananya leads both scenes; only her lead-specific dialogue is counted, while all eligible individual/pair resident exchanges remain available. The C2-01 choice is paired with its matching C2-12 carry-forward. C2-12's choice, local outcome and C2-14 reflection are jointly matched. C2-28's choice, local outcome and C2-14 callback are jointly matched. C2-43 is paired with its C2-22 wording callback; C2-47 with its C2-14 outcome callback; and C2-58 with its C2-26 invitation callback. C2-60 is the seventh independent choice.
 
 C2-57 includes exactly one recorded prologue-motivation dialogue callback when that flag exists. C2-12's household-memory callback catalogue is author-facing planning text, not player-facing dialogue, and is excluded. Conditional labels, author metadata, continuity/safe-resume notes, first-meeting recovery alternatives and missed-scene paths are excluded from the route count. Optional C2-04/C2-13/C2-41/C2-63 and the C2-28 morning segment are excluded. The representative estimate uses the lower median-length branch within each matched choice group; it is not a typical-playthrough estimate.
 
@@ -5091,7 +5091,7 @@ If an eligible resident was present, I step away while the conversation continue
 
 ## C2-64 — The lane without lights
 
-**Provisional window:** Wednesday 1 July, night.  
+**Provisional window:** Deferred post-chapter candidate — not part of the V1 Chapter Two mainline.
 **Location:** Grandparents' veranda and the lane between the principal homes.  
 **Cast:** Candy, Ajja and Ajji; neighbours appear only if Candy has already met them and they are naturally present outside their homes.  
 **Mainline role:** Give the neighbourhood an ordinary shared moment outside the square discussion. A brief power cut changes the evening rhythm without becoming an emergency, a quest or a new system. The scene is about people being near one another without needing a meeting or a reason to organise anything.
@@ -5278,7 +5278,7 @@ When I go inside, the lamp is still on the table. Ajji tells me to switch it off
 
 ## C2-66 — The first follow-through
 
-**Provisional window:** Monday 29 June, afternoon.  
+**Provisional window:** Deferred post-chapter candidate — not part of the V1 Chapter Two mainline.
 **Location:** Town square.  
 **Cast:** Candy; residents who are already known and actually present. No resident is forced into the scene to explain the outcome.  
 **Mainline role:** Show the first ordinary consequence of the residents' ongoing temporary trial and, when Candy attended C2-28, the limited next step selected there. The residents begin that step without treating it as a final layout decision. If Candy missed C2-28, the scene supplies only the current visible state and does not claim he heard the earlier discussion or that a new step was selected.
@@ -5387,7 +5387,7 @@ I leave by the green path. Behind me, the bench, notice and open patch remain pa
 
 ## C2-68 — The version she sent
 
-**Provisional window:** Thursday 2 July, afternoon.
+**Provisional window:** Deferred post-chapter candidate — not part of the V1 Chapter Two mainline.
 
 **Availability gate:** This is the conditional mainline follow-through for Isha's college composition. It uses her established Thursday-afternoon Shetty-home window and is available only after Candy has met Isha and her existing three-stage arc is complete (`met-isha` and `isha-arc-3-complete`). If either prerequisite is absent, leave the scene unplayed and let Isha's existing introduction/arc retain priority; do not force a first meeting or interrupt an unfinished arc.  
 **Location:** Shetty home.  
@@ -5470,7 +5470,7 @@ She closes the folder. There is no deadline announcement or dramatic sense of co
 
 ## C2-69 — The version the group kept
 
-**Provisional window:** Wednesday 1 July, afternoon.
+**Provisional window:** Deferred post-chapter candidate — not part of the V1 Chapter Two mainline.
 
 **First-meeting priority:** If Candy has not met Tara, her existing `tara-first-meeting` event at Nayak home takes priority in this Wednesday-afternoon window. Once it sets `met-tara`, C2-69 can follow in the same window; do not duplicate the introduction or create a second flag. If C2-48 or C2-37 was attended, no first-meeting event is needed.  
 **Location:** Nayak home.  
@@ -5535,7 +5535,7 @@ She grins and takes the sheet towards her room. The group will play it again whe
 
 ## C2-70 — The names in the notebook
 
-**Provisional window:** Saturday 4 July, morning.
+**Provisional window:** Deferred post-chapter candidate — not part of the V1 Chapter Two mainline.
 
 **First-meeting recovery:** If Candy has not met Kavitha, she introduces herself before showing the notebook: **KAVITHA:** I'm Kavitha, Rohan and Tara's mother. I don't think we've properly met. Record the ordinary first-meeting memory in her existing `kavitha-nayak` resident acquaintance record; do not create any new `met-*` or persistent route flag. Do not repeat the introduction if C2-45 was attended.  
 **Location:** Nayak home, veranda.  
@@ -5636,7 +5636,7 @@ She carries the notebook inside. The conversation has not become a biology lesso
 
 ## C2-71 — What the trial leaves behind
 
-**Provisional window:** Sunday 5 July, afternoon.  
+**Provisional window:** Deferred post-chapter candidate — not part of the V1 Chapter Two mainline.
 **Location:** Town square.  
 **Cast:** Candy; Ananya, Meera, Devika and Deepa only if each is already known and naturally present. No one is summoned to complete the group.  
 **Mainline role:** Give the shared-space story a proportionate conclusion after another week of ordinary use. The residents decide what to retain for now, but do not declare the square permanently finished or assign ongoing duties.
@@ -5750,7 +5750,7 @@ I walk towards the green path. The place has not become perfect, and it does not
 
 ## C2-72 — A call from Appa
 
-**Provisional window:** Thursday 2 July, evening.  
+**Provisional window:** Deferred post-chapter candidate — not part of the V1 Chapter Two mainline.
 **Location:** Grandparents' home; Candy's room or the veranda.  
 **Cast:** Candy and Raghav (Appa) by phone. Amma and other family members are not assumed to join.  
 **Mainline role:** Give Candy and his father a direct, warm conversation during the longer stay. Raghav is not a distant authority or a source of pressure; he has his own work and family rhythm, and he can miss Candy without asking him to end the visit.
@@ -5847,7 +5847,7 @@ The call has not made a plan or settled when I will return. It has made the dist
 
 ## C2-73 — The sample lesson
 
-**Provisional window:** Saturday 4 July, evening.  
+**Provisional window:** Deferred post-chapter candidate — not part of the V1 Chapter Two mainline.
 **Location:** Candy's room or the grandparents' veranda; Nandini by phone.  
 **Cast:** Candy and Nandini. Lakshmi may be nearby but is not assumed to join.  
 **Mainline role:** Continue Nandini's independent course decision from C2-57. She tests the actual sample and makes her own next decision without asking Candy to choose for her.
@@ -5926,7 +5926,7 @@ I put the phone down. The evening continues around me. I can be interested in wh
 
 ## C2-74 — The people who wait
 
-**Provisional window:** Tuesday 30 June, morning.  
+**Provisional window:** Deferred post-chapter candidate — not part of the V1 Chapter Two mainline.
 **Location:** Old Junction tea stall.  
 **Cast:** Candy, Basavaraj and Shankar. The tea-stall owner is present in the background.  
 **First-meeting recovery:** If Candy missed C2-16, Shankar introduces Basavaraj before Basavaraj's ordinary greeting: **SHANKAR:** This is Basavaraj. He drives an auto around town. **BASAVARAJ:** I'm Basavaraj. We haven't properly met. Do not imply prior acquaintance; no new persistent flag is required. After the introduction, Basavaraj uses the ordinary greeting below.  
@@ -6049,7 +6049,7 @@ The tea stall remains behind me, with the newspaper folded on the table and the 
 
 ## C2-75 — The spoon in the kitchen
 
-**Provisional window:** Monday 29 June, morning.  
+**Provisional window:** Deferred post-chapter candidate — not part of the V1 Chapter Two mainline.
 **Location:** Grandparents' home, kitchen.  
 **Cast:** Candy and Ajji. Ajja is not assumed to be present.  
 **Mainline role:** Give Candy and Ajji a small shared domestic moment that is not an errand or a household duty. The scene shows how their relationship has room for ordinary company without making Candy responsible for the meal.
@@ -6178,7 +6178,7 @@ I do. She finishes her breakfast, then carries the bowl to the sink. The kitchen
 
 ## C2-76 — The label in small print
 
-**Provisional window:** Wednesday 1 July, morning.  
+**Provisional window:** Deferred post-chapter candidate — not part of the V1 Chapter Two mainline.
 **Location:** Sahana Pharmacy.  
 **Cast:** Candy and Sahana, the scheduled pharmacist. Other customers remain unnamed and their private questions are not exposed.  
 **Mainline role:** Give an established public destination a memorable human interaction. Sahana's care is shown through patient explanations and privacy, not through a medical emergency or a new service system.
@@ -6255,7 +6255,7 @@ Outside, the road is brighter than it looked from the pharmacy. I have spent onl
 
 ## C2-77 — The bridge that stayed up
 
-**Provisional window:** Friday 3 July, morning.  
+**Provisional window:** Deferred post-chapter candidate — not part of the V1 Chapter Two mainline.
 **Location:** Ananya's home.  
 **Cast:** Ananya and Candy; her children are present only as offscreen voices and activity.  
 **Mainline role:** Follow through on the family interruption in C2-46 and show Ananya's home life beyond client work. Candy is a neighbour visiting, not a helper, tutor or substitute parent.
@@ -6425,7 +6425,7 @@ He says it as though that is the best part. The model can change because he is s
 
 ## C2-80 — The reply to the report
 
-**Provisional window:** Monday 29 June, evening.  
+**Provisional window:** Deferred post-chapter candidate — not part of the V1 Chapter Two mainline.
 **Location:** Shetty home.  
 **Cast:** Kiran and Candy. Deepa and the children are not assumed present.  
 **Mainline role:** Give C2-21 a concrete but limited follow-through. The report is acknowledged by the responsible channel, but no inspection result or repair is invented. Kiran's professional boundary remains intact.
@@ -6496,7 +6496,7 @@ I leave the house with the same information he has: the concern was received, an
 
 ## C2-79 — A table between errands
 
-**Provisional window:** Sunday 5 July, morning.  
+**Provisional window:** Deferred post-chapter candidate — not part of the V1 Chapter Two mainline.
 **Location:** Corner Café.  
 **Cast:** Candy; the full neighbour exchange is available only when Ananya, Meera and Devika are each already known and naturally present. Nikhil is at work behind the counter.  
 **Mainline role:** Give the adult neighbours a brief social moment outside the shared-square discussion and their professional lives. This is not a meeting, group project or romance milestone. Each person arrives and leaves on her own schedule.
@@ -6601,7 +6601,7 @@ When I leave, I carry no new obligation with me.
 
 ## C2-81 — The route he won't rush
 
-**Provisional window:** Friday 3 July, evening.  
+**Provisional window:** Deferred post-chapter candidate — not part of the V1 Chapter Two mainline.
 **Location:** Nayak home, dining area.  
 **Cast:** Sandeep and Candy. Kavitha, Rohan and Tara are not assumed present.  
 **Mainline role:** Show Sandeep's own professional judgement and family rhythm outside the schedule conversation in C2-45. His work is about people and timing, not simply moving things as quickly as possible.
@@ -6674,7 +6674,7 @@ As I leave, he returns to the table and picks up the glass of water. The work ha
 
 ## C2-82 — The evening that stays ordinary
 
-**Provisional window:** Sunday 5 July, night.  
+**Provisional window:** Deferred post-chapter candidate — not part of the V1 Chapter Two mainline.
 **Location:** Grandparents' home, veranda.  
 **Cast:** Candy, Ajja and Ajji.  
 **Mainline role:** Give the three-week stay a warm family pause without turning it into a farewell or asking Candy to decide how long he will remain. The grandparents can enjoy his company while keeping their own routines.
@@ -6777,7 +6777,7 @@ I stay on the veranda until the air cools further. The newspaper remains folded,
 
 ## C2-83 — The folder she closes
 
-**Provisional window:** Wednesday 1 July, evening.  
+**Provisional window:** Deferred post-chapter candidate — not part of the V1 Chapter Two mainline.
 **Location:** Meera's home.  
 **Cast:** Meera and Candy.  
 **Mainline role:** Give Meera's personal monsoon photo essay a deliberate pause. She decides what she wants to keep private and unfinished, without turning Candy into an editor or making publication a milestone.
@@ -6844,7 +6844,7 @@ There is no publication plan, client delivery or request for approval. The essay
 
 ## C2-84 — The book on the shelf
 
-**Provisional window:** Monday 6 July, morning.  
+**Provisional window:** Sunday 28 June, night; final scheduled mainline scene.  
 **Location:** Candy's room at the grandparents' home.  
 **Cast:** Candy; Ajja and Ajji may be heard elsewhere in the house.  
 **Mainline role:** Pay off the book memory from C2-62 with a small personal action. Candy makes room for an ordinary routine without deciding how long he will stay or turning the room into a permanent claim.
@@ -6931,179 +6931,44 @@ The distinction is small, but it feels honest. I can be comfortable here without
 
 ## C2-14 — The next week begins
 
-**Provisional window:** Monday 6 July, later morning, after C2-84; date boundary after Sunday 5 July.  
-**Location:** Candy's room and the grandparents' home.  
+**Provisional window:** Monday 29 June, date-boundary transition after Sunday 28 June and the final-night C2-84 scene.  
+**Location:** Personal journal; no NPC location event.  
 **Cast:** Candy; no NPC event is required.  
-**Mainline role:** Close the three-week slice without manufacturing a finale. The date changes, but the neighbourhood continues. Candy carries forward what he actually experienced and leaves the decisions he did not witness with the people who made them.
+**Mainline role:** Close the two-week chapter without manufacturing a finale. The date changes, but the neighbourhood continues. Candy carries forward what he actually experienced and leaves the decisions he did not witness with the people who made them.
 
-Monday, 6 July.
+Monday, 29 June.
 
-The date has moved on. The last three weeks were made of small things: doors opening, plans changing, people disagreeing and then carrying on with their day. Some conversations lasted only a few minutes; others stayed with me after I had gone home. A few things remain unsettled, but the town has not stopped because of that.
+The date has moved on, but the neighbourhood has not turned into something else overnight. The two weeks were made of small things: doors opening, plans changing, people disagreeing and then carrying on with their day. Some conversations lasted only a few minutes; others stayed with me after I had gone home.
 
-I think about the square. If I completed C2-12 with at least one eligible resident present and heard the resident-led discussion, I remember the next step that followed my choice. If I kept the clear path as the first priority, I remember that the residents chose to examine the route with the bench occupied; I do not assume the layout was already changed or proven easier. If I prioritised the shaded sitting place, I remember that the residents kept the shaded seat as part of the temporary trial while leaving the route open for further observation. If I asked to compare both layouts on different days, I remember that the residents kept the alternatives open and chose ordinary use over treating one afternoon as a final answer. If I stayed out of the decision, I remember that the residents kept the arrangement temporary and made their next step without relying on my preference. If I completed C2-12 as a Candy-only observation because no eligible resident was present, I remember only my own private preference and the temporary arrangement I saw; I do not claim the residents heard me or changed their next step. If I missed C2-12, I do not claim to know which next step the residents chose.
+**Shared-space reflection — use only the matching recorded outcome:**
 
-If I attended the first conversation but missed the later trial, I do not pretend to know which arrangement the residents kept. I remember being present for the beginning and absent from the later decision. If I missed both conversations, the neighbourhood carried on without me, as it should. I do not know every discussion or decision. I only know the square is still part of everyone's ordinary day.
+- If the residents kept the route clear: The residents kept the route clear and moved the bench out of the way. The square is still ordinary, but it is easier to pass through without asking someone to move.
+- If the residents kept the shaded seat: The bench stayed under the tree, with the path left open beside it. It is a small arrangement, and it can still be changed if it stops working.
+- If the residents chose to compare layouts: They chose to compare the layouts through ordinary use rather than treating one afternoon as a final answer.
+- If Candy chose to observe: I chose to watch rather than decide. The residents kept the decision with the people who use the square every day.
+- If C2-12 was completed but no later resident-led trial was heard: I was there for the first conversation about the square, but I missed the later trial. I do not know which arrangement the residents kept, and I will not pretend I saw a decision I was not there for.
+- If the shared-space conversations were missed: I missed the conversations about the square. The neighbourhood carried on without me, as it should. I do not know every discussion or decision; I only know the place is still part of everyone's ordinary day.
 
-**C2-28 outcome callback — use exactly one path if Candy attended the Sunday review; otherwise omit this block:**
+**Personal callbacks — include only when the supporting acquaintance and arc flags exist:**
 
-The man who spoke with me passed my observation along; the residents considered it but made their own choice.
+- If C2-84 was completed: The book is on the shelf now. I had not finished it, and I did not need to finish it that morning. It was a small choice to make room for something I wanted to keep reading, not a promise to stay.
+- If I met Meera and her privacy or consent arc was meaningfully established: Meera's photographs left me paying attention to the people behind an image, not only the frame. Asking before including someone matters as much as choosing what to show.
+- If I met Devika and her boundary or agreement arc was meaningfully established: Devika kept returning to the difference between explaining a rule and deciding it for someone else. A shared arrangement only works when the people living with it have a say.
+- If I met Ananya and her design arc was meaningfully established: Ananya's sketches made me look at the square as a place people actually move through and use, not just a shape that looks good on paper.
 
-- **If the residents chose to move the bench slightly:** I remember that the next step was a small, reversible adjustment and another look at the walking route. The seat might lose a little shade, but the residents wanted to see what changed before deciding anything further.
-- **If the residents chose to improve the notice:** The bench stayed where it was. The next step was to make the temporary arrangement easier to understand from the green-path approach, without confusing a visibility problem with a layout problem.
-- **If the residents chose to preserve the open patch:** They left that part of the square unassigned. It could remain useful for passing, pausing or play without being filled just to make the plan look complete.
-- **If the residents chose to wait for more observations:** Nothing new was moved or rewritten. The current arrangement remained temporary while people continued using it in ordinary ways.
-
-The other things I learned are smaller and less tidy. People here have routines that continue whether I am there to see them or not. Some conversations stay with me; others end without needing a conclusion. Work continues after a conversation ends, and a room, a drawing, a rehearsal or a photograph can belong to someone without becoming a project for the whole neighbourhood.
-
-If Meera's privacy or consent choices were part of my time here, her photographs have left me paying attention to the people behind an image, not only the frame. Asking before including someone matters as much as choosing what to show.
-
-**C2-47 outcome callback — use exactly one path if Candy attended C2-47; otherwise omit this block:**
-- **If Candy kept the print private and used the empty-space photographs:** I remember the third print going into its own sleeve while the two empty-space views stayed in the working folder. Meera did not have to use the most striking image to make the sequence honest.
-- **If Candy suggested cropping the person out:** I remember Meera testing the crop and deciding that it removed the part of the path that made the photograph useful. The original stayed private; the empty-space views carried the record.
-- **If Candy suggested asking for permission only if they naturally met again:** I remember that Meera left the possibility open without searching for the person or making publication depend on a yes. The image remained private unless a natural opportunity arose.
-- **If Candy suggested holding the whole sequence unpublished:** I remember that Meera was willing to wait, but she did not let one uncertain photograph make the two appropriate images unusable. A smaller, honest selection remained possible.
-
-If I attended C2-61, I remember Meera's provisional working title, *Between showers*. She had not decided whether the sequence would become anything public, and she was still free to change its order. The title belonged to her work, not to a promise she had made to me. If I missed C2-61, this callback is omitted; later encounters do not retroactively give me knowledge of the June prints or title.
-
-If Devika's boundary or agreement work was part of my time here, I remember the difference between explaining a rule and deciding it for someone else. A shared arrangement only works when the people living with it have a say.
-
-If Ananya's design work was part of my time here, her sketches have made me look at the square as a place people actually move through and use, not just a shape that looks good on paper.
-
-**C2-57 family-call callback — include only if Candy attended C2-57; otherwise omit this paragraph:**
-
-If I spoke with Amma and Nandini on the call, I remember that Nandini was comparing the course with the time she actually had, not deciding from the description alone. She had not enrolled, and I do not assume that she has now. The decision remains hers.
-
-**C2-20 Kabir model callback — include only if Candy attended C2-20; otherwise omit this paragraph:**
-
-If I visited the Shetty home while Kabir was building his model, I remember that he left the bus-stop question open. He could test the turning space, but he had not decided where people should wait. It was his model, and he could change it.
-
-**C2-67 Lake Lights Evening callback — include only if Candy attended C2-67; otherwise omit this paragraph:**
-
-If I went to the lake with Ajja and Ajji, I remember the lamps set back from the water and the small groups sharing the path. The evening was a gathering, not a performance; when we left, the lake was still there in its ordinary darkness.
-
-**C2-65 Monsoon Welcome Market callback — include only if Candy attended C2-65; otherwise omit this paragraph:**
-
-If I walked through the Monsoon Welcome Market, I remember the stalls under the awnings and how the town felt busier without becoming unfamiliar. People browsed, vendors served the next customers, and the market carried on without everyone needing to gather in one place.
-
-**C2-66 first follow-through callback — include only if Candy attended C2-66; otherwise omit this paragraph:**
-
-**If Candy attended C2-28:**
-
-I remember the visible state of the limited next step the residents selected after Sunday's review. Any eligible residents who were present discussed its first ordinary use; if none were present, I saw only the arrangement and did not learn what they thought. It was still a trial. The first ordinary afternoon gave them something to observe, not a final answer.
-
-**Author-only fallback:**
-
-If Candy missed C2-28, use this alternate callback: I remember the original temporary arrangement still in place, with no additional change visible to me. Any residents present discussed current use rather than a choice I had missed; if none were present, I saw only the visible arrangement and did not know what the residents had decided.
-
-**C2-68 Isha coursework callback — include only if Candy attended C2-68; otherwise omit this paragraph:**
-
-If I spoke with Isha after she tested her rain composition, I remember that she chose the version she wanted to keep working on. She had sent it for a first impression, but the design and its meaning remained hers.
-
-**C2-69 Tara rehearsal callback — include only if Candy attended C2-69; otherwise omit this paragraph:**
-
-If Tara told me about the group's next rehearsal, I remember that they kept a shared version of the transition. She had accepted a useful change without pretending she had never preferred her own idea.
-
-**C2-70 Kavitha notebook callback — include only if Candy attended C2-70; otherwise omit this paragraph:**
-
-If I saw Kavitha's field notebook, I remember the pressed leaves and the questions she had left open beside them. It was something she kept for herself, not another school task.
-
-**C2-71 final trial review callback — include only if Candy attended C2-71 and heard an eligible resident-led review; otherwise omit this paragraph:**
-
-If I heard the residents' final review, I remember that they kept the current temporary arrangement for ordinary use, with the limited C2-28 adjustment retained where applicable. It was not a permanent decision or a new duty.
-
-**C2-83 Meera photo-essay callback — include only if Candy attended C2-83; otherwise omit this paragraph:**
-
-If Meera showed me the folder of monsoon photographs, I remember that she chose to keep the essay private and unfinished for now. The title remained provisional, and she wanted more time to notice what belonged in the sequence.
-
-**C2-72 Appa call callback — include only if Candy attended C2-72; otherwise omit this paragraph:**
-
-If Appa called while I was staying with Ajja and Ajji, I remember that he was glad I had time to settle in. He missed me, but he did not ask me to shorten the visit or make a plan before I was ready.
-
-**C2-73 Nandini course callback — include only if Candy attended C2-73; otherwise omit this paragraph:**
-
-If Nandini told me about the sample lesson, I remember that she had not enrolled. She planned to compare one more course and decide when she knew what would fit her actual week.
-
-**C2-74 Shankar tea-stall callback — include only if Candy attended C2-74; otherwise omit this paragraph:**
-
-If I spoke with Shankar and Basavaraj at Old Junction, I remember their different views of the people who use the town's public spaces. Shankar noticed the people who wait; Basavaraj thought about the journey each person needed to make.
-
-**C2-75 Ajji breakfast callback — include only if Candy attended C2-75; otherwise omit this paragraph:**
-
-If I shared breakfast with Ajji, I remember the first uneven piece she made for the pan and the better-shaped one she left for me. She did not need help; she was happy to have me sit with her.
-
-**C2-79 Corner Café callback — include only if Candy attended C2-79; otherwise omit this paragraph:**
-
-If I spent the morning at Corner Café, I remember taking a quiet pause between errands. Nikhil let me settle without turning the visit into an appointment or asking me to join a plan. The café carried on around me, and I left with no new obligation.
-
-**C2-84 book-shelf callback — include only if Candy attended C2-84; otherwise omit this paragraph:**
-
-The book is on the shelf now. I had not finished it, and I did not need to finish it that morning. It was a small choice to make room for something I wanted to keep reading, not a promise to stay.
-
-**C2-76 Sahana Pharmacy callback — include only if Candy attended C2-76; otherwise omit this paragraph:**
-
-If I stopped at Sahana Pharmacy, I remember how she took time to explain a label without making a simple visit feel complicated. I left without buying anything, and she did not make that a problem.
-
-**C2-77 Ananya family callback — include only if Candy attended C2-77; otherwise omit this paragraph:**
-
-If I saw the paper bridge at Ananya's home, I remember that the children kept changing it and she let them work out what happened. She was not trying to turn their afternoon into a lesson.
-
-**C2-78 Kabir model callback — include only if Candy attended C2-78; otherwise omit this paragraph:**
-
-If Kabir showed me the separate card for his bus stop, I remember that he could move it without changing the whole road. He had found another way to test his own idea, and he had not decided it was finished.
-
-**C2-81 Sandeep logistics callback — include only if Candy attended C2-81; otherwise omit this paragraph:**
-
-If I spoke with Sandeep while he adjusted a delayed delivery, I remember that he chose to give the customer an honest new window rather than ask the driver to rush. He left the work with the people handling it.
-
-**C2-82 grandparents' evening callback — include only if Candy attended C2-82; otherwise omit this paragraph:**
-
-If I sat with Ajja and Ajji on the last Sunday evening, I remember that nobody treated it as a farewell. They had their own plans for Monday, and I could enjoy being there without promising when I would return.
-
-**C2-80 paving-report callback — include only if Candy attended C2-80; otherwise omit this paragraph:**
-
-If Kiran showed me the reply to the paving report, I remember that it had been acknowledged but not assessed. The next step belonged to the responsible people, not to Kiran or me.
-
-**C2-64 power-cut callback — include only if Candy attended C2-64; otherwise omit this paragraph:**
-
-If I sat on the veranda during the brief power cut, I remember the small lights appearing across the lane and a few voices crossing between the houses. The evening carried on without turning the outage into an event, and when the power returned, everyone went back to their own plans.
-
-**C2-46 client-room callback — include only if Candy attended C2-46; otherwise omit the following paragraph:**
-
-If I visited Ananya for the client-room follow-up, I remember that the client tried moving the chair before waiting for a finished drawing. The route became easier to use, but the corner still needed a lighting check. Ananya left that next decision with the people who live in the room; the project was not finished just because one adjustment helped.
-
-I do not need to turn every conversation into a lesson. Some were simply pleasant; others were awkward for a moment and then passed. Some people were busy, while others had time to sit and talk. Nobody has become a different person because I spent three weeks nearby, and I have not become responsible for keeping the town in motion.
-
-A few things remain unsettled, but that does not make these three weeks unfinished. The people here will keep making their own decisions tomorrow, whether I am there to see them or not. The square may look slightly different next time I pass. The bakery will make another batch. Ajja will decide whether to take the lake path or the other side. Nandini will make her own decisions about what comes next. Meera will choose what to photograph. Devika will return to the work she set aside. Their lives do not wait for a chapter to end.
-
-The house is quiet. I can hear movement from the kitchen and the faint sound of the newspaper being folded. The morning has begun without ceremony.
-
-My phone lights up on the desk. Arjun has sent a message.
-
-**ARJUN:** Still playing that same game, or have you finally escaped?
-
-I smile at the screen. I tell him I stopped playing it a while ago. I had kept returning because it was familiar, even after the fun had thinned out.
-
-**ARJUN:** You were loyal to that thing for years. I thought you'd be playing it when you were forty.
-
-**CANDY:** At this rate, I'll be forty before I find something else.
-
-He replies with a laughing emoji, then asks whether I have found another game. I tell him not really. I have been trying a few things, but nothing has settled into a routine.
-
-**ARJUN:** No rush. You don't have to replace one habit with another just to fill the space.
-
-I read that twice. It sounds more thoughtful than I expect from him, which probably means he will make a joke about it in the next message.
-
-**CANDY:** Since when did you become sensible?
-
-**ARJUN:** Don't tell anyone. It will ruin my reputation.
-
-I put the phone down before the conversation turns into another round of teasing. There is no plan to play together or a promise to find something new. It is enough to know he thought to ask. The old game can remain something I used to play; I do not need to make its absence into a problem that must be solved during this stay.
+There are still things nobody has settled. That does not make the week unfinished. The people here will keep making their own decisions tomorrow, whether I am there to see them or not.
 
 **CHAPTER-CLOSE ACKNOWLEDGEMENT — C2-14**
 
-- **Let the three weeks settle before moving on.**  
+- **Let the week settle before moving on.**  
   I let the date change without pretending everything is finished. The square will keep being used, and the people here will keep making small decisions. I can carry the moments that mattered without deciding what they all have to mean.
 
 This is a single closing acknowledgement, not a branching decision or an additional major player choice. It completes Chapter Two without awarding a relationship change or implying that every optional encounter happened.
 
-**Continuity:** C2-14 is a date-boundary transition that occurs once the world moves beyond Sunday 5 July 2026. It does not consume another daily period. The shared-space reflection must follow the flags actually recorded. The C2-66 callback requires actual C2-66 attendance and uses the matching C2-28 attended/missed version; do not claim Candy heard resident discussion when no eligible resident was present. The C2-84 book-shelf callback appears only when C2-84 attendance is recorded; if Candy missed C2-84, omit that paragraph and do not claim the book was moved onto the shelf. Personal callbacks for Meera, Devika and Ananya appear only when the relevant acquaintance and arc flags are present. Do not claim Candy attended an optional scene or witnessed an outcome that was not recorded.
+**Chapter completion flag:** `chapter-two-complete`.  
+**Time handling:** The date-boundary transition does not consume another daily period.  
+**No forced relationship outcome.** The chapter closes with familiarity and continuity, not a universal friendship milestone.
+
+**Continuity:** C2-14 occurs once the world moves beyond Sunday 28 June 2026, after the final scheduled C2-84 scene on Sunday night. The shared-space reflection follows only the flags actually recorded. The C2-84 book callback appears only when C2-84 attendance is recorded; if Candy missed it, omit that paragraph and do not claim the book was moved onto the shelf. Personal callbacks for Meera, Devika and Ananya appear only when the relevant acquaintance and supporting arc flags exist. Do not claim Candy attended a deferred or optional scene or witnessed an outcome that was not recorded.
+
+---
