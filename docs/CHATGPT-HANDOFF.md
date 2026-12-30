@@ -1,15 +1,16 @@
 ## Latest Chapter Two handoff — 30 December 2026
 
-- PR #283 remains open, draft and unmerged. Latest source/test head `e53c3b525437818bda19a4ed191cd604e4e7318c` passed Verify game **#3618** with **617/617 tests**, story/relationship validation, TypeScript checking and Vite production build. [Run #3618](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52616230601).
-- The latest fully verified documentation head `8a70bedb93d684366b960a5f01f2da97cd7fdc79` passed Verify game **#3620** with **617/617 tests**, story/relationship validation, TypeScript checking and Vite production build. [Run #3620](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52616394846).
-- C2-20, C2-62, C2-78 and C2-84 are now connected to the runtime. C2-20's missed-window route is recovered at C2-78, including the same-afternoon first-meeting handoff; C2-62 is gated on C2-20 and supplies the book-location state used by C2-84; C2-14 follows C2-84 or the final morning window if it was missed.
-- Seven of the 61 required Chapter Two mainline entries are now connected to runtime. **54 required entries remain screenplay-only.** Do not describe the full 61-entry chapter as playable or complete.
-- The selected-path editorial estimate remains **71,899 / 71,978 / 72,092** shortest/representative/longest across 61 required entries and seven major choices. These are editorial counts, not measured runtime.
-- Chapter One PR #371 remains open/draft/unmerged at source/test head `67168c7da5e9e7a153323d3d16562f8e05f15cf8`; Verify #3452 passed on that exact head. Timed story-only playthrough and fluent native-speaker review remain outstanding.
-- Do not merge/rebase, start Chapter Three or unrelated gameplay integration, or build an APK during the current story-completion pass. The full timed Chapter Two playthrough remains outstanding.
-
+- PR #283 is **open, draft and unmerged**. Current source/test head: `e82ce7458e00e5ff427023b97326e9193a48ffcc`. Verify game **#52803258334 passed** on this exact head: **730/730 tests**, story/relationship validation, TypeScript checking and Vite production build.
+- **61/61 required Chapter Two entries are connected to runtime.** The current screenplay has 63 top-level entries: 61 required and optional C2-41/C2-63. C2-79's named-neighbour exchange is not counted as an attended scene because none of those three residents is scheduled at Corner Café on Sunday morning; the Nikhil-only visit is the valid route.
+- Exact full-attendance/full-cast selected-path estimate: **72,078 / 72,157 / 72,271** shortest/representative/longest words. The shortest clears the 72,000-word floor by 78 words (about five hours at 240 WPM). This is not measured playtime or a typical-route prediction.
+- Six existing scenes were deepened (C2-23, C2-49, C2-73, C2-78, C2-79 and C2-80). No new scene, major choice, flag, schedule or gameplay system was added. The route-count test now guards the approved five-to-six-hour editorial range.
+- Chapter One PR #371 remains open/draft/unmerged at head `7cfd4c18a1096bdd556bff64a4e8459b5af8163d`; Verify game **#52651613199 passed** with **928/928 tests** and **273/273 scenes reachable**.
+- Remaining gates are a combined continuity and route-accessibility review, a timed story-only playthrough, and fluent native-speaker review of Romanised Kannada. No Android-device test or APK build is claimed.
+- Main is at `973dd4ccb005f84ddb4eb9048e0f192420af852a`. PR #283 is 259 commits behind main and divergent; PR #371 is 11 commits behind main and clean. Do not rebase or merge either PR. Once #371 is merged, merge current main into #283 with a normal two-parent merge commit, preserving both chapters, then run fresh verification.
+- Do not begin Chapter Three or free-roam/gameplay integration until the two-chapter story gates are complete.
 
 ---
+
 
 ## C2-63 final-week availability audit — 30 December 2026
 

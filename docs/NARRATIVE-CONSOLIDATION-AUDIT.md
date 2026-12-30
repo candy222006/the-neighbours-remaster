@@ -1,12 +1,15 @@
-## Latest Chapter Two runtime verification — 30 December 2026
+## Latest Chapter Two story and verification checkpoint — 30 December 2026
 
-- PR #283 remains open, draft and unmerged. Source/test head `e53c3b525437818bda19a4ed191cd604e4e7318c` passed Verify #3618 (**617/617 tests**, story/relationship validation, TypeScript and Vite build). Documentation head `8a70bedb93d684366b960a5f01f2da97cd7fdc79` passed Verify #3620 with the same **617/617** checks.
-- Four new mainline scenes (C2-20, C2-62, C2-78, C2-84) plus the C2-14 closing handoff are integrated. Seven of 61 required entries are runtime-connected; **54 remain screenplay-only**.
-- The route estimate remains 71,899 / 71,978 / 72,092 shortest/representative/longest player-facing words under full-attendance/full-cast assumptions. These are editorial counts, not playtime.
-- Chapter One PR #371 source/test head `67168c7da5e9e7a153323d3d16562f8e05f15cf8` passed Verify #3452. Timed story-only playthrough and fluent native-speaker review remain outstanding.
-- No merge/rebase, Chapter Three, unrelated gameplay integration, Android-device playtest or APK build is claimed.
+- PR #283 remains **open, draft and unmerged** on `avi/chapter-two-mainline-expansion-1`, source/test head `e82ce7458e00e5ff427023b97326e9193a48ffcc`. Verify game run **#52803258334 passed** on that exact head: **730/730 tests**, story/relationship validation, TypeScript checking and Vite production build.
+- The current route crosswalk records **61/61 required Chapter Two screenplay entries connected to runtime**. C2-41 and C2-63 remain optional; C2-28 morning remains an alternate segment. Runtime connection does not prove a complete manual playthrough.
+- Exact selected-path output: **72,078 shortest / 72,157 representative / 72,271 longest** player-facing words across 61 required entries and seven major choices, under full-attendance/full-cast assumptions. The shortest clears the 72,000-word lower editorial floor by 78 words. These are text estimates, not measured playtime.
+- The latest prose pass deepened C2-23, C2-49, C2-73, C2-78, C2-79 and C2-80 without adding scenes, major choices, flags, schedules or gameplay systems. Regression coverage protects the new beats and the five-hour route floor.
+- Chapter One PR #371 remains open/draft/unmerged at source/test head `7cfd4c18a1096bdd556bff64a4e8459b5af8163d`. Verify game run **#52651613199 passed** with **928/928 tests**, a **273/273 reachable-scene graph**, TypeScript/build and production-bundle checks.
+- Remaining story gates: combined continuity review across both chapters, a timed story-only playthrough, and fluent native-speaker review of the Romanised Kannada. No Android-device test or APK build is claimed.
+- Main is at `973dd4ccb005f84ddb4eb9048e0f192420af852a`; PR #283 is 259 commits behind main and remains divergent. PR #371 is 11 commits behind main and remains clean. Do not merge/rebase either PR during this pass. After #371 is merged by the repository owner, bring current main into #283 with a normal merge commit, preserving both chapters, then rerun verification.
 
 ---
+
 
 ## C2-74 missed-C2-16 dialogue order corrected — 30 December 2026
 

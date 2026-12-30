@@ -1,16 +1,21 @@
 ## Latest Chapter Two verification checkpoint — 30 December 2026
 
-PR #283 remains **open, draft and unmerged** on `avi/chapter-two-mainline-expansion-1`, based on `main` at `912dd4f2667a7a6112468115667c1c9915576d23`. The latest story/test head is `499f4958caa6a05925ed0a366b5ce750fd48ff5e`; Verify game **#3564 passed on that exact head** with **614/614 tests**, story/relationship validation, TypeScript checking and Vite production build. [Run #3564](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52611448159).
+PR #283 remains **open, draft and unmerged** on `avi/chapter-two-mainline-expansion-1`, source/test head `e82ce7458e00e5ff427023b97326e9193a48ffcc`. Verify game **#52803258334 passed** on that exact head: **730/730 tests**, story/relationship validation, TypeScript checking and Vite production build.
 
-The exact selected-path route output from that run is **71,899 shortest / 71,978 representative / 72,092 longest** player-facing words across 61 required entries and seven major choices, under full-attendance/full-cast assumptions. The shortest path is **101 words below** the 72,000-word editorial floor. This is an editorial route estimate, not measured runtime or a typical-playthrough prediction. Do not pad mechanically.
+The latest selected-path output is **72,078 shortest / 72,157 representative / 72,271 longest** player-facing words across 61 required entries and seven major choices, under full-attendance/full-cast assumptions. The shortest clears the 72,000-word editorial floor by 78 words. At 240 WPM this is approximately five hours of selected screenplay text; it is not a timed playthrough or typical-route prediction.
 
-The screenplay has **63 top-level headings**: 61 required entries plus optional C2-41 and C2-63. The route matrix has **63 dated rows**: 61 required entries plus the C2-28 morning alternative and C2-41 alternate; C2-63 remains optional and unscheduled. Canonical chronology is Monday 15 June–Monday 6 July 2026.
+The screenplay has **63 top-level headings**: 61 required entries plus optional C2-41 and C2-63. Canonical chronology is Monday 15 June–Sunday 28 June 2026, with C2-14 closing on Monday 29 June. The current crosswalk lists all 61 required entries as runtime-connected; this is not proof that all routes have been manually played.
 
-The C2-74 missed-C2-16 first-meeting recovery is author-only and excluded from the selected-path count. When Candy missed C2-16, Shankar introduces Basavaraj before Basavaraj's ordinary greeting; the already-met path retains the familiar greeting. The regression test checks this order without adding player-facing words or runtime flags.
+Six existing scenes (C2-23, C2-49, C2-73, C2-78, C2-79 and C2-80) were deepened without adding new scenes, major choices, flags, schedules or systems. The route-count test protects the 72,000–86,400-word editorial range.
 
-Chapter One PR #371 remains open, draft and unmerged at source/test head `67168c7da5e9e7a153323d3d16562f8e05f15cf8`; Verify game **#3452 passed** on that exact head. No timed story-only playthrough, manual playtest, Android-device test, runtime integration or APK build is claimed. No rebase or merge, Chapter Three or gameplay integration during this story pass.
+Chapter One PR #371 remains open, draft and unmerged at source/test head `7cfd4c18a1096bdd556bff64a4e8459b5af8163d`; Verify game **#52651613199 passed** with **928/928 tests**, **273/273 scenes reachable**, TypeScript/build and production-bundle checks.
+
+Main is at `973dd4ccb005f84ddb4eb9048e0f192420af852a`. PR #283 is 259 commits behind main and divergent; PR #371 is 11 commits behind main and clean. No merge/rebase has been performed. After #371 is merged by the repository owner, merge current main into #283 with a normal merge commit preserving both chapters, then verify again.
+
+No timed story-only playthrough, fluent native-speaker review, Android-device test or APK build is claimed. Chapter Three and free-roam/gameplay integration remain deferred until the two-chapter story gates pass.
 
 ---
+
 
 ---
 ---
