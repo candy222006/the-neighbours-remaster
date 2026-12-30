@@ -1198,6 +1198,8 @@ export function getChapterTwoEarlyMainlineEvent(
         'He says the two accounts can both be true. The man could sit comfortably, and the woman could still have to change direction when the path narrowed. One awkward moment does not prove the whole arrangement has failed; one comfortable moment does not prove it works for everyone.',
         '**CANDY:** Would you miss the bench if it moved?',
         '**AJJA:** A little. I like the shade there after my walk, but I could find another place to sit.',
+        'I ask what he would tell someone who wanted him to choose a position.',
+        '**AJJA:** I’d tell them where I use it, not where it should go. If I decided alone, I would put it where I like it. That’s exactly why I shouldn’t decide alone.',
         'He says that if a resident asks, he will describe where he uses the bench, not where it should go. The residents can listen to different accounts without making one cancel the other. I tell him I am not sure I have enough experience to offer an opinion yet.',
         '**AJJA:** That’s all right. You don’t have to have an opinion about every corner just because you’re staying here.',
         'He asks whether I want to join him on another lake walk. He usually goes Monday, Wednesday, Friday and Sunday afternoons, but he will not wait at the door if I have other plans.',

@@ -662,6 +662,8 @@ test("C2-15 is a Monday-morning home event and preserves the limits of Ajja's ob
   assert.match(event.text, /He has not been to the square this morning/);
   assert.match(event.text, /She did pass\. She also had to adjust/);
   assert.match(event.text, /I won’t turn my walk into an inspection/);
+  assert.match(event.text, /I’d tell them where I use it, not where it should go/);
+  assert.match(event.text, /That’s exactly why I shouldn’t decide alone/);
   assert.equal(event.choices.length, 1, "the scene is linear, not another low-stakes choice");
   assert.equal(get("TUESDAY", "MORNING", "home"), null);
   assert.equal(get("MONDAY", "AFTERNOON", "home"), null);
