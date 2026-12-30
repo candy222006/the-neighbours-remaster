@@ -300,7 +300,7 @@ This document reconciles the current Chapter Two master screenplay with the exis
 |---|---|---|
 | C2-01 — A place people use differently | Implemented shared-space opening | Main story anchor. Only residents already met and actually around may appear. |
 | C2-12 — A week on the ground | Implemented shared-space trial | Main story anchor after the opening route. Preserve all four outcomes; do not imply a trial result if the player missed it. |
-| C2-14 — The next week begins | Date-boundary close | Main story close on Monday 29 June. If C2-80 is eligible, wait for its evening completion or missed marker; otherwise close in the morning. C2-80 and C2-84 callbacks are attendance-gated. The close itself adds no time advance. |
+| C2-14 — The next week begins | Date-boundary close | Main story close on Monday 29 June. If C2-80 is eligible, wait for its evening completion or missed marker; otherwise close in the morning. C2-28 and C2-47 outcome memories appear only for the attended choice; C2-61, C2-57, C2-20, C2-67, C2-65 and C2-46 memories require their own completion flags. All other personal callbacks remain attendance-gated, and the close adds no time advance. |
 
 ### Existing optional runtime encounters
 
