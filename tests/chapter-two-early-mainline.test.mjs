@@ -76,9 +76,9 @@ test("C2-29 is a Monday-evening home event with Ajji and remains a Candy-only ob
   assert.equal(get("MONDAY", "EVENING", "square"), null);
 });
 
-test("the three runtime events correspond to their canonical screenplay entries", async () => {
+test("the four runtime events correspond to their canonical screenplay entries", async () => {
   const screenplay = await readFile(new URL("../docs/CHAPTER-2-SCRIPT.md", import.meta.url), "utf8");
-  for (const id of ["15", "17", "19"]) {
+  for (const id of ["15", "17", "19", "29"]) {
     assert.ok(screenplay.includes("## C2-" + id + " —"), "missing canonical screenplay scene C2-" + id);
   }
 });
