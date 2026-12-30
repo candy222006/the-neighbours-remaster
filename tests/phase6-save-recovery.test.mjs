@@ -134,6 +134,8 @@ test('public-place visit counts and return callbacks survive the Phase 6 save re
   assert.equal(visits.getPublicPlaceVisitCount('provision', retained), 2);
   assert.equal(visits.hasPublicPlaceReturnCallback('provision-ravi', 2, retained), true);
   assert.ok(retained.includes('public-place-last-visit:provision:42:1'));
+});
+
 test('festival attendance and choice flags survive the generic save cap through the Phase 6 restore helper', async () => {
   const calendar = await loadModuleGraph('src/world/calendar.ts');
   const rawFlags = [
@@ -151,8 +153,6 @@ test('festival attendance and choice flags survive the generic save cap through 
   assert.ok(retained.includes('festival-lake-lights-watched'));
   assert.ok(retained.includes('festival-independence-ceremony'));
   assert.equal(retained.includes('unrelated-late-flag'), false);
-});
-
 });
 
 test('the live save writer and restore path include every Phase 6 persistent ledger and retention helper', async () => {
@@ -181,10 +181,10 @@ test('the live save writer and restore path include every Phase 6 persistent led
     'retainRaviStoreStockFlags(rawFlags,',
     'retainTeaStallStockFlags(rawFlags,',
     'retainPlayerPhoneMessageFlags(rawFlags,',
-    'retainPublicPlaceVisitFlags(rawFlags,'
-    'retainFestivalActivityFlags(',
-  assert.match(restore, /retainFestivalActivityFlags\(\s*rawFlags,/);
+    'retainPublicPlaceVisitFlags(rawFlags,',
+    'retainFestivalActivityFlags('
   ]) assert.ok(restore.includes(helper), 'restoreSave must apply ' + helper);
+  assert.match(restore, /retainFestivalActivityFlags\(\s*rawFlags,/);
 
   assert.match(main, /version: 12/);
   assert.match(main, /PREVIOUS_SLOT_KEY_PREFIXES = \[.*v11-.*v10-.*v9-.*v8-/);
