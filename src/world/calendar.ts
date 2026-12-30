@@ -191,6 +191,13 @@ export function getFestivalsForDayIndex(dayIndex: number): TownFestival[] {
   return getFestivalsForDate(date);
 }
 
+/** Return whether a festival explicitly extends this location's opening period. */
+export function hasFestivalOpeningOverride(locationId: LocationId, period: WorldPeriod, dayIndex: number): boolean {
+  return getFestivalsForDayIndex(dayIndex).some(festival =>
+    festival.locationId === locationId && festival.extendedPeriods?.includes(period)
+  );
+}
+
 export function getUpcomingFestivals(date: Date, limit = 5): Array<{ festival: TownFestival; date: Date }> {
   const events: Array<{ festival: TownFestival; date: Date }> = [];
   for (let year = date.getFullYear(); year <= date.getFullYear() + 1; year++) {
