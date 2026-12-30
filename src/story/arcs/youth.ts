@@ -840,26 +840,54 @@ export function getIshaMainlineDesignEvent(
         flag: 'met-deepa-shetty'
       }];
   const sharedIntroductions = [...ishaIntroductionEffects, ...deepaIntroductionEffects];
-  const deepaResponse = ' Deepa looks at the third version once more. “I like that one because I can see the pause. But I don’t know what you are trying to say, and I don’t need to. That’s your part.” Isha smiles and keeps the final decision to herself.';
+  const deepaResponse = [
+    'Deepa looks at the third version once more. “I like that one because I can see the pause. But I don’t know what you are trying to say, and I don’t need to. That’s your part.”',
+    '“I wanted to know whether the page could hold that feeling before I explained it.”',
+    'Deepa gives the prints back to her. She does not choose one or ask when the assignment is due. She takes the tray into the kitchen, leaving Isha with the decision.'
+  ].join(' ');
+
+  const sharedAfterChoice = [
+    'Isha puts the three prints side by side again. The broad shape in the second version still catches her eye, but now she sees that it divides the page too sharply. The rain marks look like decoration beneath it instead of part of the same movement.',
+    'She takes a scrap sheet and draws only the roofline and the marks beneath it. Without the heading, the composition feels less like a poster and more like a moment. She adds a small gap between two groups of marks.',
+    '“There. That’s the part I was trying to get to. Not the rain itself. The second when you think it’s stopped.”',
+    'She looks at the clock and closes the laptop. She has spent enough of the morning moving the same elements around. The next useful step is to print the revised spacing and look at it after a break, not keep adjusting it until every version begins to look identical.',
+    'I ask whether she will show the next version to her classmate.',
+    '“Maybe. I’ll ask what they think it is before I tell them. If I explain first, I’ll just be testing whether they listened to me.”',
+    'She gathers the prints, but leaves the scrap sheet beside the laptop. The noticeboard design and the coursework are separate. The first needed to be understood by people arriving late; this one is meant to hold a feeling without explaining it away.',
+    'Isha says the difference is harder to describe than she expected. When she designs something practical, she starts by asking what the person needs to find and how quickly they need to find it. The answer gives her a place to begin. With this assignment, she has to decide how much to reveal and how much to leave for someone looking at it.',
+    '“If I explain the whole thing, then the page doesn’t get to do anything. But if I hide too much, it just looks like I forgot to finish it.”',
+    'She turns the scrap sheet around again and points to the gap between the marks. She likes that the viewer can notice the pause without being told exactly what it represents. The heading can guide the eye, but it should not force one interpretation before the image has had a chance to work.',
+    'I tell her that the page seems to be asking someone to look twice rather than understand everything immediately.',
+    'She considers that, then writes the phrase in the margin. She says it is closer to what she wants than the description she had been using. It does not tell her how to finish the page, but it gives her a reason not to fill every empty space.',
+    '“I can test whether it makes someone look again. I don’t have to explain what they should see.”',
+    '“I like doing the practical stuff. I just don’t want every page I make to become a notice for somebody else.”',
+    'She says it lightly, without complaint. The neighbourhood notice was useful work, and she is glad she could help. This assignment belongs to her in a different way. It does not need to solve a problem for the whole street or make everyone agree on what they are seeing.',
+    'Her phone lights beside the laptop. A message from Tara asks whether the rain page has survived. Isha replies that it is still being negotiated; she is trying not to fill every gap. Tara answers that she is trying to stop filling every pause in the music, so perhaps they are both learning to leave things alone.',
+    'Isha reads the message again and smiles. She does not change the page for Tara, and Tara has not asked her to design anything. It is a small check-in between friends who happen to be wrestling with different kinds of creative work. Isha puts the phone face down and returns to the print.',
+    'Before I leave, she turns the scrap sheet around so the roofline is upside down. The marks beneath it now look like a row of small commas.',
+    '“That’s interesting. I might keep that version. Or I might hate it tomorrow.”',
+    'She puts the sheet beneath her notebook instead of throwing it away.'
+  ].join('\\n\\n');
+
   const choices: CharacterArcChoice[] = [
     {
       label: 'Describe what catches your eye first, without choosing a winner.',
-      response: 'I mention the dark roofline, the scattered marks and the large quiet space, without ranking the designs. Isha asks whether that first impression matches the feeling of waiting for rain to pass. She writes down the observation, but does not treat it as an instruction.' + deepaResponse,
+      response: 'I mention the dark roofline, the scattered marks and the large quiet space, without ranking the designs. Isha asks whether that first impression matches the feeling of waiting for rain to pass. She writes down the observation, but does not treat it as an instruction.' + deepaResponse + '\\n\\n' + sharedAfterChoice,
       effects: [...sharedIntroductions, ...effect(key, { familiarity: 1, respect: 1 }, 'Candy described his first impression of Isha’s three coursework designs without choosing a winner.', 'c2-60-first-impression')]
     },
     {
       label: 'Ask what she wants the viewer to feel before reading the words.',
-      response: 'Isha describes the brief pause between the sound of rain and the moment it starts again. Saying it aloud makes her realise that the orderly first version feels too much like a timetable. She keeps it as a reference for spacing, not as the design she will submit.' + deepaResponse,
+      response: 'Isha describes the brief pause between the sound of rain and the moment it starts again. Saying it aloud makes her realise that the orderly first version feels too much like a timetable. She keeps it as a reference for spacing, not as the design she will submit.' + deepaResponse + '\\n\\n' + sharedAfterChoice,
       effects: [...sharedIntroductions, ...effect(key, { trust: 1, respect: 1 }, 'Candy asked Isha what she wanted the viewer to feel before reading the words.', 'c2-60-emotion')]
     },
     {
       label: 'Ask whether the page still makes sense from the doorway.',
-      response: 'She carries the print to the doorway and holds it at arm’s length. The small marks disappear, leaving only the roofline and heading. She decides the relationship between those two elements needs another test; she does not simply enlarge everything.' + deepaResponse,
+      response: 'She carries the print to the doorway and holds it at arm’s length. The small marks disappear, leaving only the roofline and heading. She decides the relationship between those two elements needs another test; she does not simply enlarge everything.' + deepaResponse + '\\n\\n' + sharedAfterChoice,
       effects: [...sharedIntroductions, ...effect(key, { familiarity: 1, respect: 1 }, 'Candy asked Isha to test whether the page still made sense from the doorway.', 'c2-60-doorway')]
     },
     {
       label: 'Tell her you would rather not pretend to be the judge.',
-      response: 'Isha nods. “Fair. I don’t need somebody to pick the prettiest one.” She explains the idea in her own words, then notices that the third version has the most room for the pause she wants to show. She keeps the decision to herself.' + deepaResponse,
+      response: 'Isha nods. “Fair. I don’t need somebody to pick the prettiest one.” She explains the idea in her own words, then notices that the third version has the most room for the pause she wants to show. She keeps the decision to herself.' + deepaResponse + '\\n\\n' + sharedAfterChoice,
       effects: [...sharedIntroductions, ...effect(key, { trust: 1, respect: 1 }, 'Candy declined to judge Isha’s coursework and left the final design decision with her.', 'c2-60-no-judgment')]
     }
   ];
