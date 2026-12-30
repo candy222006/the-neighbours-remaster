@@ -120,6 +120,28 @@ test('the youth arc resolver exposes only the next unfinished event for a charac
   assert.equal(youth.getYouthCharacterArcEvent('THURSDAY', 'AFTERNOON', 'shetty-home', ['met-isha', 'isha-arc-1-complete']), null);
 });
 
+test('Isha’s optional print test uses Saturday morning after the week-three coursework scene', () => {
+  const flags = ['met-isha', 'isha-arc-3-complete'];
+  const event = youth.getIshaChapterTwoEvent('SATURDAY', 'MORNING', 'shetty-home', flags, 4);
+  assert.ok(event);
+  assert.equal(event.id, 'c2-isha-print-test');
+  assert.equal(event.completeFlag, 'c2-isha-print-test-complete');
+  assert.equal(event.choices.length, 3);
+
+  assert.equal(
+    youth.getIshaChapterTwoEvent('SATURDAY', 'MORNING', 'shetty-home', flags, 3),
+    null,
+    'the week-three Saturday morning slot belongs to C2-60'
+  );
+  assert.equal(youth.getIshaChapterTwoEvent('TUESDAY', 'AFTERNOON', 'shetty-home', flags, 4), null);
+  assert.equal(youth.getIshaChapterTwoEvent('THURSDAY', 'AFTERNOON', 'shetty-home', flags, 4), null);
+  assert.equal(youth.getIshaChapterTwoEvent('SATURDAY', 'MORNING', 'shetty-home', ['met-isha'], 4), null);
+  assert.equal(youth.getIshaChapterTwoEvent('SATURDAY', 'MORNING', 'shetty-home', [...flags, 'c2-isha-print-test-complete'], 4), null);
+
+  const people = world.peopleAt('SATURDAY', 'MORNING', 'shetty-home', flags, 26);
+  assert.ok(people.some(person => person.id === 'isha-shetty' && person.status === 'around'));
+});
+
 test('existing version-nine saves gain empty youth relationship and memory records while retaining earlier relationship and memory fields', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(main, /const emptyRelationships = \(\): RelationshipBook => \(\{[\s\S]*?'isha-shetty': emptyStats\(\)[\s\S]*?'tara-nayak': emptyStats\(\)/);
