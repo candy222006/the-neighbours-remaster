@@ -22,14 +22,14 @@ export function getCharacterArcEvent(
   relationships: CharacterRelationships,
   week = 1
 ): CharacterArcEvent | null {
-  return getChapterTwoEarlyMainlineEvent(day, period, locationId, flags, week)
-    ?? getAnanyaArcEvent(day, period, locationId, flags, relationships.ananya, week)
+  return getAnanyaArcEvent(day, period, locationId, flags, relationships.ananya, week)
     ?? getMeeraMainlineConsentEvent(day, period, locationId, flags, week)
     ?? getMeeraArcEvent(day, period, locationId, flags, relationships.meera, week)
     ?? getMeeraChapterTwoEvent(day, period, locationId, flags, week)
     ?? getMeeraRomanceEvent(day, period, locationId, flags, week)
     ?? getMeeraIntimateEvent(day, period, locationId, flags, week)
     ?? getDevikaArcEvent(day, period, locationId, flags, relationships.devika, week)
+    ?? getChapterTwoEarlyMainlineEvent(day, period, locationId, flags, week)
     ?? getDevikaMainlineEvent(day, period, locationId, flags, week)
     ?? getDevikaChapterTwoEvent(day, period, locationId, flags, week)
     ?? getDevikaExceptionEvent(day, period, locationId, flags, week)
