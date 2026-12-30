@@ -143,7 +143,7 @@ test('C2-47 preserves the full photo-consent scene, callback order and four dist
   for (const choice of event.choices) {
     assert.match(choice.response, /Keeping something and using it are different decisions/);
     assert.match(choice.response, /I can say what the photograph shows/);
-    assert.match(choice.response, /Isha mentions|Meera says she may ask someone who thinks about page layout/);
+    assert.match(choice.response, /Meera mentions that she sent Isha a picture of the draft caption/);
     assert.ok(choice.effects.some(effect => effect.flag === 'meera-arc-2-complete'));
     assert.ok(choice.effects.some(effect => effect.flag === 'c2-47-consent-respected'));
     assert.equal(choice.effects.some(effect => /resident.*(approval|consent)|blanket-consent/i.test(effect.flag ?? '')), false);
