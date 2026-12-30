@@ -511,7 +511,7 @@ export function getRohanMainlineInviteEvent(
 
   const opening = has(flags, 'met-rohan')
     ? ''
-    : 'Rohan looks up from the phone. “I’m Rohan. You’re staying with your grandparents, right? I don’t think we have properly met.” I introduce myself. He moves the controller away from the charging cable and shows me the message draft.';
+    : 'Rohan looks up from the phone. “I’m Rohan. You’re staying with your grandparents, right? I don’t think we’ve properly met.” I introduce myself. He moves the controller away from the charging cable and shows me the message draft.';
   const text = [
     opening,
     'Rohan is sitting on the floor beside the low table. His phone is open to a message draft. A game controller lies near his knee, but the console is off.',
@@ -596,7 +596,7 @@ export function getRohanChapterTwoEvent(
 
   const opening = has(flags, 'met-rohan')
     ? ''
-    : 'Rohan looks up from the controller. “I’m Rohan. You’re staying with your grandparents, right? I don’t think we have properly met.” I introduce myself. He gives me the same brief introduction he would give someone joining the game, without assuming I saw any earlier message draft.';
+    : 'Rohan looks up from the controller. “I’m Rohan. You’re staying with your grandparents, right? I don’t think we’ve properly met.” I introduce myself. He gives me the same brief introduction he would give someone joining the game, without assuming I saw any earlier message draft.';
   const inviteCallback = has(flags, 'c2-58-complete') && has(flags, 'r2-invite-one-game')
     ? '“I kept the invitation to one game. It feels less like I’m trying to plan everybody’s evening.”'
     : has(flags, 'c2-58-complete') && has(flags, 'r2-invite-delegate')
@@ -607,7 +607,7 @@ export function getRohanChapterTwoEvent(
           ? '“I left the message unsent. I still want to see them; I just don’t need to force a plan tonight.”'
           : '';
   const missedContext = has(flags, 'c2-58-missed')
-    ? 'He had a list of games, a time for each one and a backup in case somebody did not like the first. Two people arrived late, one person wanted to leave early, and he started trying to rearrange everything while they were supposed to be playing.'
+    ? '“I had a list of games, a time for each one, a backup in case somebody didn’t like the first one. I even thought about snacks. Then two people arrived late, one person wanted to leave early, and I started trying to rearrange everything while we were supposed to be playing.”'
     : '';
   const introductionEffects = has(flags, 'met-rohan')
     ? []
@@ -615,45 +615,79 @@ export function getRohanChapterTwoEvent(
   return {
     id: 'c2-26-rohan-game-without-host',
     character: key,
-    speaker: 'Rohan',
+    speaker: 'Narration',
     title: 'A game without a host',
     locationId: 'nayak-home',
     completeFlag: 'c2-26-complete',
+    requiresCharacterPresence: true,
     text: [
-      opening,
-      'Rohan has a controller beside him, but the screen is paused. He is scrolling through a list of games without choosing one. A glass of water sits near the edge of the table, and a second controller is still in its charging dock.',
-      '“I keep making plans that need a spreadsheet.”',
-      'I ask what happened to the game night.',
-      '“Nothing happened. That’s the problem. I planned it so carefully that I spent the whole evening checking whether everyone was having fun.”',
+      "Rohan has a controller beside him, but the screen is paused. He is scrolling through a list of games without choosing one. A glass of water sits near the edge of the table, and a second controller is still in its charging dock.",
+      "“I keep making plans that need a spreadsheet.”",
+      "I ask what happened to the game night.",
+      "“Nothing happened. That's the problem. I planned it so carefully that I spent the whole evening checking whether everyone was having fun.”",
+      "He puts the phone down and leans back.",
       inviteCallback,
       missedContext,
-      'He says the people were fine. He enjoyed seeing them. What wore him out was monitoring every pause: whether someone was bored, whether the next round was ready, whether the evening was still going according to plan. By the time everyone left, he had barely played.',
-      '“I want people to feel welcome. I don’t want to manage their evening.”',
-      'The controller rests beside him. I nod towards it.',
-      '“Then let’s play one round. No event. No schedule.”',
-      'Rohan laughs. “One round I can manage.”',
-      'He scrolls past the complicated game he had picked for the group and chooses one with short rounds and simple controls. He demonstrates the basic movement once, then hands me the second controller.',
-      'The first round starts before he has finished explaining a button. I press the wrong one and walk straight into an obstacle.',
-      '“That’s one way to test the wall.”',
-      '“I was checking whether it was solid.”',
-      '“Very thorough.”',
-      'He shows me the control again and lets me try without hovering. The next round goes better. We still lose, but I understand the game. Rohan waits until I ask before explaining a shortcut.',
-      '“I like games where people can talk while they’re playing. Competition’s fine. I just don’t want anyone feeling like they’re being trained for an exam.”',
-      'He admits that, in trying to make a group comfortable, he keeps choosing games he does not particularly want to play.',
-      '“Do you still want to have everyone over again?”',
-      '“Yes. I liked having them here. I just want to play too.”',
-      'He would rather send one straightforward invitation and let people decide. Someone arriving late can join the next round; someone leaving early does not mean the evening has failed. He says it as a practical adjustment, not a grand new rule.',
-      'The next round is close. Rohan wins by a small margin.',
-      '“I could say I let you get comfortable first.”',
-      '“You could.”',
-      '“But I won’t. It was close.”',
-      'For the next game he chooses a short co-operative level. One character holds a switch while the other crosses a moving platform. He explains the timing once and leaves the controller in my hands. I press too early; the platform moves before his character reaches it, and both of us fall.',
-      'He waits for the level to restart instead of taking over. The evening stays ordinary. Rohan is playing too, not hosting an event.'
-    ].filter(Boolean).join('\n\n'),
+      "He says the people were fine. He enjoyed seeing them. What wore him out was monitoring every pause: whether someone was bored, whether the next round was ready, whether the evening was still going according to plan. By the time everyone left, he had barely played.",
+      "“I want people to feel welcome. I don't want to manage their evening.”",
+      "The controller rests beside him. I nod towards it.",
+      "“Then let's play one round. No event. No schedule.”",
+      "Rohan laughs.",
+      "“One round I can manage.”",
+      "He scrolls past the complicated game he had picked for the group and chooses one with short rounds and simple controls. He demonstrates the basic movement once, then hands me the second controller.",
+      "The first round starts before he has finished explaining a button. I press the wrong one and walk straight into an obstacle.",
+      "“That's one way to test the wall.”",
+      "“I was checking whether it was solid.”",
+      "“Very thorough.”",
+      "He shows me the control again and lets me try without hovering. The next round goes better. We still lose, but I understand the game. Rohan waits until I ask before explaining a shortcut.",
+      "“I like games where people can talk while they're playing. Competition's fine. I just don't want anyone feeling like they're being trained for an exam.”",
+      "He admits that, in trying to make a group comfortable, he keeps choosing games he does not particularly want to play.",
+      "“Do you still want to have everyone over again?”",
+      "“Yes. I liked having them here. I just want to play too.”",
+      "He would rather send one straightforward invitation and let people decide. Someone arriving late can join the next round; someone leaving early does not mean the evening has failed. He says it as a practical adjustment, not a grand new rule.",
+      "The next round is close. Rohan wins by a small margin.",
+      "“I could say I let you get comfortable first.”",
+      "“You could.”",
+      "“But I won't. It was close.”",
+      "For the next game he chooses a short co-operative level. One character holds a switch while the other crosses a moving platform. He explains the timing once and leaves the controller in my hands. I press too early; the platform moves before his character reaches it, and both of us fall.",
+      "He waits for the level to restart instead of taking over.",
+      "“I thought the switch was the important part.”",
+      "“It is. Just not before I get there.”",
+      "The second attempt works. I hold the switch until he signals, then cross after him. Rohan gives a small, satisfied nod.",
+      "“That's better. I think I forget this when there are more people. I start watching everybody instead of playing with them.”",
+      "He gets more water. The game sits paused while I look through the menu. There are several titles I have never tried, but neither of us turns the moment into a plan for the next visit.",
+      "Before I leave, he notices a slower game lower down the menu. He has kept it out of the group list because it takes longer to learn and is not ideal for people dropping in.",
+      "“Maybe I'll play that when I don't have to explain it to anyone.”",
+      "He opens it. The title music is quiet beneath the fan. I stay for a few minutes, asking one question about the opening scene. He gives me the short version and returns to playing. The silence between questions is comfortable.",
+      "A character on the screen reaches a fork in a narrow path. Rohan pauses, then takes the longer route, away from the marker that points towards the next objective. The path leads past an abandoned station and a row of houses with their lights still on.",
+      "“Is there anything there?”",
+      "“Not much. That's why I like it.”",
+      "He moves slowly through the area, looking at the details instead of following the marker. A radio plays somewhere behind one of the houses. The sound fades when he moves farther down the road.",
+      "“The game doesn't tell you to come here. You can finish it without seeing this part. I like finding places that are there just because somebody made them.”",
+      "He says he does not always have the patience for a long game, but this one lets him stop whenever he wants. He can play for twenty minutes, leave it alone for a few days and return without feeling that he has fallen behind. The story will still be there.",
+      "“So you don't need to finish it every time you open it.”",
+      "“Exactly. Sometimes I just want to see what's around the next corner.”",
+      "He lets the character stand beside the station for a moment, then returns to the path. There is no achievement notification and no reward for taking the longer route. Rohan seems perfectly happy with that.",
+      "After a while, he asks whether I play much myself. I tell him I used to spend years on one mobile game. I stopped recently, partly because it had become something I opened out of habit even on days when I wasn't enjoying it.",
+      "“Do you miss it?”",
+      "I think about that. I miss knowing exactly what I was doing when I opened it. I don't miss feeling that I had to keep playing just because I had played for so long.",
+      "“Maybe I miss the routine more than the game.”",
+      "Rohan nods. He has games he keeps installed because he likes the idea of returning to them, though sometimes he spends longer browsing than playing. He asks whether I prefer mobile or a controller; I say it depends, though I am more used to playing on a phone. He hands me the controller so I can move through the menu at my own pace.",
+      "We look through a few titles. I tell him I judge a game by whether I want to return after the first session, not by how many hours I have already spent on it. He says that is probably a better test. Neither of us tries to find a replacement for the game I stopped playing; the conversation is enough for now.",
+      "When I stand, he pauses the game.",
+      "“Thanks for not making me plan another plan.”",
+      "“It was one round.”",
+      "“Exactly. One round was enough.”",
+      "He unpauses after I reach the doorway. The second controller is still charged.",
+      "“It's here if you feel like another round some other time.”"
+    ].filter(Boolean).join('\\n\\n'),
     choices: [{
-      label: 'Play another round with him.',
-      response: 'We restart the level. This time I wait for the platform, and Rohan waits for me. It is only a game, and that is enough.',
-      effects: [...introductionEffects, ...effect(key, { familiarity: 1, trust: 1 }, 'Candy and Rohan shared a relaxed game without making either person responsible for hosting the evening.', 'c2-26-shared-game')]
+      label: 'Continue.',
+      response: 'The evening stays an ordinary shared game, not a commitment to become a regular player. Rohan can keep playing at his own pace.',
+      effects: [
+        ...introductionEffects,
+        ...effect(key, { familiarity: 1, trust: 1 }, 'Candy and Rohan shared a relaxed game without making either person responsible for hosting the evening.', 'c2-26-shared-game')
+      ]
     }]
   };
 }
