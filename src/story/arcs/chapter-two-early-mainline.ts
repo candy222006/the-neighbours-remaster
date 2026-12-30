@@ -360,6 +360,106 @@ export function getChapterTwoEarlyMainlineEvent(
     };
   }
 
+  if (week === 3 && day === 'TUESDAY' && period === 'EVENING' && locationId === 'home' && !has(flags, 'c2-57-complete') && !has(flags, 'chapter-two-complete')) {
+    const motivationCallback = has(flags, 'stay-motivation-grandparents')
+      ? '**CANDY:** I wanted the ordinary time with Ajja and Ajji. I think that is what I am getting used to most—not having to wait for a special plan to sit with them. **AMMA:** That\'s the part I hoped you would have. The rest can happen around it.'
+      : has(flags, 'stay-motivation-neighbourhood')
+        ? '**CANDY:** I wanted to see what the neighbourhood is like now. I have started noticing that knowing a road and knowing the people who use it are two different things. **NANDINI:** That\'s a better discovery than a list of shops.'
+        : has(flags, 'stay-motivation-rhythm')
+          ? '**CANDY:** I wanted a few ordinary weeks without planning every day around the visit. I am still settling in, but the days are beginning to feel less like an itinerary. **AMMA:** Good. You don\'t have to make them prove anything.'
+          : '';
+    return {
+      id: 'c2-57-family-call',
+      character: 'candy',
+      speaker: 'Narration',
+      title: 'A call that is not a report',
+      locationId: 'home',
+      completeFlag: 'c2-57-complete',
+      requiresCharacterPresence: false,
+      advancesTime: false,
+      text: [
+        "The house has settled into its evening rhythm. Ajji is finishing something in the kitchen, and Ajja has taken his newspaper to the veranda. My phone lights up with Amma's name.",
+        "I answer from the sitting room. Nandini is already beside her on the video call, leaning into the edge of the frame.",
+        "**NANDINI:** There he is. The temporary resident.",
+        "**CANDY:** Temporary?",
+        "**NANDINI:** You've been there just over a week. I need a more official title.",
+        "Amma tells her not to start. She asks whether the call is coming through clearly and adjusts the phone so both of them fit on the screen. They are at home in Bengaluru. A half-folded cloth and a steel tumbler sit on the table beside them; the evening has not stopped just because they are calling.",
+        "**AMMA:** We thought we'd call properly today. The short messages are useful, but they don't tell us much.",
+        "She does not ask for a list of places Candy has visited or people he has met. She asks whether the longer stay is beginning to feel different from the usual short visit.",
+        motivationCallback,
+        "**AMMA:** When you came for a week, you were always looking at the calendar. This time you don't have to fit everything into two or three days.",
+        "I say it is different, though I am still learning which parts of the day belong to which people. Some places are familiar from childhood. The way people use them now is not.",
+        "Nandini asks whether the neighbourhood has changed or whether Candy is only noticing it because he has more time.",
+        "**NANDINI:** Maybe both. You used to come home and say you went to the shop and then came back. Now you're learning which person is at the shop and when.",
+        "**CANDY:** That sounds like a very detailed report.",
+        "**NANDINI:** I'm trying to understand the research.",
+        "Amma laughs and asks Nandini to let him answer in his own way. She says the point of the stay was never to collect experiences or prove that he could become part of a place. His grandparents wanted more time with him, and he wanted to stay long enough to find out what ordinary days there felt like. The reason he chose before leaving home was one thing he hoped to find, not a promise to turn the visit into a project. Everything else could happen naturally.",
+        "**AMMA:** If you have a good day, tell us. If you have an ordinary day, that's also a day. You don't need to make it sound interesting for us.",
+        "I look towards the veranda. The doorway is open, and I can hear the newspaper move when Ajja turns a page.",
+        "**CANDY:** It is mostly the same. I think I notice more of it now.",
+        "**NANDINI:** Such as?",
+        "**CANDY:** The times when everyone is doing something different. Ajji is in the kitchen, Ajja is outside with the paper, and nobody is waiting for the next plan.",
+        "Nandini says that sounds like the part of a visit she usually misses. When she comes for a short stay, everyone tries to make time for her. There is always somewhere to go or something to do. By the time she settles into the house, it is nearly time to leave.",
+        "**NANDINI:** I remember the veranda as the place where the day ended. I never thought about what everyone was doing before that.",
+        "**AMMA:** Because you were usually asking when we were going out.",
+        "**NANDINI:** I was young. I had priorities.",
+        "**CANDY:** Apparently the newspaper was not one of them.",
+        "Amma smiles. She says Ajja has always liked reading in the same place, but the rest of the house changes around him. Some evenings the kitchen is busy; other evenings Ajji finishes early and sits with him. A longer visit makes those differences easier to notice. Candy does not have to join every conversation or turn each quiet hour into an activity.",
+        "**AMMA:** That's what I wanted you to have. Not a schedule. Just enough time that nobody has to stop being themselves because you're visiting.",
+        "Nandini looks away from the screen for a moment. Someone has called to her from another room, but she answers that she is still on the call. She comes back into frame with the same half-smile.",
+        "**NANDINI:** I think I understand it. When we visit, we become the event. When we stay longer, we become part of the ordinary day.",
+        "**CANDY:** That sounds more official than temporary resident.",
+        "**NANDINI:** Don't get promoted too quickly.",
+        "Amma says she likes hearing about the small things, but she does not need a message every time something happens. The occasional ordinary update is enough.",
+        "I ask what their week has been like. Amma says it was mostly ordinary. She finally finished a small task she had been postponing, then spent the rest of the afternoon doing something else instead of finding another task to replace it. Nandini says that is not the same as having a free afternoon.",
+        "**AMMA:** It is if I decide it is.",
+        "**NANDINI:** Fair.",
+        "Nandini says she has been collecting ideas for her course but has not settled on one. She has stopped trying to make every idea useful before she has even explored it. Amma says that sounds sensible, then immediately asks whether she has written any of them down. Nandini says she has, but she is not showing the list on camera.",
+        "**NANDINI:** It's a working list. It isn't ready for inspection.",
+        "**CANDY:** I know that feeling.",
+        "**NANDINI:** You are not allowed to inspect it either.",
+        "The exchange is light, but I can hear that they have been talking about it without needing me to take part. Amma asks one question about the course, Nandini answers, then asks Amma whether she has finished the task she mentioned. Their conversation moves back and forth without either of them waiting for me to keep it going.",
+        "Nandini shifts the phone and turns the camera towards the small table beside her. A notebook is open next to a page of course information. Several questions are written in the margin, each with a small tick or a line beside it.",
+        "**NANDINI:** This is the course I'm looking at. I keep reading the same page and noticing a different thing I haven't checked.",
+        "She turns the notebook so I can see the headings. She has separated what interests her from what she still needs to find out: how much time the lessons take, whether the material is available when she is free, and what she would be expected to finish before moving on. She has not written a decision at the bottom.",
+        "**CANDY:** So what part is making you hesitate?",
+        "Nandini taps the list. She says the subject interests her, but she does not want to choose it only because the description sounds impressive. She wants to know what the ordinary week would look like once the first burst of enthusiasm has passed.",
+        "**NANDINI:** I keep imagining the version where I do everything on time. I should probably check whether the actual version of me has room for it.",
+        "Amma laughs. She says that is a better question than asking whether Nandini can somehow make time appear. Nandini agrees. She has not enrolled yet, and she is not asking anyone to decide for her. She wants to compare the time commitment with the rest of her week before making a promise to herself.",
+        "She adds one final question: whether she can look at a sample lesson before signing up. She has saved the course information and will check the sample and time commitment when she has a quiet hour.",
+        "**AMMA:** That's sensible. You can be interested and still take a little time to decide.",
+        "Amma says she went for her own evening walk earlier in the week and ended up talking with a neighbour longer than she expected. She had planned to return home quickly, but the conversation was pleasant and she let the evening run on. She says it felt good not to turn the walk into another task to complete.",
+        "**NANDINI:** You always say you don't have time, and then you come back with a whole story.",
+        "**AMMA:** I had time because I stopped trying to fit three other things into it.",
+        "She smiles as she says it. She has not made a new routine or promised to meet the neighbour every evening. She simply enjoyed the walk and the conversation. Nandini asks what they talked about, and Amma begins explaining before remembering that the call is supposed to include me too. She asks whether I have anything else to tell them, but the question feels open rather than like a turn in an interview.",
+        "I realise I have been listening more than speaking. Nobody seems to mind. The call is not an interview, and the silence between replies is not a problem to fill.",
+        "Nandini asks whether I have found a place I would take them if they came to visit. I say I might choose the market or the lake, depending on the day. She says they can decide when they are there. She does not assume a date or ask me to organise the visit.",
+        "Amma says they may come down later in the year if work and Nandini's plans allow. It is a possibility, not a promise. She does not ask me to reserve a weekend or make arrangements with the grandparents.",
+        "**AMMA:** We'll see when it works. No need to plan the whole thing tonight.",
+        "Nandini asks whether Ajja and Ajji are nearby. I say they are in the house. Amma asks me to tell them she called, and Nandini adds that she wants to hear about the lake walk when she visits. It is a simple message, not a new task.",
+        "The call has lasted longer than the usual check-in, but it has not become a list of things I have done. Amma and Nandini have shared their own week, too.",
+        "Before Amma ends the call, she asks whether I have been sleeping in the same room every night or moving between the spare room and the old room. I tell her I have mostly stayed in the room I was given. She asks whether the cupboard door still sticks.",
+        "I say it does, but only if I pull it from the wrong side.",
+        "**AMMA:** It always did that. Your Ajja said he would fix it, and then we learned which side to pull.",
+        "Nandini laughs. She says that is how the house works: every object has one small instruction nobody wrote down. I tell her the fan in the back room has started making a sound, and she says that one is probably a family heirloom by now.",
+        "**AMMA:** You can tell us if something feels different. You don't have to take charge of it.",
+        "I say I know. The answer comes more quickly than I expect, and she notices.",
+        "**AMMA:** I mean it. You're staying there, not taking over the house.",
+        "Nandini says the same rule should apply to the course list. She is allowed to look at it without turning it into a promise, and I am allowed to spend a week somewhere without turning it into a project. Amma says that is not quite the same thing, but she agrees with the principle.",
+        "I ask whether they miss having me around at home. The question comes out more plainly than I intended. Amma looks at the screen for a moment before answering.",
+        "**AMMA:** Of course we do. The house is quieter in a different way. But missing you doesn't mean we want you to cut the stay short.",
+        "Nandini says she misses having someone to send into the kitchen when she does not want to get up. I tell her she has Amma for that. Amma says she is not accepting the transfer.",
+        "They laugh, and the moment becomes easier without being dismissed. Amma says she likes knowing I am somewhere familiar, with people who have their own routines and do not need me to entertain them. She wants me to enjoy the time rather than keep checking whether everyone at home is managing without me.",
+        "**AMMA:** We'll be here when you come back. You don't have to keep proving you remember us while you're away.",
+        "I look down at the phone. The call has not solved anything or made the distance disappear. It has made it possible to say that I miss them without treating the feeling as a reason to end the visit.",
+        "I ask what they are having for dinner. Amma turns the camera briefly towards the kitchen. There is a covered bowl on the counter and a plate waiting beside it. She says she has not decided whether to finish what is already there or make something fresh. Nandini says that is not a decision; it is a negotiation with the refrigerator.",
+        "I tell them Ajji is doing something in the kitchen too. Amma says to give her a greeting, then corrects herself and says not to interrupt if she is busy. I can tell her later.",
+        "The call ends with no new plan. I put the phone down and listen to the house. Ajji is still in the kitchen. Ajja is on the veranda. The distance between the two homes remains, but it no longer feels like something I have to explain away. I can miss one place while being present in another."
+      ].filter(Boolean).join('\n\n'),
+      choices: continuation('The call ends without a new plan, a status report or an optional family-call stage being completed.', [])
+    };
+  }
+
   if (week === 2 && day === 'TUESDAY' && period === 'AFTERNOON' && locationId === 'market' && !has(flags, 'c2-50-complete') && !has(flags, 'chapter-two-complete')) {
     const discoveryEffects: CharacterArcEvent['choices'][number]['effects'] = has(flags, 'visited-market')
       ? []
