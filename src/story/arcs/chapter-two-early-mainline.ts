@@ -21,10 +21,10 @@ export function getChapterTwoEarlyMainlineEvent(
   flags: string[],
   week = 1
 ): CharacterArcEvent | null {
-  if (week !== 2) return null;
+  if (week !== 2 && week !== 3) return null;
 
 
-  if (day === 'TUESDAY' && period === 'MORNING' && locationId === 'tea' && !has(flags, 'c2-16-complete')) {
+  if (week === 2 && day === 'TUESDAY' && period === 'MORNING' && locationId === 'tea' && !has(flags, 'c2-16-complete')) {
     return {
       id: 'c2-16-route-people-take',
       character: 'basavaraj-tea-regular',
@@ -89,7 +89,7 @@ export function getChapterTwoEarlyMainlineEvent(
     };
   }
 
-  if (day === 'MONDAY' && period === 'MORNING' && locationId === 'home' && !has(flags, 'c2-15-complete')) {
+  if (week === 2 && day === 'MONDAY' && period === 'MORNING' && locationId === 'home' && !has(flags, 'c2-15-complete')) {
     return {
       id: 'c2-15-ajjas-morning-observation',
       character: 'ajja',
@@ -136,7 +136,7 @@ export function getChapterTwoEarlyMainlineEvent(
     };
   }
 
-  if (day === 'WEDNESDAY' && period === 'MORNING' && locationId === 'green-path' && !has(flags, 'c2-17-complete')) {
+  if (week === 2 && day === 'WEDNESDAY' && period === 'MORNING' && locationId === 'green-path' && !has(flags, 'c2-17-complete')) {
     const firstMeeting = !has(flags, 'met-meera');
     const introduction = firstMeeting
       ? '**MEERA:** I’m Meera. I take photographs for work, mostly freelance. You’re staying with Srinivasa uncle, right? I have seen you around, but we haven’t properly met.'
@@ -191,7 +191,7 @@ export function getChapterTwoEarlyMainlineEvent(
     };
   }
 
-  if (day === 'FRIDAY' && period === 'MORNING' && locationId === 'ananya' && has(flags, 'met-ananya') && !has(flags, 'c2-19-complete')) {
+  if (week === 2 && day === 'FRIDAY' && period === 'MORNING' && locationId === 'ananya' && has(flags, 'met-ananya') && !has(flags, 'c2-19-complete')) {
     return {
       id: 'c2-19-ananya-drawing-from-entrance',
       character: 'ananya',
@@ -243,7 +243,7 @@ export function getChapterTwoEarlyMainlineEvent(
   }
 
 
-  if (day === 'MONDAY' && period === 'EVENING' && locationId === 'home' && !has(flags, 'c2-29-complete')) {
+  if (week === 2 && day === 'MONDAY' && period === 'EVENING' && locationId === 'home' && !has(flags, 'c2-29-complete')) {
     return {
       id: 'c2-29-edge-of-shade',
       character: 'ajji',
@@ -284,6 +284,143 @@ export function getChapterTwoEarlyMainlineEvent(
       choices: continuation('I leave the laptop closed and follow Ajji to dinner. The observation stays a small part of the evening, not a report or a new responsibility.')
     };
   }
+
+
+  if (week === 3 && day === 'MONDAY' && period === 'AFTERNOON' && locationId === 'square' && !has(flags, 'c2-25-complete')) {
+    return {
+      id: 'c2-25-message-for-busy-residents',
+      character: 'candy',
+      speaker: 'Candy',
+      title: 'The message for people who are busy',
+      locationId: 'square',
+      completeFlag: 'c2-25-complete',
+      requiresCharacterPresence: false,
+      text: [
+        'The noticeboard has collected another layer of paper. A faded tuition notice curls at one corner. Someone has pinned a lost-key message beneath a small advertisement for a tailoring service. The temporary-trial notice is near the middle, where it can be seen from the path without covering the older announcements.',
+        'I stop because there is a handwritten note beneath it. It is dated and signed by Kavitha and Sandeep.',
+        '**NOTE:** We could not attend the discussion. We understand that the residents are considering a temporary trial. Please do not treat our absence as approval or opposition. If we notice a specific concern, we will raise it when we next speak with a neighbour.',
+        'The note is short, but I read it twice. It says they would like the proposal to be easy to understand when they pass through. If they notice a specific problem, they will raise it in the ordinary way they speak with neighbours. They are not volunteering to collect comments from other households or to maintain the noticeboard.',
+        'The wording is careful without sounding formal. They are not asking for a separate meeting or demanding that the trial wait for them. They are simply making sure nobody mistakes silence for approval.',
+        'The notice above it carries Devika’s revised wording for the proposed trial. It explains that the marked route is intended to remain clear while people may still pause beside the bench if they do not block the route. The contact method for maintenance concerns is not yet settled, and no resident is expected to carry out repairs. The page does not pretend that a permanent arrangement has been approved; any later discussion about expenses or maintenance remains separate from the current trial.',
+        'I look from one page to the other. The notice explains the proposed arrangement; the handwritten note explains what cannot be inferred from the people who missed the discussion. People have work, family routines and reasons to be elsewhere. A meeting can be useful without representing everyone. Kavitha and Sandeep’s note is neither approval nor opposition: they know what is being considered, can continue using the space as usual and have not agreed to anything beyond that.',
+        'A person comes through the entrance carrying a folded umbrella. They stop near the board and read the larger heading, then lean closer to the smaller lines. I move a little to one side so they can see the page without having to ask me to move.',
+        '**PASSER-BY:** Is this the arrangement they’re considering?',
+        'I say that the notice describes it as a proposal; the trial has not started yet. They read the three points again, looking from the words to the square beyond the board.',
+        '**PASSER-BY:** So the bench might move?',
+        'I tell them that is one of the possibilities the residents are considering. The person looks towards the bench, then back at the page.',
+        '**PASSER-BY:** And if something needs fixing?',
+        'I read the final line again. The residents have not agreed a contact route yet. I do not know who will receive a report, and the notice does not name anyone.',
+        '**CANDY:** It says they’re still deciding how comments should be received. I don’t think there’s a name or number yet.',
+        'The person nods. They do not seem angry, only interested in knowing what to do if they notice something. They say they will ask one of the residents when they next see them. That is an ordinary conversation, not a new reporting arrangement.',
+        '**PASSER-BY:** That’s fair. People aren’t always free when everyone else is.',
+        'They fold the umbrella more tightly and continue towards the square. They have not endorsed the trial or objected to it. They have understood what is being considered, what is still undecided and why the notice does not give them a contact that the residents have not agreed to provide.',
+        'I remain by the board for another moment. The page cannot answer every question, and it should not pretend to. It gives someone arriving before the trial enough information to understand the proposal and enough honesty to know what remains open. That is more useful than a polished notice that quietly invents certainty.',
+        'As I leave the square, the page is still there for the next person who wants to understand what is happening.'
+      ].join('\\n\\n'),
+      choices: continuation('I leave the note beside the notice. Kavitha and Sandeep’s absence remains neither approval nor opposition, and no new contact duty is created.')
+    };
+  }
+
+  if (week === 3 && day === 'WEDNESDAY' && period === 'AFTERNOON' && locationId === 'square' && !has(flags, 'c2-24-complete')) {
+    return {
+      id: 'c2-24-corner-after-school',
+      character: 'candy',
+      speaker: 'Candy',
+      title: 'The corner after school',
+      locationId: 'square',
+      completeFlag: 'c2-24-complete',
+      requiresCharacterPresence: false,
+      text: [
+        'The square sounds different after school. Several conversations overlap. A child is explaining something with both hands; another is trying to balance a bottle on the low wall. A school bag rests beside the bench while its owner ties a shoelace. A pair of younger children are moving between the tree and the open patch, making up rules as they go. The rules change every few minutes.',
+        'I am coming back from the market street. The air is still damp from yesterday’s rain, but the path has dried in most places. I slow down near the entrance because the square is busier than it was in the morning.',
+        'A child steps away from the bench to let someone carrying a parcel pass. Another moves towards the wall, leaving the middle open. The children are not following a plan. They are making small adjustments as they play and move around one another.',
+        'The person with the parcel slows near the tree, shifts the bag to the other hand and takes the wider turn. Nobody complains. The movement is ordinary, but I notice how much space it takes when both hands are occupied.',
+        'A second person comes through from the green path. They wait while the children finish crossing the open patch, then continue towards the lane. The children move back to their game without being asked. Nobody has claimed the whole square. Nobody is using it in exactly the same way.',
+        'I remember being here on earlier visits, though the memory is mostly of being taken somewhere else. Ajja would point out the tree, then the lake, then a shop he thought I might like. I had not paid much attention to how long people stayed in the square or what they did after school. I was a visitor being shown the neighbourhood. The children here are not visiting. They are using a familiar place in the middle of an ordinary day.',
+        'A school bag is moved from the bench to the low wall. Someone sits for a minute, then gets up when a friend calls. The bench is not occupied for long, but it matters while it is being used. The open patch is not formally a play area, but it gives the children room to turn without running into the people walking through.',
+        'The children begin a new game. One uses the low wall as a starting line and says the tree is the finish. Another points out that anyone running straight across would cut through the space where people are walking. They stop to argue about whether the game should go around the bench or behind it.',
+        'The first child says the route is too long if they go behind the bench. The second says it is not a race if somebody has to stop whenever a person passes. They try a different arrangement: the tree stays the finish, but the route bends around the open patch. The child who wanted the shorter route tests it once, then changes the starting point so the others have enough room to turn.',
+        'A smaller child comes back from the lane and watches for a moment without joining. One of the others notices and asks whether they want to play. The child nods, then points to the route around the bench and says they do not want to run. The first child says the game is a race. Another says they can do one round slowly and one quickly, but the child who suggested the change complains that it will take too long.',
+        'They argue for a few seconds about whether walking counts. The smaller child starts to move away, and the others realise they have not actually explained the game. One of them demonstrates the route at a walking pace, stopping where the path meets the open patch. The new child follows, then changes the finish point so nobody has to cross the place where people are passing.',
+        'The first child still wants a race. They decide that the next round can be fast for anyone who wants to run, while the walking version stays available. It is not a perfectly fair rule; two children disagree about whether the same points should count. They begin anyway, then stop halfway through to argue about the score. A moment later, one of them laughs and starts again.',
+        'The game has changed because another child wanted to join, but it has not become a lesson about inclusion. They are still trying to make the rules work for themselves. The game belongs to them, yet it has to fit around people passing through; they are not thinking about the temporary trial or the residents’ drawings.',
+        'The square is shared by people whose needs change from one minute to the next. A child may want room to turn. Someone carrying groceries may need a wider passage. A person sitting on the bench may want shade without feeling in the way. Someone passing through may not want to stop at all.',
+        'I stay a little longer. The smaller child takes another turn at walking pace. The others still disagree about scoring, but leave the route open as they argue.',
+        'The bench and open patch are used, then left clear. No single moment settles the layout: someone turning sideways does not make the bench wrong, just as a comfortable seat does not prove it right. I leave without taking a photograph or writing a report, carrying the afternoon as another part of the picture.'
+      ].join('\\n\\n'),
+      choices: continuation('I leave the children to their game. Their changing rules are their own; the scene is an observation, not a request for them to decide the square’s layout.')
+    };
+  }
+
+  if (week === 3 && day === 'THURSDAY' && period === 'AFTERNOON' && locationId === 'square' && !has(flags, 'c2-22-complete')) {
+    const devikaCallback = has(flags, 'c2-43-complete')
+      ? has(flags, 'c2-devika-clear')
+        ? 'The note keeps the unavailability exception in the main text, not in a footnote. Someone who cannot attend a future voluntary arrangement should not have to ask permission to be treated as unavailable.'
+        : has(flags, 'c2-devika-sequence')
+          ? 'A short line separates the current trial from any future maintenance agreement. There is no rota or repair duty hidden inside the notice.'
+          : has(flags, 'c2-devika-plain')
+            ? 'The note is shorter, but the sentence saying no resident is expected to carry out repairs remains.'
+            : has(flags, 'c2-devika-task-swap')
+              ? 'A small note says task-based help could be discussed only if residents later choose to organise voluntary help. It is not part of the current trial.'
+              : ''
+      : '';
+    return {
+      id: 'c2-22-notice-for-someone-arriving-late',
+      character: 'candy',
+      speaker: 'Candy',
+      title: 'A notice for someone arriving late',
+      locationId: 'square',
+      completeFlag: 'c2-22-complete',
+      requiresCharacterPresence: false,
+      text: [
+        'A draft notice is pinned to the existing board at eye level. It has a large heading, a simple diagram and three short lines.',
+        '*Shared square — proposed temporary layout trial (Saturday 27 June).*',
+        '- The bench may be moved during the planned trial.',
+        '- The trial will test whether the marked walking route stays clear.',
+        '- No permanent arrangement has been decided.',
+        'A short wording note from Devika is clipped beneath the draft. It says the wording was sent for checking while the layout is still easy to change, and contains two versions of one sentence.',
+        '*Residents will keep the square clear and make sure the shared area is maintained.*',
+        '*During the trial, please keep the marked walking route clear. People may pause beside the bench when doing so does not block the route. The residents have not yet agreed a contact route for maintenance concerns. No resident is expected to carry out repairs.*',
+        devikaCallback,
+        'If Candy missed C2-43, the note remains understandable on its own. It gives the page enough context to stand without implying that he discussed the wording with Devika.',
+        'I read the heading first. I understand that a temporary trial is being planned, but I do not know where the marked route begins, who decided to move the bench or how long the trial will last. The diagram shows the bench and route, but the arrow is small. The review date is missing and the contact box is empty because the residents have not agreed who, if anyone, should receive comments.',
+        'The note from Devika makes another problem visible. A sentence can look friendly and still assign work. The notice must not imply that every resident has accepted a maintenance rota, or that reporting a concern means following it until it is fixed.',
+        'I take a few steps back along the path and read the page from the distance where someone might notice it while passing. The heading is clear, but the route line is too thin and the small print is crowded. I can understand what is temporary, what the route is and what remains undecided, but the page should make those distinctions easier to see.',
+        'I do not fill the blank contact box or invent a review date. I leave the draft for the residents to review. The notice can explain what is planned without pretending that every question has an answer.',
+        'The person arriving late has not been asked to catch up on every conversation. They can understand that a temporary layout is planned for testing, what the proposed change is and which details are still awaiting a decision.'
+      ].filter(Boolean).join('\\n\\n'),
+      choices: continuation('I leave the draft as a clear proposal, not a final notice. No contact route, review date or repair responsibility is invented.')
+    };
+  }
+
+  if (week === 3 && day === 'FRIDAY' && period === 'AFTERNOON' && locationId === 'square' && !has(flags, 'c2-36-complete')) {
+    return {
+      id: 'c2-36-day-before-the-trial',
+      character: 'candy',
+      speaker: 'Candy',
+      title: 'The day before the trial',
+      locationId: 'square',
+      completeFlag: 'c2-36-complete',
+      requiresCharacterPresence: false,
+      text: [
+        'The square looks almost unchanged. The bench is still where it was earlier in the week. The noticeboard has a cleaner sheet, but the old pinholes remain around its edges. A temporary mark sits beside the bench, faint enough that someone could miss it if they were not looking.',
+        'I stop near the entrance and read the notice. It says the layout will be tried tomorrow, not finalised. The walking route should remain clear. The bench may be adjusted. The review date is still waiting to be confirmed.',
+        'A person comes through from the lane with a folded shopping bag. They stop at the board and read the heading, then look towards the bench.',
+        '**PASSER-BY:** Are they moving that tomorrow?',
+        'I say the residents are trying a temporary arrangement tomorrow. The note says the bench may be adjusted, but it does not say that a permanent change has been decided. I do not know who will be here tomorrow or exactly what they will try.',
+        'The person looks at the seat again. They say they sometimes wait there for someone after work. The shade is useful at that hour, but they have also had to move their bag when people come through behind them. They are not asking me to take a message or promise that the bench will stay. They only want to know whether the notice means the seat is no longer for ordinary use.',
+        'I read the line again. It says the route should remain clear; it does not say that people cannot sit or pause. I tell them that is how I understand it. The person nods, folds the shopping bag more tightly and continues towards the market lane.',
+        'I could try to explain what the residents should do with that comment, but I do not know enough to do that. The notice describes tomorrow’s temporary trial, not every answer someone might want; the person’s question can remain a question.',
+        'I walk through the space as I normally would. The path is clear. From the entrance, the notice is easy to see. From the green-path side, I have to turn slightly to read it. I stop beside the bench, then walk around it with enough distance to avoid brushing the edge.',
+        'I sit for a moment. The shade is comfortable. From the seat, I can see the lane and the entrance. When I stand, the route looks narrower than it did while I was sitting. I try the approach from the other side. It is not difficult, but I notice that I naturally move closer to the tree.',
+        'I shift my bag from the side of the bench to my lap before standing again. It is a small movement, but it changes how much room I take up while getting to my feet. If someone had been coming through at that moment, they might have waited half a second or chosen the other side. Neither response would mean the seat was in the wrong place. It would mean two ordinary uses had met at the same point.',
+        'I look at the temporary mark beside the bench. It is only a reference. It does not mean that every movement away from it is a mistake. Someone may need to shift the bench slightly to make room for a bag or to sit in a different patch of shade. The useful question is whether the route remains clear and whether the place still works for the people using it.',
+        'I walk towards the green path and look back once. The square remains somewhere to sit, wait, cross or pause. Tomorrow is not a launch or vote, just an ordinary day that may reveal something nobody thought to ask. I can leave the question open without deciding what counts as success.'
+      ].join('\\n\\n'),
+      choices: continuation('I leave tomorrow open. I am here as an ordinary user, not an organiser or an assigned observer.')
+    };
+  }
+
 
   return null;
 }
