@@ -1,9 +1,10 @@
 ## Latest verified Chapter Two checkpoint — 31 December 2026
 
-- Exact PR #283 source/test head: `0515cd9fab98175efd2a8d3c43227bed118d8244`. Verify game **#52834353603 passed**: **745/745 tests**, story/relationship validation, TypeScript checking and Vite production build.
-- The 745th test is a C2-75 regression covering Ajji's Monday-morning schedule, actual presence, one-time completion/missed suppression and runtime/close wiring. The existing scene, schedule, story flags and choice count are unchanged.
-- The route parser on that exact run reports **72,067 shortest / 72,146 representative / 72,260 longest** across 61 required entries and seven major choices under its documented full-attendance/full-cast assumptions. This remains an editorial selected-path estimate, not measured playtime.
-- PR #283 is still open, draft and unmerged. No merge/rebase, manual playthrough, Android test or APK readiness is claimed.
+- Exact PR #283 source/test head: `a78233a456ccd6b2dd71823edaedffe4f604fce7`. Verify game [#52837085902](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52837085902) passed: **748/748 tests**, story/relationship validation, TypeScript checking and Vite production build.
+- The latest test adds direct regression coverage for the personal-activity time-cost contract and confirms that travel between locations does not advance the shared world period.
+- The route parser on that exact run reports **72,067 shortest / 72,146 representative / 72,260 longest** across 61 required entries and seven major choices under its documented full-attendance/full-cast assumptions. These are editorial selected-path estimates, not measured playtime or a typical-playthrough prediction.
+- The eight same-period pairs are feasible only when the designated no-time secondary interaction is completed **before** its paired time-consuming mainline scene. This order is now explicit below. The player may visit both locations in the same period; taking the time-consuming scene first makes the secondary window unavailable.
+- PR #283 remains open, draft and unmerged. PR #371 remains separate and unmerged. No manual playthrough, Android test or APK readiness is claimed.
 
 ---
 
@@ -366,7 +367,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 
 ### Shared-period follow-through timing
 
-Eight pairs of required scenes occupy the same calendar period at different locations. The designated secondary follow-through in each pair is a no-time story interaction, so the player can visit both locations before the period ends. The paired primary scene keeps its normal time cost:
+Eight pairs of required scenes occupy the same calendar period at different locations. The designated secondary follow-through in each pair is a no-time story interaction, so the player can visit both locations before the period ends. The paired primary scene keeps its normal time cost: **For a route that attends both, complete the no-time secondary scene first, then travel to and complete the primary scene.** The primary scene consumes the period; reversing the order means the secondary scene is no longer available.
 
 - Mon 22 Jun morning: C2-75 (Ajji's breakfast) does not advance time; C2-42 retains its normal cost.
 - Tue 23 Jun morning: C2-74 (Shankar's tea-stall conversation) does not advance time; C2-46 retains its normal cost.
