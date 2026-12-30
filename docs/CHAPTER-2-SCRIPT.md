@@ -4627,7 +4627,7 @@ The current implementation was inspected before this script was written. The fol
 - **Kabir:** Saturday afternoon at `shetty-home` is his first-meeting slot. The new model-town follow-up must require `met-kabir`; it can then use that period without replacing his first meeting.
 - **Rohan:** he is scheduled at `nayak-home` on several evenings. His first meeting can occur on an evening there, and his third follow-up is Sunday evening at the same home. Use Tuesday, Thursday or Saturday evening and require `met-rohan`.
 - **Tara:** she is scheduled at `nayak-home` on weekday afternoons. Her first meeting uses that window; require `met-tara` before offering the later rehearsal conversation. Her existing follow-ups are Saturday evening at the square, Tuesday evening at the café and Friday evening at home.
-- **Isha:** her home availability is Tuesday/Thursday afternoon and Saturday morning, which is also where her first meeting and three existing follow-ups are authored. The new print-size callback must be gated until `isha-arc-3-complete`; otherwise it would compete with her existing story.
+- **Isha:** her home availability is Tuesday/Thursday afternoon and Saturday morning. The optional print-size callback uses Saturday morning from week 4, after the week-three C2-60 coursework conversation; it requires `isha-arc-3-complete` and does not displace the earlier arc or C2-60.
 - **Chapter close:** Sunday evening at the grandparents' home is not a safe new NPC-event slot because Ajji's existing arc closes there. Use a date-boundary narration/journal transition after Sunday 28 June, following the final Sunday-night scene C2-84, instead of inserting another character event into that period.
 
 ### Character-model blocker
