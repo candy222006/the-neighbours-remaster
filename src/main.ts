@@ -716,6 +716,10 @@ function renderPhone(): void {
 
 function openPhone(): void {
   clearAutoSkipTimer();
+  // Switching devices replaces the current environment instead of leaving it underneath.
+  $('#computer-modal').hidden = true;
+  stopBattleArena();
+  if (tideboundStop) { tideboundStop(); tideboundStop = null; }
   activePhoneTab = 'home';
   renderPhone();
   $('#phone-modal').hidden = false;
@@ -5079,6 +5083,9 @@ function renderBattleArena(container: HTMLElement, desktop: boolean): void {
 }
 
 function openComputer(): void {
+  // Phone and computer are separate top-level environments, not stacked dialogs.
+  $('#phone-modal').hidden = true;
+  activePhoneTab = 'home';
   activeComputerApp = 'desktop';
   renderComputerDesktop();
   $('#computer-modal').hidden = false;
