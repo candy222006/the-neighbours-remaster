@@ -1,6 +1,6 @@
 import type { LocationId } from '../types';
 import type { WorldDay, WorldPeriod } from '../../world/daily-loop';
-import type { CharacterArcEvent } from './types';
+import type { CharacterArcEvent, RelationshipStats } from '../types';
 
 function has(flags: string[], flag: string): boolean {
   return flags.includes(flag);
@@ -19,7 +19,8 @@ export function getChapterTwoEarlyMainlineEvent(
   period: WorldPeriod,
   locationId: LocationId,
   flags: string[],
-  week = 1
+  week = 1,
+  relationships: Record<string, RelationshipStats> = {}
 ): CharacterArcEvent | null {
   if (week !== 2 && week !== 3) return null;
 
@@ -31,6 +32,91 @@ export function getChapterTwoEarlyMainlineEvent(
 
 
 
+
+
+
+  if (week === 2 && day === 'SUNDAY' && period === 'MORNING' && locationId === 'nayak-home' && !has(flags, 'c2-45-complete') && !has(flags, 'chapter-two-complete')) {
+    const kavithaKnown = (relationships['kavitha-nayak']?.familiarity ?? 0) > 0;
+    const sandeepKnown = (relationships['sandeep-nayak']?.familiarity ?? 0) > 0;
+    const introductions = [
+      !kavithaKnown ? 'Kavitha looks up from the lesson plan. “I’m Kavitha, Rohan and Tara’s mother. Rohan mentioned you were staying with your grandparents.”' : '',
+      !sandeepKnown ? 'Sandeep puts his phone down. “I’m Sandeep. We’ve crossed paths, but I don’t think we’ve properly met.”' : ''
+    ].filter(Boolean);
+    const introductionEffects: CharacterArcEvent['choices'][number]['effects'] = [
+      ...(!kavithaKnown ? [{
+        character: 'kavitha-nayak',
+        changes: { familiarity: 1, respect: 1 },
+        memory: 'Candy met Kavitha at the Nayak home and heard how she balances teaching with family time.'
+      }] : []),
+      ...(!sandeepKnown ? [{
+        character: 'sandeep-nayak',
+        changes: { familiarity: 1, respect: 1 },
+        memory: 'Candy met Sandeep at the Nayak home and heard how he adjusts work plans when conditions change.'
+      }] : [])
+    ];
+    return {
+      id: 'c2-45-nayak-availability',
+      character: 'sandeep-nayak',
+      speaker: 'Narration',
+      title: 'The time they can actually give',
+      locationId: 'nayak-home',
+      completeFlag: 'c2-45-complete',
+      requiresCharacterPresence: true,
+      text: [
+        ...introductions,
+        "Kavitha is at the table with a lesson plan open beside her tea. Sandeep is checking a few work messages before the day gets busy. He has put his phone face down between replies, but it lights up again.",
+        "Sandeep answers the call and listens without interrupting. The person on the other end is asking about a delivery that has been delayed on a road outside town. Sandeep asks whether the vehicle is stopped somewhere safe and whether the driver can see the water across the lower stretch. He does not tell him to push through it. He asks what the driver can confirm from where he is, then considers the alternative route and the time it would add.",
+        "“Don't send the vehicle through water you can't judge. Wait until you know the road is clear. I'll move the delivery window.”",
+        "He makes a short note, confirms that the customer can be told about the delay, and ends the call. It has taken less than a minute, but he does not immediately return to the phone. He looks at the time and says the change will affect the next part of the route as well. He will have to adjust two other deliveries rather than pretend the original plan can still happen exactly as written.",
+        "Kavitha checks a message on her own phone. Tara has asked whether one of them can collect her after the next rehearsal. Kavitha looks at Sandeep, but he does not answer before checking the time and the route he has just changed.",
+        "“I might be able to. Let me see what the revised deliveries look like before I tell her yes.”",
+        "“I can go if you can't. She only asked so she knows what to plan.”",
+        "They do not turn it into a disagreement. Kavitha says she will reply that they will confirm later, and Sandeep nods. He adds that Tara should be asked whether she wants a lift or would rather come back with a friend; they should not decide the arrangement before hearing what she needs. Kavitha sends a short reply and puts the phone down.",
+        "I notice how quickly the conversation moves from one person's work to the other's family plan without either of them assuming that the other will automatically take over. They are not making a permanent arrangement. They are checking what is possible, then leaving room for Tara to answer.",
+        "I ask whether that happens often.",
+        "“Not every day. Often enough that I don't build a plan around everything going right.”",
+        "He says a route can look efficient on a screen or on paper and still be wrong for the person driving it. A delay is inconvenient, but a rushed decision can make a small problem much worse. He does not describe the work as heroic. Most of it is checking details, calling people back and making sure nobody is left waiting for information that has changed.",
+        "He puts the phone face down again. The delivery will arrive later; the person waiting for it will be told; the rest of the day can be adjusted. He has not solved the weather or made the road passable. He has made a decision that can be explained to the people affected by it.",
+        "They have heard that residents are discussing the temporary square arrangement. They have not attended the conversation. Kavitha says she has not had a free evening that lined up with the time people chose. Sandeep says his work schedule changes often enough that he cannot promise to be available at the same hour every week.",
+        "“I can be free one evening and completely tied up the next. It isn't a statement about whether I care.”",
+        "Kavitha says she can read a notice or answer a question when she is home, but she does not want to be treated as the person who speaks for every household that misses a meeting.",
+        "She turns the lesson plan towards herself and checks the next day's page. A note in the margin reminds her to bring a different set of examples for one class. She says she has been adjusting the lesson in small ways because the students do not all understand a new idea at the same speed. She can prepare the material, but she cannot make every person arrive at the same point at the same time.",
+        "The page is about how plants respond to their surroundings. Kavitha has drawn two leaves in the margin: one broad and flat, the other narrow with a pointed tip. She says the class had started arguing about whether the shape alone could tell them where a plant would grow. One student had brought up a plant from a shaded corner near their home that did not fit the example in the textbook.",
+        "“I like when they bring me something that makes the neat explanation less neat.”",
+        "She has written a question beside the drawing: *What else would you need to observe before deciding?* The lesson is not meant to make the students memorise a list of leaf shapes. She wants them to notice that light, water, soil and the way a plant grows around nearby objects all matter. A single detail can suggest an answer without proving it.",
+        "I ask whether she will take the class outside.",
+        "“If the weather behaves. Otherwise I'll use the photographs they brought. I don't want the lesson to depend on everybody having the same plant near their house.”",
+        "She checks the examples again and removes one that would take too long to explain. The class has limited time, and she wants room for students to ask questions rather than rush through every point. She does not know which example will interest them most. She has prepared enough to let the discussion move without deciding every answer in advance.",
+        "Sandeep leans over the page when he comes back from putting his phone down. He studies the two leaf drawings with the concentration he gave the route message.",
+        "“The narrow one looks as if it would be easier to pack.”",
+        "Kavitha looks at him.",
+        "“Ayyo, they are leaves, not parcels.”",
+        "“I know. I was trying to contribute.”",
+        "She turns the page towards him and asks what he would need to know before deciding where a plant could grow. He says how much water it gets and whether the place is exposed to the sun. She adds soil and the surrounding plants. He points out that the student's example has made her change the lesson, which seems like a good result for one question.",
+        "“That's the part I like. They notice something outside the textbook, and I have to make room for it.”",
+        "Sandeep says he can understand that. A route plan is useful until the road changes; then the person looking at the road has to tell him what the plan missed. Kavitha says the comparison is not perfect, but she lets him have it. He smiles and returns to his tea.",
+        "Kavitha turns the page back towards herself and moves the student's photograph ahead of the textbook diagram. She circles the question in the margin, leaving room for the class to challenge the example rather than treating it as a finished explanation. Sandeep moves his tea away from the papers.",
+        "She closes the lesson plan and slides it beneath a thin, soft-cover notebook beside her bag. A few leaves are pressed between its pages. The notes are short: dates, places, a local name now and then, and question marks where she never identified the plant.",
+        "“Is that another class resource?”",
+        "“No. This one is mine. I started keeping it before I began teaching. I could recognise a plant and still forget where I had seen it.”",
+        "Sandeep glances over.",
+        "“You still have that notebook?”",
+        "“Of course. You thought I had stopped adding to it.”",
+        "He says he remembers one leaf she brought home years ago, holding it flat between two sheets of paper because she did not want it to curl. Kavitha says he offered to carry it; Sandeep says he was trying to stop it blowing away. She tells him that is a very practical version of the story. He smiles and returns to his tea.",
+        "I ask whether she still adds to it.",
+        "“Sometimes. Not every time I see something interesting. I don't want to turn it into another register I have to maintain.”",
+        "She opens to a page with a leaf whose name was never written down. She still likes its shape, and the blank label does not bother her. The notebook is not a school record or a collection she needs to complete. It is simply something she has kept because she enjoys looking back at what caught her attention.",
+        "She closes it and puts it beside her bag. The lesson plan can be changed for tomorrow; the little notebook belongs to her.",
+        "Sandeep's phone lights again. He reads the message, types a short reply and puts it face down. He says his work has been like that all week: a quiet hour can become busy without warning, and a free evening can disappear if something needs his attention. He does not want to say yes to a meeting and then cancel at the last minute.",
+        "“I'd rather say I can't make it than tell someone I'll come and leave them waiting.”",
+        "Kavitha agrees. She would like to attend some discussions, but she cannot promise that her teaching schedule will allow it. Their absence from one conversation does not mean they have stopped caring, and it should not be recorded as approval or opposition.",
+        "They agree that a short note is enough. It will say that they could not attend, that they understand the layout is temporary, and that they have not approved or rejected a permanent arrangement. They will raise a specific concern when one appears; they are not asking for a special meeting, a new contact channel or a promise that the discussion wait for them.",
+        "Kavitha writes the note while Sandeep checks the wording. He removes a sentence that sounds as if they are requesting an exception from a rota. No rota exists, and they are not asking to be excused from one. They add that the trial can continue while they are busy, and that they would like the notice to explain the temporary bench position and the route that should remain clear.",
+        "They compare their note with the trial notice. One explains what is being tested; the other explains their availability. Neither document claims that every household has agreed. They do not ask Candy to carry it or explain it. The conversation ends because they have other things to do, not because they have settled the residents' decision."
+      ].filter(Boolean).join('\\n\\n'),
+      choices: continuation('They have explained what time they can actually give. Their absence from a discussion is not indifference or consent.', introductionEffects)
+    };
+  }
 
   if (week === 3 && day === 'MONDAY' && period === 'MORNING' && locationId === 'shetty-home' && !has(flags, 'c2-42-complete') && !has(flags, 'chapter-two-complete')) {
     const opening = has(flags, 'met-deepa-shetty')
