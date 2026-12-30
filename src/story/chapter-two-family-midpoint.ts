@@ -33,7 +33,7 @@ export function getChapterTwoFamilyMidpointEvent(
     'I move it towards the centre. She nods, satisfied, and carries the cloth to the sink. It is the sort of correction that belongs to a house where people have stopped treating every small thing as a conversation.',
     'Ajja is on the veranda with the newspaper folded beside him. His glasses are off. He is cleaning one lens with the corner of his handkerchief.',
     '“You went to the Shetty house?”',
-    'I tell him I went to see Kabir’s model. The bridge has moved again, and Kabir is trying to make room for the tree.',
+    'I tell him I went to see Kabir’s model. The bus can make the turn past the tree now, and Kabir is still deciding what to do with the open patch.',
     'Ajja smiles. “He’ll change it again tomorrow. That’s how he finds out what works.”',
     'He does not ask me to describe every part. He has understood enough, and the model belongs to Kabir. Ajja puts his glasses back on and returns to the page.',
     'I sit in the other chair. The veranda is cooler now. A gate closes somewhere down the lane; a scooter passes and fades towards the main road.',

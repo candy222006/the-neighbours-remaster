@@ -25,6 +25,19 @@ async function loadModuleGraph(path, cache = new Map()) {
   return import(await compile(new URL('../' + path, import.meta.url)));
 }
 
+test('C2-62 family midpoint reflects the completed C2-20 bus-turn decision', async () => {
+  const family = await loadModuleGraph('src/story/chapter-two-family-midpoint.ts');
+  assert.equal(family.getChapterTwoFamilyMidpointEvent(16, 2, 'home', ['c2-20-complete']), null);
+  const event = family.getChapterTwoFamilyMidpointEvent(16, 3, 'home', ['c2-20-complete']);
+  assert.ok(event);
+  assert.equal(event.id, 'c2-62-house-after-last-light');
+  assert.match(event.text, /The bus can make the turn past the tree now, and Kabir is still deciding what to do with the open patch/);
+  assert.doesNotMatch(event.text, /The bridge has moved again, and Kabir is trying to make room for the tree/);
+  assert.match(event.text, /gravity assists/);
+  assert.match(event.text, /It borrows the movement without taking the planet anywhere/);
+  assert.equal(event.choices.length, 1);
+});
+
 test('C2-14 follows the final Sunday-night C2-84 window, and only once', async () => {
   const close = await loadModuleGraph('src/story/chapter-two-close.ts');
   assert.equal(close.getChapterTwoCloseEvent(20, [], 3), null, 'Sunday 28 June night must remain available for C2-84');
