@@ -677,6 +677,7 @@ test("C2-17 introduces Meera only on the missed-introduction path and keeps cons
   assert.equal(unknown.requiresCharacterPresence, true);
   assert.match(unknown.text, /I’m Meera\. I take photographs for work/);
   assert.match(unknown.text, /Those are different questions/);
+  assert.equal(unknown.text.split("You’re checking the frame even though you already know where you want to stand.").length - 1, 1, "Meera’s camera-framing exchange should appear once");
   assert.match(unknown.text, /Sometimes I only know what I don’t want to lose/);
   assert.match(unknown.text, /She lowers the camera again/);
   assert.match(unknown.text, /Meera asks whether I think she should keep the camera in the same position/);
@@ -824,6 +825,7 @@ test("C2-36 leaves Candy an ordinary user rather than making him a trial organis
   assert.match(event.text, /I sit again, this time leaving the bag beside my feet rather than across the bench/);
   assert.match(event.text, /Ananya’s drawings made the trade-off visible; sitting and standing here lets me test it from inside/);
   assert.match(event.text, /I shift my bag from the side of the bench to my lap before standing again/);
+  assert.equal(event.text.split("I shift my bag from the side of the bench to my lap before standing again.").length - 1, 1, "the standing observation should not be duplicated");
   assert.match(event.text, /I am here as an ordinary user, not an organiser or an assigned observer/);
   assert.equal(event.choices.length, 1);
   assert.equal(get("FRIDAY", "AFTERNOON", "square", ["c2-36-complete"], 3), null);
