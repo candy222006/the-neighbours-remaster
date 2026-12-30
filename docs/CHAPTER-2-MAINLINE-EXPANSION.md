@@ -2478,3 +2478,8 @@ The audited route count is **71,709 / 71,782 / 71,902** (shortest/representative
 ### C2-43 plant-watering / maintenance distinction — 30 December 2026
 
 C2-43 now distinguishes the limited plant-watering sheet established in Chapter One from a general maintenance rota for the shared square. The plant sheet covers volunteered watering days only; it does not assign repairs or wider upkeep. The exception question concerns a possible future voluntary maintenance arrangement. The seven-choice structure and all route outcomes remain unchanged.
+
+
+## C2-55 runtime connection — 30 December 2026
+
+C2-55 now uses Wednesday 24 June afternoon at the lake. The original Friday slot collided with Ajja's existing Friday-afternoon lake-arc stage because the Chapter Two mainline resolver has priority over the grandparent arc. Wednesday preserves Ajja's established lake-walk schedule while leaving the Friday arc slot untouched. The runtime event is presence-gated, non-time-advancing, and uses the screenplay dialogue without adding a new player choice, relationship gain, task or recurring obligation.
