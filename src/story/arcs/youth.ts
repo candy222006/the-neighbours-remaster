@@ -863,6 +863,8 @@ export function getIshaMainlineDesignEvent(
     title: 'A page that belongs to her',
     locationId: 'shetty-home',
     completeFlag: 'c2-60-complete',
+    requiresCharacterPresence: true,
+    advancesTime: false,
     text,
     choices
   };
