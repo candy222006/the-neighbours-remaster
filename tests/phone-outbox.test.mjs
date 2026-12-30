@@ -75,7 +75,7 @@ test('player messages are retained and length-limited during save restoration', 
   assert.match(main, /phone-player-message:v1:'\) \? 4096/);
   assert.match(main, /flag\.startsWith\('phone-player-message:v1:'\)/);
   assert.match(main, /retainPlayerPhoneMessageFlags\(rawFlags, restoredFlagsWithTeaStallStock\)/);
-  assert.match(main, /flags: restoredFlagsWithPlayerMessages/);
+  assert.match(main, /flags: restoredFlagsWithOutdoorObservations/);
 });
 
 
