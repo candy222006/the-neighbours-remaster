@@ -293,7 +293,7 @@ C2-02, C2-03, C2-04, C2-05, C2-06, C2-07, C2-08, C2-09, C2-10, C2-11 and C2-13 r
 - C2-13 is the optional callback window for Meera, Tara, Rohan, Kabir, Deepa and Devika. It is not required exposition. Its Saturday/Sunday window must not pre-empt C2-37 (Tara, Saturday evening) or C2-32 (grandparents, Sunday evening); keep the callbacks lower priority or omit them when the mainline scene occupies the period.
 - Earlier short versions of C2-02/C2-03/C2-05–C2-11 must not be scheduled as duplicate encounters when their longer screenplay material is later integrated. Preserve their distinct memories only when the player actually saw the optional runtime scene.
 
-### Runtime arc counterparts — verified 28 December 2026
+### Runtime counterparts and numbered-scene crosswalk — updated 30 December 2026
 
 The free-roam character resolver returns the first available event in its priority order; it does not play every eligible event as a chapter sequence. This table distinguishes direct numbered-mainline integrations from optional authored arc counterparts and thematic parallels. A related optional event is not proof that the numbered screenplay scene is integrated; rows marked dedicated mainline are direct scene connections.
 
