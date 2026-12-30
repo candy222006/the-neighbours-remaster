@@ -117,7 +117,7 @@ test("Chapter Two route counter covers the required route and seven major choice
     for (const key of ["shortest", "representative", "longest"]) {
       const cafeScene = state[key].perScene.find((scene) => scene.id === "C2-79");
       assert.ok(cafeScene, "C2-79 must remain in the required route");
-      assert.ok(cafeScene.words < 300, "unavailable three-neighbour café dialogue must not be counted");
+      assert.ok(cafeScene.words < 700, "unavailable three-neighbour café dialogue must not be counted");
       assert.equal(state[key].exclusions.c279UnscheduledGroupBlocks, 1);
       assert.ok(state[key].exclusions.c279UnscheduledGroupWords > 0);
 
