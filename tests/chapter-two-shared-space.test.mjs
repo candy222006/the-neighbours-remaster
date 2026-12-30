@@ -653,8 +653,8 @@ test('C2-32 is available only when both grandparents are naturally present after
   assert.equal(event.advancesTime, false);
   assert.match(event.event.text, /The square is nearly empty when I pass it on the way home/);
   assert.match(event.event.text, /We were both on the bus/);
-  assert.match(event.event.text, /AJJI: Ayyo, that is a convenient way to defend a story when the dates have gone missing\.\\n\\nAjja tells her/);
-  assert.doesNotMatch(event.event.text, /AJJI: Ayyo[^\\n]+Ajja tells her/);
+  assert.ok(event.event.text.includes('AJJI: Ayyo, that is a convenient way to defend a story when the dates have gone missing.' + '\n\n' + 'Ajja tells her'));
+  assert.equal(event.event.text.includes('AJJI: Ayyo, that is a convenient way to defend a story when the dates have gone missing. Ajja tells her'), false);
   assert.doesNotMatch(event.event.text, /The seat stays where it works for tonight/);
   assert.equal(event.event.choices[0].response, 'The radio carries on while Ajja and Ajji settle back into their evening.');
   assert.equal(follow.getChapterTwoFamilyEveningEvent(
