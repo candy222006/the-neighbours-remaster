@@ -93,9 +93,9 @@ test('homes and open-air destinations do not inherit shop opening hours', () => 
 
 test('the town map labels public businesses and prevents entering them while closed in free-roam', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  assert.match(main, /const openNow = isPublicPlaceOpen\(place\.id, period\)/);
-  assert.match(main, /state\.mode === 'free-roam' \? isPublicPlaceOpen\(location\.id, currentWorldPeriod\(state\.world\)\) : null/);
-  assert.match(main, /state\.mode === 'free-roam' \? isPublicPlaceOpen\(selected\.id, currentWorldPeriod\(state\.world\)\) : null/);
+  assert.match(main, /const openNow = isPublicPlaceOpen\(place\.id, period, state\.world\.dayIndex\)/);
+  assert.match(main, /state\.mode === 'free-roam' \? isPublicPlaceOpen\(location\.id, currentWorldPeriod\(state\.world\), state\.world\.dayIndex\) : null/);
+  assert.match(main, /state\.mode === 'free-roam' \? isPublicPlaceOpen\(selected\.id, currentWorldPeriod\(state\.world\), state\.world\.dayIndex\) : null/);
   assert.match(main, /visitButton\.disabled = !canVisitMarket \|\| closedNow/);
   assert.match(main, /result\.activity\.id === 'visit-store'.*visited-provision/);
   assert.match(main, /state\.flags\.includes\('visited-provision'\) \|\| state\.beatId === 'tuesday-shop'/);
