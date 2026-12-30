@@ -568,7 +568,7 @@ export function getRohanMainlineInviteEvent(
   return {
     id: 'c2-58-rohan-invitation',
     character: key,
-    speaker: 'Rohan',
+    speaker: 'Narration',
     title: 'The invitation he keeps rewriting',
     locationId: 'nayak-home',
     completeFlag: 'c2-58-complete',
