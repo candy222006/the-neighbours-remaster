@@ -133,6 +133,7 @@ test("C2-59 connects Meera's independent freelance scope decision before her opt
   assert.equal(firstMeeting.requiresCharacterPresence, true);
   assert.equal(firstMeeting.advancesTime, false);
   assert.match(firstMeeting.text, /I’m Meera/);
+  assert.doesNotMatch(firstMeeting.text, /First-meeting recovery/);
   assert.match(firstMeeting.text, /The original agreement was for a small set of images/);
   assert.match(firstMeeting.text, /a separate estimate once we've confirmed the timing/);
   assert.equal(firstMeeting.choices.length, 1);
