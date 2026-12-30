@@ -421,6 +421,16 @@ test('C2-14 restores attended mainline callbacks and preserves their selected ou
   assert.match(attended.text, /client-room follow-up/);
 });
 
+test('C2-14 includes the C2-32 veranda-seat memory only after attendance', async () => {
+  const close = await loadModuleGraph('src/story/chapter-two-close.ts');
+  const missed = close.getChapterTwoCloseEvent(21, [], 1);
+  assert.doesNotMatch(missed.text, /moved the veranda seat to make room for both of their ordinary routines/);
+
+  const attended = close.getChapterTwoCloseEvent(21, ['c2-32-complete'], 1);
+  assert.match(attended.text, /moved the veranda seat to make room for both of their ordinary routines/);
+  assert.match(attended.text, /They did not need to agree about every detail/);
+});
+
 test('C2-14 C2-66 callback distinguishes an attended review from a missed one', async () => {
   const close = await loadModuleGraph('src/story/chapter-two-close.ts');
   const attended = close.getChapterTwoCloseEvent(21, ['c2-66-complete', 'c2-28-complete'], 1);
