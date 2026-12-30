@@ -1,3 +1,14 @@
+## Latest combined story audit checkpoint — 31 December 2026
+
+- PR #283 remains **open, draft and unmerged** at exact source/test head `c8fb384b4a60e40f829cc933ca6b1f8a7a5f4774`. Verify game **#52833538914 passed**: **744/744 tests**, story/relationship validation, TypeScript checking and Vite production build. The selected-path parser in that run reports **72,067 shortest / 72,146 representative / 72,260 longest** player-facing words across 61 required entries and seven major choices, under full-attendance/full-cast assumptions. These are editorial estimates, not measured playtime.
+- Isha's optional print-test callback now uses her existing **Saturday-morning window from world Week Four onward**, after `isha-arc-3-complete`. It no longer competes with the existing Week Three coursework scene or Isha's own arc. The dedicated callback test, shared-space follow-through test and date-boundary regression were aligned with the new window. No new scene, choice, flag or schedule was added.
+- PR #371 remains **open, draft and unmerged** at `e6fc9cb2418ca01695a6c26951c9fb94d1cba0e5`. Verify game **#52820848698 passed** on that exact head: **947/947 tests**, runtime story-graph lint, asset-manifest validation, story/relationship validation, TypeScript, production build and production-bundle tooling check.
+- The current combined first-meeting review confirms the Chapter One pattern: Ananya's Tuesday and Devika's Thursday introductions are unavoidable; Meera's Wednesday introduction can be missed. Chapter Two's tested recovery routes include Meera C2-17/C2-59/C2-47; Ananya C2-51/C2-46; Tara C2-48/C2-37; Isha C2-49/C2-60; Rohan C2-58/C2-26; Kabir C2-20/C2-78; Kiran C2-44/C2-21/C2-80; and Basavaraj C2-16/C2-74. The relevant source and regression tests were inspected; this is not yet a complete route-accessibility certification.
+- The 61/61 Chapter Two runtime-connection inventory remains distinct from manual playability. The combined route audit, timed story-only playthrough, fluent native-speaker review and Android-device test remain outstanding. No manual playthrough or measured playtime is claimed.
+- Preserve the integration order: do not merge/rebase either PR. Wait for the repository owner to merge PR #371; only then merge current main into PR #283 with a normal two-parent merge commit, preserving both chapters, and run fresh verification. Keep Chapter Three, free-roam/gameplay integration, environment assets, audio and APK work parked until the two-chapter story gates pass.
+
+---
+
 ## Latest combined story route-accessibility checkpoint — 31 December 2026
 
 - PR #283 remains **open, draft and unmerged**. Verified source/test head: 099476753cdee9134233f6628985bf3a31dd356a. Verify game **#52829547182 passed** with **743/743 tests**, story/relationship validation, TypeScript checking and Vite production build. Later matrix/audit/handoff refreshes are documentation-only.
