@@ -340,7 +340,14 @@ export function getC228MainlineEvent(
         ? 'I remember the morning walk with Meera. The entrance view was clear, but the green-path approach made the tree and bench overlap. An empty photograph could show the layout; it could not tell us how the route felt when people were there.'
         : 'I made the quiet comparison on my own. The square looked clear from the entrance, while the green-path approach made the tree and bench overlap. Neither view was false, but each left something out.'
       : 'If I did not see the morning view, the noticeboard note gives me the basic comparison: the entrance view was clear, while the green-path approach made the bench look closer to the route. It does not pretend I witnessed it myself.';
-    const sharedOutcome = 'I give him my answer. He listens, then says he will pass it along when he next speaks with the residents. He does not promise that they will follow it; they will compare it with their own notes and decide for themselves. The note records a limited next step, not a permanent instruction. Nobody orders permanent furniture, calls a contractor or receives a new maintenance duty. The surface concern remains separate and still needs the appropriate inspection route.';
+    const sharedOutcome = 'I give him my answer. He listens, then says he will pass it along when he next speaks with the residents. He does not promise that they will follow it; they will compare it with their own notes and decide for themselves.';
+    const recordedOutcomes = [
+      'The note records a small, reversible bench adjustment and another look at the walking route. The seat may lose a little shade, but the turn has more room.',
+      'The bench stays where it is. The note records that the next test is making the notice easier to see from the green-path approach, without treating a visibility problem as a layout problem.',
+      'The note records that the open patch will remain unassigned. It stays available for passing, pausing or play rather than receiving furniture simply to make the plan look complete.',
+      'The current arrangement remains provisional. The residents make no new physical or notice change until they have a clearer reason to do so.'
+    ];
+    const outcomeClosing = 'Whichever limited step is selected, nobody orders permanent furniture, calls a contractor or receives a new maintenance duty. The two periods have not produced one perfect answer. They have given the residents a more useful description of what changes between a quiet hour and a busy one, and a next step that remains reversible. The surface concern remains separate and still needs the appropriate inspection route. The trial has not solved drainage or created a maintenance duty.';
     return {
       id: 'c2-28-busy-square-observation',
       character: 'meera',
@@ -369,22 +376,22 @@ export function getC228MainlineEvent(
       choices: [
         {
           label: 'Move the bench slightly and observe the route again.',
-          response: 'The adjustment is reversible. It gives the residents a clear comparison without claiming the new position is final. The seat may lose a little shade, but the path has more room near the turn. ' + sharedOutcome,
+          response: 'The adjustment is reversible. It gives the residents a clear comparison without claiming the new position is final. The seat may lose a little shade, but the path has more room near the turn. ' + sharedOutcome + '\n\n' + recordedOutcomes[0] + '\n\n' + outcomeClosing,
           effects: [{ flag: 'c2-28-bench-moved' }]
         },
         {
           label: 'Keep the bench where it is and improve the notice from the green-path side.',
-          response: 'That may solve an information problem without changing the physical arrangement. The two questions should not be confused. The notice can be made easier to see while the bench remains in its current position. ' + sharedOutcome,
+          response: 'That may solve an information problem without changing the physical arrangement. The two questions should not be confused. The notice can be made easier to see while the bench remains in its current position. ' + sharedOutcome + '\n\n' + recordedOutcomes[1] + '\n\n' + outcomeClosing,
           effects: [{ flag: 'c2-28-notice-improved' }]
         },
         {
           label: 'Leave the open patch untouched and record that as an intentional choice.',
-          response: 'Not adding furniture is not the same as forgetting the space. The open area remains available for passing, pausing or play. Nobody is asked to give it a permanent purpose. ' + sharedOutcome,
+          response: 'Not adding furniture is not the same as forgetting the space. The open area remains available for passing, pausing or play. Nobody is asked to give it a permanent purpose. ' + sharedOutcome + '\n\n' + recordedOutcomes[2] + '\n\n' + outcomeClosing,
           effects: [{ flag: 'c2-28-open-patch' }]
         },
         {
           label: 'Make no further change until the residents have more observations.',
-          response: 'Waiting is also a decision. The current arrangement remains temporary, and nobody is assigned to monitor it. The residents can continue using the space without treating every small movement as a new test. ' + sharedOutcome,
+          response: 'Waiting is also a decision. The current arrangement remains temporary, and nobody is assigned to monitor it. The residents can continue using the space without treating every small movement as a new test. ' + sharedOutcome + '\n\n' + recordedOutcomes[3] + '\n\n' + outcomeClosing,
           effects: [{ flag: 'c2-28-wait-for-observations' }]
         }
       ]

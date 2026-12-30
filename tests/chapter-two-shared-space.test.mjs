@@ -443,6 +443,19 @@ test('C2-28 afternoon is the four-outcome mainline choice with safe morning fall
     assert.deepEqual(choice.effects.map(effect => effect.flag), [expected[index]]);
     assert.match(choice.response, /surface concern remains separate/);
   }
+  const recordedOutcomes = [
+    /small, reversible bench adjustment and another look at the walking route/,
+    /next test is making the notice easier to see from the green-path approach/,
+    /open patch will remain unassigned/,
+    /no new physical or notice change/
+  ];
+  for (const [index, choice] of attended.choices.entries()) {
+    assert.match(choice.response, recordedOutcomes[index]);
+    for (const [otherIndex, pattern] of recordedOutcomes.entries()) {
+      if (otherIndex !== index) assert.doesNotMatch(choice.response, pattern);
+    }
+  }
+  }
 
   const soloMorning = arc.getC228MainlineEvent(
     'SUNDAY', 'AFTERNOON', 'square', ['c2-28-morning-complete'], 3
