@@ -113,7 +113,7 @@ test('Kabir’s later bridge, waterway and show-and-tell scenes remember C2-07 c
   assert.match(third.text, /moved the bridge again, testing the layout he chose himself/);
 });
 
-test('the integrated resolver preserves Kabir’s first meeting and exposes C2-07 after it', async () => {
+test('the integrated resolver preserves Kabir’s first meeting and then exposes C2-78', async () => {
   const arcs = await loadModuleGraph('src/story/arcs/index.ts');
   const keys = [
     'ananya', 'meera', 'devika', 'isha-shetty', 'kabir-shetty',
@@ -128,5 +128,5 @@ test('the integrated resolver preserves Kabir’s first meeting and exposes C2-0
 
   const c2 = arcs.getCharacterArcEvent('SATURDAY', 'AFTERNOON', 'shetty-home', ['met-kabir'], relationships, 3);
   assert.ok(c2);
-  assert.equal(c2.id, 'c2-kabir-bridge');
+  assert.equal(c2.id, 'c2-78-kabir-stop-card');
 });

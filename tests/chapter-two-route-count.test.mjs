@@ -594,7 +594,7 @@ test("Chapter Two final-week windows respect established character availability"
   assert.ok(scene("75").includes("**Provisional window:** Monday 22 June, morning."));
   assert.ok(scene("80").includes("**Provisional window:** Monday 22 June, evening."));
   assert.ok(scene("80").includes("c2-kiran-repair-complete"));
-  assert.ok(scene("82").includes("**Provisional window:** Sunday 28 June, night."));
+  assert.ok(scene("82").includes("**Provisional window:** Sunday 28 June, night, after the ordinary Sunday-evening household window."));
   assert.ok(scene("83").includes("**Provisional window:** Wednesday 24 June, evening."));
   assert.ok(scene("83").includes("c2-meera-photo-essay-complete"));
   assert.ok(scene("83").includes("omit C2-83 and its C2-14 callback"));
