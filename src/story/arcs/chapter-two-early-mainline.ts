@@ -95,7 +95,7 @@ export function getChapterTwoEarlyMainlineEvent(
         "Before leaving, she asks whether I have started noticing how people arrange the rooms and spaces they use. I say I am beginning to notice that the same place can feel different depending on what someone is trying to do.",
         "“That's a good place to start. Just don't assume you know the answer because you've noticed one thing.”",
         "She heads towards the lane with the groceries and the envelope held separately. The client will decide what belongs in the room. Ananya's work is to make sure the choice responds to how the room is actually lived in."
-      ].filter(Boolean).join('\\n\\n'),
+      ].filter(Boolean).join('\n\n'),
       choices: continuation('Ananya keeps the client’s decision with the client. Her work is to understand the room before recommending what belongs in it.', introductionEffects)
     };
   }
@@ -217,7 +217,7 @@ export function getChapterTwoEarlyMainlineEvent(
         "I leave without buying anything. Ravi simply says to come by whenever I need something.",
         "**RAVI:** Tell your Ajji I said hello. And tell your Ajja the fan still works.",
         "I say I will. Outside, the lane looks the same as it did when I entered, but I know one more person who belongs to its ordinary rhythm.",
-      ].join('\\n\\n'),
+      ].join('\n\n'),
       choices: continuation('Ravi remembers Candy through his long familiarity with the grandparents. The visit records the established provision store without creating an errand, purchase or household shopping duty.', discoveryEffects)
     };
   }
@@ -300,7 +300,7 @@ export function getChapterTwoEarlyMainlineEvent(
         "A few minutes later, the customer under the awning checks the road and decides to leave before the rain becomes heavier again. She waves through the glass. Kavya raises a hand in reply, then returns to the oven. The batch is still rising. Nobody has been disappointed by a promise she never made.",
         "The shower eases as quickly as it arrived. Water runs along the edge of the road, carrying a few leaves towards the drain. Kavya waits until the entrance is no longer being sprayed before moving the tray back to its usual place. She checks the dough once more and decides it needs a little longer. The decision is small, but it belongs to what she can see now, not to what she expected when the afternoon began.",
         "I take the packet of biscuits and move towards the door. Behind me, Kavya sets the next tray in place and checks the timer. The bakery's rhythm is made of decisions that look small from the counter: what to bake, when to stop, what to promise and what to leave open. She is not trying to make every customer happy in advance. She is trying to make good food without pretending she can know exactly what the day will bring.",
-      ].filter(Boolean).join('\\n\\n'),
+      ].filter(Boolean).join('\n\n'),
       choices: continuation('Kavya keeps the batch decision with herself. The visit records the bakery and the conversation without creating a purchase obligation or a job for Candy.', discoveryEffects)
     };
   }
@@ -632,7 +632,7 @@ export function getChapterTwoEarlyMainlineEvent(
         "She writes a reminder at the bottom: *Test with someone who has not seen the draft.*",
         "“I'd rather hear that it's confusing while it's still easy to change than after someone has printed twenty copies.”",
         "She slides the sheet into her folder. It is not a public notice and has not been approved by anyone. She has found a useful way to test information before making it attractive, and she may keep practising even if the residents never ask her to help."
-      ].filter(Boolean).join('\\n\\n'),
+      ].filter(Boolean).join('\n\n'),
       choices: continuation('Isha slides the draft into her folder. It remains her private exercise; the residents have not assigned her a redesign or approved a notice.', introductionEffects)
     };
   }
@@ -715,7 +715,7 @@ export function getChapterTwoEarlyMainlineEvent(
         "They agree that a short note is enough. It will say that they could not attend, that they understand the layout is temporary, and that they have not approved or rejected a permanent arrangement. They will raise a specific concern when one appears; they are not asking for a special meeting, a new contact channel or a promise that the discussion wait for them.",
         "Kavitha writes the note while Sandeep checks the wording. He removes a sentence that sounds as if they are requesting an exception from a rota. No rota exists, and they are not asking to be excused from one. They add that the trial can continue while they are busy, and that they would like the notice to explain the temporary bench position and the route that should remain clear.",
         "They compare their note with the trial notice. One explains what is being tested; the other explains their availability. Neither document claims that every household has agreed. They do not ask Candy to carry it or explain it. The conversation ends because they have other things to do, not because they have settled the residents' decision."
-      ].filter(Boolean).join('\\n\\n'),
+      ].filter(Boolean).join('\n\n'),
       choices: continuation('They have explained what time they can actually give. Their absence from a discussion is not indifference or consent.', introductionEffects)
     };
   }
@@ -801,7 +801,7 @@ export function getChapterTwoEarlyMainlineEvent(
         "“I think I'll leave my desk where it is for now.”",
         "“Good. You can change your mind after you've actually lived with it.”",
         "She returns the folder to the table and reaches for her water. The call has not changed the client's next step, and our conversation has not created a job for either of us. I leave with the small thought that my own room does not need to be finished before it can feel like mine."
-      ].filter(Boolean).join('\\n\\n'),
+      ].filter(Boolean).join('\n\n'),
       choices: continuation('Ananya keeps the client’s decision with the client. Her recommendation remains a practical test, not a finished design or a task for Candy.', introductionEffects)
     };
   }
@@ -862,7 +862,7 @@ export function getChapterTwoEarlyMainlineEvent(
         "She says she likes a place that gives people a few choices without telling them what they must do. At home, she can move a pot when the sun changes or bring it inside when the rain is too heavy. In the square, the same decision affects people she may not see. That is why she would rather leave the open patch open until the residents know what they want it to do.",
         "She puts the folder away from the edge of the table and takes a sip from the tumbler. The school work is not finished, and neither is the question about the square. She does not look troubled by that. Some things need another conversation; others need to remain undecided until the people involved are ready.",
         "I look at the two pots beside the veranda wall. One catches more light than the other. Deepa turns the smaller one slightly, then leaves it where it is. She has noticed what it needs without deciding that every corner must be filled."
-      ].filter(Boolean).join('\\n\\n'),
+      ].filter(Boolean).join('\n\n'),
       choices: continuation('Deepa returns to her school folder and the two pots. Her offer stays within what she can genuinely care for.', introductionEffects)
     };
   }
@@ -916,7 +916,7 @@ export function getChapterTwoEarlyMainlineEvent(
         "Kiran accepts that without asking me to monitor the place. If I notice something later, I can say what I saw and when; I do not need to investigate it. He has no wish to make residents afraid to use the square. A concern should be reported and assessed, but ordinary use should continue unless the responsible person says otherwise.",
         "“The point is to be careful about what we know, not to make people afraid of what we don't.”",
         "He returns to his site plan. The workday has not ended just because he is home, but he is beginning to put it away. He tells Candy he can ask a question if he is genuinely curious; he does not want the square to become a second job."
-      ].filter(Boolean).join('\\n\\n'),
+      ].filter(Boolean).join('\n\n'),
       choices: continuation('Kiran returns to the site plan. The useful answer is the accurate one, and the responsibility stays with the people qualified to act.', introductionEffects)
     };
   }
@@ -982,7 +982,7 @@ export function getChapterTwoEarlyMainlineEvent(
         "“So the useful answer is sometimes just the accurate one.”",
         "“That's usually where the useful answer starts.”",
         "The phone stays face down. The report has not vanished, but it has stopped being an undefined favour waiting for Kiran to accept it. He returns to his drawing, and I leave him to finish the work that is actually his."
-      ].filter(Boolean).join('\\n\\n'),
+      ].filter(Boolean).join('\n\n'),
       choices: continuation('The report has been described and passed on. It has not become a repair, an inspection or a promise.', introductionEffects)
     };
   }
@@ -1063,7 +1063,7 @@ export function getChapterTwoEarlyMainlineEvent(
         "**AJJI:** The radio is better.",
         "Ajja stops humming and laughs. He says she has never appreciated a live performance. She tells him that she appreciates one when it is in tune.",
         "The song continues beneath their conversation. Nobody tries to turn the memory into a lesson or settle which details belong to which journey. Ajji returns to her chair with the tray; Ajja leaves the radio where it is. Their different memories can stay different."
-      ].join('\\n\\n'),
+      ].join('\n\n'),
       choices: continuation('The seat stays where it works for tonight. Their different memories can stay different, too.')
     };
   }
@@ -1093,7 +1093,7 @@ export function getChapterTwoEarlyMainlineEvent(
         "At the entrance, I pause and look back. The wet patch has begun to shrink at the edges, though a narrow line of water still follows the shallow groove. By evening it may be gone. Tomorrow's rain, if there is any, may leave it somewhere else.",
         "My phone is already in my hand. I put it away; a picture would preserve the wet paving, not the passer-by's reason for waiting or the feel of the surface beneath their shoes.",
         "Nothing has been settled by this afternoon. The square continues around me: someone crosses near the wall, another pauses beneath the tree, and a child calls from somewhere beyond the green strip. I have learned only that rain changes a route temporarily, and noticing that difference does not tell me its cause."
-      ].join('\\n\\n'),
+      ].join('\n\n'),
       choices: continuation('I leave the afternoon as an observation, not a diagnosis or a decision. The rain changed how the route felt; it did not tell me what should be moved or repaired.')
     };
   }
@@ -1158,7 +1158,7 @@ export function getChapterTwoEarlyMainlineEvent(
         'A customer comes to the counter and asks for a tea parcel. Basavaraj turns to help. I finish my drink without feeling that I have to keep the conversation going.',
         'As I leave, the road divides around a parked delivery vehicle. One person waits; another takes the wider side. Neither route is universally right. They make a small adjustment and continue.',
         'The town is beginning to feel less like a map I have to memorise and more like a set of places connected by reasons. I do not know every road yet. I know a little more about how to choose one.'
-      ].join('\\n\\n'),
+      ].join('\n\n'),
       choices: continuation('I keep Basavaraj’s simple receipt sketch as a reminder. It is useful, not a test of whether I know every road.')
     };
   }
@@ -1387,7 +1387,7 @@ export function getChapterTwoEarlyMainlineEvent(
         '**TARA:** That’s progress, apparently.',
         'She puts the phone away. The unfinished versions no longer look like evidence that she has failed to decide. They are material she can bring to the people whose timing matters.',
         'Tara independently decides to bring both versions to rehearsal. Candy’s conversational response does not create a hidden choice or friendship flag, and the group has not chosen a final arrangement.'
-      ].join('\\n\\n'),
+      ].join('\n\n'),
       choices: continuation('Tara keeps both versions for the next rehearsal and takes one clear question to the group.', meetingEffects)
     };
   }
@@ -1429,7 +1429,7 @@ export function getChapterTwoEarlyMainlineEvent(
         'She gives a small nod, not as if she has learned a new subject, but as if the answer is enough for now. Then she looks towards the kitchen.',
         '**AJJI:** Sari, ba. Oota ready. You can explain the rest another day.',
         'I follow her out, leaving the laptop closed and the video unfinished. She has not asked me to fix anything or show her how to use the camera. We have only exchanged a few sentences before dinner, and the evening continues around us.'
-      ].join('\\n\\n'),
+      ].join('\n\n'),
       choices: continuation('I leave the laptop closed and follow Ajji to dinner. The observation stays a small part of the evening, not a report or a new responsibility.')
     };
   }
@@ -1465,7 +1465,7 @@ export function getChapterTwoEarlyMainlineEvent(
         'They fold the umbrella more tightly and continue towards the square. They have not endorsed the trial or objected to it. They have understood what is being considered, what is still undecided and why the notice does not give them a contact that the residents have not agreed to provide.',
         'I remain by the board for another moment. The page cannot answer every question, and it should not pretend to. It gives someone arriving before the trial enough information to understand the proposal and enough honesty to know what remains open. That is more useful than a polished notice that quietly invents certainty.',
         'As I leave the square, the page is still there for the next person who wants to understand what is happening.'
-      ].join('\\n\\n'),
+      ].join('\n\n'),
       choices: continuation('I leave the note beside the notice. Kavitha and Sandeep’s absence remains neither approval nor opposition, and no new contact duty is created.')
     };
   }
@@ -1496,7 +1496,7 @@ export function getChapterTwoEarlyMainlineEvent(
         'The square is shared by people whose needs change from one minute to the next. A child may want room to turn. Someone carrying groceries may need a wider passage. A person sitting on the bench may want shade without feeling in the way. Someone passing through may not want to stop at all.',
         'I stay a little longer. The smaller child takes another turn at walking pace. The others still disagree about scoring, but leave the route open as they argue.',
         'The bench and open patch are used, then left clear. No single moment settles the layout: someone turning sideways does not make the bench wrong, just as a comfortable seat does not prove it right. I leave without taking a photograph or writing a report, carrying the afternoon as another part of the picture.'
-      ].join('\\n\\n'),
+      ].join('\n\n'),
       choices: continuation('I leave the children to their game. Their changing rules are their own; the scene is an observation, not a request for them to decide the square’s layout.')
     };
   }
@@ -1536,7 +1536,7 @@ export function getChapterTwoEarlyMainlineEvent(
         'I take a few steps back along the path and read the page from the distance where someone might notice it while passing. The heading is clear, but the route line is too thin and the small print is crowded. I can understand what is temporary, what the route is and what remains undecided, but the page should make those distinctions easier to see.',
         'I do not fill the blank contact box or invent a review date. I leave the draft for the residents to review. The notice can explain what is planned without pretending that every question has an answer.',
         'The person arriving late has not been asked to catch up on every conversation. They can understand that a temporary layout is planned for testing, what the proposed change is and which details are still awaiting a decision.'
-      ].filter(Boolean).join('\\n\\n'),
+      ].filter(Boolean).join('\n\n'),
       choices: continuation('I leave the draft as a clear proposal, not a final notice. No contact route, review date or repair responsibility is invented.')
     };
   }
@@ -1564,7 +1564,7 @@ export function getChapterTwoEarlyMainlineEvent(
         'I shift my bag from the side of the bench to my lap before standing again. It is a small movement, but it changes how much room I take up while getting to my feet. If someone had been coming through at that moment, they might have waited half a second or chosen the other side. Neither response would mean the seat was in the wrong place. It would mean two ordinary uses had met at the same point.',
         'I look at the temporary mark beside the bench. It is only a reference. It does not mean that every movement away from it is a mistake. Someone may need to shift the bench slightly to make room for a bag or to sit in a different patch of shade. The useful question is whether the route remains clear and whether the place still works for the people using it.',
         'I walk towards the green path and look back once. The square remains somewhere to sit, wait, cross or pause. Tomorrow is not a launch or vote, just an ordinary day that may reveal something nobody thought to ask. I can leave the question open without deciding what counts as success. I am here as an ordinary user, not an organiser or an assigned observer.'
-      ].join('\\n\\n'),
+      ].join('\n\n'),
       choices: continuation('I leave tomorrow open. I am here as an ordinary user, not an organiser or an assigned observer.')
     };
   }
@@ -1604,7 +1604,7 @@ export function getChapterTwoEarlyMainlineEvent(
         'I take a sample when it is offered. It is warm, crisp at the edge and softer in the middle. The spice arrives after the first bite rather than all at once. I drink a little water and keep walking.',
         'At the end of the row, I can see the road leading back towards the neighbourhood. The market has not changed the town into somewhere unfamiliar. It has made a familiar place busier for a few hours, with more voices under the awnings and more reasons for people to stop.',
         'I leave before the crowd thickens. Behind me, the vendors continue arranging their tables and greeting the next people who arrive. The market will stay open later than usual today, but I do not need to spend the whole day here to have been part of it.'
-      ].join('\\n\\n'),
+      ].join('\n\n'),
       choices: continuation('I leave the market before the crowd thickens. The seasonal gathering continues without needing me to finish anything here.', discoveryEffects)
     };
   }
@@ -1674,7 +1674,7 @@ export function getChapterTwoTaraMainlineEvent(
         'She says her group can keep the current version for one more full rehearsal and listen for the same problem in context. If it happens again, they can compare the two attempts. If it does not, they will still have learned something about the arrangement.',
         'Tara checks that the rehearsal note is saved, then puts her phone away without replaying the recording. The group has already chosen a version to work with; she will listen at the next rehearsal before deciding whether anything needs changing.',
         'The residents’ observation is still one observation. Tara’s rehearsal decision is one current version, not a permanent answer. Both can be useful without becoming a verdict.'
-      ].join('\\n\\n'),
+      ].join('\n\n'),
       choices: continuation('Tara keeps the rehearsal decision with her group. The trial observation remains limited, and neither becomes a permanent answer.', meetingEffects)
     };
   }

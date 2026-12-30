@@ -4,6 +4,11 @@ import { readFile } from "node:fs/promises";
 import ts from "typescript";
 
 const source = await readFile(new URL("../src/story/arcs/chapter-two-early-mainline.ts", import.meta.url), "utf8");
+
+test("Chapter Two early-mainline dialogue uses real paragraph breaks", () => {
+  assert.equal(source.includes(".join('\\\\n\\\\n')"), false, "dialogue must not render literal backslash-n separators");
+  assert.equal(source.includes(".join('\\n\\n')"), true, "dialogue paragraphs must use newline separators");
+});
 const javascript = ts.transpileModule(source, {
   compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
 }).outputText;
