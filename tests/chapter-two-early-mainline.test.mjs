@@ -57,6 +57,35 @@ test("C2-23 is a Tuesday-afternoon Candy-only observation after the rain", () =>
   assert.equal(get("TUESDAY", "AFTERNOON", "square", [], 3), null);
 });
 
+test("C2-46 remains reachable after a missed C2-51 and recovers Ananya's first meeting", async () => {
+  const world = await loadWorldModule();
+  const unknownPresence = world.peopleAt("TUESDAY", "MORNING", "ananya", [], 15);
+  assert.ok(unknownPresence.some(person => person.id === "ananya" && person.status === "around"));
+  const knownPresence = world.peopleAt("TUESDAY", "MORNING", "ananya", ["met-ananya"], 15);
+  assert.equal(knownPresence.filter(person => person.id === "ananya").length, 1);
+
+  const firstMeeting = get("TUESDAY", "MORNING", "ananya", [], 3);
+  assert.equal(firstMeeting.id, "c2-46-ananya-room-followup");
+  assert.equal(firstMeeting.speaker, "Narration");
+  assert.equal(firstMeeting.requiresCharacterPresence, true);
+  assert.match(firstMeeting.text, /You must be Srinivasa uncle’s grandson\. I’m Ananya/);
+  assert.match(firstMeeting.text, /Ananya explains that a client wants the room to feel quieter/);
+  assert.match(firstMeeting.text, /The room belongs to them/);
+  assert.equal(firstMeeting.choices.length, 1);
+  assert.ok(firstMeeting.choices[0].effects.some(effect => effect.flag === "met-ananya"));
+
+  const afterC251 = get("TUESDAY", "MORNING", "ananya", ["met-ananya", "c2-51-complete"], 3);
+  assert.match(afterC251.text, /At the market, Ananya was comparing samples/);
+  assert.doesNotMatch(afterC251.text, /You must be Srinivasa uncle’s grandson/);
+  assert.deepEqual(afterC251.choices[0].effects, []);
+
+  const missedC251 = get("TUESDAY", "MORNING", "ananya", ["met-ananya"], 3);
+  assert.match(missedC251.text, /Ananya explains that a client wants the room to feel quieter/);
+  assert.doesNotMatch(missedC251.text, /At the market, Ananya was comparing samples/);
+  assert.equal(get("TUESDAY", "MORNING", "ananya", ["c2-46-complete"], 3), null);
+  assert.equal(get("WEDNESDAY", "MORNING", "ananya", [], 3), null);
+});
+
 test("C2-51 is reachable at the market and reuses Ananya's exact first-meeting recovery", async () => {
   const world = await loadWorldModule();
   const people = world.peopleAt("THURSDAY", "MORNING", "market", [], 10);
