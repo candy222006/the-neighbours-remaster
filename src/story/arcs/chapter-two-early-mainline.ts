@@ -21,7 +21,73 @@ export function getChapterTwoEarlyMainlineEvent(
   flags: string[],
   week = 1
 ): CharacterArcEvent | null {
-  if (week !== 2 || period !== 'MORNING') return null;
+  if (week !== 2) return null;
+
+
+  if (day === 'TUESDAY' && period === 'MORNING' && locationId === 'tea' && !has(flags, 'c2-16-complete')) {
+    return {
+      id: 'c2-16-route-people-take',
+      character: 'basavaraj-tea-regular',
+      speaker: 'Basavaraj',
+      title: 'The route people take',
+      locationId: 'tea',
+      completeFlag: 'c2-16-complete',
+      requiresCharacterPresence: true,
+      text: [
+        'The tea stall is already busy when I arrive. The kettle makes a low, steady sound behind the counter. A newspaper is folded beside a steel tumbler, and somebody has left a helmet on the empty chair near the wall.',
+        'Basavaraj’s auto is parked where it will not block the entrance. He stands beside it with a glass of tea, looking towards the junction between sips. He has the look of someone taking a break without quite stopping work.',
+        'A customer with a cloth bag asks whether the main road or the narrower lane behind the shops is quicker for reaching the morning market.',
+        '**BASAVARAJ:** What time do you need to reach?',
+        'The customer has no fixed time, but would rather avoid the school traffic. They are going by auto and will be carrying vegetables on the way back.',
+        '**BASAVARAJ:** Take this way. The lane can save a few minutes when it is clear, but the turn behind the shops gets crowded. With bags, the wider road will be easier.',
+        'The customer asks whether the main road is not slower.',
+        '**BASAVARAJ:** Sometimes. But you can get down closer to the entrance. You won’t have to manage the bags through that narrow turn.',
+        'The customer thanks him and leaves. Basavaraj has not declared one road better. He has asked what the person needs to do after reaching the destination.',
+        'He turns back towards the counter, then notices me waiting to order.',
+        '**BASAVARAJ:** I’m Basavaraj. I drive an auto around town. I stop here for tea between trips.',
+        'A woman with a small parcel tucked beneath one arm arrives a few minutes later. She asks for the quickest walking route to Sahana Pharmacy. She has time, she says, but would rather avoid squeezing through the busiest part of the market.',
+        'Basavaraj asks whether she minds taking the wider road. She says she does not. He points out the turn towards the pharmacy and mentions that the lane would be fine at a quieter hour, but the pavement on the main road gives her more room to carry the parcel.',
+        'She repeats the directions once. Basavaraj corrects one turn, then lets her go.',
+        'I notice that he has not given the same answer twice. The first customer wanted a convenient return with bags. The second wanted a less crowded walk. Both asked about familiar places; their needs changed the route.',
+        '**BASAVARAJ:** People ask for the shortest road because that’s the easiest question. Sometimes it isn’t what they mean.',
+        'He says he has learned to ask one or two things before giving directions. If someone is carrying something, walking with a child, unfamiliar with the area or trying to reach a particular entrance, the answer can change. He does not need their whole story. He only needs enough to avoid giving an answer that sounds simple and becomes inconvenient.',
+        'I order tea and mention that I am still learning the neighbourhood. I recognise the turn towards my grandparents’ lane, the tea stall and the green path, but I do not always know which route makes sense for a particular errand.',
+        '**BASAVARAJ:** Sari, that’s normal. Knowing the name of a road and knowing how to use it are different things.',
+        'He takes a folded receipt from his pocket and uses the blank back to sketch two lines. It is not a full map: just the main road, the narrow lane, the market entrance and the turn where the shops begin.',
+        '**BASAVARAJ:** The main road is wider. The lane is shorter. That’s enough to start with. If you’re carrying two bags, you may want the wider approach. If it’s raining, you may prefer the road where you know the surface. And traffic can change the answer again.',
+        'I ask whether he always takes the same route when he drives.',
+        '**BASAVARAJ:** No. I have regular routes, but I don’t repeat them blindly. A school trip, a market trip and someone carrying a parcel are three different journeys.',
+        'He says a school run can change because a parent is late or a vehicle is parked badly. Market trips change when someone wants to stop near one shop and then walk to another. The route that saves time for the first stop can make the second one awkward.',
+        '**BASAVARAJ:** If I ask only, “Where are you going?” I know the destination. If I ask what you need to do when you get there, I know a little more.',
+        'A scooter passes the stall and turns towards the lane. Basavaraj watches it go.',
+        '**BASAVARAJ:** That person may be going to the market too. They may be carrying nothing. Same destination, different trip.',
+        'I mention that I sometimes follow somebody else through the neighbourhood rather than choosing my own way. When I am alone, I hesitate at turns because I am not sure whether the road comes out where I expect.',
+        'He asks whether I remember the route back after following someone. I say usually, but not always.',
+        '**BASAVARAJ:** Next time, look at one landmark. Not ten. A shop sign, a turn, a compound wall. If you remember every detail, you’ll forget the route before you get home.',
+        'He smiles slightly.',
+        '**BASAVARAJ:** And if you’re not sure, ask. Nobody is giving marks for knowing every lane.',
+        'I tell him I usually prefer a route I recognise, even if it takes a little longer.',
+        '**BASAVARAJ:** That’s sensible. Just learn one alternative before you need it.',
+        'He points to the landmark at the lane entrance and the wider turn near the market. A road can feel quiet in the morning and become busy when deliveries arrive. If I want to learn an unfamiliar route, he says, I should walk it once in daylight and notice the one place where I would otherwise hesitate.',
+        'Before putting the receipt away, he asks where I would send someone who had just arrived in town and wanted to find my grandparents’ house. I start with the tea stall and the turn near the junction. Then I mention the bakery, but I am unsure whether to send them past it or tell them to turn before it.',
+        '**BASAVARAJ:** You know the route when you’re walking it. Explaining it is different.',
+        'He asks me to imagine the person standing on the main road, unable to see the tea stall. I try again. I describe the shopfront, the turning and the gate. I give too many details and lose the direction halfway through.',
+        'Basavaraj listens, then asks which landmark the person would notice first. I say the bakery sign.',
+        '**BASAVARAJ:** Good. Start there. One landmark they can see, then the next turn. Don’t give them every wall and every gate. They’ll be looking at the road, not trying to remember your whole speech.',
+        'He sketches a simpler line on the receipt: the bakery, the turn, my grandparents’ lane and a small mark for the gate.',
+        '**BASAVARAJ:** If they reach the bakery, they can ask again. You don’t have to guide them all the way from here.',
+        'I look at the drawing. It is almost embarrassingly simple. I had been trying to prove that I knew the route instead of making it easy for someone else to follow.',
+        '**CANDY:** I think I was explaining it the way I remember it, not the way someone else would see it.',
+        '**BASAVARAJ:** That’s common. We give directions from inside our own head. The other person is standing somewhere else.',
+        'He offers me the sketch. I take it, fold it once and put it in my pocket. It is not a test of whether I have learned the town; it is a useful reminder for the next time someone asks.',
+        'The conversation moves away from directions. Basavaraj asks whether I have found a place in town where I like to pause. I mention the tea stall, though I have not decided whether I prefer the morning or evening crowd. He says the tea is good when the kettle has just been filled, but the stall gets noisy once the school traffic passes. He prefers the quieter stretch before the next rush.',
+        'A customer comes to the counter and asks for a tea parcel. Basavaraj turns to help. I finish my drink without feeling that I have to keep the conversation going.',
+        'As I leave, the road divides around a parked delivery vehicle. One person waits; another takes the wider side. Neither route is universally right. They make a small adjustment and continue.',
+        'The town is beginning to feel less like a map I have to memorise and more like a set of places connected by reasons. I do not know every road yet. I know a little more about how to choose one.'
+      ].join('\\n\\n'),
+      choices: continuation('I keep Basavaraj’s simple receipt sketch as a reminder. It is useful, not a test of whether I know every road.')
+    };
+  }
 
   if (day === 'MONDAY' && locationId === 'home' && !has(flags, 'c2-15-complete')) {
     return {
