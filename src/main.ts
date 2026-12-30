@@ -3833,7 +3833,7 @@ function openCharacterArc(event: CharacterArcEvent): void {
         const preserveWindowForKabirRecovery =
           event.id === 'kabir-first-meeting' &&
           state.flags.includes('c2-20-missed') &&
-          state.world.dayIndex === 26 &&
+          state.world.dayIndex === 19 &&
           state.world.periodIndex === 1;
         if (event.id === 'ananya-ch1-w5-close') {
           const outcomeFlag = 'ananya-ch1-outcome-' + (event.ending ?? 'cordial');
