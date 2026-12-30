@@ -135,6 +135,14 @@ test('Kiran’s choices preserve the difference between advice, a visual check a
   assert.match(event.choices[1].response, /not a professional inspection/);
 });
 
+test('legacy Kiran repair arc yields to the numbered C2-44, C2-20 and C2-21 scenes', async () => {
+  const arc = await loadModule('src/story/arcs/shetty-household.ts');
+  assert.equal(arc.getShettyHouseholdArcEvent('MONDAY', 'EVENING', 'shetty-home', ['c2-44-complete'], 3), null);
+  assert.equal(arc.getShettyHouseholdArcEvent('WEDNESDAY', 'EVENING', 'shetty-home', ['c2-20-complete'], 3), null);
+  assert.equal(arc.getShettyHouseholdArcEvent('FRIDAY', 'EVENING', 'shetty-home', ['c2-21-complete'], 3), null);
+  assert.equal(arc.getShettyHouseholdArcEvent('MONDAY', 'EVENING', 'shetty-home', [], 2)?.id, 'c2-kiran-repair');
+});
+
 test('completed Shetty household scenes do not repeat, and their first-meeting flags do not gate ordinary dialogue', async () => {
   const arc = await loadModule('src/story/arcs/shetty-household.ts');
   assert.equal(arc.getShettyHouseholdArcEvent('TUESDAY', 'MORNING', 'shetty-home', ['c2-deepa-shade-complete'], 2), null);
@@ -161,6 +169,16 @@ test('the integrated arc resolver exposes Deepa and Kiran after established stor
   const kiran = arcs.getCharacterArcEvent('MONDAY', 'EVENING', 'shetty-home', [], allRelationships, 2);
   assert.ok(kiran);
   assert.equal(kiran.id, 'c2-kiran-repair');
+});
+
+test('the integrated resolver gives C2-44 and C2-21 priority over the legacy Kiran arc', async () => {
+  const arcs = await loadModuleGraph('src/story/arcs/index.ts');
+  const c244 = arcs.getCharacterArcEvent('MONDAY', 'EVENING', 'shetty-home', [], relationships, 3);
+  assert.ok(c244);
+  assert.equal(c244.id, 'c2-44-kiran-professional-boundary');
+  const c221 = arcs.getCharacterArcEvent('FRIDAY', 'EVENING', 'shetty-home', ['met-kiran-shetty', 'c2-44-complete'], relationships, 3);
+  assert.ok(c221);
+  assert.equal(c221.id, 'c2-21-kiran-report-boundary');
 });
 
 test('the main arc resolver adds Shetty adults after existing principal, youth, grandparent and shared-space priorities', async () => {
