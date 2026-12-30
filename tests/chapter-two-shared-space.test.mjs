@@ -704,15 +704,15 @@ test('C2-66 and C2-71 retain the full authored review conversations with conditi
   );
   assert.ok(group66);
   assert.ok(group66.event.text.length > 6000);
-  assert.match(group66.event.text, /The residents do not immediately agree/);
-  assert.match(group66.event.text, /The paving concern remains separate from the layout discussion/);
+  assert.match(group66.event.text, /Those present agree to leave it as it is for the next few ordinary days/);
+  assert.match(group66.event.text, /They do not create a schedule for checking the square/);
   assert.doesNotMatch(group66.event.text, /Author-only|Two or more eligible residents present|If Candy attended C2-28/);
   const group71 = follow.getChapterTwoTrialConclusionEvent(
     20, 2, 'square', ['c2-28-complete','c2-28-open-patch','c2-66-complete','c2-32-complete','met-ananya','met-meera','met-devika'], ['ananya','meera','devika']
   );
   assert.ok(group71);
   assert.ok(group71.event.text.length > 5000);
-  assert.match(group71.event.text, /The residents compare what they have seen/);
+  assert.match(group71.event.text, /A brief disagreement follows about how long the temporary arrangement should remain in place/);
   assert.match(group71.event.text, /Nobody asks me to approve the wording/);
   assert.doesNotMatch(group71.event.text, /Author-only|Two or more eligible residents present|If Candy attended C2-28/);
 });

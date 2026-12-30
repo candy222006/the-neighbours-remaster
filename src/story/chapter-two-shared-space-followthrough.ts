@@ -104,9 +104,9 @@ function buildText(flags: string[], residents: EligibleResident[]): string {
     const adjacent = conditionalSentences(p[36], residents);
     if (notice) out.push(notice);
     if (adjacent) out.push(adjacent);
-    out.push(p[37], conditionalSentences(p[38], residents));
+    out.push(p[37], conditionalSentences(p[38], residents).replace('He says probably, though he has no particular reason to come at a fixed time.', 'I say probably, though I have no particular reason to come at a fixed time.'));
     if (hasResident('ananya')) out.push(p[39]);
-    out.push(conditionalSentences(p[40], residents), p[41], p[42]);
+    out.push(conditionalSentences(p[40], residents).replace('Candy says that sounds easier.', 'I say that sounds easier.'), p[41], p[42]);
     const records = conditionalSentences(p[43], residents);
     if (records) out.push(records);
   } else if (residents.length === 1) {
@@ -163,7 +163,7 @@ function buildTrialConclusionText(flags: string[], residents: ConclusionResident
     if (hasResident('ananya')) out.push(conditionalSentences(p[20], residents));
     if (hasResident('devika')) out.push(conditionalSentences(p[21], residents));
     if (hasResident('meera')) out.push(conditionalSentences(p[22], residents));
-    out.push(p[23], p[24], p[25], p[26], p[27], p[28], p[29], p[30], p[31]);
+    out.push(p[23], p[24], p[25], p[26], p[27], p[28], p[29], p[30].replace('Nobody asks Candy to approve the wording.', 'Nobody asks me to approve the wording.'), p[31]);
   } else if (residents.length === 1) {
     if (attended) {
       out.push(selectedOutcome(C2_71_PARAGRAPHS[34], c228OutcomeKey(flags) ?? ''));
