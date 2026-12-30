@@ -31,6 +31,10 @@ function sharedSpaceReflection(flags: string[]): string {
 function personalCallbacks(flags: string[]): string[] {
   const notes: string[] = [];
 
+  if (has(flags, 'c2-72-complete')) {
+    notes.push('Appa and I had a direct, ordinary conversation during the longer stay. He missed me without asking me to return or promising a visit date.');
+  }
+
   if (has(flags, 'c2-64-complete')) {
     notes.push('A brief power cut brought a few ordinary sounds and lights from the neighbouring homes into view. It passed without becoming an emergency, a meeting or a new responsibility.');
   }

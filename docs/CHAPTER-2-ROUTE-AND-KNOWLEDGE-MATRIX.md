@@ -333,7 +333,7 @@ Additional thematic parallels remain separate from the numbered mainline: `c2-ka
 
 ### Screenplay-only mainline candidates
 
-The remaining **13 required mainline entries** not yet connected to their dedicated numbered runtime scenes are C2-69, C2-70, C2-72–C2-77 and C2-79–C2-83. Some topics already have optional runtime arc counterparts under different event IDs and availability windows; see the crosswalk below. A related runtime event does not mean the screenplay scene has been integrated verbatim or become mandatory. Their date windows are intended production anchors, not proof that a player can currently encounter the numbered scene.
+The remaining **12 required mainline entries** not yet connected to their dedicated numbered runtime scenes are C2-69, C2-70, C2-73–C2-77 and C2-79–C2-83. Some topics already have optional runtime arc counterparts under different event IDs and availability windows; see the crosswalk below. A related runtime event does not mean the screenplay scene has been integrated verbatim or become mandatory. Their date windows are intended production anchors, not proof that a player can currently encounter the numbered scene.
 
 C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-path morning segment. It now advances Kabir's model from the road-turn decision in C2-20 to a separate bus-stop/access decision; if C2-20 was missed, it gives only a brief recovery. It is not an additional mandatory stop.
 
@@ -1099,3 +1099,8 @@ The C2-66 Candy-only path now distinguishes the observation Candy offered during
 - **C2-64 — The lane without lights** is available Wednesday 24 June at the grandparents' home, with Ajja and Ajji present. The power cut remains a one-off atmospheric event; no emergency, recurring outage, neighbour task or new system is introduced. Named neighbours are omitted when nobody is naturally outside.
 - **C2-68 — The version she sent** is available Thursday 25 June afternoon at Shetty home only when Candy has met Isha, her existing three-stage arc is complete and Isha is naturally present. It is a linear follow-through with no new player choice; Isha owns the composition decision.
 - Both scenes set attendance flags for the existing C2-14 close. Missed windows are recorded only when the relevant scene prerequisites exist. Added schedule, presence, prerequisite and main-integration regression coverage.
+
+
+## C2-72 Appa call runtime integration — 30 December 2026
+
+C2-72 is now a one-time personal activity at the grandparents' home on Thursday 25 June evening. It is a direct call with Raghav, separate from C2-57's conversation with Amma and Nandini and separate from the existing Lakshmi/Nandini phone-call arc. It creates no visit date, daily-contact obligation or family task. The C2-14 callback is attendance-gated.

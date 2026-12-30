@@ -19,7 +19,7 @@ import { getChapterTwoCloseEvent } from './story/chapter-two-close';
 import { getChapterTwoFinalSceneEvent } from './story/chapter-two-final-scene';
 import { getChapterTwoFamilyMidpointEvent } from './story/chapter-two-family-midpoint';
 import { getChapterTwoFamilyEveningEvent, getChapterTwoFirstFollowThroughEvent, getChapterTwoTrialConclusionEvent } from './story/chapter-two-shared-space-followthrough';
-import { getChapterTwoIshaVersionEvent, getChapterTwoLaneWithoutLightsEvent } from './story/chapter-two-late-mainline';
+import { getChapterTwoAppaCallEvent, getChapterTwoIshaVersionEvent, getChapterTwoLaneWithoutLightsEvent } from './story/chapter-two-late-mainline';
 import { getFamilyCallArcEvent } from './story/arcs/family';
 import { getFamilyCheckIns, type FamilyCheckIn, type FamilyCheckInCharacter } from './story/family-checkins';
 import { getDailySocialExchange } from './world/social-dialogue';
@@ -2748,6 +2748,17 @@ function renderDailyLife(): void {
     state.flags.push('c2-68-missed');
     save(true);
   }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex >= 17 &&
+    (state.world.dayIndex > 17 || state.world.periodIndex > 2) &&
+    !state.flags.includes('c2-72-complete') &&
+    !state.flags.includes('c2-72-missed')
+  ) {
+    state.flags.push('c2-72-missed');
+    save(true);
+  }
+
 
 
 
@@ -3146,6 +3157,27 @@ function renderDailyLife(): void {
     cost.textContent = 'USES THIS PART OF THE DAY';
     storyButton.append(label, detail, cost);
     storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoIshaVersion, true));
+    activities.append(storyButton);
+  }
+
+  const chapterTwoAppaCall = getChapterTwoAppaCallEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags
+  );
+  if (chapterTwoAppaCall) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoAppaCall.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'A one-time call with Raghav, independent of the earlier Amma and Nandini conversation.';
+    const cost = document.createElement('small');
+    cost.textContent = 'USES THIS PART OF THE DAY';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoAppaCall, true));
     activities.append(storyButton);
   }
 

@@ -93,3 +93,27 @@ test('C2-64 and C2-68 are integrated into free-roam with attendance-gated close 
   assert.match(close, /c2-64-complete/);
   assert.match(close, /c2-68-complete/);
 });
+
+
+test('C2-72 is a separate one-time Appa call on Thursday evening', async () => {
+  const story = await loadModule('src/story/chapter-two-late-mainline.ts');
+  const event = story.getChapterTwoAppaCallEvent(17, 2, 'home', []);
+  assert.ok(event);
+  assert.equal(event.id, 'c2-72-call-from-appa');
+  assert.equal(event.completeFlag, 'c2-72-complete');
+  assert.match(event.text, /Appa's name appears on the screen/);
+  assert.match(event.text, /You can be happy where you are and still miss us/);
+  assert.match(event.text, /Nothing fixed yet/);
+  assert.equal(story.getChapterTwoAppaCallEvent(17, 1, 'home', []), null);
+  assert.equal(story.getChapterTwoAppaCallEvent(17, 2, 'shetty-home', []), null);
+  assert.equal(story.getChapterTwoAppaCallEvent(17, 2, 'home', ['c2-72-complete']), null);
+});
+
+test('C2-72 is wired independently and only its attended path reaches the C2-14 close', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const close = await readFile(new URL('../src/story/chapter-two-close.ts', import.meta.url), 'utf8');
+  assert.match(main, /getChapterTwoAppaCallEvent/);
+  assert.match(main, /openPersonalActivity\(chapterTwoAppaCall, true\)/);
+  assert.match(main, /c2-72-missed/);
+  assert.match(close, /c2-72-complete/);
+});

@@ -2535,3 +2535,8 @@ C2-71 remains Sunday 28 June evening, immediately after C2-66's first follow-thr
 C2-64 now plays as a non-time-consuming Wednesday-night scene at the grandparents' home, requiring Ajja and Ajji to be present. The current schedule has no named neighbours naturally outside on that night, so the runtime uses the Candy/Ajja/Ajji path and does not summon residents from their homes.
 
 C2-68 now plays Thursday afternoon at Shetty home only when Isha is already known, her existing three-stage arc is complete and she is naturally present. It preserves the authored classmate-feedback sequence and leaves the composition decision with Isha. Both scenes add attendance-gated C2-14 callbacks; no new choice, schedule, character or gameplay system is introduced.
+
+
+## C2-72 Appa call runtime integration — 30 December 2026
+
+The one-time Thursday-evening call with Raghav is now available at the grandparents' home. It does not route through the Lakshmi/Nandini family-call handler, does not join C2-57 and makes no promise about a visit date. Attendance and missed-window flags protect the C2-14 callback without adding a recurring contact system.
