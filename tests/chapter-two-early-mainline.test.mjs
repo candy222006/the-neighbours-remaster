@@ -15,6 +15,26 @@ const getTara = (day, period, location, flags = [], week = 3) =>
   arc.getChapterTwoTaraMainlineEvent(day, period, location, flags, week);
 
 
+test("C2-23 is a Tuesday-afternoon Candy-only observation after the rain", () => {
+  const event = get("TUESDAY", "AFTERNOON", "green-path", [], 3);
+  assert.equal(event.id, "c2-23-rain-changes-route");
+  assert.equal(event.character, "candy");
+  assert.equal(event.speaker, "Narration");
+  assert.equal(event.locationId, "green-path");
+  assert.equal(event.completeFlag, "c2-23-complete");
+  assert.equal(event.requiresCharacterPresence, false);
+  assert.match(event.text, /The rain has stopped/);
+  assert.match(event.text, /I can't tell from here/);
+  assert.match(event.text, /Neither would tell me where the water came from/);
+  assert.deepEqual([...event.text.matchAll(/\*\*([A-Z-]+):\*\*/g)].map(match => match[1]), ["PASSER-BY", "CANDY"]);
+  assert.equal(event.choices.length, 1, "the scene is an observation, not a new decision");
+  assert.deepEqual(event.choices[0].effects, [], "the scene creates no new relationship or world-state effect");
+  assert.equal(get("TUESDAY", "AFTERNOON", "green-path", ["c2-23-complete"], 3), null);
+  assert.equal(get("TUESDAY", "AFTERNOON", "green-path", [], 2), null);
+  assert.equal(get("TUESDAY", "EVENING", "green-path", [], 3), null);
+  assert.equal(get("TUESDAY", "AFTERNOON", "square", [], 3), null);
+});
+
 test("C2-16 is a Tuesday-morning tea-stall event gated by Basavaraj's existing schedule", () => {
   const event = get("TUESDAY", "MORNING", "tea");
   assert.equal(event.id, "c2-16-route-people-take");
@@ -201,7 +221,7 @@ test("C2-36 leaves Candy an ordinary user rather than making him a trial organis
 
 test("the eleven runtime events correspond to their canonical screenplay entries", async () => {
   const screenplay = await readFile(new URL("../docs/CHAPTER-2-SCRIPT.md", import.meta.url), "utf8");
-  for (const id of ["15", "16", "17", "19", "22", "24", "25", "29", "36", "37", "48"]) {
+  for (const id of ["15", "16", "17", "19", "22", "23", "24", "25", "29", "36", "37", "48"]) {
     assert.ok(screenplay.includes("## C2-" + id + " —"), "missing canonical screenplay scene C2-" + id);
   }
 });
