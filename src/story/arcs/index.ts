@@ -29,7 +29,7 @@ export function getCharacterArcEvent(
     ?? getMeeraRomanceEvent(day, period, locationId, flags, week)
     ?? getMeeraIntimateEvent(day, period, locationId, flags, week)
     ?? getDevikaArcEvent(day, period, locationId, flags, relationships.devika, week)
-    ?? getChapterTwoEarlyMainlineEvent(day, period, locationId, flags, week)
+    ?? getChapterTwoEarlyMainlineEvent(day, period, locationId, flags, week, relationships)
     ?? getDevikaMainlineEvent(day, period, locationId, flags, week)
     ?? getDevikaPersonalWorkBoundaryEvent(day, period, locationId, flags, week)
     ?? getDevikaChapterTwoEvent(day, period, locationId, flags, week)
