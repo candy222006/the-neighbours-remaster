@@ -1015,7 +1015,7 @@ The earlier public-place branches #261–#266 and the older #211 freelance proto
 
 ### Phase 3 active draft candidates — review in a controlled sequence
 
-These are Phase 3 public-place/event consistency slices, not Phase 6 work. They are current-main-based and passed exact-head Verify; do not merge them. Avi retains final review and merge authority.
+These are Phase 3 public-place/event consistency slices, not Phase 6 work. Their branch names retain the earlier phase6- prefix from the initial misclassification; treat those names as historical identifiers only. They are current-main-based and passed exact-head Verify; do not merge them. Avi retains final review and merge authority.
 
 - **#415 — festival-specific public-place opening hours**; branch mira/phase6-festival-opening-hours-2026-12-30; exact head 844c47fbc0e0329c308114aa0851af31de52e992; Verify #52775414216 passed. Changes main.ts, calendar.ts, daily-loop.ts and public-place-hours tests. The Monsoon Welcome Market receives its authored evening extension, and the shared availability wrapper applies it consistently to map labels, map entry, daily-life navigation and festival entry.
 - **#416 — public-place visit-history save retention**; branch mira/phase6-public-place-visit-save-retention-2026-12-30; exact head 8ca83dc2186532d83c85476247a448d09a01c835; Verify #52777272947 passed. Preserves bounded valid visit counts, latest visit keys and callback markers beyond the generic 500-flag cap. Changes main.ts, public-place-visits.ts and save-recovery/visit tests.
