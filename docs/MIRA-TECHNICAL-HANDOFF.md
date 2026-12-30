@@ -28,11 +28,17 @@ This section supersedes the older "NEXT STEP FOR MIRA" for the bounded technical
 - **Limit:** No Android handset test is claimed.
 - **Target files:** `src/main.ts`, `tests/harbour-days-ui.test.mjs`, and `docs/MIRA-HARBOUR-LIVE-FORECAST-EXECUTION-DRAFT-2026-12-30.md`.
 
-### Next job — phone ecosystem completion
-- **Next action:** Inspect existing phone app flows for concrete dead ends or missing interactions, beginning with continuity between notifications, calendar, calls, contacts, messages, gallery, My Plans and computer handoffs. Select one evidence-backed gap and write a bounded implementation contract before editing.
-- **Target scope:** Existing phone app renderers and their source-of-truth world modules/tests. Reuse current state; do not duplicate objectives, reminders, notifications or authored NPC communication.
+### Completed job — phone plan notification badge continuity
+- **Outcome:** The shared phone indicator-count helper now includes active objectives scheduled for today in both the Calendar and Alerts badge totals. The calculation uses the existing `getScheduledObjectivesForDay` and `getObjectiveStatus` source of truth, matching the plan notifications already rendered in Alerts. Existing unread-message, private-thread, family-check-in, neighbourhood-post and due-reminder sources remain unchanged; no duplicate notification, objective or reminder state was added.
+- **Evidence:** PR [#410](https://github.com/candy222006/the-neighbours-remaster/pull/410), branch `mira/phone-plan-notification-badges-2026-12-30`, exact verified head `07a925cf782cb6d1fcf271014c07fd36aaf17809`, squash merge `e587cc5dfc15b65202d637489d23399981388fd6`. Verify run #3923 passed on that exact head: full `npm test`, story graph lint, asset checks, TypeScript/build and production-bundle validation.
+- **Limit:** No Android handset test is claimed.
+- **Target files:** `src/main.ts`, `tests/phone-notification-badges.test.mjs`, and the per-task execution draft.
+
+### Next job — cross-system acceptance
+- **Next action:** Verify the phone and computer systems together: save/load, app routing, world-clock behaviour, journal/history, offline use, narrow landscape layouts and reduced-motion/accessibility fallbacks. Document any device-only checks that remain unperformed.
+- **Target scope:** Existing phone/computer systems and their integration tests; fix only regressions or dead ends that block acceptance. Preserve Avi-owned story and art.
 - **Dependency / owner:** Candy's bounded technical feature-completion authorization; no story/art changes.
-- **Completion condition:** One concrete player-visible interaction with regression coverage, passing exact-head full workflow and no save/data duplication.
+- **Completion condition:** Automated cross-system coverage passes on the exact final head; all remaining device-only checks are clearly documented and not claimed as performed.
 - **Final-gate restriction:** Android packaging and real-device acceptance remain deferred.
 
 
