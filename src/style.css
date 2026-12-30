@@ -1590,6 +1590,16 @@
 .tidebound-overlay button{min-height:38px;border:1px solid #526b50;background:#526b50;color:#fffdf2;font-size:10px;font-weight:900;letter-spacing:.08em}
 .last-stand-new[data-arcade-back]{background:#344d46}
 @media(max-width:620px){.computer-arcade-grid,.tidebound-stage-grid{grid-template-columns:1fr}.tidebound-game-hud{font-size:9px}.tidebound-game-shell{padding:6px}.tidebound-touch-controls{gap:18px}}
+@media (hover: none) and (pointer: coarse) {
+  .tidebound-dpad { grid-template-columns: repeat(3, 44px); grid-template-rows: repeat(2, 44px); }
+  .tidebound-dpad button,
+  .tidebound-dash,
+  .tidebound-game-actions button,
+  .tidebound-stage-card button,
+  .tidebound-resume,
+  .tidebound-back,
+  .tidebound-overlay button { min-width: 44px; min-height: 44px; touch-action: manipulation; }
+}
 
 
 /* Cross-stall market basket and quantity controls. */
