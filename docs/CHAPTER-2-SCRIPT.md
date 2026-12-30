@@ -129,7 +129,7 @@ The dates below are intended anchors. During implementation, availability window
 | C2-11 | Week 3, Thursday evening | Devika's home; Devika | A resident challenges the draft arrangement | Disagreement remembered without hostility |
 | C2-12 | Week 3, Saturday afternoon | Town square; available core residents | Trial arrangement and resident discussion | Trial result |
 | C2-13 | Week 3, Saturday evening–Sunday evening | Existing locations; optional individual callbacks | Let the player revisit people and see independent progress | No mandatory exposition |
-| C2-14 | Date-boundary transition on Monday 6 July, after C2-84 | No NPC event; conditional first-person narration and journal update | Quiet two-week chapter close | Chapter completion |
+| C2-14 | Date-boundary transition on Monday 29 June, after C2-84 on Sunday 28 June night | No NPC event; conditional first-person narration and journal update | Quiet two-week chapter close | Chapter completion |
 
 ### Additional mainline progression — consolidated windows
 
@@ -192,13 +192,13 @@ The dates below are intended anchors. During implementation, availability window
 | Fri 3 Jul, morning | C2-77 — The bridge that stayed up | Ananya's children continue their paper-bridge experiment; Candy is a neighbour, not a helper or tutor. |
 | Fri 3 Jul, evening | C2-81 — The route he won't rush | Sandeep handles a delivery delay honestly and leaves ordinary decisions with his team. |
 | Sat 4 Jul, morning | C2-70 — The names in the notebook | Kavitha's private field notebook shows curiosity beyond teaching and family logistics. |
-| Sat 4 Jul, afternoon | C2-78 — The stop on a separate card | Kabir tests a movable bus-stop card and retains ownership of his model. |
+| Sat 27 Jun, afternoon | C2-78 — The stop on a separate card | Kabir tests a movable bus-stop card and retains ownership of his model. |
 | Sat 4 Jul, evening | C2-73 — The sample lesson | Nandini evaluates a real course sample and keeps the decision hers. |
 | Sun 5 Jul, morning | C2-79 — A table between errands | A café visit; the full neighbour exchange occurs only if all three women are known and present. |
 | Sun 5 Jul, afternoon | C2-71 — What the trial leaves behind | Residents make a proportionate, temporary decision; Candy's knowledge follows actual attendance. |
 | Sun 5 Jul, night | C2-82 — The evening that stays ordinary | Family pause without a farewell or a demand that Candy decide how long to stay. |
-| Mon 6 Jul, morning | C2-84 — The book on the shelf | Candy gives an unfinished book a visible place without making a permanent move-in decision. |
-| Mon 6 Jul, later morning | C2-14 — The next week begins | Date-boundary close after C2-84; no NPC event or second time cost. |
+| Sun 28 Jun, night | C2-84 — The book on the shelf | Candy gives an unfinished book a visible place without making a permanent move-in decision. |
+| Mon 29 Jun, date boundary | C2-14 — The next week begins | Date-boundary close after C2-84; no NPC event or second time cost. |
 
 **Optional alternate route:** C2-41 is a Sunday-morning Shetty-home scene with Deepa and Kabir. It is an alternative to the green-path morning segment of C2-28, not an extra mandatory stop. The Sunday-afternoon C2-28 segment remains independently available after either morning choice.
 
@@ -735,7 +735,7 @@ These are not ten mandatory conversations. The callback window is spread from Sa
 
 ### Historical C2-14 first-draft outline — superseded by the final close below
 
-**Historical trigger (not current):** This early outline used Sunday 28 June 2026, before the third-week scenes were added. Do not use it as the chapter-completion trigger. The current date-boundary scene is `## C2-14 — The next week begins`, after C2-84 on Sunday 28 June night; the transition occurs Monday 29 June. It remains a chapter transition, not an NPC event.
+**Historical trigger note:** The early outline's Sunday 28 June boundary is the approved V1 boundary. The current C2-14 section below is the active date-boundary close: it follows C2-84 on Sunday 28 June night and triggers after the world moves to Monday 29 June. It remains a chapter transition, not an NPC event.
 
 **If the player completed C2-12:**
 
@@ -6938,7 +6938,7 @@ The distinction is small, but it feels honest. I can be comfortable here without
 
 Monday, 29 June.
 
-The date has moved on. The last two weeks were made of small things: doors opening, plans changing, people disagreeing and then carrying on with their day. Some conversations lasted only a few minutes; others stayed with me after I had gone home. A few things remain unsettled, but the town has not stopped because of that.
+The date has moved on. The two weeks were made of small things: doors opening, plans changing, people disagreeing and then carrying on with their day. Some conversations lasted only a few minutes; others stayed with me after I had gone home. A few things remain unsettled, but the town has not stopped because of that.
 
 I think about the square. If I completed C2-12 with at least one eligible resident present and heard the resident-led discussion, I remember the next step that followed my choice. If I kept the clear path as the first priority, I remember that the residents chose to examine the route with the bench occupied; I do not assume the layout was already changed or proven easier. If I prioritised the shaded sitting place, I remember that the residents kept the shaded seat as part of the temporary trial while leaving the route open for further observation. If I asked to compare both layouts on different days, I remember that the residents kept the alternatives open and chose ordinary use over treating one afternoon as a final answer. If I stayed out of the decision, I remember that the residents kept the arrangement temporary and made their next step without relying on my preference. If I completed C2-12 as a Candy-only observation because no eligible resident was present, I remember only my own private preference and the temporary arrangement I saw; I do not claim the residents heard me or changed their next step. If I missed C2-12, I do not claim to know which next step the residents chose.
 
