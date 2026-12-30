@@ -26,6 +26,11 @@ async function loadModuleGraph(path, cache = new Map()) {
 }
 
 const stats = { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 };
+
+test('Devika story dialogue uses real paragraph breaks', async () => {
+  const source = await readFile(new URL('../src/story/arcs/devika.ts', import.meta.url), 'utf8');
+  assert.equal(source.includes(".join('\\\\n\\\\n')"), false);
+});
 const keys = [
   'ananya', 'meera', 'devika', 'isha-shetty', 'kabir-shetty',
   'kiran-shetty', 'deepa-shetty', 'rohan-nayak', 'tara-nayak',

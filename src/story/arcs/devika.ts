@@ -374,7 +374,7 @@ export function getDevikaPersonalWorkBoundaryEvent(
         "Before I leave, her phone lights up once. She glances at it. It is only a reminder she set for the next morning.",
         "**DEVIKA:** Aytu. Tomorrow is soon enough.",
         "She puts the phone aside and returns to her tea. The work is still there, but the evening belongs to something else now."
-    ].join('\\n\\n'),
+    ].join('\n\n'),
     choices: [{
       label: 'Continue.',
       response: 'The client question can wait until morning. For now, the evening belongs to the tea and the book.',
