@@ -306,6 +306,7 @@ export function getKabirArcEvent(day: WorldDay, period: WorldPeriod, locationId:
 export function getRohanArcEvent(day: WorldDay, period: WorldPeriod, locationId: LocationId, flags: string[]): CharacterArcEvent | null {
   const key: YouthKey = 'rohan-nayak';
   if (!has(flags, 'met-rohan')) {
+    if (has(flags, 'c2-58-missed') && !has(flags, 'c2-26-missed')) return null;
     if (period !== 'EVENING' || locationId !== 'nayak-home') return null;
     return event('rohan-first-meeting', key, 'Rohan', 'One controller short', 'nayak-home', 'met-rohan',
       'Rohan is sitting on the living-room rug with two controllers, a charging cable and a notebook open beside him. A game menu is paused on the television. “You are Candy, right? I have heard you are staying with Ajja and Ajji.” He moves a controller away from the cable. “I am trying to get a small game night together with a few college friends. Nothing organised—just a couple of rounds after everyone is done with classes. One controller keeps disconnecting, and I am trying to work out whether it is the cable or the controller.” He gives the cable a doubtful look. “Do you play much, or have you escaped that phase?”',
@@ -507,8 +508,8 @@ export function getRohanMainlineInviteEvent(
 ): CharacterArcEvent | null {
   const key: YouthKey = 'rohan-nayak';
   if (
-    week !== 2 ||
-    day !== 'SATURDAY' ||
+    week !== 3 ||
+    day !== 'MONDAY' ||
     period !== 'EVENING' ||
     locationId !== 'nayak-home' ||
     has(flags, 'c2-58-complete') ||

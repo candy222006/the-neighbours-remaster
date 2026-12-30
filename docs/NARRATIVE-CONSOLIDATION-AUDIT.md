@@ -1,3 +1,9 @@
+## Major-choice cadence adjustment — C2-58 moved to Monday 22 June — 31 December 2026
+
+The chronological audit found C2-01 and C2-58 scheduled on consecutive periods of Saturday 20 June, creating an unnecessary back-to-back major-choice cluster. C2-58 now resolves Monday 22 June evening at the Nayak home, where Rohan is already scheduled to be present. The move spaces the invitation decision away from C2-01 and leaves three days before C2-26's Thursday follow-up. It adds no resident schedule, scene, choice, flag or time cost. C2-58 remains a no-time interaction and retains its first-meeting recovery; the integrated resolver gives it priority over Rohan's legacy first-meeting event in the same Monday-evening window. A missed C2-58 no longer falls through to that legacy introduction before C2-26, which remains the next mainline recovery opportunity. Regression coverage checks the new date, Rohan's actual presence, the retired Saturday slot, all four mutually exclusive outcomes and resolver priority.
+
+---
+
 ## Chapter Two chronological structure and Ananya client-room audit — 31 December 2026
 
 - Audited the screenplay's top-level scene inventory against the dated route matrix at exact branch head `ff9f60092dec772c789fdcfd7341f71543afe294`. The screenplay contains **63 unique C2 section headings**: 61 required mainline entries plus optional C2-41 and unscheduled C2-63. The route matrix carries the chronological visit order; the screenplay's section storage order is not itself chronological. No duplicate top-level scene IDs were found.

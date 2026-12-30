@@ -47,7 +47,7 @@ const stats = { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0
 test('C2-58 is available at the Nayak home and recovers Rohan’s first meeting', async () => {
   const arc = await loadModule('src/story/arcs/youth.ts');
   const world = await loadModule('src/world/daily-loop.ts');
-  const event = arc.getRohanMainlineInviteEvent('SATURDAY', 'EVENING', 'nayak-home', [], 2);
+  const event = arc.getRohanMainlineInviteEvent('MONDAY', 'EVENING', 'nayak-home', [], 3);
   assert.ok(event);
   assert.equal(event.id, 'c2-58-rohan-invitation');
   assert.equal(event.completeFlag, 'c2-58-complete');
@@ -55,18 +55,20 @@ test('C2-58 is available at the Nayak home and recovers Rohan’s first meeting'
   assert.equal(event.speaker, 'Narration');
   assert.match(event.text, /I’m Rohan\. You’re staying with your grandparents, right\? I don’t think we’ve properly met\./);
   assert.ok(event.choices.every(choice => choice.effects.some(effect => effect.flag === 'met-rohan')));
-  assert.ok(world.peopleAt('SATURDAY', 'EVENING', 'nayak-home', [], 12)
+  assert.ok(world.peopleAt('MONDAY', 'EVENING', 'nayak-home', [], 14)
     .some(person => person.id === 'rohan-nayak' && person.status === 'around'));
 
   assert.equal(arc.getRohanMainlineInviteEvent('FRIDAY', 'EVENING', 'nayak-home', [], 2), null);
-  assert.equal(arc.getRohanMainlineInviteEvent('SATURDAY', 'EVENING', 'nayak-home', ['c2-58-missed'], 2), null);
-  assert.equal(arc.getRohanMainlineInviteEvent('SATURDAY', 'EVENING', 'nayak-home', ['c2-58-complete'], 2), null);
+  assert.equal(arc.getRohanMainlineInviteEvent('SATURDAY', 'EVENING', 'nayak-home', [], 2), null, 'the old choice slot is no longer used');
+  assert.equal(arc.getRohanMainlineInviteEvent('MONDAY', 'EVENING', 'nayak-home', ['c2-58-missed'], 3), null);
+  assert.equal(arc.getRohanMainlineInviteEvent('MONDAY', 'EVENING', 'nayak-home', ['c2-58-complete'], 3), null);
+  assert.equal(arc.getRohanArcEvent('TUESDAY', 'EVENING', 'nayak-home', ['c2-58-missed']), null, 'the legacy introduction must not bypass the missed mainline window before C2-26');
 });
 
 test('C2-58 four invitation outcomes store mutually exclusive memories', async () => {
   const arc = await loadModule('src/story/arcs/youth.ts');
   const progression = await loadModule('src/story/progression.ts');
-  const event = arc.getRohanMainlineInviteEvent('SATURDAY', 'EVENING', 'nayak-home', [], 2);
+  const event = arc.getRohanMainlineInviteEvent('MONDAY', 'EVENING', 'nayak-home', [], 3);
   const expected = ['r2-invite-one-game', 'r2-invite-delegate', 'r2-invite-open-time', 'r2-invite-unsent'];
 
   for (const [index, choice] of event.choices.entries()) {
@@ -135,9 +137,12 @@ test('the integrated resolver prioritises C2-58 and C2-26 over Rohan’s legacy 
   ];
   const relationships = Object.fromEntries(keys.map(key => [key, { ...stats }]));
 
-  const invite = arcs.getCharacterArcEvent('SATURDAY', 'EVENING', 'nayak-home', [], relationships, 2);
+  const invite = arcs.getCharacterArcEvent('MONDAY', 'EVENING', 'nayak-home', [], relationships, 3);
   assert.ok(invite);
   assert.equal(invite.id, 'c2-58-rohan-invitation');
+
+  const missedWindow = arcs.getCharacterArcEvent('TUESDAY', 'EVENING', 'nayak-home', ['c2-58-missed'], relationships, 3);
+  assert.equal(missedWindow, null, 'a missed C2-58 must not be replaced by the legacy first meeting before C2-26');
 
   const followup = arcs.getCharacterArcEvent('THURSDAY', 'EVENING', 'nayak-home', [], relationships, 3);
   assert.ok(followup);
