@@ -699,6 +699,7 @@ test("C2-17 introduces Meera only on the missed-introduction path and keeps cons
   assert.match(unknown.text, /She lowers the camera again/);
   assert.match(unknown.text, /Meera asks whether I think she should keep the camera in the same position/);
   assert.match(unknown.text, /The second image stays in her private working folder/);
+  assert.match(unknown.text, /I tell her I might\. She leaves it as an open invitation/);
   assert.ok(unknown.choices[0].effects.some(effect => effect.flag === "met-meera"));
 
   const known = get("WEDNESDAY", "MORNING", "green-path", ["met-meera"]);

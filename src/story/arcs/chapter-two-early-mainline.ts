@@ -1268,7 +1268,7 @@ export function getChapterTwoEarlyMainlineEvent(
         '**MEERA:** A little. It has more life in it. But I don’t want somebody else’s ordinary morning to become decoration just because the composition works.',
         'She checks that the lens cap is back in her pocket, then lowers the camera. She does not write a caption yet; she wants to see what the later photographs actually show before deciding how to describe the sequence.',
         '**MEERA:** I can keep a record without turning it into a verdict.',
-        'She mentions that she has another set of photographs at home, taken around town after the rain. They are personal work, not part of the square record or a client delivery. She plans to sort through them later that evening and says I can stop by if I am around; she is still deciding what the pictures are trying to say. She leaves it as an open invitation, not an appointment I have to keep.'
+        'She mentions that she has another set of photographs at home, taken around town after the rain. They are personal work, not part of the square record or a client delivery. She plans to sort through them later that evening and says I can stop by if I am around; she is still deciding what the pictures are trying to say. I tell her I might. She leaves it as an open invitation, not an appointment I have to keep.'
       ].join('\n\n'),
       choices: continuation('Meera keeps the wider, empty-layout frame for comparison. The image with the passer-by stays private, and her consent decision remains hers.', meetingEffects)
     };
