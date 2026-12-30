@@ -598,7 +598,7 @@ export function getChapterTwoEarlyMainlineEvent(
         );
     return {
       id: 'c2-49-isha-design-page',
-      character: 'isha',
+      character: 'isha-shetty',
       speaker: 'Narration',
       title: 'The page before the notice',
       locationId: 'shetty-home',
