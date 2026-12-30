@@ -519,3 +519,29 @@ button:focus-visible, select:focus-visible {
   #phone-games-content.is-phone-game-active .tidebound-game-hud { padding: 4px 6px; }
   #phone-games-content.is-phone-game-active .last-stand-controls button { min-height: 34px; }
 }
+
+#phone-games-content.is-phone-game-active .tidebound-library {
+  grid-template-rows: auto auto minmax(0, 1fr) auto;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  gap: 7px;
+  padding: 0;
+  overflow: hidden;
+}
+#phone-games-content.is-phone-game-active .tidebound-heading { display: grid; gap: 3px; }
+#phone-games-content.is-phone-game-active .tidebound-heading h3 { margin: 0; font-size: clamp(18px, 3vh, 23px); }
+#phone-games-content.is-phone-game-active .tidebound-heading p { margin: 0; font-size: 10px; line-height: 1.35; }
+#phone-games-content.is-phone-game-active .tidebound-progress-line { font-size: 8px; }
+#phone-games-content.is-phone-game-active .tidebound-stage-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  min-height: 0;
+  gap: 6px;
+}
+#phone-games-content.is-phone-game-active .tidebound-stage-card { gap: 4px; min-height: 0; padding: 7px; }
+#phone-games-content.is-phone-game-active .tidebound-stage-card h4 { font-size: 12px; }
+#phone-games-content.is-phone-game-active .tidebound-stage-card p { font-size: 9px; line-height: 1.25; }
+#phone-games-content.is-phone-game-active .tidebound-stage-card small { font-size: 7px; }
+#phone-games-content.is-phone-game-active .tidebound-stage-card button,
+#phone-games-content.is-phone-game-active .tidebound-back { min-height: 34px; padding: 6px 8px; font-size: 8px; }
