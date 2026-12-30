@@ -3,7 +3,7 @@ import type { WorldDay, WorldPeriod } from '../../world/daily-loop';
 import { getAnanyaArcEvent } from './ananya';
 import { getMeeraMainlineConsentEvent, getMeeraArcEvent, getMeeraChapterTwoEvent } from './meera';
 import { getMeeraRomanceEvent, getMeeraIntimateEvent } from './meera-romance';
-import { getDevikaArcEvent, getDevikaMainlineEvent, getDevikaChapterTwoEvent, getDevikaExceptionEvent } from './devika';
+import { getDevikaArcEvent, getDevikaMainlineEvent, getDevikaPersonalWorkBoundaryEvent, getDevikaChapterTwoEvent, getDevikaExceptionEvent } from './devika';
 import { getYouthCharacterArcEvent, getIshaMainlineDesignEvent, getIshaChapterTwoEvent, getTaraChapterTwoEvent, getKabirChapterTwoEvent, getRohanMainlineInviteEvent, getRohanChapterTwoEvent, getKabirMainlineEvent } from './youth';
 import { getGrandparentCharacterArcEvent, getAjjiChapterTwoEvent } from './grandparents';
 import { getSharedSpaceArcEvent } from './shared-space';
@@ -31,6 +31,7 @@ export function getCharacterArcEvent(
     ?? getDevikaArcEvent(day, period, locationId, flags, relationships.devika, week)
     ?? getChapterTwoEarlyMainlineEvent(day, period, locationId, flags, week)
     ?? getDevikaMainlineEvent(day, period, locationId, flags, week)
+    ?? getDevikaPersonalWorkBoundaryEvent(day, period, locationId, flags, week)
     ?? getDevikaChapterTwoEvent(day, period, locationId, flags, week)
     ?? getDevikaExceptionEvent(day, period, locationId, flags, week)
     ?? getKabirMainlineEvent(day, period, locationId, flags, week)
