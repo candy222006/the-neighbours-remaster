@@ -496,5 +496,66 @@ export function getChapterTwoEarlyMainlineEvent(
   }
 
 
+
+  if (week === 3 && day === 'SATURDAY' && period === 'EVENING' && locationId === 'square' && !has(flags, 'c2-37-complete')) {
+    const firstMeeting = !has(flags, 'met-tara');
+    const opening = firstMeeting
+      ? '**TARA:** I’m Tara. I live at the Nayak house. We’ve crossed paths, but I don’t think we’ve properly met.'
+      : 'Tara is sitting near the edge of the square with her bag beside her. She has come from rehearsal and is taking a few minutes before heading home. A folded sheet of music sticks out of the side pocket.';
+    const rehearsalCallback = has(flags, 'c2-48-complete')
+      ? 'Tara says she brought both versions to rehearsal as planned. The group listened to them in context. They did not vote on which recording sounded better; they tried the longer pause and the shorter entrance with the instruments together.'
+      : 'Tara gives a brief recap: she had been deciding whether to send a preview or wait until the group could hear the transition together. She had two unfinished versions, one with a longer pause and one that moved into the next section sooner.';
+    const meetingEffects = firstMeeting
+      ? [{ character: 'tara-nayak' as const, memory: 'Candy met Tara at the square after her music-group rehearsal. She spoke about the first temporary layout trial and how her group tested two versions of a transition without treating either as a final answer.', flag: 'met-tara' }]
+      : [];
+
+    return {
+      id: 'c2-37-hour-after-first-try',
+      character: 'tara-nayak',
+      speaker: 'Tara',
+      title: 'The hour after the first try',
+      locationId: 'square',
+      completeFlag: 'c2-37-complete',
+      requiresCharacterPresence: true,
+      text: [
+        'The square is quieter now. The chalk is faint in one place where shoes have crossed it. The bench has shifted a little from where it began, not enough to make the layout unrecognisable, but enough to show that people have adjusted it while using the space.',
+        opening,
+        '**TARA:** I saw the bench was in a different place when I came through earlier. Is that part of the trial?',
+        'I explain that the residents are trying a temporary arrangement. The first day has not produced a final answer. The path looked clear while the bench was empty; once someone sat down, a person carrying a bag had to slow and wait for the seated person to move their bag.',
+        '**TARA:** So it worked, but not in exactly the same way for everyone.',
+        'I say that is about right.',
+        'She watches someone cross the square, then looks back at me.',
+        '**TARA:** That’s a useful difference. If you only ask whether people got through, the answer is yes. If you ask whether they had to change what they were doing, you get a little more information.',
+        'She tells me the group had a similar moment during rehearsal. They tried a transition that sounded fine when one person played it alone, then felt crowded when everyone joined in. Nobody had made a mistake. The arrangement simply needed another look.',
+        '**TARA:** You only find that out when people actually use it.',
+        'I ask whether the rehearsal went badly.',
+        '**TARA:** No. It went fine. That’s why it was annoying. It was almost right, which means you can spend ages changing tiny things that nobody else notices.',
+        'She says one part of the arrangement keeps pulling her attention. When she plays it alone, the transition feels smooth. When the group comes in, she has to choose between holding her part steady and listening for the others. She remembers the two short versions she recorded earlier in the week.',
+        rehearsalCallback,
+        'One player suggested keeping Tara’s opening and changing only the transition. Tara says she disliked the suggestion for about thirty seconds. She had spent the most time on the longer version, and part of her wanted the group to recognise that effort by choosing it. But they tried the suggestion anyway. One person let the last note ring a little longer; another waited for it to fade before beginning the next phrase. The transition felt less like a gap that needed filling and more like a moment when everyone had to listen.',
+        'It was not perfect. When they played the full section with more energy, the shorter entrance still worked better. When they played it softly, the longer space gave the next phrase room to arrive. Tara had been trying to choose one recording as if the piece would sound the same every time. The group had shown her that the transition changed with the way they played the rest of it.',
+        '**TARA:** It was irritating how much better the middle sounded when somebody else touched it.',
+        'She smiles. She is pleased with the result, though letting the group change her work was not easy. The opening still carries the shape she wanted; the revised transition gives everyone room to listen.',
+        'She says there was another part of the rehearsal she had not expected to enjoy. Once they stopped comparing the recordings and played the whole section, she could hear details that had been invisible when she listened alone. One person left a little more space before the next phrase. Another held the final note longer than she had in her recording. Neither change was written into her version, but both helped the transition feel like one shared movement instead of two pieces joined together.',
+        '**TARA:** I used to think I had to know exactly what I wanted before I brought something to the group. Otherwise I was wasting their time.',
+        'She still wants to arrive with an idea clear enough for people to try. She does not want the rehearsal to become a room where everyone guesses what she means. But she is beginning to see that a first version can be specific without being complete. It gives the others something real to respond to; their suggestions can change its shape without erasing the work that came before.',
+        'I ask whether it is difficult to hear a part she wrote played differently from the way she imagined it.',
+        '**TARA:** Sometimes. Especially when I know exactly where I wanted the sound to land. But then somebody plays it another way and I hear a possibility I didn’t make room for.',
+        'She turns the folded sheet over and looks at the pencil marks on the back. They are not corrections so much as reminders: listen to the entrance, leave room after the phrase, don’t rush the next part. She wants to bring those reminders to the next rehearsal, but not as instructions for everyone else. They are things she wants to pay attention to herself.',
+        '**TARA:** I wanted the whole thing to be mine because I’d spent time on it. But the group has to play it, not just listen to me explain it.',
+        'I tell her that keeping the part that works and changing the part that doesn’t is still a decision she helped make. She nods. She does not have to defend every note to prove she contributed something.',
+        '**TARA:** I can keep adjusting it forever if I don’t stop myself. But I don’t have to decide alone, either.',
+        'Tara says the first run was useful, even though it was not perfect. One moment stood out: when the bench was occupied, the walking route narrowed enough that someone had to adjust their path. She does not call the whole trial a success or failure. One moment can show where the next observation should happen without proving that the entire arrangement is wrong.',
+        '**CANDY:** Would you move the bench back straight away?',
+        '**TARA:** Not from one moment. I’d want to know whether it happened again, and whether it changed at another hour. A first rehearsal wouldn’t make me rewrite the whole arrangement.',
+        'She says her group can keep the current version for one more full rehearsal and listen for the same problem in context. If it happens again, they can compare the two attempts. If it does not, they will still have learned something about the arrangement.',
+        'Tara checks that the rehearsal note is saved, then puts her phone away without replaying the recording. The group has already chosen a version to work with; she will listen at the next rehearsal before deciding whether anything needs changing.',
+        'The residents’ observation is still one observation. Tara’s rehearsal decision is one current version, not a permanent answer. Both can be useful without becoming a verdict.'
+      ].join('\\n\\n'),
+      choices: continuation('Tara keeps the rehearsal decision with her group. The trial observation remains limited, and neither becomes a permanent answer.', meetingEffects)
+    };
+  }
+
+
   return null;
 }
