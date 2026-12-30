@@ -93,9 +93,67 @@ test("C2-29 is a Monday-evening home event with Ajji and remains a Candy-only ob
   assert.equal(get("MONDAY", "EVENING", "square"), null);
 });
 
-test("the five runtime events correspond to their canonical screenplay entries", async () => {
+
+test("C2-25 records Kavitha and Sandeep's absence without turning it into agreement", () => {
+  const event = get("MONDAY", "AFTERNOON", "square", [], 3);
+  assert.equal(event.id, "c2-25-message-for-busy-residents");
+  assert.equal(event.character, "candy");
+  assert.equal(event.requiresCharacterPresence, false);
+  assert.match(event.text, /Please do not treat our absence as approval or opposition/);
+  assert.match(event.text, /They are not volunteering to collect comments/);
+  assert.match(event.text, /That is an ordinary conversation, not a new reporting arrangement/);
+  assert.equal(event.choices.length, 1);
+  assert.equal(get("MONDAY", "AFTERNOON", "square", ["c2-25-complete"], 3), null);
+  assert.equal(get("MONDAY", "AFTERNOON", "square", [], 2), null);
+});
+
+test("C2-24 keeps the after-school children unnamed and their game their own", () => {
+  const event = get("WEDNESDAY", "AFTERNOON", "square", [], 3);
+  assert.equal(event.id, "c2-24-corner-after-school");
+  assert.equal(event.character, "candy");
+  assert.equal(event.requiresCharacterPresence, false);
+  assert.match(event.text, /The children are not following a plan/);
+  assert.match(event.text, /The game has changed because another child wanted to join/);
+  assert.match(event.text, /not a lesson about inclusion/);
+  assert.equal(event.choices.length, 1);
+  assert.equal(get("WEDNESDAY", "AFTERNOON", "square", ["c2-24-complete"], 3), null);
+});
+
+test("C2-22 uses exactly the attended C2-43 wording path and does not invent a contact route", () => {
+  const base = get("THURSDAY", "AFTERNOON", "square", [], 3);
+  assert.equal(base.id, "c2-22-notice-for-someone-arriving-late");
+  assert.equal(base.character, "candy");
+  assert.equal(base.requiresCharacterPresence, false);
+  assert.match(base.text, /No permanent arrangement has been decided/);
+  assert.match(base.text, /The residents have not yet agreed a contact route/);
+  assert.doesNotMatch(base.text, /The point we discussed/);
+
+  const visible = get("THURSDAY", "AFTERNOON", "square", ["c2-43-complete", "c2-devika-clear"], 3);
+  assert.match(visible.text, /unavailability exception in the main text/);
+  const separate = get("THURSDAY", "AFTERNOON", "square", ["c2-43-complete", "c2-devika-sequence"], 3);
+  assert.match(separate.text, /separates the current trial from any future maintenance agreement/);
+  const concise = get("THURSDAY", "AFTERNOON", "square", ["c2-43-complete", "c2-devika-plain"], 3);
+  assert.match(concise.text, /sentence saying no resident is expected to carry out repairs remains/);
+  const task = get("THURSDAY", "AFTERNOON", "square", ["c2-43-complete", "c2-devika-task-swap"], 3);
+  assert.match(task.text, /task-based help could be discussed only if residents later choose/);
+  assert.equal(get("THURSDAY", "AFTERNOON", "square", ["c2-22-complete"], 3), null);
+});
+
+test("C2-36 leaves Candy an ordinary user rather than making him a trial organiser", () => {
+  const event = get("FRIDAY", "AFTERNOON", "square", [], 3);
+  assert.equal(event.id, "c2-36-day-before-the-trial");
+  assert.equal(event.character, "candy");
+  assert.equal(event.requiresCharacterPresence, false);
+  assert.match(event.text, /The notice describes tomorrow’s temporary trial/);
+  assert.match(event.text, /I could try to explain what the residents should do with that comment, but I do not know enough/);
+  assert.match(event.text, /I am here as an ordinary user, not an organiser or an assigned observer/);
+  assert.equal(event.choices.length, 1);
+  assert.equal(get("FRIDAY", "AFTERNOON", "square", ["c2-36-complete"], 3), null);
+});
+
+test("the nine runtime events correspond to their canonical screenplay entries", async () => {
   const screenplay = await readFile(new URL("../docs/CHAPTER-2-SCRIPT.md", import.meta.url), "utf8");
-  for (const id of ["15", "16", "17", "19", "29"]) {
+  for (const id of ["15", "16", "17", "19", "22", "24", "25", "29", "36"]) {
     assert.ok(screenplay.includes("## C2-" + id + " —"), "missing canonical screenplay scene C2-" + id);
   }
 });
