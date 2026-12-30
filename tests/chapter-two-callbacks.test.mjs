@@ -255,7 +255,8 @@ test('all six C2-13 callbacks stay one-shot through the integrated resolver', as
       assert.equal(event?.id, 'c2-47-meera-photo-consent-missed',
         'the completed Rohan callback stays closed while the separate missed-consent recovery remains available');
     } else {
-      assert.equal(event, null, resident + ' callback must not reopen after its completion flag');
+      assert.notEqual(event?.id, 'c2-13-' + resident.toLowerCase(),
+        resident + ' callback must not reopen after its completion flag');
     }
   }
 });

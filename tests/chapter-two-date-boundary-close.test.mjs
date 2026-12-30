@@ -136,11 +136,11 @@ test('C2-47 is the four-choice Meera consent scene with first-meeting and later 
 
   const later = meera.getMeeraArcEvent(
     'MONDAY', 'MORNING', 'green-path',
-    ['met-meera', 'meera-arc-1-complete', 'meera-arc-2-complete', 'c2-47-crop-review'],
+    ['met-meera', 'meera-arc-1-complete', 'meera-arc-2-complete', 'c2-47-crop-review', 'meera-arc-privacy-first'],
     { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 }, 4
   );
   assert.ok(later);
-  assert.match(later.text, /prepared a non-identifying crop/);
+  assert.match(later.text, /replaced the uncertain portrait with a close frame of the hands passing the glass/);
 
   const daily = await loadModuleGraph('src/world/daily-loop.ts');
   const scheduled = daily.peopleAt('FRIDAY', 'MORNING', 'green-path', [], 18);

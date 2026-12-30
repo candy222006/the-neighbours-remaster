@@ -100,7 +100,7 @@ test('Ajji’s choices record only her own memory, relationship and distinct squ
   }
 });
 
-test('the integrated resolver keeps Ajji’s established market arc ahead of the new veranda callback', async () => {
+test('C2-50 runs before Ajji’s optional market arc and leaves that arc available', async () => {
   const arcs = await loadModuleGraph('src/story/arcs/index.ts');
   const keys = [
     'ananya', 'meera', 'devika', 'isha-shetty', 'kabir-shetty',
@@ -109,8 +109,12 @@ test('the integrated resolver keeps Ajji’s established market arc ahead of the
     'nandini', 'arjun', 'ajja', 'ajji'
   ];
   const relationships = Object.fromEntries(keys.map(key => [key, { ...stats }]));
-  const existing = arcs.getCharacterArcEvent('TUESDAY', 'AFTERNOON', 'market', [], relationships, 2);
-  assert.equal(existing.id, 'ajji-arc-cuttings');
+  const mainline = arcs.getCharacterArcEvent('TUESDAY', 'AFTERNOON', 'market', [], relationships, 2);
+  assert.equal(mainline.id, 'c2-50-ajji-market-outing');
+  const optionalArc = arcs.getCharacterArcEvent(
+    'TUESDAY', 'AFTERNOON', 'market', ['c2-50-complete', 'visited-market'], relationships, 2
+  );
+  assert.equal(optionalArc.id, 'ajji-arc-cuttings');
   const chapterTwo = arcs.getCharacterArcEvent('TUESDAY', 'EVENING', 'home', [], relationships, 2);
   assert.equal(chapterTwo.id, 'c2-ajji-cuttings');
 });

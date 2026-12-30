@@ -147,7 +147,6 @@ The dates below are intended anchors. During implementation, availability window
 | Thu 18 Jun, afternoon | C2-49 — The page before the notice | Isha's design approach is introduced before the later notice test. |
 | Thu 18 Jun, evening | C2-43 — What an agreement can actually promise | Devika's plain-language limits and a voluntary exception; no rota is assumed. |
 | Fri 19 Jun, morning | C2-19 — The drawing from the entrance | Ananya presents two viable layout options and states her recommendation with its trade-off. |
-| Fri 19 Jun, afternoon | C2-55 — The walk that can turn back early | Candy joins Ajja's established lake walk without turning it into a duty. |
 | Fri 19 Jun, evening | C2-48 — The version she hasn't sent | Tara's rehearsal process begins with a focused request for useful feedback. |
 | Sat 20 Jun, morning | C2-65 — The market under the awnings | Established Monsoon Welcome Market; ordinary seasonal town life, with Isha/Tara only if both are known and present. |
 | Sat 20 Jun, afternoon | C2-01 — A place people use differently | Existing opening anchor; preserve current route variants and presence rules. |
@@ -169,6 +168,7 @@ The dates below are intended anchors. During implementation, availability window
 | Wed 24 Jun, morning | C2-59 — The work she hasn't agreed to | Meera decides whether to renegotiate or decline a changed freelance scope; separate from the neighbourhood photo record. |
 | Wed 24 Jun, morning | C2-76 — The label in small print | Sahana explains a product label patiently while protecting customers' privacy. |
 | Wed 24 Jun, afternoon | C2-24 — The corner after school | Children, people carrying things and passers-by share the same space; no named NPC is forced into the encounter. |
+| Wed 24 Jun, afternoon | C2-55 — The walk that can turn back early | Candy joins Ajja's established lake walk without turning it into a duty. |
 | Wed 24 Jun, afternoon | C2-69 — The version the group kept | Tara accepts a workable group arrangement without losing her own perspective. |
 | Wed 24 Jun, evening | C2-20 — The road in Kabir's model | Kabir tests his own design with questions from Kiran, who does not take over the project. |
 

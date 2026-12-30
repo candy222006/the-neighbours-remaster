@@ -140,10 +140,10 @@ test('C2-47 preserves the full photo-consent scene, callback order and four dist
   assert.match(event.choices[1].response, /removes the part of the path that helps explain the route/);
   assert.match(event.choices[2].response, /she will not search for the person/);
   assert.match(event.choices[3].response, /publish a smaller, honest selection later/);
+  assert.match(event.text, /Meera mentions that she sent Isha a picture of the draft caption/);
   for (const choice of event.choices) {
     assert.match(choice.response, /Keeping something and using it are different decisions/);
     assert.match(choice.response, /I can say what the photograph shows/);
-    assert.match(choice.response, /Meera mentions that she sent Isha a picture of the draft caption/);
     assert.ok(choice.effects.some(effect => effect.flag === 'meera-arc-2-complete'));
     assert.ok(choice.effects.some(effect => effect.flag === 'c2-47-consent-respected'));
     assert.equal(choice.effects.some(effect => /resident.*(approval|consent)|blanket-consent/i.test(effect.flag ?? '')), false);
@@ -155,7 +155,8 @@ test('C2-47 uses one missed callback path and retains a privacy-first missed out
   const missedC217 = arc.getMeeraMainlineConsentEvent('FRIDAY', 'MORNING', 'green-path', ['met-meera'], 3);
   assert.match(missedC217.text, /I’ve been recording the temporary layout from the same viewpoints/);
   assert.doesNotMatch(missedC217.text, /You remember the empty-layout frame I took from the green path/);
-  assert.match(missedC217.choices[0].response, /may ask someone who thinks about page layout to look at the caption later/);
+  assert.match(missedC217.text, /Meera says she may ask someone who thinks about page layout to look at the caption later/);
+  assert.doesNotMatch(missedC217.text, /sent Isha a picture of the draft caption/);
   assert.doesNotMatch(missedC217.choices[0].response, /sent Isha a picture of the draft caption/);
 
   const firstMeeting = arc.getMeeraMainlineConsentEvent('FRIDAY', 'MORNING', 'green-path', [], 3);
