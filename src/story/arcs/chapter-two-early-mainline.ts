@@ -30,6 +30,69 @@ export function getChapterTwoEarlyMainlineEvent(
 
 
 
+
+
+  if (week === 3 && day === 'MONDAY' && period === 'MORNING' && locationId === 'shetty-home' && !has(flags, 'c2-42-complete') && !has(flags, 'chapter-two-complete')) {
+    const opening = has(flags, 'met-deepa-shetty')
+      ? ''
+      : 'Deepa looks up from the two pots. “I’m Deepa, Isha and Kabir’s mother. We’ve seen each other around, but I don’t think we’ve properly met.” I introduce myself.';
+    const introductionEffects = has(flags, 'met-deepa-shetty')
+      ? []
+      : [{
+          character: 'deepa-shetty',
+          changes: { familiarity: 1, respect: 1 },
+          memory: 'Candy met Deepa while she was explaining privacy, care and the limits of informal help in shared spaces.',
+          flag: 'met-deepa-shetty'
+        }];
+    return {
+      id: 'c2-42-deepa-shade-and-privacy',
+      character: 'deepa-shetty',
+      speaker: 'Narration',
+      title: 'The shade changes before the day does',
+      locationId: 'shetty-home',
+      completeFlag: 'c2-42-complete',
+      requiresCharacterPresence: true,
+      text: [
+        opening,
+        "Deepa is moving two pots away from the edge of the veranda. One has a new shoot; the other has leaves with small rain marks. A school folder is open on the table, and a steel tumbler sits beside it. She shifts the first pot, checks the soil with one finger and turns it a little so the leaves face the light.",
+        "Her phone lights with a message from the school office. A teacher has asked whether one of the children's drawings can be included in a short parent notice about the classroom activity. Deepa opens the folder and checks the permission sheet clipped inside. It allows the drawings to be displayed within the class, but says nothing about sharing them outside it.",
+        "“Sari, I'll ask before I say yes. The teacher only wants to show the parents what the children made, but the form still matters.”",
+        "She replies that the notice can go ahead without the drawing while she checks with the family. It is a small delay, not a problem. The school can explain the activity in words; the child's work does not have to become an illustration simply because it is available.",
+        "I ask whether she has to check these things herself.",
+        "“Part of my job is making sure a useful idea doesn't skip the person it belongs to. Teachers have enough to think about in class. I can help with the paperwork, but I can't turn a classroom page into public material because it happens to be on my desk.”",
+        "She puts the phone aside and returns to the pots. The folder stays open, but the drawings remain inside it.",
+        "“The square gets a lot of sun after eleven. People think the tree is enough shade, but the bench is on the wrong side once the light moves.”",
+        "She is not talking about a design drawing. She has noticed the light changing across the place at different times, and she has seen people pause near the tree rather than use the bench. She says the shade is not a fixed object. The tree gives one kind of shelter in the morning; later, the shadow moves and the ground near the trunk can become crowded.",
+        "“Would more plants help?”",
+        "“Maybe. But plants need care, and people need room. I don't want to turn the place into a garden that nobody can walk through.”",
+        "She points to the two pots. One would tolerate more sun than the other, but neither is suited to being left in a place where people might knock it over. She says a plant can make a corner pleasant, but it can also narrow a route if it is placed without thinking about how people pass.",
+        "She says she enjoys looking after plants at home because she can see when they need water and move them if the light changes. A shared space is different. If she brings a plant there, someone else may have to notice when it dries out. She does not want a kind offer to become a silent obligation.",
+        "“I can give something. I can't promise to be there every day to look after it.”",
+        "She asks whether I have noticed the shade myself. I say I have seen people stand beneath the tree, but I have not paid attention to how long they stay. Deepa listens without correcting me. She says the point is not to collect one perfect opinion. It is to remember that people use the same place differently.",
+        "She says the open patch may be useful precisely because it does not have a fixed purpose. The residents should be careful not to fill every empty space with an object just because they want the square to look finished.",
+        "I ask whether she has a plant that could tolerate the changing light. She names a hardy option, then explains that the residents should decide where it would go and who can realistically care for it. She may offer a small cutting if the place and responsibility are clear, but she does not promise daily watering or ongoing maintenance.",
+        "She says she will come to the trial if her schedule allows, but she does not want to promise that she will stay the whole afternoon. She can use the square when she is there. That is different from being responsible for watching it.",
+        "The school folder stays on the table. Deepa has work to finish, and she returns to it. The two pots remain on the veranda, where she can care for them herself.",
+        "She turns one page in the folder and checks the drawings again. I ask whether the children were surprised when she asked them to draw somewhere they liked waiting instead of somewhere they liked playing.",
+        "“A few of them asked if waiting counted as an activity. They thought I wanted a playground.”",
+        "She says the question changed the way they approached the page. Some drew a place where they could see the person they were waiting for. Others drew a corner where they could stand without being in the middle of everyone else's movement. One child drew a bench with no one sitting on it and explained that the empty space beside it was where a friend could join later.",
+        "Deepa says she had expected drawings of swings, slides or open ground. Instead, the children had shown her how much of a place is made up of small moments between one activity and another.",
+        "“I was asking what they wanted added. Some of them were showing me what they wanted left alone.”",
+        "She does not treat the drawings as a vote. They came from a classroom exercise, not a public consultation, and the children were not asked to decide what the square should become. She says the drawings are useful because they remind an adult to ask a better question, not because they provide an answer that can be carried into a residents' discussion without context.",
+        "I ask whether she will show the drawings to the other residents.",
+        "“Not the children's work. I can explain the thought without passing their pages around. If I wanted to show a drawing outside the class, I'd need to ask first.”",
+        "She closes the folder halfway, leaving the page visible to herself. There is a small note in the margin where she has written *space to wait is not the same as space to play*. She says she may use that distinction when she talks about the square, but she will not tell the residents that children have asked for a particular layout. They have not.",
+        "The distinction seems important to her. She can care about the square without making herself the voice of every family. She can offer a plant without becoming responsible for watering it. She can share what she has noticed without turning a child's drawing into public evidence.",
+        "“It sounds like you have to be careful even when you're trying to help.”",
+        "“Especially then. Good intentions can make you take up more space than you meant to.”",
+        "She says she likes a place that gives people a few choices without telling them what they must do. At home, she can move a pot when the sun changes or bring it inside when the rain is too heavy. In the square, the same decision affects people she may not see. That is why she would rather leave the open patch open until the residents know what they want it to do.",
+        "She puts the folder away from the edge of the table and takes a sip from the tumbler. The school work is not finished, and neither is the question about the square. She does not look troubled by that. Some things need another conversation; others need to remain undecided until the people involved are ready.",
+        "I look at the two pots beside the veranda wall. One catches more light than the other. Deepa turns the smaller one slightly, then leaves it where it is. She has noticed what it needs without deciding that every corner must be filled."
+      ].filter(Boolean).join('\\n\\n'),
+      choices: continuation('Deepa returns to her school folder and the two pots. Her offer stays within what she can genuinely care for.', introductionEffects)
+    };
+  }
+
   if (week === 3 && day === 'MONDAY' && period === 'EVENING' && locationId === 'shetty-home' && !has(flags, 'c2-44-complete') && !has(flags, 'chapter-two-complete')) {
     const opening = has(flags, 'met-kiran-shetty')
       ? ''
