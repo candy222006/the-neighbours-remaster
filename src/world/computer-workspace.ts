@@ -8,7 +8,7 @@ export const WORKSPACE_APPS = [
   { id: 'spreadsheets', title: 'Spreadsheets', detail: 'Tables, plans and calculations' },
   { id: 'email', title: 'Email', detail: 'Private offline mailbox and drafts' },
   { id: 'harbour', title: 'Harbour Days', detail: 'Run a little seaside business' },
-  { id: 'arcade', title: 'Arcade', detail: 'Last Stand · offline survival arena' },
+  { id: 'arcade', title: 'Arcade', detail: 'Tidebound Trail · computer adventure' },
   { id: 'learning', title: 'Learning', detail: 'Offline courses, lessons and quizzes' }
 ] as const;
 
