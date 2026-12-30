@@ -67,9 +67,9 @@ The missed-C2-16 path now places Shankar's introduction of Basavaraj before Basa
 
 ---
 
-## C2-83 missed-C2-61 fallback removed — 30 December 2026
+## C2-83 now requires the attended C2-61 scene — 30 December 2026
 
-C2-83 is available only after Candy has met Meera and completed C2-61's existing photo-essay introduction (`met-meera` and `c2-meera-photo-essay-complete`). The earlier missed-C2-61 branch inside C2-83 was unreachable under that gate and contradicted the explicit availability rule. It has been removed. If C2-61 is missed, omit C2-83 and its C2-14 callback; Chapter Three may introduce Meera's current project without claiming Candy saw the June prints. No new flag or runtime behaviour is introduced.
+A combined continuity audit found that C2-83's runtime gate required `met-meera` and `c2-meera-photo-essay-complete`, but did not prove Candy had attended the separate personal monsoon-essay scene C2-61. Those are distinct story threads and completion flags. C2-83 now also requires `c2-61-complete`; its three prerequisites are `met-meera`, `c2-61-complete` and `c2-meera-photo-essay-complete`. The pre-existing Meera photo-essay arc retains resolver priority while pending. If C2-61 was missed, or the separate arc remains pending, omit C2-83 and its C2-14 callback. Chapter Three may introduce Meera's current project without claiming Candy saw the June prints. A regression test now proves that the earlier two-flag combination cannot unlock C2-83.
 
 ---
 
@@ -1157,7 +1157,7 @@ C2-81 is available Friday 26 June evening at the Nayak home when Sandeep's exist
 
 ## C2-83 Meera's private photo-essay follow-through runtime integration — 30 December 2026
 
-C2-83 is returned after Meera's existing Chapter Two photo-essay event in the resolver. It requires both `met-meera` and `c2-meera-photo-essay-complete`, plus Meera's scheduled Wednesday-evening home presence. If the photo-essay event is still pending, it retains priority; if either prerequisite is absent, C2-83 and its callback are omitted. The scene creates no publication milestone or editorial role for Candy.
+C2-83 is returned after Meera's existing Chapter Two photo-essay event in the resolver. It requires `met-meera`, attendance of the separate personal monsoon-essay scene C2-61 (`c2-61-complete`), and completion of the existing Meera photo-essay arc (`c2-meera-photo-essay-complete`), plus Meera's scheduled Wednesday-evening home presence. If C2-61 was missed or the existing photo-essay event is still pending, it retains priority and C2-83 plus its callback are omitted. The scene creates no publication milestone or editorial role for Candy.
 
 
 ## C2-79 Corner Café social pause runtime integration — 30 December 2026
