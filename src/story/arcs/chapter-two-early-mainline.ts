@@ -89,7 +89,7 @@ export function getChapterTwoEarlyMainlineEvent(
     };
   }
 
-  if (day === 'MONDAY' && locationId === 'home' && !has(flags, 'c2-15-complete')) {
+  if (day === 'MONDAY' && period === 'MORNING' && locationId === 'home' && !has(flags, 'c2-15-complete')) {
     return {
       id: 'c2-15-ajjas-morning-observation',
       character: 'ajja',
@@ -136,7 +136,7 @@ export function getChapterTwoEarlyMainlineEvent(
     };
   }
 
-  if (day === 'WEDNESDAY' && locationId === 'green-path' && !has(flags, 'c2-17-complete')) {
+  if (day === 'WEDNESDAY' && period === 'MORNING' && locationId === 'green-path' && !has(flags, 'c2-17-complete')) {
     const firstMeeting = !has(flags, 'met-meera');
     const introduction = firstMeeting
       ? '**MEERA:** I’m Meera. I take photographs for work, mostly freelance. You’re staying with Srinivasa uncle, right? I have seen you around, but we haven’t properly met.'
@@ -191,7 +191,7 @@ export function getChapterTwoEarlyMainlineEvent(
     };
   }
 
-  if (day === 'FRIDAY' && locationId === 'ananya' && has(flags, 'met-ananya') && !has(flags, 'c2-19-complete')) {
+  if (day === 'FRIDAY' && period === 'MORNING' && locationId === 'ananya' && has(flags, 'met-ananya') && !has(flags, 'c2-19-complete')) {
     return {
       id: 'c2-19-ananya-drawing-from-entrance',
       character: 'ananya',
