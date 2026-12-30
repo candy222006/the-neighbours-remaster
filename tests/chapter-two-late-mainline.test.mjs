@@ -537,3 +537,29 @@ test('C2-84 preserves the attended and missed C2-62 book-location paths and full
   assert.match(attended.text, /For now, the book has a place, and I have a morning/);
   assert.match(missed.text, /For now, the book has a place, and I have a morning/);
 });
+
+
+test('C2-75 is wired as Ajji’s one-time Monday-morning breakfast moment', async () => {
+  const story = await loadModule('src/story/chapter-two-late-mainline.ts');
+  const event = story.getChapterTwoAjjiKitchenMomentEvent(14, 0, 'home', [], ['ajji']);
+  assert.ok(event);
+  assert.equal(event.id, 'c2-75-the-spoon-in-the-kitchen');
+  assert.equal(event.completeFlag, 'c2-75-complete');
+  assert.match(event.text, /AJJI: You're awake early/);
+  assert.match(event.text, /You can sit for five minutes without finding a job/);
+  assert.equal(story.getChapterTwoAjjiKitchenMomentEvent(14, 0, 'home', ['c2-75-complete'], ['ajji']), null);
+  assert.equal(story.getChapterTwoAjjiKitchenMomentEvent(14, 0, 'home', ['c2-75-missed'], ['ajji']), null);
+  assert.equal(story.getChapterTwoAjjiKitchenMomentEvent(14, 1, 'home', [], ['ajji']), null);
+  assert.equal(story.getChapterTwoAjjiKitchenMomentEvent(14, 0, 'home', [], []), null);
+
+  const world = await loadModuleGraph('src/world/daily-loop.ts');
+  const people = world.peopleAt('MONDAY', 'MORNING', 'home', [], 14);
+  assert.ok(people.some(person => person.id === 'ajji' && person.status === 'around'));
+
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const close = await readFile(new URL('../src/story/chapter-two-close.ts', import.meta.url), 'utf8');
+  assert.match(main, /getChapterTwoAjjiKitchenMomentEvent/);
+  assert.match(main, /openPersonalActivity\(chapterTwoAjjiKitchenMoment\)/);
+  assert.match(main, /c2-75-missed/);
+  assert.match(close, /c2-75-complete/);
+});
