@@ -502,8 +502,8 @@ test('C2-28 afternoon restores the passer-by exchange and preserves its four dis
   assert.match(event.text, /“So they’re still trying it\?”/);
   assert.match(event.text, /“If they’re still comparing things, what do you think the residents should try next\?”/);
   assert.match(event.text, /I tell him I can offer one observation, not settle the layout/);
-  assert.match(event.text, /He does not promise that they will follow it/);
-  assert.match(event.text, /surface concern remains separate/);
+  assert.ok(event.choices.every(choice => choice.response.includes('He does not promise that they will follow it')));
+  assert.ok(event.choices.every(choice => choice.response.includes('surface concern remains separate')));
   assert.equal(event.choices.length, 4);
   assert.deepEqual(event.choices.map(choice => choice.label), [
     'Move the bench slightly and observe the route again.',
