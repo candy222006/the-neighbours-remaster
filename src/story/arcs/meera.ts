@@ -11,6 +11,91 @@ function effect(changes: Partial<RelationshipStats>, memory: string, flag: strin
   return [{ character: 'meera', changes, memory, flag }];
 }
 
+export function getMeeraFreelanceScopeEvent(
+  day: WorldDay,
+  period: WorldPeriod,
+  locationId: LocationId,
+  flags: string[],
+  week: number
+): CharacterArcEvent | null {
+  const has = (flag: string) => flags.includes(flag);
+  if (
+    week !== 3 ||
+    day !== 'WEDNESDAY' ||
+    period !== 'MORNING' ||
+    locationId !== 'green-path' ||
+    has('c2-59-complete') ||
+    has('c2-59-missed') ||
+    has('chapter-two-complete')
+  ) return null;
+
+  const opening = has('met-meera')
+    ? ''
+    : 'Meera looks up from the message. “I’m Meera. I take photographs for work, mostly freelance. I think I’ve seen you around the green path, but we haven’t properly met. You’re staying with your grandparents, right?” I introduce myself.';
+  const introductionEffects = has('met-meera')
+    ? []
+    : effect(
+        { familiarity: 1, respect: 1 },
+        'Candy met Meera while she was reviewing the scope of a freelance photography assignment.',
+        'met-meera'
+      );
+
+  return {
+    id: 'c2-59-meera-freelance-scope',
+    character: 'meera',
+    speaker: 'Narration',
+    title: 'The work she has not agreed to',
+    locationId: 'green-path',
+    completeFlag: 'c2-59-complete',
+    requiresCharacterPresence: true,
+    advancesTime: false,
+    text: [
+      opening,
+      "**First-meeting recovery:** If Candy has not met Meera before this visit, she introduces herself naturally before showing the client message: **MEERA:** I'm Meera. I take photographs for work, mostly freelance. I think I've seen you around the green path, but we haven't properly met. You're staying with your grandparents, right? Set the existing `met-meera` flag and first-meeting memory; do not replay this introduction if Candy already knows her.",
+      "Meera is standing near the low wall with her camera bag open beside her. Her phone vibrates. She reads the message, then checks the date on the original assignment in her notebook.",
+      "**MEERA:** I thought this job was finished.",
+      "I ask what happened.",
+      "She shows me the message, keeping the client's name and photographs turned away. The original agreement was for a small set of images. The client now wants several additional frames from a different angle and asks whether Meera can include them before the same delivery date without changing the fee.",
+      "**MEERA:** They aren't asking for anything strange. They just want more than we originally discussed.",
+      "She opens the folder on her phone and shows me the selected images from the first visit. The set is coherent: a few wide frames, two details and one photograph that gives the sequence a sense of place. The new request would mean another visit at a different time of day, followed by editing to make the additional frames sit naturally beside the existing set.",
+      "**MEERA:** If I try to make these look as though they came from the same visit, I'll either spend too long correcting them or deliver something that doesn't quite match.",
+      "She checks the original confirmation. The agreed number of images and delivery date are both clear; another visit was not included.",
+      "**CANDY:** Could you do the extra ones later?",
+      "**MEERA:** Probably. But not as part of this delivery, and not without checking what else I've promised that week.",
+      "She opens her notebook and writes two headings: *agreed* and *new request*. Under the first she lists the selected images and delivery date. Under the second: another visit, different light, additional editing and a separate timeline.",
+      "The distinction gives her a practical reply. She can complete the original set as promised. If the client still wants the additional angles, they can agree on a separate estimate and schedule before she books another visit.",
+      "**MEERA:** I don't want to say yes and then quietly make the original work worse because I've run out of time.",
+      "She considers offering a date, then checks her calendar. Another assignment may take longer than expected, so she decides not to invent an estimate just to make the reply sound helpful.",
+      "She types:",
+      "*I'll deliver the agreed set on the original date. The additional angles would need another visit and a separate edit, so I can send a separate estimate once we've confirmed the timing.*",
+      "She reads it once and sends it.",
+      "**MEERA:** That's enough for now. They can decide whether they still need the extra images.",
+      "I ask whether she misses having a fixed job.",
+      "**MEERA:** Sometimes. Mostly when an invoice is late or three people decide the same week is urgent. But I like choosing what I look at. I like that a job can take me somewhere I wouldn't have gone otherwise.",
+      "She says freelance work has taught her to count the parts a client may not see: travel, waiting for the right light, selection, editing and the time it takes to make a set feel consistent. A photograph may be the deliverable, but it is not the whole job.",
+      "Her phone remains quiet. The client may accept the separate estimate or decide the original set is enough. Meera closes the notebook and camera bag.",
+      "We reach the bend before her phone vibrates. She checks the screen. The reply is brief: *That makes sense. Please keep the original delivery as planned. We can decide later whether the additional angles are still needed.*",
+      "She reads it once more, then locks the screen.",
+      "**CANDY:** So that's settled?",
+      "**MEERA:** The original work is. The extra work isn't. That's a useful difference.",
+      "She does not sound triumphant, only relieved that the two requests are no longer being treated as one promise.",
+      "Meera opens the original selection once more. She moves through the images slowly, noticing what each frame contributes: the overall view, a detail that could be overlooked, and a final image that completes the sequence without repeating the first.",
+      "**MEERA:** The extra request made me look at the original set as if it was missing something. It isn't. It's just not every possible photograph of the place.",
+      "I ask whether she worries that saying no to the extra images will make the client choose someone else next time.",
+      "**MEERA:** They might. I can't control that. I can make the work clear, deliver what I agreed to, and be honest about what another visit would involve.",
+      "She taps the separate folder of personal photographs on her phone, then leaves it closed. Those images are not part of the client's assignment; she can decide what to do with them on their own terms. The two kinds of work do not need to become one deliverable.",
+      "Meera closes the client folder and puts the phone away.",
+      "**MEERA:** I should get the original set ready. That's the work I actually promised.",
+      "We walk a little way along the path before going our separate ways. She leaves the reply where it is and returns her attention to the morning."
+    ].filter(Boolean).join('\n\n'),
+    choices: [{
+      label: 'Continue.',
+      response: 'The original delivery remains as agreed. The additional angles are a separate request, and Meera can decide whether to estimate them later.',
+      effects: introductionEffects
+    }]
+  };
+}
+
 export function getMeeraMainlineConsentEvent(
   day: WorldDay,
   period: WorldPeriod,
