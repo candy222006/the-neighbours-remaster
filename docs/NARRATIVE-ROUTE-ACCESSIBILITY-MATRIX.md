@@ -28,50 +28,48 @@
 
 **Pacing risk:** The shortest declared path is far below the eight-hour benchmark. Chapter One is an introduction week, not a route-length substitute for the full campaign. Do not pad it with mandatory errands.
 
-## Chapter Two — The shared-space question
+## Chapter Two — The Shape of Ordinary Days
 
-**Current state:** Fourteen implemented anchor scenes, plus a resolver and tests. The three companion packs and mainline candidates remain unimplemented.
+**Current state:** Chapter Two has **61 required screenplay entries connected to runtime**, seven major player-facing dialogue choices, a dated route map and dedicated resolver/regression coverage. PR #283 remains open, draft and unmerged. Runtime connection and automated validation are not proof that every route has passed a manual playthrough or accessibility certification.
 
-### Chapter Two duration and expansion status
+### Duration and route measurement
 
-The approved chapter target is **5–6 hours of player-facing main authored story** (72,000–86,400 words at 240 wpm), excluding optional scenes, free-roam, travel and everyday activities. The new screenplay-only `docs/CHAPTER-2-MAINLINE-EXPANSION.md` contains 26 provisional candidates (C2-15–C2-40), approximately 45,753 scene-body words including all choice branches and stage directions. This is an initial draft volume, not the shortest route's player-facing count; it does not meet the target and is not implemented.
+The approved target is **5–6 hours of player-facing main authored story** (72,000–86,400 words at 240 WPM), excluding optional scenes, free-roam, travel and everyday activities. The latest selected-path parser reports **72,067 shortest / 72,146 representative / 72,260 longest** words across the 61 required entries and seven major choices, under full-attendance/full-cast assumptions. The shortest estimate clears the editorial floor by 67 words. These are editorial path estimates, not measured runtime or a typical-playthrough prediction. The separate optional Meera photo-essay prerequisite prose is not included in the 61-entry count. A timed story-only playthrough remains outstanding.
 
-The expansion must be deepened and its route measured before Chapter Two can be called complete. Keep C2-02–C2-11 and C2-13 optional unless a specific piece is selectively absorbed without losing its independent value. New scene windows and fallbacks are proposals pending schedule/resolver audit. C2-01 currently selects Ananya, Meera or Devika based on prior meeting flags; ensure a normal route always has a valid recovery path if none of those introductions was experienced.
+The current runtime crosswalk is recorded in `docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md`. It establishes that all 61 required entries are connected; it does not certify that every combination of missed scenes, attendance states and choice outcomes has been played manually.
 
-### Mainline spine
-1. Residents reveal different uses and priorities for the square.
-2. The player learns the difference between a shared expectation and an assigned duty.
-3. Residents test a reversible arrangement.
-4. The trial is reviewed and the square returns to ordinary use.
-5. The chapter closes without making Candy the permanent organiser.
+### Mainline spine and choice contract
 
-### Implemented schedule facts
-- C2-02 Deepa: morning windows from Week Two onward.
-- C2-03 Kiran: Monday/Friday evenings are reliable; Wednesday is conditional on Kabir's higher-priority household scene completing.
-- C2-05 Meera: Monday/Wednesday/Friday evenings from Week Two onward.
-- C2-06 Devika: Tuesday/Thursday evenings from Week Two onward.
-- C2-07 Kabir: Saturday afternoon from Week Three onward after the first meeting.
-- C2-08 Rohan: Monday/Thursday evenings from Week Three onward.
-- The shared-space opening/trial uses Saturday afternoon at the town square. Lead selection is Ananya, then Meera, then Devika, according to the relevant meeting flags.
-- Resolver order is personal character arcs first, then youth arcs, grandparents, shared-space scenes, Shetty-household scenes, and finally Chapter Two callbacks.
+1. Residents reveal different uses and priorities for the shared square and green path.
+2. Candy learns the difference between a shared expectation and an assigned duty.
+3. Residents try a limited, reversible arrangement that remains theirs to manage.
+4. The arrangement is reviewed through the outcomes actually selected and the conversations Candy actually attended.
+5. The chapter closes without making Candy the permanent organiser, caretaker or decision-maker.
 
-### Callback knowledge and presence
-C2-13 callbacks are one-shot and schedule/presence gated:
-- Tara — Saturday evening, town square.
-- Rohan — Saturday evening, Nayak home.
-- Kabir — Saturday evening, Shetty home.
-- Meera — Saturday afternoon at the tea stall, or Sunday morning on the green path.
-- Deepa — Sunday morning, Shetty home.
-- Devika — Sunday evening, tea stall.
+There are exactly **seven major player-facing dialogue choices**: C2-01, C2-12, C2-28, C2-43, C2-47, C2-58 and C2-60. C2-62 is a required family midpoint but adds no choice. Ordinary dialogue variations and routine activity decisions are not additional major prompts. Optional attendance remains the player's freedom, not a hidden mainline gate.
 
-Kabir's Saturday-evening Shetty-home arc takes priority over the callback. After `kabir-arc-3-complete`, the callback may appear on the same period re-render. Meera's alternate windows share one completion state. Do not create separate completion flags for the two windows.
+### Knowledge, attendance and missed-scene recovery
 
-### Route risks and requirements
-- The 14 anchor scenes are not proof of a five-to-six-hour normal route. Measure the actual route after all choices and callbacks are reconciled.
-- Companion scenes must not compete with or duplicate the implemented 14 scenes.
-- The shared-space trial outcome must be carried into Chapter Five. If the player missed a trial conversation, later scenes must use resident summaries rather than claim Candy witnessed it.
-- Keep the square's arrangement reversible. Do not create a permanent rota, caretaker or repair job.
-- Do not require all six C2-13 callbacks to complete the chapter.
+- **First meetings:** C2-17 can introduce Meera on the green path; if missed, C2-59 is the next public recovery, then C2-47 provides another recovery opportunity. The optional C2-28 morning is a later fallback. C2-61's private Meera-home visit is skipped if Candy has not met her. Ananya's private-home scenes require the existing `met-ananya` flag; if Candy has not met her, the established first-meeting recovery retains priority. Devika's C2-43 agreement scene requires `met-devika`; Chapter One's mandatory market encounter establishes that acquaintance on the current route.
+- **Professional and personal knowledge:** C2-46 and C2-77 distinguish an attended callback from a first-context explanation when the earlier client/children's bridge conversation was missed. C2-83 requires `met-meera`, attendance of C2-61, completion of the separate existing Meera photo-essay arc and Meera's scheduled presence. If any prerequisite is missing, C2-83 and its closing callback are omitted rather than inventing prior knowledge.
+- **Choice outcomes:** C2-28's review and C2-71's later reflection use only the outcome Candy actually selected and the people naturally present. If C2-28 was missed, the later route retains the C2-12 temporary arrangement and does not assign a retrospective resident decision. Candy-only paths do not claim he witnessed private resident discussion.
+- **Attendance and presence:** C2-60/C2-71/C2-79 and the other ensemble scenes gate named dialogue on both acquaintance and actual scheduled presence. C2-79's café visit and closing reflection remain available with Nikhil alone; the named-neighbour exchange appears only when Ananya, Meera and Devika are all known and naturally present.
+- **Closing memories:** C2-14 uses attendance-gated memories. It must not attribute a decision, conversation, visit or relationship outcome to Candy when the corresponding scene was missed.
+
+### Chronology and same-period ordering
+
+Chapter Two covers Monday 15 June through Sunday 28 June 2026. C2-84 is the final scheduled scene on Sunday 28 June night; C2-14 is the date-boundary close on Monday 29 June. The screenplay calendar and route/knowledge matrix now share the same visit order for the audited same-period groupings. Non-time-advancing secondary interactions must happen before a time-consuming scene in the same period. The Wednesday 24 June afternoon sequence is C2-55 → C2-69 → C2-24. The Meera photo-essay continuation precedes C2-83 in the Wednesday 24 June evening window; C2-83 is non-time-advancing, so C2-20 remains available afterwards.
+
+Sixteen shared-period groupings were audited. Eight pairs needed source-level no-time corrections; the remaining groupings already had safe time costs and prerequisite order. Regression tests protect the relevant time costs, resolver sequence and documented calendar order. The exact-head workflow for documentation commit `3f895b279642eb880524df959466ea55f48e2a8d` passed on 31 December 2026: 750/750 tests, story/relationship validation, TypeScript checking and Vite production build.
+
+### Boundaries and remaining acceptance gates
+
+- The square's arrangement remains reversible. Do not create a permanent rota, caretaker, repair job or organiser role for Candy.
+- Residents retain ownership of their professional work, household decisions, photography consent and creative projects. Candy may observe or offer a response; he does not become their manager, technician, editor, tutor or representative.
+- Optional scenes may deepen a relationship or project but must not contain the only explanation needed to understand a required mainline event.
+- Missed scenes must be omitted or receive a concise, truthful context recovery. Never play a callback as though Candy attended something he missed.
+- Keep the seven-choice contract; do not turn routine conversation variants into extra menus.
+- Remaining acceptance gates are a combined route/accessibility review, a timed story-only playthrough, and fluent native-speaker review of Romanised Kannada. No Android-device test or APK readiness is claimed.
 
 ## Chapter Three — The town opens out
 **Current state:** Twenty master-script scenes. Sixteen are now main-story anchors (C3-01, C3-02, C3-03, C3-06, C3-07, C3-09, C3-11, C3-12, C3-13, C3-14, C3-15, C3-16, C3-17, C3-18, C3-19 and C3-20); four optional scenes remain. Companion drafts add 57 scenes across eight files. No Chapter Three runtime scene keys, flags, schedules or resolver entries exist.

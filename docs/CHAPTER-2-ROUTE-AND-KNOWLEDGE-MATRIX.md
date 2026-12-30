@@ -1,11 +1,12 @@
 ## Latest verified Chapter Two checkpoint — 31 December 2026
 
-- Exact PR #283 source/test head: `d4a512cd388d9947f6e44111019ea9347e909834`. Verify game [#52839678129](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52839678129) passed on this exact head: **750/750 tests**, story/relationship validation, TypeScript checking and Vite production build.
-- The latest calendar-order correction aligns the dated route table with the shared-period rules: non-advancing secondary scenes precede their time-consuming primary scenes. Wednesday 24 June afternoon is ordered C2-55 → C2-69 → C2-24.
-- The shared-period audit covers sixteen groupings, including the optional Meera photo-essay prerequisite before C2-83. Eight paired scenes received source-level no-time corrections; the remaining groupings already had safe time costs and prerequisite order.
-- The route parser reports **72,067 shortest / 72,146 representative / 72,260 longest** player-facing words across 61 required entries and seven major choices under full-attendance/full-cast assumptions. These are editorial selected-path estimates, not measured playtime or a typical-playthrough prediction. The separate Meera photo-essay prerequisite prose is not included in the 61-entry count.
+- Exact PR #283 source/test head: `fb83b5d4105b881ae466ddc7c26a6544d935cbea`. Verify game [#52838138955](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52838138955) passed on this exact head: **749/749 tests**, story/relationship validation, TypeScript checking and Vite production build.
+- The latest regression test confirms the existing Meera photo-essay arc no longer consumes Wednesday 24 June evening, allowing its completion and C2-83 to resolve in the same Meera-home window after C2-61. C2-20 remains available afterwards.
+- The eight shared-period pairs requiring a no-time secondary interaction are now protected by source-level regression tests and explicit route-order notes. All sixteen same-date/period groupings have been audited.
+- The route parser reports **72,067 shortest / 72,146 representative / 72,260 longest** player-facing words across 61 required entries and seven major choices under full-attendance/full-cast assumptions. These are editorial selected-path estimates, not measured playtime or a typical-playthrough prediction. C2-83 also requires the separate Meera photo-essay arc scene; its prose is not included in the 61-entry count.
 - The runtime crosswalk records 61/61 required entries connected. This is an integration inventory, not proof of manual route playability, accessibility or measured runtime.
 - PR #283 remains open, draft and unmerged. PR #371 remains separate and unmerged. No manual playthrough, Android test or APK readiness is claimed.
+
 
 ## Isha callback window and exact-head verification — 31 December 2026
 
