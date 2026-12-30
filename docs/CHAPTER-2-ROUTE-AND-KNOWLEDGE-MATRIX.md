@@ -1,6 +1,6 @@
 ## Latest verified Chapter Two checkpoint — 31 December 2026
 
-- Exact PR #283 head: `72af9b3068665a3d57c018f5fae3feb3f14cf058`. Verify game [#52840588725](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52840588725) passed on this exact head: **750/750 tests**, story/relationship validation, TypeScript checking and Vite production build.
+- Exact PR #283 head: `a4cfb6ecb1a75a2b317f3df0b662b29e5c2b66ec`. Verify game [#52843124819](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52843124819) passed on this exact head: **750/750 tests**, story/relationship validation, TypeScript checking and Vite production build.
 - The route parser reports **72,067 shortest / 72,146 representative / 72,260 longest** player-facing words across 61 required entries and seven major choices under full-attendance/full-cast assumptions. These are editorial selected-path estimates, not measured playtime or a typical-playthrough prediction.
 - The eight shared-period pairs requiring a no-time secondary interaction remain protected by source-level regression tests and explicit route-order notes; all sixteen same-date/period groupings have been audited.
 - The runtime crosswalk records 61/61 required entries connected. This is an integration inventory, not proof of manual route playability or accessibility.
