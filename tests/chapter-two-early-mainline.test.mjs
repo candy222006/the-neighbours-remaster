@@ -20,6 +20,12 @@ const youthJavascript = ts.transpileModule(youthSource, {
 }).outputText;
 const youth = await import("data:text/javascript;base64," + Buffer.from(youthJavascript).toString("base64"));
 
+const meeraSource = await readFile(new URL("../src/story/arcs/meera.ts", import.meta.url), "utf8");
+const meeraJavascript = ts.transpileModule(meeraSource, {
+  compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+}).outputText;
+const meera = await import("data:text/javascript;base64," + Buffer.from(meeraJavascript).toString("base64"));
+
 const calendarSource = await readFile(new URL("../src/world/calendar.ts", import.meta.url), "utf8");
 const calendarJavascript = ts.transpileModule(calendarSource, {
   compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
@@ -112,6 +118,36 @@ test("C2-60 requires Isha and Deepa's scheduled presence and preserves Isha's fo
   assert.equal(youth.getIshaMainlineDesignEvent("SATURDAY", "MORNING", "shetty-home", ["c2-60-missed"], 3), null);
   assert.equal(youth.getIshaMainlineDesignEvent("FRIDAY", "MORNING", "shetty-home", [], 3), null);
   assert.equal(youth.getIshaMainlineDesignEvent("SATURDAY", "MORNING", "shetty-home", [], 2), null);
+});
+
+test("C2-59 connects Meera's independent freelance scope decision before her optional photo arc", async () => {
+  const world = await loadWorldModule();
+  const people = world.peopleAt("WEDNESDAY", "MORNING", "green-path", [], 16);
+  assert.ok(people.some(person => person.id === "meera" && person.status === "around"));
+
+  const firstMeeting = meera.getMeeraFreelanceScopeEvent("WEDNESDAY", "MORNING", "green-path", [], 3);
+  assert.equal(firstMeeting.id, "c2-59-meera-freelance-scope");
+  assert.equal(firstMeeting.character, "meera");
+  assert.equal(firstMeeting.locationId, "green-path");
+  assert.equal(firstMeeting.completeFlag, "c2-59-complete");
+  assert.equal(firstMeeting.requiresCharacterPresence, true);
+  assert.equal(firstMeeting.advancesTime, false);
+  assert.match(firstMeeting.text, /I’m Meera/);
+  assert.match(firstMeeting.text, /The original agreement was for a small set of images/);
+  assert.match(firstMeeting.text, /a separate estimate once we’ve confirmed the timing/);
+  assert.equal(firstMeeting.choices.length, 1);
+  assert.deepEqual(firstMeeting.choices[0].effects.map(effect => effect.flag), ["met-meera"]);
+  assert.doesNotMatch(firstMeeting.text, /₹|\b\d{4}\b/);
+
+  const known = meera.getMeeraFreelanceScopeEvent("WEDNESDAY", "MORNING", "green-path", ["met-meera"], 3);
+  assert.deepEqual(known.choices[0].effects, []);
+  assert.equal(meera.getMeeraFreelanceScopeEvent("WEDNESDAY", "MORNING", "green-path", ["c2-59-complete"], 3), null);
+  assert.equal(meera.getMeeraFreelanceScopeEvent("FRIDAY", "MORNING", "green-path", [], 3), null);
+  assert.equal(meera.getMeeraFreelanceScopeEvent("WEDNESDAY", "AFTERNOON", "green-path", [], 3), null);
+  assert.equal(meera.getMeeraFreelanceScopeEvent("WEDNESDAY", "MORNING", "green-path", [], 2), null);
+
+  const resolver = await readFile(new URL("../src/story/arcs/index.ts", import.meta.url), "utf8");
+  assert.ok(resolver.indexOf("?? getMeeraFreelanceScopeEvent") < resolver.indexOf("?? getMeeraArcEvent"));
 });
 
 test("C2-58 preserves all four Rohan invitation outcomes and completes the shared conversation", async () => {
