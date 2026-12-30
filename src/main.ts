@@ -14,6 +14,7 @@ import { applyPortraitMotion, startNaturalBlink } from './animation/portrait-mot
 import type { Beat, CharacterKey, RelationshipStats, SceneInteraction } from './story/types';
 import { applyChoiceEffects, getAvailableChoices } from './story/progression';
 import { getCharacterArcEvent } from './story/arcs';
+import { getC228MainlineEvent } from './story/arcs/shared-space';
 import { getChapterTwoCloseEvent } from './story/chapter-two-close';
 import { getChapterTwoFinalSceneEvent } from './story/chapter-two-final-scene';
 import { getChapterTwoFamilyMidpointEvent } from './story/chapter-two-family-midpoint';
@@ -2962,6 +2963,32 @@ function renderDailyLife(): void {
     cost.textContent = 'DOES NOT ADVANCE TIME';
     storyButton.append(label, detail, cost);
     storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoFamilyMidpoint, false));
+    activities.append(storyButton);
+  }
+
+  const chapterTwoQuietView = getC228MainlineEvent(
+    day,
+    period,
+    state.world.locationId,
+    arcFlags,
+    state.world.week
+  );
+  if (chapterTwoQuietView) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoQuietView.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = chapterTwoQuietView.advancesTime === false
+      ? 'An optional quiet comparison on the green path.'
+      : 'A separate observation of the shared square.';
+    const cost = document.createElement('small');
+    cost.textContent = chapterTwoQuietView.advancesTime === false
+      ? 'DOES NOT ADVANCE TIME'
+      : 'USES THIS PART OF THE DAY';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openCharacterArc(chapterTwoQuietView));
     activities.append(storyButton);
   }
 
