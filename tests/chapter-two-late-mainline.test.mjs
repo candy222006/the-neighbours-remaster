@@ -392,9 +392,9 @@ test('C2-81 is available when Sandeep is scheduled at Nayak home on Friday eveni
   assert.match(close, /c2-81-complete/);
 });
 
-test('C2-83 follows the completed Meera photo-essay introduction and keeps the folder private', async () => {
+test('C2-83 follows attended C2-61 without requiring the separate optional Meera arc', async () => {
   const story = await loadModule('src/story/chapter-two-late-mainline.ts');
-  const event = story.getChapterTwoMeeraFolderFollowThroughEvent('WEDNESDAY', 'EVENING', 'meera-home', ['met-meera', 'c2-61-complete', 'c2-meera-photo-essay-complete'], 3);
+  const event = story.getChapterTwoMeeraFolderFollowThroughEvent('WEDNESDAY', 'EVENING', 'meera-home', ['met-meera', 'c2-61-complete'], 3);
   assert.ok(event);
   assert.equal(event.id, 'c2-83-the-folder-she-closes');
   assert.equal(event.completeFlag, 'c2-83-complete');
@@ -402,23 +402,21 @@ test('C2-83 follows the completed Meera photo-essay introduction and keeps the f
   assert.match(event.text, /There is no publication plan/);
   assert.equal(story.getChapterTwoMeeraFolderFollowThroughEvent('WEDNESDAY', 'EVENING', 'meera-home', ['met-meera'], 3), null);
   assert.equal(story.getChapterTwoMeeraFolderFollowThroughEvent('WEDNESDAY', 'EVENING', 'meera-home', ['met-meera', 'c2-meera-photo-essay-complete'], 3), null,
-    'the later personal-essay follow-through must not appear when C2-61 was missed');
-  assert.equal(story.getChapterTwoMeeraFolderFollowThroughEvent('WEDNESDAY', 'EVENING', 'meera-home', ['met-meera', 'c2-61-complete'], 3), null,
-    'the existing separate Meera photo-essay event must retain priority until complete');
-  assert.equal(story.getChapterTwoMeeraFolderFollowThroughEvent('WEDNESDAY', 'EVENING', 'meera-home', ['met-meera', 'c2-meera-photo-essay-complete', 'c2-83-complete'], 3), null);
+    'C2-83 must not appear if the personal C2-61 scene was missed');
+  assert.equal(story.getChapterTwoMeeraFolderFollowThroughEvent('WEDNESDAY', 'EVENING', 'meera-home', ['met-meera', 'c2-61-complete', 'c2-83-complete'], 3), null);
 });
 
-test('C2-83 resolver lets Meera’s existing photo-essay event retain priority', async () => {
+test('C2-83 takes the mainline window before the optional Meera arc, which remains available afterwards', async () => {
   const arcs = await loadModuleGraph('src/story/arcs/index.ts');
   const keys = ['ananya','meera','devika','isha-shetty','kabir-shetty','kiran-shetty','deepa-shetty','rohan-nayak','tara-nayak','sandeep-nayak','kavitha-nayak','lakshmi','raghav','nandini','arjun','ajja','ajji'];
   const zero = { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 };
   const relationships = Object.fromEntries(keys.map(key => [key, { ...zero }]));
   const pending = arcs.getCharacterArcEvent('WEDNESDAY', 'EVENING', 'meera-home', ['met-meera', 'c2-61-complete'], relationships, 3);
-  assert.equal(pending?.id, 'c2-meera-photo-essay');
+  assert.equal(pending?.id, 'c2-83-the-folder-she-closes');
   const missedC261 = arcs.getCharacterArcEvent('WEDNESDAY', 'EVENING', 'meera-home', ['met-meera', 'c2-meera-photo-essay-complete'], relationships, 3);
   assert.notEqual(missedC261?.id, 'c2-83-the-folder-she-closes', 'C2-83 must not appear if the personal C2-61 scene was missed');
-  const ready = arcs.getCharacterArcEvent('WEDNESDAY', 'EVENING', 'meera-home', ['met-meera', 'c2-61-complete', 'c2-meera-photo-essay-complete'], relationships, 3);
-  assert.equal(ready?.id, 'c2-83-the-folder-she-closes');
+  const optionalAfter = arcs.getCharacterArcEvent('WEDNESDAY', 'EVENING', 'meera-home', ['met-meera', 'c2-61-complete', 'c2-83-complete'], relationships, 3);
+  assert.equal(optionalAfter?.id, 'c2-meera-photo-essay');
 });
 
 test('C2-83 uses Meera’s existing Wednesday-evening home schedule and has missed/callback gates', async () => {

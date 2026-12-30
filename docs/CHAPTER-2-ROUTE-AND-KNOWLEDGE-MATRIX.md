@@ -87,9 +87,9 @@ The missed-C2-16 path now places Shankar's introduction of Basavaraj before Basa
 
 ---
 
-## C2-83 now requires the attended C2-61 scene — 30 December 2026
+## C2-83 mainline access separated from the optional Meera arc — 31 December 2026
 
-A combined continuity audit found that C2-83's runtime gate required `met-meera` and `c2-meera-photo-essay-complete`, but did not prove Candy had attended the separate personal monsoon-essay scene C2-61. Those are distinct story threads and completion flags. C2-83 now also requires `c2-61-complete`; its three prerequisites are `met-meera`, `c2-61-complete` and `c2-meera-photo-essay-complete`. The pre-existing Meera photo-essay arc retains resolver priority while pending. If C2-61 was missed, or the separate arc remains pending, omit C2-83 and its C2-14 callback. Chapter Three may introduce Meera's current project without claiming Candy saw the June prints. A regression test now proves that the earlier two-flag combination cannot unlock C2-83.
+The combined route audit found that C2-83 was gated on completion of the separate optional Meera photo-essay arc, even though its screenplay follows C2-61's independent personal monsoon-essay conversation. That made a numbered mainline scene depend on optional content and could suppress part of the counted mainline route. C2-83 now requires only `met-meera` and `c2-61-complete`, and the resolver presents it before the optional arc in the Wednesday 24 June evening window. Both interactions are non-time-advancing, so the optional arc remains available immediately after C2-83 or in its later home windows. If C2-61 was missed, C2-83 and its callback remain omitted. Regression tests cover the mainline-first order and optional-arc recovery.
 
 ---
 
@@ -353,7 +353,7 @@ The free-roam character resolver returns the first available event in its priori
 | C2-51 — The sample in the daylight | `c2-51-ananya-market-brief` | Morning market, Thursday 18 June morning (week 2); Ananya is present for the scene and first-meeting recovery. | Dedicated mainline conversation; reuses the exact Chapter One Ananya introduction if needed. The client remains unnamed and Candy receives no design task or contract. |
 | C2-53 — The question that can wait until morning | `c2-53-devika-work-boundary` | Devika's home, Tuesday 23 June evening (week 3); requires `met-devika` and her scheduled presence. | Dedicated mainline personal work-boundary scene, separate from C2-43's shared-space wording. The legacy agreement/exception events remain separate optional follow-ups, not substitutes for C2-53. |
 | Optional Isha print test | `c2-isha-print-test` | Shetty home, Saturday morning from week 4; requires `isha-arc-3-complete`. | Separate optional follow-up after the week-three C2-60 coursework conversation; it does not replace or count as C2-60. The later window avoids competing with C2-60 for Isha's Saturday-morning availability. |
-| C2-61 — Meera's independent monsoon essay | `c2-61-meera-personal-photo-essay` | Meera's home, Wednesday 17 June evening (week 2); requires `met-meera` and Meera's scheduled presence, following C2-17's casual invitation. | Dedicated numbered mainline personal project. It is distinct from the existing optional `c2-meera-photo-essay` arc, which retains priority in its later home windows and sets `c2-meera-photo-essay-complete`. C2-83 requires both C2-61 completion and that separate arc's completion. If C2-61 is missed, C2-83 is omitted. |
+| C2-61 — Meera's independent monsoon essay | `c2-61-meera-personal-photo-essay` | Meera's home, Wednesday 17 June evening (week 2); requires `met-meera` and Meera's scheduled presence, following C2-17's casual invitation. | Dedicated numbered mainline personal project. It is distinct from the existing optional `c2-meera-photo-essay` arc. C2-83 requires only C2-61 completion and is resolved before the optional arc in the Wednesday 24 June evening window; the optional arc remains available afterwards because neither interaction advances time. If C2-61 is missed, C2-83 is omitted. |
 
 Additional thematic parallels remain separate from the numbered mainline: `c2-kabir-bridge` is a week-3-or-later Saturday-afternoon Shetty-home event; `c2-rohan-game-night` is a separate week-3-or-later Monday/Thursday-evening Nayak-home event and is not the now-integrated C2-26 scene; `c2-tara-rehearsal-message` remains a week-3-or-later Monday/Wednesday/Thursday-afternoon Nayak-home event; and `c2-deepa-shade` remains an optional fallback only if C2-42 is missed. C2-44 and C2-21 now own their numbered Kiran windows; the legacy `c2-kiran-repair` is suppressed after any of those mainline scenes completes.
 
@@ -369,7 +369,7 @@ Eight pairs of required scenes were found to have both events consume the same c
 
 - Mon 22 Jun morning: C2-75 (Ajji's breakfast) does not advance time; C2-42 retains its normal cost.
 - Tue 23 Jun morning: C2-74 (Shankar's tea-stall conversation) does not advance time; C2-46 retains its normal cost.
-- Wed 24 Jun evening: C2-83 (Meera's folder follow-through) does not advance time; C2-20 retains its normal cost.
+- Wed 24 Jun evening: C2-83 (Meera's folder follow-through) resolves first after attended C2-61 and does not advance time. The separate optional `c2-meera-photo-essay` scene remains available immediately afterwards in the same window or on a later scheduled evening; C2-20 retains its normal time cost at the Shetty home afterwards.
 - Thu 25 Jun afternoon: C2-68 (Isha's composition follow-through) does not advance time; C2-22 retains its normal cost.
 - Thu 25 Jun evening: C2-72 (Appa's phone call) does not advance time; C2-26 retains its normal cost.
 - Fri 26 Jun morning: C2-77 (Ananya's paper-bridge follow-through) does not advance time; C2-47 retains its normal cost.
@@ -506,7 +506,7 @@ The exact-head selected-path parser reports **72,067 shortest / 72,146 represent
 
 The parser jointly matches C2-01 with its C2-12 carry-forward; C2-12 choice/outcome with the C2-14 reflection; C2-28 choice/outcome with its C2-14 callback; C2-43 with the C2-22 wording callback; C2-47 with its C2-14 callback; and C2-58 with the C2-26 invitation callback. It selects one branch at each of the seven approved major choices and assumes the relevant named residents are known and naturally present where the full-attendance route requires them.
 
-The selected-path count excludes author-only first-meeting recovery and attendance instructions, optional C2-04/C2-13/C2-41/C2-63 content, the alternate C2-28 morning segment, and the separate Meera photo-essay arc prerequisite prose required before C2-83. These are editorial route-text estimates, not measured runtime, a typical-playthrough prediction, or proof that every route has been manually played.
+The selected-path count excludes author-only first-meeting recovery and attendance instructions, optional C2-04/C2-13/C2-41/C2-63 content, the alternate C2-28 morning segment, and the separate optional Meera photo-essay arc prose, which is not a C2-83 prerequisite. These are editorial route-text estimates, not measured runtime, a typical-playthrough prediction, or proof that every route has been manually played.
 
 Exact-head Verify game **#52839310695** passed on source/test head `e8cc60b14068dd0b2ad4607e975eeb4c028d532b`: **750/750 tests**, story/relationship validation, TypeScript checking and Vite production build. The production build retains a non-blocking large-chunk warning. No timed story-only playthrough, Android-device test or APK build is claimed.
 

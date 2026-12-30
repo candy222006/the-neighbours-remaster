@@ -376,13 +376,12 @@ export function getChapterTwoSandeepDeliveryConversationEvent(
   };
 }
 
-/** C2-83 follows Meera's completed private photo-essay introduction without turning it into a publication decision. */
+/** C2-83 follows the attended C2-61 introduction and is independent of Meera's optional photo-essay arc. */
 export function getChapterTwoMeeraFolderFollowThroughEvent(
   day: string, period: string, locationId: string, flags: string[], week: number
 ): CharacterArcEvent | null {
   if (week !== 3 || day !== 'WEDNESDAY' || period !== 'EVENING' || locationId !== 'meera-home' ||
       !has(flags, 'met-meera') || !has(flags, 'c2-61-complete') ||
-      !has(flags, 'c2-meera-photo-essay-complete') ||
       has(flags, 'c2-83-complete') || has(flags, 'c2-83-missed')) return null;
   return {
     id: 'c2-83-the-folder-she-closes',

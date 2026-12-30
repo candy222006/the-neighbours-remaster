@@ -225,7 +225,7 @@ test('C2-61 is distinct from Meera’s existing Chapter Two photo-essay arc', as
 });
 
 
-test('Meera’s photo-essay prerequisite and C2-83 follow-through both fit the same Wednesday evening', async () => {
+test('C2-83 is available in its mainline window without the optional Meera arc', async () => {
   const arcs = await loadModuleGraph('src/story/arcs/index.ts');
   const keys = [
     'ananya', 'meera', 'devika', 'isha-shetty', 'kabir-shetty',
@@ -234,20 +234,18 @@ test('Meera’s photo-essay prerequisite and C2-83 follow-through both fit the s
     'nandini', 'arjun', 'ajja', 'ajji'
   ];
   const relationships = Object.fromEntries(keys.map(key => [key, { ...stats }]));
-
-  const optionalEssay = arcs.getCharacterArcEvent(
+  const folderFollowThrough = arcs.getCharacterArcEvent(
     'WEDNESDAY', 'EVENING', 'meera-home',
     ['met-meera', 'c2-61-complete'], relationships, 3
   );
-  assert.equal(optionalEssay?.id, 'c2-meera-photo-essay');
-  assert.equal(optionalEssay.advancesTime, false);
-
-  const folderFollowThrough = arcs.getCharacterArcEvent(
-    'WEDNESDAY', 'EVENING', 'meera-home',
-    ['met-meera', 'c2-61-complete', 'c2-meera-photo-essay-complete'], relationships, 3
-  );
   assert.equal(folderFollowThrough?.id, 'c2-83-the-folder-she-closes');
   assert.equal(folderFollowThrough.advancesTime, false);
+  const optionalEssayAfter = arcs.getCharacterArcEvent(
+    'WEDNESDAY', 'EVENING', 'meera-home',
+    ['met-meera', 'c2-61-complete', 'c2-83-complete'], relationships, 3
+  );
+  assert.equal(optionalEssayAfter?.id, 'c2-meera-photo-essay');
+  assert.equal(optionalEssayAfter.advancesTime, false);
 });
 
 test('the integrated resolver presents C2-61 before Meera’s separate photo-essay arc', async () => {
