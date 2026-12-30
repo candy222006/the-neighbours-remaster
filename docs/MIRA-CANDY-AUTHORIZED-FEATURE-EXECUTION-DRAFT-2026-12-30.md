@@ -358,3 +358,14 @@ Hand off the Phase 3 candidate sequence #415–#419 to Avi for review. Reconcile
 - Verify run #52792699610 passed after updating three restore-source assertions that still expected the previous flags variable name.
 - The helper preserves all six known outdoor observation flags beyond the generic save cap, discards malformed/unknown markers and deduplicates. The live restore path calls the helper.
 - This is Phase 3 outdoor-world persistence, not Phase 6. It overlaps PR #416 and must be reconciled after that candidate's review/integration.
+
+
+### Job 11 — Phase 3 public-place activity visit accounting
+
+- PR #420: https://github.com/candy222006/the-neighbours-remaster/pull/420
+- Branch: mira/phase3-public-place-activity-visit-accounting-2026-12-30
+- Exact head: 32c0eea882df7e1fac2c5b869d0dd714be75f909
+- Scope: map every daily activity performed inside a public destination to that destination's visit ledger; include all three paid boathouse trips; call the visit helper in the boat-trip branch only after successful payment. Same-day/period deduplication remains the source of truth.
+- Changed files: src/main.ts and tests/public-place-visits.test.mjs.
+- Verify run #52801487830 is in progress. Do not claim it passed until GitHub reports success.
+- This candidate does not overlap the save-retention file changes in #416/#419. It can be reviewed before those candidates.
