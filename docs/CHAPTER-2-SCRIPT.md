@@ -6531,12 +6531,12 @@ I leave the house with the same information he has: the concern was received, an
 
 **Provisional window:** Sunday 28 June, morning.
 **Location:** Corner Café.  
-**Cast:** Candy; the full neighbour exchange is available only when Ananya, Meera and Devika are each already known and naturally present. Nikhil is at work behind the counter.  
+**Cast:** Candy and Nikhil. The conditional neighbour exchange is not on the current Sunday-morning schedule because Ananya, Meera and Devika are not scheduled at Corner Café; retain that dialogue only as a gated alternate, not as current playable content.  
 **Mainline role:** Give the adult neighbours a brief social moment outside the shared-square discussion and their professional lives. This is not a meeting, group project or romance milestone. Each person arrives and leaves on her own schedule.
 
 **First-meeting recovery:** If the existing `cafe-talked-to-nikhil` flag is absent, Nikhil introduces himself as the owner of Corner Café: **NIKHIL:** I'm Nikhil. I run the café. Would you like the table by the window? Do not imply he recognises Candy or knows his usual seat. If `cafe-talked-to-nikhil` is already present, omit the introduction and use the familiar greeting **NIKHIL:** Same table? No new Nikhil-specific flag is needed.
 
-**Attendance gate:** Use the full neighbour exchange from Ananya's arrival through the three departures only if all three women are already known and naturally present at the café. If any one is unknown or unavailable, omit the named-neighbour exchange rather than forcing a partial group. Candy's café visit with Nikhil and the closing reflection still occur.
+**Attendance gate:** The current Sunday-morning schedule places Nikhil at Corner Café but does not place Ananya, Meera or Devika there. The current playable route is therefore Candy's café visit with Nikhil and the closing reflection only; the named-neighbour exchange below is excluded from the current route and selected-path count. Do not add a one-off presence window or recurring group meeting to make it playable. Keep the exchange conditional only if a future approved schedule independently makes all three naturally present; if any one is unknown or unavailable, omit the entire exchange rather than forcing a partial group.
 
 The café is quiet enough that I can hear the cups being set down behind the counter. The morning crowd has thinned, leaving a few people at the window tables and one person reading near the wall.
 
