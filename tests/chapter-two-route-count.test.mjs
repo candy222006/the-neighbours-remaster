@@ -128,8 +128,6 @@ test("Chapter Two route counter covers the required route and seven major choice
       "the shortest selected main-story route must meet the approved five-hour editorial floor");
     assert.ok(state.longest.words <= 86_400,
       "the longest selected main-story route must remain within the six-hour editorial ceiling");
-    for (const route of ["shortest", "representative", "longest"]) {
-    }
     const requiredIds = state.shortest.perScene.map((scene) => scene.id);
     assert.ok(requiredIds.includes("C2-01"));
     assert.ok(requiredIds.includes("C2-12"));
