@@ -738,7 +738,7 @@ test('C2-71 excludes Kiran from its resident cast and uses a single-resident ver
 
 test('C2-66 and C2-71 matrix rows do not invent resident-presence requirements', async () => {
   const matrix = await readFile(new URL('../docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md', import.meta.url), 'utf8');
-  const c266 = matrix.split('\n').find(line => line.startsWith('| Sun 28 Jun, afternoon | C2-66 |'));
+  const c266 = matrix.split('\n').find(line => line.startsWith('| Sun 28 Jun, afternoon (evening if C2-28 missed) | C2-66 |'));
   const c271 = matrix.split('\n').find(line => line.startsWith('| Sun 28 Jun, evening | C2-71 |'));
   assert.ok(c266?.startsWith('| Sun 28 Jun, afternoon (evening if C2-28 missed) | C2-66 |'));
   const screenplay = await readFile(new URL('../docs/CHAPTER-2-SCRIPT.md', import.meta.url), 'utf8');
