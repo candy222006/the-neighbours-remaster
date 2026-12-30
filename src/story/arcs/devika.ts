@@ -283,7 +283,7 @@ export function getDevikaMainlineEvent(
   return {
     id: 'c2-43-devika-agreement-boundary',
     character: 'devika',
-    speaker: 'Devika',
+    speaker: 'Narration',
     title: 'What an agreement can actually promise',
     locationId: 'devika-home',
     completeFlag: 'c2-43-complete',
