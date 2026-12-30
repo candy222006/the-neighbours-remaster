@@ -1086,6 +1086,41 @@ export function getChapterTwoEarlyMainlineEvent(
 
 
 
+
+  if (week === 2 && day === 'SATURDAY' && period === 'MORNING' && locationId === 'market' && !has(flags, 'c2-65-complete') && !has(flags, 'chapter-two-complete')) {
+    const rameshGreeting = has(flags, 'c2-50-complete')
+      ? 'Near the produce tables, Ramesh recognises me and gives a brief greeting while sorting vegetables into smaller bundles for a customer. He does not ask me to help; he is already in the middle of his morning work.'
+      : 'Near the produce tables, a vendor sorts vegetables into smaller bundles while talking with a customer. I keep walking without assuming we have met.';
+    const discoveryEffects: CharacterArcEvent['choices'][number]['effects'] = has(flags, 'visited-market')
+      ? []
+      : [{ flag: 'visited-market' }];
+
+    return {
+      id: 'c2-65-market-under-awnings',
+      character: 'candy',
+      speaker: 'Narration',
+      title: 'The market under the awnings',
+      locationId: 'market',
+      completeFlag: 'c2-65-complete',
+      requiresCharacterPresence: false,
+      text: [
+        'The market is busier than it was when I came with Ajji earlier in the week. The awnings have been pulled farther over the stalls, and a few strings of small paper decorations hang between the poles. The rain has not started, but the air carries the damp smell that arrives before it.',
+        'Someone has set out baskets of seasonal fruit near the entrance. A stall farther along has small packets of roasted snacks, and another has handmade cloth bags, simple wooden toys and notebooks with stitched covers. Nothing looks especially expensive or carefully arranged for photographs. The stalls are practical, colourful and a little crowded in the way a market becomes when people have time to browse.',
+        'A woman compares two bunches of greens, asks which will keep longer, then chooses the smaller one. A man carrying a folded umbrella stops to greet someone he knows. Two children try to decide whether a wooden spinning top is worth waiting for. The vendor lets them test it on a flat board, and the top wobbles once before settling into a slow turn.',
+        'I walk between the stalls without trying to cover the whole market. The smell of hot oil reaches me from the food section. A vendor is turning small snacks in a pan while another person packs them into paper sleeves. The sound of conversation rises and falls beneath the awnings. Kannada carries from one stall to another, mixed with English when someone asks about a product or gives directions to a friend.',
+        rameshGreeting,
+        'A little farther along, the handmade stall has notebooks with different paper colours. I pause to look at the covers, then move on. The market is not asking me to buy anything or complete a route. People are here for different reasons, and most of them are carrying on with their own morning.',
+        'I stop near a table of small clay cups. The vendor has arranged them by size, with the smallest ones close to the front. A customer asks whether they are all made locally. The vendor explains that some came from a nearby workshop and others from a family that makes them in smaller batches. The customer chooses one, turns it over to inspect the base and places it back carefully.',
+        'There is no stage or announcement drawing everyone into one place. The festival is made from small things: people staying longer than they intended, stalls offering something seasonal, familiar faces meeting between errands. A few neighbours have come with family members. Others are here alone. Some buy things; some only look.',
+        'A light breeze moves through the awnings. One of the paper decorations lifts and taps against the pole. The stallholder reaches up to secure it with another piece of string. Nobody stops the market to watch. The conversation at the next table continues, and a child asks whether the snack is too spicy before deciding to try a small piece.',
+        'I take a sample when it is offered. It is warm, crisp at the edge and softer in the middle. The spice arrives after the first bite rather than all at once. I drink a little water and keep walking.',
+        'At the end of the row, I can see the road leading back towards the neighbourhood. The market has not changed the town into somewhere unfamiliar. It has made a familiar place busier for a few hours, with more voices under the awnings and more reasons for people to stop.',
+        'I leave before the crowd thickens. Behind me, the vendors continue arranging their tables and greeting the next people who arrive. The market will stay open later than usual today, but I do not need to spend the whole day here to have been part of it.'
+      ].join('\\n\\n'),
+      choices: continuation('I leave the market before the crowd thickens. The seasonal gathering continues without needing me to finish anything here.', discoveryEffects)
+    };
+  }
+
   return null;
 }
 
