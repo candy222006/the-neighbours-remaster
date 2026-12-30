@@ -95,6 +95,93 @@ export function getMeeraFreelanceScopeEvent(
   };
 }
 
+export function getMeeraPersonalEssayEvent(
+  day: WorldDay,
+  period: WorldPeriod,
+  locationId: LocationId,
+  flags: string[],
+  week: number
+): CharacterArcEvent | null {
+  const has = (flag: string) => flags.includes(flag);
+  if (
+    week !== 2 ||
+    day !== 'WEDNESDAY' ||
+    period !== 'EVENING' ||
+    locationId !== 'meera-home' ||
+    !has('met-meera') ||
+    has('c2-61-complete') ||
+    has('c2-61-missed') ||
+    has('chapter-two-complete')
+  ) return null;
+
+  return {
+    id: 'c2-61-meera-personal-photo-essay',
+    character: 'meera',
+    speaker: 'Narration',
+    title: 'The town between showers',
+    locationId: 'meera-home',
+    completeFlag: 'c2-61-complete',
+    requiresCharacterPresence: true,
+    advancesTime: false,
+    text: [
+      "The table lamp is on beside a stack of contact sheets. A few prints are held beneath the edge of a notebook so they do not slide when the fan turns. Meera stands over them with a pencil in one hand. Some photographs are in small groups; others are turned face down.",
+      "**MEERA:** I thought I had sorted these yesterday. Apparently I only moved the confusion around.",
+      "She shifts a print away from the notebook. The photographs show small moments from elsewhere in town: rain-darkened pavement beneath an awning, a bus shelter after a shower, a row of shutters with one still open, the wet edge of a footbridge and sunlight reaching the floor of a shop.",
+      "I ask whether she took them for work.",
+      "**MEERA:** No. Not this set. Some are from days when I had the camera with me for another reason. I kept noticing things after the rain stopped.",
+      "One print shows a narrow strip of water along a road. The sky is already bright, but the pavement is still dark.",
+      "**MEERA:** This was taken twenty minutes after the rain. If I'd arrived while it was raining, I'd probably have photographed the water. By the time I got here, people had started moving things back.",
+      "Another shows a shopkeeper lifting a folded awning; a third has two plastic chairs turned upside down to dry. There are no faces in the frames. Meera is interested in the small adjustments people make when the weather changes, not in claiming to know what anyone is thinking.",
+      "**CANDY:** They look like the town is getting ready to continue.",
+      "She looks at the prints again.",
+      "**MEERA:** That's a useful way of putting it. I was thinking of them as the quiet part after the rain. But \"quiet\" makes it sound as if nothing is happening.",
+      "She writes a note in the margin of her notebook, not on the photographs. The square images have a practical purpose: they record a temporary arrangement from consistent viewpoints. These are different. They are pictures she wanted to make, without a decision or client waiting at the other end.",
+      "**MEERA:** If I mix them too early, I'll start treating the whole town like one project. The square has its own question. These photographs might become something else.",
+      "She places the bus-shelter image beside the footbridge. The light is similar, but the pictures seem to suggest different kinds of waiting.",
+      "**CANDY:** They feel like two different kinds of waiting.",
+      "Meera nods and makes a small mark beside each print.",
+      "**MEERA:** You didn't say they look alike. You noticed what changes between them.",
+      "**CANDY:** I was trying not to sound like I was pretending to understand photography.",
+      "**MEERA:** Good instinct. The people who pretend usually start giving me titles for things.",
+      "She grins and turns the prints back towards herself. I ask whether she wants me to keep looking or whether I've used up my allowance of opinions.",
+      "**MEERA:** You can stay. Just don't start charging by the sentence.",
+      "The joke passes easily. She seems to enjoy having someone beside her who can look without immediately trying to solve the photographs. For a while, we compare the two images in silence.",
+      "Meera places the road image first, then the bus shelter, the open shutters and finally the chairs drying. She tries the footbridge between the shelter and the shutters, but it makes the sequence feel like a walk from one place to another. She moves it aside, not rejecting it, just waiting for a better neighbour.",
+      "**CANDY:** The shutters make it feel like the day has started again.",
+      "**MEERA:** Yes. And the chairs make it feel as if someone has finished putting things back. I was treating them as the same moment because both happen after the rain. They aren't.",
+      "She looks at the four prints once more. The sequence is not a record of events in chronological order; it gives the eye a movement from the pause after rain to the return of ordinary routines.",
+      "A photograph of a tea stall after closing remains in the separate pile. The stools are stacked beneath the counter, and the floor is still wet where customers had stood.",
+      "**MEERA:** It's a good picture, but it belongs to a different thought. I don't have to use every photograph just because I like it.",
+      "She puts it back in its envelope. The remaining prints are a beginning, not a finished essay. She writes a working note on the first sheet: *After the rain, the day carries on.* Beneath it she adds **not a title**.",
+      "**MEERA:** Maybe rain isn't the subject. Maybe it's just what makes the changes easier to notice. I don't want to name it before I know what it is.",
+      "**MEERA:** Not necessarily. But if I arrange them as if one thing caused the next, people will read a story I haven't actually seen.",
+      "She points to the road image. It was taken after the rain had stopped, but the people who cleared the water and moved the chairs were not the same people in the other photographs. She cannot claim that one action led to another. The pictures can sit together because they share a feeling, not because they document one continuous event.",
+      "I look at the gap between the bus shelter and the open shutters. There is enough space for another print, but the empty place makes the sequence feel less crowded.",
+      "**CANDY:** Maybe it doesn't need something there. The gap makes the next picture feel like a different moment.",
+      "Meera looks at the space, then at me.",
+      "**MEERA:** That's annoyingly useful.",
+      "She leaves the gap. It is not a missing photograph; it lets the viewer move from waiting to the day beginning again without pretending the two happened at the same time.",
+      "Meera picks up the bus-shelter print again and tries it after the open shutters. The order makes the shelter feel like a conclusion, as if the day has already started again and everyone has somewhere to go. She returns it to the middle. It is not a transition between the other photographs; it is a place where the pause can remain visible.",
+      "She checks the dates on the backs. They were taken on different days, and she writes that in a small index beside the prints. She does not want the sequence to look like one continuous afternoon.",
+      "**MEERA:** Maybe the working title is *Between showers*. It doesn't say the town is back to normal. It leaves room for the parts that happen in between.",
+      "She writes it lightly in the notebook, then adds **working title only**. The sequence has a direction, but it is still hers to change.",
+      "She says this is the difficult part of working without a brief. A client can tell her what the pictures need to communicate, even when the brief changes halfway through. With this project, she has to find the question herself. She likes that freedom, but it also means she cannot tell whether a sequence is finished just because it contains the right number of images.",
+      "**MEERA:** Sometimes I miss being told what the work is for. Then I remember that I wanted to make something without having to answer that first.",
+      "She does not sound uncertain about taking the photographs. She is uncertain about what they will become, and she seems willing to leave that question open for a while. The work can remain private until she understands what she wants to say. It does not have to become a portfolio piece, a client sample or a public explanation of the town.",
+      "I ask whether she is worried that the photographs will never turn into anything.",
+      "**MEERA:** A little. But not every thing I notice has to become a finished project. If I stop looking because I can't promise an ending, I will miss the part that made me start.",
+      "Before I leave, she returns to the first print.",
+      "**MEERA:** I think I'll go out again when the next shower passes. Not to find the same picture. Just to see what people do differently.",
+      "She closes the folder. Her personal project has a direction, but it remains hers to discover. The photographs do not explain the town. They give her a reason to keep looking."
+    ].join('\n\n'),
+    choices: [{
+      label: 'Continue.',
+      response: 'Meera keeps the prints in their separate working groups. The personal essay remains hers to develop at her own pace.',
+      effects: []
+    }]
+  };
+}
+
 export function getMeeraMainlineConsentEvent(
   day: WorldDay,
   period: WorldPeriod,
@@ -448,7 +535,8 @@ export function getMeeraChapterTwoEvent(
     locationId !== 'meera-home' ||
     period !== 'EVENING' ||
     !chapterTwoHomeDays.includes(day) ||
-    has('c2-meera-photo-essay-complete')
+    has('c2-meera-photo-essay-complete') ||
+    (week === 2 && day === 'WEDNESDAY' && has('c2-61-complete'))
   ) return null;
 
   const boundaryWasCrossed = has('meera-arc-crossed-boundary') || has('meera-arc-pressed-candid');
