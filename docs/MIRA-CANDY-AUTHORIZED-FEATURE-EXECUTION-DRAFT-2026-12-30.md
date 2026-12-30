@@ -224,3 +224,33 @@ This owner clarification supersedes the earlier generic instruction above to hol
 
 **Completion condition:** Regression tests place more than the generic flag cap ahead of these records, restore the save, and prove visit counts and one-shot return-callback state remain intact. Exact-head full Verify must pass. No merge; prepare the handoff for Avi.
 
+
+
+### Job 7 — Phase 6 public-place visit save retention: implementation complete, PR awaiting Avi's integration decision
+
+**Outcome**
+- Added bounded retention for public-place visit counts, latest visit keys, and one-shot return-callback markers.
+- The helper canonicalizes duplicate records, rejects unknown locations, malformed numeric fields, invalid periods, future visit markers and invalid interaction keys.
+- Preserves at most one count and latest valid visit marker per known public place, plus at most 100 callback markers.
+- Wired the helper into the actual `restoreSave()` pipeline after the existing specialized retention helpers. No save-version bump was needed because the existing flag format is unchanged.
+
+**Evidence**
+- Draft PR #416: https://github.com/candy222006/the-neighbours-remaster/pull/416
+- Branch: `mira/phase6-public-place-visit-save-retention-2026-12-30`
+- Exact head: `8ca83dc2186532d83c85476247a448d09a01c835`
+- Exact-head Verify run #52777272947 passed: story graph lint, asset manifest, story/relationship validation, type-check, production build, and production-bundle leak check.
+- Focused tests cover more than 500 unrelated flags, duplicate/malformed records, future last-visit markers, one-shot callback restoration, and the 100-marker bound.
+- No manual gameplay or device acceptance is claimed.
+- PR remains draft/open/unmerged. Avi retains merge approval.
+
+### Next technical deliverable — festival schedule registry integrity
+
+**Phase:** 6 — living-world time, place availability and event scheduling.
+
+**Target:** `tests/place-registry.test.mjs` and, only if needed, a focused calendar test.
+
+**Dependency/owner:** Mira-owned technical validation; no Avi story, art, or narrative dependency.
+
+**Task:** Validate that every scheduled town festival references a registered location, uses a valid calendar date, has a unique event ID/date, and declares only valid world periods for any extended opening hours. Keep this as a registry-integrity check; do not rewrite event descriptions or creative content.
+
+**Completion condition:** Regression tests fail on unknown destinations, duplicate festival dates/IDs, invalid dates or invalid period names; exact-head full Verify passes.
