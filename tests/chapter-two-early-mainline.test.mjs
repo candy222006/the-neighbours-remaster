@@ -633,7 +633,7 @@ test("C2-32 requires the grandparents' shared Sunday-evening home window", async
   assert.match(event.text, /\*\*AJJA:\*\* I thought we were keeping it there/);
   assert.match(event.text, /\*\*AJJI:\*\* Wait\. Let me try the passage/);
   assert.match(event.text, /Their different memories can stay different/);
-  assert.doesNotMatch(event.text, /The seat stays where it works for tonight\\./);
+  assert.doesNotMatch(event.text, /The seat stays where it works for tonight\./);
   assert.equal(event.choices.length, 1);
   assert.deepEqual(event.choices[0].effects, []);
   assert.equal(get("SUNDAY", "EVENING", "home", ["c2-32-complete"], 3), null);
