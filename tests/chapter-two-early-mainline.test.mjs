@@ -11,6 +11,8 @@ const arc = await import("data:text/javascript;base64," + Buffer.from(javascript
 
 const get = (day, period, location, flags = [], week = 2) =>
   arc.getChapterTwoEarlyMainlineEvent(day, period, location, flags, week);
+const getTara = (day, period, location, flags = [], week = 3) =>
+  arc.getChapterTwoTaraMainlineEvent(day, period, location, flags, week);
 
 
 test("C2-16 is a Tuesday-morning tea-stall event gated by Basavaraj's existing schedule", () => {
@@ -101,7 +103,7 @@ test("C2-48 introduces Tara only when needed and does not assume Rohan is presen
 
 
 test("C2-37 uses one C2-48 callback path and leaves Tara's optional arc separate", () => {
-  const missed = get("SATURDAY", "EVENING", "square", [], 3);
+  const missed = getTara("SATURDAY", "EVENING", "square", [], 3);
   assert.equal(missed.id, "c2-37-hour-after-first-try");
   assert.equal(missed.character, "tara-nayak");
   assert.equal(missed.requiresCharacterPresence, true);
@@ -112,16 +114,16 @@ test("C2-37 uses one C2-48 callback path and leaves Tara's optional arc separate
   assert.equal(missed.choices.length, 1);
   assert.equal(missed.choices[0].effects.some(effect => effect.flag === "tara-arc-1-complete"), false);
 
-  const attended = get("SATURDAY", "EVENING", "square", ["met-tara", "c2-48-complete"], 3);
+  const attended = getTara("SATURDAY", "EVENING", "square", ["met-tara", "c2-48-complete"], 3);
   assert.match(attended.text, /brought both versions to rehearsal as planned/);
   assert.doesNotMatch(attended.text, /I’m Tara\. I live at the Nayak house/);
   assert.doesNotMatch(attended.text, /She gives a brief recap/);
   assert.equal(attended.choices[0].effects.some(effect => effect.flag === "met-tara"), false);
 
-  const metButMissed = get("SATURDAY", "EVENING", "square", ["met-tara"], 3);
+  const metButMissed = getTara("SATURDAY", "EVENING", "square", ["met-tara"], 3);
   assert.match(metButMissed.text, /She gives a brief recap/);
-  assert.equal(get("SATURDAY", "EVENING", "square", ["c2-37-complete"], 3), null);
-  assert.equal(get("SATURDAY", "EVENING", "square", [], 2), null);
+  assert.equal(getTara("SATURDAY", "EVENING", "square", ["c2-37-complete"], 3), null);
+  assert.equal(getTara("SATURDAY", "EVENING", "square", [], 2), null);
 });
 
 test("C2-29 is a Monday-evening home event with Ajji and remains a Candy-only observation until then", () => {
