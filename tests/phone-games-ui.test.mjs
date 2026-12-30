@@ -45,3 +45,23 @@ test('phone games keep responsive touch controls and landscape-friendly game sur
   assert.match(css, /@media \(hover: none\) and \(pointer: coarse\)/);
   assert.match(css, /min-width: 44px; min-height: 44px/);
 });
+
+
+test('Harbour Days is discoverable on the phone and reuses the shared computer renderer', () => {
+  const start = main.indexOf('function renderPhoneGames');
+  const end = main.indexOf('function renderPhone(): void', start);
+  const games = main.slice(start, end);
+  assert.match(games, /Harbour Days/);
+  assert.match(games, /data-phone-play-harbour/);
+  assert.match(games, /renderComputerHarbour\\(container, 'phone'\\)/);
+  assert.match(main, /function renderComputerHarbour\\(container: HTMLElement, surface: 'computer' \\| 'phone' = 'computer'\\)/);
+  assert.match(main, /surface === 'phone' \\? 'PHONE GAME · MANAGEMENT SIMULATION' : 'COMPUTER GAME · MANAGEMENT SIMULATION'/);
+});
+
+test('Harbour Days has phone-only return navigation and coarse-pointer touch sizing', () => {
+  assert.match(main, /className = 'phone-harbour-back'/);
+  assert.match(main, /Back to phone Games library/);
+  assert.match(css, /\\.phone-harbour-back/);
+  assert.match(css, /\\.harbour-game-actions button,\\.harbour-game-upgrade button,\\.phone-harbour-back\\{min-height:44px\\}/);
+  assert.match(css, /\\.harbour-game-price input\\{min-height:44px/);
+});
