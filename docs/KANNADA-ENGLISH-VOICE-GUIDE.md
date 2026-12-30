@@ -7,6 +7,7 @@
 - When an English loanword is spoken inside Kannada, keep its normal English spelling (`traffic`, `room`, `camera`, `photo`, `brand`, `paper`, `notice`, `bakery`, `gloves`, `biscuit`, `sorry`, `Hi`) rather than spelling the English word phonetically.
 - Keep established proper names in their canonical English spelling (`Rao`, `Devika Menon`); do not phoneticise surnames or place names.
 - Keep each character's natural dialect and code-switching. Use familiar spoken forms such as `neevu`, `chennagittu`, `hagidre`, `hogu` and `ideya` where they fit the speaker. This is a readability standard, not a demand to make every speaker use identical wording.
+- When Saraswathi (Ajji) speaks directly to Candy, use the familiar singular `ninu` consistently. Reserve `neevu` for respectful or plural address to other people.
 
 ## Player-facing script requirement (mandatory)
 - Write every Kannada word and sentence in Roman letters, never Kannada Unicode script. Example: `Howdu, heli hogu.`
