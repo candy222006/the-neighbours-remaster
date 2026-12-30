@@ -102,7 +102,7 @@ test('the shared-space scene selects only a resident Candy has already met', asy
   assert.equal(privateTrial.character, 'candy');
   assert.equal(privateTrial.requiresCharacterPresence, false);
   assert.doesNotMatch(privateTrial.text, /Ananya|Meera|Devika/);
-  assert.match(privateTrial.text, /I kept my thoughts private/);
+  assert.match(privateTrial.text, /I kept my thoughts to myself/);
   assert.ok(privateTrial.choices.every(choice =>
     choice.effects.some(effect => effect.flag === 'c2-shared-space-2-private') &&
     !choice.effects.some(effect => ['c2-trial-clear-path', 'c2-trial-shade', 'c2-trial-compare', 'c2-trial-observer'].includes(effect.flag))

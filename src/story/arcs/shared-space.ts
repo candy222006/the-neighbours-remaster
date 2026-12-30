@@ -88,7 +88,7 @@ function privateTrialText(flags: string[]): string {
     'I walk the route from the entrance and then approach from the green path. The bench feels closer from one angle than the other. A person carrying a bag would need a little more room near the turn, while the shade makes the seat useful when the sun reaches the open side.',
     'The open patch has not been filled simply to make the square look finished. I can see why the residents have left the layout adjustable. One visit cannot tell me what they should decide, and I have no reason to turn my private impression into an instruction.',
     'I leave the square as I found it. The temporary arrangement remains in the residents’ hands.'
-  ].join('\\n\\n');
+  ].join('\n\n');
 }
 
 function openingText(flags: string[]): string {
@@ -430,7 +430,7 @@ export function getSharedSpaceArcEvent(
             'The square is busy this afternoon. A child balances a paper cup on the low wall while a cyclist slows near the bend. The bench, tree and noticeboard are all being used in ordinary ways.',
             'I do not see anyone I know well enough to join in a conversation. I watch how people pass the bench, where they pause and how the noticeboard sits beside the entrance. I can form an impression, but I have not spoken to a resident or changed anyone’s plan.',
             'The square belongs to the people who use it every day. I can notice what works for me without pretending that my view is a decision.'
-          ].join('\\n\\n'),
+          ].join('\n\n'),
           choices: privateOpeningChoices()
         };
   }
