@@ -126,6 +126,41 @@ test("C2-60 requires Isha and Deepa's scheduled presence and preserves Isha's fo
   assert.equal(youth.getIshaMainlineDesignEvent("SATURDAY", "MORNING", "shetty-home", [], 2), null);
 });
 
+test("C2-67 connects the existing Lake Lights Evening without spawning unavailable neighbours", async () => {
+  const world = await loadWorldModule();
+  const people = world.peopleAt("SUNDAY", "EVENING", "lake", [], 13);
+  assert.ok(people.some(person => person.id === "ajja" && person.status === "around"));
+  assert.ok(people.some(person => person.id === "ajji" && person.status === "around"));
+
+  const festival = calendar.getFestivalsForDate(new Date(2026, 5, 21)).find(item => item.id === "lake-lights");
+  assert.ok(festival);
+  const activity = calendar.getFestivalActivityEvent(festival);
+  assert.equal(activity.id, "festival-lake-lights");
+
+  const event = get("SUNDAY", "EVENING", "lake", [], 2);
+  assert.equal(event.id, "c2-67-lake-lights-evening");
+  assert.equal(event.character, "ajja");
+  assert.equal(event.locationId, "lake");
+  assert.equal(event.completeFlag, "c2-67-complete");
+  assert.equal(event.requiresCharacterPresence, true);
+  assert.equal(event.advancesTime, false);
+  assert.match(event.text, /The path is the same\. The way people use it changes/);
+  assert.match(event.text, /The lake is full of small groups and separate conversations/);
+  assert.doesNotMatch(event.text, /If Candy has met Meera/);
+  assert.doesNotMatch(event.text, /If Candy has met Kavitha/);
+  assert.doesNotMatch(event.text, /If Candy has met Rohan/);
+  assert.equal(event.choices.length, 1);
+  assert.deepEqual(event.choices[0].effects, []);
+  assert.notEqual(event.completeFlag, activity.completeFlag);
+  assert.equal(get("SUNDAY", "EVENING", "lake", ["c2-67-complete"], 2), null);
+  assert.equal(get("SUNDAY", "AFTERNOON", "lake", [], 2), null);
+  assert.equal(get("SUNDAY", "EVENING", "lake", [], 3), null);
+
+  const ajjiArcFlags = ["ajji-arc-1-complete", "ajji-arc-2-complete", "ajji-arc-3-complete"];
+  assert.equal(grandparents.getAjjiArcEvent("SUNDAY", "AFTERNOON", "home", ajjiArcFlags).id, "ajji-arc-close");
+  assert.equal(grandparents.getAjjiArcEvent("SUNDAY", "EVENING", "home", ajjiArcFlags), null);
+});
+
 test("C2-61 connects Meera's invited personal photo-essay visit without replacing her optional home arc", async () => {
   const world = await loadWorldModule();
   const people = world.peopleAt("WEDNESDAY", "EVENING", "meera-home", ["met-meera"], 9);
