@@ -57,6 +57,8 @@ test('Harbour Days is discoverable on the phone and reuses the shared computer r
   assert.match(games, /renderComputerHarbour\(container, 'phone'\)/);
   assert.match(main, /function renderComputerHarbour\(container: HTMLElement, surface: 'computer' \| 'phone' = 'computer'\)/);
   assert.match(main, /surface === 'phone' \? 'PHONE GAME · MANAGEMENT SIMULATION' : 'COMPUTER GAME · MANAGEMENT SIMULATION'/);
+  assert.match(main, /if \(surface === 'phone'\) container\.innerHTML = ''/);
+  assert.match(main, /else if \(activeComputerApp === 'harbour'\) renderComputerHarbour\(content\)/);
 });
 
 test('Harbour Days has phone-only return navigation and coarse-pointer touch sizing', () => {
