@@ -105,6 +105,50 @@ test('C2-43 replaces the old C2-06 and C2-11 Devika encounters', async () => {
   );
 });
 
+test("C2-53 is a separate Tuesday-evening personal work-boundary scene", async () => {
+  const world = await loadModule("src/world/daily-loop.ts");
+  const arc = await loadModule("src/story/arcs/devika.ts");
+  const flags = ["met-devika"];
+  const people = world.peopleAt("TUESDAY", "EVENING", "devika-home", flags, 15);
+  assert.ok(people.some(person => person.id === "devika" && person.status === "around"));
+
+  const event = arc.getDevikaPersonalWorkBoundaryEvent("TUESDAY", "EVENING", "devika-home", flags, 3);
+  assert.ok(event);
+  assert.equal(event.id, "c2-53-devika-work-boundary");
+  assert.equal(event.character, "devika");
+  assert.equal(event.speaker, "Narration");
+  assert.equal(event.completeFlag, "c2-53-complete");
+  assert.equal(event.requiresCharacterPresence, true);
+  assert.match(event.text, /I'm almost done/);
+  assert.match(event.text, /should only take a minute/);
+  assert.match(event.text, /Aytu\\. Tomorrow is soon enough\\./);
+  assert.doesNotMatch(event.text, /shared-space agreement|maintenance rota|bench should move/i);
+  assert.equal(event.choices.length, 1);
+  assert.deepEqual(event.choices[0].effects, []);
+
+  assert.equal(arc.getDevikaPersonalWorkBoundaryEvent("TUESDAY", "EVENING", "devika-home", [], 3), null);
+  assert.equal(arc.getDevikaPersonalWorkBoundaryEvent("TUESDAY", "EVENING", "devika-home", [...flags, "c2-53-complete"], 3), null);
+  assert.equal(arc.getDevikaPersonalWorkBoundaryEvent("WEDNESDAY", "EVENING", "devika-home", flags, 3), null);
+  assert.equal(arc.getDevikaChapterTwoEvent("TUESDAY", "EVENING", "devika-home", flags, 3), null,
+    "the legacy agreement event must not occupy or follow the C2-53 personal scene in this window");
+  assert.equal(arc.getDevikaChapterTwoEvent("THURSDAY", "EVENING", "devika-home", flags, 3)?.id, "c2-devika-agreement",
+    "the separate Thursday agreement follow-up remains available");
+});
+
+test("the integrated resolver selects C2-53 on Devika's scheduled Tuesday-evening home window", async () => {
+  const arcs = await loadModuleGraph("src/story/arcs/index.ts");
+  const keys = [
+    "ananya", "meera", "devika", "isha-shetty", "kabir-shetty",
+    "kiran-shetty", "deepa-shetty", "rohan-nayak", "tara-nayak",
+    "sandeep-nayak", "kavitha-nayak", "lakshmi", "raghav",
+    "nandini", "arjun", "ajja", "ajji"
+  ];
+  const relationships = Object.fromEntries(keys.map(key => [key, { ...stats }]));
+  const event = arcs.getCharacterArcEvent("TUESDAY", "EVENING", "devika-home", ["met-devika"], relationships, 3);
+  assert.ok(event);
+  assert.equal(event.id, "c2-53-devika-work-boundary");
+});
+
 test('C2-43 four choices store distinct memories and non-romantic outcomes', async () => {
   const arc = await loadModule('src/story/arcs/devika.ts');
   const progression = await loadModule('src/story/progression.ts');
