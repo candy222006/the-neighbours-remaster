@@ -6571,6 +6571,8 @@ A small breeze pushes the menu towards the edge. Nikhil catches it before it fal
 
 I look outside. The bench is visible through the glass, one end still darker from the shower. The window table is the better place today. Nikhil gives a brief nod and returns to the counter.
 
+**Conditional alternate dialogue — excluded from the current playable route. Use only if a future approved schedule independently places Ananya, Meera and Devika at the café at this time; otherwise omit this entire exchange.**
+
 I have only just opened the menu when Ananya comes in. On this full-gathering path she is already known to me, and she greets me with a familiar smile before asking whether the seat opposite is free.
 
 She has a small notebook in her hand, but she does not open it. She orders a drink, then sits down with the notebook beside her.
