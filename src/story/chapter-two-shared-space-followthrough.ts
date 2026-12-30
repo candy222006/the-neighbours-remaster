@@ -278,8 +278,8 @@ export function getChapterTwoTrialConclusionEvent(
       has(flags, 'c2-71-complete') || has(flags, 'c2-71-missed')) return null;
 
   const allowed: ConclusionResident[] = ['ananya', 'meera', 'devika', 'deepa-shetty'];
-  const residents = eligibleResidentIds.filter((id): id is EligibleResident =>
-    allowed.includes(id as EligibleResident) && has(flags, 'met-' + id)
+  const residents = eligibleResidentIds.filter((id): id is ConclusionResident =>
+    allowed.includes(id as ConclusionResident) && has(flags, 'met-' + id)
   );
   const text = buildTrialConclusionText(flags, residents);
 
