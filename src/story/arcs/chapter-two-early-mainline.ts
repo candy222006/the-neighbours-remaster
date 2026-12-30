@@ -176,5 +176,48 @@ export function getChapterTwoEarlyMainlineEvent(
     };
   }
 
+
+  if (day === 'MONDAY' && period === 'EVENING' && locationId === 'home' && !has(flags, 'c2-29-complete')) {
+    return {
+      id: 'c2-29-edge-of-shade',
+      character: 'ajji',
+      speaker: 'Ajji',
+      title: 'The edge of the shade',
+      locationId: 'home',
+      completeFlag: 'c2-29-complete',
+      requiresCharacterPresence: true,
+      text: [
+        'The sun is lower now. The shade has moved away from most of the bench and fallen across a strip of paving near the tree. The air is cooler, though the stone still holds some of the day’s warmth.',
+        'A person stands beneath the tree to finish a phone call, then moves on. Someone else pauses to adjust a bag before continuing along the path. Neither uses the bench. They are not staying long enough to need a seat; they only need somewhere to stop for a moment without standing in the middle of the route.',
+        'The person with the bag looks towards the bench, then chooses the strip of shade beside the tree. They set the bag down long enough to loosen the strap and check that nothing inside has shifted. A second person approaches from the lane and slows, unsure whether the first person is waiting or simply passing through.',
+        '**PASSER-BY:** Are you using this bit?',
+        'The first person shakes their head and lifts the bag again. They say they are only waiting for a call. The second person nods and stands near the low wall, leaving enough room between them for someone else to pass. Neither asks for the bench to be moved or for another place to be added. They use the space for a minute, then continue in different directions.',
+        'I notice how little has to happen for the edge of the square to become useful. The bench is still available, but it is not the answer to every pause. The tree gives someone a place to stand out of the way; the low wall gives another person somewhere to lean. The path remains open because neither person has to occupy its centre.',
+        'I stand near the tree and look towards the entrance. The bench is visible, but the path feels narrower because the tree and the seat line up. I move a little to the side. The route opens. From that position, the shaded strip is still available without making the walking line feel like a place where people have to queue.',
+        'The person who stopped beneath the tree has already moved on. The square has not been rearranged, but I have noticed a use that would be easy to miss if I only looked at the furniture.',
+        'I think about how a drawing might show a bench, a path and a tree as separate objects. It might not show the person who stops for twenty seconds, or the person who waits for someone without wanting to sit. Those moments are not dramatic enough to become a formal activity, but they are still part of how a public place works.',
+        'I take my phone out, then realise I have not been waiting for a message. It is only the habit of checking something whenever I stop moving. The screen is quiet. I put it away and let the minute continue without giving it another purpose.',
+        'I have been treating the visit as if I should be able to say what I did whenever I get home. I noticed the shade, watched two people pause and changed my own position to see the route differently. None of that needs to become a report. I can remember it without turning it into something I have to explain.',
+        'The thought is small, but it lets me stay where I am for a little longer. I do not need to sit on the bench to justify being here, and I do not need to leave just because I have finished looking. The shade is enough for this moment. When I am ready, I can walk home.',
+        'I consider whether the bench could move slightly. It might make the tree-side space feel less crowded, but it could also change how much shade reaches the seat. I do not know which trade-off would matter more at another hour. The square is too small to accommodate every use perfectly, but that does not mean every open patch needs a fixed purpose.',
+        'I leave without deciding what should be moved. The residents may later choose to keep the edge clear, adjust the bench or leave the arrangement as it is. A quiet evening has given me another way to look at the space, not a final recommendation.',
+        'At home, I leave my phone on the desk and open my laptop. I had meant to check one thing, then a video about how phone cameras handle low light catches my attention. The explanation moves from sensor size to exposure and image processing. I pause once to look up a term, then find another video that goes further into it.',
+        'I do not notice how much time has passed until the room has grown darker and I hear Ajji moving around in the kitchen. I close the laptop with the last tab still open. I have not made anything or finished a task. I was curious, and that was enough for the evening.',
+        'Ajji appears at the doorway with a steel tumbler in her hand. She looks at the laptop, then at me.',
+        '**AJJI:** Innu nodta idiya? You’ve been there a while.',
+        'I tell her I started with a question about why phone photographs look grainy at night. One explanation led to another, and I ended up reading about sensors and how the camera processes the image.',
+        '**AJJI:** So the phone is trying to make the dark look bright?',
+        '**CANDY:** A little. It has to gather enough light. If there’s very little, it brightens the picture, but that can make it look rough. And if something moves while it’s taking the picture, it can blur.',
+        'She considers that for a moment.',
+        '**AJJI:** Then the camera is also waiting for the right moment.',
+        '**CANDY:** More or less. Just much faster than we do.',
+        'She gives a small nod, not as if she has learned a new subject, but as if the answer is enough for now. Then she looks towards the kitchen.',
+        '**AJJI:** Sari, ba. Oota ready. You can explain the rest another day.',
+        'I follow her out, leaving the laptop closed and the video unfinished. She has not asked me to fix anything or show her how to use the camera. We have only exchanged a few sentences before dinner, and the evening continues around us.'
+      ].join('\\n\\n'),
+      choices: continuation('I leave the laptop closed and follow Ajji to dinner. The observation stays a small part of the evening, not a report or a new responsibility.')
+    };
+  }
+
   return null;
 }
