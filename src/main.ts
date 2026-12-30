@@ -5347,6 +5347,8 @@ function renderComputerHarbour(container: HTMLElement, surface: 'computer' | 'ph
     save(true);
   };
 
+  if (surface === 'phone') container.innerHTML = '';
+
   if (surface === 'phone') {
     const back = document.createElement('button');
     back.type = 'button';
