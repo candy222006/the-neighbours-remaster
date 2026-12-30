@@ -386,7 +386,7 @@ Screenplay commits: `3ce717331208e56595591dcbd36925d44bdb73a3` and `d7a69ef4c41d
 
 **C2-65 — The market under the awnings** was added to Saturday 20 June morning, using the established Monsoon Welcome Market already present in the calendar. The scene is distinct from C2-50's ordinary Tuesday market visit: seasonal stalls, handmade goods, longer browsing and a glimpse of Isha/Tara's friendship when both are known and present. It does not invent a festival or replace the existing festival activity.
 
-**C2-66 — The first follow-through** was added to Monday 29 June afternoon. It carries forward exactly one C2-28 outcome and shows its first ordinary use: the small bench adjustment, the improved notice position, the deliberately open patch, or the decision to wait. If C2-28 was missed, the scene gives only the current visible state. It does not make the player responsible for monitoring the square or turn the temporary action into a final decision.
+**C2-66 — The first follow-through** was added to Sunday 28 June afternoon. It carries forward exactly one C2-28 outcome and shows its first ordinary use: the small bench adjustment, the improved notice position, the deliberately open patch, or the decision to wait. If C2-28 was missed, the scene gives only the current visible state. It does not make the player responsible for monitoring the square or turn the temporary action into a final decision.
 
 C2-14 now has attendance-gated callbacks for C2-65 and C2-66, as well as C2-64. The selected-path parser and CI have not yet been run at the new head; no updated route total is claimed.
 
@@ -2347,9 +2347,9 @@ The full reread of C2-15, C2-17, C2-37 and C2-53 also found their existing chara
 
 ## Three-week chronology map reconciliation — 29 December 2026
 
-The Chapter Two playable-order map was stale: it placed C2-57 on Sunday 21 June and closed the chapter after Sunday 28 June, while the actual screenplay schedules C2-57 for Tuesday 30 June and continues through Monday 6 July. The scene itself was correct; the map was not. There is no C2-57/C2-67 collision: C2-67 remains Sunday 21 June evening for Lake Lights Evening.
+Superseded 29 December chronology note: C2-57 is Tuesday 23 June and the V1 chapter closes after Sunday 28 June, with C2-14 on Monday 29 June. The scene itself was correct; the map was not. There is no C2-57/C2-67 collision: C2-67 remains Sunday 21 June evening for Lake Lights Evening.
 
-The map now includes C2-65 (20 June morning), C2-67 (21 June evening), all third-week scenes C2-64 and C2-66 through C2-84 in their authored windows, C2-57 on 30 June evening, and C2-14 after C2-84 on 6 July. The obsolete C2-14 first-draft outline is explicitly labelled historical and superseded. The old 16-scene expansion paragraph now points to the current 61-entry screenplay and distinguishes screenplay content from runtime triggers.
+The current map includes C2-65 (20 June morning), C2-67 (21 June evening), all remaining C2-64 and C2-66 through C2-84 entries within the two-week window, C2-57 on 23 June evening, and C2-14 after C2-84 on 29 June. The obsolete C2-14 first-draft outline is explicitly labelled historical and superseded. The old 16-scene expansion paragraph now points to the current 61-entry screenplay and distinguishes screenplay content from runtime triggers.
 
 Added regression coverage: Chapter Two playable-order map matches the full three-week screenplay chronology. The exact committed route-counter source was executed in isolated V8 against screenplay blob 895ce096ad84ffd39c3c50aa0736bcdcd02b97a5 and parser blob 4d1823751fe5b95c40c0681098b1a6af5009aa7e: 72,233 shortest / 72,284 representative / 72,435 longest across 61 required entries and seven major choices. This is a full-attendance/full-cast selected-path editorial estimate, not measured playtime or proof of runtime integration. Exclusions: 24 first-meeting recovery blocks / 1,393 words, one household-memory catalogue / 40 words, and the C2-22 Candy-only fallback / 340 words; optional C2-04/C2-13/C2-41/C2-63, C2-28 morning and author/continuity text are excluded.
 
@@ -2367,7 +2367,7 @@ A follow-up audit against the live Chapter Two character-event windows found sev
 - C2-69 is Tuesday 30 June night at Nayak home, after Tara's Tuesday-evening café window and outside her Monday/Wednesday/Thursday-afternoon Chapter Two message windows. C2-57 remains Tuesday evening, so the two do not collide.
 - C2-83 is Wednesday 24 June evening at Meera's home, within her Monday/Wednesday/Friday-evening home window. It is gated on the existing `met-meera` and `c2-meera-photo-essay-complete` flags; if the first-meeting/photo-essay event is pending, that event takes priority and C2-83 plus its closing callback are omitted.
 - C2-68 remains Saturday 27 June afternoon, after Isha's existing Saturday-morning print-test window; its first-meeting recovery is retained.
-- C2-75 moves to Monday 29 June morning, clear of Ajja's Thursday-morning home event. C2-82 moves to Sunday 5 July night, after Ajji's existing Sunday-evening home event.
+- C2-75 is scheduled Monday 22 June morning, clear of Ajja's Thursday-morning home event. C2-82 is scheduled Sunday 28 June night, after Ajji's existing Sunday-evening home event.
 - C2-80 moves to Monday 29 June evening, within Kiran's Monday/Wednesday/Friday home window, and is available only after the existing `c2-kiran-repair-complete` event. If that higher-priority event remains pending, it runs first and C2-80 plus its closing callback are omitted.
 - C2-64 moves to Wednesday 1 July night; C2-72 moves to Thursday 2 July evening; C2-77 remains Thursday afternoon; C2-81 and C2-78 remain Friday morning/afternoon; C2-70/C2-68/C2-73 occupy Saturday morning/afternoon/evening; C2-79/C2-71/C2-82 occupy Sunday morning/afternoon/night.
 
@@ -2518,3 +2518,8 @@ C2-57 has been repositioned to Tuesday 23 June evening, keeping it inside the ap
 ## Two-week date reconciliation — 30 December 2026
 
 The 61 required Chapter Two screenplay entries remain in scope; the date boundary is not extended. The 17 previously late-dated entries have been moved into the 15–28 June window, with C2-84 on Sunday 28 June night and C2-14 closing after the date changes to Monday 29 June. C2-57 remains Tuesday 23 June evening, C2-67 remains Sunday 21 June evening, and C2-78 is moved to Saturday 27 June afternoon. The remaining 17 entries still require runtime connection; this schedule correction does not count them as implemented.
+
+
+## V1 two-week chronology correction — 30 December 2026
+
+The prior third-week extension was not approved for Version 1 and is superseded. The canonical campaign window is Monday 15 June through Sunday 28 June 2026; C2-14 closes on Monday 29 June. The current screenplay and route matrix have been corrected to that boundary. C2-57 is Tuesday 23 June evening, with Nandini's line "just over a week"; C2-66 is Sunday 28 June afternoon; C2-75 and C2-80 remain Monday 22 June; C2-78 is Saturday 27 June afternoon; C2-84 is Sunday 28 June night. Historical expansion notes above must not be treated as current schedule or scope.
