@@ -611,7 +611,8 @@ test("Chapter Two final-week windows respect established character availability"
   assert.ok(scene("80").includes("c2-kiran-repair-complete"));
   assert.ok(scene("82").includes("**Provisional window:** Sunday 28 June, night, after the ordinary Sunday-evening household window."));
   assert.ok(scene("83").includes("**Provisional window:** Wednesday 24 June, evening."));
-  assert.ok(scene("83").includes("c2-meera-photo-essay-complete"));
+  assert.ok(scene("83").includes("`c2-61-complete`"));
+  assert.ok(!scene("83").includes("c2-meera-photo-essay-complete"), "C2-83 must not depend on the separate optional Meera arc");
   assert.ok(scene("83").includes("omit C2-83 and its C2-14 callback"));
   assert.ok(scene("83").includes("There is no missed-C2-61 recovery within C2-83"));
   assert.ok(!scene("83").includes("If Candy missed C2-61"));
