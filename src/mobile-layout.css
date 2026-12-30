@@ -1,0 +1,358 @@
+/* Realme P4 Pro / Android landscape presentation.
+   This stylesheet is intentionally applied after the desktop-first base styles. */
+:root {
+  color-scheme: dark;
+  --phone-safe-left: env(safe-area-inset-left, 0px);
+  --phone-safe-right: env(safe-area-inset-right, 0px);
+  --phone-safe-top: env(safe-area-inset-top, 0px);
+  --phone-safe-bottom: env(safe-area-inset-bottom, 0px);
+  -webkit-tap-highlight-color: transparent;
+}
+html, body, #app {
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  overscroll-behavior: none;
+  background: #101813;
+}
+body { touch-action: manipulation; }
+button, select, input { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+button { min-height: 40px; }
+button:focus-visible, select:focus-visible {
+  outline: 2px solid #d9b98f;
+  outline-offset: 2px;
+}
+.vn-shell {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  border: 0 !important;
+  outline: 0 !important;
+  background: #101813;
+}
+.stage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  border: 0 !important;
+  outline: 0 !important;
+  background: #18251d;
+}
+.scene-art { inset: 0; }
+.topbar {
+  position: absolute;
+  z-index: 6;
+  top: var(--phone-safe-top);
+  left: 0;
+  right: 0;
+  height: 44px;
+  min-height: 44px;
+  padding: 0 max(12px, var(--phone-safe-left)) 0 max(12px, var(--phone-safe-right));
+  gap: 10px;
+  border: 0 !important;
+  background: linear-gradient(180deg, #101a16c9, #101a1660 72%, transparent);
+  box-shadow: none !important;
+}
+.wordmark {
+  flex: 0 0 auto;
+  font-size: 8px;
+  letter-spacing: .13em;
+  text-shadow: 0 1px 8px #0009;
+}
+.topbar nav {
+  display: flex;
+  flex: 1 1 auto;
+  min-width: 0;
+  max-width: none;
+  justify-content: flex-end;
+  gap: clamp(7px, 1.6vw, 16px);
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.topbar nav::-webkit-scrollbar { display: none; }
+.topbar nav button {
+  flex: 0 0 auto;
+  min-height: 36px;
+  padding: 7px 2px;
+  color: #f0e8d9;
+  background: transparent;
+  border: 0 !important;
+  font-size: clamp(8px, 1.1vw, 10px);
+  letter-spacing: .08em;
+  white-space: nowrap;
+  text-shadow: 0 1px 7px #000b;
+}
+.bottom-bar { display: none !important; }
+.chapter-tag {
+  top: calc(48px + var(--phone-safe-top));
+  left: max(12px, var(--phone-safe-left));
+  max-width: min(48vw, 360px);
+  padding: 6px 9px;
+  border: 0 !important;
+  border-radius: 4px;
+  background: #111b16a8;
+  font-size: 8px;
+}
+.title-screen {
+  position: absolute;
+  inset: 0;
+  justify-content: center;
+  padding: max(54px, calc(44px + var(--phone-safe-top))) 18px max(18px, var(--phone-safe-bottom));
+  background: linear-gradient(90deg, #0c16186e, #0c16181a 48%, #0c16186e);
+}
+.title-screen h1 {
+  margin: 8px 0;
+  font-size: clamp(34px, 8.2vw, 66px);
+  line-height: .98;
+  letter-spacing: .08em;
+}
+.title-screen p {
+  max-width: min(54ch, 76vw);
+  margin: 5px 0 15px;
+  font-size: clamp(13px, 1.8vw, 16px);
+  line-height: 1.45;
+}
+.eyebrow { font-size: 8px; letter-spacing: .18em; }
+.title-actions {
+  width: min(280px, 54vw);
+  gap: 7px;
+}
+.title-actions .primary-button {
+  min-height: 48px;
+  padding: 12px 16px;
+  border: 0 !important;
+  border-radius: 5px;
+  box-shadow: 0 8px 24px #0004;
+  font-size: 10px;
+}
+.title-actions .continue-button {
+  min-height: 42px;
+  padding: 9px 14px;
+}
+.title-link { min-height: 40px; }
+.character {
+  bottom: clamp(170px, 35%, 240px);
+  max-height: 48%;
+}
+.portrait-placeholder {
+  width: clamp(92px, 15vw, 150px);
+  max-height: 35vh;
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: 0 12px 28px #0004 !important;
+}
+.portrait-placeholder img { border: 0 !important; outline: 0 !important; }
+.character > div:last-child {
+  border: 0 !important;
+  box-shadow: none !important;
+}
+.dialogue-wrap {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 0 max(12px, var(--phone-safe-right)) max(10px, var(--phone-safe-bottom)) max(12px, var(--phone-safe-left));
+  background: linear-gradient(transparent, #08110de8 24%, #08110df5);
+}
+.dialogue-panel {
+  width: 100%;
+  max-width: none;
+  min-height: 0;
+  padding: 13px 16px 10px;
+  border: 0 !important;
+  border-radius: 12px 12px 5px 5px;
+  outline: 0 !important;
+  background: linear-gradient(145deg, #1b2a22f2, #142019f7);
+  box-shadow: 0 8px 30px #0004 !important;
+}
+.dialogue-panel:before { display: none !important; }
+.speaker-row { margin-bottom: 6px; }
+.speaker-row strong { font-size: 11px; }
+.speaker-row span { font-size: 8px; }
+#dialogue {
+  max-width: none;
+  min-height: 0;
+  font-size: clamp(13px, 1.65vw, 16px);
+  line-height: 1.48;
+}
+#next-button {
+  min-height: 38px;
+  margin: 5px 0 0 auto;
+  padding: 7px 4px 3px 14px;
+  font-size: 9px;
+}
+.chapter-complete {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-color: #ffffff18 !important;
+}
+.choice-button {
+  min-height: 44px;
+  margin-top: 6px;
+  padding: 10px 34px 10px 13px;
+  border: 1px solid #d9bd9650;
+  border-radius: 7px;
+  font-size: clamp(12px, 1.5vw, 14px);
+  line-height: 1.35;
+}
+.modal {
+  position: fixed;
+  z-index: 20;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  place-items: stretch;
+  border: 0 !important;
+  background: #09110df2;
+  backdrop-filter: blur(12px);
+}
+.modal-card,
+.menu-card,
+.town-map-card,
+.store-interior,
+.tea-stall-interior,
+.bakery-interior,
+.pharmacy-interior,
+.phone-card,
+.town-life-card,
+.daily-life-screen,
+.computer-shell,
+.home-exploration-card,
+.inventory-card,
+.save-slots-card,
+.world-calendar-card,
+.journal-card,
+.character-arc-card,
+.personal-activity-card,
+.inspection-card {
+  width: 100%;
+  max-width: none;
+  max-height: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: max(16px, var(--phone-safe-top)) max(16px, var(--phone-safe-right)) max(16px, var(--phone-safe-bottom)) max(16px, var(--phone-safe-left));
+  overflow-x: hidden;
+  overflow-y: auto;
+  border: 0 !important;
+  border-radius: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+  scrollbar-width: thin;
+  scrollbar-color: #6e806e transparent;
+}
+.modal-card header,
+.inspection-card header { padding-top: 4px; }
+.modal-card header button,
+.inspection-card header button,
+.store-header > button,
+.tea-stall-header > button,
+.bakery-header > button,
+.pharmacy-header > button {
+  min-width: 44px;
+  min-height: 44px;
+}
+.modal-card p { border-bottom: 0 !important; }
+.menu-actions { gap: 8px; }
+.menu-action { min-height: 48px; border-radius: 7px; }
+.town-map-layout,
+.phone-layout,
+.store-room,
+.tea-stall-scene,
+.bakery-scene,
+.home-room-layout { grid-template-columns: minmax(0, 1fr); }
+.town-map-art { min-height: min(38vh, 260px); }
+.map-directory { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.phone-app-content { max-height: none; }
+.phone-messages { max-height: 34vh; }
+.daily-life-screen {
+  position: absolute;
+  inset: 0;
+  min-height: 100%;
+  padding: max(14px, var(--phone-safe-top)) max(14px, var(--phone-safe-right)) max(14px, var(--phone-safe-bottom)) max(14px, var(--phone-safe-left));
+}
+.daily-life-shell { width: 100%; min-height: 100%; }
+.daily-life-grid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+.daily-places-panel { order: 1; }
+.daily-current-panel { order: 2; }
+.daily-schedule-panel { order: 3; grid-column: auto; }
+.daily-place-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.daily-schedule-list { grid-template-columns: minmax(0, 1fr); }
+.daily-life-footer { padding-bottom: max(12px, var(--phone-safe-bottom)); }
+.computer-desktop { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.computer-app-view { max-height: none; }
+.home-room-art { min-height: 32vh; }
+.store-room, .tea-stall-scene { gap: 10px; }
+.store-shelf, .store-counter { min-height: 130px; }
+.inventory-footer, .phone-footer, .store-footer { flex-wrap: wrap; }
+.save-slot-card { grid-template-columns: minmax(0, 1fr); }
+.save-slot-actions { grid-column: 1; grid-row: auto; flex-direction: row; flex-wrap: wrap; min-width: 0; }
+.save-slot-actions button { flex: 1 1 140px; min-height: 42px; }
+.calendar-day { min-height: 38px; }
+.journal-entry, .phone-private-thread, .phone-feed-post { border-color: #ffffff12; }
+.toast { top: max(12px, var(--phone-safe-top)); }
+#app, .vn-shell, .stage, .title-screen, .daily-life-screen {
+  outline: 0 !important;
+}
+.vn-shell, .stage, .dialogue-panel, .modal-card, .menu-card,
+.town-map-card, .store-interior, .tea-stall-interior, .bakery-interior,
+.pharmacy-interior, .phone-card, .computer-shell, .home-exploration-card,
+.save-slots-card, .journal-card, .world-calendar-card {
+  border-left: 0 !important;
+  border-top: 0 !important;
+}
+
+/* Landscape phone composition: controls remain reachable without desktop chrome. */
+@media (orientation: landscape) and (max-height: 600px) {
+  .topbar {
+    height: 38px;
+    min-height: 38px;
+    padding-left: max(10px, var(--phone-safe-left));
+    padding-right: max(10px, var(--phone-safe-right));
+  }
+  .wordmark { font-size: 7px; }
+  .topbar nav { gap: clamp(6px, 1.25vw, 13px); }
+  .topbar nav button { min-height: 34px; font-size: clamp(7px, .95vw, 9px); }
+  .chapter-tag { top: calc(40px + var(--phone-safe-top)); }
+  .title-screen { padding-top: max(42px, var(--phone-safe-top)); }
+  .title-screen h1 { margin: 5px 0; font-size: clamp(30px, 7vw, 54px); }
+  .title-screen p { max-width: 58ch; margin-bottom: 9px; font-size: clamp(11px, 1.55vw, 14px); }
+  .title-actions { width: min(260px, 42vw); gap: 4px; }
+  .title-actions .primary-button { min-height: 42px; }
+  .character { bottom: clamp(135px, 36%, 190px); }
+  .portrait-placeholder { width: clamp(76px, 11vw, 112px); }
+  .dialogue-wrap { padding-bottom: max(6px, var(--phone-safe-bottom)); }
+  .dialogue-panel { padding: 9px 13px 7px; }
+  #dialogue { font-size: clamp(12px, 1.45vw, 14px); line-height: 1.4; }
+  .speaker-row { margin-bottom: 4px; }
+  #next-button { min-height: 32px; margin-top: 2px; }
+  .choice-button { min-height: 38px; margin-top: 5px; padding-top: 8px; padding-bottom: 8px; }
+  .modal-card, .menu-card, .town-map-card, .store-interior,
+  .tea-stall-interior, .bakery-interior, .pharmacy-interior,
+  .phone-card, .town-life-card, .computer-shell, .home-exploration-card,
+  .save-slots-card, .world-calendar-card, .journal-card,
+  .character-arc-card, .personal-activity-card, .inspection-card {
+    padding-top: max(10px, var(--phone-safe-top));
+    padding-bottom: max(10px, var(--phone-safe-bottom));
+  }
+  .town-map-art { min-height: 28vh; }
+  .home-room-art { min-height: 27vh; }
+  .phone-messages { max-height: 27vh; }
+  .daily-life-grid { gap: 8px; }
+}
+@media (pointer: coarse) {
+  button, select, input { touch-action: manipulation; }
+  button { -webkit-user-select: none; user-select: none; }
+  .scene-object-target { min-width: 52px; min-height: 52px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; }
+}
