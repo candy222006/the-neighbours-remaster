@@ -547,7 +547,7 @@ test("Chapter Two playable-order map matches the full two-week screenplay chrono
     "| Sat 20 Jun, morning | C2-65 — The market under the awnings",
     "| Sun 21 Jun, evening | C2-67 — A lake full of small lights",
     "| Mon 22 Jun, morning | C2-75 — The spoon in the kitchen",
-    "| Sun 28 Jun, afternoon | C2-66 — The first follow-through",
+    "| Sun 28 Jun, afternoon (evening if C2-28 missed) | C2-66 — The first follow-through",
     "| Mon 29 Jun, evening | C2-80 — The reply to the report",
     "| Tue 23 Jun, morning | C2-74 — The people who wait",
     "| Tue 23 Jun, evening | C2-57 — A call that isn't a report",
