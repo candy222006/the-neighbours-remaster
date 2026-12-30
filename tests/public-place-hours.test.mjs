@@ -49,6 +49,16 @@ test('public business opening windows follow the authored daily activity periods
   }
 });
 
+test('the Monsoon Welcome Market keeps the market open for its scheduled evening event only', async () => {
+  const calendar = await loadModule('src/world/calendar.ts');
+  // WORLD_START_DATE is 8 June 2026; the Monsoon Welcome Market is 20 June.
+  const festivalDayIndex = 12;
+  assert.equal(calendar.hasFestivalOpeningOverride('market', 'EVENING', festivalDayIndex), true);
+  assert.equal(calendar.hasFestivalOpeningOverride('market', 'NIGHT', festivalDayIndex), false);
+  assert.equal(calendar.hasFestivalOpeningOverride('market', 'EVENING', festivalDayIndex + 1), false);
+  assert.equal(calendar.hasFestivalOpeningOverride('lake', 'EVENING', festivalDayIndex + 1), false);
+});
+
 test('the market closes earlier while neighbourhood businesses close at night', () => {
   assert.equal(world.isPublicPlaceOpen('market', 'MORNING'), true);
   assert.equal(world.isPublicPlaceOpen('market', 'AFTERNOON'), true);
@@ -82,4 +92,11 @@ test('the town map labels public businesses and prevents entering them while clo
   assert.match(main, /result\.activity\.id === 'visit-store'.*visited-provision/);
   assert.match(main, /state\.flags\.includes\('visited-provision'\) \|\| state\.beatId === 'tuesday-shop'/);
   assert.match(main, /CLOSED RIGHT NOW · COME BACK LATER/);
+  assert.match(main, /function isPublicPlaceOpen\([\s\S]*?const regularHours = isRegularPublicPlaceOpen\(locationId, period\)/);
+  assert.match(main, /hasFestivalOpeningOverride\(locationId, period, state\.world\.dayIndex\)/);
+  assert.equal((main.match(/isRegularPublicPlaceOpen\(/g) ?? []).length, 1,
+    'the base business-hours resolver is called only by the shared event-aware wrapper');
+  assert.match(main, /const festivalPlaceOpen = isPublicPlaceOpen\(festival\.locationId, period\)/);
+  assert.match(main, /festivalAction\.disabled = alreadyVisited \|\| festivalPlaceOpen === false/);
+  assert.match(main, /isPublicPlaceOpen\(festival\.locationId, currentWorldPeriod\(state\.world\)\) === false/);
 });
