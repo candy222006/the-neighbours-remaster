@@ -14,7 +14,7 @@ const PUBLIC_PLACE_ID_SET = new Set<string>(PUBLIC_PLACE_IDS);
 const MAX_PUBLIC_PLACE_VISIT_COUNT = 1_000_000;
 const MAX_PUBLIC_PLACE_RETURN_CALLBACKS = 100;
 const INTERACTION_KEY_PATTERN = /^[a-z0-9][a-z0-9_-]{0,99}$/i;
-const DECIMAL_INTEGER_PATTERN = /^\\d+$/;
+const DECIMAL_INTEGER_PATTERN = /^\d+$/;
 
 /** Read the compact save-backed visit count for a public business. */
 export function getPublicPlaceVisitCount(placeId: PublicPlaceId, flags: string[]): number {
