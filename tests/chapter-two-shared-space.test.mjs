@@ -613,3 +613,72 @@ test('C2-66 is wired into the live free-roam story and gets a missed-window flag
   assert.match(main, /openPersonalActivity\(chapterTwoFirstFollowThrough\.event, chapterTwoFirstFollowThrough\.advancesTime\)/);
   assert.match(main, /c2-66-missed/);
 });
+
+
+test('C2-32 is available only when both grandparents are naturally present after C2-66', async () => {
+  const follow = await loadModule('src/story/chapter-two-shared-space-followthrough.ts');
+  const baseFlags = ['c2-66-complete'];
+  assert.equal(follow.getChapterTwoFamilyEveningEvent(20, 2, 'home', baseFlags, ['ajja']), null);
+  const event = follow.getChapterTwoFamilyEveningEvent(20, 2, 'home', baseFlags, ['ajja', 'ajji']);
+  assert.ok(event);
+  assert.equal(event.event.id, 'c2-32-hour-when-nobody-stops');
+  assert.equal(event.event.completeFlag, 'c2-32-complete');
+  assert.equal(event.advancesTime, false);
+  assert.match(event.event.text, /The square is nearly empty when I pass it on the way home/);
+  assert.match(event.event.text, /We were both on the bus/);
+  assert.equal(follow.getChapterTwoFamilyEveningEvent(
+    20, 2, 'home', ['c2-66-complete', 'c2-32-complete'], ['ajja', 'ajji']
+  ), null);
+});
+
+test('C2-71 follows the family evening and keeps missed C2-28/C2-66 knowledge accurate', async () => {
+  const follow = await loadModule('src/story/chapter-two-shared-space-followthrough.ts');
+  const attended = follow.getChapterTwoTrialConclusionEvent(
+    20, 2, 'square',
+    ['c2-28-complete', 'c2-28-wait-for-observations', 'c2-66-complete', 'c2-32-complete'],
+    []
+  );
+  assert.ok(attended);
+  assert.equal(attended.event.id, 'c2-71-what-the-trial-leaves-behind');
+  assert.equal(attended.advancesTime, false);
+  assert.match(attended.event.text, /arrangement remains unchanged after the first follow-through period/);
+  assert.match(attended.event.text, /first follow-through has already begun/);
+  assert.match(attended.event.text, /I do not invent a resident decision/);
+  const missed = follow.getChapterTwoTrialConclusionEvent(
+    20, 2, 'square', ['c2-28-missed', 'c2-66-missed', 'c2-32-complete'], []
+  );
+  assert.ok(missed);
+  assert.match(missed.event.text, /I missed the earlier review/);
+  assert.doesNotMatch(missed.event.text, /first follow-through has already begun/);
+  assert.match(missed.event.choices[0].flag, /c2-71-candy-only-seen/);
+});
+
+test('C2-71 includes only already-known residents who are naturally present', async () => {
+  const follow = await loadModule('src/story/chapter-two-shared-space-followthrough.ts');
+  const result = follow.getChapterTwoTrialConclusionEvent(
+    20, 2, 'square',
+    ['c2-28-complete', 'c2-28-open-patch', 'c2-32-complete', 'met-ananya', 'met-meera'],
+    ['ananya', 'meera', 'devika']
+  );
+  assert.ok(result);
+  assert.match(result.event.text, /Ananya says the arrangement/);
+  assert.match(result.event.text, /Meera says her photographs/);
+  assert.doesNotMatch(result.event.text, /Devika says/);
+  assert.equal(result.event.choices[0].flag, 'c2-71-resident-review-heard');
+});
+
+test('C2-32 and C2-71 are wired as non-time-consuming Sunday-evening story moments', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /getChapterTwoFamilyEveningEvent/);
+  assert.match(main, /getChapterTwoTrialConclusionEvent/);
+  assert.match(main, /openPersonalActivity\(chapterTwoFamilyEvening\.event, false\)/);
+  assert.match(main, /openPersonalActivity\(chapterTwoTrialConclusion\.event, false\)/);
+  assert.match(main, /c2-32-missed/);
+  assert.match(main, /c2-71-missed/);
+  const grandparents = await loadModule('src/story/arcs/grandparents.ts');
+  const ajji = grandparents.getAjjiArcEvent(
+    'SUNDAY', 'EVENING', 'home', ['ajji-arc-1-complete', 'ajji-arc-2-complete', 'ajji-arc-3-complete'], 3
+  );
+  assert.equal(ajji?.id, 'ajji-arc-close');
+  assert.equal(ajji?.advancesTime, false);
+});

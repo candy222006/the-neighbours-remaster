@@ -120,12 +120,14 @@ export function getAjjiArcEvent(day: WorldDay, period: WorldPeriod, locationId: 
     const callback = has(flags, 'ajji-arc-keep-jasmine') ? 'The jasmine she kept is on the veranda, in the place she chose for it.'
       : has(flags, 'ajji-arc-ready-cuttings') ? 'She has a small tray ready for the next exchange, with only the cuttings that have rooted properly.'
       : 'The exchange went smoothly, and she has kept the care notes for the next time.';
-    return scene('ajji-arc-close', key, 'Saraswathi', 'A corner that belongs to her', 'home', 'ajji-arc-4-complete',
+    const closingScene = scene('ajji-arc-close', key, 'Saraswathi', 'A corner that belongs to her', 'home', 'ajji-arc-4-complete',
       'Ajji is on the veranda, checking the new arrangement of pots. ' + callback + ' The exchange was small. A few people brought cuttings, a few took them home, and nobody needed a list of duties. She seems pleased by how ordinary it felt. “I have always liked keeping plants. I think I had started treating it like one more thing to finish before the day was done.” She adjusts a pot and steps back. “Now I want to keep a little time for it because I enjoy it. Not because someone needs me to. ಇದಕ್ಕೆ ಸ್ವಲ್ಪ ಸಮಯ ಇಡ್ತೀನಿ.” She asks whether I would like to help her choose another plant next week. She is already thinking about where it might go.',
       [
         { label: 'Tell her you would like to help choose the next plant.', response: '“Then we will look properly. No rushing, and no buying something just because it is pretty.”', effects: effects(key, { familiarity: 1, trust: 1 }, 'Candy accepted Saraswathi’s invitation to share a future gardening outing.', 'ajji-arc-next-plant') },
         { label: 'Tell her the veranda feels more like her space now.', response: '“It does. A small corner, but I can look at it and know I chose every pot there.”', effects: effects(key, { respect: 1, trust: 1 }, 'Candy recognised Saraswathi’s effort to make room for a personal interest of her own.', 'ajji-arc-own-space') }
       ], has(flags, 'ajji-arc-own-plants') ? 'garden-kept-personal' : 'shared-garden');
+    closingScene.advancesTime = false;
+    return closingScene;
   }
   return null;
 }

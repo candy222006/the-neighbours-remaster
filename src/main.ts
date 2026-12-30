@@ -18,7 +18,7 @@ import { getC228MainlineEvent } from './story/arcs/shared-space';
 import { getChapterTwoCloseEvent } from './story/chapter-two-close';
 import { getChapterTwoFinalSceneEvent } from './story/chapter-two-final-scene';
 import { getChapterTwoFamilyMidpointEvent } from './story/chapter-two-family-midpoint';
-import { getChapterTwoFirstFollowThroughEvent } from './story/chapter-two-shared-space-followthrough';
+import { getChapterTwoFamilyEveningEvent, getChapterTwoFirstFollowThroughEvent, getChapterTwoTrialConclusionEvent } from './story/chapter-two-shared-space-followthrough';
 import { getFamilyCallArcEvent } from './story/arcs/family';
 import { getFamilyCheckIns, type FamilyCheckIn, type FamilyCheckInCharacter } from './story/family-checkins';
 import { getDailySocialExchange } from './world/social-dialogue';
@@ -2704,6 +2704,29 @@ function renderDailyLife(): void {
     state.flags.push('c2-66-missed');
     save(true);
   }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex === 20 &&
+    state.world.periodIndex > 2 &&
+    (state.flags.includes('c2-66-complete') || state.flags.includes('c2-66-missed')) &&
+    !state.flags.includes('c2-32-complete') &&
+    !state.flags.includes('c2-32-missed')
+  ) {
+    state.flags.push('c2-32-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex === 20 &&
+    state.world.periodIndex > 2 &&
+    (state.flags.includes('c2-32-complete') || state.flags.includes('c2-32-missed')) &&
+    !state.flags.includes('c2-71-complete') &&
+    !state.flags.includes('c2-71-missed')
+  ) {
+    state.flags.push('c2-71-missed');
+    save(true);
+  }
+
 
   const chapterTwoClose = getChapterTwoCloseEvent(state.world.dayIndex, state.flags, state.world.periodIndex);
   if (chapterTwoClose) {
@@ -3008,6 +3031,54 @@ function renderDailyLife(): void {
     storyButton.addEventListener('click', () =>
       openPersonalActivity(chapterTwoFirstFollowThrough.event, chapterTwoFirstFollowThrough.advancesTime)
     );
+    activities.append(storyButton);
+  }
+
+  const chapterTwoFamilyEvening = getChapterTwoFamilyEveningEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags,
+    localPeople.filter(person => person.status === 'around').map(person => person.id)
+  );
+  if (chapterTwoFamilyEvening) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoFamilyEvening.event.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'A quiet evening with Ajja and Ajji.';
+    const cost = document.createElement('small');
+    cost.textContent = 'DOES NOT ADVANCE TIME';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoFamilyEvening.event, false));
+    activities.append(storyButton);
+  }
+
+  const chapterTwoTrialConclusion = getChapterTwoTrialConclusionEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags,
+    localPeople
+      .filter(person => person.status === 'around' &&
+        ['ananya', 'meera', 'devika', 'kiran-shetty', 'deepa-shetty'].includes(person.id) &&
+        state.flags.includes('met-' + person.id))
+      .map(person => person.id)
+  );
+  if (chapterTwoTrialConclusion) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoTrialConclusion.event.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'The residents’ temporary arrangement, after an ordinary day of use.';
+    const cost = document.createElement('small');
+    cost.textContent = 'DOES NOT ADVANCE TIME';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoTrialConclusion.event, false));
     activities.append(storyButton);
   }
 

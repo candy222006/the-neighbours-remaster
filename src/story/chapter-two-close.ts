@@ -31,6 +31,20 @@ function sharedSpaceReflection(flags: string[]): string {
 function personalCallbacks(flags: string[]): string[] {
   const notes: string[] = [];
 
+  if (has(flags, 'c2-66-complete')) {
+    notes.push('I saw the first follow-through at the square. It began only the limited next step the residents had chosen; it did not turn the temporary arrangement into a permanent decision or a responsibility for me.');
+  }
+
+  if (has(flags, 'c2-32-complete')) {
+    notes.push('Ajja and Ajji moved the veranda seat to make room for both of their ordinary routines. They did not need to agree about every detail to make the space work for tonight.');
+  }
+
+  if (has(flags, 'c2-71-complete')) {
+    notes.push(has(flags, 'c2-71-resident-review-heard')
+      ? 'I heard the residents describe what they were keeping for now. Their decision remained temporary, and they did not ask me to approve or supervise it.'
+      : 'I saw the square after the temporary trial, but no resident was there to explain the decision. I left without pretending to know what they had agreed.');
+  }
+
   if (has(flags, 'c2-84-complete')) {
     notes.push('The book is on the shelf now. I had not finished it, and I did not need to finish it that night. It was a small choice to make room for something I wanted to keep reading, not a promise to stay.');
   }

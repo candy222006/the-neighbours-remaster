@@ -1078,3 +1078,12 @@ Verify game **#3492 passed** on exact branch head `5c50f6f1309aa105d4c9d1ed650e0
 ## C2-43 plant-watering / maintenance distinction — 30 December 2026
 
 C2-43 now explicitly distinguishes Chapter One's limited plant-watering sheet from a general maintenance rota for the square. The earlier sheet covers volunteered watering days only; it does not assign repairs or wider upkeep. C2-43's exception discussion concerns a possible future voluntary maintenance arrangement. No choice, route, flag, schedule or character responsibility changes.
+
+
+## C2-28 → C2-66 → C2-32 → C2-71 runtime sequence — 30 December 2026
+
+C2-28's afternoon segment now preserves the afternoon window so the C2-66 first follow-through can run immediately afterwards. C2-66 consumes the afternoon on the attended path; if C2-28 was missed, a neutral C2-66 recovery is available in the evening without consuming that period. The missed path never assigns one of the four C2-28 outcomes.
+
+C2-32 is now a separate Sunday-evening family scene at the grandparents' home and requires Ajja and Ajji to be naturally present. It follows C2-66 and does not consume the evening, allowing the player to visit the square for C2-71 afterwards. Ajji's existing Sunday-evening arc close is also non-time-consuming so it does not block the authored family beat. C2-71 follows C2-32, remains outcome-aware and uses only already-known residents who are naturally present; with no eligible resident, Candy receives only the Candy-observation path and no invented decision. C2-32 and C2-71 do not add a player choice, schedule or responsibility.
+
+Missed-scene flags preserve the order without forcing attendance: C2-66, C2-32 and C2-71 can be recorded as missed when their windows pass. C2-14 callbacks use only the scenes Candy actually attended. Regression tests cover attended and missed paths, resident presence, and the evening time window.
