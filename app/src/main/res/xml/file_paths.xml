@@ -1,1 +1,5 @@
-<?xml version="1.0" encoding="utf-8"?>\n<paths xmlns:android="http://schemas.android.com/apk/res/android">\n    <external-files-path name="documents" path="Documents/" />\n    <cache-path name="cache" path="." />\n</paths>\n
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <external-files-path name="documents" path="Documents/" />
+    <cache-path name="cache" path="." />
+</paths>
