@@ -46,7 +46,7 @@ No Android-device playthrough or APK build is claimed. PR #283 remains open, dra
 
 ## Latest Chapter Two runtime integration checkpoint — 30 December 2026
 
-- C2-20, C2-62, C2-78 and C2-84 are now connected to runtime. C2-20's missed-window route is recovered through the existing first-meeting event before C2-78 in the same Saturday afternoon; C2-62 is gated on C2-20 and provides the book-location state used by C2-84. C2-14 follows C2-84 or the final morning window if C2-84 was missed.
+- C2-20, C2-62, C2-78 and C2-84 are now connected to runtime. C2-20's missed-window route is recovered through the existing first-meeting event before C2-78 in the same Saturday afternoon; C2-62 is gated on C2-20 and provides the book-location state used by C2-84. C2-14 follows C2-84 or the final-night window if C2-84 was missed.
 - Verify game **#3618 passed** on exact source/test head `e53c3b525437818bda19a4ed191cd604e4e7318c`: **617/617 tests**, story/relationship validation, TypeScript and Vite production build passed. [Run #3618](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52616230601).
 - Verify game **#3620 passed** on documentation head `8a70bedb93d684366b960a5f01f2da97cd7fdc79`: **617/617 tests**, story/relationship validation, TypeScript and Vite production build passed. [Run #3620](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52616394846).
 - Seven of the 61 required mainline entries are runtime-connected; the other **54 remain screenplay-only**. The full Chapter Two route is not yet integrated or playtested.
@@ -213,7 +213,7 @@ Added a regression test for both attendance states. The player-facing tokenizer 
 
 ## C2-14 date-boundary ordering — 29 December 2026
 
-Clarified that C2-14 occurs later on Monday 6 July, after the final morning scene C2-84. This preserves the date-boundary close while making the C2-84 attendance-gated book callback chronologically possible. Added a regression assertion; no selected-path word-count change.
+Clarified that C2-14 occurs after the world moves beyond Sunday 28 June, on Monday 29 June, after the final-night scene C2-84. This preserves the date-boundary close while making the C2-84 attendance-gated book callback chronologically possible. Added a regression assertion; no selected-path word-count change.
 
 ---
 
@@ -329,7 +329,7 @@ Added a personal Meera scene on Thursday 25 June evening. She reviews the monsoo
 
 ## C2-81–C2-82 — Sandeep and grandparents' closing beats — 28 December 2026
 
-Added C2-81 to show Sandeep's logistics judgement through a routine weather delay: he adjusts the delivery window and gives an honest update rather than pressuring a driver. Added C2-82 as a quiet Sunday evening with Ajja and Ajji, making the three-week stay feel emotionally complete without turning it into a farewell or forcing Candy to decide how long he will remain. Both callbacks in C2-14 are attendance-gated.
+Added C2-81 to show Sandeep's logistics judgement through a routine weather delay: he adjusts the delivery window and gives an honest update rather than pressuring a driver. Added C2-82 as a quiet Sunday evening with Ajja and Ajji, making the two-week stay feel emotionally complete without turning it into a farewell or forcing Candy to decide how long he will remain. Both callbacks in C2-14 are attendance-gated.
 
 
 ## C2-79 — A table between errands — 28 December 2026
