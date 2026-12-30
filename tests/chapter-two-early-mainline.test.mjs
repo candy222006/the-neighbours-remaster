@@ -57,6 +57,32 @@ test("C2-23 is a Tuesday-afternoon Candy-only observation after the rain", () =>
   assert.equal(get("TUESDAY", "AFTERNOON", "square", [], 3), null);
 });
 
+test("C2-42 is a scheduled Deepa scene with privacy and care boundaries, not a gardening task", async () => {
+  const world = await loadWorldModule();
+  const people = world.peopleAt("MONDAY", "MORNING", "shetty-home", [], 14);
+  assert.ok(people.some(person => person.id === "deepa-shetty" && person.status === "around"));
+
+  const firstMeeting = get("MONDAY", "MORNING", "shetty-home", [], 3);
+  assert.equal(firstMeeting.id, "c2-42-deepa-shade-and-privacy");
+  assert.equal(firstMeeting.character, "deepa-shetty");
+  assert.equal(firstMeeting.speaker, "Narration");
+  assert.equal(firstMeeting.requiresCharacterPresence, true);
+  assert.match(firstMeeting.text, /I’m Deepa, Isha and Kabir’s mother/);
+  assert.match(firstMeeting.text, /the form still matters/);
+  assert.match(firstMeeting.text, /I can give something\. I can't promise to be there every day to look after it/);
+  assert.match(firstMeeting.text, /The drawings are useful because they remind an adult to ask a better question/);
+  assert.match(firstMeeting.text, /Good intentions can make you take up more space than you meant to/);
+  assert.equal(firstMeeting.choices.length, 1);
+  assert.equal(firstMeeting.choices[0].label, "Continue");
+  assert.ok(firstMeeting.choices[0].effects.some(effect => effect.flag === "met-deepa-shetty"));
+
+  const known = get("MONDAY", "MORNING", "shetty-home", ["met-deepa-shetty"], 3);
+  assert.doesNotMatch(known.text, /I’m Deepa, Isha and Kabir’s mother/);
+  assert.deepEqual(known.choices[0].effects, []);
+  assert.equal(get("MONDAY", "MORNING", "shetty-home", ["c2-42-complete"], 3), null);
+  assert.equal(get("TUESDAY", "MORNING", "shetty-home", [], 3), null);
+});
+
 test("C2-44 and C2-21 preserve Kiran's scheduled presence and the single C2-44 callback", async () => {
   const world = await loadWorldModule();
   const mondayPeople = world.peopleAt("MONDAY", "EVENING", "shetty-home", [], 14);
