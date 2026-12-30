@@ -1,3 +1,16 @@
+## Chapter Two chronological structure and Ananya client-room audit — 31 December 2026
+
+- Audited the screenplay's top-level scene inventory against the dated route matrix at exact branch head `ff9f60092dec772c789fdcfd7341f71543afe294`. The screenplay contains **63 unique C2 section headings**: 61 required mainline entries plus optional C2-41 and unscheduled C2-63. The route matrix carries the chronological visit order; the screenplay's section storage order is not itself chronological. No duplicate top-level scene IDs were found.
+- Reconciled Ananya's client-room sequence: C2-51 (Thursday 18 June, market) introduces the client's quieter-room brief; C2-46 (Tuesday 23 June, Ananya's home) tests the reversible chair/furniture adjustment; C2-77 (Friday 26 June) follows the separate offscreen paper-bridge family thread; C2-79 (Sunday 28 June) uses the bridge callback only when Candy attended C2-46 or C2-77, otherwise introducing the project; C2-14 (Monday 29 June) recalls the client-room visit only when C2-46 was attended.
+- C2-46 remains distinct from C2-19's shared-square drawings. Its tested missed-C2-51 path is an explicit first-meeting recovery: Ananya introduces herself, supplies the client context, and sets the existing `met-ananya` flag. This is not a new relationship route or flag. C2-77 remains gated by the existing `met-ananya` flag and Ananya's actual presence.
+- C2-79's Ananya/Meera/Devika exchange remains excluded: none of the three is scheduled at Corner Café in the Sunday-morning window. The current playable scene is Nikhil-only; no one-off presence window is to be added.
+- Re-ran the committed selected-path counter through the exact-head CI test: **72,067 shortest / 72,146 representative / 72,260 longest** across 61 required entries and seven major choices. The parser's documented full-attendance/full-cast assumptions apply; representative is a lower-median branch selection, not a typical route. These are editorial text counts, not measured playtime.
+- A fresh raw screenplay inventory using Unicode letter/number tokens with internal apostrophe/hyphen joins returns **108,696 tokens across the 63 section headings and surrounding author material**. This includes branches, optional sections, speaker labels, directions and continuity notes; it is not player-facing route length. It supersedes older raw-file inventory figures in historical notes, including 82,478, and the 71,957 figure in the 28 December handoff snapshot.
+- Exact-head Verify game [#52843543272](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52843543272) passed on `ff9f60092dec772c789fdcfd7341f71543afe294`: **750/750 tests**, story/relationship validation, TypeScript checking and Vite production build.
+- This is a structural chronology/continuity audit, not a complete line-by-line dialogue polish, timed story-only playthrough, manual playtest or combined Chapter One/Two runtime verification.
+
+---
+
 ## Chapter Two close callbacks and schedule reconciliation — 31 December 2026
 
 - PR #283's verified source/test head is 099476753cdee9134233f6628985bf3a31dd356a. Verify game #52829547182 passed with **743/743 tests**, story/relationship validation, TypeScript checking and Vite production build.
