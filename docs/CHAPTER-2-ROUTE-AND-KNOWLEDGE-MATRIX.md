@@ -24,7 +24,7 @@ The following numbered screenplay entries are now connected to scheduled runtime
 - C2-16 uses Basavaraj's existing tea-stall presence; no new character relationship record is introduced.
 - C2-24 keeps children unnamed; C2-25 does not turn absence into consent; C2-29 requires Ajji's presence; C2-36 does not assign Candy a volunteer or observer role.
 
-C2-54 resolves on Sunday 21 June afternoon at Kavya's Bakery. It uses Kavya's established all-days afternoon presence, sets the existing `visited-bakery` discovery flag and `bakery-talked-to-kavya` conversation flag only when absent, and adds no relationship system, job, purchase obligation or new customer. The previous ledger is superseded: **44/61 required entries are now recorded as runtime-connected; 17 remain**. This is a ledger count, not a claim of full Chapter Two integration or manual playability.
+C2-54 resolves on Sunday 21 June afternoon at Kavya's Bakery. It uses Kavya's established all-days afternoon presence, sets the existing `visited-bakery` discovery flag and `bakery-talked-to-kavya` conversation flag only when absent, and adds no relationship system, job, purchase obligation or new customer. The previous ledger is superseded: **44/61 required entries are now recorded as runtime-connected; 17 remain** This is a ledger count, not a claim of full Chapter Two integration or manual playability.
 
 Verify game **#3756 passed** on exact head `354b3cf5b1b5814160223334dbe025538095090d`: **635/635 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3756](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52656077354).
 
@@ -73,7 +73,7 @@ PR #283 remains **open, draft and unmerged** on `avi/chapter-two-mainline-expans
 
 The exact selected-path route output from that run is **71,899 shortest / 71,978 representative / 72,092 longest** player-facing words across 61 required entries and seven major choices, under full-attendance/full-cast assumptions. The shortest path is **101 words below** the 72,000-word editorial floor. This is an editorial route estimate, not measured runtime or a typical-playthrough prediction. Do not pad mechanically.
 
-The screenplay has **63 top-level headings**: 61 required entries plus optional C2-41 and C2-63. The route matrix has **63 dated rows**: 61 required entries plus the C2-28 morning alternative and C2-41 alternate; C2-63 remains optional and unscheduled. Canonical chronology is Monday 15 June–Monday 6 July 2026.
+The screenplay has **63 top-level headings**: 61 required entries plus optional C2-41 and C2-63. The route matrix has **63 dated rows**: 61 required entries plus the C2-28 morning alternative and C2-41 alternate; C2-63 remains optional and unscheduled. Canonical V1 chronology is Monday 15 June–Sunday 28 June 2026, with C2-14 closing Monday 29 June.
 
 The C2-74 missed-C2-16 first-meeting recovery is author-only and excluded from the selected-path count. When Candy missed C2-16, Shankar introduces Basavaraj before Basavaraj's ordinary greeting; the already-met path retains the familiar greeting. The regression test checks this order without adding player-facing words or runtime flags.
 
@@ -262,7 +262,7 @@ The route counter now covers **61 required Chapter Two screenplay entries**, inc
 - Exclusions: 18 first-meeting recovery blocks / 1,037 author-only words; one C2-12 household-memory catalogue / 40 words; the C2-22 Candy-only presence fallback / 340 words; optional C2-04/C2-13/C2-41/C2-63 and C2-28 morning. Seven major choices remain.
 - This is a selected-path word-count estimate under full-attendance/full-cast assumptions, not measured runtime or proof that all screenplay entries are integrated into the current Android build. The exact committed counter logic was evaluated against the exact screenplay snapshot; GitHub CI and the Node test suite have not been run.
 
-The screenplay's date boundary is Monday 6 July. Runtime date-boundary integration remains with Mira for the later systems-integration phase; Avi has not modified Mira-owned runtime files.
+The screenplay's date boundary is Monday 29 June, after Sunday 28 June. Runtime date-boundary integration remains with Mira for the later systems-integration phase; Avi has not modified Mira-owned runtime files.
 
 
 ## Exact selected-route recount — 28 December 2026
@@ -294,7 +294,7 @@ This document reconciles the current Chapter Two master screenplay with the exis
 |---|---|---|
 | C2-01 — A place people use differently | Implemented shared-space opening | Main story anchor. Only residents already met and actually around may appear. |
 | C2-12 — A week on the ground | Implemented shared-space trial | Main story anchor after the opening route. Preserve all four outcomes; do not imply a trial result if the player missed it. |
-| C2-14 — The next week begins | Date-boundary close | Main story close after Sunday 5 July. First-person text and journal transition; no NPC event or extra time advance. C2-84 book-shelf callback only if Candy attended C2-84. |
+| C2-14 — The next week begins | Date-boundary close | Main story close after Sunday 28 June. First-person text and journal transition; no NPC event or extra time advance. C2-84 book-shelf callback only if Candy attended C2-84. |
 
 ### Existing optional runtime encounters
 
