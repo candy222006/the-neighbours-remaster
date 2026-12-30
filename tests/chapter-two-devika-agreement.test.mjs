@@ -121,7 +121,7 @@ test("C2-53 is a separate Tuesday-evening personal work-boundary scene", async (
   assert.equal(event.requiresCharacterPresence, true);
   assert.match(event.text, /I'm almost done/);
   assert.match(event.text, /should only take a minute/);
-  assert.match(event.text, /Aytu\\. Tomorrow is soon enough\\./);
+  assert.match(event.text, /Aytu\. Tomorrow is soon enough\./);
   assert.doesNotMatch(event.text, /shared-space agreement|maintenance rota|bench should move/i);
   assert.equal(event.choices.length, 1);
   assert.deepEqual(event.choices[0].effects, []);
