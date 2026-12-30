@@ -1,6 +1,6 @@
 # Chapter Two — The Shape of Ordinary Days
 
-**Status:** Expanded Chapter Two screenplay under story review; not locked canon and not yet integrated as a complete 61-entry runtime route. C2-20, C2-62, C2-78 and C2-84 are now connected to the runtime, with C2-14's date-boundary handoff and attendance-gated book callback. The other 54 required mainline entries and their route/attendance handling still require controlled runtime integration. PR #283 remains open, draft and unmerged. This branch makes no full-route runtime or APK claim.  
+**Status:** Expanded Chapter Two screenplay under story review; not locked canon and not yet integrated as a complete 61-entry runtime route. C2-15, C2-16, C2-17, C2-19, C2-20, C2-22, C2-23, C2-24, C2-25, C2-29, C2-36, C2-37, C2-48, C2-62, C2-78 and C2-84 are connected through their dedicated runtime events, alongside the existing C2-01, C2-12 and C2-14 anchors. The current ledger records 19 of 61 required mainline entries as connected; 42 still require controlled runtime integration. Chapter Two is not yet a complete runtime route. PR #283 remains open, draft and unmerged. This branch makes no full-route runtime or APK claim.  
 **Campaign window:** Monday 15 June–Monday 6 July 2026 (three weeks).  
 **Perspective:** First-person Candy POV.  
 **Primary thread:** Residents negotiate a practical, sustainable way to care for the shared square and green path.  
