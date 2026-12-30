@@ -76,7 +76,7 @@ test("C2-56 connects Ravi's established provision store without creating a purch
   assert.equal(get("TUESDAY", "EVENING", "provision", ["c2-56-complete"], 2), null);
   assert.equal(get("TUESDAY", "AFTERNOON", "provision", [], 2), null);
   assert.equal(get("WEDNESDAY", "EVENING", "provision", [], 2), null);
-  assert.equal(get("TUESDAY", "EVENING", "market", [], 2, null);
+  assert.equal(get("TUESDAY", "EVENING", "market", [], 2), null);
   assert.equal(get("TUESDAY", "EVENING", "provision", [], 3), null, "the 16 June scene must not reappear in Week 3");
 });
 
