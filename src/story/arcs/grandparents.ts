@@ -155,12 +155,14 @@ export function getAjjiChapterTwoEvent(
   ) return null;
 
   const plantHistory = has(flags, 'ajji-arc-3-complete')
-    ? 'The little market exchange is already behind her, but these are separate cuttings she has been tending at home.'
+    ? 'The market exchange has already happened, and the jasmine she kept for the veranda is still there. The cutting for the square is a different one.'
     : has(flags, 'ajji-arc-2-complete')
-      ? 'She has kept the exchange small, with no register and no timetable.'
+      ? 'She has already decided that the exchange should stay small and that people should take only what they can care for.'
       : has(flags, 'ajji-arc-1-complete')
-        ? 'She has already chosen which plants she wants to keep for herself.'
-        : 'She has been tending these cuttings on the veranda, waiting until each one is ready.';
+        ? has(flags, 'ajji-arc-own-plants')
+          ? 'She has kept a jasmine and a kitchen herb for herself before deciding what else she can share.'
+          : 'She has already chosen a few cuttings she is comfortable sharing.'
+        : 'She is still deciding which cuttings she can spare without emptying her own pots.';
 
   return scene(
     'c2-ajji-cuttings',
