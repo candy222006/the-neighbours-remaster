@@ -677,6 +677,9 @@ test("C2-17 introduces Meera only on the missed-introduction path and keeps cons
   assert.equal(unknown.requiresCharacterPresence, true);
   assert.match(unknown.text, /I’m Meera\. I take photographs for work/);
   assert.match(unknown.text, /Those are different questions/);
+  assert.match(unknown.text, /Sometimes I only know what I don’t want to lose/);
+  assert.match(unknown.text, /She lowers the camera again/);
+  assert.match(unknown.text, /Meera asks whether I think she should keep the camera in the same position/);
   assert.match(unknown.text, /The second image stays in her private working folder/);
   assert.ok(unknown.choices[0].effects.some(effect => effect.flag === "met-meera"));
 
