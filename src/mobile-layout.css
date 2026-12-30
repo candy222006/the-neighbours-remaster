@@ -631,3 +631,113 @@ button:focus-visible, select:focus-visible {
     max-height: 100%;
   }
 }
+
+
+/* Keep launcher navigation and device libraries compact on a landscape phone. */
+@media (orientation: landscape) and (max-height: 600px) {
+  .phone-card {
+    padding: max(6px, var(--phone-safe-top))
+      max(8px, var(--phone-safe-right))
+      max(6px, var(--phone-safe-bottom))
+      max(8px, var(--phone-safe-left));
+  }
+
+  .phone-card > header {
+    margin-bottom: 5px;
+    padding-bottom: 5px;
+  }
+
+  .phone-app-tabs {
+    display: flex;
+    gap: 5px;
+    margin: 0 0 5px;
+    padding-bottom: 2px;
+  }
+
+  .phone-app-tabs button {
+    flex: 0 0 auto;
+    min-height: 32px;
+    padding: 5px 9px;
+    font-size: 7px;
+    white-space: nowrap;
+  }
+
+  .phone-app-content {
+    padding: 2px 2px 4px;
+  }
+
+  .phone-home-app-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .phone-home-app {
+    min-height: 62px;
+    padding: 6px 4px;
+    gap: 3px;
+  }
+
+  .phone-home-app-icon {
+    width: 28px;
+    height: 28px;
+    font-size: 16px;
+  }
+
+  .phone-home-app small {
+    display: none;
+  }
+
+  .computer-shell {
+    padding: max(5px, var(--phone-safe-top))
+      max(8px, var(--phone-safe-right))
+      max(5px, var(--phone-safe-bottom))
+      max(8px, var(--phone-safe-left));
+  }
+
+  .computer-shell > header {
+    padding-bottom: 5px;
+  }
+
+  .computer-shell > header h2 {
+    margin: 2px 0;
+    font-size: 20px;
+  }
+
+  .computer-toolbar {
+    margin: 5px 0;
+    padding: 5px 8px;
+  }
+
+  .computer-desktop {
+    min-height: 0;
+    padding: 7px;
+    gap: 5px;
+    grid-auto-rows: minmax(48px, auto);
+  }
+
+  .computer-desktop-icon {
+    min-height: 48px;
+    padding: 5px 3px;
+    gap: 3px;
+  }
+
+  .computer-desktop-icon > strong {
+    width: 30px;
+    height: 30px;
+    font-size: 19px;
+  }
+
+  .computer-desktop-icon > span {
+    font-size: 7px;
+  }
+
+  .computer-desktop-icon > small {
+    display: none;
+  }
+
+  .computer-shell > footer {
+    min-height: 22px;
+    margin-top: 4px;
+    font-size: 7px;
+  }
+}
