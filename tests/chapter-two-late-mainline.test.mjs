@@ -3,7 +3,6 @@ import assert from 'node:assert/strict';
 import { readFile, writeFile } from 'node:fs/promises';
 import { spawnSync } from 'node:child_process';
 import ts from 'typescript';
-import ts from 'typescript';
 
 async function loadModule(path) {
   const source = await readFile(new URL('../' + path, import.meta.url), 'utf8');
