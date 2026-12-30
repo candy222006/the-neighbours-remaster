@@ -86,6 +86,34 @@ test("C2-56 connects Ravi's established provision store without creating a purch
   assert.equal(get("TUESDAY", "EVENING", "provision", [], 3), null, "the 16 June scene must not reappear in Week 3");
 });
 
+test("C2-60 requires Isha and Deepa's scheduled presence and preserves Isha's four-way authorship choice", async () => {
+  const world = await loadWorldModule();
+  const people = world.peopleAt("SATURDAY", "MORNING", "shetty-home", [], 19);
+  assert.ok(people.some(person => person.id === "isha-shetty" && person.status === "around"));
+  assert.ok(people.some(person => person.id === "deepa-shetty" && person.status === "around"));
+
+  const firstMeeting = youth.getIshaMainlineDesignEvent("SATURDAY", "MORNING", "shetty-home", [], 3);
+  assert.equal(firstMeeting.id, "c2-60-isha-coursework");
+  assert.equal(firstMeeting.character, "isha-shetty");
+  assert.equal(firstMeeting.completeFlag, "c2-60-complete");
+  assert.equal(firstMeeting.requiresCharacterPresence, true);
+  assert.equal(firstMeeting.advancesTime, false);
+  assert.equal(firstMeeting.choices.length, 4);
+  const expectedFlags = ["c2-60-first-impression", "c2-60-emotion", "c2-60-doorway", "c2-60-no-judgment"];
+  assert.deepEqual(firstMeeting.choices.map(choice => choice.effects[choice.effects.length - 1].flag), expectedFlags);
+  assert.ok(firstMeeting.choices.every(choice => choice.effects.some(effect => effect.flag === "met-isha")));
+  assert.ok(firstMeeting.choices.every(choice => choice.effects.some(effect => effect.flag === "met-deepa-shetty")));
+  assert.ok(firstMeeting.choices.every(choice => choice.response.includes("Deepa looks at the third version once more")));
+  assert.ok(firstMeeting.choices.every(choice => choice.effects.every(effect => !("chemistry" in (effect.changes ?? {})))));
+
+  const known = youth.getIshaMainlineDesignEvent("SATURDAY", "MORNING", "shetty-home", ["met-isha", "met-deepa-shetty"], 3);
+  assert.deepEqual(known.choices.map(choice => choice.effects[0].flag), expectedFlags);
+  assert.equal(youth.getIshaMainlineDesignEvent("SATURDAY", "MORNING", "shetty-home", ["c2-60-complete"], 3), null);
+  assert.equal(youth.getIshaMainlineDesignEvent("SATURDAY", "MORNING", "shetty-home", ["c2-60-missed"], 3), null);
+  assert.equal(youth.getIshaMainlineDesignEvent("FRIDAY", "MORNING", "shetty-home", [], 3), null);
+  assert.equal(youth.getIshaMainlineDesignEvent("SATURDAY", "MORNING", "shetty-home", [], 2), null);
+});
+
 test("C2-58 preserves all four Rohan invitation outcomes and completes the shared conversation", async () => {
   const world = await loadWorldModule();
   const people = world.peopleAt("SATURDAY", "EVENING", "nayak-home", [], 12);
