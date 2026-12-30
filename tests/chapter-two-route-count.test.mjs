@@ -177,7 +177,6 @@ test("late Chapter Two first-meeting priorities preserve existing event order", 
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const requiredRecoveryText = [
     "If Candy has not met Kiran because C2-44 and C2-20 were both missed",
-    "If Candy has not met Kiran because C2-44, C2-20 and C2-21 were all missed",
     "If Candy has not met Sandeep because C2-45 was missed",
     "If the existing `cafe-talked-to-nikhil` flag is absent, Nikhil introduces himself as the owner of Corner Café",
     "let the existing `kabir-first-meeting` event run first in this Saturday-afternoon window",
@@ -189,6 +188,7 @@ test("late Chapter Two first-meeting priorities preserve existing event order", 
   assert.ok(screenplay.includes("Once it sets `met-kabir`, C2-78 can follow in the same window"));
   assert.ok(screenplay.includes("Once it sets `met-tara`, C2-69 can follow in the same window"));
   assert.ok(screenplay.includes("Set the existing `met-kiran-shetty` flag and first-meeting memory."));
+  assert.ok(!sceneById(screenplay, "80").includes("**First-meeting recovery:**"), "C2-80 prerequisites already establish that Kiran is known.");
   assert.ok(screenplay.includes("If `cafe-talked-to-nikhil` is already present, omit the introduction and use the familiar greeting **NIKHIL:** Same table?"));
   assert.ok(!sceneById(screenplay, "78").includes("**First-meeting recovery:**"));
   assert.ok(!sceneById(screenplay, "69").includes("**First-meeting recovery:**"));
@@ -594,7 +594,7 @@ test("Chapter Two final-week windows respect established character availability"
   assert.ok(scene("69").includes("this Wednesday-afternoon window"));
   assert.ok(scene("72").includes("**Provisional window:** Thursday 25 June, evening."));
   assert.ok(scene("75").includes("**Provisional window:** Monday 22 June, morning."));
-  assert.ok(scene("80").includes("**Provisional window:** Monday 22 June, evening."));
+  assert.ok(scene("80").includes("**Provisional window:** Monday 29 June, evening, after the Friday 26 June report window."));
   assert.ok(scene("80").includes("c2-kiran-repair-complete"));
   assert.ok(scene("82").includes("**Provisional window:** Sunday 28 June, night, after the ordinary Sunday-evening household window."));
   assert.ok(scene("83").includes("**Provisional window:** Wednesday 24 June, evening."));
@@ -682,7 +682,7 @@ test("C2-28 relays Candy's observation without giving him decision authority", (
 });
 
 
-test("C2-63 remains unscheduled because every remaining Meera home evening is occupied", () => {
+test("C2-63 remains unscheduled because its remaining approved windows are reserved for the final close", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
   const scene = sceneById(screenplay, "63");
@@ -693,7 +693,8 @@ test("C2-63 remains unscheduled because every remaining Meera home evening is oc
     "C2-44 (Monday 22 June)",
     "C2-20 (Wednesday 24 June)",
     "C2-21 (Friday 26 June)",
-    "C2-80 or its higher-priority Kiran household event (Monday 22 June)",
+    "C2-80 (Monday 29 June, final close-day window)",
+    "C2-14 (Monday 29 June, date-boundary close)",
     "C2-83 or its higher-priority Meera prerequisite event (Wednesday 24 June)",
     "C2-81 (Friday 26 June)"
   ]) {
@@ -706,7 +707,8 @@ test("C2-63 remains unscheduled because every remaining Meera home evening is oc
     "C2-44 (22 June)",
     "C2-20 (24 June)",
     "C2-21 (26 June)",
-    "C2-80 or its higher-priority Kiran household event (Monday 22 June)",
+    "C2-80 (Monday 29 June, final close-day window)",
+    "C2-14 (Monday 29 June, date-boundary close)",
     "C2-83 or its higher-priority Meera prerequisite event (Wednesday 24 June)",
     "C2-81 (Friday 26 June)"
   ]) {
@@ -746,7 +748,8 @@ test("Chapter Two route matrix matches the screenplay chronology and closing sce
   assert.ok(sequence.includes("| Tue 23 Jun, morning | C2-74"));
   assert.ok(sequence.includes("| Tue 23 Jun, evening | C2-57"));
   assert.ok(sequence.includes("| Mon 29 Jun, date boundary | C2-14"));
-  assert.ok(sequence.indexOf("| Sun 28 Jun, night | C2-84") < sequence.indexOf("| Mon 29 Jun, date boundary | C2-14"));
+  assert.ok(sequence.indexOf("| Sun 28 Jun, night | C2-84") < sequence.indexOf("| Mon 29 Jun, evening | C2-80"));
+  assert.ok(sequence.indexOf("| Mon 29 Jun, evening | C2-80") < sequence.indexOf("| Mon 29 Jun, date boundary | C2-14"));
   assert.ok(screenplay.includes("The canonical two-week route is the dated 61-scene progression"));
   assert.ok(matrix.includes("The 63 dated rows represent 61 required scene IDs plus two optional/alternate entries"));
   assert.ok(screenplay.includes("The current Chapter Two screenplay has **61 required mainline entries**"));
@@ -972,10 +975,10 @@ test("C2-80 full-attendance count assumes its existing Shetty household prerequi
   const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
   const scene = sceneById(screenplay, "80");
   const closing = sceneById(screenplay, "14");
-  assert.ok(scene.includes("It may run only after the existing `c2-kiran-repair-complete` household event"));
-  assert.ok(scene.includes("if that higher-priority event is still pending, let it run and omit C2-80 and its C2-14 callback"));
+  assert.ok(scene.includes("It is available only when one of `c2-kiran-repair-complete`, `c2-44-complete`, `c2-20-complete` or `c2-21-complete` is present"));
+  assert.ok(scene.includes("If eligible, the C2-14 date-boundary close waits until C2-80 is completed or marked missed after Monday evening"));
   assert.ok(closing.includes("**C2-80 paving-report callback — include only if Candy attended C2-80; otherwise omit this paragraph:**"));
-  assert.ok(counter.includes("C2-80 is counted only on the full-attendance route where the existing c2-kiran-repair-complete household event was completed"));
+  assert.ok(counter.includes("C2-80 is counted only on the full-attendance route where c2-kiran-repair-complete, C2-44, C2-20 or C2-21 has completed"));
   assert.match(matrix, /C2-80.*c2-kiran-repair-complete/);
 });
 
@@ -1017,7 +1020,7 @@ test("full-attendance route assumptions disclose conditional prerequisites", () 
   assert.ok(counter.includes("all named eligible speakers in the C2-66 and C2-71 group paths are assumed known and naturally present"));
   assert.ok(counter.includes("First-meeting recovery alternatives are excluded because this selected route assumes the relevant acquaintance flags were established"));
   assert.ok(counter.includes("C2-83 is included only because C2-61 and its photo-essay completion are already present"));
-  assert.ok(counter.includes("c2-kiran-repair-complete household event was completed"));
+  assert.ok(counter.includes("c2-kiran-repair-complete, C2-44, C2-20 or C2-21 has completed"));
 });
 
 test("C2-23 and C2-36 cast notes account for their unnamed passer-by dialogue", () => {

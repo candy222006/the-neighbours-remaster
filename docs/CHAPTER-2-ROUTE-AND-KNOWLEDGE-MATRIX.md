@@ -6,7 +6,7 @@ This is a runtime-connection inventory, not a claim that all routes have passed 
 
 **C2-79 selected-path correction:** the current Sunday-morning schedule places Nikhil at Corner Café but places none of Ananya, Meera or Devika there. Runtime therefore offers the Nikhil-only café visit; the conditional three-neighbour exchange remains unreachable unless the existing schedule changes. No new schedule is added. The route counter excludes that unreachable dialogue. The Nikhil-only visit now has its own fuller café interaction; the named-neighbour exchange remains schedule-conditional.
 
-**Exact selected-path recount — source/test head `e82ce7458e00e5ff427023b97326e9193a48ffcc`:** **72,078 shortest / 72,157 representative / 72,271 longest** player-facing words across 61 required entries and seven major choices, under full-attendance/full-cast assumptions. The shortest clears the 72,000-word editorial floor by 78 words. At 240 WPM this is approximately 5 h 00 min / 5 h 00 min / 5 h 01 min. These are selected-path text estimates, not measured runtime or a typical-playthrough prediction.
+**Exact selected-path recount — source/test head `e82ce7458e00e5ff427023b97326e9193a48ffcc`:** **72,072 shortest / 72,151 representative / 72,265 longest** player-facing words across 61 required entries and seven major choices, under full-attendance/full-cast assumptions. The shortest clears the 72,000-word editorial floor by 78 words. At 240 WPM this is approximately 5 h 00 min / 5 h 00 min / 5 h 01 min. These are selected-path text estimates, not measured runtime or a typical-playthrough prediction.
 
 - C2-15, C2-16, C2-17, C2-19, C2-22, C2-23, C2-24, C2-25, C2-29, C2-32, C2-36 and C2-48 resolve through `getChapterTwoEarlyMainlineEvent`.
 - C2-37 resolves through `getChapterTwoTaraMainlineEvent`, after resident arcs and C2-13 callbacks. This preserves the order: unfinished Tara arc first, then the one-shot C2-13 callback, then the separate C2-37 mainline scene. C2-37 does not set `tara-arc-1-complete` and does not replace the optional Tara arc.
@@ -53,7 +53,7 @@ Verify game **#3756 passed** on exact head `354b3cf5b1b5814160223334dbe025538095
 - C2-62, **The house after the last light**, is available at the grandparents' home on Wednesday 24 June night only after C2-20 was attended. It records the book's move from the bag to the drawer and does not consume another time period. If C2-20 was missed, C2-62 is omitted rather than inventing the Kabir visit.
 - C2-78, **The stop on a separate card**, is scheduled at the Shetty home on Saturday 27 June afternoon. If C2-20 and the optional earlier introduction were missed, the existing Kabir first-meeting event runs first and preserves the same afternoon window; C2-78 then follows. Its earlier-scene callback appears only when C2-20 was attended. It closes the superseded Kabir arc-two stage on both paths.
 - C2-84, **The book on the shelf**, is the final scheduled mainline scene at the grandparents' home on Sunday 28 June night. It reads the C2-62 attended/missed book location and only includes the childhood-book callback when C2-62 completion is recorded. Completion records c2-84-complete and c2-84-book-shelved without advancing time.
-- C2-14 follows C2-84 when attended, or appears after the final-night window if C2-84 was missed. Its book-shelf callback is attendance-gated.
+- C2-14 appears on Monday 29 June. If C2-80 is eligible, it waits until the Monday-evening reply completes or is marked missed; otherwise it can close Monday morning. C2-80 and C2-84 callbacks are attendance-gated.
 - Verify game **#3618 passed** on exact source/test head `e53c3b525437818bda19a4ed191cd604e4e7318c`: **617/617 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3618](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52616230601).
 - Verify game **#3620 passed** on documentation head `8a70bedb93d684366b960a5f01f2da97cd7fdc79`: **617/617 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3620](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52616394846).
 - Seven of the 61 required mainline entries are now connected to the runtime. The other **54 remain screenplay-only**; this is not full Chapter Two route integration or a timed playthrough.
@@ -300,7 +300,7 @@ This document reconciles the current Chapter Two master screenplay with the exis
 |---|---|---|
 | C2-01 — A place people use differently | Implemented shared-space opening | Main story anchor. Only residents already met and actually around may appear. |
 | C2-12 — A week on the ground | Implemented shared-space trial | Main story anchor after the opening route. Preserve all four outcomes; do not imply a trial result if the player missed it. |
-| C2-14 — The next week begins | Date-boundary close | Main story close after Sunday 28 June. First-person text and journal transition; no NPC event or extra time advance. C2-84 book-shelf callback only if Candy attended C2-84. |
+| C2-14 — The next week begins | Date-boundary close | Main story close on Monday 29 June. If C2-80 is eligible, wait for its evening completion or missed marker; otherwise close in the morning. C2-80 and C2-84 callbacks are attendance-gated. The close itself adds no time advance. |
 
 ### Existing optional runtime encounters
 
@@ -370,7 +370,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Mon 22 Jun, morning | C2-75 | Grandparents' kitchen; Candy and Ajji | Quiet shared breakfast, not a chore or cooking tutorial. |
 | Mon 22 Jun, afternoon | C2-25 | Noticeboard; Candy | Written update carries Devika's revised wording and the availability note; absence is not consent. |
 | Mon 22 Jun, evening | C2-44 | Shetty home; Kiran | Distinguish observation, report and professional inspection. |
-| Mon 29 Jun, evening | C2-80 | Shetty home; Candy and Kiran | Follow-up to C2-21's Friday 26 June report, or to the earlier Kiran repair/boundary thread if C2-21 was missed. When eligible, C2-14 waits until C2-80 completes or is marked missed after the evening window. |
+
 | Tue 23 Jun, morning | C2-46 | Ananya's home; Ananya | Follow through on the client's room-use problem; an offscreen family call about a paper-bridge school project briefly interrupts, then a personal exchange lets Candy reflect on his own unsettled room without turning it into a design task. |
 | Tue 23 Jun, morning | C2-74 | Old Junction tea stall; Candy, Basavaraj and Shankar | Shankar's retired-conductor perspective; requires a one-off Shankar tea-stall presence window, not a recurring schedule. |
 | Tue 23 Jun, afternoon | C2-23 | Rain-affected route; Candy | Weather observation only; no repair diagnosis or emergency. |
@@ -409,7 +409,8 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Sun 28 Jun, evening | C2-71 | Town square; eligible known residents and Candy | Evening resident check-in after the first follow-through; no permanent decision. Use one of the four C2-28 outcomes only if Candy attended that review; if he missed it, resident-present paths describe the current temporary arrangement without assigning an outcome, while Candy-only remains visible-state only. One-off eligible resident presence, not a recurring meeting. |
 | Sun 28 Jun, night | C2-82 | Grandparents' veranda; Candy, Ajja and Ajji | Quiet family pause before the date boundary; no farewell or stay-length decision. |
 | Sun 28 Jun, night | C2-84 | Candy's room; Candy, Ajja and Ajji nearby | Candy moves the book from drawer to shelf; a small personal follow-through, not a stay-length decision. |
-| Mon 29 Jun, date boundary | C2-14 | First-person date-boundary transition | Close the two-week slice using only recorded knowledge and attendance-gated memories; the C2-66 callback branches on C2-28 attendance and resident presence, and the book-on-shelf callback appears only if C2-84 was attended. |
+| Mon 29 Jun, evening | C2-80 | Shetty home; Candy and Kiran | Follow-up to C2-21's Friday 26 June report, or to the earlier Kiran repair/boundary thread if C2-21 was missed. When eligible, C2-14 waits until C2-80 completes or is marked missed after the evening window. |
+| Mon 29 Jun, date boundary | C2-14 | First-person date-boundary transition | Close after C2-84 and any eligible C2-80 Monday-evening reply; C2-80, C2-84 and C2-66 callbacks are attendance-gated and use only recorded knowledge. |
 
 **Row-count note:** The 63 dated rows represent 61 required scene IDs plus two optional/alternate entries: the C2-28 morning observation segment and the C2-41 alternate. C2-28 afternoon is the required mainline segment.
 
@@ -555,7 +556,7 @@ C2-61 occurs Wednesday 17 June evening at Meera's home, within her established M
 
 ## C2-63 — Optional Meera photo-essay continuation
 
-C2-63 remains screenplay-only and excluded from the 61-entry mainline route count. It has **no approved Chapter Two window**: Meera's Monday/Wednesday/Friday home evenings have no free slot in the chapter. Required mainline scenes occupy 15–26 June: C2-29 (15 June), C2-61 (17 June), C2-48 (19 June), C2-44 (22 June), C2-20 (24 June) and C2-21 (26 June). The final-week windows are occupied by C2-44 (Monday 22 June), C2-83 or its higher-priority Meera prerequisite event (Wednesday 24 June), and C2-81 (Friday 26 June). C2-80 has moved to Monday 29 June evening, after C2-21's Friday report and before the C2-14 date-boundary close. If C2-80 is eligible, C2-14 waits for completion or the missed-scene marker; if no prerequisite exists, C2-14 may close Monday morning. Keep C2-63 unscheduled; do not displace a mainline scene, prerequisite event, higher-priority Meera arc or legacy C2-05.
+C2-63 remains screenplay-only and excluded from the 61-entry mainline route count. It has **no approved Chapter Two window**: Meera's Monday/Wednesday/Friday home evenings have no free slot in the chapter. Required mainline scenes occupy 15–26 June: C2-29 (15 June), C2-61 (17 June), C2-48 (19 June), C2-44 (22 June), C2-20 (24 June) and C2-21 (26 June). The final-week windows are occupied by C2-44 (Monday 22 June), C2-83 or its higher-priority Meera prerequisite event (Wednesday 24 June), and C2-81 (Friday 26 June). C2-80 (Monday 29 June, final close-day window) follows C2-21's Friday report and precedes C2-14 (Monday 29 June, date-boundary close). If C2-80 is eligible, C2-14 waits for completion or the missed-scene marker; if no prerequisite exists, C2-14 may close Monday morning. Keep C2-63 unscheduled; do not displace a mainline scene, prerequisite event, higher-priority Meera arc or legacy C2-05.
 
 
 ## Ananya client-room continuity bridge — C2-51 to C3-03 — 28 December 2026
@@ -637,7 +638,7 @@ Current selected-branch route estimates: **39,333 shortest / 39,657 representati
 | Scene / dependency | If attended or state exists | If missed / state absent |
 |---|---|---|
 | C2-01 / C2-12 resident presence | Include only residents whose met/presence conditions are valid; use only their dialogue. | No absent resident speaks or is credited with a view. A Candy-only observation remains possible where authored. |
-| C2-14 shared-space close | Use the completed C2-12 branch and the attended C2-28/C2-47 outcome callbacks only when Candy saw those scenes. The C2-66 callback requires C2-66 attendance and branches on whether C2-28 was attended and whether eligible residents were present. Include the C2-84 book-shelf callback only if its attendance flag is present. | Use no specific C2-28 or C2-47 outcome if either scene was missed; if C2-66 was attended after missing C2-28, recall only the continuing temporary arrangement and any current conversation actually heard. Omit the C2-84 shelf callback if C2-84 was missed. |
+| C2-14 shared-space close | Use the completed C2-12 branch and the attended C2-28/C2-47 outcome callbacks only when Candy saw those scenes. The C2-66 callback requires C2-66 attendance and branches on whether C2-28 was attended and whether eligible residents were present. Include the C2-84 book-shelf callback only if its attendance flag is present, and the C2-80 paving-report callback only if C2-80 was attended. | Use no specific C2-28 or C2-47 outcome if either scene was missed; if C2-66 was attended after missing C2-28, recall only the continuing temporary arrangement and any current conversation actually heard. Omit the C2-84 shelf callback if C2-84 was missed. |
 | C2-20 Kabir and Kiran | If the earlier Saturday-afternoon Kabir first meeting was completed, skip his introduction; if it was missed, C2-20 supplies it. C2-07 is a later optional bridge, not the first meeting. Kiran's C2-44 introduction is reused only if still needed. | No earlier Kabir/Kiran conversation is implied; their brief introductions occur before the model discussion. Runtime integration must keep this required recovery reachable when the earlier first meeting was missed. |
 | C2-42 Deepa | If the optional Deepa first meeting was completed, use the already-known greeting; otherwise C2-42 supplies the introduction and sets the existing `met-deepa-shetty` memory. | The mainline scene remains understandable without the optional meeting; no prior conversation is invented. |
 | C2-44 Kiran | If Kiran is not yet known, C2-44 supplies the introduction and sets the existing `met-kiran-shetty` memory. | C2-20 can still introduce Kiran if C2-44 was missed; C2-21 uses its neutral surface/cause explanation. |
@@ -1033,7 +1034,7 @@ Corrected the missed-C2-42 path so Deepa introduces herself by her own name befo
 ## C2-80 prerequisite verification — 29 December 2026
 
 - The existing Kiran household arc event `c2-kiran-repair` owns the `c2-kiran-repair-complete` flag and is scheduled at actual Monday/Wednesday/Friday-evening Shetty-home windows. C2-80 must not suppress it.
-- The full-attendance route estimate includes C2-80 only when that existing event has completed in an earlier available window. If it is still pending, the household event runs first and C2-80 plus its C2-14 callback are omitted.
+- The full-attendance route includes C2-80 when one of `c2-kiran-repair-complete`, `c2-44-complete`, `c2-20-complete` or `c2-21-complete` is present. Those prerequisites either complete or supersede the legacy repair event. If none is present, the legacy event retains priority and C2-80 plus its C2-14 callback are omitted.
 - The route matrix, parser assumptions and regression test now state this condition explicitly. Verify game #3291 passed on exact head `332c88d6b55d7ff8912d6bc67887c14fc264205a`: **594/594 tests**, story/relationship validation, TypeScript and production build succeeded.
 
 
@@ -1148,7 +1149,7 @@ C2-77 is available Friday 26 June morning at Ananya's home only when the existin
 
 ## C2-80 Kiran's paving-report reply runtime integration — 30 December 2026
 
-C2-80 is placed after the existing Shetty household resolver. It appears only after `c2-kiran-repair-complete` or an earlier C2-44/C2-20/C2-21 scene that already superseded that repair conversation. If the repair event is still pending, it retains priority and consumes the Monday-evening window; C2-80 and its callback are omitted. C2-21 attendance controls whether Kiran refers to the known photograph or supplies the minimal report context. The report is acknowledged only; no inspection, cause, repair or deadline is invented.
+C2-80 is available Monday 29 June evening only after one of `c2-kiran-repair-complete`, `c2-44-complete`, `c2-20-complete` or `c2-21-complete`. These prerequisites either complete or supersede the legacy Kiran repair event, so C2-80 does not suppress a still-pending household scene. C2-21 attendance controls whether Kiran refers to the known photograph or supplies the minimal report context. The C2-14 close waits for C2-80 completion or its missed marker when eligible. The report is acknowledged only; no inspection, cause, repair or deadline is invented.
 
 ## C2-81 Sandeep's delivery-route conversation runtime integration — 30 December 2026
 

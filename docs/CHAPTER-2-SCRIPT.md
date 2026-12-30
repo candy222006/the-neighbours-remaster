@@ -159,7 +159,7 @@ The dates below are intended anchors. During implementation, availability window
 | Mon 22 Jun, morning | C2-75 — The spoon in the kitchen | Candy and Ajji share breakfast company without turning it into a household duty. |
 | Mon 22 Jun, afternoon | C2-25 — The message for people who are busy | Noticeboard update includes Devika's revised wording and Kavitha/Sandeep's note; absence is not treated as consent. |
 | Mon 22 Jun, evening | C2-44 — A professional answer has edges | Kiran explains what observation, report and professional inspection do—and do not—mean. |
-| Mon 22 Jun, evening | C2-80 — The reply to the report | Kiran receives acknowledgement of the paving report; only after the existing Kiran repair event. |
+
 | Tue 23 Jun, morning | C2-46 — A room that has to be lived in | Ananya follows a client's reversible furniture adjustment, then shares a brief personal exchange with Candy about using his own room before rearranging it. |
 | Tue 23 Jun, morning | C2-74 — The people who wait | Shankar and Basavaraj discuss public space from the perspective of people who wait and travel. |
 | Tue 23 Jun, afternoon | C2-23 — The rain changes the route | Candy-only weather observation; no technical diagnosis or repair emergency. |
@@ -198,7 +198,8 @@ The dates below are intended anchors. During implementation, availability window
 | Sun 28 Jun, evening | C2-71 — What the trial leaves behind | Residents keep the current temporary arrangement proportionate; Candy's knowledge follows actual attendance. |
 | Sun 28 Jun, night | C2-82 — The evening that stays ordinary | Family pause without a farewell or a demand that Candy decide how long to stay. |
 | Sun 28 Jun, night | C2-84 — The book on the shelf | Candy gives an unfinished book a visible place without making a permanent move-in decision. |
-| Mon 29 Jun, date boundary | C2-14 — The next week begins | Date-boundary close after C2-84; no NPC event or second time cost. |
+| Mon 29 Jun, evening | C2-80 — The reply to the report | Kiran follows up on Friday's report; if C2-21 was missed, earlier Kiran context supplies the fallback. C2-14 waits when eligible. |
+| Mon 29 Jun, date boundary | C2-14 — The next week begins | Date-boundary close after C2-84 and any eligible C2-80 reply; the close itself adds no time cost. |
 
 **Optional alternate route:** C2-41 is a Sunday-morning Shetty-home scene with Deepa and Kabir. It is an alternative to the green-path morning segment of C2-28, not an extra mandatory stop. The Sunday-afternoon C2-28 segment remains independently available after either morning choice.
 
@@ -4480,7 +4481,7 @@ She closes the folder. Her personal project has a direction, but it remains hers
 ## C2-63 — The space between the prints
 
 **Status:** Archived optional source material; not a separate Chapter Two encounter or part of the normal-route word target. The bus-shelter sequencing and provisional *Between showers* working-title beat has been selectively integrated into C2-61. Do not schedule or implement C2-63 as a second visit without a new window and duplication review.  
-**Candidate window:** No approved Chapter Two window. Meera's established home availability is Monday/Wednesday/Friday evenings. No free home evening remains in the chapter: the required mainline windows are C2-29 (Monday 15 June), C2-61 (Wednesday 17 June), C2-48 (Friday 19 June), C2-44 (Monday 22 June), C2-20 (Wednesday 24 June) and C2-21 (Friday 26 June); the final-week windows are occupied by C2-80 or its higher-priority Kiran household event (Monday 22 June), C2-83 or its higher-priority Meera prerequisite event (Wednesday 24 June), and C2-81 (Friday 26 June). Keep C2-63 optional, screenplay-only and unscheduled; do not displace a mainline scene, prerequisite event or higher-priority Meera arc.  
+**Candidate window:** No approved Chapter Two window. Meera's established home availability is Monday/Wednesday/Friday evenings. No free home evening remains in the chapter: the required mainline windows are C2-29 (Monday 15 June), C2-61 (Wednesday 17 June), C2-48 (Friday 19 June), C2-44 (Monday 22 June), C2-20 (Wednesday 24 June) and C2-21 (Friday 26 June); C2-83 or its higher-priority Meera prerequisite event (Wednesday 24 June) and C2-81 (Friday 26 June) occupy their established windows. The final close-day window is reserved for C2-80 (Monday 29 June, final close-day window) and C2-14 (Monday 29 June, date-boundary close); it is not an extra Meera home-scene slot. Keep C2-63 optional, screenplay-only and unscheduled; do not displace a mainline scene, prerequisite event or higher-priority Meera arc.  
 **Cast:** Meera; Candy.  
 **Role:** Give Meera's independent monsoon photo essay a second, concrete step. She moves from collecting images to making an editorial selection, while discovering that the sequence is about the choices people make around a pause—not simply what happens after rain. This is separate from her freelance work and the shared-square record.
 
@@ -4687,7 +4688,7 @@ C2-57 includes exactly one recorded prologue-motivation dialogue callback when t
 
 The first-meeting/callback contracts remain: C2-17 introduces Meera if earlier introductions were missed; C2-28 reuses that introduction; C2-47 supplies the final Meera recovery and one C2-17 consent recap plus one C2-49/Isha callback. C2-58 introduces Rohan if needed and C2-26 reuses that introduction with only the matching invitation callback. C2-48 introduces Tara if needed and C2-37 reuses it with one recap. C2-49 introduces Isha if needed and C2-60 reuses it; the C2-22 callback appears only if Isha actually spoke with Candy. C2-21 uses one C2-44 callback. C2-07 is a later optional Kabir callback, not his first meeting; if the earlier first meeting was missed, required C2-20 supplies the introduction. C2-14 distinguishes missing the later C2-12 trial from missing the entire shared-space thread.
 
-The exact selected-path count confirmed by Verify game #3564 is **71,899 shortest / 71,978 representative / 72,092 longest** player-facing words across 61 required entries and seven major choices under full-attendance/full-cast assumptions. The shortest route is 101 words below the 72,000-word editorial floor; no mechanical padding was added. This is an editorial route estimate, not measured runtime.
+The exact selected-path count confirmed by the current route counter is **72,072 shortest / 72,151 representative / 72,265 longest** player-facing words across 61 required entries and seven major choices under full-attendance/full-cast assumptions. The shortest route clears the 72,000-word editorial floor by 72 words; no mechanical padding was added. This is an editorial route estimate, not measured runtime.
 
 ## Runtime-anchor screenplay expansions
 
@@ -6991,7 +6992,7 @@ The distinction is small, but it feels honest. I can be comfortable here without
 
 ## C2-14 — The next week begins
 
-**Provisional window:** Monday 29 June, date-boundary transition after Sunday 28 June and C2-84.  
+**Provisional window:** Monday 29 June, date-boundary transition after Sunday 28 June and C2-84; after C2-80's evening reply when that scene is eligible.  
 **Location:** Candy's room and the grandparents' home.  
 **Cast:** Candy; no NPC event is required.  
 **Mainline role:** Close the two-week slice without manufacturing a finale. The date changes, but the neighbourhood continues. Candy carries forward what he actually experienced and leaves the decisions he did not witness with the people who made them.
@@ -7166,4 +7167,4 @@ I put the phone down before the conversation turns into another round of teasing
 
 This is a single closing acknowledgement, not a branching decision or an additional major player choice. It completes Chapter Two without awarding a relationship change or implying that every optional encounter happened.
 
-**Continuity:** C2-14 is a date-boundary transition that occurs once the world moves beyond Sunday 28 June 2026. It does not consume another daily period. The shared-space reflection must follow the flags actually recorded. The C2-66 callback requires actual C2-66 attendance and uses the matching C2-28 attended/missed version; do not claim Candy heard resident discussion when no eligible resident was present. The C2-84 book-shelf callback appears only when C2-84 attendance is recorded; if Candy missed C2-84, omit that paragraph and do not claim the book was moved onto the shelf. Personal callbacks for Meera, Devika and Ananya appear only when the relevant acquaintance and arc flags are present. Do not claim Candy attended an optional scene or witnessed an outcome that was not recorded.
+**Continuity:** C2-14 is the date-boundary transition on Monday 29 June. If any existing C2-80 prerequisite is present, wait for C2-80 to complete or be marked missed after the Monday evening window; if no prerequisite exists, the close can appear Monday morning. The close itself does not consume another daily period. The shared-space reflection must follow the flags actually recorded. The C2-66 callback requires actual C2-66 attendance and uses the matching C2-28 attended/missed version; do not claim Candy heard resident discussion when no eligible resident was present. The C2-84 book-shelf callback appears only when C2-84 attendance is recorded; if Candy missed C2-84, omit that paragraph and do not claim the book was moved onto the shelf. Personal callbacks for Meera, Devika and Ananya appear only when the relevant acquaintance and arc flags are present. Do not claim Candy attended an optional scene or witnessed an outcome that was not recorded.

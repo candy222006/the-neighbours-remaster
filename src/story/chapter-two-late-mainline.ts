@@ -266,7 +266,7 @@ export function getChapterTwoAnanyaBridgeFollowThroughEvent(
 
 
 
-/** C2-80 is the Monday-evening follow-through to the earlier Kiran repair/report thread. C2-21 is a separate later report. */
+/** C2-80 is the Monday 29 June follow-through to C2-21's Friday report, with context recovery if C2-21 was missed. */
 export function getChapterTwoKiranReportReplyEvent(
   day: string, period: string, locationId: string, flags: string[],
   week: number
