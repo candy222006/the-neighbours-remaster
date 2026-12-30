@@ -1,6 +1,6 @@
 ## Latest runtime crosswalk — twenty-six additional Chapter Two scenes — 30 December 2026
 
-The following numbered screenplay entries are now connected to scheduled runtime events: **C2-15, C2-16, C2-17, C2-19, C2-21, C2-22, C2-23, C2-24, C2-25, C2-26, C2-28, C2-29, C2-32, C2-36, C2-37, C2-42, C2-43, C2-44, C2-45, C2-46, C2-47, C2-48, C2-51, C2-53 and C2-54**.
+The following numbered screenplay entries are now connected to scheduled runtime events: **C2-15, C2-16, C2-17, C2-19, C2-21, C2-22, C2-23, C2-24, C2-25, C2-26, C2-28, C2-29, C2-32, C2-36, C2-37, C2-42, C2-43, C2-44, C2-45, C2-46, C2-47, C2-48, C2-51, C2-53, C2-54, C2-55 and C2-56**.
 
 - C2-15, C2-16, C2-17, C2-19, C2-22, C2-23, C2-24, C2-25, C2-29, C2-32, C2-36 and C2-48 resolve through `getChapterTwoEarlyMainlineEvent`.
 - C2-37 resolves through `getChapterTwoTaraMainlineEvent`, after resident arcs and C2-13 callbacks. This preserves the order: unfinished Tara arc first, then the one-shot C2-13 callback, then the separate C2-37 mainline scene. C2-37 does not set `tara-arc-1-complete` and does not replace the optional Tara arc.
@@ -9,11 +9,13 @@ The following numbered screenplay entries are now connected to scheduled runtime
 - C2-22 selects one C2-43 wording callback from the recorded Devika flags. It does not invent a maintenance contact route; Isha is not scheduled at the noticeboard in this window.
 - C2-23 is a Candy-only Tuesday-afternoon green-path observation on the deterministic rain day. It records temporary route conditions only and creates no diagnosis, repair, safety or bench decision.
 - C2-32 resolves on Sunday 28 June evening at the grandparents' home. Ajja and Ajji are both present on their existing schedules; the scene is a single family conversation with no new chore or relationship effect.
+- C2-55 resolves on Wednesday 24 June afternoon at the lake, when Ajja is present on his established schedule. The Wednesday slot avoids the Friday-afternoon Ajja personal-arc event, which otherwise would be suppressed by the earlier Chapter Two mainline resolver. It is presence-gated and does not advance time or add a relationship effect.
+- C2-56 resolves Tuesday 16 June evening at Ravi Stores in world week two (15–21 June). It sets only the existing `visited-provision` discovery flag if absent and creates no purchase obligation.
 - C2-53 resolves through `getDevikaPersonalWorkBoundaryEvent` on Tuesday 23 June evening at Devika's home. It requires `met-devika` and her scheduled presence, uses the full personal work-boundary screenplay, and creates no relationship effect, client NPC or professional task. The legacy agreement/exception follow-ups remain separate and cannot occupy this Tuesday window.
 - C2-16 uses Basavaraj's existing tea-stall presence; no new character relationship record is introduced.
 - C2-24 keeps children unnamed; C2-25 does not turn absence into consent; C2-29 requires Ajji's presence; C2-36 does not assign Candy a volunteer or observer role.
 
-C2-54 resolves on Sunday 21 June afternoon at Kavya's Bakery. It uses Kavya's established all-days afternoon presence, sets the existing `visited-bakery` discovery flag and `bakery-talked-to-kavya` conversation flag only when absent, and adds no relationship system, job, purchase obligation or new customer. The previous ledger is superseded: **34/61 required entries are now recorded as runtime-connected; 27 remain**. This is a ledger count, not a claim of full Chapter Two integration or manual playability.
+C2-54 resolves on Sunday 21 June afternoon at Kavya's Bakery. It uses Kavya's established all-days afternoon presence, sets the existing `visited-bakery` discovery flag and `bakery-talked-to-kavya` conversation flag only when absent, and adds no relationship system, job, purchase obligation or new customer. The previous ledger is superseded: **35/61 required entries are now recorded as runtime-connected; 26 remain**. This is a ledger count, not a claim of full Chapter Two integration or manual playability.
 
 Verify game **#3756 passed** on exact head `354b3cf5b1b5814160223334dbe025538095090d`: **635/635 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3756](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52656077354).
 
@@ -474,7 +476,7 @@ The scene windows were checked against the current resident schedule in `src/wor
 - C2-51: Ananya is at the market Thursday morning.
 - C2-52: Nikhil is serving customers at Corner Café Wednesday afternoon.
 - C2-54: Kavya is at the bakery Sunday afternoon.
-- C2-55: Ajja's lake walk is scheduled Friday afternoon. The screenplay now describes afternoon light and no longer calls it a morning walk.
+- C2-55: Ajja's lake walk is scheduled Wednesday 24 June afternoon, preserving his established Monday/Wednesday/Friday lake routine while leaving the Friday-afternoon personal-arc event available.
 - C2-56: Ravi Stores is available for a visit Tuesday evening. C2-57 is an evening phone call with Lakshmi and Nandini; it has no local character-schedule dependency.
 - C2-01 and C2-12: Ananya, Meera and Devika have Saturday-afternoon square availability; the scene still admits only residents Candy has met and who are actually around.
 - C2-28 morning: Meera is at the green path Sunday morning. C2-41 alternate: Deepa and Kabir are at the Shetty home Sunday morning. C2-32: Ajja and Ajji are at home Sunday evening.
