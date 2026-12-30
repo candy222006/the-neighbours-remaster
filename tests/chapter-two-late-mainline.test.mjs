@@ -87,7 +87,7 @@ test('C2-64 and C2-68 are integrated into free-roam with attendance-gated close 
   assert.match(main, /getChapterTwoLaneWithoutLightsEvent/);
   assert.match(main, /getChapterTwoIshaVersionEvent/);
   assert.match(main, /openPersonalActivity\(chapterTwoLaneWithoutLights, false\)/);
-  assert.match(main, /openPersonalActivity\(chapterTwoIshaVersion, true\)/);
+  assert.match(main, /openPersonalActivity\(chapterTwoIshaVersion, false\)/);
   assert.match(main, /c2-64-missed/);
   assert.match(main, /c2-68-missed/);
   assert.match(close, /c2-64-complete/);
@@ -113,7 +113,7 @@ test('C2-72 is wired independently and only its attended path reaches the C2-14 
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   const close = await readFile(new URL('../src/story/chapter-two-close.ts', import.meta.url), 'utf8');
   assert.match(main, /getChapterTwoAppaCallEvent/);
-  assert.match(main, /openPersonalActivity\(chapterTwoAppaCall, true\)/);
+  assert.match(main, /openPersonalActivity\(chapterTwoAppaCall, false\)/);
   assert.match(main, /c2-72-missed/);
   assert.match(close, /c2-72-complete/);
 });
@@ -185,7 +185,7 @@ test('C2-73 is exposed by the daily story UI, missed after its evening, and reca
   const close = await readFile(new URL('../src/story/chapter-two-close.ts', import.meta.url), 'utf8');
   assert.match(main, /getChapterTwoNandiniSampleLessonEvent/);
   assert.match(main, /c2-73-missed/);
-  assert.match(main, /openPersonalActivity\(chapterTwoNandiniSampleLesson\)/);
+  assert.match(main, /openPersonalActivity\(chapterTwoNandiniSampleLesson, false\)/);
   assert.match(close, /c2-73-complete/);
 });
 
@@ -559,7 +559,7 @@ test('C2-75 is wired as Ajji’s one-time Monday-morning breakfast moment', asyn
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   const close = await readFile(new URL('../src/story/chapter-two-close.ts', import.meta.url), 'utf8');
   assert.match(main, /getChapterTwoAjjiKitchenMomentEvent/);
-  assert.match(main, /openPersonalActivity\(chapterTwoAjjiKitchenMoment\)/);
+  assert.match(main, /openPersonalActivity\(chapterTwoAjjiKitchenMoment, false\)/);
   assert.match(main, /c2-75-missed/);
   assert.match(close, /c2-75-complete/);
 });
