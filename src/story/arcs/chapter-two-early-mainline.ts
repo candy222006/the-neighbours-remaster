@@ -35,6 +35,67 @@ export function getChapterTwoEarlyMainlineEvent(
 
 
 
+
+
+  if (week === 2 && day === 'THURSDAY' && period === 'MORNING' && locationId === 'market' && !has(flags, 'c2-51-complete') && !has(flags, 'chapter-two-complete')) {
+    const opening = has(flags, 'met-ananya')
+      ? ''
+      : 'Ananya glances up. “You must be Srinivasa uncle’s grandson. I’m Ananya. We have crossed paths, but I do not think we have actually spoken.” I introduce myself.';
+    const introductionEffects: CharacterArcEvent['choices'][number]['effects'] = has(flags, 'met-ananya')
+      ? []
+      : [{
+          character: 'ananya',
+          changes: { familiarity: 1, respect: 1 },
+          memory: 'Candy met Ananya at the morning market and heard how she tests a client’s room request against the way people actually use the space.',
+          flag: 'met-ananya'
+        }];
+    return {
+      id: 'c2-51-ananya-market-brief',
+      character: 'ananya',
+      speaker: 'Narration',
+      title: 'The sample in the daylight',
+      locationId: 'market',
+      completeFlag: 'c2-51-complete',
+      requiresCharacterPresence: true,
+      text: [
+        opening,
+        "I notice Ananya near the edge of the market, standing just beyond the shade of a fabric awning. A cloth shopping bag hangs from one hand; in the other she holds a flat envelope with two sample cards resting on top.",
+        "She holds one card against the daylight, then moves it beneath the awning.",
+        "“Ayyo, this is a ridiculous place to compare these.”",
+        "She says it is also the best light she has had all morning. The warmer sample looks pale in the sun and richer in the shade. The cooler one appears crisp against the white envelope, but makes the wooden cabinet in her phone photograph look darker.",
+        "I ask what she is choosing.",
+        "The client wants a room to feel quieter. Several people use it at different times: one reads there, another takes calls, and the family sits together in the evening. They first asked for a new colour scheme, but Ananya realised that the room's noise was not only visual. People cross through the middle whenever someone needs to reach the window.",
+        "“They asked me to make it calmer. I could give them a softer colour and still leave the room annoying to use.”",
+        "She says the samples matter, but they cannot settle the brief by themselves. The client likes the warmer one in a photograph. Ananya wants to understand what they like about it before deciding whether that warmth belongs on the walls, in the lighting or somewhere else.",
+        "“A sample card is a question. It isn't the answer.”",
+        "She has asked to see the room when it feels most crowded. She wants to observe where people sit, when they move, and whether anyone has to shift furniture before using the space. The client had suggested replacing a table because it looked too large. On an earlier visit, Ananya noticed that the chairs were pushed close to the wall; pulling them out sent them into the walking route. Moving the chairs might solve more than buying a smaller table.",
+        "“I don't want to sell someone a new table when moving the old one might be enough.”",
+        "A vendor calls to ask whether she wants another bag. Ananya folds the samples into their sleeves and buys a small amount of vegetables. She thanks him and steps aside for the next customer.",
+        "She tells me the client initially described the room as \"too busy\". That phrase could mean too many colours, too many objects, too much movement or simply that nobody has a comfortable place to sit. Ananya had sent a few questions before choosing any materials. The answers changed the direction of the work.",
+        "The client had assumed the table was the problem because it was the largest object in the room. But when Ananya asked which part of the day felt most difficult, the answer was the evening, when two people wanted to talk and another needed to pass through to the window. The table was not necessarily too large. Its position and the chair route were making the room feel crowded.",
+        "“If I replace the table, I might spend their money and leave the actual problem where it was.”",
+        "She says the next visit will be about testing the room's use before recommending a purchase. She can bring the warmer sample and a second lighting reference, but she wants to see the room at the hour the family described. A colour that feels calm in the morning may look dull beneath the evening light. A chair that appears small in a photograph may still block the route when someone pulls it out.",
+        "I ask whether clients usually know how to explain what they want.",
+        "“Sometimes. Sometimes they know exactly what bothers them but use the wrong word for it. That's not their fault. It's my job to ask enough questions before I start solving the wrong problem.”",
+        "She tells me about a client who asked for a \"minimal\" room but later explained that they did not want to lose the objects they had collected over years. They wanted less visual clutter, not an empty room. Ananya had to understand what mattered to them before deciding what could move.",
+        "She says that is why she keeps asking people to show her how they use a room. A design can look elegant and still make someone feel they have to ask permission to sit down, move a chair or leave a book where they can find it.",
+        "“The room belongs to the people living in it. I'm there to make it work better for them, not make them live inside my photograph.”",
+        "She puts the sample cards away. The warmer one remains a possibility, not a decision. She will compare them in the actual room and explain the trade-off before recommending anything.",
+        "Her phone lights up with a reminder for the next call. She checks it, then slips the envelope into her bag. The market is busy around us, and she has not turned the conversation into a client consultation. She has simply let me see how she thinks when a brief sounds simple but the answer may be somewhere else.",
+        "“You ask more questions than you give answers.”",
+        "“That's usually cheaper for the client.”",
+        "She smiles and slips the samples into the side pocket of her bag, separate from the vegetables. The room remains unchanged for now; she has a clearer question for the next visit, not a decision she needs to make in the market.",
+        "She checks the time and looks at the shopping bag.",
+        "“I have to get these home before I forget what I bought. Then I have a client call. A glamorous life.”",
+        "She says it with a smile, not as a complaint. Her work and household routine are travelling together this morning, and neither needs to become Candy's responsibility.",
+        "Before leaving, she asks whether I have started noticing how people arrange the rooms and spaces they use. I say I am beginning to notice that the same place can feel different depending on what someone is trying to do.",
+        "“That's a good place to start. Just don't assume you know the answer because you've noticed one thing.”",
+        "She heads towards the lane with the groceries and the envelope held separately. The client will decide what belongs in the room. Ananya's work is to make sure the choice responds to how the room is actually lived in."
+      ].filter(Boolean).join('\\n\\n'),
+      choices: continuation('Ananya keeps the client’s decision with the client. Her work is to understand the room before recommending what belongs in it.', introductionEffects)
+    };
+  }
+
   if (week === 2 && day === 'SUNDAY' && period === 'MORNING' && locationId === 'nayak-home' && !has(flags, 'c2-45-complete') && !has(flags, 'chapter-two-complete')) {
     const kavithaKnown = (relationships['kavitha-nayak']?.familiarity ?? 0) > 0;
     const sandeepKnown = (relationships['sandeep-nayak']?.familiarity ?? 0) > 0;
