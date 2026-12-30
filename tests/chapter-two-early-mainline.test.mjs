@@ -121,7 +121,7 @@ test("C2-55 connects Ajja's Wednesday lake walk without blocking his Friday arc"
   const people = world.peopleAt("WEDNESDAY", "AFTERNOON", "lake", [], 16);
   assert.ok(people.some(person => person.id === "ajja" && person.status === "around"));
 
-  const event = get("WEDNESDAY", "AFTERNOON", "lake", [], 2);
+  const event = get("WEDNESDAY", "AFTERNOON", "lake", [], 3);
   assert.equal(event.id, "c2-55-ajjas-lake-walk");
   assert.equal(event.character, "ajja");
   assert.equal(event.locationId, "lake");
@@ -133,9 +133,9 @@ test("C2-55 connects Ajja's Wednesday lake walk without blocking his Friday arc"
   assert.match(event.text, /I wouldn't go looking for them/);
   assert.equal(event.choices.length, 1);
   assert.deepEqual(event.choices[0].effects, []);
-  assert.equal(get("WEDNESDAY", "AFTERNOON", "lake", ["c2-55-complete"], 2), null);
+  assert.equal(get("WEDNESDAY", "AFTERNOON", "lake", ["c2-55-complete"], 3), null);
   assert.equal(get("FRIDAY", "AFTERNOON", "lake", [], 2), null, "the original Friday slot stays available to Ajja's existing arc");
-  assert.equal(get("WEDNESDAY", "AFTERNOON", "lake", [], 3), null);
+  assert.equal(get("WEDNESDAY", "AFTERNOON", "lake", [], 2), null);
 });
 
 test("C2-54 connects Kavya's Sunday bakery scene and records only existing discovery/conversation flags", async () => {
