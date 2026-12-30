@@ -100,7 +100,8 @@ export function getKabirMainlineEvent(
     period === 'AFTERNOON' &&
     locationId === 'shetty-home' &&
     has(flags, 'met-kabir') &&
-    !has(flags, 'c2-78-complete')
+    !has(flags, 'c2-78-complete') &&
+    !has(flags, 'chapter-two-complete')
   ) {
     const earlierContext = has(flags, 'c2-20-complete')
       ? 'He remembers the earlier question about keeping the bus turn open.'

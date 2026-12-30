@@ -399,7 +399,8 @@ export function getMeeraArcEvent(
   }
 
   if (!has('meera-arc-2-complete')) {
-    if (!atTea) return null;
+    // C2-47 owns the Chapter Two consent decision; do not replay the legacy tea-stall prompt.
+    if (week >= 2 || !atTea) return null;
     const callback = has('meera-arc-location-help')
       ? 'She has added two places from the route I suggested and shows me how the changing light altered the same wall.'
       : has('meera-arc-artistic-interest')

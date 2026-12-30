@@ -23,6 +23,11 @@ export function getCharacterArcEvent(
   relationships: CharacterRelationships,
   week = 1
 ): CharacterArcEvent | null {
+  const grandparentEvent = getGrandparentCharacterArcEvent(day, period, locationId, flags, week);
+  if (grandparentEvent) return grandparentEvent;
+  const earlyMainlineEvent = getChapterTwoEarlyMainlineEvent(day, period, locationId, flags, week, relationships);
+  if (earlyMainlineEvent?.id === 'c2-46-ananya-room-followup') return earlyMainlineEvent;
+
   return getAnanyaArcEvent(day, period, locationId, flags, relationships.ananya, week)
     ?? getMeeraMainlineConsentEvent(day, period, locationId, flags, week)
     ?? getMeeraFreelanceScopeEvent(day, period, locationId, flags, week)
@@ -33,8 +38,7 @@ export function getCharacterArcEvent(
     ?? getMeeraRomanceEvent(day, period, locationId, flags, week)
     ?? getMeeraIntimateEvent(day, period, locationId, flags, week)
     ?? getDevikaArcEvent(day, period, locationId, flags, relationships.devika, week)
-    ?? getGrandparentCharacterArcEvent(day, period, locationId, flags, week)
-    ?? getChapterTwoEarlyMainlineEvent(day, period, locationId, flags, week, relationships)
+    ?? earlyMainlineEvent
     ?? getDevikaMainlineEvent(day, period, locationId, flags, week)
     ?? getDevikaPersonalWorkBoundaryEvent(day, period, locationId, flags, week)
     ?? getDevikaChapterTwoEvent(day, period, locationId, flags, week)
