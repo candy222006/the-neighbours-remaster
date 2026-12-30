@@ -497,6 +497,20 @@ export function getChapterTwoEarlyMainlineEvent(
 
 
 
+
+
+
+  return null;
+}
+
+
+export function getChapterTwoTaraMainlineEvent(
+  day: WorldDay,
+  period: WorldPeriod,
+  locationId: LocationId,
+  flags: string[],
+  week: number
+): CharacterArcEvent | null {
   if (week === 3 && day === 'SATURDAY' && period === 'EVENING' && locationId === 'square' && !has(flags, 'c2-37-complete')) {
     const firstMeeting = !has(flags, 'met-tara');
     const opening = firstMeeting
@@ -555,7 +569,5 @@ export function getChapterTwoEarlyMainlineEvent(
       choices: continuation('Tara keeps the rehearsal decision with her group. The trial observation remains limited, and neither becomes a permanent answer.', meetingEffects)
     };
   }
-
-
   return null;
 }
