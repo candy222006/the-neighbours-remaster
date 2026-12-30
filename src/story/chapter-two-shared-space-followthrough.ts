@@ -19,7 +19,7 @@ const residentLines: Record<EligibleResident, string> = {
 
 function c228Outcome(flags: string[]): string {
   if (has(flags, 'c2-28-bench-moved')) {
-    return 'The bench has shifted by a small amount, enough to open the turn near the entrance. A faint chalk mark remains beside its earlier position. The seat catches less shade at this hour, and the residents have not decided whether that trade-off is worth keeping.';
+    return 'The bench has shifted by a small amount, enough to open the turn near the entrance. A faint chalk mark remains beside its earlier position. The seat catches less shade at this hour; the arrangement remains temporary.';
   }
   if (has(flags, 'c2-28-notice-improved')) {
     return 'The bench has not moved. A second copy of the temporary notice is positioned where someone approaching from the green path can read it without stepping into the walking line. The wording still describes a trial, not a permanent decision.';
@@ -37,7 +37,7 @@ function buildText(flags: string[], residents: EligibleResident[]): string {
   const attendedC228 = has(flags, 'c2-28-complete');
   const opening = 'The square is familiar, but I take a moment to notice how the temporary arrangement is being used today. The noticeboard is still near the entrance, the tree throws shade across the open patch, and the bench is still the same bench. I cannot tell from the arrangement alone what the residents discussed or whether they decided to change anything.';
   const outcome = attendedC228
-    ? 'The residents considered the one observation passed on after my visit alongside the notes they were already comparing. It was one view, not an instruction; they chose only a limited next step. ' + c228Outcome(flags)
+    ? 'I remember offering one observation during my earlier visit. It was one view, not an instruction. I cannot tell from the arrangement alone how the residents weighed it. ' + c228Outcome(flags)
     : 'I missed the earlier review. The temporary arrangement from the original trial is still in use, but I do not assign it a new outcome or pretend I heard a discussion that I missed.';
   const ordinaryUse = 'I walk through the square once, then return by the other side. A person crosses with a shopping bag. Someone sits beneath the tree, looking towards the road. A child slows near the open patch, then continues after an adult calls from the path. Nobody is repeating a movement for the sake of a test. A woman arrives with a cloth bag, pauses near the bench and sits for a minute before continuing towards the market lane. A little later, someone approaches the noticeboard from the green path, reads the temporary note and continues without entering the square.';
   const limits = 'The arrangement works in these moments, but one afternoon cannot answer every question. The residents have not agreed who would pay for a permanent change, whether the bench should stay in one position through another season or what should happen if a different concern appears. Those questions are not hidden; they are simply not part of this small follow-through. A temporary arrangement can be useful without becoming a promise to keep it forever. The square has ordinary users who were not part of the discussion, and their needs may change from one day to the next.';

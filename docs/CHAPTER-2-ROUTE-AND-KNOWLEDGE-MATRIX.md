@@ -1087,3 +1087,8 @@ C2-28's afternoon segment now preserves the afternoon window so the C2-66 first 
 C2-32 is now a separate Sunday-evening family scene at the grandparents' home and requires Ajja and Ajji to be naturally present. It follows C2-66 and does not consume the evening, allowing the player to visit the square for C2-71 afterwards. Ajji's existing Sunday-evening arc close is also non-time-consuming so it does not block the authored family beat. C2-71 follows C2-32, remains outcome-aware and uses only already-known residents who are naturally present; with no eligible resident, Candy receives only the Candy-observation path and no invented decision. C2-32 and C2-71 do not add a player choice, schedule or responsibility.
 
 Missed-scene flags preserve the order without forcing attendance: C2-66, C2-32 and C2-71 can be recorded as missed when their windows pass. C2-14 callbacks use only the scenes Candy actually attended. Regression tests cover attended and missed paths, resident presence, and the evening time window.
+
+
+## C2-66 first-person knowledge boundary — 30 December 2026
+
+The C2-66 Candy-only path now distinguishes the observation Candy offered during C2-28 from any resident discussion he did not witness. The visible selected outcome remains available when C2-28 was attended, but the narration no longer claims to know how residents weighed Candy's comment or what they privately decided. Resident dialogue is added only when an already-known resident is naturally present. Added a regression assertion.

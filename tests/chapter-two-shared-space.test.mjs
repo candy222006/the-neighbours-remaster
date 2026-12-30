@@ -682,3 +682,16 @@ test('C2-32 and C2-71 are wired as non-time-consuming Sunday-evening story momen
   assert.equal(ajji?.id, 'ajji-arc-close');
   assert.equal(ajji?.advancesTime, false);
 });
+
+
+test('C2-66 does not claim to know how residents weighed Candy’s earlier observation when none are present', async () => {
+  const follow = await loadModule('src/story/chapter-two-shared-space-followthrough.ts');
+  const result = follow.getChapterTwoFirstFollowThroughEvent(
+    20, 1, 'square', ['c2-28-complete', 'c2-28-bench-moved'], []
+  );
+  assert.ok(result);
+  assert.match(result.event.text, /I remember offering one observation during my earlier visit/);
+  assert.match(result.event.text, /I cannot tell from the arrangement alone how the residents weighed it/);
+  assert.doesNotMatch(result.event.text, /The residents considered the one observation/);
+  assert.doesNotMatch(result.event.text, /residents have not decided whether that trade-off/);
+});
