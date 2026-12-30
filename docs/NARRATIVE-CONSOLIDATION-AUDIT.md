@@ -1,3 +1,9 @@
+## C2-79 café attendance reconciled with the live schedule — 31 December 2026
+
+The final Chapter Two schedule comparison found that the dated matrix row still described a one-off Corner Café presence window for Ananya, Meera and Devika, while the current schedule audit and runtime contain no such window. The current Sunday-morning playable scene is Candy's visit with Nikhil; the three-neighbour exchange is unreachable on the current schedule and remains excluded from the selected-path count. The screenplay now says explicitly not to add a one-off presence window or recurring gathering, and the route matrix row now names Candy and Nikhil only. Added a regression test requiring the screenplay and matrix to agree. No runtime code, NPC schedule, route, flag, choice or gameplay system changed.
+
+---
+
 ## Latest Chapter Two story and verification checkpoint — 30 December 2026
 
 - PR #283 remains **open, draft and unmerged** on `avi/chapter-two-mainline-expansion-1`, source/test head `e82ce7458e00e5ff427023b97326e9193a48ffcc`. Verify game run **#52803258334 passed** on that exact head: **730/730 tests**, story/relationship validation, TypeScript checking and Vite production build.
