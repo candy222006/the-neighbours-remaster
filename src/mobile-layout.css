@@ -741,3 +741,146 @@ button:focus-visible, select:focus-visible {
 [hidden] {
   display: none !important;
 }
+
+
+/* Research-led mobile VN reader: keep the complete passage and choices in view. */
+@media (orientation: landscape) and (max-height: 600px) {
+  .topbar nav {
+    flex: 0 0 auto;
+    width: auto;
+    max-width: 48vw;
+    overflow: visible;
+    gap: 8px;
+  }
+
+  .topbar nav button:not(#phone-button):not(#menu-button) {
+    display: none !important;
+  }
+
+  .topbar nav #phone-button,
+  .topbar nav #menu-button {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    min-width: 48px;
+    min-height: 38px;
+    padding: 6px 8px;
+    border-radius: 6px;
+    background: #18251ddd;
+  }
+
+  .topbar nav #menu-button {
+    position: sticky;
+    right: 0;
+    z-index: 2;
+    border: 1px solid #d9b98f66 !important;
+    color: #f4dfc3;
+  }
+
+  .dialogue-wrap {
+    max-height: 54dvh;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    scrollbar-color: #7e8c78 transparent;
+  }
+
+  .dialogue-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  #dialogue {
+    overflow-wrap: anywhere;
+    font-size: clamp(11px, 1.3vw, 13px);
+    line-height: 1.32;
+  }
+
+  #choices {
+    display: grid;
+    gap: 4px;
+  }
+
+  .choice-button {
+    min-height: 34px;
+    margin: 0;
+    padding: 7px 11px;
+    font-size: clamp(11px, 1.15vw, 12px);
+    line-height: 1.25;
+  }
+
+  .dialogue-wrap.is-dense {
+    max-height: 74dvh;
+    background: linear-gradient(transparent, #08110df2 8%, #08110dfc);
+  }
+
+  .dialogue-wrap.is-dense .dialogue-panel {
+    padding: 8px 12px 7px;
+    gap: 2px;
+  }
+
+  .dialogue-wrap.is-dense #dialogue {
+    font-size: clamp(10px, 1.15vw, 12px);
+    line-height: 1.24;
+  }
+
+  .dialogue-wrap.is-dense .speaker-row {
+    margin-bottom: 2px;
+  }
+
+  .dialogue-wrap.is-dense .choice-button {
+    min-height: 32px;
+    padding: 6px 10px;
+    font-size: 11px;
+  }
+
+  .dialogue-wrap.is-very-dense {
+    max-height: 86dvh;
+    background: #0b1511f5;
+  }
+
+  .dialogue-wrap.is-very-dense .dialogue-panel {
+    padding: 6px 10px;
+  }
+
+  .dialogue-wrap.is-very-dense #dialogue {
+    font-size: 10px;
+    line-height: 1.2;
+  }
+
+  .menu-card {
+    max-height: 100dvh;
+    min-height: 100dvh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  .menu-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .menu-action {
+    min-width: 0;
+    min-height: 40px;
+    padding: 7px 9px;
+    font-size: 9px;
+    text-align: left;
+  }
+}
+
+.phone-game-grid-single,
+.computer-arcade-grid-single {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.phone-game-card-featured {
+  max-width: 720px;
+  width: 100%;
+  justify-self: center;
+}
+
+[hidden] { display: none !important; }
