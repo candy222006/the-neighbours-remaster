@@ -77,6 +77,7 @@ test("C2-56 connects Ravi's established provision store without creating a purch
   assert.equal(get("TUESDAY", "AFTERNOON", "provision", [], 1), null);
   assert.equal(get("WEDNESDAY", "EVENING", "provision", [], 1), null);
   assert.equal(get("TUESDAY", "EVENING", "market", [], 1), null);
+  assert.equal(get("TUESDAY", "EVENING", "provision", [], 2), null, "the 16 June scene must not reappear in Week 2");
 });
 
 test("C2-54 connects Kavya's Sunday bakery scene and records only existing discovery/conversation flags", async () => {
