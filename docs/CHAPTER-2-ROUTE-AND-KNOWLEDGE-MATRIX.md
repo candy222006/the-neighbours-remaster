@@ -28,7 +28,7 @@ This is a runtime-connection inventory, not a claim that all routes have passed 
 - C2-16 uses Basavaraj's existing tea-stall presence; no new character relationship record is introduced.
 - C2-24 keeps children unnamed; C2-25 does not turn absence into consent; C2-29 requires Ajji's presence; C2-36 does not assign Candy a volunteer or observer role.
 
-C2-54 resolves on Sunday 21 June afternoon at Kavya's Bakery. It uses Kavya's established all-days afternoon presence, sets the existing `visited-bakery` discovery flag and `bakery-talked-to-kavya` conversation flag only when absent, and adds no relationship system, job, purchase obligation or new customer. The previous ledger is superseded: **44/61 required entries are now recorded as runtime-connected; 17 remain** This is a ledger count, not a claim of full Chapter Two integration or manual playability.
+C2-54 resolves on Sunday 21 June afternoon at Kavya's Bakery. It uses Kavya's established all-days afternoon presence, sets the existing `visited-bakery` discovery flag and `bakery-talked-to-kavya` conversation flag only when absent, and adds no relationship system, job, purchase obligation or new customer. C2-54 is included in the current 61/61 runtime-connection inventory above. Runtime connection is not a claim of full route playability or manual verification.
 
 Verify game **#3756 passed** on exact head `354b3cf5b1b5814160223334dbe025538095090d`: **635/635 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3756](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52656077354).
 

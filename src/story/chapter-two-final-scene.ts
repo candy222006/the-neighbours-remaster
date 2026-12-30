@@ -30,7 +30,7 @@ export function getChapterTwoFinalSceneEvent(
     attendedMidpoint
       ? 'I find it in the drawer where I put it after the family conversation.'
       : 'I find it in the bag where I left it after arriving.',
-    'The cover is facing down, and the bookmark is tucked near the middle. The drawer has collected a few other things since then: a folded receipt, a spare cable and a pen I thought I had lost.',
+    'The cover is facing down, and the bookmark is tucked near the middle. A folded receipt, a spare cable and a pen I thought I had lost have gathered around it.',
     'I take the book out and sit on the edge of the bed. The bookmark has not moved much. I read the first few lines on the page, then turn back a little because I cannot remember exactly where I stopped.',
     'The room is quiet. From somewhere downstairs I hear Ajji moving a vessel across the kitchen counter. A cupboard closes. Ajja says something I cannot make out, and she answers without raising her voice.',
     'I look at the desk. There is enough space on the shelf beside the books already there. I could put this one away again and take it out whenever I want. It would be easy to leave it where it has been.',

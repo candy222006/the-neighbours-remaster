@@ -14,75 +14,75 @@ function sceneById(screenplay, id) {
 test("C2-51 Ananya market scene is a dedicated mainline connection", () => {
   const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
   assert.match(matrix, /\| C2-51 — The sample in the daylight \| \`c2-51-ananya-market-brief\`/);
-  assert.match(matrix, /remaining \*\*30 required mainline entries\*\*/);
-  assert.doesNotMatch(matrix, /remaining \*\*30 required mainline entries\*\*.*C2-51/);
+  assert.match(matrix, /The following \\*\\*61 required screenplay entries are connected to runtime\\*\\*/);
+
 });
 
 test("C2-47 Meera photo-consent scene is a dedicated mainline connection", () => {
   const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
   assert.match(matrix, /\| C2-47 — The photograph that stays in the folder \| \`c2-47-meera-photo-consent\`/);
-  assert.match(matrix, /remaining \*\*30 required mainline entries\*\*/);
-  assert.doesNotMatch(matrix, /remaining \*\*30 required mainline entries\*\*.*C2-47/);
+  assert.match(matrix, /The following \\*\\*61 required screenplay entries are connected to runtime\\*\\*/);
+
 });
 
 test("C2-46 Ananya room follow-up is a dedicated mainline connection", () => {
   const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
   assert.match(matrix, /\| C2-46 — A room that has to be lived in \| \`c2-46-ananya-room-followup\`/);
-  assert.match(matrix, /remaining \*\*30 required mainline entries\*\*/);
-  assert.doesNotMatch(matrix, /remaining \*\*30 required mainline entries\*\*.*C2-46/);
+  assert.match(matrix, /The following \\*\\*61 required screenplay entries are connected to runtime\\*\\*/);
+
 });
 
 test("C2-45 Nayak availability scene is a dedicated mainline connection without new route flags", () => {
   const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
   assert.match(matrix, /\| C2-45 — The time they can actually give \| \`c2-45-nayak-availability\`/);
-  assert.match(matrix, /remaining \*\*30 required mainline entries\*\*/);
-  assert.doesNotMatch(matrix, /remaining \*\*30 required mainline entries\*\*.*C2-45/);
+  assert.match(matrix, /The following \\*\\*61 required screenplay entries are connected to runtime\\*\\*/);
+
 });
 
 test("C2-45 Nayak availability scene is a dedicated mainline connection without new route flags", () => {
   const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
   assert.match(matrix, /\| C2-45 — The time they can actually give \| \`c2-45-nayak-availability\`/);
-  assert.match(matrix, /remaining \*\*30 required mainline entries\*\*/);
-  assert.doesNotMatch(matrix, /remaining \*\*30 required mainline entries\*\*.*C2-45/);
+  assert.match(matrix, /The following \\*\\*61 required screenplay entries are connected to runtime\\*\\*/);
+
 });
 
 test("C2-42 Deepa scene is a dedicated privacy-and-care mainline connection", () => {
   const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
   assert.match(matrix, /\| C2-42 — The shade changes before the day does \| \`c2-42-deepa-shade-and-privacy\`/);
-  assert.match(matrix, /remaining \*\*30 required mainline entries\*\*/);
-  assert.doesNotMatch(matrix, /remaining \*\*30 required mainline entries\*\*.*C2-42/);
+  assert.match(matrix, /The following \\*\\*61 required screenplay entries are connected to runtime\\*\\*/);
+
 });
 
 test("C2-43 Devika agreement scene is a dedicated four-outcome mainline connection", () => {
   const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
   assert.match(matrix, /\| C2-43 — What an agreement can actually promise \| \`c2-43-devika-agreement-boundary\`/);
-  assert.match(matrix, /remaining \*\*30 required mainline entries\*\*/);
-  assert.doesNotMatch(matrix, /remaining \*\*30 required mainline entries\*\*.*C2-43/);
+  assert.match(matrix, /The following \\*\\*61 required screenplay entries are connected to runtime\\*\\*/);
+
 });
 
 test("C2-28 two-period mainline scene is connected and not in the remaining list", () => {
   const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
   assert.match(matrix, /\| C2-28 — Two hours, two different squares \| \`c2-28-morning-quiet-view\` \/ \`c2-28-busy-square-observation\`/);
-  assert.match(matrix, /remaining \*\*30 required mainline entries\*\*/);
-  assert.doesNotMatch(matrix, /remaining \*\*30 required mainline entries\*\*.*C2-28/);
+  assert.match(matrix, /The following \\*\\*61 required screenplay entries are connected to runtime\\*\\*/);
+
 });
 
 test("C2-21 and C2-44 Kiran scenes are dedicated mainline connections", () => {
   const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
   assert.match(matrix, /\| C2-21 — The work that cannot be promised \| \`c2-21-kiran-report-boundary\`/);
   assert.match(matrix, /\| C2-44 — Kiran's professional boundary \| \`c2-44-kiran-professional-boundary\`/);
-  assert.match(matrix, /remaining \*\*30 required mainline entries\*\*/);
-  assert.doesNotMatch(matrix, /remaining \*\*30 required mainline entries\*\*.*C2-21/);
-  assert.doesNotMatch(matrix, /remaining \*\*30 required mainline entries\*\*.*C2-44/);
+  assert.match(matrix, /The following \\*\\*61 required screenplay entries are connected to runtime\\*\\*/);
+
+
 });
 
 test("C2-26 and C2-32 are dedicated connections, not remaining screenplay-only entries", () => {
   const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
   assert.match(matrix, /\| C2-26 — A game without a host \| \`c2-26-rohan-game-without-host\`/);
   assert.match(matrix, /\| C2-32 — The hour when nobody stops \| \`c2-32-grandparents-evening\`/);
-  assert.match(matrix, /remaining \*\*30 required mainline entries\*\*/);
-  assert.doesNotMatch(matrix, /remaining \*\*30 required mainline entries\*\*.*C2-26/);
-  assert.doesNotMatch(matrix, /remaining \*\*30 required mainline entries\*\*.*C2-32/);
+  assert.match(matrix, /The following \\*\\*61 required screenplay entries are connected to runtime\\*\\*/);
+
+
 });
 
 test("C2-53 route matrix maps to the personal work-boundary scene, not the old exception event", () => {
@@ -201,6 +201,7 @@ test("C2-84 book payoff follows either C2-62 attendance state", () => {
   const midpoint = sceneById(screenplay, "62");
   const closing = sceneById(screenplay, "84");
   const dateBoundary = sceneById(screenplay, "14");
+  const runtime = readFileSync("src/story/chapter-two-final-scene.ts", "utf8");
   assert.ok(midpoint.includes("the book is still inside the bag."));
   assert.ok(midpoint.includes("taking the book out of the bag and putting it in the drawer"));
   assert.ok(closing.includes("The book is still where I left it."));
@@ -208,6 +209,12 @@ test("C2-84 book payoff follows either C2-62 attendance state", () => {
   assert.ok(closing.includes("If I missed C2-62, it is in the bag where I left it after arriving."));
   assert.ok(!closing.includes("The body uses neutral 'where I left it' wording"));
   assert.ok(!closing.includes("omit that memory; the book remains in the bag."));
+  assert.ok(closing.includes("The cover is facing down, and the bookmark is tucked near the middle. A folded receipt, a spare cable and a pen I thought I had lost have gathered around it."));
+  assert.ok(runtime.includes("The cover is facing down, and the bookmark is tucked near the middle. A folded receipt, a spare cable and a pen I thought I had lost have gathered around it."));
+  assert.ok(runtime.includes("Later, when I pass the room again, I see the cover from the doorway. I do not stop to check whether it is still in the right place. It is where I left it. The small change has already become ordinary, which is probably why it feels different from unpacking everything at once."));
+  assert.ok(runtime.includes("I think about how often I have treated a visit as something that has to be kept ready for departure. The suitcase stays easy to close, the drawer stays mostly empty and anything I might want later remains packed. There is nothing wrong with that when a visit is short. But this one has lasted long enough for me to find a few things I want within reach."));
+  assert.ok(!runtime.includes("The drawer has collected a few other things since then"));
+  assert.ok(runtime.includes("attendedMidpoint"));
   assert.ok(dateBoundary.includes("**C2-84 book-shelf callback — include only if Candy attended C2-84; otherwise omit this paragraph:**"));
   assert.ok(dateBoundary.includes("The book is on the shelf now."));
   assert.ok(dateBoundary.includes("if Candy missed C2-84, omit that paragraph and do not claim the book was moved onto the shelf"));
