@@ -5,11 +5,11 @@ import { readFile } from 'node:fs/promises';
 const screenplay = await readFile(new URL('../docs/CHAPTER-2-SCRIPT.md', import.meta.url), 'utf8');
 
 function sceneById(id) {
-  const lines = screenplay.split(/\\r?\\n/);
+  const lines = screenplay.split(/\r?\n/);
   const start = lines.findIndex(line => line.startsWith('## C2-' + id + ' —'));
   assert.ok(start >= 0, 'missing Chapter Two scene C2-' + id);
   const next = lines.findIndex((line, index) => index > start && /^## C2-/.test(line));
-  return lines.slice(start, next < 0 ? lines.length : next).join('\\n');
+  return lines.slice(start, next < 0 ? lines.length : next).join('\n');
 }
 
 test('Chapter Two short mainline scenes contain distinct, player-facing development', () => {
