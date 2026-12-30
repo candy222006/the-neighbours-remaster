@@ -137,7 +137,11 @@ function personalCallbacks(flags: string[]): string[] {
   }
 
   if (has(flags, 'c2-66-complete')) {
-    notes.push('I saw the first follow-through at the square. It began only the limited next step the residents had chosen; it did not turn the temporary arrangement into a permanent decision or a responsibility for me.');
+    if (has(flags, 'c2-28-complete')) {
+      notes.push('I remember the visible state of the limited next step the residents selected after Sunday’s review. Any eligible residents who were present discussed its first ordinary use; if none were present, I saw only the arrangement and did not learn what they thought. It was still a trial. The first ordinary afternoon gave them something to observe, not a final answer.');
+    } else if (has(flags, 'c2-28-missed')) {
+      notes.push('I remember the original temporary arrangement still in place, with no additional change visible to me. Any residents present discussed current use rather than a choice I had missed; if none were present, I saw only the visible arrangement and did not know what the residents had decided.');
+    }
   }
 
   if (has(flags, 'c2-32-complete')) {
