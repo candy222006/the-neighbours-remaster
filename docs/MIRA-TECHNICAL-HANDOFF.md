@@ -16,11 +16,17 @@ This section supersedes the older "NEXT STEP FOR MIRA" for the bounded technical
 - **Target files:** `src/main.ts`, `src/style.css`, `tests/phone-games-ui.test.mjs`, and `docs/MIRA-PHONE-HARBOUR-DAYS-EXECUTION-DRAFT-2026-12-30.md`.
 - **Dependency / owner:** Candy's 30 December authorization covers this technical feature slice and Mira-owned merge after successful exact-head verification. No Avi-owned story/art dependency.
 
-### Next job — mobile game usability and depth
-- **Next action:** Inspect the current Last Stand and Tidebound Trail implementations against their existing player-facing loops, controls, progression, feedback and tests. Identify one concrete gap and write a bounded implementation contract before changing code.
-- **Target scope:** Existing game modules, phone/desktop renderers and focused tests only where evidence shows a real gap. Preserve shared state and desktop controls.
+### Completed job — Tidebound Trail phone touch robustness
+- **Outcome:** Raised Tidebound's D-pad, stage, game-action, back and overlay targets to at least 44px on coarse-pointer devices while retaining the original desktop sizing and grid layout. Added a `visibilitychange` handler that clears held movement/dash input when the document is hidden and removes the handler when the run stops. No level, movement, dash, hazard, progression or save rules changed.
+- **Evidence:** PR [#406](https://github.com/candy222006/the-neighbours-remaster/pull/406), branch `mira/tidebound-phone-touch-robustness-2026-12-30`, exact verified head `9963fbe5fe2bc30e8a65ef8bebe9286da525a678`, squash merge `6b11f503fd98c156a8d76578920173e75980f365`. Verify run #3881 passed on that exact head: full `npm test`, story graph lint, asset checks, TypeScript/build and production-bundle validation.
+- **Limit:** No Android handset test is claimed.
+- **Target files:** `src/main.ts`, `src/style.css`, `tests/computer-adventure-ui.test.mjs`, and the per-task execution draft.
+
+### Next job — computer game completeness
+- **Next action:** Inspect the current computer Arcade and Harbour Days experience against existing game loops, desktop controls, progression, persistence and regression coverage. Identify one concrete missing or incomplete player-facing capability; write a bounded implementation contract before changing code.
+- **Target scope:** Existing computer game modules, renderers and focused tests only where evidence shows a real gap. Preserve the phone Games app and shared save behaviour.
 - **Dependency / owner:** Candy's bounded technical feature-completion authorization; no story/art changes.
-- **Completion condition:** A concrete player-visible improvement with regression coverage, passing exact-head full workflow and no desktop regression. No placeholder games or unrelated game systems.
+- **Completion condition:** One evidence-backed player-visible improvement with regression coverage, passing exact-head full workflow and no phone regression. Do not create placeholder games or unrelated systems.
 - **Final-gate restriction:** Android packaging and real-device acceptance remain deferred.
 
 
