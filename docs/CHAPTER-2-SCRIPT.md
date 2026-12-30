@@ -6455,10 +6455,10 @@ He says it as though that is the best part. The model can change because he is s
 
 ## C2-80 — The reply to the report
 
-**Provisional window:** Monday 22 June, evening.
+**Provisional window:** Monday 29 June, evening, after the Friday 26 June report window.
 **Location:** Shetty home.  
 **Cast:** Kiran and Candy. Deepa and the children are not assumed present.  
-**Mainline role:** Show a limited acknowledgement of the earlier paving concern after the existing Kiran repair conversation or C2-44 introduction. No inspection result or repair is invented. C2-21 is a separate later report on Friday 26 June and must not be referenced here. Kiran's professional boundary remains intact.
+**Mainline role:** Give C2-21 a concrete but limited follow-through. The report is acknowledged by the responsible channel, but no inspection result or repair is invented. Kiran's professional boundary remains intact.
 
 Kiran is at the table with his phone beside a folded drawing. He has finished a call and is reading a short message. When he notices me, he turns the screen down before speaking.
 
@@ -6522,7 +6522,7 @@ He gets up and takes the work bag towards the other room. The conversation is ov
 
 I leave the house with the same information he has: the concern was received, and the appropriate assessment has not yet happened. It is more than silence, but less than a result.
 
-**Continuity and availability:** C2-80 is a Monday 22 June evening follow-through after either the earlier `c2-kiran-repair-complete` household event or C2-44. C2-44 has priority in the shared window; resolve it first, then allow C2-80 to follow without advancing time. If the legacy Kiran repair event is the prerequisite, the reply follows that earlier conversation. C2-21 is a separate later report on Friday 26 June and must not be referenced here. **Conditional player line:** when `c2-kiran-repair-complete` is present, use: “I remember the loose paving stone near the tree from our earlier conversation.” When C2-44 is the prerequisite instead, Kiran explains that someone sent a picture of an uneven paving stone near the square and asked whether it needed fixing; the report was passed to the responsible people with the location and visible condition described but no cause guessed. The responsible party has acknowledged the report but no inspection, cause, repair, safety certification, timeline or maintenance duty is established. Kiran does not become the report's coordinator.
+**Continuity and availability:** C2-80 is the Monday 29 June evening follow-through to C2-21's Friday 26 June report, or to the earlier Kiran repair/boundary thread if C2-21 was missed. It is available only when one of `c2-kiran-repair-complete`, `c2-44-complete`, `c2-20-complete` or `c2-21-complete` is present. If eligible, the C2-14 date-boundary close waits until C2-80 is completed or marked missed after Monday evening; if no prerequisite exists, C2-14 can close on Monday 29 without it. **Conditional player line:** when `c2-21-complete` is present, use: “I know which photograph he means.” Otherwise, Kiran explains that someone sent a picture of an uneven paving stone near the square and asked whether it needed fixing; the report was passed to the responsible people with the location and visible condition described but no cause guessed. The responsible party has acknowledged the report but no inspection, cause, repair, safety certification, timeline or maintenance duty is established. Kiran does not become the report's coordinator.
 
 ---
 

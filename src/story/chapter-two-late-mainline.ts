@@ -271,15 +271,15 @@ export function getChapterTwoKiranReportReplyEvent(
   day: string, period: string, locationId: string, flags: string[],
   week: number
 ): CharacterArcEvent | null {
-  const prerequisiteSatisfied = has(flags, 'c2-kiran-repair-complete') || has(flags, 'c2-44-complete');
-  if (week !== 3 || day !== 'MONDAY' || period !== 'EVENING' || locationId !== 'shetty-home' ||
+  const prerequisiteSatisfied = has(flags, 'c2-kiran-repair-complete') || has(flags, 'c2-44-complete') || has(flags, 'c2-20-complete') || has(flags, 'c2-21-complete');
+  if (week !== 4 || day !== 'MONDAY' || period !== 'EVENING' || locationId !== 'shetty-home' ||
       !prerequisiteSatisfied || has(flags, 'c2-80-complete') || has(flags, 'c2-80-missed')) return null;
 
   const body = [
     "Kiran is at the table with his phone beside a folded drawing. He has finished a call and is reading a short message. When he notices me, he turns the screen down before speaking.",
     "KIRAN: I heard back about that paving report.",
-    "If I attended the earlier Kiran repair conversation, I remember the loose paving stone near the tree.",
-    "If I missed it, Kiran explains that someone had sent a picture of an uneven paving stone near the square and asked whether it needed fixing. He says the report was passed to the people responsible for the shared space, with the location and visible condition described but no cause guessed.",
+    "If I attended C2-21, I know which photograph he means.",
+    "If I missed C2-21, Kiran explains that someone had sent a picture of an uneven paving stone near the square and asked whether it needed fixing. He says the report was passed to the people responsible for the shared space, with the location and visible condition described but no cause guessed.",
     "CANDY: Did they say what happened?",
     "KIRAN: They acknowledged it. They haven't assessed it yet.",
     "He shows me the reply. It confirms that the location has been recorded and that the concern will be checked by the appropriate person. It does not give a date or say whether the stone needs repair.",
@@ -314,8 +314,8 @@ export function getChapterTwoKiranReportReplyEvent(
     "If I attended the earlier Kiran repair conversation, I remember the loose paving stone near the tree.",
     "If I missed it, Kiran explains that someone had sent a picture of an uneven paving stone near the square and asked whether it needed fixing. He says the report was passed to the people responsible for the shared space, with the location and visible condition described but no cause guessed."
   ].join('\n\n');
-  const reportContext = has(flags, 'c2-kiran-repair-complete')
-    ? "I remember the loose paving stone near the tree from our earlier conversation."
+  const reportContext = has(flags, 'c2-21-complete')
+    ? "I know which photograph he means."
     : "Kiran explains that someone had sent a picture of an uneven paving stone near the square and asked whether it needed fixing. He says the report was passed to the people responsible for the shared space, with the location and visible condition described but no cause guessed.";
   const text = body.replace(authorNote, reportContext);
   return {

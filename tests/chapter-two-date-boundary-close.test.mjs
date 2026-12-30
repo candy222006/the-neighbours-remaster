@@ -38,6 +38,12 @@ test('C2-14 follows the final Sunday-night C2-84 window, and only once', async (
   const missed = close.getChapterTwoCloseEvent(21, []);
   assert.ok(missed, 'a missed C2-84 should still close after Sunday 28 June');
   assert.doesNotMatch(missed.text, /The book is on the shelf now/);
+  const waitingForReply = close.getChapterTwoCloseEvent(21, ['c2-84-complete', 'c2-21-complete'], 0);
+  assert.equal(waitingForReply, null, 'the date-boundary close must wait when C2-80 is eligible but unresolved');
+  const afterReply = close.getChapterTwoCloseEvent(21, ['c2-84-complete', 'c2-21-complete', 'c2-80-complete'], 3);
+  assert.ok(afterReply, 'the close follows a completed C2-80 on Monday night');
+  const afterMissedReply = close.getChapterTwoCloseEvent(21, ['c2-84-complete', 'c2-21-complete', 'c2-80-missed'], 3);
+  assert.ok(afterMissedReply, 'the close also follows the missed-scene fallback');
   assert.equal(close.getChapterTwoCloseEvent(21, ['chapter-two-complete']), null);
 
 });

@@ -2830,8 +2830,14 @@ function renderDailyLife(): void {
   }
   if (
     state.mode === 'free-roam' &&
-    state.world.dayIndex >= 14 &&
-    (state.world.dayIndex > 14 || state.world.periodIndex > 2) &&
+    state.world.dayIndex >= 21 &&
+    (state.world.dayIndex > 21 || state.world.periodIndex > 2) &&
+    (
+      state.flags.includes('c2-kiran-repair-complete') ||
+      state.flags.includes('c2-44-complete') ||
+      state.flags.includes('c2-20-complete') ||
+      state.flags.includes('c2-21-complete')
+    ) &&
     !state.flags.includes('c2-80-complete') &&
     !state.flags.includes('c2-80-missed')
   ) {

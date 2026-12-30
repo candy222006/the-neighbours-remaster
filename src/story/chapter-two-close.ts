@@ -147,10 +147,21 @@ export function getChapterTwoCloseEvent(
   flags: string[],
   periodIndex = 0
 ): PersonalActivityEvent | null {
-  // World day index 0 is Monday 8 June 2026. Chapter Two ends after
-  // Sunday 28 June (index 20), following the final-night C2-84 moment.
-  // The close appears on Monday 29 June, whether C2-84 was attended or missed.
-  const finalDayPassed = dayIndex > 20 || (dayIndex === 20 && periodIndex > 3);
+  // World day index 0 is Monday 8 June 2026. Chapter Two's two-week span
+  // ends after Sunday 28 June (index 20). If the player has unlocked C2-80,
+  // let its Monday 29 June evening reply (or missed marker) resolve before C2-14.
+  // Without a C2-80 prerequisite, the date-boundary close can appear Monday morning.
+  const kiranReplyPrerequisite = [
+    'c2-kiran-repair-complete',
+    'c2-44-complete',
+    'c2-20-complete',
+    'c2-21-complete'
+  ].some(flag => has(flags, flag));
+  const kiranReplyResolved = has(flags, 'c2-80-complete') || has(flags, 'c2-80-missed');
+  const finalDayPassed = dayIndex > 21 || (
+    dayIndex === 21 &&
+    (!kiranReplyPrerequisite || (periodIndex > 2 && kiranReplyResolved))
+  );
   if (!finalDayPassed || has(flags, 'chapter-two-complete')) return null;
 
   const notes = personalCallbacks(flags);
