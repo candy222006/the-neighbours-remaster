@@ -69,7 +69,8 @@ test("C2-51 is reachable at the market and reuses Ananya's exact first-meeting r
   assert.equal(firstMeeting.requiresCharacterPresence, true);
   assert.match(firstMeeting.text, /You must be Srinivasa uncle’s grandson\. I’m Ananya\. We have crossed paths, but I do not think we have actually spoken/);
   assert.match(firstMeeting.text, /The client wants a room to feel quieter/);
-  assert.match(firstMeeting.text, /Ananya's work remains hers/);
+  assert.match(firstMeeting.text, /The client will decide what belongs in the room/);
+  assert.match(firstMeeting.text, /neither needs to become Candy's responsibility/);
   assert.equal(firstMeeting.choices.length, 1);
   assert.equal(firstMeeting.choices[0].label, "Continue");
   assert.ok(firstMeeting.choices[0].effects.some(effect => effect.flag === "met-ananya"));
