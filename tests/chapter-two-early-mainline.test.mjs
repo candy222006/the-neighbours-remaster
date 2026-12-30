@@ -109,7 +109,7 @@ test("C2-37 uses one C2-48 callback path and leaves Tara's optional arc separate
   assert.equal(missed.requiresCharacterPresence, true);
   assert.equal(missed.completeFlag, "c2-37-complete");
   assert.match(missed.text, /I’m Tara\. I live at the Nayak house/);
-  assert.match(missed.text, /She gives a brief recap/);
+  assert.match(missed.text, /Tara gives a brief recap/);
   assert.ok(missed.choices[0].effects.some(effect => effect.flag === "met-tara"));
   assert.equal(missed.choices.length, 1);
   assert.equal(missed.choices[0].effects.some(effect => effect.flag === "tara-arc-1-complete"), false);
@@ -117,11 +117,11 @@ test("C2-37 uses one C2-48 callback path and leaves Tara's optional arc separate
   const attended = getTara("SATURDAY", "EVENING", "square", ["met-tara", "c2-48-complete"], 3);
   assert.match(attended.text, /brought both versions to rehearsal as planned/);
   assert.doesNotMatch(attended.text, /I’m Tara\. I live at the Nayak house/);
-  assert.doesNotMatch(attended.text, /She gives a brief recap/);
+  assert.doesNotMatch(attended.text, /Tara gives a brief recap/);
   assert.equal(attended.choices[0].effects.some(effect => effect.flag === "met-tara"), false);
 
   const metButMissed = getTara("SATURDAY", "EVENING", "square", ["met-tara"], 3);
-  assert.match(metButMissed.text, /She gives a brief recap/);
+  assert.match(metButMissed.text, /Tara gives a brief recap/);
   assert.equal(getTara("SATURDAY", "EVENING", "square", ["c2-37-complete"], 3), null);
   assert.equal(getTara("SATURDAY", "EVENING", "square", [], 2), null);
 });
