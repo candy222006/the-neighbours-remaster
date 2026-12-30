@@ -269,7 +269,7 @@ test('Chapter Two closure does not suppress longer-form resident arcs that remai
   const youth = await loadModule('src/story/arcs/youth.ts');
 
   const isha = youth.getIshaChapterTwoEvent(
-    'TUESDAY', 'AFTERNOON', 'shetty-home',
+    'SATURDAY', 'MORNING', 'shetty-home',
     ['met-isha', 'isha-arc-3-complete', 'chapter-two-complete'], 4
   );
   assert.equal(isha?.id, 'c2-isha-print-test');
