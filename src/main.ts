@@ -82,7 +82,7 @@ import { CAFE_PRODUCTS, CAFE_SEATS, getCafeCustomerPresence, getCafeProduct, get
 import type { HomeHotspot, HomeRoom } from './world/home-rooms';
 import type { PersonalActivityEvent } from './world/personal-activities';
 import type { WorldState, VisiblePerson } from './world/daily-loop';
-import { formatWorldDate, formatWorldMonth, getFestivalActivityEvent, getFestivalsForDate, getUpcomingFestivals, getWeatherForDate, getWorldDate, retainFestivalActivityFlags, WORLD_START_DATE } from './world/calendar';
+import { formatWorldDate, formatWorldMonth, getFestivalActivityEvent, getFestivalsForDate, getUpcomingFestivals, getWeatherForDate, getWorldDate, hasFestivalOpeningOverride, retainFestivalActivityFlags, WORLD_START_DATE } from './world/calendar';
 import type { EconomyState } from './story/types';
 
 const PUBLIC_PLACE_ARRIVAL_DETAILS = {
@@ -2095,6 +2095,15 @@ function renderMarket(): void {
   clearBasket.disabled = itemCount === 0;
   clearBasket.onclick = () => { marketBasket = {}; renderMarket(); };
 }
+function isPublicPlaceOpenAtWorldTime(
+  locationId: Parameters<typeof isPublicPlaceOpen>[0],
+  period: Parameters<typeof isPublicPlaceOpen>[1]
+): boolean | null {
+  const regularHours = isPublicPlaceOpen(locationId, period);
+  if (regularHours !== false) return regularHours;
+  return hasFestivalOpeningOverride(locationId, period, state.world.dayIndex);
+}
+
 function recordPublicPlaceVisitNow(placeId: PublicPlaceId): number {
   const result = recordPublicPlaceVisit(placeId, state.world.dayIndex, state.world.periodIndex, state.flags);
   state.flags = result.flags;
@@ -2237,7 +2246,7 @@ function renderBarberShop(): void {
     choose.disabled = state.economy.wallet < service.price;
     choose.textContent = choose.disabled ? 'NOT ENOUGH CASH' : 'CHOOSE SERVICE · ₹' + service.price;
     choose.addEventListener('click', () => {
-      if (state.mode === 'free-roam' && !isPublicPlaceOpen('barber-shop', currentWorldPeriod(state.world), state.world.dayIndex)) {
+      if (state.mode === 'free-roam' && !isPublicPlaceOpenAtWorldTime('barber-shop', currentWorldPeriod(state.world))) {
         $('#barber-shop-modal').hidden = true;
         renderDailyLife();
         toast('The Corner Barber is closed for now.');
@@ -2261,7 +2270,7 @@ function renderBarberShop(): void {
       $('#barber-shop-feedback').textContent = purchase.service.resultText;
       if (state.mode === 'free-roam') {
         renderDailyLife();
-        if (!isPublicPlaceOpen('barber-shop', currentWorldPeriod(state.world), state.world.dayIndex)) {
+        if (!isPublicPlaceOpenAtWorldTime('barber-shop', currentWorldPeriod(state.world))) {
           $('#barber-shop-modal').hidden = true;
         } else {
           renderBarberShop();
@@ -3598,7 +3607,7 @@ function renderTownMap(): void {
     const statusPresenceLabel = peopleHere.length
       ? peopleHere.map(person => person.name.split(' ')[0].toUpperCase() + ' · ' + (person.status === 'with-you' ? 'WITH YOU' : person.status === 'busy' ? 'BUSY' : 'AROUND')).join(' / ')
       : isCurrent ? 'YOU ARE HERE' : 'FIRST-WEEK LOCATION';
-    const openNow = state.mode === 'free-roam' ? isPublicPlaceOpen(location.id, currentWorldPeriod(state.world), state.world.dayIndex) : null;
+    const openNow = state.mode === 'free-roam' ? isPublicPlaceOpenAtWorldTime(location.id, currentWorldPeriod(state.world)) : null;
     const crowd = state.mode === 'free-roam' ? getPublicPlaceCrowdSummary(location.id, presence) : null;
     status.textContent = statusPresenceLabel + (crowd ? ' · ' + crowd.label : '') + (openNow === null ? '' : ' · ' + (openNow ? 'OPEN NOW' : 'CLOSED NOW'));
     item.append(name, type, status);
@@ -3610,7 +3619,7 @@ function renderTownMap(): void {
   $('#map-location-description').textContent = getTownLocationDescription(selected.id, state.flags);
   const selectedPeople = presence.filter(person => person.locationId === selected.id);
   const selectedPresence = selectedPeople.map(person => person.name.split(' ')[0].toUpperCase() + ' · ' + (person.status === 'with-you' ? 'WITH YOU' : person.status === 'busy' ? 'BUSY' : 'AROUND'));
-  const selectedOpenNow = state.mode === 'free-roam' ? isPublicPlaceOpen(selected.id, currentWorldPeriod(state.world), state.world.dayIndex) : null;
+  const selectedOpenNow = state.mode === 'free-roam' ? isPublicPlaceOpenAtWorldTime(selected.id, currentWorldPeriod(state.world)) : null;
   $('#map-current-note').textContent = (selectedPresence.length
     ? selectedPresence.join(' / ') + (selected.id === current ? ' · YOU ARE HERE' : '')
     : selected.id === current ? 'YOU ARE HERE' : 'A PLACE IN YOUR TOWN')
@@ -3777,7 +3786,7 @@ function renderDailyLife(): void {
     const festivalAction = $<HTMLButtonElement>('#daily-festival-action');
     const visitedFlag = 'festival-' + festival.id + '-' + currentDate.getFullYear() + '-visited';
     const alreadyVisited = state.flags.includes(visitedFlag);
-    const festivalPlaceOpen = isPublicPlaceOpen(festival.locationId, period, state.world.dayIndex);
+    const festivalPlaceOpen = isPublicPlaceOpenAtWorldTime(festival.locationId, period);
     festivalAction.disabled = alreadyVisited || festivalPlaceOpen === false;
     festivalAction.textContent = alreadyVisited
       ? 'EVENT RECORDED'
@@ -3785,7 +3794,7 @@ function renderDailyLife(): void {
         ? 'EVENT CLOSED NOW'
         : state.world.locationId === festival.locationId ? 'TAKE PART' : 'GO TO EVENT';
     festivalAction.onclick = () => {
-      if (alreadyVisited || isPublicPlaceOpen(festival.locationId, currentWorldPeriod(state.world), state.world.dayIndex) === false) return;
+      if (alreadyVisited || isPublicPlaceOpenAtWorldTime(festival.locationId, currentWorldPeriod(state.world)) === false) return;
       if (state.world.locationId !== festival.locationId) {
         state.world = travelToPlace(state.world, festival.locationId);
         save(true);
@@ -3813,14 +3822,14 @@ function renderDailyLife(): void {
     const name = document.createElement('strong');
     name.textContent = place.name;
     const type = document.createElement('small');
-    const openNow = isPublicPlaceOpen(place.id, period, state.world.dayIndex);
+    const openNow = isPublicPlaceOpenAtWorldTime(place.id, period);
     const scheduledPeople = peopleAt(day, period, place.id, state.flags, state.world.dayIndex);
     const crowd = getPublicPlaceCrowdSummary(place.id, scheduledPeople);
     type.textContent = place.type + (crowd ? ' · ' + crowd.label : '') + (openNow === null ? '' : ' · ' + (openNow ? 'OPEN NOW' : 'CLOSED NOW'));
     button.append(name, type);
     button.disabled = openNow === false;
     button.addEventListener('click', () => {
-      if (isPublicPlaceOpen(place.id, currentWorldPeriod(state.world), state.world.dayIndex) === false) {
+      if (isPublicPlaceOpenAtWorldTime(place.id, currentWorldPeriod(state.world)) === false) {
         toast('That place is closed right now.');
         return;
       }
@@ -7581,7 +7590,7 @@ $('#visit-location-button').addEventListener('click', () => {
   if (selectedMapLocation === 'boutique') {
     if (!state.flags.includes('visited-boutique')) { toast('You have not discovered the boutique yet.'); return; }
     if (state.mode === 'free-roam') {
-      if (!isPublicPlaceOpen('boutique', currentWorldPeriod(state.world), state.world.dayIndex)) { toast('The Premium Boutique is closed right now.'); return; }
+      if (!isPublicPlaceOpenAtWorldTime('boutique', currentWorldPeriod(state.world))) { toast('The Premium Boutique is closed right now.'); return; }
       recordPublicPlaceMapEntry('boutique');
       state.world = travelToPlace(state.world, 'boutique');
       save(true);
@@ -7595,7 +7604,7 @@ $('#visit-location-button').addEventListener('click', () => {
   if (selectedMapLocation === 'boathouse') {
     if (!state.flags.includes('visited-boathouse')) { toast('You have not discovered the lakeside boathouse yet.'); return; }
     if (state.mode === 'free-roam') {
-      if (!isPublicPlaceOpen('boathouse', currentWorldPeriod(state.world), state.world.dayIndex)) { toast('The boathouse is closed right now.'); return; }
+      if (!isPublicPlaceOpenAtWorldTime('boathouse', currentWorldPeriod(state.world))) { toast('The boathouse is closed right now.'); return; }
       recordPublicPlaceMapEntry('boathouse');
       state.world = travelToPlace(state.world, 'boathouse');
       save(true);
@@ -7608,7 +7617,7 @@ $('#visit-location-button').addEventListener('click', () => {
   if (selectedMapLocation === 'barber-shop') {
     if (!state.flags.includes('visited-barber-shop')) { toast('You have not discovered the barber shop yet.'); return; }
     if (state.mode === 'free-roam') {
-      if (!isPublicPlaceOpen('barber-shop', currentWorldPeriod(state.world), state.world.dayIndex)) { toast('The barber shop is closed right now.'); return; }
+      if (!isPublicPlaceOpenAtWorldTime('barber-shop', currentWorldPeriod(state.world))) { toast('The barber shop is closed right now.'); return; }
       recordPublicPlaceMapEntry('barber-shop');
       state.world = travelToPlace(state.world, 'barber-shop');
       save(true);
@@ -7622,7 +7631,7 @@ $('#visit-location-button').addEventListener('click', () => {
   if (selectedMapLocation === 'mall') {
     if (!state.flags.includes('visited-mall')) { toast('You have not discovered Greenway Mall yet.'); return; }
     if (state.mode === 'free-roam') {
-      if (!isPublicPlaceOpen('mall', currentWorldPeriod(state.world), state.world.dayIndex)) { toast('Greenway Mall is closed right now.'); return; }
+      if (!isPublicPlaceOpenAtWorldTime('mall', currentWorldPeriod(state.world))) { toast('Greenway Mall is closed right now.'); return; }
       recordPublicPlaceMapEntry('mall');
       state.world = travelToPlace(state.world, 'mall');
       save(true);
@@ -7635,7 +7644,7 @@ $('#visit-location-button').addEventListener('click', () => {
   if (selectedMapLocation === 'clothing-store') {
     if (!state.flags.includes('visited-clothing-store')) { toast('You have not discovered Mitra Garments yet.'); return; }
     if (state.mode === 'free-roam') {
-      if (!isPublicPlaceOpen('clothing-store', currentWorldPeriod(state.world), state.world.dayIndex)) { toast('Mitra Garments is closed right now.'); return; }
+      if (!isPublicPlaceOpenAtWorldTime('clothing-store', currentWorldPeriod(state.world))) { toast('Mitra Garments is closed right now.'); return; }
       recordPublicPlaceMapEntry('clothing-store');
       state.world = travelToPlace(state.world, 'clothing-store');
       save(true);
@@ -7649,7 +7658,7 @@ $('#visit-location-button').addEventListener('click', () => {
   if (selectedMapLocation === 'cafe') {
     if (!state.flags.includes('visited-cafe')) { toast('You have not visited the café yet.'); return; }
     if (state.mode === 'free-roam') {
-      if (!isPublicPlaceOpen('cafe', currentWorldPeriod(state.world), state.world.dayIndex)) { toast('The Corner Café is closed right now.'); return; }
+      if (!isPublicPlaceOpenAtWorldTime('cafe', currentWorldPeriod(state.world))) { toast('The Corner Café is closed right now.'); return; }
       recordPublicPlaceMapEntry('cafe');
       state.world = travelToPlace(state.world, 'cafe');
       save(true);
@@ -7663,7 +7672,7 @@ $('#visit-location-button').addEventListener('click', () => {
   if (selectedMapLocation === 'market') {
     if (!state.flags.includes('visited-market')) { toast('You have not visited the market yet.'); return; }
     if (state.mode === 'free-roam') {
-      if (!isPublicPlaceOpen('market', currentWorldPeriod(state.world), state.world.dayIndex)) { toast('The morning market is closed right now.'); return; }
+      if (!isPublicPlaceOpenAtWorldTime('market', currentWorldPeriod(state.world))) { toast('The morning market is closed right now.'); return; }
       recordPublicPlaceMapEntry('market');
       state.world = travelToPlace(state.world, 'market');
       save(true);
@@ -7677,7 +7686,7 @@ $('#visit-location-button').addEventListener('click', () => {
   if (selectedMapLocation === 'pharmacy') {
     if (!state.flags.includes('visited-pharmacy')) { toast('You have not visited the pharmacy yet.'); return; }
     if (state.mode === 'free-roam') {
-      if (!isPublicPlaceOpen('pharmacy', currentWorldPeriod(state.world), state.world.dayIndex)) { toast('Sahana Pharmacy is closed right now.'); return; }
+      if (!isPublicPlaceOpenAtWorldTime('pharmacy', currentWorldPeriod(state.world))) { toast('Sahana Pharmacy is closed right now.'); return; }
       recordPublicPlaceMapEntry('pharmacy');
       state.world = travelToPlace(state.world, 'pharmacy');
       save(true);
@@ -7691,7 +7700,7 @@ $('#visit-location-button').addEventListener('click', () => {
   if (selectedMapLocation === 'bakery') {
     if (!state.flags.includes('visited-bakery')) { toast('You have not visited the bakery yet.'); return; }
     if (state.mode === 'free-roam') {
-      if (!isPublicPlaceOpen('bakery', currentWorldPeriod(state.world), state.world.dayIndex)) { toast('Kavya’s Bakery is closed right now.'); return; }
+      if (!isPublicPlaceOpenAtWorldTime('bakery', currentWorldPeriod(state.world))) { toast('Kavya’s Bakery is closed right now.'); return; }
       recordPublicPlaceMapEntry('bakery');
       state.world = travelToPlace(state.world, 'bakery');
       save(true);
@@ -7705,7 +7714,7 @@ $('#visit-location-button').addEventListener('click', () => {
   if (selectedMapLocation === 'tea') {
     if (!state.flags.includes('visited-tea-stall')) { toast('You have not stopped here yet.'); return; }
     if (state.mode === 'free-roam') {
-      if (!isPublicPlaceOpen('tea', currentWorldPeriod(state.world), state.world.dayIndex)) { toast('The tea stall is closed right now.'); return; }
+      if (!isPublicPlaceOpenAtWorldTime('tea', currentWorldPeriod(state.world))) { toast('The tea stall is closed right now.'); return; }
       recordPublicPlaceMapEntry('tea');
       state.world = travelToPlace(state.world, 'tea');
       save(true);
@@ -7723,7 +7732,7 @@ $('#visit-location-button').addEventListener('click', () => {
   if (!canVisitStore) { toast('You have not met Ravi uncle yet.'); return; }
   const firstStoreMapVisit = !state.flags.includes('visited-provision');
   if (state.mode === 'free-roam') {
-    if (!isPublicPlaceOpen('provision', currentWorldPeriod(state.world), state.world.dayIndex)) { toast('Ravi Stores is closed right now.'); return; }
+    if (!isPublicPlaceOpenAtWorldTime('provision', currentWorldPeriod(state.world))) { toast('Ravi Stores is closed right now.'); return; }
     recordPublicPlaceMapEntry('provision');
     state.world = travelToPlace(state.world, 'provision');
     save(true);
