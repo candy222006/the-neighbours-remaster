@@ -20,7 +20,7 @@ test('Ajji uses familiar ninu consistently and her garden, reading and tea lines
   assert.match(text, /ninu banda mele manege matte kale bandide/i);
   assert.match(text, /eradu odidre ninage bejaar aagabahudu/i);
   assert.match(text, /ninagagi chaha tandiddive/i);
-  assert.doesNotMatch(text, /\\bneevu\\b/i, 'Ajji addresses Candy with familiar singular ninu, not polite neevu');
+  assert.doesNotMatch(text, /\bneevu\b/i, 'Ajji addresses Candy with familiar singular ninu, not polite neevu');
 });
 
 test('Romanised Kannada uses simple spoken spellings and normal English loanwords', () => {
