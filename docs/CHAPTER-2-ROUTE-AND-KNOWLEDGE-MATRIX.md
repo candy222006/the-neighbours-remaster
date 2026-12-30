@@ -2,7 +2,7 @@
 
 The following numbered screenplay entries are now connected to scheduled runtime events: **C2-15, C2-16, C2-17, C2-19, C2-22, C2-23, C2-24, C2-25, C2-29, C2-32, C2-36, C2-37, C2-48 and C2-53**.
 
-- C2-15, C2-16, C2-17, C2-19, C2-22, C2-23, C2-24, C2-25, C2-29, C2-36 and C2-48 resolve through `getChapterTwoEarlyMainlineEvent`.
+- C2-15, C2-16, C2-17, C2-19, C2-22, C2-23, C2-24, C2-25, C2-29, C2-32, C2-36 and C2-48 resolve through `getChapterTwoEarlyMainlineEvent`.
 - C2-37 resolves through `getChapterTwoTaraMainlineEvent`, after resident arcs and C2-13 callbacks. This preserves the order: unfinished Tara arc first, then the one-shot C2-13 callback, then the separate C2-37 mainline scene. C2-37 does not set `tara-arc-1-complete` and does not replace the optional Tara arc.
 - C2-48 and C2-37 share the same first-meeting recovery introduction. `met-tara` is set only if Candy has not already met Tara. C2-37 uses `c2-48-complete` to choose either the attended callback or the brief missed-scene recap, never both.
 - C2-17's missed-introduction path sets the existing Meera acquaintance flag. C2-19 requires `met-ananya` and Ananya's scheduled presence.
