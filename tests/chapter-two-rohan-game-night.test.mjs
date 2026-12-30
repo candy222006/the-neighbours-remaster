@@ -100,6 +100,9 @@ test('C2-26 is a no-host game follow-up with one continue and conditional C2-58 
   assert.match(event.text, /A character on the screen reaches a fork in a narrow path/);
   assert.match(event.text, /Maybe I miss the routine more than the game/);
   assert.match(event.text, /The second controller is still charged/);
+  assert.doesNotMatch(event.text, /I kept the invitation to one game|I had a list of games/);
+  assert.ok(event.choices[0].effects.some(effect => effect.flag === 'c2-26-shared-game'));
+  assert.ok(event.choices[0].effects.every(effect => effect.changes?.chemistry === undefined && effect.changes?.affection === undefined));
   assert.ok(event.choices[0].effects.some(effect => effect.flag === 'met-rohan'));
   assert.ok(world.peopleAt('THURSDAY', 'EVENING', 'nayak-home', [], 17)
     .some(person => person.id === 'rohan-nayak' && person.status === 'around'));
