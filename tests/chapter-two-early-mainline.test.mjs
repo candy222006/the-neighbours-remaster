@@ -163,6 +163,43 @@ test("C2-67 connects the existing Lake Lights Evening without spawning unavailab
   assert.equal(world.peopleAt("SUNDAY", "EVENING", "home", [], 20).some(person => person.id === "ajji"), true);
 });
 
+test("C2-57 connects the ordinary family video call inside the two-week chapter", async () => {
+  const world = await loadWorldModule();
+  const people = world.peopleAt("TUESDAY", "EVENING", "home", [], 15);
+  assert.ok(people.some(person => person.id === "ajja" && person.status === "around"));
+  assert.ok(people.some(person => person.id === "ajji" && person.status === "around"));
+
+  const event = get("TUESDAY", "EVENING", "home", [], 3);
+  assert.equal(event.id, "c2-57-family-call");
+  assert.equal(event.character, "candy");
+  assert.equal(event.locationId, "home");
+  assert.equal(event.completeFlag, "c2-57-complete");
+  assert.equal(event.advancesTime, false);
+  assert.match(event.text, /temporary resident/);
+  assert.match(event.text, /They've been there just over a week/);
+  assert.doesNotMatch(event.text, /PROLOGUE CONTINUITY|First-meeting recovery|stay-motivation-grandparents/);
+  assert.equal(event.choices.length, 1);
+  assert.deepEqual(event.choices[0].effects, []);
+
+  const grandparentsMotivation = get("TUESDAY", "EVENING", "home", ["stay-motivation-grandparents"], 3);
+  assert.match(grandparentsMotivation.text, /ordinary time with Ajja and Ajji/);
+  assert.doesNotMatch(grandparentsMotivation.text, /knowing a road and knowing the people/);
+  const neighbourhoodMotivation = get("TUESDAY", "EVENING", "home", ["stay-motivation-neighbourhood"], 3);
+  assert.match(neighbourhoodMotivation.text, /knowing a road and knowing the people/);
+  const rhythmMotivation = get("TUESDAY", "EVENING", "home", ["stay-motivation-rhythm"], 3);
+  assert.match(rhythmMotivation.text, /few ordinary weeks without planning every day/);
+  const noMotivation = get("TUESDAY", "EVENING", "home", [], 3);
+  assert.doesNotMatch(noMotivation.text, /I wanted the ordinary time|I wanted to see what the neighbourhood|I wanted a few ordinary weeks/);
+
+  assert.equal(get("TUESDAY", "EVENING", "home", ["c2-57-complete"], 3), null);
+  assert.equal(get("TUESDAY", "AFTERNOON", "home", [], 3), null);
+  assert.equal(get("TUESDAY", "EVENING", "home", [], 2), null);
+  const ajjiOptional = grandparents.getAjjiChapterTwoEvent("TUESDAY", "EVENING", "home", ["c2-57-complete"], 3);
+  assert.equal(ajjiOptional.id, "c2-ajji-cuttings");
+  const resolver = await readFile(new URL("../src/story/arcs/index.ts", import.meta.url), "utf8");
+  assert.ok(resolver.indexOf("?? getChapterTwoEarlyMainlineEvent") < resolver.indexOf("?? getAjjiChapterTwoEvent"));
+});
+
 test("C2-61 connects Meera's invited personal photo-essay visit without replacing her optional home arc", async () => {
   const world = await loadWorldModule();
   const people = world.peopleAt("WEDNESDAY", "EVENING", "meera-home", ["met-meera"], 9);
