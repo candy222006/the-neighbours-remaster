@@ -58,6 +58,27 @@ test("C2-23 is a Tuesday-afternoon Candy-only observation after the rain", () =>
 });
 
 
+
+test("C2-56 connects Ravi's established provision store without creating a purchase or errand", () => {
+  const event = get("TUESDAY", "EVENING", "provision", [], 2);
+  assert.equal(event.id, "c2-56-ravi-remembers-the-house");
+  assert.equal(event.character, "candy");
+  assert.equal(event.locationId, "provision");
+  assert.equal(event.completeFlag, "c2-56-complete");
+  assert.equal(event.advancesTime, false);
+  assert.match(event.text, /You're Saraswathi aunty's grandson/);
+  assert.match(event.text, /You don't have to remember me\. I remember the house/);
+  assert.match(event.text, /I leave without buying anything/);
+  assert.equal(event.choices.length, 1);
+  assert.deepEqual(event.choices[0].effects.map(effect => effect.flag), ["visited-provision"]);
+  const known = get("TUESDAY", "EVENING", "provision", ["visited-provision"], 2);
+  assert.deepEqual(known.choices[0].effects, []);
+  assert.equal(get("TUESDAY", "EVENING", "provision", ["c2-56-complete"], 2), null);
+  assert.equal(get("TUESDAY", "AFTERNOON", "provision", [], 2), null);
+  assert.equal(get("WEDNESDAY", "EVENING", "provision", [], 2), null);
+  assert.equal(get("TUESDAY", "EVENING", "market", [], 2), null);
+});
+
 test("C2-54 connects Kavya's Sunday bakery scene and records only existing discovery/conversation flags", async () => {
   const world = await loadWorldModule();
   const people = world.peopleAt("SUNDAY", "AFTERNOON", "bakery", [], 10);
@@ -495,7 +516,7 @@ test("C2-65 connects the established Saturday market without inventing attendanc
 
 test("the early mainline runtime events correspond to their canonical screenplay entries", async () => {
   const screenplay = await readFile(new URL("../docs/CHAPTER-2-SCRIPT.md", import.meta.url), "utf8");
-  for (const id of ["15", "16", "17", "19", "21", "22", "23", "24", "25", "29", "32", "36", "42", "44", "45", "46", "48", "51", "65"]) {
+  for (const id of ["15", "16", "17", "19", "21", "22", "23", "24", "25", "29", "32", "36", "42", "44", "45", "46", "48", "51", "56", "65"]) {
     assert.ok(screenplay.includes("## C2-" + id + " —"), "missing canonical screenplay scene C2-" + id);
   }
 });
