@@ -118,6 +118,19 @@ test('Nayak and youth post exchanges require both sides of their authored contex
   assert.deepEqual(feed.getVisibleSocialFeedComments(tara, ['met-tara', 'c2-48-complete'], relationship).map(item => item.id), []);
 });
 
+
+test('Devika comments on Isha only after Devika is known and Isha’s parent post is eligible', async () => {
+  const feed = await loadModule('../src/world/phone-social-feed.ts');
+  const post = feed.AUTHORED_SOCIAL_FEED_POSTS.find(item => item.id === 'isha-layout-note-01');
+  assert.ok(post);
+  const ishaFlags = ['met-isha', 'c2-60-complete'];
+  assert.deepEqual(feed.getVisibleSocialFeedComments(post, ishaFlags, known()).map(item => item.id), []);
+  assert.deepEqual(feed.getVisibleSocialFeedComments(post, ['returned-devika-folder'], known()).map(item => item.id), []);
+  assert.deepEqual(feed.getVisibleSocialFeedComments(post, [...ishaFlags, 'returned-devika-folder'], known()).map(item => item.id), [
+    'isha-devika-comment', 'isha-layout-isha-reply'
+  ]);
+});
+
 test('Kavitha posts and comments require her existing acquaintance record, not a new met flag', async () => {
   const feed = await loadModule('../src/world/phone-social-feed.ts');
   const post = feed.AUTHORED_SOCIAL_FEED_POSTS.find(item => item.id === 'kavitha-field-note-01');
