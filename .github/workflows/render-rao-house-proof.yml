@@ -2,7 +2,7 @@ name: Render grandparents house environment preview
 
 on:
   push:
-    branches: [main]
+    branches: ["**"]
     paths:
       - "art-bible/blender/**"
       - ".github/workflows/render-rao-house-proof.yml"
