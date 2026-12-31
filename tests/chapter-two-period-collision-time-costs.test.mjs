@@ -11,11 +11,12 @@ test('the Chapter Two same-period follow-throughs do not consume the shared peri
     'chapterTwoShankarConversation',
     'chapterTwoNandiniSampleLesson',
     'chapterTwoIshaVersion',
-    'chapterTwoAppaCall',
     'chapterTwoAnanyaBridge'
   ]) {
     assert.ok(main.includes('openPersonalActivity(' + event + ', false)'), event + ' must preserve the current period');
   }
+  assert.ok(main.includes('openIncomingAppaCall(chapterTwoAppaCall)'), 'C2-72 must enter the incoming-call flow');
+  assert.ok(main.includes('openPersonalActivity(incomingEvent, false)'), 'answering C2-72 must preserve the current period');
 
   const late = await read('src/story/chapter-two-late-mainline.ts');
   const meeraFolder = late.slice(late.indexOf("id: 'c2-83-the-folder-she-closes'"));
