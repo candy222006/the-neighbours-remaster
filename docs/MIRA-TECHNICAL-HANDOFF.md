@@ -8,6 +8,7 @@ Candy has approved the post-story production sequence and ownership split in tha
 
 - **Main baseline at plan creation:** `b699041f43200177f1e6544c6f8d0091356c9601`. Re-fetch main before each task.
 - **Active work:** Phase 4 — phone ecosystem audit. Continue the direct instructions and acceptance bullets in PR #257; do not duplicate current-main work.
+- **Research gate:** before every substantial task, follow `docs/RESEARCH-PROTOCOL.md` and write a task-specific note under `docs/research/`. The initial Phase 4 research is `docs/research/PHASE-4-PHONE-ECOSYSTEM.md`; use official docs, inspect open-source code and relevant VN/adult-VN design references, then adapt findings to this project's existing architecture. Do not code from generic inspiration alone.
 - **Mira owns:** gameplay systems, exploration/map/hotspots, simulation, phone/computer, activities, persistence, technical animation/cutscene/audio playback, tests and implementation.
 - **Avi owns:** story/dialogue, narrative consequences, environment-art production, cinematic/visual direction, audio direction and review/merge authority for Mira's feature PRs.
 - **Candy owns:** creative direction, priority changes, asset-upload hold and final delivery decisions.
