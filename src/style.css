@@ -1888,7 +1888,7 @@
   background:
     linear-gradient(90deg,rgba(9,17,14,.88) 0%,rgba(10,19,15,.72) 29%,rgba(10,19,15,.12) 62%,rgba(8,15,12,.18) 100%),
     linear-gradient(0deg,rgba(8,14,11,.56),transparent 34%),
-    url('/assets/animated/coastal-title.svg') center/cover no-repeat;
+    none;
 }
 .title-menu-panel{
   width:min(440px,38vw);

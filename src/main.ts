@@ -196,12 +196,11 @@ if (!app) throw new Error('App root was not found.');
 
 app.innerHTML = `
 <div class="boot-screen" id="boot-screen" role="status" aria-live="polite">
-  <img class="boot-coastal-art" src="${publicAssetUrl('./assets/animated/coastal-loading.svg')}" alt="" aria-hidden="true">
   <img class="boot-game-logo" src="${publicAssetUrl('./assets/branding/the-neighbours-animated-logo.svg')}" alt="The Neighbours" fetchpriority="high">
   <p>SETTING THE SCENE</p>
   <span class="boot-caption">A LITTLE WORLD IS WAKING UP</span>
-  <div class="boot-progress-track" role="progressbar" aria-label="Loading essential artwork" aria-valuemin="0" aria-valuemax="2" aria-valuenow="0"><span class="boot-progress-fill" id="boot-progress-fill"></span></div>
-  <span class="boot-progress-status" id="boot-progress-status" aria-live="polite">Preparing artwork · 0/2</span>
+  <div class="boot-progress-track" role="progressbar" aria-label="Loading essential artwork" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><span class="boot-progress-fill" id="boot-progress-fill"></span></div>
+  <span class="boot-progress-status" id="boot-progress-status" aria-live="polite">Preparing artwork · 0/1</span>
 </div>
 <main class="vn-shell">
   <header class="topbar"><div class="wordmark">THE <span>NEIGHBOURS</span></div><nav><span id="active-slot-indicator" class="slot-indicator">SLOT 1</span><button id="map-button">MAP</button><button id="town-life-button">LIFE</button><button id="calendar-button">CALENDAR</button><button id="journal-button">JOURNAL</button><button id="explore-button" hidden>EXPLORE</button><button id="phone-button">PHONE <span id="phone-unread" hidden></span></button><button id="inventory-button">BAG</button><button id="history-button">LOG</button><button id="people-button">PEOPLE</button><button id="menu-button">MENU</button></nav></header>
@@ -10001,7 +10000,7 @@ const startBootReadiness = (): void => {
 
   const essentialImages = Array.from(
     bootScreen.querySelectorAll<HTMLImageElement>(
-      '.boot-coastal-art, .boot-game-logo'
+      '.boot-game-logo'
     )
   );
   const settled = new Set<HTMLImageElement>();
