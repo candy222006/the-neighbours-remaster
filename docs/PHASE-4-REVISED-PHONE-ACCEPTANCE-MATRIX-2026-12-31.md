@@ -1,3 +1,5 @@
+> **Live status correction — 31 December 2026:** Current `main` is `c6736453290ec2ca41c70e04d25ab698ff9b63ef`. #454 (Meera authored player-originated messaging) and #455 (Arjun call response) are merged; #447 is closed as duplicate. #442 and #444 research are merged. #448–#452 are merged. Post-merge Verify [#52988212376](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52988212376) and Pages deploy [#52988212341](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52988212341) passed. Therefore older matrix rows marking #448/#450/#452/#447 as unmerged are historical. Remaining Phase 4 acceptance gaps: call lifecycle, richer social profile/player interaction/content loop, meaningful invitation/plan content using approved existing story context, utility truthfulness/player value, and combined real-browser/persistence/offline verification. See `docs/CHATGPT-HANDOFF.md` for the live baseline and next task.
+
 # Phase 4 Phone Ecosystem — Revised Acceptance Matrix
 
 **Updated:** 31 December 2026  
