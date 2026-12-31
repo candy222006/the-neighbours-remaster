@@ -25,6 +25,8 @@ import { getFamilyCallArcEvent } from './story/arcs/family';
 import { getFamilyCheckIns, type FamilyCheckIn, type FamilyCheckInCharacter } from './story/family-checkins';
 import { getFamilyCallJournalTitle, getPhoneCallHistory } from './world/phone-calls';
 import { createPlayerPhoneMessage, getPlayerPhoneMessages, retainPlayerPhoneMessageFlags, PLAYER_PHONE_MESSAGE_MAX_LENGTH } from './world/phone-outbox';
+import { AUTHORED_PHONE_CONVERSATIONS } from './world/phone-authored-content';
+import { chooseAuthoredPhoneConversationResponse, getAuthoredPhoneConversationResponse, isAuthoredPhoneConversationAvailable, isAuthoredPhoneConversationUnread, markAuthoredPhoneConversationRead, retainAuthoredPhoneConversationFlags } from './world/phone-conversations';
 import { getVideoCallInvitation } from './world/video-calls';
 import { createPhoneReminder, deletePhoneReminder, getDuePhoneReminders, getPhoneReminders, setPhoneReminderCompleted, updatePhoneReminder, type PhoneReminder, type PhoneReminderPeriod } from './world/phone-reminders';
 import { getDailySocialExchange } from './world/social-dialogue';
@@ -409,6 +411,7 @@ function getPhoneAppIndicatorCounts(): { messages: number; private: number; feed
   const dayContext = { flags: state.flags, dayIndex: todayIndex };
   const messages = unlockedPhoneMessages().filter(message => !state.readMessages.includes(message.id)).length;
   const privateThreads = phoneThreads.filter(thread => state.flags.includes(thread.requiresFlag) && !state.flags.includes('phone-thread-read:' + thread.id)).length;
+  const authoredPrivateMessages = AUTHORED_PHONE_CONVERSATIONS.filter(conversation => isAuthoredPhoneConversationUnread(conversation, state.flags)).length;
   const posts = neighbourhoodPosts.filter(post => state.flags.includes(post.requiresFlag) && !state.flags.includes('phone-feed-seen:' + post.id)).length;
   const familyCheckIns = getFamilyCheckIns(getObjectiveDayIndex()).filter(message => !state.readMessages.includes(message.id)).length;
   const reminders = getDuePhoneReminders(state.flags, getObjectiveDayIndex(), currentPhoneReminderPeriod()).length;
@@ -416,10 +419,10 @@ function getPhoneAppIndicatorCounts(): { messages: number; private: number; feed
     .filter(plan => getObjectiveStatus(plan, dayContext) === 'active').length;
   return {
     messages,
-    private: privateThreads + familyCheckIns,
+    private: privateThreads + familyCheckIns + authoredPrivateMessages,
     feed: posts,
     calendar: reminders + plansToday,
-    notifications: messages + privateThreads + familyCheckIns + posts + reminders + plansToday
+    notifications: messages + privateThreads + familyCheckIns + authoredPrivateMessages + posts + reminders + plansToday
   };
 }
 
@@ -999,6 +1002,56 @@ function appendPlayerPhoneComposer(parent: HTMLElement, recipientId: string, rec
   parent.append(form);
 }
 
+function appendAuthoredPhoneConversation(parent: HTMLElement, conversation: typeof AUTHORED_PHONE_CONVERSATIONS[number]): void {
+  if (!isAuthoredPhoneConversationAvailable(conversation, state.flags)) return;
+  const section = document.createElement('section');
+  section.className = 'phone-authored-conversation';
+  section.dataset.phoneTarget = conversation.id;
+  const heading = document.createElement('header');
+  const label = document.createElement('strong');
+  label.textContent = 'FOLLOW-UP MESSAGE';
+  const recipient = document.createElement('span');
+  recipient.textContent = conversation.recipientName;
+  heading.append(label, recipient);
+  const incoming = document.createElement('p');
+  incoming.className = 'phone-bubble phone-bubble-incoming';
+  incoming.textContent = conversation.message;
+  section.append(heading, incoming);
+
+  const selectedResponse = getAuthoredPhoneConversationResponse(conversation, state.flags);
+  if (selectedResponse) {
+    const outgoing = document.createElement('p');
+    outgoing.className = 'phone-bubble phone-bubble-outgoing';
+    outgoing.textContent = selectedResponse.label;
+    const followUp = document.createElement('p');
+    followUp.className = 'phone-thread-response';
+    followUp.textContent = conversation.recipientName + ': ' + selectedResponse.followUp;
+    section.append(outgoing, followUp);
+  } else {
+    const choices = document.createElement('div');
+    choices.className = 'phone-reply-choices phone-authored-response-choices';
+    for (const response of conversation.responses) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.dataset.phoneResponse = response.id;
+      button.textContent = response.label;
+      button.addEventListener('click', () => {
+        const nextFlags = chooseAuthoredPhoneConversationResponse(state.flags, conversation, response.id);
+        if (!nextFlags) {
+          toast('This conversation has already been answered or is no longer available.');
+          return;
+        }
+        state.flags = nextFlags;
+        save(true);
+        renderPhone();
+      });
+      choices.append(button);
+    }
+    section.append(choices);
+  }
+  parent.append(section);
+}
+
 function renderPrivatePhoneThreads(): void {
   const container = $('#phone-private-threads');
   container.innerHTML = '';
@@ -1011,6 +1064,15 @@ function renderPrivatePhoneThreads(): void {
   for (const thread of threadsToMarkRead) {
     const readFlag = 'phone-thread-read:' + thread.id;
     if (!state.flags.includes(readFlag)) { state.flags.push(readFlag); markedRead = true; }
+  }
+  const conversationsToMarkRead = selectedPhoneTarget?.tab === 'private'
+    ? AUTHORED_PHONE_CONVERSATIONS.filter(conversation => selectedPhoneTarget?.id === conversation.id || selectedPhoneTarget?.id === conversation.recipientId)
+    : AUTHORED_PHONE_CONVERSATIONS;
+  for (const conversation of conversationsToMarkRead) {
+    if (isAuthoredPhoneConversationUnread(conversation, state.flags)) {
+      state.flags = markAuthoredPhoneConversationRead(state.flags, conversation);
+      markedRead = true;
+    }
   }
   if (markedRead) save(true);
   if (!available.length) {
@@ -1088,6 +1150,9 @@ function renderPrivatePhoneThreads(): void {
         choices.append(button);
       }
       card.append(choices);
+    }
+    for (const conversation of AUTHORED_PHONE_CONVERSATIONS.filter(item => item.recipientId === thread.id)) {
+      appendAuthoredPhoneConversation(card, conversation);
     }
     appendPlayerPhoneMessages(card, thread.id);
     appendPlayerPhoneComposer(card, thread.id, thread.name);
@@ -1596,6 +1661,11 @@ function renderPhoneNotifications(): void {
   for (const thread of phoneThreads) {
     if (state.flags.includes(thread.requiresFlag) && !state.flags.includes('phone-thread-read:' + thread.id)) {
       notifications.push({ title: 'Private message · ' + thread.name, detail: thread.prompt, tab: 'private', targetId: thread.id });
+    }
+  }
+  for (const conversation of AUTHORED_PHONE_CONVERSATIONS) {
+    if (isAuthoredPhoneConversationUnread(conversation, state.flags)) {
+      notifications.push({ title: 'Private message · ' + conversation.recipientName, detail: conversation.message, tab: 'private', targetId: conversation.id });
     }
   }
   for (const message of getFamilyCheckIns(getObjectiveDayIndex())) {
@@ -2892,7 +2962,8 @@ function restoreSave(raw: string): boolean {
     const restoredFlagsWithRaviStoreStock = retainRaviStoreStockFlags(rawFlags, restoredFlags, restoredWorld.dayIndex);
     const restoredFlagsWithTeaStallStock = retainTeaStallStockFlags(rawFlags, restoredFlagsWithRaviStoreStock, restoredWorld.dayIndex);
     const restoredFlagsWithPlayerMessages = retainPlayerPhoneMessageFlags(rawFlags, restoredFlagsWithTeaStallStock);
-    const restoredFlagsWithPublicPlaceVisits = retainPublicPlaceVisitFlags(rawFlags, restoredFlagsWithPlayerMessages, restoredWorld.dayIndex);
+    const restoredFlagsWithPhoneConversations = retainAuthoredPhoneConversationFlags(rawFlags, restoredFlagsWithPlayerMessages, AUTHORED_PHONE_CONVERSATIONS);
+    const restoredFlagsWithPublicPlaceVisits = retainPublicPlaceVisitFlags(rawFlags, restoredFlagsWithPhoneConversations, restoredWorld.dayIndex);
     const restoredFlagsWithOutdoorObservations = retainOutdoorObservationFlags(rawFlags, restoredFlagsWithPublicPlaceVisits);
     state = {
       version: 12,
