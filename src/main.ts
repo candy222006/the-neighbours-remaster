@@ -176,7 +176,7 @@ const portraitAssets: Record<PortraitCharacterKey, string> = {
   meera: new URL('../art-bible/characters/meera.png', import.meta.url).href,
   devika: new URL('../art-bible/characters/devika.png', import.meta.url).href
 };
-const titleBackdropAsset = new URL('../art-bible/bg02_grandparents_living_room.png', import.meta.url).href;
+const publicAssetUrl = (assetPath: string): string => new URL(assetPath, document.baseURI).href;
 const emptyStats = (): RelationshipStats => ({ familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 });
 const emptyRelationships = (): RelationshipBook => ({ ananya: emptyStats(), meera: emptyStats(), devika: emptyStats(), 'isha-shetty': emptyStats(), 'kabir-shetty': emptyStats(), 'kiran-shetty': emptyStats(), 'deepa-shetty': emptyStats(), 'rohan-nayak': emptyStats(), 'tara-nayak': emptyStats(), 'sandeep-nayak': emptyStats(), 'kavitha-nayak': emptyStats(), lakshmi: emptyStats(), raghav: emptyStats(), nandini: emptyStats(), arjun: emptyStats(), ajja: emptyStats(), ajji: emptyStats() });
 const emptyMemories = (): MemoryBook => ({ ananya: [], meera: [], devika: [], 'isha-shetty': [], 'kabir-shetty': [], 'kiran-shetty': [], 'deepa-shetty': [], 'rohan-nayak': [], 'tara-nayak': [], 'sandeep-nayak': [], 'kavitha-nayak': [], lakshmi: [], raghav: [], nandini: [], arjun: [], ajja: [], ajji: [] });
@@ -190,13 +190,13 @@ if (!app) throw new Error('App root was not found.');
 
 app.innerHTML = `
 <div class="boot-screen" id="boot-screen" role="status" aria-live="polite">
-  <img class="boot-coastal-art" src="/assets/animated/coastal-loading.svg" alt="" aria-hidden="true">
+  <img class="boot-coastal-art" src="${publicAssetUrl('./assets/animated/coastal-loading.svg')}" alt="" aria-hidden="true">
   <div class="menu-character-stage boot-character-stage" data-menu-character-stage="boot" aria-hidden="true">
     <figure class="menu-character-card" data-menu-character="ananya"><div class="title-character-frame"><img alt=""><div class="portrait-motion"><span class="portrait-eyelid portrait-eyelid-left"></span><span class="portrait-eyelid portrait-eyelid-right"></span></div></div><figcaption>Ananya</figcaption></figure>
     <figure class="menu-character-card" data-menu-character="meera"><div class="title-character-frame"><img alt=""><div class="portrait-motion"><span class="portrait-eyelid portrait-eyelid-left"></span><span class="portrait-eyelid portrait-eyelid-right"></span></div></div><figcaption>Meera</figcaption></figure>
     <figure class="menu-character-card" data-menu-character="devika"><div class="title-character-frame"><img alt=""><div class="portrait-motion"><span class="portrait-eyelid portrait-eyelid-left"></span><span class="portrait-eyelid portrait-eyelid-right"></span></div></div><figcaption>Devika</figcaption></figure>
   </div>
-  <img class="boot-game-logo" src="/assets/branding/the-neighbours-animated-logo.svg" alt="The Neighbours" fetchpriority="high">
+  <img class="boot-game-logo" src="${publicAssetUrl('./assets/branding/the-neighbours-animated-logo.svg')}" alt="The Neighbours" fetchpriority="high">
   <p>SETTING THE SCENE</p>
   <span class="boot-caption">A LITTLE WORLD IS WAKING UP</span>
   <span class="boot-loading-rule" aria-hidden="true"></span>
@@ -207,7 +207,6 @@ app.innerHTML = `
     <div class="scene-art scene-arrival" id="scene-art"><div class="sky"></div><div class="hills"></div><div class="house"></div><div class="mango-tree"></div><div class="ground"></div><div class="atmosphere" aria-hidden="true"></div><div class="foreground" aria-hidden="true"></div><div class="scene-hotspots" id="scene-hotspots" hidden aria-label="Things to inspect in this scene"></div></div>
     <div class="chapter-tag" id="chapter-tag">CHAPTER 01 · A PLACE TO STAY</div>
     <div class="title-screen" id="title-screen">
-      <img class="title-scene-art" src="${titleBackdropAsset}" alt="" aria-hidden="true" fetchpriority="high" decoding="async" draggable="false">
       <div class="title-backdrop-grain" aria-hidden="true"></div>
       <section class="title-menu-panel" aria-label="Main menu">
         <div class="title-brand-kicker"><span class="brand-rule"></span> A NEIGHBOURHOOD STORY <span class="brand-rule"></span></div>

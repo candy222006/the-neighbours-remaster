@@ -32,11 +32,5 @@
       "bytes": 3086
     }
   ],
-  "deferredReferences": [
-    {
-      "source": "src/main.ts",
-      "reference": "../art-bible/bg02_grandparents_living_room.png",
-      "reason": "Approved static title-environment artwork is deferred to the visual integration phase. Preserve the authored still-image reference; do not substitute unrelated loading or animated art."
-    }
-  ]
+  "deferredReferences": []
 }
