@@ -1,5 +1,20 @@
 # Kannada-English Dialogue Voice Guide
 
+## Player-facing spelling standard
+- All Kannada must be written in Roman letters. Never display Kannada Unicode script in dialogue, choices, phone messages, journal entries or other player-facing text.
+- Prefer simple spoken spellings a Kannada speaker can read immediately: `Howdu`, `heli hogu`, `tumba`, `nanu`, `ninu`, `innu`, `beku`, `illa`, `enilla`, `yavaga`, `hogbeku`, `ee`, `aytu`, `ayta`, `hogona`, `beda`, `sasive` and `kanstide`.
+- Avoid academic-looking doubled vowels and consonants where a simpler phonetic spelling is clearer (`tumba`, not `tunbaa`; `howdu`, not `haudu`; `ee`, not `ii`; `aytu`, not `aaytu`; `beda`, not `beeda`; `hogona`, not `hoogoona`).
+- When an English loanword is spoken inside Kannada, keep its normal English spelling (`traffic`, `room`, `camera`, `photo`, `brand`, `paper`, `notice`, `bakery`, `gloves`, `biscuit`, `sorry`, `Hi`) rather than spelling the English word phonetically.
+- Keep established proper names in their canonical English spelling (`Rao`, `Devika Menon`); do not phoneticise surnames or place names.
+- Keep each character's natural dialect and code-switching. Use familiar spoken forms such as `neevu`, `chennagittu`, `hagidre`, `hogu` and `ideya` where they fit the speaker. This is a readability standard, not a demand to make every speaker use identical wording.
+- When Saraswathi (Ajji) speaks directly to Candy, use the familiar singular `ninu` consistently. Reserve `neevu` for respectful or plural address to other people.
+
+## Player-facing script requirement (mandatory)
+- Write every Kannada word and sentence in Roman letters, never Kannada Unicode script. Example: `Howdu, heli hogu.`
+- Use readable, familiar phonetic spelling rather than academic transliteration. Prefer familiar phonetic forms such as `Howdu`, `heli hogu`, `Gottu`, `Ayyo`, `Sari`, `tumba`, `maga`, `Ajji` and `Ajja`. Avoid academic-looking spellings when a simpler spoken form is clearer.
+- Keep Kannada-English code-switching natural, but do not place Kannada script beside an English translation.
+- This applies to dialogue, choice labels, UI text, journal text and any player-visible story content. Internal notes may use Kannada script only when strictly necessary for linguistic reference.
+
 English remains the primary reading language, but Kannada-English code-switching is a regular part of how this neighbourhood speaks.
 
 ## Core rules
@@ -47,3 +62,10 @@ These are working directions drawn from the established character bible and curr
 - **Basavaraj:** An auto-rickshaw driver. His speech is quicker and more practical, shaped by passengers, traffic, weather and the rhythm of shifts. Let Kannada-English mixing feel casual and situational rather than ornamental.
 
 Keep their voices distinct from one another and from the tea-stall owner. They are recurring background locals, not interchangeable comic sidekicks.
+
+
+## Dialogue attribution and presentation
+
+- A scene whose speaker is a named character is rendered with that character's portrait and name. Its text must therefore be dialogue that the named character could actually say; do not put third-person action narration (for example, “She checks the phone” or “He points down the road”) inside that character's speaking panel.
+- When a beat contains Candy's actions, several speakers, or action narration between lines, use `speaker: 'Narration'` and keep Candy's perspective first-person. Attribute spoken lines through quotation marks and clear context.
+- Keep a named speaker when the beat is genuinely that character speaking. Do not remove character presence merely to satisfy a mechanical rule; split a mixed exchange into separate authored beats when that improves pacing and preserves a visible character moment.

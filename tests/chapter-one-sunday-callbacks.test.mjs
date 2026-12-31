@@ -29,7 +29,15 @@ test('Sunday callback choices are one-shot and return to the follow-up hub', () 
   const followup = story['sunday-evening-followup'];
   const callbacks = initial.filter(choice => choice.requiresNotFlag);
 
-  assert.equal(callbacks.length, 17);
+  assert.equal(callbacks.length, 6);
+  assert.deepEqual(callbacks.map(choice => choice.next).sort(), [
+    'sunday-community-callback',
+    'sunday-grandfather-memory-callback',
+    'sunday-grandmother-memory-callback',
+    'sunday-relationship-ananya',
+    'sunday-relationship-devika',
+    'sunday-relationship-meera'
+  ]);
   assert.deepEqual(followup.choices, initial);
   for (const choice of callbacks) {
     assert.ok(choice.effects?.some(effect => effect.flag === choice.requiresNotFlag),
@@ -44,12 +52,19 @@ test('Sunday callback choices are one-shot and return to the follow-up hub', () 
   ]);
 });
 
+test('repeated Sunday callback hub uses a concise transition rather than replaying long atmosphere', () => {
+  const followup = story['sunday-evening-followup'];
+  const words = followup.text.trim().split(/\s+/).filter(Boolean).length;
+  assert.ok(words <= 16, 'the follow-up text repeats after each callback and should stay concise');
+  assert.match(followup.text, /conversation settles back into the easy quiet of the veranda/i);
+});
+
 test('the player can take multiple unlocked Sunday callbacks before choosing the chapter close', () => {
   const choices = story['sunday-evening'].choices;
   const requiredFlags = choices.map(choice => choice.requiresFlag).filter(Boolean);
   const state = blankState(requiredFlags);
   let available = progression.getAvailableChoices(choices, state);
-  assert.equal(available.length, 20);
+  assert.equal(available.length, 9);
 
   const first = available.find(choice => choice.next === 'sunday-relationship-ananya');
   assert.ok(first);
@@ -74,7 +89,7 @@ test('the player can take multiple unlocked Sunday callbacks before choosing the
     available = progression.getAvailableChoices(story['sunday-evening-followup'].choices, state);
   }
 
-  assert.equal(completed, 17);
+  assert.equal(completed, 6);
   assert.deepEqual(available.map(choice => choice.next), [
     'sunday-close-people',
     'sunday-close-quiet',
@@ -84,7 +99,8 @@ test('the player can take multiple unlocked Sunday callbacks before choosing the
 
 test('negative story-flag requirements hide only the callback already consumed', () => {
   const choices = story['sunday-evening-followup'].choices;
-  const state = blankState(['sunday-callback-seen:sunday-relationship-ananya']);
+  const earnedFlags = choices.map(choice => choice.requiresFlag).filter(Boolean);
+  const state = blankState([...earnedFlags, 'sunday-callback-seen:sunday-relationship-ananya']);
   const available = progression.getAvailableChoices(choices, state);
   assert.ok(!available.some(choice => choice.next === 'sunday-relationship-ananya'));
   assert.ok(available.some(choice => choice.next === 'sunday-relationship-meera'));

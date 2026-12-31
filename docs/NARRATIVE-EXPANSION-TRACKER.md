@@ -4,7 +4,7 @@
 **Current source:** `src/story/chapter-1.ts`  
 **Purpose:** Expand the playable story itself—not inflate the beat count or count mutually exclusive branches as if one player sees all of them.
 
-## Latest reproducible source audit — 28 December 2026 (prologue integration)
+## Historical source audit — 28 December 2026 (before callback/menu consolidation)
 
 The new-game entry now begins with a short Monday-morning family-home prologue before the existing town-arrival beat. One player-facing choice records why Candy is looking forward to the longer stay: unhurried time with Ajja and Ajji, seeing the neighbourhood as it is now, or experiencing a different everyday rhythm. The three branches converge before the existing arrival scene and cutscene. Existing saves already at `arrival` are not reset or replayed through the prologue.
 
@@ -16,15 +16,26 @@ The selected motivation is stored as exactly one of:
 Chapter Two's C2-57 family-call screenplay uses only the recorded flag for one short callback. Legacy saves without the flag omit it. This is a memory lens, not a personality diagnosis, relationship score or route gate.
 
 The reproducible Chapter One graph audit on the prologue-integrated code reports:
-- **274 story beats**, all reachable from `prologue` through declared transitions.
-- **24,752 all-branch words**, counting beat text, choice labels and choice responses.
-- **5,993 words on the shortest declared path** and **13,576 on the longest declared path**.
-- **998,253,555,790,454,218,327,377,752,358,912,000 declared graph paths**.
+- **274 story beats**, all reachable from `prologue` through declared transitions in that earlier source snapshot.
+- **24,752 all-branch words**, **5,993 shortest-path words**, **13,576 longest-path words** and the recorded graph-path count were produced by the earlier metric implementation. These values are historical and must not be quoted as current after the 29 December callback consolidation.
 
-**Metric limitation:** the route test respects one-shot `requiresNotFlag` callbacks but does not fully simulate positive `requiresFlag` eligibility. The longest path and graph-path count are therefore theoretical structural bounds, not guaranteed player routes. These figures exclude exploration copy, travel, free-roam activities and time spent considering choices. No actual playtime or Android-device test is claimed.
+The earlier route test did not fully simulate positive requiresFlag eligibility. Its route figures were theoretical structural bounds, not verified player routes. Exact-head Verify run **#52192737392** passed on code head `0ede61bcd3765211e8fc9204d847f54a345e789b`; that run predates the current callback/menu changes.
 
-Exact-head Verify run **#52192737392** passed on code head `0ede61bcd3765211e8fc9204d847f54a345e789b`: 552 tests passed, story/relationship validation passed, TypeScript checking passed and the production build passed. A later documentation-only route-matrix update is awaiting its own exact-head Verify on the current PR head.
 
+## Current source audit — 29 December 2026 (callback/menu consolidation)
+
+- **262 story beats** are present in the current Chapter One source. The latest editorial pass consolidates the repeated Wednesday bakery conversation into one shared beat after the Meera-specific and route-neutral evening branches. The quiet Saturday garden-memory scene no longer promises a Sunday morning tour that the runtime does not offer. The attended Saturday rota now clearly shows Ananya correcting a mistaken Tuesday entry to Wednesday, consistent with her earlier availability.
+- An independent source-only scan found all 262 beats reachable from the prologue, no missing next/choice destinations, no backward day/period transitions, zero Kannada Unicode characters, no temporary autoChoice metadata, and no exact repeated long sentences after the Wednesday consolidation. These are static checks, not a manual playthrough or CI result.
+- **Cross-chapter family continuity:** Nandini's Friday course call now keeps her at the interest/decision stage rather than claiming she has enrolled or attended a first session. This matches C2-57, where she is still exploring ideas and has not enrolled.
+- **Friday sibling-call continuity:** Arjun's two closing responses now lead to distinct follow-ups: one answers Candy's update about settling in, the other answers Candy's question about Arjun's busy week. Both return cleanly to Saturday morning.
+- **Chapter boundary:** the Sunday-night closing narration now makes clear that the week has ended but Candy's extended stay continues; it no longer reads as if he is leaving the town.
+- **Shortest-route read-through:** the 89-beat, 5,978-word shortest flag-valid route was read in sequence. It declines the tea stall, misses Meera's first encounter, stays home on Saturday and takes a quiet Sunday. The pass caught four continuity mismatches (Ananya's name exchange, the unvisited Wednesday square, the Friday Appa reply and the week/stay boundary); each has been corrected and regression coverage added. A final re-read after those local edits remains due.
+- The Saturday task selector has **three actual tasks**. The Sunday veranda hub has **six earned one-shot callbacks** plus its three independent closing responses.
+- Four non-task Saturday follow-ups and twelve detailed Sunday callbacks are preserved in docs/CHAPTER-1-DEFERRED-CALLBACK-RESERVE.md for later ordinary interactions or the People journal.
+- A fresh independent route calculation follows player-visible choices, positive/negative story-flag gates, entry flags, choice effects and the renderer's next-beat fallback. It counts **23,618 words across all visible branches**, **5,978 words on the shortest flag-valid path**, **12,043 words on the longest flag-valid path**, and **27,261,005,131,377,819,648,000** complete flag-valid graph routes. These figures are source-derived and pending exact-head automated test confirmation; they are not measured playtime.
+- The Wednesday evening Meera and route-neutral branches now share one bakery conversation rather than repeating it. The existing Wednesday/Thursday continuity safeguards and the Sunday attendance/knowledge gates remain in place.
+- Romanised Kannada retains the simpler spoken forms (`ee`, `aytu`, `ayta`, `hogona`, `beda`, `sasive`, `kanstide`) and normal English loanwords (`gloves`, `biscuit`, `sorry`, `Hi`). The current runtime source scan finds zero Kannada-script characters; the full character-specific editorial voice pass remains open.
+- PR #371 remains open/draft/unmerged. The latest head has no pull_request or push Actions run; the earlier successful run predates these changes. No Android-device playthrough or measured playtime is claimed.
 
 ## Chapter-length target
 
@@ -66,11 +77,11 @@ A short route chosen by declining an activity should still feel complete and sub
 
 ## Remaining narrative work
 
-1. **Validate a realistic representative route:** The shortest declared path is 5,993 words and the longest theoretical path is 13,576. Positive-flag eligibility is not fully simulated, so calculate a route that can actually occur before claiming the 12,000–16,000 target has been met.
+1. **Validate a realistic representative route:** the current flag-valid range is 5,978–12,043 words, with the longest route just above the 12,000-word lower edge of the authoring target. Identify a representative first-playthrough route and decide whether additional content is genuinely needed; do not pad optional scenes or force the player into every encounter.
 2. **Strengthen cross-week continuity:** The prologue motivation is now recorded and has a Chapter Two screenplay callback. Continue carrying forward only choices and encounters the player actually experienced.
 3. **Give neighbours independent lives:** Preserve selective glimpses of Ananya's family/work, Meera's photography commitments and Devika's professional responsibilities without making every scene a visit from a neighbour.
-4. **Review short routes:** Declining the tea stall, Meera encounter, Saturday event or Sunday outing must still produce a coherent and satisfying first week.
-5. **Complete the editorial read-through:** Read a representative route end-to-end, remove repeated explanations, and check that the opening prologue flows naturally into the existing arrival scene.
+4. **Review short routes:** the first full end-to-end read-through of the shortest flag-valid path is complete. It declines the tea stall, misses Meera's first encounter, stays home on Saturday and chooses a quiet Sunday. Four local continuity fixes were made from that read; the final re-read after those edits remains open.
+5. **Complete the editorial read-through:** read a representative attended route end-to-end, remove repeated explanations, and check that the opening prologue flows naturally into the existing arrival scene. The shortest route has had its first full read; the typical attended route remains.
 6. **Manual pacing remains unverified:** Actual playtime still requires a real playthrough on the target Android build. Automated route metrics are not a substitute.
 
 ## Writing and quality rules
@@ -97,8 +108,8 @@ The current length test is an early floor, not the final acceptance target. Befo
 - Added named persistent flags for the six distinct Saturday contributions.
 - Sunday evening now offers a specific callback only when the player made the matching contribution. These are optional conversational choices, not automatic recaps.
 - Added six distinct Saturday contribution outcomes across the community task and its follow-up. The watering rota, listening and equipment routes each have a distinct relationship effect and a matching Sunday conversation.
-- Each contribution has one corresponding Sunday callback; duplicate alternatives for the same flag were removed so the evening conversation stays clear and does not offer two versions of the same follow-up.
-- Sunday callbacks are shown only when the player made the corresponding contribution; the ordinary Sunday responses remain available to every player.
+- Individual Saturday contribution flags and memories remain recorded for later ordinary interactions or the People journal. The Sunday veranda surfaces one general community callback only when the player attended the gathering; it does not add a separate prompt for each task or support role.
+- The other live Sunday callbacks are gated by the actual neighbour meeting or exact grandparents' memory conversation. The three closing responses remain available regardless of callback eligibility.
 - Existing saves remain compatible because the new flags are additive; older saves simply see the Sunday choices available to them.
 - Added regression coverage for the contribution effects, saved flags, relationship gates and exact flag-to-scene destinations.
 
@@ -166,4 +177,9 @@ The route figures count only the executable story graph and the stated text fiel
 
 This 26 December 2026 measurement (258 beats / 23,302 all-branch words / 5,486 shortest / 10,283 longest) was superseded by the 27 December 2026 audit at the top of this tracker. The 142-beat snapshot and approximate 12,144-word screenplay estimate are also historical. The current route test is the source for future comparisons unless its counting definition changes.
 
-At 150 words per minute, the current longest measured route is about 72 minutes of reading and the shortest about 36 minutes, before pauses or exploration. This is not a measured playtime. A real playthrough still needs to be timed, and Chapter One remains a first-week opening rather than the whole game.
+The earlier 72-minute longest-route and 36-minute shortest-route reading estimates belong to the pre-consolidation graph and are no longer current. A fresh flag-valid route-metric run and a real Android playthrough are still required; Chapter One remains a first-week opening rather than the whole game.
+
+
+## Choice-cadence consolidation — 29 December 2026
+
+The Saturday task selector now contains only the three actual contribution tasks. Four non-task follow-ups were removed from the task menu and preserved in `docs/CHAPTER-1-DEFERRED-CALLBACK-RESERVE.md`. The Sunday veranda hub now exposes six one-shot callbacks at most: three general neighbour callbacks, one callback for attending the Saturday gathering, and the two earned grandparents' house-memory callbacks. Twelve detailed Sunday callbacks and the four Saturday follow-up scenes are deferred for later ordinary interactions or the People journal. The live callbacks are gated by the meeting, attendance or exact conversation flags that justify them.
