@@ -96,3 +96,12 @@ Approval is explicit and separate from technical readiness. Do not place review-
 - The first grandparents' house title illustration is stored as an Art Bible review candidate at `art-bible/environment-reference/grandparents-house-title-candidate.svg`.
 - It is not approved, is not part of the runtime asset manifest and must not be treated as final architectural canon.
 - The title-screen layout work uses the existing coastal title artwork until an environment candidate is reviewed and approved. A final cinematic menu background still requires a higher-fidelity environment asset aligned with the approved grandparents' home design.
+
+
+## Grandparents' house environment audit — 1 January 2027
+- Added `docs/GRANDPARENTS-HOUSE-ENVIRONMENT-SPEC.md` using the current master plan, World Bible, Game Design, town registry and `src/world/home-rooms.ts`.
+- The existing home explorer describes seven spaces: living room, kitchen, veranda, Candy's bedroom, entrance hall, dining room and back garden. Its named objects and room connections are recorded in the spec.
+- The repository image inventory contains character artwork and the early unapproved house SVG candidate, but no production-ready house exterior/interior image set. Runtime assets are currently animated coastal title/loading SVGs and logo.
+- Exact exterior architecture, floor plan, roof/facade and property orientation are not established by available canon. These remain proposals rather than invented facts.
+- The title hero composition is proposed as a wide garden/approach establishing view, with responsive negative space for the integrated title menu. No text, logo, characters or hotspots should be baked into the image.
+- Next: audit the current background rendering pipeline and room scene implementation, then prepare a room adjacency/sightline sketch before creating a single review candidate. No new art has been approved or added to runtime.
