@@ -1812,3 +1812,15 @@
 .phone-authored-conversation>header span{color:#7b8577;font-size:10px;font-weight:700}
 .phone-authored-response-choices{display:grid;gap:7px}
 .phone-authored-response-choices button{width:100%;min-height:44px;text-align:left;line-height:1.45;touch-action:manipulation}
+
+
+/* Authored neighbourhood-feed conversations remain visually attached to their post. */
+.phone-feed-post-authored{min-width:0}
+.phone-feed-comments{display:grid;gap:8px;margin:4px 0 12px;padding-top:10px;border-top:1px solid #ffffff18}
+.phone-feed-comments-heading{color:#9eaa9d;font-size:8px;font-weight:900;letter-spacing:.12em}
+.phone-feed-comment{min-width:0;padding:9px 10px;border-left:2px solid #9aab8d;background:#ffffff08}
+.phone-feed-comment.is-reply{margin-left:14px;border-left-color:#d5b58a;background:#d5b58a0b}
+.phone-feed-comment>strong{display:block;margin-bottom:4px;color:#e4d1b4;font:12px Georgia,serif}
+.phone-feed-comment>p{margin:0;color:#d4d7ca;font:11px/1.5 Georgia,serif;overflow-wrap:anywhere}
+.phone-feed-post-authored>header span{max-width:48%;text-align:right;line-height:1.4}
+.phone-feed-post-authored [data-social-post-like]{min-height:36px}
