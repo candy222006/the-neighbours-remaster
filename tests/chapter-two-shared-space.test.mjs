@@ -826,7 +826,7 @@ test('C2-41 is a presence-gated optional Sunday alternative with accurate first-
   assert.deepEqual(event.choices[0].effects.map(effect => effect.flag), ['met-deepa-shetty', 'met-kabir']);
 
   const knownDeepa = arc.getC241OptionalEvent(
-    'SUNDAY', 'MORNING', 'shetty-home', ['met-deepa-shetty', 'c2-20-complete', 'c2-78-complete'], 3, base
+    'SUNDAY', 'MORNING', 'shetty-home', ['met-deepa-shetty', 'met-kabir', 'c2-20-complete', 'c2-78-complete'], 3, base
   );
   assert.doesNotMatch(knownDeepa.text, /I’m Deepa/);
   assert.doesNotMatch(knownDeepa.text, /I’m Kabir/);
