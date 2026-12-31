@@ -64,6 +64,7 @@ test('computer browser UI connects search, site navigation, reading history and 
   assert.match(main, /function renderComputerBrowser[\s\S]*?container\.innerHTML = ''[\s\S]*?searchComputerWeb\(query\)/);
   assert.match(main, /renderComputerWebsite\(container, site\.id\)/);
   assert.match(main, /renderComputerWebPage\(container, pageId\)/);
+  assert.match(main, /function renderComputerWebPage[\s\S]*?pageId === 'townline-feed'[\s\S]*?renderComputerSocialSite\(container\)/);
   assert.match(main, /computer-web-read:' \+ page\.id/);
   assert.match(main, /recordJournalEntry\('personal', page\.title, page\.body\)/);
   assert.match(main, /advanceWorldTimeWithinNeighbourHomeVisit\(\)/);
