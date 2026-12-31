@@ -63,7 +63,7 @@ test('group chat composer renders sent messages without inventing NPC replies or
   assert.match(main, /createPlayerPhoneMessage\(state\.flags, 'lane-residents', 'Lane Residents', draft\.value/);
   assert.match(main, /getPlayerPhoneMessages\(state\.flags, 'lane-residents'\)/);
   assert.match(main, /bubble\.className = 'phone-message phone-message-outgoing'/);
-  assert.match(main, /recordJournalEntry\\('people', 'Note to Lane Residents'/);
+  assert.ok(main.includes("recordJournalEntry('people', 'Note to Lane Residents'"));
   assert.match(main, /draft\.value = ''/);
   assert.match(main, /It is not delivered to neighbours and does not create an automatic reply/);
   const indicators = main.slice(main.indexOf('function getPhoneAppIndicatorCounts'), main.indexOf('function updatePhoneBadge'));
