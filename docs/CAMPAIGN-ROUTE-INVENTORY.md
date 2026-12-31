@@ -1,9 +1,10 @@
 ## Latest verified Chapter Two checkpoint — 31 December 2026
 
-- Exact PR #283 head: `72af9b3068665a3d57c018f5fae3feb3f14cf058`. Verify game [#52840588725](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52840588725) passed: **750/750 tests**, story/relationship validation, TypeScript checking and Vite production build.
-- The selected-path parser reports **72,067 shortest / 72,146 representative / 72,260 longest** across 61 required entries and seven major choices under full-attendance/full-cast assumptions. These are editorial estimates, not measured playtime or a typical-route prediction.
-- All sixteen same-date/period groupings have been audited; the eight shared-period follow-throughs that must not consume the period have source-level regression coverage.
+- Last verified runtime/source head: `13216f44ce3b06f8faab2d1afe982a2567edede7`; current documentation head before the acceptance protocol: `5d06844fc5eb8b86820082a4502dae7fbadf95fa`. Verify game [#52873895239](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52873895239) passed on that exact documentation head: **762/762 tests**, story/relationship validation, TypeScript checking and Vite production build.
+- The selected-path parser reports **72,192 shortest / 72,271 representative / 72,385 longest** across 61 required entries and seven major choices under full-attendance/full-cast assumptions. At 240 WPM this is approximately 5 h 01 min for the shortest route, an editorial estimate within the Chapter Two 5–6-hour planning band, not measured playtime.
+- All sixteen same-date/period groupings have been audited; the eight shared-period follow-throughs that must not consume the period have source-level regression coverage. The 63 dated route rows are checked against screenplay date/weekday metadata.
 - The runtime crosswalk records 61/61 required entries connected. This does not establish manual route playability, exhaustive accessibility or measured runtime.
+- The timed normal-route playthrough, missed-thread human checks and fluent native-speaker Romanized Kannada review remain outstanding. The reproducible protocol is in [docs/CHAPTER-2-PLAYTHROUGH-ACCEPTANCE.md](CHAPTER-2-PLAYTHROUGH-ACCEPTANCE.md).
 - PR #283 remains open, draft and unmerged. No merge/rebase, manual playthrough, Android test or APK readiness is claimed.
 
 ---
