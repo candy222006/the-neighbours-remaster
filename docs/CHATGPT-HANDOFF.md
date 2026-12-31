@@ -11,6 +11,7 @@
 - Preserve the seven Chapter Two major choices, optional C2-41, the June 29 date-boundary close, first-person Candy POV and Romanised Kannada.
 - Candy is 20M and stays at his paternal grandparents' existing home. Exactly six principal homes: grandparents, Ananya, Devika, Meera, Shetty and Nayak. Isha and Tara remain friendship-only.
 - Do not start Chapter Three or invent new scenes, choices, NPCs, jobs, schedules or systems without a genuine approved need.
+- Nikhil's introduction uses the existing `cafe-talked-to-nikhil` conversation flag; `visited-cafe` records location discovery only. Sahana introduces herself by name in her first mainline pharmacy conversation because no earlier authored introduction exists. Neither change creates a new flag or route.
 
 ## Technical status
 - Phase 3 is complete: #415, #417, #420 and clean current-main integrations #425, #426, #427 are merged.
