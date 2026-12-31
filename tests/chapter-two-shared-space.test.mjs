@@ -173,7 +173,8 @@ test('choosing to observe does not make the next stage claim Candy left the disc
     3
   );
   assert.ok(event);
-  assert.match(event.text, /continued the discussion since our first conversation/);
+  assert.match(event.text, /continued without assigning me a role/);
+  assert.match(event.text, /I am seeing the arrangement now, not claiming to have shaped it/);
   assert.doesNotMatch(event.text, /while I was elsewhere/);
 });
 
@@ -368,6 +369,8 @@ test('shared-space scenes include resident-to-resident exchanges only for people
   assert.match(opening.text, /Ananya tilts the sketchbook towards Meera/);
   assert.match(opening.text, /Devika taps the blank space beneath the noticeboard sketch/);
   assert.match(opening.text, /Meera asks whether the photographs could help residents compare the layouts/);
+  assert.match(opening.text, /A gust catches the corner of Ananya’s sketchbook/);
+  assert.match(opening.choices[0].response, /The residents who are here agree that the alternatives should stay clear/);
 
   const trial = sharedEvent(arc, 
     'SATURDAY', 'AFTERNOON', 'square',
@@ -378,6 +381,11 @@ test('shared-space scenes include resident-to-resident exchanges only for people
   assert.match(trial.text, /Meera offers to make a second set of photographs/);
   assert.match(opening.choices[0].response, /Ananya:.*Meera:.*Devika:/s);
   assert.match(trial.choices[0].response, /Ananya:.*Meera:.*Devika:/s);
+  assert.match(trial.choices[0].response, /Ananya returns to the chalk line/);
+  assert.match(trial.choices[0].response, /Meera offers to photograph the layout/);
+  assert.match(trial.choices[1].response, /Ananya marks the walking edge around the shaded bench/);
+  assert.match(trial.choices[2].response, /same viewpoints/);
+  assert.match(trial.choices[3].response, /The residents keep the bench position separate from the noticeboard cover/);
 
   const ananyaOnly = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', ['met-ananya'], 2);
   assert.doesNotMatch(ananyaOnly.text, /Meera|Devika/);
@@ -386,11 +394,15 @@ test('shared-space scenes include resident-to-resident exchanges only for people
   );
   assert.match(ananyaMeera.text, /Ananya tilts the sketchbook towards Meera/);
   assert.doesNotMatch(ananyaMeera.text, /Devika/);
+  assert.doesNotMatch(ananyaMeera.text, /A gust catches the corner/);
 
   const onlyAnanyaPresent = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', ['met-ananya', 'met-meera', 'met-devika'], 2, ['ananya']);
   assert.equal(onlyAnanyaPresent.character, 'ananya');
   assert.match(onlyAnanyaPresent.text, /Ananya has a sketchbook/);
   assert.doesNotMatch(onlyAnanyaPresent.text, /Meera|Devika/);
+  assert.doesNotMatch(onlyAnanyaPresent.text, /A gust catches the corner/);
+  assert.match(onlyAnanyaPresent.choices[0].response, /Ananya returns to her sketch/);
+  assert.doesNotMatch(onlyAnanyaPresent.choices[0].response, /Meera|Devika/);
   assert.doesNotMatch(onlyAnanyaPresent.text, /The residents have different ideas|conversation continues between them/);
   assert.doesNotMatch(onlyAnanyaPresent.choices[0].response, /Meera|Devika/);
 
