@@ -665,7 +665,7 @@
 .phone-reply-choices button,.phone-contact button{padding:10px 11px;border:1px solid #d5b58a66;background:#d5b58a0d;color:#f0d7b5;font-size:10px;text-align:left}
 .phone-feed-post>small{display:block;margin:-3px 0 8px;color:#9eaa9d;font-size:8px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
 .phone-feed-post>p{margin:0 0 12px;color:#e0dacc;font:13px/1.65 Georgia,serif}
-.phone-feed-post>button{padding:8px 12px;border:1px solid #d5b58a66;background:#d5b58a0d;color:#f0d7b5;font-size:9px;font-weight:800;letter-spacing:.1em}
+.phone-feed-post>button{min-height:44px;padding:8px 12px;border:1px solid #d5b58a66;background:#d5b58a0d;color:#f0d7b5;font-size:9px;font-weight:800;letter-spacing:.1em;touch-action:manipulation}
 .phone-contact-directory{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .phone-contact-directory .phone-contact{display:grid;gap:6px;padding:12px;border:1px solid #ffffff1d;background:#ffffff07}
 .phone-contact-directory .phone-contact strong{color:#f0d2a9;font:15px Georgia,serif}
@@ -1823,4 +1823,4 @@
 .phone-feed-comment>strong{display:block;margin-bottom:4px;color:#e4d1b4;font:12px Georgia,serif}
 .phone-feed-comment>p{margin:0;color:#d4d7ca;font:11px/1.5 Georgia,serif;overflow-wrap:anywhere}
 .phone-feed-post-authored>header span{max-width:48%;text-align:right;line-height:1.4}
-.phone-feed-post-authored [data-social-post-like]{min-height:36px}
+.phone-feed-post-authored [data-social-post-like]{min-height:44px;touch-action:manipulation}
