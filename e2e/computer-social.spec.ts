@@ -28,11 +28,11 @@ async function openTownline(page: Page): Promise<void> {
   await expect(drawer).toBeVisible();
   await drawer.locator('#dev-scene').selectOption('sunday-end');
   await activate(drawer.locator('#dev-jump'));
-  await expect(page.locator('#free-roam')).toBeVisible();
+  await expect(page.locator('#start-free-roam')).toBeVisible();
   await drawer.locator('#dev-flag').fill('met-ananya');
   await activate(drawer.locator('#dev-add-flag'));
   await drawer.evaluate(element => { (element as HTMLElement).hidden = true; });
-  await activate(page.locator('#free-roam'));
+  await activate(page.locator('#start-free-roam'));
   await expect(page.locator('#daily-life-screen')).toBeVisible();
 
   await activate(page.getByRole('button', { name: /EXPLORE THE HOUSE/ }));
