@@ -4,6 +4,8 @@ import { access, readFile } from 'node:fs/promises';
 
 const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
 const styles = await readFile(new URL('../src/style.css', import.meta.url), 'utf8');
+const deferredAssets = JSON.parse(await readFile(new URL('../scripts/asset-deferred-references.json', import.meta.url), 'utf8'));
+const assetManifest = JSON.parse(await readFile(new URL('../public/assets/asset-manifest.json', import.meta.url), 'utf8'));
 
 test('cinematic title menu preserves the established save and settings entry points', () => {
   for (const id of ['title-screen', 'start-button', 'continue-button', 'save-slots-button', 'title-settings-button', 'credits-button']) {
@@ -30,6 +32,8 @@ test('title and loading assets use deployment-relative public paths and no delet
   assert.ok(main.includes("publicAssetUrl('./assets/animated/coastal-loading.svg')"));
   assert.ok(main.includes("publicAssetUrl('./assets/branding/the-neighbours-animated-logo.svg')"));
   assert.doesNotMatch(main, /bg02_grandparents_living_room[.]png/);
+  assert.deepEqual(deferredAssets.references, [], 'removed title art must not remain in the deferred-reference allowlist');
+  assert.deepEqual(assetManifest.deferredReferences, [], 'generated manifest must not retain the removed title art');
   await access(new URL('../public/assets/animated/coastal-loading.svg', import.meta.url));
   await access(new URL('../public/assets/branding/the-neighbours-animated-logo.svg', import.meta.url));
   assert.doesNotMatch(main, /src="\/assets\/(?:animated|branding)\//);
