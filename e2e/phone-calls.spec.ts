@@ -5,7 +5,7 @@ async function activate(locator: Locator): Promise<void> {
   else await locator.click();
 }
 
-async function openPhoneSandbox(page: Page): Promise<void> {
+async function openPhoneSandbox(page: Page, flags: string[] = [], clock?: { dayIndex: number; periodIndex: number }): Promise<void> {
   await page.goto('/');
   await activate(page.locator('#start-button'));
   await expect(page.locator('#save-slots-modal')).toBeVisible();
@@ -25,6 +25,15 @@ async function openPhoneSandbox(page: Page): Promise<void> {
     await page.waitForTimeout(300);
   }
   await expect(drawer).toBeVisible();
+  for (const flag of flags) {
+    await drawer.locator('#dev-flag-input').fill(flag);
+    await activate(drawer.locator('#dev-add-flag'));
+  }
+  if (clock) {
+    await drawer.locator('#dev-day-index').fill(String(clock.dayIndex));
+    await drawer.locator('#dev-period-index').selectOption(String(clock.periodIndex));
+    await activate(drawer.locator('#dev-set-clock'));
+  }
   await drawer.evaluate(element => { (element as HTMLElement).hidden = true; });
   await activate(page.locator('#phone-button'));
   await expect(page.locator('#phone-modal')).toBeVisible();
@@ -79,4 +88,45 @@ test('hanging up before a response creates no completed call history and consume
   await expect(page.locator('#personal-activity-modal')).toBeHidden();
   await expect(page.locator('.phone-call-record')).toHaveCount(0);
   await expect(amma.getByRole('button', { name: 'VOICE CALL' })).toBeVisible();
+});
+
+test('the existing incoming Appa call can be answered, resumed and completed', async ({ page }) => {
+  await openPhoneSandbox(page, [], { dayIndex: 17, periodIndex: 2 });
+  await openCalls(page);
+  const incoming = page.locator('.phone-incoming-call');
+  await expect(incoming).toBeVisible();
+  await activate(incoming.getByRole('button', { name: 'OPEN INCOMING CALL' }));
+  const callModal = page.locator('#personal-activity-modal');
+  await expect(callModal).toBeVisible();
+  await expect(page.locator('#family-call-status')).toContainText('INCOMING CALL');
+  await expect(page.locator('#personal-activity-text')).toContainText('Appa is calling. Answer or decline.');
+
+  await activate(callModal.locator('[data-close="personal-activity-modal"]'));
+  const appa = page.locator('.phone-call-contact').filter({ hasText: 'Appa · Raghav' });
+  await expect(appa.getByRole('button', { name: 'RESUME INCOMING CALL' })).toBeVisible();
+  await activate(appa.getByRole('button', { name: 'RESUME INCOMING CALL' }));
+  await activate(page.locator('#personal-activity-choices').getByRole('button', { name: 'ANSWER' }));
+  await expect(page.locator('#family-call-status')).toContainText('CONNECTED');
+  await expect(page.locator('#personal-activity-text')).toContainText('Appa\'s name appears on the screen');
+
+  await activate(callModal.locator('[data-close="personal-activity-modal"]'));
+  await activate(appa.getByRole('button', { name: 'RESUME INCOMING CALL' }));
+  await expect(page.locator('#personal-activity-text')).toContainText('Appa\'s name appears on the screen');
+  await activate(page.locator('#personal-activity-choices').getByRole('button', { name: 'Continue.' }));
+  await expect(page.locator('#personal-activity-choices').getByRole('button', { name: 'END CALL' })).toBeVisible();
+  await activate(page.locator('#personal-activity-choices').getByRole('button', { name: 'END CALL' }));
+  await expect(callModal).toBeHidden();
+  await expect(page.locator('.phone-call-record').filter({ hasText: 'A call from Appa' })).toHaveCount(1);
+});
+
+test('declining the existing incoming Appa call uses its established missed outcome', async ({ page }) => {
+  await openPhoneSandbox(page, [], { dayIndex: 17, periodIndex: 2 });
+  await openCalls(page);
+  const incoming = page.locator('.phone-incoming-call');
+  await expect(incoming).toBeVisible();
+  await activate(incoming.getByRole('button', { name: 'OPEN INCOMING CALL' }));
+  await activate(page.locator('#personal-activity-choices').getByRole('button', { name: 'DECLINE' }));
+  await expect(page.locator('#personal-activity-modal')).toBeHidden();
+  await expect(page.locator('.phone-incoming-call')).toHaveCount(0);
+  await expect(page.locator('.phone-call-record')).toHaveCount(0);
 });
