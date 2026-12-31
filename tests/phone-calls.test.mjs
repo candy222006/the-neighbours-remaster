@@ -201,8 +201,10 @@ test('outgoing family call state is single-session, validated and save-slot scop
     version: 1, character: 'arjun', mode: 'voice', startedDayIndex: 4, startedPeriod: 'EVENING'
   });
   assert.equal(startPhoneCall(started, 'lakshmi', 'voice', 4, 'EVENING'), null);
-  assert.equal(startPhoneCall(secondSlot, 'lakshmi', 'voice', 4, 'EVENING')?.length, 2);
-  assert.equal(getPhoneCallSession(secondSlot)?.character, 'lakshmi');
+  const secondStarted = startPhoneCall(secondSlot, 'lakshmi', 'voice', 4, 'EVENING');
+  assert.ok(secondStarted);
+  assert.equal(secondStarted.length, 2);
+  assert.equal(getPhoneCallSession(secondStarted)?.character, 'lakshmi');
   assert.equal(getPhoneCallSession(started)?.character, 'arjun');
   assert.equal(selectPhoneCallResponse(started, 'personal-call-lakshmi', 0), null);
   const selected = selectPhoneCallResponse(started, 'personal-call-arjun', 0);
