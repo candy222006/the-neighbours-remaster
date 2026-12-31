@@ -646,6 +646,7 @@ function renderPhone(): void {
     const draft = $('#phone-message-draft') as HTMLTextAreaElement;
     const count = $('#phone-message-count');
     const send = $('#phone-message-send') as HTMLButtonElement;
+    send.textContent = 'SAVE NOTE';
     const groupJoined = state.flags.includes('joined-lane-group');
     const note = $('#phone-message-composer-note');
     note.textContent = groupJoined
