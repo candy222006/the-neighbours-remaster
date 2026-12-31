@@ -144,3 +144,18 @@ Please answer with current implementation facts separately from proposed changes
 - Better EMR Phone feature overview and terms: https://elckarow.itch.io/better-emr-phone
 - Existing phone call source: `src/world/phone-calls.ts`
 - Controlling Phase 4 acceptance: `docs/POST-STORY-DEVELOPMENT-PLAN.md` and `docs/DEVICE-ECOSYSTEM-PLAYER-VALUE-AUDIT-2026-12-31.md`
+
+## 9. Implementation decision — outgoing family-call vertical slice (31 December 2026)
+
+The live implementation has one supported call entry path: the player chooses an existing immediate-family contact and the game opens an authored response interaction. There is no authored incoming-call trigger, caller availability schedule for the Bengaluru-based family, or real audio/video transport. The first implementation therefore completes the existing **outgoing** interaction instead of inventing an incoming call, missed-call pressure or family schedule.
+
+- **Eligibility:** reuse the four existing family contacts and their existing authored choice flags. Lakshmi/Nandini video scenes remain invitation-gated by the latest check-in captured at call start.
+- **Connected state:** show the existing contact identity and an explicit connected/story-interaction status. This is authored text, not a simulated network connection.
+- **Conversation:** reuse the existing authored response choices for all four family members; no new dialogue, story event, route, relationship/stat effect or schedule is added.
+- **End:** a pre-response HANG UP clears the active session without advancing time or creating history. After a response is selected, END CALL completes the existing activity, advances one existing free-roam period (matching the prior activity contract), and lets the existing journal record become the single Recent Calls entry.
+- **Interruption/re-entry:** closing the call panel preserves the session. Calls shows RESUME CALL / RESUME VIDEO CALL. The exact response index and start-day snapshot are stored so a resumed check-in call cannot silently switch to newer authored content.
+- **Persistence:** a single validated `phone-call-session:v1:` flag is retained beyond the generic save-flag window. It stays inside the current save slot; no save-schema version bump is needed. Malformed session data is discarded safely.
+- **Time/schedule:** remote family members have no authored availability schedule, so the implementation does not fabricate one. The call is timestamped against the player's existing day/period; the existing call content and any check-in invitation are resolved against the captured start day. No wall-clock timer or urgency is used.
+- **Not included:** incoming/ringing/answer/decline/missed states, live AV, notifications for calls, new call dialogue, audio, assets, dependencies or Android packaging. These require real authored triggers or later approved scope.
+
+The implementation is a reusable interaction shell for the four already-authored family choices, not four new story calls. Acceptance is exercised with unit/state-retention tests and desktop plus narrow/touch browser flows for resume, hang-up, response completion and one-time Recent Calls history.
