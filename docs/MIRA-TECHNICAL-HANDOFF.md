@@ -8,6 +8,7 @@ This status overlay supersedes older “next step” and phase-readiness notes f
 - **Phase 3:** complete. #415, #417, #420 and clean integrations #425, #426 and #427 are merged.
 - **Phase 4:** current authorized work is the phone-ecosystem audit tracked in PR #257. Audit current `main` and existing tests first; avoid recreating implemented phone apps or reviving stale branches. Keep story/dialogue and art files untouched.
 - **Title/loading delivery:** current-main fix #428 is merged as `e0d17bb3cf0e259156c59b2b8a3f2b45b2c700a6`; exact-head Verify passed 1,170 tests plus story graph, asset manifest, TypeScript/build and production-bundle checks.
+- **Deployment safety:** #430 is merged as `dd684ffb770c3095efb90c8d76401fcd996ddc54`; Pages now runs the complete verification suite before publishing and is main-only. Post-merge Verify and Pages deployment both passed on that exact main SHA.
 - **Artwork:** the user-controlled asset-upload hold remains active. Do not inspect, review, generate, or integrate uploaded artwork until explicitly lifted.
 - **Android:** packaging and physical-device acceptance remain the final delivery gate. No installable APK or handset test is claimed.
 
