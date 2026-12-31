@@ -1,10 +1,15 @@
-## Latest verified Chapter Two checkpoint — 31 December 2026
+## Latest Chapter Two story checkpoint — 31 December 2026
 
-- Exact PR #283 source/test head: `0515cd9fab98175efd2a8d3c43227bed118d8244`. Verify game **#52834353603 passed**: **745/745 tests**, story/relationship validation, TypeScript checking and Vite production build.
-- The 745th test is a C2-75 regression covering Ajji's Monday-morning schedule, actual presence, one-time completion/missed suppression and runtime/close wiring. The existing scene, schedule, story flags and choice count are unchanged.
-- The route parser on that exact run reports **72,067 shortest / 72,146 representative / 72,260 longest** across 61 required entries and seven major choices under its documented full-attendance/full-cast assumptions. This remains an editorial selected-path estimate, not measured playtime.
-- PR #283 is still open, draft and unmerged. No merge/rebase, manual playthrough, Android test or APK readiness is claimed.
+- Exact PR #283 head: `fb5fb2e71896ce50b9778aa0dca76227832ac3f4`. Verify game [#52871778944](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52871778944) passed on this exact head: **762/762 tests**, story/relationship validation, TypeScript checking and Vite production build.
+- All **61 required Chapter Two screenplay entries are connected to runtime**. The two optional top-level entries are C2-41 (now a separate no-time Shetty-home story activity) and C2-63 (archived and unscheduled). C2-28 morning remains an alternative to C2-41, not an additional required scene.
+- C2-41 requires Deepa and Kabir to be actually present, recovers only missing first meetings, and is offered separately from the C2-13 Deepa callback so it does not take priority away from that callback.
+- C2-01/C2-12 now preserve actual acquaintance and presence for every resident line. If C2-01 is missed, C2-12 remains reachable in its later scheduled window with an honest resident-led recap. Candy-only trial paths distinguish an earlier private visit, an earlier resident-led conversation, and a missed opening; C2-14's close preserves that history.
+- The seven approved major choice moments remain unchanged. No new major prompt, schedule, forced chore, resident duty or relationship gate was added.
+- Exact selected-path parser output: **72,192 shortest / 72,271 representative / 72,385 longest** player-facing words across 61 required entries and seven major choices under full-attendance/full-cast assumptions. These are editorial route estimates, not measured playtime or a typical-playthrough prediction.
+- PR #283 remains open, draft and unmerged. PR #371 remains separate, open, draft and unmerged. No merge/rebase, manual playthrough, native-speaker review, Android-device test or APK readiness is claimed.
+- Remaining story gates: final route-by-route continuity and voice review, a timed story-only playthrough covering representative and missed-thread routes, and a fluent native-speaker review of Romanized Kannada. Chapter Three, new free-roam systems, environment art, audio and Android packaging remain parked until those gates pass.
 
+---
 ---
 
 ## Latest combined story audit checkpoint — 31 December 2026

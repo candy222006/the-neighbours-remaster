@@ -1,3 +1,7 @@
+## Chapter Two story gate — 31 December 2026
+
+PR #283's current branch connects all 61 required Chapter Two screenplay entries to runtime and reconciles optional C2-41, the C2-28 morning alternative, the C2-13 callback priority and C2-01 missed-window recovery. Exact-head CI passed 762/762 tests, story/relationship validation, TypeScript and production build. The seven major choices remain unchanged. The remaining story acceptance work is a final route-by-route voice/continuity pass, a timed story-only playthrough and fluent native-speaker review of Romanized Kannada. PR #283 remains open, draft and unmerged; do not merge/rebase it or start Chapter Three, new free-roam systems, environment art, audio or Android packaging before those gates pass.
+
 ## Wardrobe and everyday clothing shop — 27 December 2026
 
 PR #183, “Add a persistent first-person wardrobe,” merged to `main` as `8be25cc826476ee719b52c18300f5ad47ec014dc`. The bedroom wardrobe hotspot opens a first-person panel backed by a dedicated save domain. Three complete starter outfits are owned at the start; three additional complete sets can be unlocked through Mitra Garments. Equipping owned clothes is free and does not advance time or change relationships/story. Save schema v11 migrates v10/v9/v8 slots safely and preserves existing v11 slots.
@@ -422,7 +426,7 @@ Merged PR #101 (`672f4c811c88f580d72bff6b0453dfe3e5114b49`) adds contextual Kann
 **Goal:** validate the authored experience before expanding the amount of content.
 
 - [x] Merge the long-form campaign architecture proposal (PR #41); it defines the future campaign direction without claiming later chapters are playable.
-- [~] Draft Chapter Two, “The Shape of Ordinary Days,” in `docs/CHAPTER-2-SCRIPT.md`. The two-week script remains a production draft; full route integration and remaining scene-collision audits are outstanding, while the date-boundary close is merged; full route continuity and pacing audits remain outstanding.
+- [~] Complete and polish Chapter Two, “The Shape of Ordinary Days,” in `docs/CHAPTER-2-SCRIPT.md`. All 61 required entries are connected to runtime; optional C2-41 is reconciled with C2-28/C2-13, and missed C2-01 recovery is implemented. Final route-by-route voice/continuity review, timed story-only playthrough and native-speaker Romanized Kannada review remain outstanding.
 - [x] Audit the proposed Chapter Two scene windows against live resident schedules and current arc priority; the script records confirmed slots, collisions and recovery requirements.
 - [x] Add Kiran, Deepa, Sandeep and Kavitha to the shared character/relationship/memory registry, People directory and version-nine save normalisation (PR #44).
 - [x] Implement the first tested Chapter Two shared-space slice through the existing character-arc system (PR #135 merged; exact-head and post-merge CI passed).
