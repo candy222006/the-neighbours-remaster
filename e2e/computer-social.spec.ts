@@ -13,6 +13,12 @@ async function openTownline(page: Page): Promise<void> {
   await expect(page.locator('#dialogue-wrap')).toBeVisible();
   const skipCutscene = page.locator('#cutscene-skip');
   if (await skipCutscene.isVisible()) await activate(skipCutscene);
+  const nextButton = page.locator('#next-button');
+  await expect(nextButton).toBeVisible();
+  if ((await nextButton.textContent())?.includes('SKIP TEXT')) {
+    await activate(nextButton);
+    await expect(nextButton).toContainText('CONTINUE');
+  }
 
   const drawer = page.locator('#neighbours-dev-drawer');
   for (let attempt = 0; attempt < 30 && !(await drawer.isVisible()); attempt += 1) {
