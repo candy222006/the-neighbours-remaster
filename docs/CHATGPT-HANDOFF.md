@@ -2,7 +2,7 @@
 
 ## Repository baseline
 - Repository: `candy222006/the-neighbours-remaster`.
-- Current main after repository-review fixes: `dd684ffb770c3095efb90c8d76401fcd996ddc54` (PR #430 Pages deployment hardening). Last runtime/source review baseline: `e0d17bb3cf0e259156c59b2b8a3f2b45b2c700a6` (PR #428 title/loading fix).
+- Current code/deployment baseline after repository-review fixes: `dd684ffb770c3095efb90c8d76401fcd996ddc54` (PR #430 Pages deployment hardening). Last runtime/source review baseline: `e0d17bb3cf0e259156c59b2b8a3f2b45b2c700a6` (PR #428 title/loading fix); re-fetch `main` before every new task.
 - Re-fetch main, open PRs and GitHub Actions before every new task; this file is a resume point, not a substitute for live status.
 
 ## Integrated story and canon
