@@ -4,7 +4,7 @@
 - Before each substantial task, research that exact task through mature/adult visual-novel design patterns, open-source implementations and relevant current technology.
 - Inspect our own implementation first; verify licences before code/asset reuse; compare choices against the existing TypeScript/browser/Android-WebView architecture.
 - Record what was learned, what to adopt/reject, recommendation, risks and tests before implementation. Link the brief in the task PR.
-- Initial Phase 4 phone-ecosystem findings: [Research-Led Development Protocol](RESEARCH-LED-DEVELOPMENT-PROTOCOL.md). Each later task requires a new focused brief; no blanket engine migration or new dependency.
+- Initial Phase 4 phone-ecosystem findings: [task-specific research note](research/PHASE-4-PHONE-ECOSYSTEM.md), under the [research protocol](RESEARCH-LED-DEVELOPMENT-PROTOCOL.md). Each later task requires a new focused brief; no blanket engine migration or new dependency.
 
 ## Current production plan
 - Controlling plan: [Post-Story Development and Delivery Plan](POST-STORY-DEVELOPMENT-PLAN.md).
