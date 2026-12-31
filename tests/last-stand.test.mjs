@@ -125,3 +125,55 @@ test('bot eliminations are attributed once to the firing opponent', () => {
   assert.equal(state.bots[0].alive, false);
   assert.equal(state.bots[1].kills, 1);
 });
+
+
+test('opponents use distinct tactical movement and seek useful recovery loot', () => {
+  const state = game.createBattleState(31);
+  const bot = { id: 1, x: 400, y: 600, hp: 30, alive: true, angle: 0, cooldown: 100, bot: true, kills: 0, ammo: 12, reserve: 24, weapon: 'pistol', armour: 0 };
+  state.player.x = 1500;
+  state.player.y = 600;
+  state.bots = [bot];
+  state.loot = [{ id: 90, x: 450, y: 600, kind: 'medkit', amount: 35 }];
+  for (let i = 0; i < 20 && state.loot.length; i++) game.stepBattle(state, idle, 0.05);
+  assert.equal(state.loot.length, 0);
+  assert.equal(bot.hp, 65);
+});
+
+test('opponents actively rotate back toward the safe zone instead of waiting outside it', () => {
+  const state = game.createBattleState(32);
+  const bot = state.bots[0];
+  bot.x = 100;
+  bot.y = 100;
+  state.player.x = 1650;
+  state.player.y = 1100;
+  state.zoneX = 900;
+  state.zoneY = 600;
+  state.zoneRadius = 200;
+  const before = Math.hypot(bot.x - state.zoneX, bot.y - state.zoneY);
+  game.stepBattle(state, idle, 0.05);
+  const after = Math.hypot(bot.x - state.zoneX, bot.y - state.zoneY);
+  assert.ok(after < before);
+});
+
+test('rifle-equipped opponents fire more damaging aimed shots and consume ammunition', () => {
+  const state = game.createBattleState(33);
+  const bot = { id: 1, x: 600, y: 600, hp: 100, alive: true, angle: 0, cooldown: 0, bot: true, kills: 0, ammo: 12, reserve: 24, weapon: 'rifle', armour: 0 };
+  state.player.x = 900;
+  state.player.y = 600;
+  state.bots = [bot];
+  state.loot = [];
+  game.stepBattle(state, idle, 0.05);
+  assert.equal(bot.ammo, 11);
+  assert.ok(state.bullets.some(bullet => bullet.owner === bot.id && bullet.damage === 11));
+});
+
+test('opponent ammunition requires a timed reload instead of infinite firing', () => {
+  const state = game.createBattleState(34);
+  const bot = state.bots[0];
+  bot.ammo = 0;
+  bot.reserve = 12;
+  bot.cooldown = 100;
+  for (let i = 0; i < 23; i++) game.stepBattle(state, idle, 0.05);
+  assert.equal(bot.ammo, 12);
+  assert.equal(bot.reserve, 0);
+});
