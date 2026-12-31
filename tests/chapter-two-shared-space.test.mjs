@@ -160,7 +160,7 @@ test('the opening does not assume Candy has visited the square before and establ
   assert.ok(event);
   assert.match(event.text, /The square is busy this afternoon/);
   assert.doesNotMatch(event.text, /the first time I came through/);
-  assert.match(event.text, /photographs the empty stretch after the group moves aside/);
+  assert.match(event.text, /photographs the empty stretch after people have moved through/);
 });
 
 test('choosing to observe does not make the next stage claim Candy left the discussion', async () => {
