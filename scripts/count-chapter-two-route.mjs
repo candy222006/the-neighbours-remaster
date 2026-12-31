@@ -509,7 +509,7 @@ function countRoute(mode) {
     ["37", "C2-48 callback — use exactly one path"],
     ["47", "Consent-method callback — use exactly one path"],
     ["47", "Isha design-thinking callback — use exactly one path"],
-    ["60", "C2-22 knowledge callback — use exactly one path"]
+    ["60", "C2-49 notice-page callback — include only if Candy attended C2-49; otherwise omit this block"]
   ]) scenes[id] = apply(scenes[id], marker, /^- \*\*/, mode, 0).scene;
 
   // C2-57 carries exactly one recorded new-game motivation callback when present.
