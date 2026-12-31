@@ -50,6 +50,7 @@ test('every authored post requires its exact existing story knowledge gates', as
     if (id === 'kavitha-field-note-01') {
       assert.ok(feed.getEligibleSocialFeedPosts(flags, known()).includes(post));
       assert.equal(feed.getEligibleSocialFeedPosts(flags, { 'kavitha-nayak': { familiarity: 0 } }).includes(post), false);
+      assert.equal(feed.getEligibleSocialFeedPosts(flags, { 'kavitha-nayak': { familiarity: 0.25 } }).includes(post), true);
     }
   }
   assert.equal(feed.getEligibleSocialFeedPosts(['met-meera', 'c2-47-complete'], known()).some(post => post.id === 'meera-rain-line-01'), false);
@@ -122,7 +123,7 @@ test('Kavitha posts and comments require her existing acquaintance record, not a
   const post = feed.AUTHORED_SOCIAL_FEED_POSTS.find(item => item.id === 'kavitha-field-note-01');
   assert.ok(post);
   assert.equal(feed.getEligibleSocialFeedPosts(['c2-45-complete', 'met-kavitha-nayak'], {}).includes(post), false);
-  assert.equal(feed.getEligibleSocialFeedPosts(['c2-45-complete'], { 'kavitha-nayak': { familiarity: 1 } }).includes(post), true);
+  assert.equal(feed.getEligibleSocialFeedPosts(['c2-45-complete'], { 'kavitha-nayak': { familiarity: 0.25 } }).includes(post), true);
   assert.equal(feed.getEligibleSocialFeedPosts(['c2-45-complete'], { 'kavitha-nayak': { familiarity: 0 } }).includes(post), false);
 });
 
