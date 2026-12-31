@@ -52,6 +52,12 @@ https://www.vice.com/en/article/mystic-messenger-review/
 Public descriptions/reviews document scheduled group conversations, player-selected responses, character-initiated messages/calls, and later callbacks that use information disclosed in earlier chats. The experience is character-authored and response-choice driven rather than unrestricted player free text.  
 **Lesson:** authored message choices can feel believable when character voice, prior context, and follow-up timing are consistent. Do not copy its real-time attendance pressure, monetisation, or route mechanics.
 
+**Open-source Ren'Py phone transcript pattern — design reference only**  
+https://github.com/campanellaaa/renpy_phone
+
+The public README describes a persistent phone transcript built from retained dialogue history, a scrollable viewport positioned at the newest message and authored reply choices inside the phone. A standard permissive licence was not verified for reuse.  
+**Lesson:** maintain an append-only, scrollable per-contact transcript and keep authored reply choices inside the messaging surface. Reference only; do not copy code.
+
 **Kesash dynamic Ren'Py phone system — commercial/proprietary reference only**  
 https://kesash.itch.io/kesashs-dynamic-renpy-phone-system
 
@@ -62,7 +68,7 @@ Its public feature description emphasises per-contact conversation progression, 
 
 - **Stories Engine** — MIT-licensed project previously inspected in the merged Phase 4 phone research. Its simulated-phone surfaces share story flags and explicit state. Use as an architectural pattern only; do not port its Quasar/Vue/Pinia architecture into this Vite/TypeScript application.
   https://github.com/AlexisVedrenne/storie-engine
-- **Ren'Py screens and save/load documentation** — mature reference for separating screen presentation from persistent narrative state. The project remains browser-first TypeScript/DOM/CSS; Ren'Py is not a migration target.
+- **Ren'Py screens and save/load documentation** — mature reference for separating screen presentation from persistent narrative state. Ren'Py screen functions may be evaluated repeatedly; render-time code should not perform externally visible state mutations. Adopt the separation between rendering and explicit player actions, plus serializable conversation state. The project remains browser-first TypeScript/DOM/CSS; Ren'Py is not a migration target.
   https://www.renpy.org/doc/html/screens.html
   https://www.renpy.org/doc/html/save_load_rollback.html
 - **simple-dialogue** — a small JavaScript branching-dialogue project. It demonstrates minimal state ownership and branching hooks, but its licence and maintenance suitability were not verified for this task. Do not reuse code; no dependency is recommended.
@@ -131,19 +137,28 @@ For the first implementation, prefer a bounded deterministic schedule lookup and
 
 ### 5.5 First vertical-slice scope
 
-Start with one already-known adult neighbour contact and one established post-story context. Prefer a context already represented by an integrated story flag and existing Private thread, so the task does not need a new story event or contact. Keep the slice text-only under the asset hold.
+Start with Meera, an already-known adult neighbour, using the integrated C2-47 context and her existing Private thread. The authored content is in `docs/PHASE-4-PLAYER-ORIGINATED-MESSAGE-CONTENT-PACK-01.md`. It contains two player-originated opening intents, a distinct delayed Meera reply for each, a second player response choice within the selected branch, and a final delayed Meera acknowledgement. This proves a small multi-turn transcript without a new story event, contact or schedule. Keep the slice text-only under the asset hold.
 
 The first slice should prove:
-1. player can send one authored message from the existing contact thread;
-2. it is persisted as sent in the active slot;
-3. the NPC response is unavailable in the same period;
-4. the response becomes available at the deterministic later in-game window;
-5. the exact authored reply appears once and only once;
-6. unread badge/Alerts derive from the reply and deep-link to it;
-7. phone close/reopen, save/restore, slot switch and day/period advancement preserve correct state;
-8. the old local-note/comment outbox still creates no NPC reply.
+1. the player can send one of two authored opening messages from Meera's existing thread;
+2. the outgoing bubble and sent state persist in the active slot;
+3. Meera's first response is unavailable in the same period and remains pending through busy/not-scheduled periods;
+4. the exact first response appears once at the next deterministic existing Meera `around` window;
+5. the player can select only the second-turn responses belonging to the visible branch;
+6. the second outgoing response is appended to the same transcript and Meera's final acknowledgement remains pending until a later valid window;
+7. the exact final response appears once; unread badge/Alerts derive from each incoming message and deep-link to the exact thread/message;
+8. phone close/reopen, save/restore, slot switch and day/period advancement preserve the ordered transcript and pending state;
+9. the old local-note/comment outbox still creates no NPC reply.
 
-Only after this loop is proven should additional contact intents be authored and implemented.
+Only after this multi-turn loop is proven should additional contact conversations be authored and implemented.
+
+### 5.6 Transcript and rendering discipline
+
+- Keep a stable per-contact transcript with append-only authored message records, explicit message IDs, order, sender, timestamp and delivery/read state.
+- A conversation can be closed and reopened at any point without losing its current node or duplicating a message.
+- Rendering derives the transcript from saved state. It must not advance conversation nodes, deliver messages, mark unrelated items read or write save flags merely because the UI rerendered.
+- Mutations happen only in explicit player-action handlers or a single deterministic world-clock transition path.
+- A response ID must resolve to exactly one next node; stale buttons and repeated clicks must not fork the transcript.
 
 ## 6. Risks and mitigations
 
@@ -158,7 +173,7 @@ Only after this loop is proven should additional contact intents be authored and
 
 ## 7. Adoption decision and next step
 
-**Adopt:** one bounded authored player-initiated message intent; deterministic in-game delayed response; existing schedule/knowledge gates; separate state from local notes; derived unread/Alerts; explicit save-slot retention; browser interaction tests.
+**Adopt:** one bounded authored multi-turn per-contact transcript; explicit player-originated message intents and branch-specific response intents; deterministic in-game delayed responses; existing schedule/knowledge gates; separate state from local notes; derived unread/Alerts; explicit save-slot retention; side-effect-free rendering; browser interaction tests.
 
 **Adapt:** existing outbox and authored conversation patterns, without conflating their state namespaces. Use existing schedule and world-clock functions rather than a new scheduler.
 
