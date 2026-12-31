@@ -25,13 +25,13 @@ world=bpy.data.worlds.new("Humid coastal Karnataka morning") if not bpy.data.wor
 scene.world=world; world.use_nodes=True
 wn=world.node_tree.nodes; wl=world.node_tree.links
 wn.clear()
-bg=wn.new("ShaderNodeBackground"); bg.inputs["Strength"].default_value=.34
+bg=wn.new("ShaderNodeBackground"); bg.inputs["Strength"].default_value=.22
 hdri_path=os.path.join(HERE,"assets","overcast_soil_puresky_2k.hdr")
 if os.path.exists(hdri_path):
     env=wn.new("ShaderNodeTexEnvironment")
     env.image=bpy.data.images.load(hdri_path,check_existing=True)
     texcoord=wn.new("ShaderNodeTexCoord")
-    wl.new(texcoord.outputs["Generated"],env.inputs["Vector"])
+    wl.new(texcoord.outputs["Normal"],env.inputs["Vector"])
     wl.new(env.outputs["Color"],bg.inputs["Color"])
     world["environment_source"]="Poly Haven — Overcast Soil (Pure Sky), 2K, CC0"
 else:
@@ -207,10 +207,10 @@ for i in range(38):
     o=bpy.context.object; o.name="Garden shrub"; o.scale=(1.3,.85,.8); o.data.materials.append(random.choice(leaves))
 # Lighting and camera
 bpy.ops.object.light_add(type="SUN",location=(-10,-12,18)); sun=bpy.context.object
-sun.name="Soft tropical morning sun"; sun.data.energy=.72
+sun.name="Soft tropical morning sun"; sun.data.energy=.58
 sun.rotation_euler=(radians(34),radians(-18),radians(-34)); sun.data.angle=radians(24)
 bpy.ops.object.light_add(type="AREA",location=(1,-17,11)); fill=bpy.context.object
-fill.name="Large soft veranda bounce"; fill.data.energy=650; fill.data.shape="DISK"; fill.data.size=16
+fill.name="Large soft veranda bounce"; fill.data.energy=480; fill.data.shape="DISK"; fill.data.size=16
 fill.rotation_euler=(Vector((0,-2,2.5))-fill.location).to_track_quat("-Z","Y").to_euler()
 bpy.ops.object.camera_add(location=(17.5,-39,9.2)); cam=bpy.context.object
 cam.name="Hero exterior camera — architectural 16:9"
