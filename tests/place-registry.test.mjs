@@ -22,6 +22,7 @@ async function loadTypeScript(path) {
 
 const places = await loadTypeScript('../src/world/places.ts');
 const world = await loadTypeScript('../src/world/daily-loop.ts');
+const calendar = await loadTypeScript('../src/world/calendar.ts');
 const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
 
 test('town registry has unique stable IDs and identifies the six principal homes and enterable destinations', () => {
@@ -42,6 +43,48 @@ test('town registry has unique stable IDs and identifies the six principal homes
   assert.equal(places.getTownLocation('boathouse').access, 'enterable');
   assert.equal(places.isKnownTownLocation('lake'), true);
   assert.equal(places.isKnownTownLocation('bakery'), true);
+});
+
+test('every town festival has a unique valid date and a registered destination', () => {
+  const knownLocations = new Set(places.townLocations.map(place => place.id));
+  const eventIds = new Set();
+  const eventDates = new Set();
+
+  for (const festival of calendar.TOWN_FESTIVALS) {
+    assert.match(festival.id, /^[a-z0-9]+(?:-[a-z0-9]+)*$/, 'festival IDs must be stable slugs');
+    assert.equal(eventIds.has(festival.id), false, 'duplicate festival ID: ' + festival.id);
+    eventIds.add(festival.id);
+
+    assert.ok(Number.isInteger(festival.month) && festival.month >= 1 && festival.month <= 12,
+      'invalid festival month: ' + festival.id);
+    const validDate = new Date(2000, festival.month - 1, festival.day);
+    assert.ok(Number.isInteger(festival.day) && festival.day >= 1 &&
+      validDate.getMonth() === festival.month - 1 && validDate.getDate() === festival.day,
+    'invalid festival day: ' + festival.id);
+
+    const dateKey = festival.month + '-' + festival.day;
+    assert.equal(eventDates.has(dateKey), false, 'multiple festivals share a date: ' + dateKey);
+    eventDates.add(dateKey);
+    assert.ok(knownLocations.has(festival.locationId),
+      'festival destination is not registered: ' + festival.id + ' -> ' + festival.locationId);
+
+    assert.deepEqual(
+      calendar.getFestivalsForDate(validDate).map(event => event.id),
+      [festival.id],
+      'festival date lookup must resolve exactly one event: ' + festival.id
+    );
+
+    if (festival.extendedPeriods !== undefined) {
+      assert.ok(Array.isArray(festival.extendedPeriods) && festival.extendedPeriods.length > 0,
+        'festival opening extensions must be a non-empty period list: ' + festival.id);
+      assert.equal(new Set(festival.extendedPeriods).size, festival.extendedPeriods.length,
+        'festival opening extensions must not repeat periods: ' + festival.id);
+      for (const period of festival.extendedPeriods) {
+        assert.ok(world.WORLD_PERIODS.includes(period),
+          'festival opening extension uses an unknown world period: ' + festival.id + ' -> ' + period);
+      }
+    }
+  }
 });
 
 test('every scheduled person and daily activity references a registered town location', () => {
