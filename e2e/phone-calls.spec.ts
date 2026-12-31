@@ -26,12 +26,12 @@ async function openPhoneSandbox(page: Page, flags: string[] = [], clock?: { dayI
   }
   await expect(drawer).toBeVisible();
   for (const flag of flags) {
-    await drawer.locator('#dev-flag-input').fill(flag);
+    await drawer.locator('#dev-flag').fill(flag);
     await activate(drawer.locator('#dev-add-flag'));
   }
   if (clock) {
-    await drawer.locator('#dev-day-index').fill(String(clock.dayIndex));
-    await drawer.locator('#dev-period-index').selectOption(String(clock.periodIndex));
+    await drawer.locator('#dev-day').fill(String(clock.dayIndex));
+    await drawer.locator('#dev-period').selectOption(String(clock.periodIndex));
     await activate(drawer.locator('#dev-set-clock'));
   }
   await drawer.evaluate(element => { (element as HTMLElement).hidden = true; });
