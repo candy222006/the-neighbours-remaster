@@ -4,7 +4,7 @@
 
 This block supersedes older dated status snapshots and earlier phase orders below wherever they conflict. Re-fetch GitHub before acting.
 
-- **Last verified main:** `b54a3dc25f44c0615e508400b3d1b3a22e671605`.
+- **Last verified main:** `481322f303010060792f3b3976bda799692d2ee2` (post-#436; Verify #4508 and Pages deploy #44 passed).
 - **Controlling production sequence:** merged `docs/POST-STORY-DEVELOPMENT-PLAN.md`: Core Development Phase 4 phone ecosystem → Phase 5 computer/games → Phase 6 activities/progression → Phase 7 technical story support only where needed → Phase 8 presentation/animation/cinematics/environment/audio → Phase 9 whole-game acceptance. Then Refining & Enhancing → Polishing → Test APK → Final Android Compilation/Delivery.
 - **Phase 0–3:** accepted complete.
 - **Phase 4:** active/reopened. Candy's 31 December product-value review withdrew the earlier no-code acceptance as a product-completion decision. The six-area matrix and exact-main CI runs remain valid evidence for the narrow checks they performed, but did not establish genuinely useful two-way messaging, a full social platform or meaningful call experiences. Read `docs/DEVICE-ECOSYSTEM-PLAYER-VALUE-AUDIT-2026-12-31.md`.
