@@ -1,3 +1,5 @@
+> **Live execution correction — 31 December 2026 (supersedes stale Phase 4 snapshots below):** Current `main` is `c6736453290ec2ca41c70e04d25ab698ff9b63ef`. PR #455 integrated the existing Arjun family-call response; post-merge Verify [#52988212376](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52988212376) passed build and phone-browser jobs, and Pages deploy [#52988212341](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52988212341) passed build/deploy. PR #447 is closed as duplicate; its proposed text is already integrated through #455. #442 call research, #444 calendar/invitation research, #448 feed slice, #449/#450 Ananya message, #451 revised acceptance, #452 messaging research/content, #454 Meera player-originated conversation and #455 Arjun response are merged. Phase 4 remains active/incomplete: outgoing calls still lack a full lifecycle; the feed is not yet a complete social platform; the objective catalogue still has one authored invitation; and combined phone acceptance remains outstanding. Phase 5 stays queued. The live handoff is `docs/CHATGPT-HANDOFF.md`; older implementation snapshots in this plan are historical wherever they conflict with this correction.
+
 # THE NEIGHBOURS — Post-Story Development and Delivery Plan
 
 **Revision:** 1.2 — 31 December 2026  
@@ -21,7 +23,7 @@ The intended experience is a substantial inhabited world: travel between destina
 - Own research, creative direction, authored story/dialogue, character canon, environment-art direction, cinematic/audio direction, gameplay design, technical implementation, integration, tests, review, coordination and handoff.
 - Make ordinary implementation decisions independently while preserving canon, scope holds and the user's approved priorities.
 - Coordinate any specialist assistance directly; do not make Candy relay routine instructions between assistant lanes.
-- Own branch/PR sequencing, exact-head verification and integration review. Never merge without Candy's explicit approval.
+- Own branch/PR sequencing, exact-head verification and integration review. Routine bounded PRs may be merged by Avi after exact-head required verification passes, under Candy's standing authorization; consequential creative decisions remain Candy's.
 
 ### Candy — creative director and project owner
 - Set consequential creative priorities and resolve genuine creative ambiguities.
