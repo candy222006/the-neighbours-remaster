@@ -4,7 +4,7 @@
 **Date:** 31 December 2026  
 **Current integrated baseline:** `fffc57e7ec9a69819b5ae68f47085cc056a8a38a`  
 **Related candidates:** #448 social feed (open/unmerged), #450 Ananya contextual message (open/unmerged).  
-**Status:** Research and architecture recommendation only. No runtime code, story content, tests, assets, audio, save data or dependencies changed.
+**Status:** Research and authored content proposal only. No runtime code, tests, assets, audio, save data or dependencies changed. The companion Meera content pack is a candidate, not runtime-integrated.
 
 ## 1. Player-facing problem
 
@@ -164,7 +164,9 @@ Only after this loop is proven should additional contact intents be authored and
 
 **Reject:** arbitrary free-text semantic interpretation, generic instant replies, real-time wall-clock delivery, server/AI dependencies, copied dialogue frameworks, automatic relationship effects, new contacts, new NPC schedules and any Xexy/media work.
 
-**Next implementation gate:** reconcile/merge the reviewed #448 and #450 candidates through the project owner's normal merge approval, then implement the first bounded player-originated Meera or Ananya message slice on a fresh branch from the then-current main. The exact contact and authored message content must be checked against the merged current source before coding. This brief is research, not runtime authorization to expand story scope.
+**Companion authored content:** `docs/PHASE-4-PLAYER-ORIGINATED-MESSAGE-CONTENT-PACK-01.md` proposes two Meera C2-47 follow-up intents, each with a distinct outgoing message and delayed authored reply. It reuses Meera's existing contact/thread, C2-47 knowledge gates, and current schedule data; it creates no new story event, relationship consequence or schedule. This content is a candidate and is not runtime-integrated.
+
+**Next implementation gate:** reconcile/merge the reviewed #448 and #450 candidates through the project owner's normal merge approval, then implement the bounded Meera player-originated message slice on a fresh branch from the then-current main. Revalidate the exact gates, response flag contract and Meera schedule against that current source before coding. This brief and companion pack are research/content proposals, not runtime authorization to expand story scope.
 
 ## Sources
 
