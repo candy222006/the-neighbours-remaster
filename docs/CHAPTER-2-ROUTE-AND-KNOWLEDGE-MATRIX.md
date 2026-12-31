@@ -1,3 +1,13 @@
+## Latest exact-head Chapter Two verification — 31 December 2026
+
+- Runtime/source, tests and current documentation head: `7ceaca259dafef7e05e7fb3846f369b5cc29fc04`. Verify game [#52928171805](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52928171805) passed **765/765 tests**, story/relationship validation, TypeScript checks and the Vite production build.
+- Selected-path parser: **72,024 shortest / 72,103 representative / 72,217 longest** player-facing words across 61 required entries and seven approved major choices, under full-attendance/full-cast assumptions. These are editorial estimates, not measured playtime or a typical-route prediction; at 240 WPM they are approximately 5 h 00 min / 5 h 00 min / 5 h 01 min.
+- C2-60 now sits on Saturday 20 June morning, before the time-consuming C2-65 market visit; C2-68 remains Thursday 25 June after C2-60. C2-22 is Candy-only, and its screenplay/runtime now include the full notice-reading, temporary-trial, bench-use and responsibility-boundary reflection.
+- The screenplay progression table and route matrix agree. **61/61** required entries remain connected, and the seven approved major choices are unchanged. No new characters, scenes, choices, flags or presence windows were added.
+- Human timed story-only playthrough, missed-thread manual checks and native-speaker Romanized Kannada sign-off remain outstanding. No measured 5–6-hour runtime, Android-device test or APK readiness is claimed. PR #283 remains draft and unmerged.
+
+---
+
 ## Source and documentation verification checkpoint — 31 December 2026
 
 - Runtime/source and test head: `3861842f51ef65c85261bff5e2f18761e7c3fa05`; Verify game [#52924588346](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52924588346) passed with **765/765 tests**, story/relationship validation, TypeScript checks and production build.
