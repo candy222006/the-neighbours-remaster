@@ -677,9 +677,12 @@ The interaction contract is `docs/VISUAL-NOVEL-INTERACTION-SPEC.md`. It adapts R
 - [ ] Audit current runtime behaviour against the spec before implementing; preserve existing save slots, migrations, read-text tracking, phone state, map presence and navigation.
 - [ ] Keep the gameplay surface minimal and artwork/dialogue-led. Phone and Map remain separate in-world entry points. No persistent numerical personal-stat HUD or feature-name toolbar.
 - [ ] Put player stats in distinct phone apps (Profile, Relationships, Needs, Body, Inventory, Journal, Messages/Calls, Calendar); developer/cheat controls stay inside the phone and only expose implemented mechanics.
-- [ ] Deliver the complete VN quality-of-life family: save/load/autosave/quick-save, history, rollback and true roll-forward, auto-forward, safe skip, preferences, pause/quick menu, screenshot support and hide/reveal UI.
+- [ ] Deliver the complete VN quality-of-life family: save/load/autosave/quick-save, history, stepwise rollback with ordinary-tap replay of the rolled-back sequence (no separate roll-forward control), auto-forward, safe skip, preferences, pause/quick menu, screenshot support and hide/reveal UI.
 - [ ] Implement configurable directional swipe and long-press gestures with conflict guards for choices, text inputs, scroll containers, hotspots, modals and destructive actions. Provide non-gesture alternatives and a Settings guide.
 - [ ] Ensure hide-interface always leaves a reachable reveal affordance; settings expose supported features while the gameplay HUD stays icon-only.
 - [ ] Verify desktop and narrow-landscape browser behaviour; perform physical Realme P4 Pro/WebView acceptance only when the Android wrapper exists.
 
 Implementation status: design documented; no runtime gesture implementation is claimed by this documentation change.
+
+
+**Rollback clarification (1 January 2027):** the player can step back to earlier dialogue they tapped past; normal dialogue tap then replays the existing sequence from that point until catching up. Do not add a separate Roll-forward button or gesture. Preserve state and prevent duplicate one-time side effects during replay.
