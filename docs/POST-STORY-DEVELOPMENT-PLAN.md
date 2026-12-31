@@ -48,7 +48,7 @@ The intended experience is a substantial inhabited world: travel between destina
 
 ## 3. Stage I — Core Development
 
-The ordered technical phases below remain the execution order. Phases 0–4 are accepted complete on current main; do not repeat them without a concrete defect. The earliest incomplete phase is Phase 5.
+The ordered technical phases below remain the execution order. Phases 0–3 are accepted complete on current main. Phase 4 has been reopened after Candy's product-value review; the earlier no-code acceptance was too narrow to establish a complete phone experience. Phase 5 is queued until Phase 4 passes revised player-facing acceptance.
 
 ### Phase 0 — Project-state reconciliation
 **Status: complete on the recorded baseline; refresh live state before each task.**
@@ -76,27 +76,44 @@ The ordered technical phases below remain the execution order. Phases 0–4 are 
 - Non-blocking depth improvements belong in Refining & Enhancing.
 
 ### Phase 4 — Phone ecosystem
-**Status: accepted complete on 31 December 2026 (no-code acceptance).**
+**Status: active / reopened on 31 December 2026. The earlier no-code acceptance is withdrawn as a product-completion decision.**
 
-Avi independently accepted Mira's six-area evidence-backed matrix in PR #257 against current main `ea6155bc9a9b34087e79ff4601265d51d4790d78`. Verify run #52949285178 and Pages deployment #52949285159 both completed successfully on that exact commit. No new phone implementation was justified. Source-wiring tests are not browser E2E; full airplane-mode coverage and physical Android testing remain unclaimed and belong to later acceptance gates. The current-week calendar presentation remains a non-blocking Refining & Enhancing candidate.
-- Audit the six existing acceptance areas against current main and tests before adding screens.
-- Verify message threads/replies/read state, call history, calendar/reminders, notification routing, invitations → decision → plan/calendar → event → journal/memory/callback, offline/save-slot consistency and dead-end controls.
-- Reuse existing phone, contacts, camera/gallery, My Plans and phone/computer handoffs.
-- Do not recreate existing notification-badge work or revive superseded phone branches.
-- Deliver the smallest genuine missing vertical slice, or a documented no-code acceptance result if existing implementation already satisfies a criterion.
+The previous six-area matrix passed against main `ea6155bc9a9b34087e79ff4601265d51d4790d78`, and its recorded Verify/Pages runs remain valid CI evidence. However, those criteria accepted authored one-shot threads, fixed reply choices and a local player-message outbox without requiring a useful two-way conversation loop, a social platform or meaningful call experiences. Candy's product review identified that mismatch. See [Phone and Computer — Player-Value Audit](DEVICE-ECOSYSTEM-PLAYER-VALUE-AUDIT-2026-12-31.md).
 
-**Exit:** every phone acceptance criterion has source/test evidence, cross-system state is consistent and every visible control has a truthful action.
+Current-main facts:
+- The phone has a 12-entry launcher, but the group/private outgoing text composer stores a local player outbox entry; it does not deliver that text to an NPC or produce a response.
+- Three neighbour one-shot private threads and three authored neighbourhood feed posts exist. Likes persist; comments remain local player-authored notes. This is not a full social platform.
+- Family check-ins and fixed authored reply choices are valid story interactions, not unrestricted two-way messaging.
+- Voice-call buttons launch authored story activities. Video-call buttons open invitation-gated illustrated scenes, not live camera/microphone calls.
+- Calendar/reminders, alerts, scene-memory capture/gallery, local phone/computer handoffs and Games are real foundations, but authored plan/social content is limited.
+
+Required work:
+1. **Messaging:** design a coherent offline authored conversation loop. Player messages must reach the intended character simulation and yield a valid context-aware response, scheduled/pending response or truthful unavailable state. No fake instant replies or arbitrary relationship effects.
+2. **Social platform:** turn the current three-post feed into a meaningful phone social experience with character identities/profiles, persistent content, comments/replies, player interaction and world/story-aware updates. Share its underlying social state with the computer web experience.
+3. **Calls:** deepen character-led call interactions with clear answer/conversation/end behaviour, meaningful authored branches, schedule/time handling and history. Video calls remain authored visual scenes; never claim live device AV.
+4. **Plans/calendar:** expand meaningful invitation/event content and preserve invitation → decision → plan/calendar → event → journal/memory. Keep personal reminders separate from authored NPC commitments.
+5. Reassess camera/gallery and other utilities for player value and truthful labels.
+6. Add genuine UI interaction/flow coverage. Pure state tests and source-wiring assertions alone are not acceptance.
+
+**Exit:** the player can use the phone for believable, persistent, offline conversations and social activity; calls have a meaningful authored interaction loop; calendar/plan content is worthwhile; notifications route to exact items; state is save-slot-safe; every app has a clear player-facing purpose.
 
 ### Phase 5 — Computer and substantial games
-**Status: active from 31 December 2026.**
+**Status: queued; do not start implementation until Phase 4 is accepted.**
 
-The first bounded slice is the Last Stand career-record improvement. Research is documented in [Phase 5 Research Brief — Last Stand career records](research/PHASE-5-LAST-STAND-CAREER-RECORDS.md). Mira owns implementation and tests; Avi owns review. Do not broaden the slice into a new game or desktop-engine rewrite.
-- Reconcile the existing desktop/workspace, browser, email, files, notes, notebooks, spreadsheets, projects and game runners.
-- Improve meaningful workflows and cross-device handoffs; do not add placeholder apps.
-- Prioritise substantial, replayable experiences with real controls, progression/session outcomes and reliable exit/resume behaviour.
-- Respect the established preference against puzzle, board and card mini-games.
+The current computer is a useful prototype, not a finished everyday desktop. It has an icon-grid launcher, Workspace, Projects, Work, Browser, Files, Notes, Notebooks, Spreadsheets, Email, Learning, Harbour Days and Arcade. The browser is four fictional local sites/nine static pages; email is a local mailbox with three generic starter messages and no NPC delivery; Projects/Work are largely checkbox-based; no full social-media or YouTube-like video platform exists. See [Phone and Computer — Player-Value Audit](DEVICE-ECOSYSTEM-PLAYER-VALUE-AUDIT-2026-12-31.md).
 
-**Exit:** computer apps and games are useful repeatedly, save-slot-safe, offline and integrated with the shared world.
+Required work after Phase 4:
+1. Expand the browser into a believable offline web ecosystem with meaningful fictional sites and searchable content.
+2. Add the requested social-media experience and YouTube-like video platform/site. Phone and computer should share coherent social identities/content rather than duplicate disconnected systems.
+3. Video playback needs a researched local-media approach and approved assets. Do not ship an empty player shell or violate the active asset-upload hold. Coordinate any required media/audio-runtime dependency with Phase 8 before implementation.
+4. Connect NPC/world email only where authored incoming messages and response loops exist; distinguish drafts/local sent copies from delivered in-world mail.
+5. Replace checkbox-only Projects/Work with substantive interactions and useful outputs. Connect Files, Notes, Notebooks and Spreadsheets to player projects, research or budgeting; consolidate overlap if appropriate.
+6. Preserve and deepen Harbour Days, Last Stand and Tidebound Trail based on actual player value. Do not add arbitrary games or puzzle/board/card mini-games.
+7. Research whether a richer desktop/window/taskbar environment materially improves immersion before adding framework complexity.
+
+The previously researched Last Stand career-record slice is deferred. It is not the next task by default.
+
+**Exit:** computer browsing, social/media experiences, communications, projects and games provide worthwhile repeat use; state is offline and save-slot-safe; phone/computer social content is shared; no placeholder apps or misleading controls remain.
 
 ### Phase 6 — Activities, progression and personal routines
 **Status: queued after Phase 5.**
@@ -235,16 +252,18 @@ For each Mira-owned vertical slice:
 9. Avi reviews the exact diff and evidence; fixes are requested before merge where necessary.
 10. Update roadmap/handoff only with verified outcomes.
 
-A feature is not complete because a screen, button, data type, placeholder or authored test exists. Completion requires reachable player-facing behaviour, correct rules, persistence where appropriate, cross-system consistency, failure/recovery handling, automated coverage and approved integration.
+A feature is not complete because a screen, button, data type, placeholder or authored test exists. Completion requires a clear player-facing purpose, a substantive complete interaction loop, believable responses, persistence where appropriate, cross-system consistency, repeat value, failure/recovery handling, genuine UI interaction coverage and approved integration. A local outbox is not a two-way chat; an illustrated call scene is not live AV; a static article directory is not a rich web/media ecosystem. Prefer fewer deep, connected apps over a larger count of shallow screens.
 
 ## 9. Immediate execution order — 31 December 2026
 
-1. **Mira:** continue Phase 4 phone audit on current main. Return the smallest concrete missing vertical slice or a documented no-code acceptance result. Do not duplicate existing phone apps/badges or revive superseded branches.
-2. **Avi:** independently review Phase 4 acceptance evidence and Mira's exact-head PR when submitted. Keep story files and held artwork untouched.
-3. **Mira:** after Phase 4 acceptance, proceed to Phase 5, then Phase 6, then only required technical support in Phase 7.
-4. **Avi + Mira:** coordinate Phase 8 audiovisual implementation. Avi supplies visual/cinematic/audio direction and approved media; Mira builds technical playback/staging systems. Audio PR #153 is reviewed only when Phase 8 is reached.
-5. Complete Phase 9 before starting Refining & Enhancing.
-6. Complete Refining & Enhancing, then Polishing, then Test APK, then Final Android Compilation/Delivery. No stage may be skipped or silently combined.
+1. **Avi:** record the player-value audit and correct product/phase status. Do not touch story files or held artwork.
+2. **Mira:** pause the Last Stand career-record proposal. Refresh main and PR #257; produce a revised Phase 4 acceptance matrix based on actual phone player-facing loops, not only source/test presence.
+3. **Avi:** author the NPC message/post/call content required by the agreed phone loops and review technical requirements through PR #257. Candy does not need to relay routine messages.
+4. **Mira:** implement the smallest coherent Phase 4 vertical slices after task-specific research. Prioritise real message delivery/response, the social feed loop and calls; integrate calendar/plan outcomes and tests.
+5. **Avi:** review each exact PR head and player-facing acceptance evidence. Do not accept a feature solely because source-wiring tests pass.
+6. **Mira:** after Phase 4 acceptance, start Phase 5 with a fresh current-main audit and task-specific research. Prioritise the social/video web ecosystem and substantive computer workflows; do not automatically resume Last Stand career stats.
+7. Complete Phase 5, then Phase 6, then only required technical support in Phase 7. Coordinate Phase 8 audiovisual work after core behaviour is stable.
+8. Complete Phase 9 before Refining & Enhancing. Then Polishing → Test APK → Final Android Compilation/Delivery.
 
 ## 10. Explicit safeguards
 
@@ -265,3 +284,5 @@ A feature is not complete because a screen, button, data type, placeholder or au
 | 31 Dec 2026 | Audio is explicitly included in Phase 8 alongside animation, cinematics and environment presentation. | Keep #153 parked until Phase 8; preserve the asset-upload hold. |
 | 31 Dec 2026 | Delivery order formalised: Core Development → Refining & Enhancing → Polishing → Test APK → Final Android Compilation/Delivery. | Do not start Android packaging before the Test APK gate. |
 | 31 Dec 2026 | Research-led development is mandatory before every substantial task. Initial Phase 4 phone-ecosystem research is documented separately. | Read RESEARCH-LED-DEVELOPMENT-PROTOCOL.md; attach a task-specific brief to each feature PR before coding. |
+
+| 31 Dec 2026 | Candy's product-value review reopened Phase 4 and deferred the Last Stand career-record slice. The earlier no-code acceptance tested a narrow technical matrix, not a complete phone experience. | See [Phone and Computer — Player-Value Audit](DEVICE-ECOSYSTEM-PLAYER-VALUE-AUDIT-2026-12-31.md). Rebuild Phase 4 acceptance around real messaging/social/call loops; Phase 5 is queued. |
