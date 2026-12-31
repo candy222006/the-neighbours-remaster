@@ -76,8 +76,10 @@ export function stepBattle(state:BattleState,input:BattleInput,deltaSeconds:numb
   const p=state.player;
   if(!p.alive){state.ended=true;state.result='eliminated';return state;}
   const moveLength=Math.hypot(input.moveX,input.moveY)||1;
+  const previousPlayerX=p.x,previousPlayerY=p.y;
   p.x=clamp(p.x+(input.moveX/moveLength)*235*dt,28,WORLD_W-28);
   p.y=clamp(p.y+(input.moveY/moveLength)*235*dt,28,WORLD_H-28);
+  p.vx=(p.x-previousPlayerX)/Math.max(dt,.0001);p.vy=(p.y-previousPlayerY)/Math.max(dt,.0001);
   if(Math.hypot(input.aimX,input.aimY)>.05)p.angle=Math.atan2(input.aimY,input.aimX);
   if(input.fire)fireBattleWeapon(state,input.aimX||Math.cos(p.angle),input.aimY||Math.sin(p.angle));
   for(const bot of state.bots){
