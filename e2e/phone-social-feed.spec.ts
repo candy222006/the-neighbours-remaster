@@ -96,3 +96,15 @@ test('a new-post alert opens the exact authored feed post', async ({ page }) => 
   await expect(post).toBeVisible();
   await expect(post).toBeFocused();
 });
+
+
+test('a late save publishes only one newly eligible authored post on the current game day', async ({ page }) => {
+  await openPhoneSandbox(page, [
+    'met-meera', 'c2-47-complete', 'c2-47-consent-respected',
+    'met-ananya', 'returned-devika-folder', 'c2-45-complete', 'c2-81-complete',
+    'met-tara', 'c2-48-complete', 'met-rohan', 'c2-26-complete', 'met-isha', 'c2-60-complete'
+  ]);
+  await openNeighbourhoodFeed(page);
+  await expect(page.locator('.phone-feed-post-authored')).toHaveCount(1);
+  await expect(page.locator('[data-phone-target="meera-rain-line-01"]')).toBeVisible();
+});
