@@ -183,7 +183,7 @@ The dates below are intended anchors. During implementation, availability window
 | Fri 26 Jun, afternoon | C2-36 — The day before the trial | Candy approaches the trial as an ordinary user, not an organiser or assigned observer. |
 | Fri 26 Jun, evening | C2-81 — The route he won't rush | Sandeep handles a delivery delay honestly and leaves ordinary decisions with his team. |
 | Fri 26 Jun, evening | C2-21 — The work that cannot be promised | Kiran separates an observation, a report and a professional inspection. |
-| Sat 27 Jun, morning | C2-60 — A page that belongs to her | Isha returns to her own visual-communication coursework; distinct from the neighbourhood notice. |
+| Sat 20 Jun, morning | C2-60 — A page that belongs to her | Isha returns to her own visual-communication coursework; distinct from the neighbourhood notice. |
 | Sat 27 Jun, morning | C2-70 — The names in the notebook | Kavitha's private field notebook shows curiosity beyond teaching and family logistics. |
 | Sat 27 Jun, afternoon | C2-78 — The stop on a separate card | Kabir tests a movable bus-stop card and retains ownership of his model. |
 | Sat 27 Jun, afternoon | C2-12 — A week on the ground | Existing trial anchor; retain all four participation outcomes. |
@@ -1670,7 +1670,7 @@ A short wording note from Devika is clipped beneath the draft. It says the wordi
 
 If Candy missed C2-43, do not imply that he discussed the wording with Devika. The note remains understandable on its own and gives the page enough context to stand without that conversation.
 
-The draft is pinned at eye level. I read the heading first: *Shared square — proposed temporary layout trial (Saturday 27 June).* The three points explain that the bench may be moved during the planned trial, the trial will test whether the marked walking route stays clear, and no permanent arrangement has been decided.
+The draft is pinned at eye level. I read the heading first: *Shared square — proposed temporary layout trial (Saturday 27 June).* The notice explains that a temporary trial is being planned, not a permanent change; a temporary layout is planned for testing, and the trial will test whether the marked walking route stays clear. The three points explain that the bench may be moved during the planned trial, the trial will test whether the marked walking route stays clear, and no permanent arrangement has been decided.
 
 The diagram is small, but it gives me enough to understand which part of the square is being discussed. A line beneath it says that residents are still deciding how comments can be received. There is no name or number. The notice does not pretend that a contact route exists when one has not been agreed.
 
@@ -4151,7 +4151,7 @@ We walk a little way along the path before going our separate ways. She leaves t
 
 **First-meeting recovery:** If Candy has not met Isha before this scene, reuse the short introduction from C2-49 exactly once before discussing the coursework, set `met-isha` and the first-meeting memory, and do not imply that she knows him from the noticeboard scene.
 
-**Deepa first-meeting recovery:** If Candy has not met Deepa because C2-42 was missed, she introduces herself by name before joining the conversation: **DEEPA:** I'm Deepa, Isha and Kabir's mother. Set the existing `met-deepa-shetty` flag and first-meeting memory. If Candy already knows her, use a familiar greeting and do not replay the introduction.
+**Deepa first-meeting recovery:** If Candy has not met Deepa before this scene, she introduces herself by name before joining the conversation: **DEEPA:** I'm Deepa, Isha and Kabir's mother. Set the existing `met-deepa-shetty` flag and first-meeting memory. If Candy already knows her, use a familiar greeting and do not replay the introduction.
 
 Isha has spread three printed designs across the dining table. Her laptop is open beside them, but the screen has gone dark. A ruler, a pencil and a small stack of scrap paper sit near her elbow. She has placed a glass of water on the far corner, well away from the prints.
 
@@ -4536,7 +4536,7 @@ The current implementation was inspected before this script was written. The fol
 - **Kabir:** Saturday afternoon at `shetty-home` is his first-meeting slot. The new model-town follow-up must require `met-kabir`; it can then use that period without replacing his first meeting.
 - **Rohan:** he is scheduled at `nayak-home` on several evenings. His first meeting can occur on an evening there, and his third follow-up is Sunday evening at the same home. Use Tuesday, Thursday or Saturday evening and require `met-rohan`.
 - **Tara:** she is scheduled at `nayak-home` on weekday afternoons. Her first meeting uses that window; require `met-tara` before offering the later rehearsal conversation. Her existing follow-ups are Saturday evening at the square, Tuesday evening at the café and Friday evening at home.
-- **Isha:** her home availability is Tuesday/Thursday afternoon and Saturday morning. The optional print-size callback uses Saturday morning from week 4, after the week-three C2-60 coursework conversation; it requires `isha-arc-3-complete` and does not displace the earlier arc or C2-60.
+- **Isha:** her home availability is Tuesday/Thursday afternoon and Saturday morning. The optional print-size callback uses Saturday morning from week 4, after the week-two C2-60 coursework conversation; it requires `isha-arc-3-complete` and does not displace the earlier arc or C2-60.
 - **Chapter close:** Sunday evening at the grandparents' home is not a safe new NPC-event slot because Ajji's existing arc closes there. Use a date-boundary narration/journal transition after Sunday 28 June, following the final Sunday-night scene C2-84, instead of inserting another character event into that period.
 
 ### Character-model blocker

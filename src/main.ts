@@ -2676,7 +2676,7 @@ function renderDailyLife(): void {
   }
   if (
     state.mode === 'free-roam' &&
-    (state.world.dayIndex > 19 || (state.world.dayIndex === 19 && state.world.periodIndex > 0)) &&
+    (state.world.dayIndex > 12 || (state.world.dayIndex === 12 && state.world.periodIndex > 0)) &&
     !state.flags.includes('c2-60-complete') &&
     !state.flags.includes('c2-60-missed')
   ) {

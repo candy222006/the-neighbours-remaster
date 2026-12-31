@@ -116,6 +116,8 @@ test("Chapter Two route counter covers the required route and seven major choice
   const notice = sceneById(currentScreenplay, "22");
   assert.ok(!notice.includes("Isha-present route"));
   assert.ok(notice.includes("The draft is pinned at eye level."));
+  assert.ok(notice.includes("a temporary trial is being planned"));
+  assert.ok(notice.includes("The trial will test whether the marked walking route stays clear."));
   const coursework = sceneById(currentScreenplay, "60");
   assert.ok(coursework.includes("C2-49 notice-page callback"));
   assert.ok(!coursework.includes("C2-22 knowledge callback"));
@@ -796,10 +798,11 @@ test("Chapter Two route matrix matches the screenplay chronology and closing sce
 
 
 
-test("C2-60 introduces Deepa by her own name when C2-42 was missed", () => {
+test("C2-60 introduces Deepa by her own name when no earlier meeting occurred", () => {
   const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
   const scene = sceneById(screenplay, "60");
   assert.ok(scene.includes("**Deepa first-meeting recovery:**"));
+  assert.ok(scene.includes("If Candy has not met Deepa before this scene"));
   assert.ok(scene.includes("**DEEPA:** I'm Deepa, Isha and Kabir's mother."));
   assert.ok(!scene.includes("I'm Isha and Kabir's mother."));
 });

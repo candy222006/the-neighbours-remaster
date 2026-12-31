@@ -220,12 +220,12 @@ test('C2-47 is the four-choice Meera consent scene with first-meeting and later 
   assert.match(main, /state\.flags\.push\('c2-26-missed'\)/);
 });
 
-test('C2-60 is Isha’s four-choice coursework scene with Isha and Deepa first-meeting recovery', async () => {
+test('C2-60 is Isha’s four-choice coursework scene with Isha and Deepa first-meeting recovery on Week Two Saturday', async () => {
   const youth = await loadModuleGraph('src/story/arcs/youth.ts');
-  assert.equal(youth.getIshaMainlineDesignEvent('FRIDAY', 'MORNING', 'shetty-home', [], 3), null);
-  assert.equal(youth.getIshaMainlineDesignEvent('SATURDAY', 'MORNING', 'shetty-home', ['c2-60-missed'], 3), null);
+  assert.equal(youth.getIshaMainlineDesignEvent('FRIDAY', 'MORNING', 'shetty-home', [], 2), null);
+  assert.equal(youth.getIshaMainlineDesignEvent('SATURDAY', 'MORNING', 'shetty-home', ['c2-60-missed'], 2), null);
 
-  const firstMeeting = youth.getIshaMainlineDesignEvent('SATURDAY', 'MORNING', 'shetty-home', [], 3);
+  const firstMeeting = youth.getIshaMainlineDesignEvent('SATURDAY', 'MORNING', 'shetty-home', [], 2);
   assert.ok(firstMeeting);
   assert.equal(firstMeeting.id, 'c2-60-isha-coursework');
   assert.equal(firstMeeting.completeFlag, 'c2-60-complete');
@@ -237,7 +237,7 @@ test('C2-60 is Isha’s four-choice coursework scene with Isha and Deepa first-m
   assert.ok(firstMeeting.choices.every(choice => choice.effects.some(effect => effect.flag === 'met-deepa-shetty')));
 
   const known = youth.getIshaMainlineDesignEvent('SATURDAY', 'MORNING', 'shetty-home', [
-    'met-isha', 'met-deepa-shetty', 'c2-22-isha-spoke'
+    'met-isha', 'met-deepa-shetty', 'c2-49-complete'
   ], 3);
   assert.ok(known);
   assert.doesNotMatch(known.text, /I’m Isha/);
@@ -245,7 +245,7 @@ test('C2-60 is Isha’s four-choice coursework scene with Isha and Deepa first-m
   assert.match(known.text, /noticeboard exercise made her think about what a newcomer needs to understand quickly/);
 
   const daily = await loadModuleGraph('src/world/daily-loop.ts');
-  const people = daily.peopleAt('SATURDAY', 'MORNING', 'shetty-home', [], 19);
+  const people = daily.peopleAt('SATURDAY', 'MORNING', 'shetty-home', [], 12);
   assert.ok(people.some(person => person.id === 'isha-shetty' && person.status === 'around'));
   assert.ok(people.some(person => person.id === 'deepa-shetty' && person.status === 'around'));
 
@@ -271,12 +271,12 @@ test('C2-60 is Isha’s four-choice coursework scene with Isha and Deepa first-m
     'deepa-shetty', 'rohan-nayak', 'tara-nayak', 'sandeep-nayak',
     'kavitha-nayak', 'lakshmi', 'raghav', 'nandini', 'arjun', 'ajja', 'ajji'
   ].map(key => [key, zero]));
-  const resolved = arcs.getCharacterArcEvent('SATURDAY', 'MORNING', 'shetty-home', [], relationships, 3);
+  const resolved = arcs.getCharacterArcEvent('SATURDAY', 'MORNING', 'shetty-home', [], relationships, 2);
   assert.ok(resolved);
   assert.equal(resolved.id, 'c2-60-isha-coursework');
 
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  assert.match(main, /state\.world\.dayIndex > 19/);
+  assert.match(main, /state\.world\.dayIndex > 12/);
   assert.match(main, /state\.flags\.push\('c2-60-missed'\)/);
 });
 

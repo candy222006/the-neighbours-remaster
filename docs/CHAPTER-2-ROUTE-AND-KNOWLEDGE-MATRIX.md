@@ -29,7 +29,7 @@
 
 ## Earlier Isha callback window verification — 31 December 2026
 
-- The optional Isha print-test callback now resolves on **Saturday morning from world Week Four onward**, after `met-isha` and `isha-arc-3-complete`. The Week Three Saturday-morning window remains reserved for C2-60 coursework.
+- The optional Isha print-test callback now resolves on **Saturday morning from world Week Four onward**, after `met-isha` and `isha-arc-3-complete`. The Week Two Saturday-morning window is reserved for C2-60 coursework; the optional print-size callback remains in the later Week Four Saturday window.
 - The callback uses Isha's existing Shetty-home availability. It does not create a new schedule, flag, scene, choice or relationship system.
 - Updated regression coverage checks the Week Four Saturday window, its real resident presence, one-time completion and integrated resolver order. The shared-space continuation and date-boundary tests now expect the same window.
 - Verify game **#52833538914 passed** on exact head `c8fb384b4a60e40f829cc933ca6b1f8a7a5f4774`: **744/744 tests**, story/relationship validation, TypeScript checking and Vite production build. The selected-path parser returned **72,067 / 72,146 / 72,260** shortest/representative/longest under full-attendance/full-cast assumptions. This is an editorial route estimate, not measured playtime.

@@ -90,12 +90,12 @@ test('C2-58 four invitation outcomes store mutually exclusive memories', async (
 test('C2-60 restores Isha’s complete post-choice coursework continuation', async () => {
   const arc = await loadModule('src/story/arcs/youth.ts');
   const world = await loadModule('src/world/daily-loop.ts');
-  const event = arc.getIshaMainlineDesignEvent('SATURDAY', 'MORNING', 'shetty-home', ['met-isha', 'met-deepa-shetty'], 3);
+  const event = arc.getIshaMainlineDesignEvent('SATURDAY', 'MORNING', 'shetty-home', ['met-isha', 'met-deepa-shetty'], 2);
   assert.ok(event);
   assert.equal(event.id, 'c2-60-isha-coursework');
   assert.equal(event.completeFlag, 'c2-60-complete');
   assert.equal(event.choices.length, 4);
-  assert.ok(world.peopleAt('SATURDAY', 'MORNING', 'shetty-home', ['met-isha', 'met-deepa-shetty'], 20)
+  assert.ok(world.peopleAt('SATURDAY', 'MORNING', 'shetty-home', ['met-isha', 'met-deepa-shetty'], 12)
     .some(person => person.id === 'deepa-shetty' && person.status === 'around'));
   for (const choice of event.choices) {
     assert.match(choice.response, /Deepa gives the prints back to her/);
@@ -105,7 +105,7 @@ test('C2-60 restores Isha’s complete post-choice coursework continuation', asy
     assert.match(choice.response, /She puts the sheet beneath her notebook instead of throwing it away/);
   }
   assert.equal(event.choices.every(choice => choice.effects.some(effect => effect.flag?.startsWith('c2-60-'))), true);
-  assert.equal(arc.getIshaMainlineDesignEvent('FRIDAY', 'MORNING', 'shetty-home', ['met-isha'], 3), null);
+  assert.equal(arc.getIshaMainlineDesignEvent('FRIDAY', 'MORNING', 'shetty-home', ['met-isha'], 2), null);
 });
 
 test('C2-26 is a no-host game follow-up with one continue and conditional C2-58 callbacks', async () => {
