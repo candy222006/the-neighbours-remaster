@@ -114,7 +114,7 @@ test('visible feed authors open text-only profiles and the player can save a loc
   await openPhoneSandbox(page, ['met-ananya', 'returned-devika-folder']);
   await openNeighbourhoodFeed(page);
 
-  await activate(page.locator('.phone-feed-post').filter({ hasText: 'A room does not always need another piece of furniture.' }).getByRole('button', { name: 'Ananya' }));
+  await activate(page.locator('.phone-feed-post').filter({ hasText: 'A room does not always need another piece of furniture.' }).getByRole('button', { name: 'Ananya Rao' }).first());
   await expect(page.locator('#phone-feed-posts')).toContainText('Ananya Rao');
   await expect(page.locator('#phone-feed-posts')).toContainText('Interior designer');
   await expect(page.locator('#phone-feed-posts')).toContainText('I like a room that knows what it is for.');
