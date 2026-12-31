@@ -43,7 +43,7 @@ test('title and loading assets use deployment-relative public paths and no delet
   assert.doesNotMatch(main, /src="\/assets\/(?:animated|branding)\//);
   assert.doesNotMatch(main, /coastal-title\.svg/);
   assert.match(main, /data-menu-character-stage="title"[\s\S]*?data-menu-character="ananya"/);
-  for (const selector of ['.title-menu-panel', '.title-world-note']) {
+  for (const selector of ['.title-menu-panel', '.title-world-note', '.title-character-stage']) {
     assert.ok(styles.includes(selector), `missing title style: ${selector}`);
   }
   assert.ok(styles.includes('@media(max-width:700px)'));
