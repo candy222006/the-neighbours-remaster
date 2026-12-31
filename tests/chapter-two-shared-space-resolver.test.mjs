@@ -45,6 +45,13 @@ test('C2-01 reaches the shared-space opening through the integrated resolver at 
   assert.equal(event.id, 'c2-shared-space-opening');
   assert.ok(['ananya', 'meera', 'devika'].includes(event.character));
 
+  const privatePath = arcs.getCharacterArcEvent(
+    'SATURDAY', 'AFTERNOON', 'square', [], relationships, 2
+  );
+  assert.equal(privatePath?.id, 'c2-shared-space-opening');
+  assert.equal(privatePath?.character, 'candy');
+  assert.equal(privatePath?.requiresCharacterPresence, false);
+
   const people = world.peopleAt('SATURDAY', 'AFTERNOON', 'square', flags, 12);
   for (const id of ['ananya', 'meera', 'devika']) {
     assert.ok(people.some(person => person.id === id && person.status === 'around'), id + ' must be around');
@@ -65,3 +72,15 @@ test('C2-12 reaches the shared-space trial through the integrated resolver after
   assert.ok(people.some(person => person.id === 'meera' && person.status === 'around'));
 });
 
+
+
+test('C2-12 remains reachable through the integrated resolver when the C2-01 window was missed', async () => {
+  const arcs = await loadModuleGraph('src/story/arcs/index.ts');
+  const flags = ['met-ananya', 'met-meera', 'met-devika'];
+  const event = arcs.getCharacterArcEvent(
+    'SATURDAY', 'AFTERNOON', 'square', flags, relationships, 3
+  );
+  assert.equal(event?.id, 'c2-shared-space-trial');
+  assert.equal(event?.completeFlag, 'c2-shared-space-2-complete');
+  assert.match(event.text, /I missed the first conversation/);
+});

@@ -39,7 +39,7 @@ const paths = [
       ['TUESDAY', 'AFTERNOON', 'market', [], 'ajji-arc-cuttings', 'ajji-arc-1-complete'],
       ['THURSDAY', 'AFTERNOON', 'market', ['ajji-arc-1-complete'], 'ajji-arc-boundary', 'ajji-arc-2-complete'],
       ['SATURDAY', 'AFTERNOON', 'market', ['ajji-arc-1-complete', 'ajji-arc-2-complete'], 'ajji-arc-exchange', 'ajji-arc-3-complete'],
-      ['SUNDAY', 'EVENING', 'home', ['ajji-arc-1-complete', 'ajji-arc-2-complete', 'ajji-arc-3-complete'], 'ajji-arc-close', 'ajji-arc-4-complete']
+      ['SUNDAY', 'EVENING', 'home', ['ajji-arc-1-complete', 'ajji-arc-2-complete', 'ajji-arc-3-complete'], 'ajji-arc-close', 'ajji-arc-4-complete', 3]
     ]
   }
 ];
@@ -47,8 +47,8 @@ const paths = [
 test('each grandparent has a distinct optional four-part story arc', () => {
   for (const path of paths) {
     assert.equal(path.steps.length, 4);
-    for (const [day, period, location, flags, expectedId, completeFlag] of path.steps) {
-      const event = path.fn(day, period, location, flags);
+    for (const [day, period, location, flags, expectedId, completeFlag, week = 1] of path.steps) {
+      const event = path.fn(day, period, location, flags, week);
       assert.ok(event, path.name + ' should have ' + expectedId + ' available');
       assert.equal(event.id, expectedId);
       assert.equal(event.character, path.key);
@@ -63,13 +63,20 @@ test('each grandparent has a distinct optional four-part story arc', () => {
 
 test('each recurring grandparent scene carries their Kannada-English family voice', () => {
   for (const path of paths) {
-    for (const [day, period, location, flags, expectedId] of path.steps) {
-      const event = path.fn(day, period, location, flags);
-      assert.match(
-        event.text,
-        /“[^”]*[\u0C80-\u0CFF][^”]*”/,
-        path.name + ' scene ' + expectedId + ' should include Kannada in spoken dialogue'
-      );
+    for (const [day, period, location, flags, expectedId, , week = 1] of path.steps) {
+      const event = path.fn(day, period, location, flags, week);
+      const romanisedLines = {
+        'ajja-arc-walk': /Summane nadeyona anta bande/,
+        'ajja-arc-notebook': /Adannella naane nodikollabekilla/,
+        'ajja-arc-route': /Nanage ishtavaada daari ellarigu sarihogutte antilla/,
+        'ajja-arc-close': /Patti illa, kelasavoo illa/,
+        'ajji-arc-cuttings': /Idu chennagide alva/,
+        'ajji-arc-boundary': /gida hanchodu olleyadu/,
+        'ajji-arc-exchange': /Idu maatra nannadu/,
+        'ajji-arc-close': /Idakke swalpa samaya idtini/
+      };
+      assert.match(event.text, romanisedLines[expectedId],
+        path.name + ' scene ' + expectedId + ' should include its authored Romanised Kannada line');
     }
   }
 
@@ -77,14 +84,14 @@ test('each recurring grandparent scene carries their Kannada-English family voic
   const ajji = grandparents.getAjjiArcEvent('SATURDAY', 'AFTERNOON', 'market', [
     'ajji-arc-1-complete', 'ajji-arc-2-complete'
   ]);
-  assert.match(ajja.text, /ಸುಮ್ಮನೆ ನಡೆಯೋಣ/);
-  assert.match(ajji.text, /ಇದು ಮಾತ್ರ ನನ್ನದು/);
+  assert.match(ajja.text, /Summane nadeyona anta bande/);
+  assert.match(ajji.text, /Idu maatra nannadu/);
 });
 
 test('grandparent story moments are available at their authored schedule locations', () => {
   for (const path of paths) {
-    for (const [day, period, location] of path.steps) {
-      const people = world.peopleAt(day, period, location, [], 0);
+    for (const [day, period, location, , , , week = 1] of path.steps) {
+      const people = world.peopleAt(day, period, location, [], week === 3 ? 20 : 0);
       assert.ok(people.some(person => person.id === path.key && person.status === 'around'),
         path.name + ' is not scheduled at ' + day + ' ' + period + ' ' + location);
     }
@@ -93,8 +100,8 @@ test('grandparent story moments are available at their authored schedule locatio
 
 test('grandparent story choices preserve family-appropriate relationships without romantic effects', () => {
   for (const path of paths) {
-    for (const [day, period, location, flags] of path.steps) {
-      const event = path.fn(day, period, location, flags);
+    for (const [day, period, location, flags, , , week = 1] of path.steps) {
+      const event = path.fn(day, period, location, flags, week);
       for (const choice of event.choices) {
         for (const effect of choice.effects) {
           assert.equal(effect.character, path.key);

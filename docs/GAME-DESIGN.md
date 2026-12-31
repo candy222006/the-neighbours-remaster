@@ -150,7 +150,7 @@ The chapter scripts' dated **Chapter-level choice maps** identify the intended p
 | Chapter | Major story-choice moments | Reason |
 |---|---:|---|
 | One | 4 | First-week participation, a resident-led task, one group-support response and a closing reflection. |
-| Two | 7 | A longer two-week chapter with several distinct resident-led arcs and shared-space decisions. |
+| Two | 7 | A longer three-week chapter with several distinct resident-led arcs and shared-space decisions. |
 | Three | 3 | Meera's paid-use request, Ananya's client explanation and Meera's consent boundary. |
 | Four | 3 | Meera's assignment scope, the family's final evening and the school-activity proposal. |
 | Five | 2 | Candy's participation in the open afternoon and one response to the residents' disagreement. |

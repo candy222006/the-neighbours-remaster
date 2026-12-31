@@ -139,6 +139,11 @@ test('the integrated resolver exposes a callback only after the existing arc has
   ];
   const event = arcs.getCharacterArcEvent('SATURDAY', 'EVENING', 'square', flags, relationships, 3);
   assert.equal(event.id, 'c2-13-tara');
+
+  const afterCallback = arcs.getCharacterArcEvent(
+    'SATURDAY', 'EVENING', 'square', [...flags, 'c2-13-tara-complete'], relationships, 3
+  );
+  assert.equal(afterCallback.id, 'c2-37-hour-after-first-try');
 });
 
 
@@ -220,7 +225,7 @@ test('all six C2-13 callbacks stay one-shot through the integrated resolver', as
   const arcs = await loadModuleGraph('src/story/arcs/index.ts');
   const cases = [
     ['SATURDAY', 'EVENING', 'tea', [
-      'met-meera', 'meera-arc-complete', 'c2-13-meera-complete'
+      'met-meera', 'meera-arc-complete', 'c2-13-meera-complete', 'c2-47-missed'
     ], 'Meera'],
     ['SATURDAY', 'EVENING', 'square', [
       'met-tara', 'tara-arc-1-complete', 'tara-arc-2-complete',
@@ -244,7 +249,15 @@ test('all six C2-13 callbacks stay one-shot through the integrated resolver', as
 
   for (const [day, period, location, flags, resident] of cases) {
     const event = arcs.getCharacterArcEvent(day, period, location, flags, relationships, 3);
-    assert.equal(event, null, resident + ' callback must not reopen after its completion flag');
+    if (resident === 'Tara') {
+      assert.equal(event?.id, 'c2-37-hour-after-first-try', 'the one-shot callback is complete and the separate mainline scene remains reachable');
+    } else if (resident === 'Rohan') {
+      assert.equal(event?.id, 'c2-47-meera-photo-consent-missed',
+        'the completed Rohan callback stays closed while the separate missed-consent recovery remains available');
+    } else {
+      assert.notEqual(event?.id, 'c2-13-' + resident.toLowerCase(),
+        resident + ' callback must not reopen after its completion flag');
+    }
   }
 });
 
@@ -253,7 +266,7 @@ test('Meera’s alternate C2-13 windows share one completion flag in either visi
   const callbacks = await loadModuleGraph('src/story/arcs/chapter-two-callbacks.ts');
   const arcs = await loadModuleGraph('src/story/arcs/index.ts');
   const world = await loadModuleGraph('src/world/daily-loop.ts');
-  const baseFlags = ['met-meera', 'meera-arc-complete'];
+  const baseFlags = ['met-meera', 'meera-arc-complete', 'c2-47-missed'];
   const windows = [
     ['SATURDAY', 'EVENING', 'tea', 19],
     ['SUNDAY', 'MORNING', 'green-path', 20]

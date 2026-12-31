@@ -37,7 +37,8 @@ const flags = [
   'met-meera',
   'meera-arc-complete',
   'meera-arc-photo-walk',
-  'c2-meera-photo-essay-complete'
+  'c2-meera-photo-essay-complete',
+  'c2-47-complete'
 ];
 const stats = { familiarity: 2, trust: 1, chemistry: 2, affection: 0, respect: 1 };
 

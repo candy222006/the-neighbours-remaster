@@ -62,13 +62,18 @@ test('Ajji’s Chapter Two cuttings scene follows her existing evening schedule 
   assert.equal(arc.getAjjiChapterTwoEvent('TUESDAY', 'AFTERNOON', 'home', [], 2), null);
 });
 
-test('Ajji’s veranda scene recognises Deepa only as a prior meeting when that flag exists', async () => {
+test('Ajji’s veranda scene keeps personal cuttings separate from any square contribution', async () => {
   const arc = await loadModule('src/story/arcs/grandparents.ts');
-  const unknown = arc.getAjjiChapterTwoEvent('TUESDAY', 'EVENING', 'home', [], 2);
-  const known = arc.getAjjiChapterTwoEvent('TUESDAY', 'EVENING', 'home', ['met-deepa-shetty'], 2);
-  assert.match(unknown.text, /Deepa from the Shetty house asked/);
-  assert.match(known.text, /Deepa asked whether/);
-  assert.doesNotMatch(unknown.text, /Deepa’s earlier conversation with me/);
+  const event = arc.getAjjiChapterTwoEvent('TUESDAY', 'EVENING', 'home', [], 2);
+  assert.match(event.text, /asks whether I want a cutting/);
+  assert.match(event.text, /The square layout remains undecided/);
+  assert.match(event.text, /someone has actually agreed to look after it/);
+  assert.doesNotMatch(event.text, /Deepa asked|Deepa from the Shetty house|bring a few cuttings/);
+  assert.equal(event.choices.length, 2);
+  assert.deepEqual(event.choices.map(choice => choice.label), [
+    'Accept the cutting and look after it at home.',
+    'Leave the cutting with Ajji.'
+  ]);
 });
 
 test('Ajji’s Chapter Two scene adapts to her existing independent plant arc', async () => {
@@ -82,10 +87,11 @@ test('Ajji’s Chapter Two scene adapts to her existing independent plant arc', 
   assert.match(completedMarket.text, /the cutting for the square is a different one/i);
 });
 
-test('Ajji’s choices record only her own memory, relationship and distinct square contribution', async () => {
+test('Ajji’s choices record only a personal cutting decision, not a square-care commitment', async () => {
   const arc = await loadModule('src/story/arcs/grandparents.ts');
   const progression = await loadModule('src/story/progression.ts');
   const event = arc.getAjjiChapterTwoEvent('TUESDAY', 'EVENING', 'home', [], 2);
+  const expectedFlags = ['c2-ajji-personal-cutting-accepted', 'c2-ajji-personal-cutting-declined'];
   for (const [index, choice] of event.choices.entries()) {
     const state = {
       relationships: { ajji: { ...stats } },
@@ -93,14 +99,15 @@ test('Ajji’s choices record only her own memory, relationship and distinct squ
       flags: []
     };
     progression.applyChoiceEffects(state, choice.effects);
-    assert.ok(state.flags.includes(['c2-ajji-share', 'c2-ajji-practical', 'c2-ajji-small'][index]));
+    assert.ok(state.flags.includes(expectedFlags[index]));
     assert.equal(state.memories.ajji.length, 1);
     assert.equal(state.relationships.ajji.chemistry, 0);
     assert.equal(state.relationships.ajji.affection, 0);
+    assert.deepEqual(choice.effects[0].changes, {});
   }
 });
 
-test('the integrated resolver keeps Ajji’s established market arc ahead of the new veranda callback', async () => {
+test('C2-50 runs before Ajji’s optional market arc and leaves that arc available', async () => {
   const arcs = await loadModuleGraph('src/story/arcs/index.ts');
   const keys = [
     'ananya', 'meera', 'devika', 'isha-shetty', 'kabir-shetty',
@@ -109,8 +116,12 @@ test('the integrated resolver keeps Ajji’s established market arc ahead of the
     'nandini', 'arjun', 'ajja', 'ajji'
   ];
   const relationships = Object.fromEntries(keys.map(key => [key, { ...stats }]));
-  const existing = arcs.getCharacterArcEvent('TUESDAY', 'AFTERNOON', 'market', [], relationships, 2);
-  assert.equal(existing.id, 'ajji-arc-cuttings');
+  const mainline = arcs.getCharacterArcEvent('TUESDAY', 'AFTERNOON', 'market', [], relationships, 2);
+  assert.equal(mainline.id, 'c2-50-ajji-market-outing');
+  const optionalArc = arcs.getCharacterArcEvent(
+    'TUESDAY', 'AFTERNOON', 'market', ['c2-50-complete', 'visited-market'], relationships, 2
+  );
+  assert.equal(optionalArc.id, 'ajji-arc-cuttings');
   const chapterTwo = arcs.getCharacterArcEvent('TUESDAY', 'EVENING', 'home', [], relationships, 2);
   assert.equal(chapterTwo.id, 'c2-ajji-cuttings');
 });

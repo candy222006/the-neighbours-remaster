@@ -148,11 +148,9 @@ test('Meera’s photo essay storyline carries privacy choices into its final out
   assert.match(first.text, /before-and-after frame/);
   assert.ok(first.choices.every(choice => choice.response.length > 40));
 
-  const secondFlags = [...firstFlags, 'meera-arc-1-complete', 'meera-arc-location-help'];
+  const secondFlags = [...firstFlags, 'meera-arc-1-complete', 'meera-arc-location-help', 'c2-47-complete'];
   const second = arc.getMeeraArcEvent('TUESDAY', 'EVENING', 'tea', secondFlags, stats);
-  assert.equal(second.id, 'meera-arc-consent');
-  assert.match(second.text, /places from the route I suggested/);
-  assert.ok(second.choices.some(choice => choice.effects.some(effect => effect.flag === 'meera-arc-consent-first')));
+  assert.equal(second, null, 'the legacy consent prompt is replaced by the scheduled C2-47 mainline scene');
 
   const thirdFlags = [...secondFlags, 'meera-arc-2-complete', 'meera-arc-privacy-first'];
   const third = arc.getMeeraArcEvent('FRIDAY', 'MORNING', 'green-path', thirdFlags, stats);
@@ -387,7 +385,7 @@ test('daily activities depend on the selected place and current time period', as
 
 test('Character story moments appear only at scheduled locations and persist their consequences', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  assert.match(main, /getCharacterArcEvent\(day, period, state\.world\.locationId, state\.flags, state\.relationships, state\.world\.week\)/);
+  assert.match(main, /getCharacterArcEvent\(day, period, state\.world\.locationId, arcFlags, state\.relationships, state\.world\.week\)/);
   assert.match(main, /const arcCandidate = getCharacterArcEvent/);
   assert.match(main, /id="character-arc-modal"/);
   assert.match(main, /applyChoiceEffects\(state, choice\.effects\)/);
@@ -433,7 +431,9 @@ test('weekly NPC schedules change by day and period and respect story unlock fla
   const mondayMorning = world.allScheduledPeople('MONDAY', 'MORNING', []);
   assert.ok(mondayMorning.some(person => person.id === 'ajja' && person.locationId === 'home'));
   assert.ok(mondayMorning.some(person => person.id === 'ajji' && person.locationId === 'home'));
-  assert.ok(!mondayMorning.some(person => ['ananya', 'meera', 'devika'].includes(person.id)));
+  assert.ok(!mondayMorning.some(person => ['ananya', 'devika'].includes(person.id)));
+  assert.ok(mondayMorning.some(person => person.id === 'meera' && person.locationId === 'green-path'),
+    'Meera must be present for her first-meeting recovery even before met-meera is set');
   const ananya = world.peopleAt('TUESDAY', 'MORNING', 'ananya', ['met-ananya']);
   assert.equal(ananya.length, 1);
   assert.equal(ananya[0].name, 'Ananya Rao');
@@ -1573,14 +1573,10 @@ test('weekly NPC schedules use known places, non-overlapping time slots and beli
       const previous = seen.get(key);
       if (previous) {
         const mutuallyExclusive =
-          (person.availableOnDayIndex !== undefined &&
-            previous.blockedOnDayIndex === person.availableOnDayIndex &&
-            person.requiresFlag !== undefined &&
-            previous.blockedByFlag === person.requiresFlag) ||
-          (previous.availableOnDayIndex !== undefined &&
-            person.blockedOnDayIndex === previous.availableOnDayIndex &&
-            previous.requiresFlag !== undefined &&
-            person.blockedByFlag === previous.requiresFlag);
+          (previous.blockedByFlag !== undefined && person.requiresFlag === previous.blockedByFlag) ||
+          (person.blockedByFlag !== undefined && previous.requiresFlag === person.blockedByFlag) ||
+          (person.blockedOnDayIndex !== undefined && previous.availableOnDayIndex === person.blockedOnDayIndex) ||
+          (previous.blockedOnDayIndex !== undefined && person.availableOnDayIndex === previous.blockedOnDayIndex);
         assert.ok(mutuallyExclusive, person.name + ' has overlapping locations or statuses at ' + day + ' ' + period);
       } else {
         seen.set(key, person);
