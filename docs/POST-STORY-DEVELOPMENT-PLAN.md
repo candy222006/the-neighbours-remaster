@@ -257,7 +257,7 @@ A feature is not complete because a screen, button, data type, placeholder or au
 
 | Date | Update | Evidence / next action |
 |---|---|---|
-| 31 Dec 2026 | Chapters One and Two are integrated; Phase 3 is accepted; current main baseline is `b699041f43200177f1e6544c6f8d0091356c9601`. | Continue at Phase 4 phone audit. |
+| 31 Dec 2026 | Chapters One and Two are integrated; Phase 3 is accepted; plan PR #432 is merged and current main is `7119342548be09d9b5493bf0a4447f68628e692f`. The original plan baseline `b699041f43200177f1e6544c6f8d0091356c9601` remains the recorded pre-plan snapshot. | Continue at Phase 4 phone audit. |
 | 31 Dec 2026 | Audio is explicitly included in Phase 8 alongside animation, cinematics and environment presentation. | Keep #153 parked until Phase 8; preserve the asset-upload hold. |
 | 31 Dec 2026 | Delivery order formalised: Core Development → Refining & Enhancing → Polishing → Test APK → Final Android Compilation/Delivery. | Do not start Android packaging before the Test APK gate. |
 | 31 Dec 2026 | Research-led development is mandatory before every substantial task. Initial Phase 4 phone-ecosystem research is documented separately. | Read RESEARCH-LED-DEVELOPMENT-PROTOCOL.md; attach a task-specific brief to each feature PR before coding. |
