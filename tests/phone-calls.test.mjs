@@ -198,7 +198,7 @@ test('outgoing family call state is single-session, validated and save-slot scop
   const started = startPhoneCall(firstSlot, 'arjun', 'voice', 4, 'EVENING');
   assert.ok(started);
   assert.deepEqual(getPhoneCallSession(started), {
-    version: 1, character: 'arjun', mode: 'voice', startedDayIndex: 4, startedPeriod: 'EVENING'
+    version: 1, character: 'arjun', mode: 'voice', direction: 'outgoing', phase: 'connected', startedDayIndex: 4, startedPeriod: 'EVENING'
   });
   assert.equal(startPhoneCall(started, 'lakshmi', 'voice', 4, 'EVENING'), null);
   const secondStarted = startPhoneCall(secondSlot, 'lakshmi', 'voice', 4, 'EVENING');
@@ -220,7 +220,7 @@ test('active outgoing call survives dedicated save-flag retention and malformed 
   assert.ok(started);
   const retained = retainPhoneCallFlags(started, ['met-nandini', 'older-critical-flag']);
   assert.deepEqual(getPhoneCallSession(retained), {
-    version: 1, character: 'nandini', mode: 'video', startedDayIndex: 18, startedPeriod: 'NIGHT'
+    version: 1, character: 'nandini', mode: 'video', direction: 'outgoing', phase: 'connected', startedDayIndex: 18, startedPeriod: 'NIGHT'
   });
   assert.deepEqual(retainPhoneCallFlags(['phone-call-session:v1:{broken'], ['met-nandini']), ['met-nandini']);
   assert.deepEqual(endPhoneCall(retained), ['met-nandini', 'older-critical-flag']);
@@ -237,6 +237,10 @@ test('family call launcher resumes the saved day and selected response without d
   assert.match(main, /family-call-hangup/);
   assert.match(main, /state\.flags = endPhoneCall\(state\.flags\)/);
   assert.match(main, /state\.flags = retainPhoneCallFlags\(rawFlags, state\.flags\)/);
+  assert.match(main, /openIncomingAppaCall\(chapterTwoAppaCall\)/);
+  assert.match(main, /startIncomingPhoneCall\(state\.flags, state\.world\.dayIndex, currentWorldPeriod\(state\.world\)\)/);
+  assert.match(main, /answerPhoneCall\(state\.flags\)/);
+  assert.match(main, /activeCall\?\.direction === 'incoming'/);
   assert.match(main, /phone-call-session:v1:/);
 });
 
@@ -249,4 +253,53 @@ test('video family calls retain their distinct Recent Calls title', async () => 
     title: getFamilyCallJournalTitle('personal-call-lakshmi', 'video'), body: 'An invited illustrated scene.'
   }]);
   assert.deepEqual(history.map(entry => entry.title), ['A video call with Amma']);
+});
+
+test('incoming Appa call has a resumable ringing, answered and response-selected lifecycle', async () => {
+  const {
+    getPhoneCallSession, startIncomingPhoneCall, answerPhoneCall,
+    selectPhoneCallResponse, retainPhoneCallFlags, endPhoneCall, startPhoneCall
+  } = await loadModule('../src/world/phone-calls.ts');
+  const ringing = startIncomingPhoneCall(['met-ananya'], 17, 'EVENING');
+  assert.ok(ringing);
+  assert.deepEqual(getPhoneCallSession(ringing), {
+    version: 1, character: 'raghav', mode: 'voice', direction: 'incoming', phase: 'ringing',
+    startedDayIndex: 17, startedPeriod: 'EVENING', sourceEventId: 'c2-72-call-from-appa'
+  });
+  assert.equal(startIncomingPhoneCall([], 16, 'EVENING'), null);
+  assert.equal(startIncomingPhoneCall([], 17, 'AFTERNOON'), null);
+  assert.equal(startPhoneCall(ringing, 'arjun', 'voice', 17, 'EVENING'), null);
+  const answered = answerPhoneCall(ringing);
+  assert.ok(answered);
+  assert.equal(getPhoneCallSession(answered)?.phase, 'connected');
+  assert.equal(answerPhoneCall(answered), null);
+  const selected = selectPhoneCallResponse(answered, 'c2-72-appa-call-heard', 0);
+  assert.ok(selected);
+  assert.equal(getPhoneCallSession(selected)?.phase, 'response-selected');
+  assert.equal(getPhoneCallSession(selected)?.selectedChoiceFlag, 'c2-72-appa-call-heard');
+  const retained = retainPhoneCallFlags(selected, ['met-ananya', 'older-critical-flag']);
+  assert.equal(getPhoneCallSession(retained)?.sourceEventId, 'c2-72-call-from-appa');
+  assert.deepEqual(endPhoneCall(retained), ['met-ananya', 'older-critical-flag']);
+});
+
+test('legacy outgoing call sessions remain readable after the incoming-call extension', async () => {
+  const { getPhoneCallSession } = await loadModule('../src/world/phone-calls.ts');
+  const legacy = 'phone-call-session:v1:' + JSON.stringify({
+    version: 1, character: 'arjun', mode: 'voice', startedDayIndex: 4,
+    startedPeriod: 'EVENING', selectedChoiceFlag: 'personal-call-arjun', selectedChoiceIndex: 0
+  });
+  assert.deepEqual(getPhoneCallSession([legacy]), {
+    version: 1, character: 'arjun', mode: 'voice', direction: 'outgoing', phase: 'response-selected',
+    startedDayIndex: 4, startedPeriod: 'EVENING',
+    selectedChoiceFlag: 'personal-call-arjun', selectedChoiceIndex: 0
+  });
+});
+
+test('completed incoming Appa call appears in journal-derived Recent Calls history', async () => {
+  const { getPhoneCallHistory } = await loadModule('../src/world/phone-calls.ts');
+  const history = getPhoneCallHistory([{
+    id: 'appa-1', date: 'THURSDAY', period: 'EVENING', category: 'personal',
+    title: 'A call from Appa', body: 'The existing Chapter Two conversation.'
+  }]);
+  assert.deepEqual(history.map(entry => entry.title), ['A call from Appa']);
 });
