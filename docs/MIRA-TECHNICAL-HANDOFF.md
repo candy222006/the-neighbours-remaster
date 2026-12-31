@@ -1,5 +1,17 @@
 # Mira — Current Technical Handoff
 
+## Current status — 31 December 2026
+
+This status overlay supersedes older “next step” and phase-readiness notes further down; those entries remain as historical task records.
+
+- **Story:** Chapters One and Two are integrated on `main` through clean PRs #424 and #423. The original #283/#371 branches are archival source candidates only; do not rebase, merge or edit them as if story integration were pending.
+- **Phase 3:** complete. #415, #417, #420 and clean integrations #425, #426 and #427 are merged.
+- **Phase 4:** current authorized work is the phone-ecosystem audit tracked in PR #257. Audit current `main` and existing tests first; avoid recreating implemented phone apps or reviving stale branches. Keep story/dialogue and art files untouched.
+- **Title/loading delivery:** current-main fix #428 is merged as `e0d17bb3cf0e259156c59b2b8a3f2b45b2c700a6`; exact-head Verify passed 1,170 tests plus story graph, asset manifest, TypeScript/build and production-bundle checks.
+- **Artwork:** the user-controlled asset-upload hold remains active. Do not inspect, review, generate, or integrate uploaded artwork until explicitly lifted.
+- **Android:** packaging and physical-device acceptance remain the final delivery gate. No installable APK or handset test is claimed.
+
+
 ## Current Candy-authorized technical execution — 30 December 2026
 
 This section supersedes the older "NEXT STEP FOR MIRA" for the bounded technical feature-completion work Candy explicitly authorized on 30 December. Avi continues to own authored story, dialogue, character canon and artwork; no such content is being edited here.
