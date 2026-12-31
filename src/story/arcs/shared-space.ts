@@ -8,11 +8,16 @@ function has(flags: string[], flag: string): boolean {
   return flags.includes(flag);
 }
 
+function eligibleResidents(flags: string[], presentCharacters: string[]): SharedSpaceLead[] {
+  const residents: SharedSpaceLead[] = [];
+  if (has(flags, 'met-ananya') && presentCharacters.includes('ananya')) residents.push('ananya');
+  if (has(flags, 'met-meera') && presentCharacters.includes('meera')) residents.push('meera');
+  if (has(flags, 'met-devika') && presentCharacters.includes('devika')) residents.push('devika');
+  return residents;
+}
+
 function leadFor(flags: string[], presentCharacters: string[]): SharedSpaceLead | null {
-  if (has(flags, 'met-ananya') && presentCharacters.includes('ananya')) return 'ananya';
-  if (has(flags, 'met-meera') && presentCharacters.includes('meera')) return 'meera';
-  if (has(flags, 'met-devika') && presentCharacters.includes('devika')) return 'devika';
-  return null;
+  return eligibleResidents(flags, presentCharacters)[0] ?? null;
 }
 
 function speakerFor(lead: SharedSpaceLead): string {
@@ -127,7 +132,7 @@ function openingText(flags: string[], presentCharacters: string[]): string {
     discussionContext + ' ' + leadLine[lead] + ' ' + invitationContext;
 }
 
-function openingChoices(lead: SharedSpaceLead): CharacterArcChoice[] {
+function openingChoices(lead: SharedSpaceLead, flags: string[], presentCharacters: string[]): CharacterArcChoice[] {
   const responses: Record<SharedSpaceLead, [string, string, string]> = {
     ananya: [
       '“Good. We should start with the part that makes someone change direction, not the part that looks untidy in a sketch.”',
@@ -145,20 +150,24 @@ function openingChoices(lead: SharedSpaceLead): CharacterArcChoice[] {
       '“That is a reasonable position. Being present does not make you responsible for every decision.”'
     ]
   };
+  const availableResidents = eligibleResidents(flags, presentCharacters);
+  const responseFor = (choiceIndex: 0 | 1 | 2): string => availableResidents
+    .map(resident => availableResidents.length > 1 ? `${speakerFor(resident)}: ${responses[resident][choiceIndex]}` : responses[resident][choiceIndex])
+    .join('\n\n');
   return [
     {
       label: 'Ask what people find inconvenient when they actually use the space.',
-      response: responses[lead][0],
+      response: responseFor(0),
       effects: effect(lead, { familiarity: 1, trust: 1 }, 'Candy helped the residents describe practical needs for the shared square before choosing a design.', 'c2-participation-listened')
     },
     {
       label: 'Suggest trying one small change for a week before agreeing to anything permanent.',
-      response: responses[lead][1],
+      response: responseFor(1),
       effects: effect(lead, { respect: 1, familiarity: 1 }, 'Candy suggested a reversible trial for the shared square rather than a permanent decision.', 'c2-participation-trial')
     },
     {
       label: 'Say you are still getting used to the place and would rather hear what the residents decide.',
-      response: responses[lead][2],
+      response: responseFor(2),
       effects: effect(lead, { respect: 1 }, 'Candy chose to let the residents work through the shared-space question without taking responsibility for it.', 'c2-participation-observed')
     }
   ];
@@ -225,7 +234,7 @@ function trialText(flags: string[], presentCharacters: string[]): string {
     discussionContext + ' ' + leadLine[lead];
 }
 
-function trialChoices(lead: SharedSpaceLead): CharacterArcChoice[] {
+function trialChoices(lead: SharedSpaceLead, flags: string[], presentCharacters: string[]): CharacterArcChoice[] {
   const responses: Record<SharedSpaceLead, [string, string, string, string]> = {
     ananya: [
       '“Then the clear route stays the priority. We can move the bench without losing the shade entirely.”',
@@ -246,25 +255,29 @@ function trialChoices(lead: SharedSpaceLead): CharacterArcChoice[] {
       '“That is entirely fine. The residents can decide without assigning you a role.”'
     ]
   };
+  const availableResidents = eligibleResidents(flags, presentCharacters);
+  const responseFor = (choiceIndex: 0 | 1 | 2 | 3): string => availableResidents
+    .map(resident => availableResidents.length > 1 ? `${speakerFor(resident)}: ${responses[resident][choiceIndex]}` : responses[resident][choiceIndex])
+    .join('\n\n');
   return [
     {
       label: 'Keep the clear path as the first priority.',
-      response: responses[lead][0],
+      response: responseFor(0),
       effects: effect(lead, { respect: 1, trust: 1 }, 'Candy supported keeping a clear walking route through the shared square.', 'c2-trial-clear-path')
     },
     {
       label: 'Keep a shaded sitting place, with the path marked clearly around it.',
-      response: responses[lead][1],
+      response: responseFor(1),
       effects: effect(lead, { familiarity: 1, respect: 1 }, 'Candy supported retaining a shaded sitting place while keeping the walking route clear.', 'c2-trial-shade')
     },
     {
       label: 'Compare both layouts on different days before deciding.',
-      response: responses[lead][2],
+      response: responseFor(2),
       effects: effect(lead, { trust: 1, familiarity: 1 }, 'Candy suggested comparing the temporary layouts across more than one day before the residents decide.', 'c2-trial-compare')
     },
     {
       label: 'Stay out of the decision and let the residents choose.',
-      response: responses[lead][3],
+      response: responseFor(3),
       effects: effect(lead, { respect: 1 }, 'Candy left the final shared-space decision with the residents.', 'c2-trial-observer')
     }
   ];
@@ -433,7 +446,7 @@ export function getSharedSpaceArcEvent(
           locationId: 'square',
           completeFlag: 'c2-shared-space-1-complete',
           text: openingText(flags, presentCharacters),
-          choices: openingChoices(lead)
+          choices: openingChoices(lead, flags, presentCharacters)
         }
       : {
           id: 'c2-shared-space-opening',
@@ -463,7 +476,7 @@ export function getSharedSpaceArcEvent(
           locationId: 'square',
           completeFlag: 'c2-shared-space-2-complete',
           text: trialText(flags, presentCharacters),
-          choices: trialChoices(lead)
+          choices: trialChoices(lead, flags, presentCharacters)
         }
       : {
           id: 'c2-shared-space-trial',

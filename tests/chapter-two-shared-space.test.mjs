@@ -375,6 +375,8 @@ test('shared-space scenes include resident-to-resident exchanges only for people
   assert.match(trial.text, /Ananya measures the gap beside the bench/);
   assert.match(trial.text, /Devika checks the wording on the temporary notice/);
   assert.match(trial.text, /Meera offers to make a second set of photographs/);
+  assert.match(opening.choices[0].response, /Ananya:.*Meera:.*Devika:/s);
+  assert.match(trial.choices[0].response, /Ananya:.*Meera:.*Devika:/s);
 
   const ananyaOnly = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', ['met-ananya'], 2);
   assert.doesNotMatch(ananyaOnly.text, /Meera|Devika/);
@@ -389,6 +391,7 @@ test('shared-space scenes include resident-to-resident exchanges only for people
   assert.match(onlyAnanyaPresent.text, /Ananya has a sketchbook/);
   assert.doesNotMatch(onlyAnanyaPresent.text, /Meera|Devika/);
   assert.doesNotMatch(onlyAnanyaPresent.text, /The residents have different ideas|conversation continues between them/);
+  assert.doesNotMatch(onlyAnanyaPresent.choices[0].response, /Meera|Devika/);
 
   const nobodyPresent = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', ['met-ananya', 'met-meera', 'met-devika'], 2, []);
   assert.equal(nobodyPresent.character, 'candy');
@@ -397,6 +400,7 @@ test('shared-space scenes include resident-to-resident exchanges only for people
   const soloTrial = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', ['met-ananya', 'met-meera', 'met-devika', 'c2-shared-space-1-complete'], 3, ['ananya']);
   assert.equal(soloTrial.character, 'ananya');
   assert.doesNotMatch(soloTrial.text, /Meera|Devika|Another resident says|A third points out/);
+  assert.doesNotMatch(soloTrial.choices[0].response, /Meera|Devika/);
 });
 
 
