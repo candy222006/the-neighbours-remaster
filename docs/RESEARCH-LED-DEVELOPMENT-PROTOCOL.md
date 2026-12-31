@@ -49,7 +49,9 @@ Use mature/adult VNs as a design and technical reference, not as a template to i
 - Expressive character presentation through layered poses, expressions, gaze, entrances/exits, timing, camera/composition and restrained animation.
 - Audio as a layered system: dialogue, ambience, music and SFX independently controllable, with context-aware transitions and robust mute/fallback behaviour.
 
-Keep THE NEIGHBOURS' established canon and boundaries: first-person Candy POV, human-scale social realism, resident agency, the six principal households, and friendship-only status for Isha and Tara. Do not introduce sexualised content involving minors or move minors into adult situations. Mature content applies only to clearly adult characters and only within Candy-approved story scope.
+Keep THE NEIGHBOURS' established canon and boundaries: first-person Candy POV, human-scale social realism, resident agency, the six principal households, and friendship-only status for Isha and Tara. In the current build, the only approved adult romance routes are Ananya (34), Devika (34) and Meera (28). Do not introduce sexualised content involving minors or move minors into adult situations. Mature content applies only to clearly adult characters and only within Candy-approved story scope.
+
+For future adult relationship work, keep relationship progress, familiarity, trust, knowledge, route commitment, explicit scene opt-in, scene completion and gallery unlocks as distinct state concepts. A relationship score or prior intimacy never equals consent. Each intimate scene must be character-led, separately and explicitly opted into, include a genuine stop/defer path and have meaningful aftermath. Friendship paths must remain complete and worthwhile. Do not use coercion, leverage, intoxication or impaired capacity as a substitute for consent. These are design guardrails, not authorization to add new story content.
 
 ## 5. Technology selection principles
 
