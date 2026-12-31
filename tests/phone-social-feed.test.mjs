@@ -165,18 +165,34 @@ test('at most one newly eligible Pack 01 post is published per game day in stabl
   assert.equal(first?.id, 'meera-rain-line-01');
   const dayZero = feed.recordSocialFeedPublication(flags, first.id, 0, 'MORNING');
   assert.equal(feed.getNextSocialFeedPostToPublish(dayZero, relationships, 0), null);
-  assert.deepEqual(feed.getPublishedSocialFeedPosts(dayZero, relationships).map(post => post.id), ['meera-rain-line-01']);
+  assert.deepEqual(feed.getPublishedSocialFeedPosts(dayZero).map(post => post.id), ['meera-rain-line-01']);
 
   const second = feed.getNextSocialFeedPostToPublish(dayZero, relationships, 1);
   assert.equal(second?.id, 'ananya-room-principle-01');
   const dayOne = feed.recordSocialFeedPublication(dayZero, second.id, 1, 'AFTERNOON');
   assert.equal(feed.getNextSocialFeedPostToPublish(dayOne, relationships, 1), null);
-  assert.deepEqual(feed.getPublishedSocialFeedPosts(dayOne, relationships).map(post => post.id), [
+  assert.deepEqual(feed.getPublishedSocialFeedPosts(dayOne).map(post => post.id), [
     'meera-rain-line-01', 'ananya-room-principle-01'
   ]);
   assert.equal(feed.getNextSocialFeedPostToPublish(dayOne, relationships, -1), null);
 });
 
+
+test('published posts remain visible after relationship eligibility changes', async () => {
+  const feed = await loadModule('../src/world/phone-social-feed.ts');
+  const flags = ['c2-45-complete'];
+  const unknown = { 'kavitha-nayak': { familiarity: 0 } };
+  const known = { 'kavitha-nayak': { familiarity: 0.25 } };
+
+  assert.equal(feed.getNextSocialFeedPostToPublish(flags, unknown, 0), null);
+  const post = feed.getNextSocialFeedPostToPublish(flags, known, 0);
+  assert.equal(post?.id, 'kavitha-field-note-01');
+  const published = feed.recordSocialFeedPublication(flags, post.id, 0, 'MORNING');
+
+  assert.deepEqual(feed.getPublishedSocialFeedPosts(published).map(item => item.id), ['kavitha-field-note-01']);
+  // Publication is durable; a later relationship change must not erase an already published post.
+  assert.deepEqual(feed.getPublishedSocialFeedPosts(published).map(item => item.id), ['kavitha-field-note-01']);
+});
 
 test('malformed publication/read/like flags are ignored and not retained', async () => {
   const feed = await loadModule('../src/world/phone-social-feed.ts');
@@ -219,8 +235,8 @@ test('publication and interaction flags remain isolated between separate saved s
 
   const restoredOne = JSON.parse(storage.getItem('slot-one')).flags;
   const restoredTwo = JSON.parse(storage.getItem('slot-two')).flags;
-  assert.deepEqual(feed.getPublishedSocialFeedPosts(restoredOne, known()).map(post => post.id), ['meera-rain-line-01']);
-  assert.deepEqual(feed.getPublishedSocialFeedPosts(restoredTwo, known()).map(post => post.id), ['ananya-room-principle-01']);
+  assert.deepEqual(feed.getPublishedSocialFeedPosts(restoredOne).map(post => post.id), ['meera-rain-line-01']);
+  assert.deepEqual(feed.getPublishedSocialFeedPosts(restoredTwo).map(post => post.id), ['ananya-room-principle-01']);
   assert.equal(restoredOne.includes('phone-liked:meera-rain-line-01'), true);
   assert.equal(restoredTwo.includes('phone-liked:meera-rain-line-01'), false);
   assert.equal(restoredTwo.includes('phone-feed-seen:meera-rain-line-01'), false);
@@ -231,7 +247,7 @@ test('main integrates published-feed state with the active save-slot restore pat
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(main, /const restoredFlagsWithOutdoorObservations = retainSocialFeedFlags\(rawFlags, retainOutdoorObservationFlags\(rawFlags, restoredFlagsWithPublicPlaceVisits\)\)/);
   assert.match(main, /flags: restoredFlagsWithOutdoorObservations/);
-  assert.match(main, /getPublishedSocialFeedPosts\(state\.flags, state\.relationships\)/);
+  assert.match(main, /getPublishedSocialFeedPosts\(state\.flags\)/);
   assert.match(main, /getNextSocialFeedPostToPublish\(state\.flags, state\.relationships, dayIndex\)/);
   assert.match(main, /function save\(quiet = false\): boolean/);
   assert.match(main, /slotStorageKey\(activeSlotId\)/);
