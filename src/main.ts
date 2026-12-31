@@ -3225,7 +3225,6 @@ function restoreSave(raw: string): boolean {
     const restoredFlagsWithMeeraPlayerMessages = retainMeeraPlayerConversationFlags(rawFlags, restoredFlagsWithPhoneConversations);
     const restoredFlagsWithPublicPlaceVisits = retainPublicPlaceVisitFlags(rawFlags, restoredFlagsWithMeeraPlayerMessages, restoredWorld.dayIndex);
     const restoredFlagsWithOutdoorObservations = retainSocialFeedFlags(rawFlags, retainOutdoorObservationFlags(rawFlags, restoredFlagsWithPublicPlaceVisits));
-    const restoredFlagsWithPhoneCalls = retainPhoneCallFlags(rawFlags, restoredFlagsWithOutdoorObservations);
     state = {
       version: 12,
       mode: candidate.mode === 'free-roam' ? 'free-roam' : 'story',
@@ -3288,9 +3287,10 @@ function restoreSave(raw: string): boolean {
         ajja: memoriesFor('ajja'),
         ajji: memoriesFor('ajji')
       },
-      flags: restoredFlagsWithPhoneCalls,
+      flags: restoredFlagsWithOutdoorObservations,
       neighbourHomeVisitNumbers: normalizeNeighbourHomeVisitNumbers(candidate.neighbourHomeVisitNumbers, restoredFlagsWithTeaStallStock)
     };
+    state.flags = retainPhoneCallFlags(rawFlags, state.flags);
     const savedVisit = state.mode === 'free-roam' && restoredWorld.started
       ? restoreNeighbourHomeVisitSnapshot(candidate.activeNeighbourVisit, restoredWorld.dayIndex, {
           invited: state.flags.includes('home-invited:' + String((candidate.activeNeighbourVisit as Record<string, unknown> | null)?.homeId ?? '')),
