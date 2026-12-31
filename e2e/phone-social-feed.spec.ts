@@ -60,7 +60,7 @@ test('the Devika → Ananya → Devika exchange appears in order after both know
   const post = page.locator('[data-phone-target="ananya-room-principle-01"]');
   await expect(post.locator('[data-social-comment-id="ananya-room-devika-comment"]')).toContainText('A useful principle for documents, too.');
   await expect(post.locator('[data-social-comment-id="ananya-room-ananya-reply"]')).toContainText('Only if I am allowed to move the headings around.');
-  await expect(post.locator('[data-social-comment-id="ananya-room-devika-followup"]')).toContainText('Please don’t.');
+  await expect(post.locator('[data-social-comment-id="ananya-room-devika-followup"]')).toContainText("Please don't.");
   const order = await post.locator('[data-social-comment-id]').evaluateAll(items => items.map(item => item.getAttribute('data-social-comment-id')));
   expect(order).toEqual([
     'ananya-room-devika-comment',
