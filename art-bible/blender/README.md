@@ -29,7 +29,7 @@ The script saves `rao_house_exterior_proof.blend` and renders `rao_house_exterio
 
 ## Asset provenance and licence plan
 
-The current script uses **original procedural geometry and procedural materials only**. No external model, texture, HDRI, reference photograph or generated image is embedded. This keeps the construction pass reproducible and avoids unverified redistribution.
+The authored house geometry remains procedural, but the next render pass now fetches two individually identified Poly Haven CC0 sources into the temporary render workspace: a 2K sky-only HDRI and a 1K scanned Pachira tree. The downloader writes `assets/polyhaven_sources.json` with source, authors, resolution and intended use. These source files are not copied into the game runtime. No generated images or unrelated stock photos are used.
 
 Researched CC0 candidates for a later, individually reviewed realism pass:
 
@@ -42,6 +42,15 @@ Researched CC0 candidates for a later, individually reviewed realism pass:
 
 Poly Haven states that its HDRIs, textures and 3D models are CC0 and may be used commercially without attribution: https://polyhaven.com/en/license. Every selected file still needs its own downloaded-file record, source URL, creator, resolution/format, modifications and intended layer in the asset register. A library listing is not proof that a specific model suits the Rao property.
 
+## Current second-pass changes
+
+- Replace the blank world background with Poly Haven's `Overcast Soil (Pure Sky)` 2K HDRI (Jarod Guest sky edits; original by Sergej Majboroda), with a Nishita sky fallback.
+- Replace the procedural mango canopy with one scanned `Pachira Aquatica 01` specimen (Rico Cilliers modeling; Rob Tuytel scanning; 77K tris; 6.9m wide) when the source fetch succeeds.
+- Use convex overlapping roof-tile profiles and a lower human-eye architectural camera.
+- Lower direct and bounce illumination to reduce the washed-out first second-pass render.
+
+The Pachira is a broadleaf tropical specimen, not a coconut or areca substitute; retain it as one garden tree only. Native coconut/areca forms still need proper regional plant assets.
+
 ## Acceptance gates before runtime use
 
 1. Run the script in Blender and inspect the actual 2560×1440 render at full resolution.
@@ -53,4 +62,4 @@ Poly Haven states that its HDRIs, textures and 3D models are CC0 and may be used
 
 ## Execution limitation
 
-The initial authoring container has no Blender executable and cannot resolve external download hosts. The source has been syntax-checked, but the `.blend` file and rendered PNG have **not** been produced or visually verified here. Do not represent this script as a completed render. Blender must execute it before any visual-quality claim is made.
+The authoring container has no Blender executable. The dedicated GitHub Actions workflow downloads the named Poly Haven CC0 sources, runs Blender 4.5 headlessly, and uploads the editable scene plus review render. Inspect the actual render before making any quality or runtime-readiness claim.
