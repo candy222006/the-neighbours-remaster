@@ -668,3 +668,18 @@ Design acceptance: a normal single playthrough should expose the complete substa
 - [ ] Use selective no-cost generation and individually rights-checked free assets; no paid subscription or fixed free quota is assumed.
 - [ ] Keep all new candidates review-only until Candy approves them; only approved, optimised assets may enter runtime `public/`.
 - [ ] Defer expanded character/social-photo production until the environment foundation is coherent; keep video as a separate tool/rights workstream.
+
+
+## Visual-novel interaction and touch UX — 1 January 2027
+
+The interaction contract is `docs/VISUAL-NOVEL-INTERACTION-SPEC.md`. It adapts Ren'Py quality-of-life patterns and touch gestures to the existing Vite/TypeScript implementation; it does not authorize a Ren'Py engine migration.
+
+- [ ] Audit current runtime behaviour against the spec before implementing; preserve existing save slots, migrations, read-text tracking, phone state, map presence and navigation.
+- [ ] Keep the gameplay surface minimal and artwork/dialogue-led. Phone and Map remain separate in-world entry points. No persistent numerical personal-stat HUD or feature-name toolbar.
+- [ ] Put player stats in distinct phone apps (Profile, Relationships, Needs, Body, Inventory, Journal, Messages/Calls, Calendar); developer/cheat controls stay inside the phone and only expose implemented mechanics.
+- [ ] Deliver the complete VN quality-of-life family: save/load/autosave/quick-save, history, rollback and true roll-forward, auto-forward, safe skip, preferences, pause/quick menu, screenshot support and hide/reveal UI.
+- [ ] Implement configurable directional swipe and long-press gestures with conflict guards for choices, text inputs, scroll containers, hotspots, modals and destructive actions. Provide non-gesture alternatives and a Settings guide.
+- [ ] Ensure hide-interface always leaves a reachable reveal affordance; settings expose supported features while the gameplay HUD stays icon-only.
+- [ ] Verify desktop and narrow-landscape browser behaviour; perform physical Realme P4 Pro/WebView acceptance only when the Android wrapper exists.
+
+Implementation status: design documented; no runtime gesture implementation is claimed by this documentation change.
