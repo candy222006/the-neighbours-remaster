@@ -1,7 +1,7 @@
 # Research Brief — Phase 4 Ananya Contextual Private Message
 
 **Owner:** Avi — authored content and narrative consequences  
-**Technical owner:** Mira — runtime schema, UI, state, persistence and tests  
+**Technical owner:** Avi — end-to-end runtime schema, UI, state, persistence and tests  
 **Date:** 31 December 2026  
 **Main baseline:** `fffc57e7ec9a69819b5ae68f47085cc056a8a38a`  
 **Status:** Task-specific research and one text-only candidate. No runtime integration.
@@ -10,7 +10,7 @@
 
 Prepare one bounded, two-way authored message continuation for Ananya in her **existing** Private thread. The message is a callback to the already-integrated C2-46 client-room follow-up. It must not create another scene, client, work assignment, schedule, phone contact, relationship route or new story event.
 
-This is a content-only Avi deliverable. Mira remains the sole owner of runtime implementation, persistence, UI and tests. No runtime files or tests are changed here.
+This is a content-only proposal. Avi owns end-to-end project execution, including any later runtime implementation, persistence, UI and tests. No runtime files or tests are changed here.
 
 ## 2. Current-main contract verified
 
@@ -65,7 +65,7 @@ Recipient/contact/thread: `ananya` / `Ananya Rao`
 Required flags: `met-ananya` + `c2-46-complete`  
 Response IDs: `observe-the-room`, `leave-the-decision`
 
-Mira's eventual integration should verify:
+The eventual integration should verify:
 1. The message is unavailable before both exact prerequisites and appears in the existing Ananya thread after C2-46.
 2. The message does not appear for a save that has not completed C2-46.
 3. Either authored response can be selected once; the corresponding follow-up appears and survives save restoration.
