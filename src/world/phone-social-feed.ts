@@ -293,15 +293,9 @@ export function getNextSocialFeedPostToPublish(
     .find(post => !getSocialFeedPublicationStamp(flags, post.id)) ?? null;
 }
 
-/** Previously published posts remain in the feed in the pack's stable order. */
-export function getPublishedSocialFeedPosts(
-  flags: readonly string[],
-  relationships: SocialFeedRelationshipState
-): readonly SocialFeedPost[] {
-  return AUTHORED_SOCIAL_FEED_POSTS.filter(post =>
-    !!getSocialFeedPublicationStamp(flags, post.id) &&
-    requirementsMet(post.requiresFlags, post.requiresRelationship, flags, relationships)
-  );
+/** Published posts remain visible after their first eligible publication is recorded. */
+export function getPublishedSocialFeedPosts(flags: readonly string[]): readonly SocialFeedPost[] {
+  return AUTHORED_SOCIAL_FEED_POSTS.filter(post => !!getSocialFeedPublicationStamp(flags, post.id));
 }
 
 /** Return only comments whose own knowledge gate and every parent-comment gate are satisfied. */
