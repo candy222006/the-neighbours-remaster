@@ -5,9 +5,11 @@
 ## Baseline and scope
 
 - Branch: `avi/chapter-two-mainline-expansion-1`
-- Last verified runtime/source head: `13216f44ce3b06f8faab2d1afe982a2567edede7`
-- Current documentation head before this protocol: `5d06844fc5eb8b86820082a4502dae7fbadf95fa`
-- Latest exact-head CI: [Verify game #52924588346](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52873895239), **765/765 tests passed**, story/relationship validation, TypeScript and Vite production build passed.
+- Last verified runtime/source head: `3861842f51ef65c85261bff5e2f18761e7c3fa05`
+- Current documentation head before this protocol: `17ea75197a5d5ee2379c22c2a895d795a5a77768`
+- Latest exact-head CI: [Verify game #52924588346](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52924588346), **765/765 tests passed**, story/relationship validation, TypeScript and Vite production build passed.
+- Documentation checkpoint [Verify game #52925036231](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52925036231) also passed on `17ea75197a5d5ee2379c22c2a895d795a5a77768` with **765/765 tests**, story/relationship validation, TypeScript checks and production build.
+- The independent screenplay-to-route-matrix crosswalk confirms all 63 dated rows map to screenplay sections with matching dates and weekdays. C2-28 has two independent segments; C2-41 is optional; C2-63 is intentionally unscheduled.
 - Canonical V1 window: Monday 15 June–Sunday 28 June 2026; C2-14 closes on Monday 29 June.
 - Scope: 61 required mainline entries and seven approved major choices. C2-41 is optional and separate from the required route; C2-63 is archived/unscheduled. C2-28 morning is an alternative segment, not an additional required entry.
 - The selected-path parser reports 72,192 shortest / 72,271 representative / 72,385 longest player-facing words under full-attendance/full-cast assumptions. At 240 words per minute this is approximately 5 h 01 min. This is an editorial estimate, not a measured playthrough.

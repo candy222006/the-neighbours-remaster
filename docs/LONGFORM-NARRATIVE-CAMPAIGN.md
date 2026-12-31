@@ -1,11 +1,20 @@
-## Exact-head verification checkpoint — 31 December 2026
+## Source and documentation verification checkpoint — 31 December 2026
 
-- Current Chapter Two branch head: `3861842f51ef65c85261bff5e2f18761e7c3fa05`.
-- GitHub Actions Verify game run [#52924588346](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52924588346) passed on this exact head: **765/765 tests**, story/relationship validation, TypeScript checking and Vite production build all passed.
-- The latest corrections keep Chapter Two dialogue Romanized, remove the C2-66 author-only conditional heading from the attended route, preserve first-person Candy narration, and correct a stale capitalization assertion. The changes do not add scenes, choices, flags or schedule windows.
-- The route counter on this exact head reports **72,192 shortest / 72,271 representative / 72,385 longest** player-facing words across the 61 required entries and seven approved major choices, under full-attendance/full-cast assumptions. These are editorial selected-path estimates, not measured playtime or a typical-route prediction.
-- The build emits a non-blocking large JavaScript chunk warning (approximately 1.29 MB minified). It does not fail the production build.
-- PR #283 remains open, draft and unmerged. The timed story-only playthrough, missed-thread manual checks and fluent native-speaker Romanized Kannada review remain outstanding. No Android-device test or APK readiness is claimed.
+- Runtime/source and test head: `3861842f51ef65c85261bff5e2f18761e7c3fa05`; Verify game [#52924588346](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52924588346) passed with **765/765 tests**, story/relationship validation, TypeScript checks and production build.
+- Documentation checkpoint `17ea75197a5d5ee2379c22c2a895d795a5a77768` also passed [#52925036231](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52925036231) with **765/765 tests** and successful validation/build.
+- The route counter reports **72,192 shortest / 72,271 representative / 72,385 longest** player-facing words across the 61 required entries and seven approved major choices, under full-attendance/full-cast assumptions. These are editorial estimates, not measured playtime.
+- The build emits a non-blocking large JavaScript chunk warning (approximately 1.29 MB minified).
+- PR #283 remains open, draft and unmerged. Human timed playthrough, missed-thread manual checks and native-speaker Romanized Kannada review remain outstanding.
+
+---
+
+## Follow-up chronology and verification audit — 31 December 2026
+
+- Documentation checkpoint `17ea75197a5d5ee2379c22c2a895d795a5a77768` passed GitHub Actions Verify game [#52925036231](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52925036231): **765/765 tests**, story/relationship validation, TypeScript checks and production build all passed.
+- A separate crosswalk of the screenplay's provisional windows against the dated route matrix found **63/63 dated route rows mapped to a screenplay section**, with matching calendar dates and weekdays. The 63 rows represent 61 required entries, the two independent C2-28 segments, and optional C2-41. C2-63 remains intentionally archived and unscheduled.
+- C2-28's green-path morning and town-square afternoon remain independent segments; C2-41 is the optional Shetty-home morning alternative. C2-66's missed-C2-28 evening recovery is preserved, and no resident presence window was added.
+- The dated route's same-period ordering and time-cost checks remain covered by `tests/chapter-two-period-collision-time-costs.test.mjs`; date-boundary tests preserve C2-84 on Sunday night and wait for eligible C2-80 before C2-14.
+- This was a documentation and consistency audit only. No scene, dialogue, choice, route flag, schedule or runtime behavior was changed. Human timed playthrough, missed-thread manual checks and native-speaker Kannada sign-off remain outstanding.
 
 ---
 
