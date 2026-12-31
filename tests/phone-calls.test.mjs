@@ -51,7 +51,7 @@ test('phone Calls app is connected to existing family call actions and journal h
   assert.match(main, /openFamilyCall\(contact\.character, 'video'\)/);
   assert.match(main, /renderPhoneCalls\(\)/);
   assert.match(main, /recordJournalEntry\('personal', journalTitle, choice\.response\)/);
-  assert.match(main, /getFamilyCallJournalTitle\(choice\.flag\)/);
+  assert.match(main, /getFamilyCallJournalTitle\(choice\.flag, event\.title\.startsWith/);
   assert.match(main, /getVideoCallInvitation\(checkIns, contact\.character\)/);
   assert.match(main, /family-call-presentation/);
   assert.match(main, /category: 'personal',\s*completeFlag: isVideo/);
@@ -236,7 +236,7 @@ test('family call launcher resumes the saved day and selected response without d
   assert.match(main, /RESUME CALL/);
   assert.match(main, /family-call-hangup/);
   assert.match(main, /state\.flags = endPhoneCall\(state\.flags\)/);
-  assert.match(main, /retainPhoneCallFlags\(rawFlags, restoredFlagsWithOutdoorObservations\)/);
+  assert.match(main, /state\.flags = retainPhoneCallFlags\(rawFlags, state\.flags\)/);
   assert.match(main, /phone-call-session:v1:/);
 });
 
