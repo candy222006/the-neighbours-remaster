@@ -278,7 +278,7 @@ test('publication timestamps are valid, stable per post and save-retained with r
 
 test('player-authored feed updates are normalized, bounded and save-backed', async () => {
   const feed = await loadModule('../src/world/phone-social-feed.ts');
-  const saved = feed.createPlayerSocialFeedPost(['met-ananya'], '  Found   a quiet corner\\n after the rain.  ', 12, 'EVENING');
+  const saved = feed.createPlayerSocialFeedPost(['met-ananya'], '  Found   a quiet corner\n after the rain.  ', 12, 'EVENING');
   assert.ok(saved);
   assert.deepEqual(feed.getPlayerSocialFeedPosts(saved), [{
     id: 'player-post-1',
