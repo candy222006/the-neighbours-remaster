@@ -92,7 +92,7 @@ export const AUTHORED_SOCIAL_FEED_POSTS: readonly SocialFeedPost[] = [
         id: 'ananya-room-devika-followup',
         authorId: 'devika',
         authorName: 'Devika Menon',
-        body: 'Please don\u2019t.',
+        body: 'Please don't.',
         requiresFlags: POST_DEVIKA,
         replyToId: 'ananya-room-ananya-reply'
       }
