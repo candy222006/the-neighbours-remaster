@@ -26,6 +26,7 @@
 
 ## Continuity and verification
 - Chapters One and Two are integrated; Phase 0–3 are accepted complete. Chapter Three is not to be started as a substitute for the Phase 5 feature sequence.
+- Nikhil's introduction uses `cafe-talked-to-nikhil`; `visited-cafe` records location discovery only. Sahana introduces herself by name in her first mainline pharmacy conversation.
 - Browser CI uses desktop and narrow/touch viewport emulation; it is not a physical handset test.
 - No APK, Android WebView smoke test, offline reload acceptance, human timed playthrough, Kannada fluency review or full-campaign playtime claim is made.
 - Keep one bounded implementation slice active at a time; avoid workflow floods and shared-file collisions.
