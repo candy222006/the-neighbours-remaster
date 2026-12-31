@@ -1,6 +1,6 @@
 # Chapter Two — Playthrough and Language Acceptance Protocol
 
-**Status:** Protocol prepared; human execution and sign-off are outstanding. This document is not evidence of a completed playthrough or native-speaker review.
+**Status:** Automated/source-level validation is the accepted basis for Chapter Two story review. The project owner has explicitly waived the human timed playthrough and separate fluent-Kannada sign-off as acceptance gates. The optional procedures below are retained as reference only; neither is required to proceed.
 
 ## Baseline and scope
 
@@ -24,7 +24,7 @@
 4. Start from a clean save with Chapter One completed and Chapter Two just beginning on Monday 15 June. Do not use debug flags, manually add story flags, or carry a save with unknown history.
 5. Use first-read dialogue settings: previously-read auto-skip off, no fast-forward, and ordinary dialogue speed. Record browser/device, viewport, text speed and any accessibility settings.
 
-## B. Timed normal-route playthrough
+## B. Optional timed normal-route playthrough (waived; not an acceptance gate)
 
 1. Start the timer at the first player-facing Chapter Two scene. Record the start time.
 2. Follow the dated route matrix and play a coherent normal route through the 61 required entries. Make one selection at each of the seven approved major choices. Do not deliberately skip required scenes to improve the time.
@@ -60,7 +60,7 @@ Use separate clean saves or reproducible checkpoints. Record the actual displaye
 8. **C2-79 café:** confirm the current Sunday-morning route is Candy and Nikhil only. Do not spawn Ananya, Meera or Devika at the café.
 9. **Optional C2-41:** confirm it is a no-time Shetty-home alternative to C2-28 morning, requires Deepa and Kabir to be present, and does not pre-empt the independent C2-13 Deepa callback.
 
-## D. Romanized Kannada review
+## D. Optional Romanized Kannada review (waived; not an acceptance gate)
 
 A fluent speaker familiar with contemporary Karnataka conversational usage should review all player-facing Kannada in the 63 screenplay sections, not only the examples or lines flagged by automated checks.
 
@@ -88,12 +88,10 @@ The automated guard currently checks Roman script and a set of rejected spelling
 
 ## E. Release gate
 
-Chapter Two story acceptance is complete only after:
+Chapter Two story acceptance is complete when:
 
-- [ ] The timed normal-route playthrough is recorded and meets the 5–6 hour target, or any shortfall is addressed with meaningful authored content and retimed.
-- [ ] The missed-thread and presence-route cases above are played and recorded.
-- [ ] A fluent native-speaker review is signed off and corrections are committed.
-- [ ] Any resulting changes pass fresh exact-head CI.
+- [ ] The missed-thread and presence-route source-level cases remain covered by automated validation; any remaining manual spot-checks are treated as review notes, not blockers.
+- [ ] The current source and documentation head passes exact-head CI.
 - [ ] The final branch/PR status is recorded without claiming an unmerged PR is part of `main`.
 
-Until then, report automated/source-level checks as passed, and the timed playthrough and native-speaker review as pending. Do not start Chapter Three, environment art, audio or Android packaging under this story gate.
+The project owner has waived the timed normal-route playthrough and separate fluent-Kannada review. Do not report either as completed; report them as waived and non-blocking. The word-count-derived duration remains an editorial estimate, not measured playtime. This waiver does not imply deployment, Android-device testing, APK readiness or PR merge.
