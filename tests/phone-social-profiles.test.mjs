@@ -1,23 +1,23 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { pathToFileURL } from 'node:url';
 import { readFile } from 'node:fs/promises';
-import { dirname, resolve } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import ts from 'typescript';
 
-const here = dirname(fileURLToPath(import.meta.url));
 async function loadModule(path) {
-  const source = await readFile(resolve(here, path), 'utf8');
-  const temp = resolve(here, '.tmp-social-profile-module.ts');
-  const { writeFile, unlink } = await import('node:fs/promises');
-  await writeFile(temp, source);
-  try {
-    const { default: tsx } = await import('tsx/esm/api');
-    const loaded = await tsx.import(pathToFileURL(temp).href);
-    return loaded;
-  } finally {
-    await unlink(temp).catch(() => {});
-  }
+  const source = await readFile(new URL(path, import.meta.url), 'utf8');
+  const result = ts.transpileModule(source, {
+    fileName: path,
+    reportDiagnostics: true,
+    compilerOptions: {
+      module: ts.ModuleKind.ESNext,
+      target: ts.ScriptTarget.ES2022,
+      verbatimModuleSyntax: false,
+      isolatedModules: true
+    }
+  });
+  const errors = (result.diagnostics ?? []).filter(item => item.category === ts.DiagnosticCategory.Error);
+  assert.deepEqual(errors.map(item => ts.flattenDiagnosticMessageText(item.messageText, '\n')), []);
+  return import('data:text/javascript;base64,' + Buffer.from(result.outputText).toString('base64'));
 }
 
 test('social profile IDs match the eight existing authored feed identities', async () => {
