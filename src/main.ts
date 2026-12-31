@@ -25,7 +25,8 @@ import { getFamilyCallArcEvent } from './story/arcs/family';
 import { getFamilyCheckIns, type FamilyCheckIn, type FamilyCheckInCharacter } from './story/family-checkins';
 import { answerPhoneCall, endPhoneCall, getFamilyCallJournalTitle, getPhoneCallHistory, getPhoneCallSession, retainPhoneCallFlags, selectPhoneCallResponse, startIncomingPhoneCall, startPhoneCall, type PhoneCallMode } from './world/phone-calls';
 import { createPlayerPhoneMessage, getPlayerPhoneMessages, retainPlayerPhoneMessageFlags, PLAYER_PHONE_MESSAGE_MAX_LENGTH } from './world/phone-outbox';
-import { getNextSocialFeedPostToPublish, getPublishedSocialFeedPosts, getSocialFeedPublicationStamp, getVisibleSocialFeedComments, recordSocialFeedPublication, retainSocialFeedFlags } from './world/phone-social-feed';
+import { createPlayerSocialFeedPost, getNextSocialFeedPostToPublish, getPlayerSocialFeedPosts, getPublishedSocialFeedPosts, getSocialFeedPublicationStamp, getVisibleSocialFeedComments, recordSocialFeedPublication, removePlayerSocialFeedPost, retainSocialFeedFlags } from './world/phone-social-feed';
+import { getPhoneSocialProfile, getPhoneSocialProfileIdByName, PHONE_SOCIAL_PROFILES, PLAYER_SOCIAL_PROFILE_ID } from './world/phone-social-profiles';
 import { AUTHORED_PHONE_CONVERSATIONS } from './world/phone-authored-content';
 import { chooseAuthoredPhoneConversationResponse, getAuthoredPhoneConversationResponse, isAuthoredPhoneConversationAvailable, isAuthoredPhoneConversationUnread, markAuthoredPhoneConversationRead, retainAuthoredPhoneConversationFlags } from './world/phone-conversations';
 import { MEERA_PLAYER_ORIGINATED_CONVERSATION, chooseMeeraSecondResponse, deliverDueMeeraPlayerReply, getMeeraPendingReplyDue, getMeeraPlayerConversationState, getUnreadMeeraPlayerMessages, isMeeraPlayerConversationAvailable, markMeeraPlayerMessagesRead, retainMeeraPlayerConversationFlags, startMeeraPlayerConversation } from './world/phone-player-originated';
@@ -1398,11 +1399,175 @@ function ensureSocialFeedPublicationStamp(): boolean {
   return true;
 }
 
+function createPhoneSocialProfileLink(profileId: string, label: string): HTMLButtonElement {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'phone-feed-profile-link';
+  button.textContent = label;
+  button.addEventListener('click', () => renderPhoneSocialProfile(profileId));
+  return button;
+}
+
+function renderPhoneSocialProfileDirectory(profileIds: readonly string[]): void {
+  const container = $('#phone-feed-posts');
+  container.innerHTML = '';
+  const back = document.createElement('button');
+  back.type = 'button';
+  back.className = 'phone-feed-back';
+  back.textContent = 'BACK TO FEED';
+  back.addEventListener('click', renderNeighbourhoodFeed);
+  const heading = document.createElement('h3');
+  heading.className = 'phone-feed-profile-heading';
+  heading.textContent = 'PEOPLE YOU KNOW';
+  const intro = document.createElement('p');
+  intro.className = 'phone-feed-profile-intro';
+  intro.textContent = 'Profiles appear as their posts and comments become part of your feed.';
+  container.append(back, heading, intro);
+  const directory = document.createElement('div');
+  directory.className = 'phone-feed-profile-directory';
+  for (const profile of PHONE_SOCIAL_PROFILES.filter(item => profileIds.includes(item.id))) {
+    const card = document.createElement('button');
+    card.type = 'button';
+    card.className = 'phone-feed-profile-card';
+    const name = document.createElement('strong');
+    name.textContent = profile.name;
+    const role = document.createElement('small');
+    role.textContent = profile.role;
+    card.append(name, role);
+    card.addEventListener('click', () => renderPhoneSocialProfile(profile.id, true, profileIds));
+    directory.append(card);
+  }
+  const player = document.createElement('button');
+  player.type = 'button';
+  player.className = 'phone-feed-profile-card';
+  const playerName = document.createElement('strong');
+  playerName.textContent = 'Your profile';
+  const playerRole = document.createElement('small');
+  playerRole.textContent = 'Your saved updates';
+  player.append(playerName, playerRole);
+  player.addEventListener('click', () => renderPhoneSocialProfile(PLAYER_SOCIAL_PROFILE_ID, true, profileIds));
+  directory.append(player);
+  container.append(directory);
+}
+
+function renderPhoneSocialProfile(profileId: string, backToDirectory = false, directoryIds: readonly string[] = []): void {
+  const container = $('#phone-feed-posts');
+  container.innerHTML = '';
+  const profile = getPhoneSocialProfile(profileId);
+  if (!profile) {
+    toast('That neighbourhood profile is not available.');
+    renderNeighbourhoodFeed();
+    return;
+  }
+  const back = document.createElement('button');
+  back.type = 'button';
+  back.className = 'phone-feed-back';
+  back.textContent = backToDirectory ? 'BACK TO PEOPLE' : 'BACK TO FEED';
+  back.addEventListener('click', () => backToDirectory
+    ? renderPhoneSocialProfileDirectory(directoryIds)
+    : renderNeighbourhoodFeed());
+  const heading = document.createElement('h3');
+  heading.className = 'phone-feed-profile-heading';
+  heading.textContent = profile.name;
+  const role = document.createElement('small');
+  role.className = 'phone-feed-profile-role';
+  role.textContent = profile.role;
+  const bio = document.createElement('p');
+  bio.className = 'phone-feed-profile-bio';
+  bio.textContent = profile.bio;
+  container.append(back, heading, role, bio);
+  if (profileId === PLAYER_SOCIAL_PROFILE_ID) {
+    const note = document.createElement('p');
+    note.className = 'phone-feed-profile-note';
+    note.textContent = 'Your updates stay in this save. Neighbours do not receive them or reply automatically.';
+    container.append(note);
+  }
+  const postsHeading = document.createElement('h4');
+  postsHeading.className = 'phone-feed-profile-posts-heading';
+  postsHeading.textContent = 'POSTS';
+  container.append(postsHeading);
+  const posts: Array<{ id: string; role: string; stamp: string; body: string; playerOwned?: boolean }> = [];
+  if (profileId === PLAYER_SOCIAL_PROFILE_ID) {
+    for (const post of getPlayerSocialFeedPosts(state.flags)) {
+      posts.push({
+        id: post.id,
+        role: 'YOUR UPDATE · LOCAL TO THIS SAVE',
+        stamp: formatWorldDate(getWorldDate({ ...state.world, dayIndex: post.dayIndex }), false).toUpperCase() + ' · ' + post.period,
+        body: post.body,
+        playerOwned: true
+      });
+    }
+  } else {
+    for (const post of neighbourhoodPosts) {
+      if (getPhoneSocialProfileIdByName(post.author) === profileId && state.flags.includes(post.requiresFlag)) {
+        posts.push({ id: post.id, role: post.role, stamp: post.day, body: post.body });
+      }
+    }
+    for (const post of getPublishedSocialFeedPosts(state.flags)) {
+      if (post.authorId !== profileId) continue;
+      const stamp = getSocialFeedPublicationStamp(state.flags, post.id);
+      posts.push({
+        id: post.id,
+        role: post.role,
+        stamp: stamp
+          ? formatWorldDate(getWorldDate({ ...state.world, dayIndex: stamp.dayIndex }), false).toUpperCase() + ' · ' + stamp.period
+          : 'NEIGHBOURHOOD FEED',
+        body: post.body
+      });
+    }
+  }
+  if (!posts.length) {
+    const empty = document.createElement('p');
+    empty.className = 'phone-empty';
+    empty.textContent = profileId === PLAYER_SOCIAL_PROFILE_ID
+      ? 'You have not shared an update in this save yet.'
+      : 'No posts from this neighbour are visible in your feed yet.';
+    container.append(empty);
+  }
+  for (const post of posts) {
+    const card = document.createElement('article');
+    card.className = post.playerOwned ? 'phone-feed-profile-post is-player-post' : 'phone-feed-profile-post';
+    const meta = document.createElement('small');
+    meta.textContent = post.role + ' · ' + post.stamp;
+    const body = document.createElement('p');
+    body.textContent = post.body;
+    card.append(meta, body);
+    if (post.playerOwned) {
+      const remove = document.createElement('button');
+      remove.type = 'button';
+      remove.className = 'phone-feed-delete-post';
+      remove.textContent = 'DELETE POST';
+      remove.addEventListener('click', () => {
+        state.flags = removePlayerSocialFeedPost(state.flags, post.id);
+        save(true);
+        renderPhoneSocialProfile(PLAYER_SOCIAL_PROFILE_ID, backToDirectory, directoryIds);
+      });
+      card.append(remove);
+    }
+    container.append(card);
+  }
+}
+
 function renderNeighbourhoodFeed(): void {
   const container = $('#phone-feed-posts');
   container.innerHTML = '';
   const available = neighbourhoodPosts.filter(post => state.flags.includes(post.requiresFlag));
   const authoredAvailable = getPublishedSocialFeedPosts(state.flags);
+  const visibleCommentsByPost = new Map<string, ReturnType<typeof getVisibleSocialFeedComments>>();
+  const visibleProfileIds = new Set<string>();
+  for (const post of available) {
+    const profileId = getPhoneSocialProfileIdByName(post.author);
+    if (profileId) visibleProfileIds.add(profileId);
+  }
+  for (const post of authoredAvailable) {
+    visibleProfileIds.add(post.authorId);
+    const comments = getVisibleSocialFeedComments(post, state.flags, state.relationships);
+    visibleCommentsByPost.set(post.id, comments);
+    for (const comment of comments) visibleProfileIds.add(comment.authorId);
+  }
+  const orderedProfileIds = PHONE_SOCIAL_PROFILES
+    .filter(profile => visibleProfileIds.has(profile.id))
+    .map(profile => profile.id);
 
   let markedSeen = false;
   const postsToMarkSeen = selectedPhoneTarget?.tab === 'feed'
@@ -1420,20 +1585,99 @@ function renderNeighbourhoodFeed(): void {
     if (!state.flags.includes(seenFlag)) { state.flags.push(seenFlag); markedSeen = true; }
   }
   if (markedSeen) save(true);
-  if (!available.length && !authoredAvailable.length) {
+
+  const toolbar = document.createElement('div');
+  toolbar.className = 'phone-feed-toolbar';
+  const people = document.createElement('button');
+  people.type = 'button';
+  people.className = 'phone-feed-toolbar-button';
+  people.textContent = 'PEOPLE';
+  people.disabled = orderedProfileIds.length === 0;
+  people.title = orderedProfileIds.length ? 'Open profiles for neighbours visible in your feed.' : 'Neighbour profiles appear as posts and comments become available.';
+  people.addEventListener('click', () => renderPhoneSocialProfileDirectory(orderedProfileIds));
+  const yourProfile = document.createElement('button');
+  yourProfile.type = 'button';
+  yourProfile.className = 'phone-feed-toolbar-button';
+  yourProfile.textContent = 'YOUR PROFILE';
+  yourProfile.addEventListener('click', () => renderPhoneSocialProfile(PLAYER_SOCIAL_PROFILE_ID));
+  toolbar.append(people, yourProfile);
+  container.append(toolbar);
+
+  const composer = document.createElement('form');
+  composer.className = 'phone-player-message-composer phone-player-feed-composer';
+  composer.dataset.playerFeedComposer = 'true';
+  const composerLabel = document.createElement('label');
+  composerLabel.textContent = 'SHARE A SMALL UPDATE';
+  const composerInput = document.createElement('textarea');
+  composerInput.maxLength = 240;
+  composerInput.rows = 3;
+  composerInput.placeholder = 'A small thing you noticed today…';
+  composerInput.setAttribute('aria-label', 'Write a neighbourhood update');
+  const composerNote = document.createElement('small');
+  composerNote.textContent = 'Saved only in this save. Neighbours do not see or reply to these local updates.';
+  const composerSubmit = document.createElement('button');
+  composerSubmit.type = 'submit';
+  composerSubmit.textContent = 'POST UPDATE';
+  composer.addEventListener('submit', submitEvent => {
+    submitEvent.preventDefault();
+    const nextFlags = createPlayerSocialFeedPost(state.flags, composerInput.value, state.world.dayIndex, currentWorldPeriod(state.world));
+    if (!nextFlags) {
+      toast('Write a short update of up to 240 characters. Your local feed can hold 20 updates.');
+      return;
+    }
+    state.flags = nextFlags;
+    state.history.push('Neighbourhood feed — saved a personal update to your local feed.');
+    recordJournalEntry('people', 'Your neighbourhood feed', 'You saved a personal update to your local feed.');
+    save(true);
+    renderPhone();
+    toast('Your update was saved to your feed. Neighbours will not receive it or reply automatically.');
+  });
+  composer.append(composerLabel, composerInput, composerNote, composerSubmit);
+  container.append(composer);
+
+  const playerPosts = getPlayerSocialFeedPosts(state.flags);
+  if (!available.length && !authoredAvailable.length && !playerPosts.length) {
     const empty = document.createElement('p');
     empty.className = 'phone-empty';
     empty.textContent = 'Posts from your neighbours will appear here as you get to know them.';
     container.append(empty);
-    return;
   }
+  for (const post of playerPosts) {
+    const card = document.createElement('article');
+    card.className = 'phone-feed-post phone-feed-post-player';
+    card.dataset.playerFeedPost = post.id;
+    const heading = document.createElement('header');
+    heading.append(createPhoneSocialProfileLink(PLAYER_SOCIAL_PROFILE_ID, 'You'));
+    const published = document.createElement('span');
+    published.textContent = formatWorldDate(getWorldDate({ ...state.world, dayIndex: post.dayIndex }), false).toUpperCase() + ' · ' + post.period;
+    heading.append(published);
+    const role = document.createElement('small');
+    role.textContent = 'YOUR UPDATE · LOCAL TO THIS SAVE';
+    const body = document.createElement('p');
+    body.textContent = post.body;
+    const remove = document.createElement('button');
+    remove.type = 'button';
+    remove.className = 'phone-feed-delete-post';
+    remove.textContent = 'DELETE POST';
+    remove.addEventListener('click', () => {
+      state.flags = removePlayerSocialFeedPost(state.flags, post.id);
+      save(true);
+      renderPhone();
+    });
+    card.append(heading, role, body, remove);
+    container.append(card);
+  }
+
   for (const post of available) {
     const card = document.createElement('article');
     card.className = 'phone-feed-post';
     card.dataset.phoneTarget = post.id;
     const heading = document.createElement('header');
-    const author = document.createElement('strong');
-    author.textContent = post.author;
+    const authorId = getPhoneSocialProfileIdByName(post.author);
+    const author = authorId
+      ? createPhoneSocialProfileLink(authorId, post.author)
+      : document.createElement('strong');
+    if (!authorId) author.textContent = post.author;
     const day = document.createElement('span');
     day.textContent = post.day;
     heading.append(author, day);
@@ -1469,8 +1713,7 @@ function renderNeighbourhoodFeed(): void {
     card.dataset.phoneTarget = post.id;
     card.dataset.socialPostAuthor = post.authorId;
     const heading = document.createElement('header');
-    const author = document.createElement('strong');
-    author.textContent = post.authorName;
+    const author = createPhoneSocialProfileLink(post.authorId, post.authorName);
     const stamp = getSocialFeedPublicationStamp(state.flags, post.id);
     const published = document.createElement('span');
     published.textContent = stamp
@@ -1500,7 +1743,7 @@ function renderNeighbourhoodFeed(): void {
     });
     card.append(heading, role, body, like);
 
-    const visibleComments = getVisibleSocialFeedComments(post, state.flags, state.relationships);
+    const visibleComments = visibleCommentsByPost.get(post.id) ?? [];
     if (visibleComments.length) {
       const comments = document.createElement('div');
       comments.className = 'phone-feed-comments';
@@ -1513,8 +1756,7 @@ function renderNeighbourhoodFeed(): void {
         item.className = comment.replyToId ? 'phone-feed-comment is-reply' : 'phone-feed-comment';
         item.dataset.socialCommentId = comment.id;
         item.dataset.socialCommentAuthor = comment.authorId;
-        const commentAuthor = document.createElement('strong');
-        commentAuthor.textContent = comment.authorName;
+        const commentAuthor = createPhoneSocialProfileLink(comment.authorId, comment.authorName);
         const commentBody = document.createElement('p');
         commentBody.textContent = comment.body;
         item.append(commentAuthor, commentBody);
@@ -1528,6 +1770,7 @@ function renderNeighbourhoodFeed(): void {
     container.append(card);
   }
 }
+
 
 type PhonePhotoContext = { id: string; background: string; title: string; caption: string };
 function getCurrentPhonePhotoContext(): PhonePhotoContext {
@@ -3276,9 +3519,9 @@ function restoreSave(raw: string): boolean {
 
     const restoredWorld = reconcileWorldCalendar(normalizeWorldState(candidate.world));
     const rawFlags = Array.isArray(candidate.flags)
-      ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-notebooks:v1:') || flag.startsWith('computer-spreadsheets-state:') || flag.startsWith('computer-email-state:') || flag.startsWith('computer-device-handoffs:v1:') ? 50000 : flag.startsWith('home-keepsake:v1:') || flag.startsWith('phone-photo:') ? 2000 : flag.startsWith('harbour-days-state:') ? 12000 : flag.startsWith('computer-note:') ? 12000 : flag.startsWith('phone-reminder:v1:') ? 512 : flag.startsWith('phone-player-message:v1:') ? 4096 : flag.startsWith('computer-tidebound-progress:v1:') ? 1024 : flag.startsWith('private-time-state:v1:') ? 4096 : flag.startsWith('phone-call-session:v1:') ? 1024 : 100)))]
+      ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-notebooks:v1:') || flag.startsWith('computer-spreadsheets-state:') || flag.startsWith('computer-email-state:') || flag.startsWith('computer-device-handoffs:v1:') ? 50000 : flag.startsWith('home-keepsake:v1:') || flag.startsWith('phone-photo:') ? 2000 : flag.startsWith('harbour-days-state:') ? 12000 : flag.startsWith('computer-note:') ? 12000 : flag.startsWith('phone-reminder:v1:') ? 512 : flag.startsWith('phone-player-message:v1:') ? 4096 : flag.startsWith('computer-tidebound-progress:v1:') ? 1024 : flag.startsWith('private-time-state:v1:') ? 4096 : flag.startsWith('phone-call-session:v1:') || flag.startsWith('phone-player-feed-post:v1:') ? 1024 : 100)))]
       : [];
-    const retainedFlags = retainLearningProgressFlags(rawFlags, retainComputerWebReadFlags(rawFlags, [...rawFlags.slice(0, 500), ...rawFlags.filter(flag => flag.startsWith('phone-reminder:v1:') || flag.startsWith('phone-player-message:v1:') || flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-notebooks:v1:') || flag.startsWith('computer-spreadsheets-state:') || flag.startsWith('computer-email-state:') || flag.startsWith('computer-device-handoffs:v1:') || flag.startsWith('computer-note:') || flag.startsWith('harbour-days-state:') || flag.startsWith('computer-workspace-pin:') || flag.startsWith('computer-tidebound-progress:v1:') || flag.startsWith('phone-call-session:v1:'))]));
+    const retainedFlags = retainLearningProgressFlags(rawFlags, retainComputerWebReadFlags(rawFlags, [...rawFlags.slice(0, 500), ...rawFlags.filter(flag => flag.startsWith('phone-reminder:v1:') || flag.startsWith('phone-player-message:v1:') || flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-notebooks:v1:') || flag.startsWith('computer-spreadsheets-state:') || flag.startsWith('computer-email-state:') || flag.startsWith('computer-device-handoffs:v1:') || flag.startsWith('computer-note:') || flag.startsWith('harbour-days-state:') || flag.startsWith('computer-workspace-pin:') || flag.startsWith('computer-tidebound-progress:v1:') || flag.startsWith('phone-call-session:v1:') || flag.startsWith('phone-player-feed-post:v1:'))]));
     const retainedActivityFlags = retainFestivalActivityFlags(
       rawFlags,
       retainPrivateTimeState(rawFlags, retainPersonalActivityFlags(
