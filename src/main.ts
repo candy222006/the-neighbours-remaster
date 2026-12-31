@@ -1060,6 +1060,114 @@ function appendAuthoredPhoneConversation(parent: HTMLElement, conversation: type
   parent.append(section);
 }
 
+function appendMeeraPlayerOriginatedConversation(parent: HTMLElement): void {
+  const conversationState = getMeeraPlayerConversationState(state.flags);
+  if (!conversationState && !isMeeraPlayerConversationAvailable(state.flags)) return;
+
+  const section = document.createElement('section');
+  section.className = 'phone-authored-conversation phone-player-originated-thread';
+  section.dataset.phoneTarget = MEERA_PLAYER_ORIGINATED_CONVERSATION.id;
+  const heading = document.createElement('header');
+  const title = document.createElement('strong');
+  title.textContent = 'A FOLLOW-UP CONVERSATION';
+  const recipient = document.createElement('span');
+  recipient.textContent = MEERA_PLAYER_ORIGINATED_CONVERSATION.recipientName;
+  heading.append(title, recipient);
+  section.append(heading);
+
+  if (!conversationState) {
+    const intro = document.createElement('p');
+    intro.className = 'phone-thread-response';
+    intro.textContent = 'You have already spoken about the uncertain print. Send Meera one of these follow-ups if you would like to continue the conversation.';
+    section.append(intro);
+    const choices = document.createElement('div');
+    choices.className = 'phone-reply-choices phone-authored-response-choices';
+    for (const opening of MEERA_PLAYER_ORIGINATED_CONVERSATION.openings) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.dataset.phonePlayerChoice = opening.id;
+      button.textContent = opening.label;
+      button.addEventListener('click', () => {
+        const nextFlags = startMeeraPlayerConversation(
+          state.flags, opening.id, state.world.dayIndex, state.world.periodIndex, isMeeraAroundAt
+        );
+        if (!nextFlags) {
+          toast('That follow-up is no longer available.');
+          return;
+        }
+        state.flags = nextFlags;
+        state.history.push('Phone — sent an authored follow-up to Meera.');
+        recordJournalEntry('people', 'A message to Meera', opening.message);
+        save(true);
+        renderPhone();
+        toast('Message sent to Meera.');
+      });
+      choices.append(button);
+    }
+    section.append(choices);
+    parent.append(section);
+    return;
+  }
+
+  for (const message of conversationState.messages) {
+    const bubble = document.createElement('article');
+    bubble.className = 'phone-bubble ' + (message.sender === 'player' ? 'phone-bubble-outgoing' : 'phone-bubble-incoming');
+    bubble.dataset.phoneTarget = message.id;
+    const meta = document.createElement('small');
+    meta.textContent = (message.sender === 'player' ? 'YOU' : 'MEERA') + ' · ' +
+      WORLD_DAYS[message.dayIndex % WORLD_DAYS.length] + ' · ' + message.period + ' · ' +
+      (message.delivery === 'sent' ? 'SENT' : message.read ? 'DELIVERED' : 'NEW');
+    const body = document.createElement('p');
+    body.textContent = message.body;
+    bubble.append(meta, body);
+    section.append(bubble);
+  }
+
+  if (conversationState.stage === 'waiting-first-reply' || conversationState.stage === 'waiting-final-reply') {
+    const due = getMeeraPendingReplyDue(state.flags);
+    if (due) {
+      const pending = document.createElement('p');
+      pending.className = 'phone-thread-response phone-message-pending';
+      pending.textContent = 'SENT · Meera will reply in her next available window. Expected: ' +
+        WORLD_DAYS[due.dayIndex % WORLD_DAYS.length] + ' · ' + WORLD_PERIODS[due.periodIndex] + '.';
+      section.append(pending);
+    }
+  } else if (conversationState.stage === 'awaiting-second-choice') {
+    const prompt = document.createElement('p');
+    prompt.className = 'phone-thread-response';
+    prompt.textContent = 'Choose how you would like to respond.';
+    section.append(prompt);
+    const opening = MEERA_PLAYER_ORIGINATED_CONVERSATION.openings.find(item => item.id === conversationState.openingChoiceId);
+    const choices = document.createElement('div');
+    choices.className = 'phone-reply-choices phone-authored-response-choices';
+    for (const response of opening?.responses ?? []) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.dataset.phonePlayerChoice = response.id;
+      button.textContent = response.label;
+      button.addEventListener('click', () => {
+        const nextFlags = chooseMeeraSecondResponse(
+          state.flags, response.id, state.world.dayIndex, state.world.periodIndex, isMeeraAroundAt
+        );
+        if (!nextFlags) {
+          toast('That response is no longer available.');
+          return;
+        }
+        state.flags = nextFlags;
+        state.history.push('Phone — replied to Meera: ' + response.label);
+        recordJournalEntry('people', 'A message with Meera', response.label);
+        save(true);
+        renderPhone();
+        toast('Reply sent to Meera.');
+      });
+      choices.append(button);
+    }
+    section.append(choices);
+  }
+
+  parent.append(section);
+}
+
 function renderPrivatePhoneThreads(): void {
   const container = $('#phone-private-threads');
   container.innerHTML = '';
@@ -1079,6 +1187,18 @@ function renderPrivatePhoneThreads(): void {
   for (const conversation of conversationsToMarkRead) {
     if (isAuthoredPhoneConversationUnread(conversation, state.flags)) {
       state.flags = markAuthoredPhoneConversationRead(state.flags, conversation);
+      markedRead = true;
+    }
+  }
+  const meeraTarget = selectedPhoneTarget?.tab === 'private' ? selectedPhoneTarget.id : null;
+  const shouldMarkAllMeeraMessages = meeraTarget === null || meeraTarget === 'meera' ||
+    meeraTarget === MEERA_PLAYER_ORIGINATED_CONVERSATION.id;
+  const meeraMessageTarget = meeraTarget?.startsWith(MEERA_PLAYER_ORIGINATED_CONVERSATION.id + ':') ? meeraTarget : undefined;
+  if (shouldMarkAllMeeraMessages || meeraMessageTarget) {
+    const before = state.flags;
+    const after = markMeeraPlayerMessagesRead(before, shouldMarkAllMeeraMessages ? undefined : meeraMessageTarget);
+    if (after.join('\\n') !== before.join('\\n')) {
+      state.flags = after;
       markedRead = true;
     }
   }
