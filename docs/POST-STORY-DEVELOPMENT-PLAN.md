@@ -1,0 +1,252 @@
+# THE NEIGHBOURS — Post-Story Development and Delivery Plan
+
+**Revision:** 1.0 — 31 December 2026  
+**Repository baseline:** `b699041f43200177f1e6544c6f8d0091356c9601`  
+**Creative director:** Candy  
+**Creative, narrative and environment-art owner:** Avi  
+**Gameplay and technical feature owner:** Mira
+
+This plan turns the established master direction and Mira's ordered feature phases into one end-to-end production sequence. It supplements, and does not replace, the master canon or detailed acceptance criteria in `DEVELOPMENT-ROADMAP.md`. Preserve established canon; record and resolve conflicts before changing scope.
+
+## 1. Product target
+
+THE NEIGHBOURS is an Android-first, offline-capable, first-person 2D life simulation + visual novel. Candy is presented through first-person POV; do not add a third-person player avatar or revive the discarded 3D/Three.js direction.
+
+The intended experience is a substantial inhabited world: travel between destinations, enter buildings and rooms, inspect and use objects, meet residents, follow optional activities, build relationships, shop, manage ordinary routines and experience a world whose time, schedules, memories and events remain coherent.
+
+**Free roam means touch-driven first-person movement between registered destinations, rooms and contextual hotspots within the 2D scene framework.** It does not mean joystick-controlled 3D movement or an unbounded seamless open world. The town map currently functions as a location directory; richer exploration comes from connected destinations, room navigation, authored scenes and meaningful interactions.
+
+## 2. Ownership and collaboration
+
+### Avi — creative and presentation owner
+- Own authored story, dialogue, character canon, narrative consequences and any future approved campaign expansion.
+- Own environment-art direction and production: location identity, room/interior/exterior composition, visual continuity, asset cataloguing and integration requirements.
+- Own cinematic direction: shot intent, framing, pacing, atmosphere, transitions and character staging requirements.
+- Own audio direction: soundscape mood, placement and restraint; coordinate approved audio assets and review their use.
+- Review Mira's completed feature PRs for requirements, integration, canon/world consistency, regression risk and exact-head verification; retain merge authority.
+- Do not rewrite Mira's systems or make parallel edits to her active implementation files except for a specific agreed integration fix.
+
+### Mira — gameplay and technical owner
+- Own exploration/navigation, map and location registries, room/doorway navigation, hotspots, contextual actions and interaction feedback.
+- Own shared world state: time, calendar, weather, schedules, NPC presence/autonomy, events, social memory, economy, inventory and persistence.
+- Own phone, computer, games, activities, progression, objectives, save/load, offline operation and cross-system integration.
+- Own technical animation/staging, cutscene playback, audio playback/mixing/settings, media fallback and performance implementation.
+- Write tests, submit small current-main-based PRs, and report exact branch/PR/head SHA, changed files, dependencies and exact-head Verify evidence.
+- Do not author story/dialogue, alter character arcs or create/inspect/integrate artwork while the asset-upload hold is active.
+
+### Candy — creative director and project owner
+- Set important creative priorities and resolve genuine creative ambiguities.
+- Does not need to manage routine implementation or relay messages between Avi and Mira.
+- Retains control of the asset-upload hold and the established manual APK compilation workflow. No signing credentials or release action may be assumed.
+
+### Coordination rules
+- Use GitHub PR #257 for direct asynchronous Avi ↔ Mira coordination.
+- One implementation owner per active slice. Avoid simultaneous edits to shared files such as `src/main.ts`, global styles, save/restore code and shared registries.
+- Integrate serially when PRs overlap. Never merge a stale branch merely because its original checks passed.
+- Avi reviews the exact current PR head and its verification evidence before merge.
+- Distinguish authored, implemented, integrated, automated-tested, browser-verified and physical-device-tested.
+
+## 3. Stage I — Core Development
+
+The ordered technical phases below remain the execution order. Phases 0–3 are recorded as complete on the current project baseline; do not repeat them without a concrete defect. The earliest incomplete phase is Phase 4.
+
+### Phase 0 — Project-state reconciliation
+**Status: complete on the recorded baseline; refresh live state before each task.**
+- Reconcile current main, open PRs, dependencies, duplicate branches and existing implementation.
+- Separate merged, partial, unmerged, planned and unverified work.
+- Keep roadmap, technical handoff and PR evidence aligned.
+
+### Phase 1 — Homes and connected interior exploration
+**Status: accepted as complete in Mira's current execution sequence.**
+- Maintain the six canonical households and connected room/doorway graph.
+- Preserve privacy, invitations, schedules and household presence.
+- Ensure hotspots have truthful actions and meaningful persistent outcomes.
+- Do not create a seventh principal household or duplicate home explorers.
+
+### Phase 2 — Shared world simulation and state
+**Status: complete in Mira's current execution sequence.**
+- Keep time, periods, calendar, weather, schedules, NPC presence, travel, events, plans, wallet, inventory, memories and journal consistent.
+- Actions charge time/money/stock exactly once; failed actions must not partially commit.
+- Preserve save-slot isolation, migration, offline operation and interrupted-action recovery.
+
+### Phase 3 — Public places, outdoor spaces and economy
+**Status: complete on current main after serial Phase 3 integrations.**
+- Preserve current destination and economy systems.
+- New location work must be a real vertical slice, not another map pin or empty menu.
+- Non-blocking depth improvements belong in Refining & Enhancing.
+
+### Phase 4 — Phone ecosystem
+**Status: active now. Mira implements; Avi reviews.**
+- Audit the six existing acceptance areas against current main and tests before adding screens.
+- Verify message threads/replies/read state, call history, calendar/reminders, notification routing, invitations → decision → plan/calendar → event → journal/memory/callback, offline/save-slot consistency and dead-end controls.
+- Reuse existing phone, contacts, camera/gallery, My Plans and phone/computer handoffs.
+- Do not recreate existing notification-badge work or revive superseded phone branches.
+- Deliver the smallest genuine missing vertical slice, or a documented no-code acceptance result if existing implementation already satisfies a criterion.
+
+**Exit:** every phone acceptance criterion has source/test evidence, cross-system state is consistent and every visible control has a truthful action.
+
+### Phase 5 — Computer and substantial games
+**Status: queued after Phase 4.**
+- Reconcile the existing desktop/workspace, browser, email, files, notes, notebooks, spreadsheets, projects and game runners.
+- Improve meaningful workflows and cross-device handoffs; do not add placeholder apps.
+- Prioritise substantial, replayable experiences with real controls, progression/session outcomes and reliable exit/resume behaviour.
+- Respect the established preference against puzzle, board and card mini-games.
+
+**Exit:** computer apps and games are useful repeatedly, save-slot-safe, offline and integrated with the shared world.
+
+### Phase 6 — Activities, progression and personal routines
+**Status: queued after Phase 5.**
+- Reconcile the activity catalogue, sleep/rest/day transitions, hobbies, leisure, shopping, pet interactions and progression.
+- Keep optional activities optional; no forced grind, chores checklist or unapproved care/penalty systems.
+- Make time, wallet, inventory, journal and memory consequences coherent.
+- Test clean and migrated saves.
+
+**Exit:** ordinary days offer varied activities with consistent, persistent outcomes.
+
+### Phase 7 — Story-system integration support
+**Status: Chapters One and Two are integrated; this is technical support, not a restart of story authorship.**
+- Avi owns all authored narrative, dialogue, chapter decisions and story expansion.
+- Mira may implement or test technical resolver, schedule, invitation, presence, memory and save contracts when a specific approved integration need exists.
+- Do not edit story files or create narrative content under this phase.
+- Do not start Chapter Three or expand the campaign merely to fill a technical checklist.
+
+**Exit:** integrated authored story and simulation agree on availability, knowledge, chronology, callbacks and persistence. Future story content remains an Avi/Candy scope decision.
+
+### Phase 8 — Presentation, animation, cinematics, environment and audio
+**Status: queued until core feature behaviour is stable. Avi and Mira have separate, coordinated responsibilities.**
+
+**Mira's technical deliverables**
+- Reusable scene presentation/staging primitives for first-person 2D scenes.
+- Character entrance/exit, expression and pose transitions; multi-character staging; natural idle/blink behaviour; environmental motion and reduced-motion fallback.
+- Deterministic, skippable cinematic/cutscene timeline with scene transitions, timed captions/dialogue, camera framing/drift, character cues, ambient layers and clean return to gameplay.
+- Audio runtime: asset registry/preload strategy, channel/layer management, per-category volume, mute, pause/resume, lifecycle cleanup, offline playback and missing-file fallback.
+- Tests for timing, skip, interruption, repeated playback, cleanup, muted state, missing assets and save/load boundaries.
+
+**Avi's creative deliverables**
+- Environment and interior/exterior art direction and production.
+- Cinematic shot plans, composition, visual rhythm, atmosphere and character staging direction.
+- Soundscape direction and approved audio asset selection/creation coordination.
+- Review visual/audio consistency across representative homes, public places, outdoor scenes and story moments.
+
+**Audio scope**
+- Natural ambience: rain, birds, wind, insects where appropriate, quiet household ambience, gardens and indoor room tone.
+- Place-specific ambience: shops, cafés, public interiors and calm outdoor destinations.
+- UI feedback and contextual environmental sound effects.
+- Music used selectively for meaningful moments or scene identity; do not run constant music over ordinary ambience.
+- Conversation/voice audio only when separately authored/approved and technically supported; do not silently turn all dialogue into voice acting.
+- Provide master/category volume and mute controls, sensible defaults, graceful missing-asset behaviour and offline playback.
+- Existing direction excludes traffic, vehicle and horn/road ambience. Do not add those sounds.
+- Existing audio PR #153 remains parked until this phase; inspect its base/diff/dependencies before deciding whether to port, replace or close. Never merge it blindly.
+
+**Artwork constraint**
+- The user-controlled asset-upload hold remains active. Do not inspect, review, generate, source or integrate held uploaded artwork until Candy explicitly lifts the hold. This plan does not lift it.
+- Prepare technical interfaces and production queues without touching held files. Do not claim artwork/audio assets are integrated merely because a path or placeholder exists.
+
+**Exit:** representative locations and scenes have coherent, performant visual and audio presentation; cinematic playback is reliable and skippable; media has offline/missing-asset fallbacks.
+
+### Phase 9 — Core feature acceptance
+**Status: queued after Phases 4–8.**
+- Run complete automated tests, story/relationship validation, lint/asset checks, TypeScript and production build on the exact integrated main candidate.
+- Audit visible controls, hotspots, map routes, location/room navigation, empty/error states and dead ends.
+- Verify time, schedules, event lifecycle, transactions, save slots, migration, persistence, offline operation and interruption recovery.
+- Exercise cross-system flows: phone ↔ plans ↔ calendar ↔ event ↔ journal; computer ↔ files/projects ↔ phone; homes ↔ residents/pets; shops ↔ wallet/inventory; story ↔ schedules/presence/memory; scenes ↔ animation/audio.
+- Record and resolve release-blocking defects; maintain a known-issues list.
+- Automated browser checks are not physical Android acceptance.
+
+**Exit:** all planned core feature families are integrated and no known critical functional blockers remain.
+
+## 4. Stage II — Refining and Enhancing
+
+Start only after Stage I / Phase 9 passes. This is a distinct depth pass, not a reason to keep adding systems before the core game exists.
+
+- Deepen free-roam destination-to-destination flow and room transitions within the established 2D first-person model.
+- Improve hotspot discoverability, contextual feedback, object variety and meaningful repeat interactions.
+- Enhance resident autonomy, daily routines, co-presence, social memory and event callbacks without fake background simulation or omniscient gossip.
+- Enrich existing businesses, outdoor places, homes and activities with grounded variation and worthwhile revisits.
+- Improve relationship continuity, optional encounter recovery and consequences using approved authored content.
+- Expand character staging, facial/pose reactions, ambient environmental motion and cinematic variety.
+- Enrich the soundscape with location/time/weather-aware layers, tasteful music cues and contextual SFX.
+- Improve the map's clarity and usefulness while retaining its role as a location directory, not pretending it is a seamless 3D world.
+- Prefer deepening existing systems over adding new apps, destinations or meters. Every enhancement needs a player-facing purpose and tests.
+
+**Exit:** the game feels cohesive, responsive and alive across ordinary and story-driven play.
+
+## 5. Stage III — Polishing
+
+Start after Refining & Enhancing is accepted.
+- Visual polish: consistent environment style, lighting, composition, typography, character scale and first-person camera perspective.
+- UI/UX polish: hierarchy, spacing, navigation, touch feedback, transitions, loading, empty/error states and clear affordances.
+- Animation/cinematic polish: timing, easing, skip behaviour, continuity, reduced-motion support and no abrupt state leaks.
+- Audio polish: balance ambience/music/UI/SFX, avoid clipping or repetitive loops, sensible defaults and reliable mute.
+- Technical polish: performance, memory, startup, rendering, asset loading, save robustness and browser console cleanliness.
+- Accessibility: text scaling, contrast, focus/keyboard behaviour, touch target sizes and motion/audio controls.
+- Remove temporary placeholders and known non-release defects; do not conceal limitations.
+- Run full regression and production verification after each meaningful polish batch.
+
+**Exit:** release-candidate quality in the browser build, with no known critical/high-severity defects and a documented remaining-issues list.
+
+## 6. Stage IV — Test APK
+
+This is the first installable Android validation build, not the final release.
+- Reconcile the existing separate WebView wrapper with the accepted browser-game mainline.
+- Confirm package identity, orientation, safe areas, local asset paths and offline launch.
+- Produce a clearly labelled test APK through Candy's established manual compilation workflow unless Candy explicitly asks for a different arrangement.
+- Install on the target Android device and test cold launch, offline use, navigation/back behaviour, touch input, audio output/mute, reduced motion, save/load, multiple save slots, background/foreground, force-close/reopen and interrupted actions.
+- Test real-device performance, memory, long sessions, screen sizing and text scaling.
+- Log reproducible defects, fix them in source, rebuild and retest. Browser-only success is not APK acceptance.
+
+**Exit:** test APK installs and runs reliably on the target device; critical device-specific issues are resolved and recorded.
+
+## 7. Stage V — Final Android Compilation and Delivery
+
+Start only after Test APK acceptance.
+- Freeze the release candidate and confirm final version/build metadata.
+- Verify Android wrapper/toolchain configuration, permissions, orientation, safe areas, lifecycle, local assets and offline behaviour.
+- Compile the final release package (APK and/or AAB as selected), using signing configuration supplied/controlled by Candy. Never invent, expose or store signing secrets.
+- Install and smoke-test the exact final artifact; verify package/version/signature and save continuity.
+- Run final end-to-end acceptance on device and document known limitations.
+- Produce release notes and preserve the exact source commit and artifact identity.
+
+**Exit:** final Android artifact is reproducible, installable and accepted on the target device. Publishing/distribution requires Candy's explicit approval.
+
+## 8. Working cadence and acceptance contract
+
+For each Mira-owned vertical slice:
+1. Refresh main, open PRs, branch heads and existing implementation.
+2. State the acceptance gap and smallest justified scope.
+3. Implement on a fresh branch from current main; avoid overlapping files or coordinate serial integration.
+4. Add tests for success, failure, persistence, offline and regression paths as applicable.
+5. Run the full required Verify workflow on the exact PR head.
+6. Report PR, branch, head SHA, changed files, dependencies, test evidence and anything not tested in PR #257.
+7. Avi reviews the exact diff and evidence; fixes are requested before merge where necessary.
+8. Update roadmap/handoff only with verified outcomes.
+
+A feature is not complete because a screen, button, data type, placeholder or authored test exists. Completion requires reachable player-facing behaviour, correct rules, persistence where appropriate, cross-system consistency, failure/recovery handling, automated coverage and approved integration.
+
+## 9. Immediate execution order — 31 December 2026
+
+1. **Mira:** continue Phase 4 phone audit on current main. Return the smallest concrete missing vertical slice or a documented no-code acceptance result. Do not duplicate existing phone apps/badges or revive superseded branches.
+2. **Avi:** independently review Phase 4 acceptance evidence and Mira's exact-head PR when submitted. Keep story files and held artwork untouched.
+3. **Mira:** after Phase 4 acceptance, proceed to Phase 5, then Phase 6, then only required technical support in Phase 7.
+4. **Avi + Mira:** coordinate Phase 8 audiovisual implementation. Avi supplies visual/cinematic/audio direction and approved media; Mira builds technical playback/staging systems. Audio PR #153 is reviewed only when Phase 8 is reached.
+5. Complete Phase 9 before starting Refining & Enhancing.
+6. Complete Refining & Enhancing, then Polishing, then Test APK, then Final Android Compilation/Delivery. No stage may be skipped or silently combined.
+
+## 10. Explicit safeguards
+
+- No 3D/Three.js revival, third-person player avatar or joystick-controlled 3D free-roam.
+- No placeholder apps, hollow destinations, arbitrary meters or chores/grind systems.
+- No traffic, vehicle, horn or road ambience.
+- No story/dialogue authorship by Mira.
+- No access to held uploaded artwork until Candy lifts the hold.
+- No blind revival/merge of stale PRs, including audio #153 or Android polish branches.
+- No APK, Android packaging or device acceptance during core feature development.
+- No claim of full campaign playthrough, timed playthrough, Kannada sign-off, APK or device acceptance without evidence.
+
+## 11. Status log
+
+| Date | Update | Evidence / next action |
+|---|---|---|
+| 31 Dec 2026 | Chapters One and Two are integrated; Phase 3 is accepted; current main baseline is `b699041f43200177f1e6544c6f8d0091356c9601`. | Continue at Phase 4 phone audit. |
+| 31 Dec 2026 | Audio is explicitly included in Phase 8 alongside animation, cinematics and environment presentation. | Keep #153 parked until Phase 8; preserve the asset-upload hold. |
+| 31 Dec 2026 | Delivery order formalised: Core Development → Refining & Enhancing → Polishing → Test APK → Final Android Compilation/Delivery. | Do not start Android packaging before the Test APK gate. |

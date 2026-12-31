@@ -1,5 +1,25 @@
 # Mira — Current Technical Handoff
 
+## New controlling production plan — 31 December 2026
+
+**Read first:** [Post-Story Development and Delivery Plan](POST-STORY-DEVELOPMENT-PLAN.md).
+
+Candy has approved the post-story production sequence and ownership split in that plan. It is now the controlling end-to-end sequence; older job records below remain historical evidence.
+
+- **Main baseline at plan creation:** `b699041f43200177f1e6544c6f8d0091356c9601`. Re-fetch main before each task.
+- **Active work:** Phase 4 — phone ecosystem audit. Continue the direct instructions and acceptance bullets in PR #257; do not duplicate current-main work.
+- **Mira owns:** gameplay systems, exploration/map/hotspots, simulation, phone/computer, activities, persistence, technical animation/cutscene/audio playback, tests and implementation.
+- **Avi owns:** story/dialogue, narrative consequences, environment-art production, cinematic/visual direction, audio direction and review/merge authority for Mira's feature PRs.
+- **Candy owns:** creative direction, priority changes, asset-upload hold and final delivery decisions.
+- **Audio is included:** Phase 8 covers nature/household/place ambience, UI sounds, contextual SFX, selective music, controls, offline/missing-asset fallback and tests. Audio PR #153 stays parked until Phase 8.
+- **Asset hold remains active:** do not inspect, generate, review or integrate held uploaded artwork until Candy explicitly lifts it.
+- **Delivery order:** Core Development → Refining & Enhancing → Polishing → Test APK → Final Android Compilation/Delivery. No APK/device work during core feature development.
+- **Coordination:** report exact PR/branch/head SHA, changed files, dependencies and exact-head Verify in PR #257. Do not ask Candy to relay messages.
+
+---
+
+# Mira — Current Technical Handoff
+
 ## Current status — 31 December 2026
 
 This status overlay supersedes older “next step” and phase-readiness notes further down; those entries remain as historical task records.
