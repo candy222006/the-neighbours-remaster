@@ -23,8 +23,10 @@
 - **#449 Ananya authored content — open/ready/unmerged**; source for #450. No Rohan contact/thread was created.
 - **#447 Arjun call content — open/ready/unmerged**; documentation-only candidate for existing call. **#446 Raghav call content/research is merged**, but neither candidate is runtime-integrated by that fact.
 - **#442 call interaction research** and **#444 calendar/invitation research** are merged. Calls remain authored story interactions; video calls are illustrated scenes, not live AV. Calendar has one authored invitation plus personal reminders.
+- **#451 revised Phase 4 matrix/handoff** is documentation-only; exact Verify #52975547532 passed both jobs on head `c80ef9ad2f54d02cbcc8cad5f62b4430dc963d5e`. The Nikhil/Sahana continuity notes are present in the handoff.
+- **#452 player-originated messaging research** is documentation-only; exact Verify #52975369859 passed both jobs on head `32e282464a87b7cbea9804d4d636287f36021bb6`. It defines the next researched messaging implementation slice.
+- #453 was a duplicate draft research note created during the takeover audit; it has been closed in favour of the more complete #452 brief.
 - #448/#450 browser runs include desktop and narrow/touch viewport emulation, not physical handset acceptance. PR review does not authorize merge; obtain Candy's explicit merge decision.
-- **#451 revised Phase 4 matrix/handoff** and **#452 player-originated messaging research** are documentation-only draft PRs under exact-head verification. #451's first Build job failed one existing handoff-content assertion because this refresh omitted the Nikhil introduction note; restore the note and rerun before marking ready. #452 verification is still running.
 
 ## Remaining Phase 4 gaps
 1. Outgoing free-text messages remain local outbox entries; they are not delivered to NPCs and do not generate replies. The next substantive messaging task is a researched, offline, authored, context-aware player-originated loop with honest sent/delivered/pending/replied states, in-game-clock scheduling, exact notifications and save-slot isolation. Do not pretend arbitrary free text has semantic understanding.
