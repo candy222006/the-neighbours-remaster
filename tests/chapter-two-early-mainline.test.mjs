@@ -831,6 +831,7 @@ test("C2-22 uses exactly the attended C2-43 wording path and does not invent a c
   assert.match(base.text, /The residents have not yet agreed a contact route/);
   assert.match(base.text, /A review date would be another promise/);
   assert.match(base.text, /the notice does not create a reporting channel/);
+  assert.match(base.text, /The open questions belong to the residents who use the square/);
   assert.doesNotMatch(base.text, /The point we discussed/);
 
   const visible = get("THURSDAY", "AFTERNOON", "square", ["c2-43-complete", "c2-devika-clear"], 3);

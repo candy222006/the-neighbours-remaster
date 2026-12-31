@@ -120,6 +120,7 @@ test("Chapter Two route counter covers the required route and seven major choice
   assert.ok(notice.includes("The trial will test whether the marked walking route stays clear."));
   assert.ok(notice.includes("A review date would be another promise"));
   assert.ok(notice.includes("does not create a reporting channel"));
+  assert.ok(notice.includes("The open questions belong to the residents who use the square"));
   const coursework = sceneById(currentScreenplay, "60");
   assert.ok(coursework.includes("C2-49 notice-page callback"));
   assert.ok(!coursework.includes("C2-22 knowledge callback"));

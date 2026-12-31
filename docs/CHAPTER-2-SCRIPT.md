@@ -1688,7 +1688,7 @@ I think about the maintenance line again. It asks people to keep the route clear
 
 From a few steps back, the heading and date are easy to see; the smaller text takes longer. A person arriving late should be able to tell what is planned, when it is planned, and whether the arrangement is permanent before reading every detail. The page does not need to retell the conversations that came before it. It needs to orient someone without making them feel they have agreed to anything or inherited a task.
 
-I leave the notice where it is. I do not know who prepared the draft, and I have not been asked to explain it to anyone else. I can read it, understand the limits of the trial and continue with my day.
+I leave the notice where it is. I do not know who prepared the draft, and I have not been asked to explain it to anyone else. I can read it, understand the limits of the trial and continue with my day. The open questions belong to the residents who use the square, and I have no reason to answer them on their behalf or turn a draft into a decision.
 
 **Continuity and consequence:** The selected design priority may be recalled in later visual-material scenes, but it does not create a new notice system or assign Isha responsibility for public communication. Devika's wording remains a written contribution, not a meeting. Do not invent a contact channel, review date, rota or repair obligation.
 
