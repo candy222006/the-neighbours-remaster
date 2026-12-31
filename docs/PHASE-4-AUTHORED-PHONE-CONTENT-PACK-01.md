@@ -147,10 +147,11 @@ These are authored callbacks to events already present in the integrated story. 
 - “You didn't owe anyone an answer on the spot.”
 - “I'm glad you took the time you needed.”
 
-**NPC follow-up:**  
-“Thank you. I think I knew that, but it helped to hear it without having to explain the whole thing again.”
+**Response-specific NPC follow-ups:**
+- After “You didn't owe anyone an answer on the spot.” → “I think I needed to hear someone say it plainly. The folder can stay untouched until I am sure.”
+- After “I'm glad you took the time you needed.” → “Thank you. I am glad I let the decision wait until it felt like mine. That is enough for today.”
 
-**Effect policy:** No automatic chemistry/affection increase. A journal/social-memory entry is permitted only if the existing narrative contract already records this callback; otherwise this remains a conversation acknowledgement.
+**Effect policy:** No automatic chemistry/affection increase. The two response intents lead to distinct, character-consistent acknowledgements but converge on the same state: Meera keeps control of the folder and no new story decision is created. A journal/social-memory entry is permitted only if the existing narrative contract already records this callback; otherwise this remains a conversation acknowledgement.
 
 ### DM-ANANYA-C2-46 — Ananya to Candy
 **Prerequisite:** `met-ananya` + `c2-46-complete`.
