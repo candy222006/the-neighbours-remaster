@@ -373,7 +373,7 @@ export function createPlayerSocialFeedPost(
   dayIndex: number,
   period: SocialFeedPeriod
 ): string[] | null {
-  const normalizedBody = typeof body === 'string' ? body.replace(/\\s+/g, ' ').trim() : '';
+  const normalizedBody = typeof body === 'string' ? body.replace(/\s+/g, ' ').trim() : '';
   if (
     !normalizedBody ||
     normalizedBody.length > PLAYER_POST_MAX_LENGTH ||
