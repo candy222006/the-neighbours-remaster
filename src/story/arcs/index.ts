@@ -1,5 +1,5 @@
 import type { CharacterKey, LocationId, RelationshipStats } from '../types';
-import type { WorldDay, WorldPeriod } from '../../world/daily-loop';
+import { peopleAt, WORLD_DAYS, type WorldDay, type WorldPeriod } from '../../world/daily-loop';
 import { getAnanyaArcEvent } from './ananya';
 import { getMeeraFreelanceScopeEvent, getMeeraMainlineConsentEvent, getMeeraMainlineConsentMissedEvent, getMeeraArcEvent, getMeeraPersonalEssayEvent, getMeeraChapterTwoEvent } from './meera';
 import { getMeeraRomanceEvent, getMeeraIntimateEvent } from './meera-romance';
@@ -28,6 +28,11 @@ export function getCharacterArcEvent(
   const grandparentEvent = getGrandparentCharacterArcEvent(day, period, locationId, flags, week);
   if (grandparentEvent) return grandparentEvent;
 
+  const dayIndex = (week - 1) * WORLD_DAYS.length + WORLD_DAYS.indexOf(day);
+  const presentCharacters = peopleAt(day, period, locationId, flags, dayIndex)
+    .filter(person => person.status === 'around')
+    .map(person => person.id);
+
   return getAnanyaArcEvent(day, period, locationId, flags, relationships.ananya, week)
     ?? getMeeraMainlineConsentEvent(day, period, locationId, flags, week)
     ?? getMeeraFreelanceScopeEvent(day, period, locationId, flags, week)
@@ -53,7 +58,7 @@ export function getCharacterArcEvent(
     ?? getTaraChapterTwoEvent(day, period, locationId, flags, week)
     ?? getKabirChapterTwoEvent(day, period, locationId, flags, week)
     ?? getAjjiChapterTwoEvent(day, period, locationId, flags, week)
-    ?? getSharedSpaceArcEvent(day, period, locationId, flags, week)
+    ?? getSharedSpaceArcEvent(day, period, locationId, flags, week, presentCharacters)
     ?? getShettyHouseholdArcEvent(day, period, locationId, flags, week)
     ?? getChapterTwoKiranReportReplyEvent(day, period, locationId, flags, week)
     ?? getChapterTwoCallbackEvent(day, period, locationId, flags, week)

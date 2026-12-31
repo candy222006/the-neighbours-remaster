@@ -547,7 +547,7 @@ The scene windows were checked against the current resident schedule in `src/wor
 - C2-54: Kavya is at the bakery Sunday afternoon.
 - C2-55: Ajja's lake walk is scheduled Wednesday 24 June afternoon, preserving his established Monday/Wednesday/Friday lake routine while leaving the Friday-afternoon personal-arc event available.
 - C2-56: Ravi Stores is available for a visit Tuesday evening. C2-57 is an evening phone call with Lakshmi and Nandini; it has no local character-schedule dependency.
-- C2-01 and C2-12: Ananya, Meera and Devika have Saturday-afternoon square availability; the scene still admits only residents Candy has met and who are actually around.
+- C2-01 and C2-12: the integrated arc resolver derives the residents actually `around` at the square from the date-specific world schedule. Lead priority, individual observations and pair exchanges require both `met-*` and actual presence. Known-but-absent residents are omitted; if no known resident is around, the scene is Candy-only and the choice remains private.
 - C2-28 morning: Meera is at the green path Sunday morning. C2-41 alternate: Deepa and Kabir are at the Shetty home Sunday morning. C2-32: Ajja and Ajji are at home Sunday evening.
 - C2-04: Ajji is at home during the selected Tuesday, Wednesday or Friday evening optional window.
 

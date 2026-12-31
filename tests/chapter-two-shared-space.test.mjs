@@ -53,12 +53,16 @@ const relationships = Object.fromEntries(keys.map(key => [key, {
   familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0
 }]));
 
+function sharedEvent(arc, day, period, locationId, flags, week, presentCharacters = ['ananya', 'meera', 'devika'].filter(id => flags.includes('met-' + id))) {
+  return sharedEvent(arc, day, period, locationId, flags, week, presentCharacters);
+}
+
 test('the Chapter Two shared-space opening is available in week two at the scheduled square gathering', async () => {
   const arc = await loadModule('src/story/arcs/shared-space.ts');
   const world = await loadModule('src/world/daily-loop.ts');
   const flags = ['met-ananya', 'met-meera', 'met-devika'];
-  assert.equal(arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', flags, 1), null);
-  const event = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', flags, 2);
+  assert.equal(sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', flags, 1), null);
+  const event = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', flags, 2);
   assert.ok(event);
   assert.equal(event.id, 'c2-shared-space-opening');
   assert.equal(event.character, 'ananya');
@@ -81,12 +85,12 @@ test('the shared-space scene selects only a resident Candy has already met', asy
     { flags: ['met-ananya'], expected: 'ananya', absent: ['Meera', 'Devika'] }
   ];
   for (const scenario of cases) {
-    const event = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', scenario.flags, 2);
+    const event = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', scenario.flags, 2);
     assert.ok(event);
     assert.equal(event.character, scenario.expected);
     for (const name of scenario.absent) assert.equal(event.text.includes(name), false);
   }
-  const privateOpening = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', [], 2);
+  const privateOpening = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', [], 2);
   assert.ok(privateOpening);
   assert.equal(privateOpening.character, 'candy');
   assert.equal(privateOpening.requiresCharacterPresence, false);
@@ -95,7 +99,7 @@ test('the shared-space scene selects only a resident Candy has already met', asy
     choice.effects.some(effect => effect.flag === 'c2-shared-space-1-private') &&
     !choice.effects.some(effect => effect.flag.startsWith('c2-participation-'))
   ));
-  const privateTrial = arc.getSharedSpaceArcEvent(
+  const privateTrial = sharedEvent(arc, 
     'SATURDAY', 'AFTERNOON', 'square', ['c2-shared-space-1-complete', 'c2-shared-space-1-private'], 3
   );
   assert.ok(privateTrial);
@@ -112,13 +116,13 @@ test('the shared-space scene selects only a resident Candy has already met', asy
 
 test('Devika can lead the shared-space scene after any first-meeting route, without inventing the returned folder', async () => {
   const arc = await loadModule('src/story/arcs/shared-space.ts');
-  const event = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', ['met-devika'], 2);
+  const event = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', ['met-devika'], 2);
   assert.ok(event);
   assert.equal(event.character, 'devika');
   assert.match(event.text, /“Before anyone treats the noticeboard or a rota as a rule/);
   assert.doesNotMatch(event.text, /slim folder I returned to her/);
 
-  const returnedFolder = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', ['met-devika', 'returned-devika-folder'], 2);
+  const returnedFolder = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', ['met-devika', 'returned-devika-folder'], 2);
   assert.ok(returnedFolder);
   assert.match(returnedFolder.text, /slim folder I returned to her/);
 });
@@ -131,10 +135,10 @@ test('the shared-space lead speaks in a character-appropriate voice at both stag
     { flags: ['met-devika'], opening: /“Before anyone treats the noticeboard/, trial: /“We have enough to review the arrangement/ }
   ];
   for (const scenario of cases) {
-    const opening = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', scenario.flags, 2);
+    const opening = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', scenario.flags, 2);
     assert.ok(opening);
     assert.match(opening.text, scenario.opening);
-    const trial = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', [...scenario.flags, 'c2-shared-space-1-complete'], 3);
+    const trial = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', [...scenario.flags, 'c2-shared-space-1-complete'], 3);
     assert.ok(trial);
     assert.match(trial.text, scenario.trial);
   }
@@ -151,7 +155,7 @@ test('Devika is scheduled at the Chapter Two square gathering after any recorded
 
 test('the opening does not assume Candy has visited the square before and establishes Meera’s photo callback', async () => {
   const arc = await loadModule('src/story/arcs/shared-space.ts');
-  const event = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', ['met-meera'], 2);
+  const event = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', ['met-meera'], 2);
   assert.ok(event);
   assert.match(event.text, /The square is busy this afternoon/);
   assert.doesNotMatch(event.text, /the first time I came through/);
@@ -160,7 +164,7 @@ test('the opening does not assume Candy has visited the square before and establ
 
 test('choosing to observe does not make the next stage claim Candy left the discussion', async () => {
   const arc = await loadModule('src/story/arcs/shared-space.ts');
-  const event = arc.getSharedSpaceArcEvent(
+  const event = sharedEvent(arc, 
     'SATURDAY',
     'AFTERNOON',
     'square',
@@ -198,11 +202,11 @@ test('shared-space trial carries only the household details Candy actually learn
     { flag: 'c2-rohan-own-fun', phrase: /slower game he actually wants to play/ },
     { flag: 'c2-rohan-reciprocal', phrase: /early arrivals that still works if Candy cannot make it/ }
   ];
-  const plain = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', base, 3);
+  const plain = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', base, 3);
   assert.ok(plain);
   assert.doesNotMatch(plain.text, /Deepa’s point|Kiran’s distinction|Ajji has offered/);
   for (const item of cases) {
-    const event = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', [...base, item.flag], 3);
+    const event = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', [...base, item.flag], 3);
     assert.ok(event);
     assert.match(event.text, item.phrase, item.flag);
   }
@@ -211,23 +215,23 @@ test('shared-space trial carries only the household details Candy actually learn
 test('the second shared-space stage waits for the first choice and the third world week', async () => {
   const arc = await loadModule('src/story/arcs/shared-space.ts');
   const flags = ['met-ananya', 'c2-shared-space-1-complete', 'c2-participation-trial'];
-  const openingStillAvailable = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', ['met-ananya'], 3);
+  const openingStillAvailable = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', ['met-ananya'], 3);
   assert.ok(openingStillAvailable);
   assert.equal(openingStillAvailable.id, 'c2-shared-space-opening');
-  assert.equal(arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', flags, 2), null);
-  const event = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', flags, 3);
+  assert.equal(sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', flags, 2), null);
+  const event = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', flags, 3);
   assert.ok(event);
   assert.equal(event.id, 'c2-shared-space-trial');
   assert.equal(event.completeFlag, 'c2-shared-space-2-complete');
   assert.ok(event.text.includes('chalk marks'));
   assert.equal(event.choices.length, 4);
-  assert.equal(arc.getSharedSpaceArcEvent('MONDAY', 'AFTERNOON', 'square', flags, 3), null);
+  assert.equal(sharedEvent(arc, 'MONDAY', 'AFTERNOON', 'square', flags, 3), null);
 });
 
 test('all shared-space choices store a distinct outcome without romance or cross-character memory writes', async () => {
   const arc = await loadModule('src/story/arcs/shared-space.ts');
   const progression = await loadModule('src/story/progression.ts');
-  const opening = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', ['met-ananya'], 2);
+  const opening = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', ['met-ananya'], 2);
   for (const choice of opening.choices) {
     const state = {
       relationships: { ...relationships, ananya: { ...relationships.ananya } },
@@ -271,12 +275,12 @@ test('the new event uses Saturday afternoon and leaves Ananya’s Saturday-morni
 
 test('Chapter Two shared-space stages do not reopen after the date-boundary close', async () => {
   const arc = await loadModule('src/story/arcs/shared-space.ts');
-  const closedOpening = arc.getSharedSpaceArcEvent(
+  const closedOpening = sharedEvent(arc, 
     'SATURDAY', 'AFTERNOON', 'square', ['met-ananya', 'chapter-two-complete'], 4
   );
   assert.equal(closedOpening, null);
 
-  const closedTrial = arc.getSharedSpaceArcEvent(
+  const closedTrial = sharedEvent(arc, 
     'SATURDAY', 'AFTERNOON', 'square', [
       'met-ananya', 'c2-shared-space-1-complete', 'c2-participation-trial', 'chapter-two-complete'
     ], 4
@@ -318,13 +322,13 @@ test('each single-resident shared-space lead is actually scheduled and around fo
   ];
 
   for (const { flags, resident } of cases) {
-    const opening = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', flags, 2);
+    const opening = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', flags, 2);
     assert.equal(opening?.character, resident, resident + ' opening lead');
     const openingPresence = world.peopleAt('SATURDAY', 'AFTERNOON', 'square', flags, 12);
     assert.ok(openingPresence.some(person => person.id === resident && person.status === 'around'), resident + ' opening presence');
 
     const trialFlags = [...flags, 'c2-shared-space-1-complete'];
-    const trial = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', trialFlags, 3);
+    const trial = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', trialFlags, 3);
     assert.equal(trial?.character, resident, resident + ' trial lead');
     const trialPresence = world.peopleAt('SATURDAY', 'AFTERNOON', 'square', trialFlags, 19);
     assert.ok(trialPresence.some(person => person.id === resident && person.status === 'around'), resident + ' trial presence');
@@ -358,12 +362,12 @@ test('the integrated resolver exposes each single-resident shared-space lead aft
 test('shared-space scenes include resident-to-resident exchanges only for people Candy has met', async () => {
   const arc = await loadModule('src/story/arcs/shared-space.ts');
   const groupFlags = ['met-ananya', 'met-meera', 'met-devika'];
-  const opening = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', groupFlags, 2);
+  const opening = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', groupFlags, 2);
   assert.match(opening.text, /Ananya tilts the sketchbook towards Meera/);
   assert.match(opening.text, /Devika taps the blank space beneath the noticeboard sketch/);
   assert.match(opening.text, /Meera asks whether the photographs could help residents compare the layouts/);
 
-  const trial = arc.getSharedSpaceArcEvent(
+  const trial = sharedEvent(arc, 
     'SATURDAY', 'AFTERNOON', 'square',
     [...groupFlags, 'c2-shared-space-1-complete'], 3
   );
@@ -371,13 +375,22 @@ test('shared-space scenes include resident-to-resident exchanges only for people
   assert.match(trial.text, /Devika checks the wording on the temporary notice/);
   assert.match(trial.text, /Meera offers to make a second set of photographs/);
 
-  const ananyaOnly = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', ['met-ananya'], 2);
+  const ananyaOnly = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', ['met-ananya'], 2);
   assert.doesNotMatch(ananyaOnly.text, /Meera|Devika/);
-  const ananyaMeera = arc.getSharedSpaceArcEvent(
+  const ananyaMeera = sharedEvent(arc, 
     'SATURDAY', 'AFTERNOON', 'square', ['met-ananya', 'met-meera'], 2
   );
   assert.match(ananyaMeera.text, /Ananya tilts the sketchbook towards Meera/);
   assert.doesNotMatch(ananyaMeera.text, /Devika/);
+
+  const onlyAnanyaPresent = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', ['met-ananya', 'met-meera', 'met-devika'], 2, ['ananya']);
+  assert.equal(onlyAnanyaPresent.character, 'ananya');
+  assert.match(onlyAnanyaPresent.text, /Ananya has a sketchbook/);
+  assert.doesNotMatch(onlyAnanyaPresent.text, /Meera|Devika/);
+
+  const nobodyPresent = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', ['met-ananya', 'met-meera', 'met-devika'], 2, []);
+  assert.equal(nobodyPresent.character, 'candy');
+  assert.doesNotMatch(nobodyPresent.text, /Ananya|Meera|Devika/);
 });
 
 

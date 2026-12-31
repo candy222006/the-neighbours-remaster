@@ -8,10 +8,10 @@ function has(flags: string[], flag: string): boolean {
   return flags.includes(flag);
 }
 
-function leadFor(flags: string[]): SharedSpaceLead | null {
-  if (has(flags, 'met-ananya')) return 'ananya';
-  if (has(flags, 'met-meera')) return 'meera';
-  if (has(flags, 'met-devika')) return 'devika';
+function leadFor(flags: string[], presentCharacters: string[]): SharedSpaceLead | null {
+  if (has(flags, 'met-ananya') && presentCharacters.includes('ananya')) return 'ananya';
+  if (has(flags, 'met-meera') && presentCharacters.includes('meera')) return 'meera';
+  if (has(flags, 'met-devika') && presentCharacters.includes('devika')) return 'devika';
   return null;
 }
 
@@ -29,10 +29,10 @@ function effect(
 }
 
 
-function sharedResidentDialogue(flags: string[], stage: 'opening' | 'trial'): string {
-  const ananya = has(flags, 'met-ananya');
-  const meera = has(flags, 'met-meera');
-  const devika = has(flags, 'met-devika');
+function sharedResidentDialogue(flags: string[], stage: 'opening' | 'trial', presentCharacters: string[]): string {
+  const ananya = has(flags, 'met-ananya') && presentCharacters.includes('ananya');
+  const meera = has(flags, 'met-meera') && presentCharacters.includes('meera');
+  const devika = has(flags, 'met-devika') && presentCharacters.includes('devika');
   const lines: string[] = [];
 
   if (stage === 'opening') {
@@ -91,17 +91,17 @@ function privateTrialText(flags: string[]): string {
   ].join('\n\n');
 }
 
-function openingText(flags: string[]): string {
+function openingText(flags: string[], presentCharacters: string[]): string {
 
-  const lead = leadFor(flags) ?? 'ananya';
+  const lead = leadFor(flags, presentCharacters) ?? 'ananya';
   const observations = [
-    has(flags, 'met-ananya')
+    has(flags, 'met-ananya') && presentCharacters.includes('ananya')
       ? 'Ananya has a sketchbook open against her forearm. Three quick drawings show a wider path, a shaded bench and a noticeboard that does not block the entrance.'
       : '',
-    has(flags, 'met-meera')
+    has(flags, 'met-meera') && presentCharacters.includes('meera')
       ? 'Meera is looking across the square without lifting her camera. She watches how people move between the tree and the path, then photographs the empty stretch after the group moves aside.'
       : '',
-    has(flags, 'met-devika')
+    has(flags, 'met-devika') && presentCharacters.includes('devika')
       ? has(flags, 'returned-devika-folder')
         ? 'Devika has the slim folder I returned to her tucked beneath one arm. She is looking over the noticeboard, where two new sheets have been pinned above an older announcement.'
         : 'Devika is reading the noticeboard, where two new sheets have been pinned above an older announcement.'
@@ -115,7 +115,7 @@ function openingText(flags: string[]): string {
   };
 
   return 'The square is busy this afternoon. A child is balancing a paper cup on the low wall. Someone has left a folded newspaper on the bench, and one corner of the noticeboard is lifting in the breeze. ' +
-    observations + ' ' + sharedResidentDialogue(flags, 'opening') +
+    observations + ' ' + sharedResidentDialogue(flags, 'opening', presentCharacters) +
     ' The residents have different ideas about what the space needs. Nobody is arguing for the sake of it; they are describing different parts of the same place. ' +
     leadLine[lead] +
     ' The conversation continues between them. I am invited to offer an observation, not appointed to settle the question.';
@@ -158,7 +158,7 @@ function openingChoices(lead: SharedSpaceLead): CharacterArcChoice[] {
   ];
 }
 
-function trialText(flags: string[]): string {
+function trialText(flags: string[], presentCharacters: string[]): string {
   const callback = has(flags, 'c2-shared-space-1-private')
     ? 'The residents have continued their own discussion since my earlier visit. I kept my thoughts private, so the arrangement reflects their decisions rather than a suggestion from me.'
     : has(flags, 'c2-participation-trial')
@@ -168,9 +168,9 @@ function trialText(flags: string[]): string {
         : 'The residents have continued the discussion since our first conversation. A few small changes have been tried, and the square looks a little different from last week.';
 
   const observations = [
-    has(flags, 'met-ananya') ? 'Ananya checks the distance between the bench and the path, then steps back to see it from the entrance.' : '',
-    has(flags, 'met-meera') ? 'Meera compares the empty-space photographs from the previous week and points out where people naturally pause.' : '',
-    has(flags, 'met-devika') ? 'Devika has a short draft ready, but she does not read it aloud unless someone asks.' : ''
+    has(flags, 'met-ananya') && presentCharacters.includes('ananya') ? 'Ananya checks the distance between the bench and the path, then steps back to see it from the entrance.' : '',
+    has(flags, 'met-meera') && presentCharacters.includes('meera') ? 'Meera compares the empty-space photographs from the previous week and points out where people naturally pause.' : '',
+    has(flags, 'met-devika') && presentCharacters.includes('devika') ? 'Devika has a short draft ready, but she does not read it aloud unless someone asks.' : ''
   ].filter(Boolean).join(' ');
 
   const householdNotes = [
@@ -210,7 +210,7 @@ function trialText(flags: string[]): string {
     devika: '“We have enough to review the arrangement. We should record what worked and leave the parts that need adjustment open.”'
   };
 
-  return callback + ' ' + observations + ' ' + sharedResidentDialogue(flags, 'trial') + ' ' + householdNotes +
+  return callback + ' ' + observations + ' ' + sharedResidentDialogue(flags, 'trial', presentCharacters) + ' ' + householdNotes +
     ' Someone asks whether the bench can stay where it is. Another resident says the path is easier to pass. A third points out that the noticeboard still needs a cover when the rain comes sideways. ' +
     'The arrangement is useful because it can still change. ' +
     leadLine[lead];
@@ -406,11 +406,12 @@ export function getSharedSpaceArcEvent(
   period: WorldPeriod,
   locationId: LocationId,
   flags: string[],
-  week: number
+  week: number,
+  presentCharacters: string[]
 ): CharacterArcEvent | null {
   if (has(flags, 'chapter-two-complete')) return null;
   if (day !== 'SATURDAY' || period !== 'AFTERNOON' || locationId !== 'square') return null;
-  const lead = leadFor(flags);
+  const lead = leadFor(flags, presentCharacters);
 
   if (!has(flags, 'c2-shared-space-1-complete')) {
     if (week < 2) return null;
@@ -422,7 +423,7 @@ export function getSharedSpaceArcEvent(
           title: 'A place people use differently',
           locationId: 'square',
           completeFlag: 'c2-shared-space-1-complete',
-          text: openingText(flags),
+          text: openingText(flags, presentCharacters),
           choices: openingChoices(lead)
         }
       : {
@@ -452,7 +453,7 @@ export function getSharedSpaceArcEvent(
           title: 'A week on the ground',
           locationId: 'square',
           completeFlag: 'c2-shared-space-2-complete',
-          text: trialText(flags),
+          text: trialText(flags, presentCharacters),
           choices: trialChoices(lead)
         }
       : {
