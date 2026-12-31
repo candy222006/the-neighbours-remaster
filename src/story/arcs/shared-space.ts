@@ -367,6 +367,99 @@ function trialChoices(lead: SharedSpaceLead, flags: string[], presentCharacters:
   ];
 }
 
+export function getC241OptionalEvent(
+  day: WorldDay,
+  period: WorldPeriod,
+  locationId: LocationId,
+  flags: string[],
+  week: number,
+  presentCharacters: string[]
+): CharacterArcEvent | null {
+  if (
+    week !== 3 ||
+    day !== 'SUNDAY' ||
+    period !== 'MORNING' ||
+    locationId !== 'shetty-home' ||
+    has(flags, 'chapter-two-complete') ||
+    has(flags, 'c2-41-complete') ||
+    has(flags, 'c2-28-morning-complete') ||
+    !presentCharacters.includes('deepa-shetty') ||
+    !presentCharacters.includes('kabir-shetty')
+  ) return null;
+
+  const metDeepa = has(flags, 'met-deepa-shetty');
+  const metKabir = has(flags, 'met-kabir');
+  const introductions = [
+    !metDeepa ? 'Deepa notices me and introduces herself. “I’m Deepa, Isha and Kabir’s mother.”' : '',
+    !metKabir ? 'Kabir looks up from the model. “I’m Kabir. This is my town.” I introduce myself, and he turns the model towards me.' : ''
+  ].filter(Boolean);
+  const c278Context = has(flags, 'c2-78-complete')
+    ? 'Kabir remembers showing me the loose stop card. He says he has been thinking about the figure that could not reach it easily.'
+    : 'Kabir explains that he made a small card for the bus to stop beside the road, but has not worked out the walking route. I have not seen the earlier test.';
+  const c220Context = has(flags, 'c2-20-complete')
+    ? 'The road already turns around the tree and leaves the open patch available.'
+    : 'Kabir briefly explains that he changed the bend so the bus can reach both buildings without taking the tree’s space. I have not seen the earlier road-width test.';
+
+  const text = [
+    'Kabir has put the cardboard town back together. The road bends around the tree, and the paper bus can reach both buildings. A small stop card sits beside the road, still loose rather than glued to the base.',
+    ...introductions,
+    'Deepa is sorting a few things on the veranda table. She glances at the model when Kabir moves one of the paper figures from a building towards the stop.',
+    '“You have kept the stop where you can move it,” Deepa says.',
+    '“I don’t know if people can get there yet,” Kabir replies.',
+    c278Context,
+    c220Context,
+    'He places one figure beside the second building and another near the stop. “The bus can come here. But this person has to get across the whole town.”',
+    'Deepa asks him to show where the person would walk. Kabir lays a narrow strip of card from the building towards the stop. It crosses the bus’s turning space.',
+    '“What happens if the bus comes through while someone is walking there?” Deepa asks.',
+    'Kabir moves the bus along the road. It catches the strip and pushes it aside. He tries the strip closer to the tree, but then the figure has to pass through the open patch.',
+    '“I don’t want the road to go through the tree. And I don’t want people to walk where the bus turns.”',
+    'He takes another strip and places it beside the road instead of across it. The figure can follow the edge, but the path ends before it reaches the waiting place.',
+    'Deepa asks whether the path needs to be straight. Kabir bends the strip around the open patch. The figure can reach the stop without crossing the bus’s turning space. He tests it from the other building, then moves the bus through the bend again.',
+    '“It works from here too. The path is longer, but the bus can still turn.”',
+    'He checks the open patch. It remains mostly clear, and the tree has not moved. The path is only a strip of card; he can change it if he finds a better route.',
+    'I ask whether the path works for both buildings. Kabir tests the figure from each side, notices that one route is still awkward, shifts the strip slightly and tries again.',
+    'I ask what happens when two people arrive together. Kabir places a second figure beside the first. They can wait without standing in the road, though he wants to make the waiting space a little wider.',
+    'I let him test the route without suggesting a layout. Deepa watches as Kabir moves the bus and both figures through the model. He adjusts the strip himself and leaves it loose.',
+    'Kabir takes a pencil and marks a small line where the path meets the waiting place. He does not name the stop or glue anything down. The bus route, path and open patch can still change independently.',
+    '“I think people can get there now. I still have to see if the bus can come back the other way.”',
+    'Deepa says he can test that another day. She does not turn the unfinished model into homework or ask him to complete it for anyone. Kabir puts the figures beside the model and leaves the path where it is.',
+    'He asks whether the model should look exactly like the real town. “A little. But I can change things.”',
+    'Deepa says that is the point of making a model. It can help him think about where people move without proving that one arrangement will work for everyone outside. If I mention the square, she keeps the distinction clear: Kabir’s model is his own town, not a vote or a design instruction for the residents.',
+    'The visit ends with Kabir keeping ownership of the next test. Deepa has helped him think about access without taking over. I have joined the conversation without becoming the person who approves the model.'
+  ].join('\n\n');
+
+  const effects: ChoiceEffect[] = [
+    ...(!metDeepa ? [{
+      character: 'deepa-shetty' as CharacterKey,
+      changes: { familiarity: 1, respect: 1 },
+      memory: 'Candy met Deepa during Kabir’s optional model-town visit and heard her distinguish a child’s model from a real neighbourhood decision.',
+      flag: 'met-deepa-shetty'
+    }] : []),
+    ...(!metKabir ? [{
+      character: 'kabir-shetty' as CharacterKey,
+      changes: { familiarity: 1, respect: 1 },
+      memory: 'Candy met Kabir while he tested a pedestrian path to the waiting place in his cardboard town.',
+      flag: 'met-kabir'
+    }] : [])
+  ];
+
+  return {
+    id: 'c2-41-path-to-stop',
+    character: 'kabir-shetty',
+    speaker: 'Narration',
+    title: 'The path to the stop',
+    locationId: 'shetty-home',
+    completeFlag: 'c2-41-complete',
+    advancesTime: false,
+    text,
+    choices: [{
+      label: 'Finish the visit.',
+      response: 'Kabir leaves the path loose so he can test the return route another day. Deepa leaves the next decision with him. The model remains his, and nothing from it becomes an instruction for the real square.',
+      effects
+    }]
+  };
+}
+
 export function getC228MainlineEvent(
   day: WorldDay,
   period: WorldPeriod,
@@ -445,7 +538,9 @@ export function getC228MainlineEvent(
       ? has(flags, 'c2-28-morning-meera-present')
         ? 'I remember the morning walk with Meera. The entrance view was clear, but the green-path approach made the tree and bench overlap. An empty photograph could show the layout; it could not tell us how the route felt when people were there.'
         : 'I made the quiet comparison on my own. The square looked clear from the entrance, while the green-path approach made the tree and bench overlap. Neither view was false, but each left something out.'
-      : 'If I did not see the morning view, the noticeboard note gives me the basic comparison: the entrance view was clear, while the green-path approach made the bench look closer to the route. It does not pretend I witnessed it myself.';
+      : has(flags, 'c2-41-complete')
+        ? 'I spent the morning with Deepa and Kabir. Kabir tested a loose path from the second building to the waiting place without crossing the bus’s turning space. His model helped him think about access, but it does not prove anything about the real square.'
+        : 'If I did not see the morning view, the noticeboard note gives me the basic comparison: the entrance view was clear, while the green-path approach made the bench look closer to the route. It does not pretend I witnessed it myself.';
     const sharedOutcome = 'I give him my answer. He listens, then says he will pass it along when he next speaks with the residents. He does not promise that they will follow it; they will compare it with their own notes and decide for themselves.';
     const recordedOutcomes = [
       'The note records a small, reversible bench adjustment and another look at the walking route. The seat may lose a little shade, but the turn has more room.',

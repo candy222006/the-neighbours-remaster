@@ -807,3 +807,52 @@ test('C2-66 and C2-71 matrix rows do not invent resident-presence requirements',
   assert.ok(c271?.includes('The scene is available without residents'));
   assert.ok(c271?.includes('No special presence window or recurring meeting is required'));
 });
+
+
+test('C2-41 is a presence-gated optional Sunday alternative with accurate first-meeting recovery', async () => {
+  const arc = await loadModule('src/story/arcs/shared-space.ts');
+  const base = ['deepa-shetty', 'kabir-shetty'];
+  const event = arc.getC241OptionalEvent('SUNDAY', 'MORNING', 'shetty-home', [], 3, base);
+  assert.ok(event);
+  assert.equal(event.id, 'c2-41-path-to-stop');
+  assert.equal(event.completeFlag, 'c2-41-complete');
+  assert.equal(event.advancesTime, false);
+  assert.match(event.text, /I’m Deepa, Isha and Kabir’s mother/);
+  assert.match(event.text, /I’m Kabir\. This is my town/);
+  assert.match(event.text, /I have not seen the earlier test/);
+  assert.match(event.text, /I have not seen the earlier road-width test/);
+  assert.match(event.text, /without crossing the bus’s turning space/);
+  assert.equal(event.choices.length, 1);
+  assert.deepEqual(event.choices[0].effects.map(effect => effect.flag), ['met-deepa-shetty', 'met-kabir']);
+
+  const knownDeepa = arc.getC241OptionalEvent(
+    'SUNDAY', 'MORNING', 'shetty-home', ['met-deepa-shetty', 'c2-20-complete', 'c2-78-complete'], 3, base
+  );
+  assert.doesNotMatch(knownDeepa.text, /I’m Deepa/);
+  assert.doesNotMatch(knownDeepa.text, /I’m Kabir/);
+  assert.match(knownDeepa.text, /remembers showing me the loose stop card/);
+  assert.doesNotMatch(knownDeepa.text, /I have not seen the earlier test/);
+  assert.equal(knownDeepa.choices[0].effects.length, 0);
+
+  assert.equal(arc.getC241OptionalEvent('SUNDAY', 'MORNING', 'shetty-home', [], 3, ['deepa-shetty']), null);
+  assert.equal(arc.getC241OptionalEvent('SUNDAY', 'MORNING', 'shetty-home', [], 3, ['kabir-shetty']), null);
+  assert.equal(arc.getC241OptionalEvent('SUNDAY', 'MORNING', 'shetty-home', ['c2-28-morning-complete'], 3, base), null);
+  assert.equal(arc.getC241OptionalEvent('SUNDAY', 'MORNING', 'shetty-home', ['c2-41-complete'], 3, base), null);
+  assert.equal(arc.getC241OptionalEvent('SUNDAY', 'MORNING', 'shetty-home', [], 2, base), null);
+});
+
+test('the integrated resolver exposes C2-41 before the optional Deepa callback without changing the C2-28 afternoon route', async () => {
+  const arcs = await loadModuleGraph('src/story/arcs/index.ts');
+  const flags = [];
+  const event = arcs.getCharacterArcEvent('SUNDAY', 'MORNING', 'shetty-home', flags, relationships, 3);
+  assert.equal(event?.id, 'c2-41-path-to-stop');
+  assert.equal(event?.character, 'kabir-shetty');
+
+  const shared = await loadModule('src/story/arcs/shared-space.ts');
+  const afternoon = shared.getC228MainlineEvent(
+    'SUNDAY', 'AFTERNOON', 'square', ['c2-41-complete'], 3
+  );
+  assert.ok(afternoon);
+  assert.match(afternoon.text, /I spent the morning with Deepa and Kabir/);
+  assert.match(afternoon.text, /does not prove anything about the real square/);
+});
