@@ -141,14 +141,14 @@ These are authored callbacks to events already present in the integrated story. 
 **Prerequisite:** `met-meera` + `c2-47-complete` + `c2-47-consent-respected`. All four attended C2-47 outcomes qualify; `c2-47-missed` does not.
 
 **NPC message:**  
-“I thought about that folder again. I left it as it was. I am glad I gave myself time instead of trying to make a decision just because someone was waiting for one.”
+“I thought about that folder again. The uncertain print is still out of the public selection. I am glad I gave myself time instead of deciding just because someone was waiting for one.”
 
 **Optional player response intents:**
 - “You didn't owe anyone an answer on the spot.”
 - “I'm glad you took the time you needed.”
 
 **Response-specific NPC follow-ups:**
-- After “You didn't owe anyone an answer on the spot.” → “I think I needed to hear someone say it plainly. The folder can stay untouched until I am sure.”
+- After “You didn't owe anyone an answer on the spot.” → “I think I needed to hear someone say it plainly. The uncertain print can stay out of the public selection until I am sure.”
 - After “I'm glad you took the time you needed.” → “Thank you. I am glad I let the decision wait until it felt like mine. That is enough for today.”
 
 **Effect policy:** No automatic chemistry/affection increase. The two response intents lead to distinct, character-consistent acknowledgements but converge on the same state: Meera keeps control of the folder and no new story decision is created. A journal/social-memory entry is permitted only if the existing narrative contract already records this callback; otherwise this remains a conversation acknowledgement.
