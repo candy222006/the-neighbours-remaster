@@ -784,7 +784,7 @@ export function getIshaMainlineDesignEvent(
 ): CharacterArcEvent | null {
   const key: YouthKey = 'isha-shetty';
   if (
-    week !== 3 ||
+    week !== 2 ||
     day !== 'SATURDAY' ||
     period !== 'MORNING' ||
     locationId !== 'shetty-home' ||
@@ -795,7 +795,7 @@ export function getIshaMainlineDesignEvent(
   const ishaOpening = has(flags, 'met-isha')
     ? ''
     : 'Isha looks up from the prints. “I’m Isha. I live here with my parents. You’re staying with your grandparents, right? I don’t think we’ve properly met.” I introduce myself. She moves the ruler aside and makes room at the table.';
-  const noticeCallback = has(flags, 'c2-22-isha-spoke')
+  const noticeCallback = has(flags, 'c2-49-complete')
     ? 'Isha says the noticeboard exercise made her think about what a newcomer needs to understand quickly. This assignment is deliberately different: it is not giving instructions or explaining a neighbourhood decision.'
     : '';
   const deepaOpening = has(flags, 'met-deepa-shetty')

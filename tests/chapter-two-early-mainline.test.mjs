@@ -112,11 +112,11 @@ test("C2-56 connects Ravi's established provision store without creating a purch
 
 test("C2-60 requires Isha and Deepa's scheduled presence and preserves Isha's four-way authorship choice", async () => {
   const world = await loadWorldModule();
-  const people = world.peopleAt("SATURDAY", "MORNING", "shetty-home", [], 19);
+  const people = world.peopleAt("SATURDAY", "MORNING", "shetty-home", [], 12);
   assert.ok(people.some(person => person.id === "isha-shetty" && person.status === "around"));
   assert.ok(people.some(person => person.id === "deepa-shetty" && person.status === "around"));
 
-  const firstMeeting = youth.getIshaMainlineDesignEvent("SATURDAY", "MORNING", "shetty-home", [], 3);
+  const firstMeeting = youth.getIshaMainlineDesignEvent("SATURDAY", "MORNING", "shetty-home", [], 2);
   assert.equal(firstMeeting.id, "c2-60-isha-coursework");
   assert.equal(firstMeeting.character, "isha-shetty");
   assert.equal(firstMeeting.completeFlag, "c2-60-complete");
@@ -130,12 +130,14 @@ test("C2-60 requires Isha and Deepa's scheduled presence and preserves Isha's fo
   assert.ok(firstMeeting.choices.every(choice => choice.response.includes("Deepa looks at the third version once more")));
   assert.ok(firstMeeting.choices.every(choice => choice.effects.every(effect => !("chemistry" in (effect.changes ?? {})))));
 
-  const known = youth.getIshaMainlineDesignEvent("SATURDAY", "MORNING", "shetty-home", ["met-isha", "met-deepa-shetty"], 3);
+  const known = youth.getIshaMainlineDesignEvent("SATURDAY", "MORNING", "shetty-home", ["met-isha", "met-deepa-shetty"], 2);
   assert.deepEqual(known.choices.map(choice => choice.effects[0].flag), expectedFlags);
-  assert.equal(youth.getIshaMainlineDesignEvent("SATURDAY", "MORNING", "shetty-home", ["c2-60-complete"], 3), null);
-  assert.equal(youth.getIshaMainlineDesignEvent("SATURDAY", "MORNING", "shetty-home", ["c2-60-missed"], 3), null);
-  assert.equal(youth.getIshaMainlineDesignEvent("FRIDAY", "MORNING", "shetty-home", [], 3), null);
-  assert.equal(youth.getIshaMainlineDesignEvent("SATURDAY", "MORNING", "shetty-home", [], 2), null);
+  const noticeCallback = youth.getIshaMainlineDesignEvent("SATURDAY", "MORNING", "shetty-home", ["met-isha", "met-deepa-shetty", "c2-49-complete"], 2);
+  assert.match(noticeCallback.text, /noticeboard exercise made her think about what a newcomer needs to understand quickly/);
+  assert.equal(youth.getIshaMainlineDesignEvent("SATURDAY", "MORNING", "shetty-home", ["c2-60-complete"], 2), null);
+  assert.equal(youth.getIshaMainlineDesignEvent("SATURDAY", "MORNING", "shetty-home", ["c2-60-missed"], 2), null);
+  assert.equal(youth.getIshaMainlineDesignEvent("FRIDAY", "MORNING", "shetty-home", [], 2), null);
+  assert.equal(youth.getIshaMainlineDesignEvent("SATURDAY", "MORNING", "shetty-home", [], 3), null);
 });
 
 test("C2-78 connects Kabir's movable bus-stop card inside the two-week window", () => {

@@ -103,16 +103,22 @@ test("Chapter Two route counter covers the required route and seven major choice
   assert.equal(report.requiredEntries, 61);
   assert.equal(report.majorChoiceCount, 7);
   assert.deepEqual(report.excludedOptionalSections, ["C2-04", "C2-13", "C2-41", "C2-63", "C2-28 morning"]);
-  assert.ok(report.assumptions.some((item) => item.includes("C2-12 household-memory callback catalogue and the C2-22 Candy-only presence fallback are excluded")));
+  assert.ok(report.assumptions.some((item) => item.includes("C2-22 uses its scheduled Candy-only noticeboard route")));
   assert.ok(report.assumptions.some((item) => item.includes("lower median-length branch")));
   assert.equal(report.results.length, 1);
   console.log("Chapter Two full-attendance route counts:", report.results.map((state) => ({
-    ishaSpokeAtC222: state.ishaSpokeAtC222,
     shortest: state.shortest.words,
     representative: state.representative.words,
     longest: state.longest.words,
     exclusions: state.shortest.exclusions
   })));
+  const currentScreenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const notice = sceneById(currentScreenplay, "22");
+  assert.ok(!notice.includes("Isha-present route"));
+  assert.ok(notice.includes("The draft is pinned at eye level."));
+  const coursework = sceneById(currentScreenplay, "60");
+  assert.ok(coursework.includes("C2-49 notice-page callback"));
+  assert.ok(!coursework.includes("C2-22 knowledge callback"));
   for (const state of report.results) {
     for (const key of ["shortest", "representative", "longest"]) {
       const cafeScene = state[key].perScene.find((scene) => scene.id === "C2-79");
@@ -141,8 +147,6 @@ test("Chapter Two route counter covers the required route and seven major choice
     assert.ok(state.shortest.exclusions.firstMeetingRecoveryWords > 300);
     assert.equal(state.shortest.exclusions.householdMemoryCatalogues, 1);
     assert.ok(state.shortest.exclusions.householdMemoryWords > 30);
-    assert.equal(state.shortest.exclusions.c222PresenceFallbackBlocks, 1);
-    assert.ok(state.shortest.exclusions.c222PresenceFallbackWords > 200);
     for (const route of ["shortest", "representative", "longest"]) {
       for (const [key, count] of [["c201", 3], ["c212", 4], ["c228", 4], ["c243", 4], ["c247", 4], ["c258", 4], ["c260", 4], ["c257Prologue", 3]]) {
         assert.ok(Number.isInteger(state[route].selected[key]), key + " must have a selected branch index");

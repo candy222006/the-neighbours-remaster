@@ -67,7 +67,7 @@ This is a runtime-connection inventory, not a claim that all routes have passed 
 - C2-57 resolves Tuesday 23 June evening at the grandparents' home. It uses only the recorded prologue motivation flag, when present, and does not complete or replace any optional family-call stage.
 - C2-67 resolves Sunday 21 June evening at the lake during the already-established Lake Lights Evening. A one-off date-index schedule places Ajja and Ajji there; unavailable neighbours are not spawned. The separate festival activity remains independent. Ajji's optional final arc stage is deferred to the next Sunday evening, when she is back at home.
 - C2-61 resolves Wednesday 17 June evening at Meera's home, only after she is already known. Its dedicated scene covers her personal monsoon photo essay; the separate optional home-essay event remains available on later evenings.
-- C2-60 resolves Saturday 27 June morning at the Shetty home. Isha and Deepa are both on their established schedules; the four design-feedback outcomes remain Isha's decision, with no chemistry or academic outcome added.
+- C2-60 resolves Saturday 20 June morning at the Shetty home, before the time-consuming C2-65 market visit. Isha and Deepa are both on their established schedules; the four design-feedback outcomes remain Isha's decision, with no chemistry or academic outcome added.
 - C2-49 resolves Thursday 18 June afternoon at the Shetty home with Isha present. Its full private design exercise is non-advancing and does not create a public assignment or grant Isha authority over the trial.
 - C2-50 resolves Tuesday 16 June afternoon at the market with Ajji, Ramesh and Leela on their established schedules. It sets only `visited-market` if absent; Ajji's separate plant-exchange arc remains available after the mainline visit.
 - C2-52 resolves Wednesday 17 June afternoon at Corner Café with Nikhil on his all-days afternoon schedule. It uses only the existing `visited-cafe` and `cafe-talked-to-nikhil` flags, with conditional first-meeting recovery and no new Nikhil relationship record.
@@ -432,7 +432,8 @@ Across all seventeen same-period groupings, the full-attendance route therefore 
 | Thu 18 Jun, evening | C2-43 | Devika's home; Devika | Plain-language agreement limits; no general maintenance rota or assumed consent. |
 | Fri 19 Jun, morning | C2-19 | Ananya's home; Ananya | Two viable layout options and a clear professional recommendation, alongside the household's flexible plans around her husband's changing work travel. |
 | Fri 19 Jun, evening | C2-48 | Nayak home; Tara | Tara tests how an outside listener hears the transition, keeps her competitive spark, and decides to take one precise question to rehearsal. |
-| Sat 20 Jun, morning | C2-65 | Morning market; Candy, vendors and visitors; Isha/Tara only if both known and present | Established Monsoon Welcome Market; distinct from the ordinary Tuesday market visit. |
+| Sat 20 Jun, morning | C2-60 | Shetty home; Isha and Deepa | Non-advancing coursework conversation; Deepa offers a non-designer first impression and Isha retains the design decision. Complete before leaving for the market. |
+| Sat 20 Jun, morning | C2-65 | Morning market; Candy, vendors and visitors | Established Monsoon Welcome Market; distinct from the ordinary Tuesday market visit. The time-consuming market visit follows the no-time C2-60 home scene. |
 | Sat 20 Jun, afternoon | C2-01 | Town square; eligible met residents | Existing shared-space opening anchor. |
 | Sun 21 Jun, morning | C2-45 | Nayak home; Kavitha and Sandeep | Family availability and a written note; they check whether either can collect Tara after rehearsal without promising before checking work or her preference. |
 | Sun 21 Jun, afternoon | C2-54 | Kavya's Bakery; Kavya | Small-batch craft decision through a monsoon shower; she reads the dough and customer wait without promising an exact time. |
@@ -458,7 +459,7 @@ Across all seventeen same-period groupings, the full-attendance route therefore 
 | Wed 24 Jun, night | C2-62 | Grandparents' home; Candy, Ajja and Ajji | Quiet family midpoint; Candy's own science/computer interests appear alongside the grandparents' independent routines, without creating a task or attendance obligation. |
 | Wed 24 Jun, night | C2-64 | Grandparents' veranda and lane; Candy, Ajja, Ajji; known neighbours only when naturally present | Brief neighbourhood power cut creates an ordinary shared moment across verandas. No emergency, new duty or recurring event. |
 | Thu 25 Jun, afternoon | C2-68 | Shetty home; Isha and Candy, after `isha-arc-3-complete` | Conditional mainline follow-through in Isha's existing Thursday-afternoon window; she chooses the composition version she wants to continue. |
-| Thu 25 Jun, afternoon | C2-22 | Noticeboard / Isha's design work | Test newcomer readability; if C2-43 was attended, carry Devika's selected wording emphasis into the written note. |
+| Thu 25 Jun, afternoon | C2-22 | Noticeboard; Candy alone | Test whether a newcomer can understand the proposed trial and its unresolved details. No Isha presence is scheduled at the board; Devika's selected wording emphasis remains in the written note. |
 | Thu 25 Jun, evening | C2-72 | Grandparents' home; Candy and Raghav by phone | One-time father-son call, warm and independent of C2-57. |
 | Thu 25 Jun, evening | C2-26 | Nayak home; Rohan | Friendship develops through a shared game and an honest exchange about gaming habits, without a hosting duty or pressure to replace an old routine. |
 | Fri 26 Jun, morning | C2-77 | Ananya's home; Candy and Ananya; children offscreen | Paper-bridge family follow-up from C2-46; Candy remains a guest. |
@@ -466,7 +467,7 @@ Across all seventeen same-period groupings, the full-attendance route therefore 
 | Fri 26 Jun, afternoon | C2-36 | Shared-space area; Candy | Approach the trial as an ordinary user, not an organiser. |
 | Fri 26 Jun, evening | C2-81 | Nayak home; Sandeep and Candy | Sandeep adjusts a delayed delivery schedule responsibly; no unsafe pressure or player task. |
 | Fri 26 Jun, evening | C2-21 | Shetty home; Kiran | Distinguish an observation from a professional inspection or promise. |
-| Sat 27 Jun, morning | C2-60 | Shetty home; Isha and Deepa | Isha returns to her own visual-communication coursework; Deepa offers a non-designer first impression, and a brief message from Tara shows their existing friendship without creating a shared project. |
+
 | Sat 27 Jun, morning | C2-70 | Nayak home, veranda; Kavitha and Candy | Kavitha's personal field notebook reveals her interest in biology outside teaching and family logistics. |
 | Sat 27 Jun, afternoon | C2-78 | Shetty home; Candy and Kabir | Kabir's detachable bus-stop card advances his own model without an adult deciding for him. |
 | Sat 27 Jun, afternoon | C2-12 | Town square; eligible met residents | Existing trial anchor; retain four distinct participation outcomes. |

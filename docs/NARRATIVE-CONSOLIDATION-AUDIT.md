@@ -1,3 +1,13 @@
+## C2-60 / C2-68 chronology and C2-22 presence correction — 31 December 2026
+
+- The line-by-line audit found C2-68 on Thursday 25 June even though its screenplay and runtime text follow the three-print coursework first introduced in C2-60 on Saturday 27 June. This was a real date-order contradiction.
+- C2-60 now uses Isha and Deepa's already-established Saturday-morning presence on **20 June** (Week Two). It remains a non-time interaction and is ordered before the time-consuming C2-65 market visit in the same morning window. C2-68 remains Thursday 25 June, after C2-60, in Isha's existing Thursday-afternoon Shetty-home window. No new presence window or event was created.
+- C2-60's earlier design-page callback now references C2-49, which actually precedes it. The impossible future C2-22 callback was removed.
+- C2-22 is now explicitly Candy-only in the screenplay, matching its current runtime event and the existing schedule. The unscheduled Isha-present alternative was removed; no one-off Isha presence at the noticeboard was invented.
+- The route counter and regression tests now model the actual Candy-only C2-22 route and protect the C2-60-before-C2-65 same-period order. The seven approved major choices remain unchanged.
+
+---
+
 ## Source and documentation verification checkpoint — 31 December 2026
 
 - Runtime/source and test head: `3861842f51ef65c85261bff5e2f18761e7c3fa05`; Verify game [#52924588346](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52924588346) passed with **765/765 tests**, story/relationship validation, TypeScript checks and production build.

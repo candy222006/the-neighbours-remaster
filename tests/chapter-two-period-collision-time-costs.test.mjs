@@ -65,7 +65,7 @@ test('the dated route table lists non-time interactions before time-consuming sc
   const orderedBefore = [
     ['75', '42'], ['74', '46'], ['55', '24'], ['69', '24'],
     ['83', '20'], ['68', '22'], ['72', '26'], ['77', '47'],
-    ['57', '53'], ['81', '21'], ['78', '12'], ['73', '37'], ['58', '44']
+    ['57', '53'], ['81', '21'], ['78', '12'], ['73', '37'], ['58', '44'], ['60', '65']
   ];
   for (const [first, later] of orderedBefore) {
     const firstIndex = indexOfScene(first);

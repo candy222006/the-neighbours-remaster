@@ -360,11 +360,6 @@ function countRoute(mode) {
 
   // The full-attendance route uses Isha's present version. The self-contained
   // Candy-only fallback remains available when she is unknown or absent.
-  const c222Fallback = scenes["22"].findIndex((line) => line.startsWith("**CANDY-ONLY FALLBACK"));
-  if (c222Fallback < 0) throw new Error("C2-22 Candy-only fallback not found.");
-  const c222FallbackWords = wordCount(scenes["22"].slice(c222Fallback).join("\n"));
-  scenes["22"] = scenes["22"].slice(0, c222Fallback);
-
   // C2-01's choice and its later C2-12 carry-forward are one matched decision.
   const c01Choice = branchGroup(scenes["01"], "MAJOR PLAYER CHOICE — C2-01", /^\d+\. \*\*/);
   const c01Carry = {
@@ -530,12 +525,11 @@ function countRoute(mode) {
     "C2-28 outcome — use exactly one path:",
     "Consent-method callback — use exactly one path",
     "Isha design-thinking callback — use exactly one path",
-    "C2-22 knowledge callback — use exactly one path",
+    "C2-49 notice-page callback — include only if Candy attended C2-49; otherwise omit this block",
     "C2-28 outcome callback — use exactly one path if Candy attended the Sunday review; otherwise omit this block:",
     "C2-01 choice callback — include only the matching resident-led outcome:",
     "Lead-resident dialogue — use only the first eligible resident in the established priority order:",
     "C2-43 wording callback — use exactly one path if Candy attended C2-43; otherwise omit this block:",
-    "Isha-present route — use only if Candy has met Isha and she is actually present at the noticeboard:",
     "C2-44 callback — use exactly one path",
     "C2-47 outcome callback — use exactly one path if Candy attended C2-47; otherwise omit this block:",
     "C2-48 callback — use exactly one path",
@@ -550,8 +544,6 @@ function countRoute(mode) {
     firstMeetingRecoveryWords: 0,
     householdMemoryCatalogues: 0,
     householdMemoryWords: 0,
-    c222PresenceFallbackBlocks: 1,
-    c222PresenceFallbackWords: c222FallbackWords,
     c279UnscheduledGroupBlocks: 1,
     c279UnscheduledGroupWords: scenes.__c279UnscheduledGroupWords,
     optionalArcCallbackBlocks: 0,
@@ -585,7 +577,6 @@ function countRoute(mode) {
 }
 const results = [];
 results.push({
-  ishaSpokeAtC222: true,
   shortest: countRoute("shortest"),
   representative: countRoute("representative"),
   longest: countRoute("longest")
@@ -600,7 +591,7 @@ console.log(JSON.stringify({
     "All three eligible residents are known/present at C2-01 and C2-12, so Ananya is the lead in both scenes under the priority rule.",
     "One branch selected at each of seven major choices; C2-01/C2-12, C2-28/C2-14, C2-43/C2-22, C2-47/C2-14 and C2-58/C2-26 callbacks are jointly optimised and matched.",
     "Representative uses the lower median-length branch within each matched choice group; it is not a typical-playthrough estimate.",
-    "The C2-12 household-memory callback catalogue and the C2-22 Candy-only presence fallback are excluded from the full-attendance route; C2-04/C2-13 optional material is not counted.",
+    "The C2-12 household-memory callback catalogue is excluded; C2-22 uses its scheduled Candy-only noticeboard route. C2-04/C2-13 optional material is not counted.",
     "C2-57 includes exactly one recorded prologue-motivation dialogue callback when that flag exists; if absent, the line is omitted.",
     "C2-80 is counted only on the full-attendance route where c2-kiran-repair-complete, C2-44, C2-20 or C2-21 has completed; if none of those prerequisites is present, C2-80 and its C2-14 callback are omitted.",
     "First-meeting recovery alternatives are excluded because this selected route assumes the relevant acquaintance flags were established in Chapter One or earlier required Chapter Two introduction scenes. C2-83 is included only because C2-61 and its photo-essay completion are already present in this all-entries-attended route.",

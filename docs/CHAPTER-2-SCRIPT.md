@@ -1645,7 +1645,7 @@ It is a small change, but it is mine. Nobody has asked me to unpack everything, 
 
 **Provisional window:** Thursday 25 June, afternoon.  
 **Location:** Existing noticeboard near the town square.  
-**Cast:** Isha only if Candy has already met her and she is present to check the draft; otherwise Candy reads it alone.  
+**Cast:** Candy alone. Isha is not scheduled at the noticeboard in this window.  
 **Mainline role:** Test whether someone who missed every earlier discussion can understand the current state without being given a false contact route or a history lesson. Integrate Devika's wording boundary as a written note, not an unscheduled appearance.
 
 A draft notice is pinned to the existing board at eye level. It has a large heading, a simple diagram and three short lines.
@@ -1669,66 +1669,6 @@ A short wording note from Devika is clipped beneath the draft. It says the wordi
 - **If Candy asked about a task-based arrangement:** A small note says that task-based help could be discussed only if residents later choose to organise voluntary help. It is not part of the current trial and does not assign anyone a task.
 
 If Candy missed C2-43, do not imply that he discussed the wording with Devika. The note remains understandable on its own and gives the page enough context to stand without that conversation.
-
-**Isha-present route — use only if Candy has met Isha and she is actually present at the noticeboard:**
-
-The first sentence sounds reasonable until I try to explain what it asks me to do. Does it mean not leaving things in the walking route? Does it mean every household has to take a turn? Does it mean someone who notices a loose paving stone is expected to repair it?
-
-Isha reads Devika's note aloud: the person who wrote a sentence may mean one thing, while the person arriving late can read three others into it. The notice should not turn a small request into an open-ended duty. It should explain what people can do, where a concern goes if a channel has been agreed, and what nobody has promised to do.
-
-**ISHA:** I can make the page clearer. I can't make the residents responsible for something they never agreed to.
-
-She turns the notice towards me.
-
-**ISHA:** Read it as if you have never heard anyone talk about the square.
-
-I understand that a temporary trial is being planned. I do not know where the marked route begins, who decided to move the bench, or how long the trial will last. I also do not know where I should take a concern if I have one.
-
-Isha watches me scan the page.
-
-**ISHA:** That's useful. The people who wrote it know the background. The person arriving late doesn't.
-
-She points to the diagram. It shows the bench and the route, but the arrow is small. The word *trial* is large enough to notice, though the review date is missing. She has left a blank line where a contact method might go, but the residents have not agreed who, if anyone, should receive comments.
-
-The note from Devika makes another problem visible. A sentence can look friendly and still assign work. The notice must not imply that every resident has accepted a maintenance rota, or that reporting a concern means following it until it is fixed.
-
-Isha asks what I notice first when I stand a few steps back. The heading is easy to read. The diagram is not. The small print is crowded at the bottom, where the review date and contact line are supposed to go.
-
-**ISHA:** I keep looking at it from here, where I know what it says. I need to see it from where somebody actually reads it.
-
-She takes a few steps back along the path and holds the page at about eye level. From there, the diagram loses detail. The route line is too thin, and the words beneath the heading look like one block.
-
-She explains that visual communication is not only making a page attractive. The reader needs to see what is temporary, what the route is and what remains undecided. A large heading can make a draft look official; a decorative border can make unfinished information feel settled.
-
-**ISHA:** If I make it look too final, people may think the decision is final. The design can accidentally say something the words don't.
-
-She asks what I notice first from the path. The heading is clear, but the route line is too thin and the contact box is empty.
-
-**CANDY:** The diagram should show where the bench is during the trial. And if there isn't a contact route yet, the page should say that instead of leaving a blank box.
-
-**ISHA:** Two real edits. I can make the route clearer. I can't invent the person who receives comments.
-
-She thickens the route line, moves *temporary* closer to the heading and removes the empty contact box. In its place, she writes that residents are still deciding how comments can be received. She also replaces the broad maintenance sentence with the narrower request to keep the walking route clear; Devika's note remains beside the draft so nobody mistakes a report for a repair promise.
-
-Isha prints the revised page in two sizes and pins the larger one to the board. From the path, the heading and temporary status are clear, but the route line fades where it crosses the bench. She thickens that section and moves its label to the side. The smaller version takes less room, but its route and status are harder to distinguish.
-
-**ISHA:** The page doesn't have to look elegant from here. It has to make sense to the person who sees it for five seconds.
-
-She chooses the larger version for the trial notice and keeps the smaller one in her folder as a reference. The choice is based on reading distance, not on which page looks more finished on the table.
-
-I ask whether she is happy with it now.
-
-**ISHA:** I'm happier with the reading order. The content still has questions. That's not a design failure.
-
-She could polish the page for another hour, but that would only make the wrong information harder to change. She leaves the review date awaiting confirmation and keeps the comment process honest rather than filling the space with a name or number that nobody has agreed to provide.
-
-She leaves the revised draft for the residents to review. She does not present it as a final notice or claim the contact method has been settled. Devika can check the wording later; the residents still own the decision about how they want to receive comments.
-
-**ISHA:** The page should help someone understand where things stand. It doesn't have to pretend every question has an answer.
-
-The person arriving late has not been asked to catch up on every conversation. They can understand that a temporary layout is planned for testing, what the proposed change is, and which details are still awaiting a decision.
-
-**CANDY-ONLY FALLBACK — use only if Isha is unknown or not present; skip the Isha-present route above:**
 
 The draft is pinned at eye level. I read the heading first: *Shared square — proposed temporary layout trial (Saturday 27 June).* The three points explain that the bench may be moved during the planned trial, the trial will test whether the marked walking route stays clear, and no permanent arrangement has been decided.
 
@@ -4204,7 +4144,7 @@ We walk a little way along the path before going our separate ways. She leaves t
 
 ## C2-60 — A page that belongs to her
 
-**Provisional window:** Saturday 27 June, morning.  
+**Provisional window:** Saturday 20 June, morning.  
 **Location:** Shetty home.  
 **Cast:** Isha; Candy; Deepa if present. Isha and Deepa are both scheduled at Shetty home on Saturday morning.  
 **Mainline role:** Give Isha a personal creative beat beyond the neighbourhood notice. She is a visual-communication student with her own coursework and preferences. Candy may offer an observation, but he does not become her editor or decide the final design.
@@ -4231,11 +4171,8 @@ She taps the second design. The dark shape is meant to be the roofline. The smal
 
 **ISHA:** Chennagide, but I know it isn't behaving.
 
-**C2-22 knowledge callback — use exactly one path:**
-- **If Candy and Isha actually spoke during C2-22:** Isha says the noticeboard exercise made her think about what a newcomer needs to understand quickly. This assignment is deliberately different: it is not giving instructions or explaining a neighbourhood decision.
-- **If Candy only read the notice while Isha was absent, or missed C2-22:** Isha simply explains the college brief and her three visual approaches. She does not claim a shared conversation.
-
-Do not use the callback merely because Candy visited the noticeboard; Isha must have been present and spoken with him.
+**C2-49 notice-page callback — include only if Candy attended C2-49; otherwise omit this block:**
+- If Candy and Isha discussed the page prototype in C2-49, she recalls how they tested what a newcomer would notice first. This assignment is deliberately different: it is not giving instructions or explaining a neighbourhood decision.
 
 **Deepa-present path — use only if Deepa is actually present:**
 
@@ -4338,7 +4275,7 @@ Before I leave, she turns the scrap sheet around so the roofline is upside down.
 
 She puts the sheet beneath her notebook instead of throwing it away.
 
-**Continuity:** This is Isha's independent college work, not a continuation of the neighbourhood notice. If C2-22 was seen, it may inform her thinking about first impressions, but the assignments remain distinct. Isha owns the design and final submission. No new deadline or academic outcome is fixed.
+**Continuity:** This is Isha's independent college work, not a continuation of the neighbourhood notice. If C2-49 was seen, it may inform her thinking about first impressions, but the assignments remain distinct. Isha owns the design and final submission. No new deadline or academic outcome is fixed.
 
 ## C2-61 — The town between showers
 
