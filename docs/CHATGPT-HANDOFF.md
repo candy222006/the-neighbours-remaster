@@ -28,6 +28,10 @@
 - Reassess Camera/Gallery/Shared labels and player value; do not imply physical camera capture or real file sharing.
 - Keep Phase 5 computer/games queued until combined Phase 4 acceptance passes.
 
+## Continuity reminders
+- Nikhil's introduction uses the existing `cafe-talked-to-nikhil` conversation flag; `visited-cafe` records location discovery only.
+- Sahana introduces herself by name in her first mainline pharmacy conversation; location discovery alone does not imply a prior introduction.
+
 ## Verification boundary
 - Browser CI includes desktop and narrow/touch viewport emulation; it is not a physical handset test.
 - No APK, Android WebView smoke test, human timed playthrough or full-campaign playtime claim is made.
