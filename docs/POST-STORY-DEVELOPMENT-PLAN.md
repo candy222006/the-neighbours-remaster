@@ -217,7 +217,7 @@ Before every substantial Avi- or Mira-owned task, follow [Research-Led Developme
 
 Each task PR must link its research brief or clearly state why the task qualifies for the tiny maintenance exception. Do not copy proprietary assets/code, assume a GitHub repository is open-source without a licence, add dependencies without a fit/maintenance/licence/performance review, or migrate engines without a separate approved proposal. Research is focused and time-boxed; it must lead to a decision and implementation, not become a new delay loop.
 
-**First research pass:** Phase 4 phone-ecosystem findings and the initial design/technology decision are recorded in [the research protocol](RESEARCH-LED-DEVELOPMENT-PROTOCOL.md#6-first-research-pass--phase-4-phone-ecosystem). Mira should read this before completing the Phase 4 audit. Each later Phase 5–9 task and each Refining/Polishing task requires its own task-specific research note; do not reuse the Phase 4 findings as a substitute.
+**First research pass:** the task-specific Phase 4 findings are recorded in [docs/research/PHASE-4-PHONE-ECOSYSTEM.md](research/PHASE-4-PHONE-ECOSYSTEM.md), alongside the general [Research-Led Development Protocol](RESEARCH-LED-DEVELOPMENT-PROTOCOL.md). Mira should read both before completing the Phase 4 audit. Each later Phase 5–9 task and each Refining/Polishing task requires its own task-specific research note; do not reuse the Phase 4 findings as a substitute.
 
 For each Mira-owned vertical slice:
 1. Refresh main, open PRs, branch heads and existing implementation.
