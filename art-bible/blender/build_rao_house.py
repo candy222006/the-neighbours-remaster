@@ -31,7 +31,8 @@ if os.path.exists(hdri_path):
     env=wn.new("ShaderNodeTexEnvironment")
     env.image=bpy.data.images.load(hdri_path,check_existing=True)
     texcoord=wn.new("ShaderNodeTexCoord")
-    wl.new(texcoord.outputs["Normal"],env.inputs["Vector"])
+    env.projection="EQUIRECTANGULAR"
+    wl.new(texcoord.outputs["Incoming"],env.inputs["Vector"])
     wl.new(env.outputs["Color"],bg.inputs["Color"])
     world["environment_source"]="Poly Haven — Overcast Soil (Pure Sky), 2K, CC0"
 else:
@@ -186,12 +187,11 @@ if os.path.exists(pachira_path):
         data_to.objects=[name for name in data_from.objects if name]
     root=bpy.data.objects.new("Poly Haven Pachira Aquatica 01 — scanned tree",None)
     scene.collection.objects.link(root)
-    root.location=(-13.2,2.5,0); root.scale=(.92,.92,.92)
+    root.location=(-12.0,-2.8,0); root.scale=(.86,.86,.86)
     for obj in data_to.objects:
         if obj:
             scene.collection.objects.link(obj)
             obj.parent=root
-            obj.matrix_parent_inverse=root.matrix_world.inverted()
     scene["vegetation_source"]="Poly Haven Pachira Aquatica 01 — Rico Cilliers / Rob Tuytel — CC0"
 else:
     beam("Fallback mango tree trunk",(-13,2,0),(-13.5,2,4.8),.36,bark)
