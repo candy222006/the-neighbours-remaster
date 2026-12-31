@@ -2,7 +2,7 @@
 
 ## Repository baseline
 - Repository: `candy222006/the-neighbours-remaster`.
-- Latest inspected main baseline: `e0d17bb3cf0e259156c59b2b8a3f2b45b2c700a6` (PR #428 title/loading asset fix).
+- Latest inspected main baseline before this deployment-hardening change: `58fbbc457b32cc3a1fb38b945d23b6284b80537e` (PR #429 documentation reconciliation).
 - Re-fetch main, open PRs and GitHub Actions before every new task; this file is a resume point, not a substitute for live status.
 
 ## Integrated story and canon
@@ -24,5 +24,5 @@
 - Asset-upload hold remains active. Do not inspect, review, generate, or integrate uploaded art until Candy explicitly lifts it.
 - Human timed playthrough and separate Kannada-fluency review are waived as acceptance blockers, but neither is claimed as performed.
 - No committed npm lockfile exists; CI currently uses `npm install`. Add a lockfile and switch to `npm ci` in a network-enabled dependency-hygiene pass.
-- The Pages deploy workflow currently builds independently of the full Verify workflow. Review whether deployment should also require story lint, asset validation, tests and production-bundle checks.
+- Pages deployment now runs story-graph lint, asset-manifest validation, the full automated test suite, the production build and production-bundle isolation check before publishing; both build and deploy jobs are restricted to `main`, including manual dispatch.
 - Keep the active handoff at 50 lines or fewer. Do not claim browser CI is Android acceptance.
