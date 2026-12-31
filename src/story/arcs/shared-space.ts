@@ -86,7 +86,9 @@ function privateTrialChoices(): CharacterArcChoice[] {
 function privateTrialText(flags: string[]): string {
   const priorVisit = has(flags, 'c2-shared-space-1-private')
     ? 'I was here for an earlier look at the square, but I kept my thoughts to myself. The arrangement now reflects work the residents have done independently; it is not a response to a suggestion I made.'
-    : 'I have not been part of the residents’ earlier discussion. I can see the temporary arrangement, but I do not know who proposed each detail or what was agreed.';
+    : has(flags, 'c2-shared-space-1-complete')
+      ? 'I was part of the first conversation, but none of the residents I know is here now. The residents have continued their own work since then. I can observe the temporary arrangement without claiming that this private choice changes their next step.'
+      : 'I missed the first conversation. The residents have continued their own discussion without me. I can observe the temporary arrangement, but I have not asked anyone to follow my private preference.';
   return [
     'The square is in ordinary use. The bench can still be moved, the route remains open, and the notice describes the arrangement as temporary.',
     priorVisit,

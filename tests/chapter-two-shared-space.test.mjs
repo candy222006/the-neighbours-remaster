@@ -112,6 +112,19 @@ test('the shared-space scene selects only a resident Candy has already met', asy
     choice.effects.some(effect => effect.flag === 'c2-shared-space-2-private') &&
     !choice.effects.some(effect => ['c2-trial-clear-path', 'c2-trial-shade', 'c2-trial-compare', 'c2-trial-observer'].includes(effect.flag))
   ));
+
+  const privateAfterResidentOpening = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', [
+    'c2-shared-space-1-complete', 'c2-participation-observed'
+  ], 3, []);
+  assert.ok(privateAfterResidentOpening);
+  assert.equal(privateAfterResidentOpening.character, 'candy');
+  assert.match(privateAfterResidentOpening.text, /I was part of the first conversation/);
+  assert.doesNotMatch(privateAfterResidentOpening.text, /I have not been part of the residents/);
+
+  const privateAfterMissedOpening = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', [], 3, []);
+  assert.ok(privateAfterMissedOpening);
+  assert.equal(privateAfterMissedOpening.character, 'candy');
+  assert.match(privateAfterMissedOpening.text, /I missed the first conversation/);
 });
 
 
