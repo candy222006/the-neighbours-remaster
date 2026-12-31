@@ -1,9 +1,23 @@
 # Current handoff — 31 December 2026
 
+## Mandatory research-first rule
+- Before each substantial task, research that exact task through mature/adult visual-novel design patterns, open-source implementations and relevant current technology.
+- Inspect our own implementation first; verify licences before code/asset reuse; compare choices against the existing TypeScript/browser/Android-WebView architecture.
+- Record what was learned, what to adopt/reject, recommendation, risks and tests before implementation. Link the brief in the task PR.
+- Initial Phase 4 phone-ecosystem findings: [task-specific research note](research/PHASE-4-PHONE-ECOSYSTEM.md), under the [research protocol](RESEARCH-LED-DEVELOPMENT-PROTOCOL.md). Each later task requires a new focused brief; no blanket engine migration or new dependency.
+
+## Current verified status — 31 December 2026
+- Last verified main after PR #432: `7119342548be09d9b5493bf0a4447f68628e692f`.
+- PR #432 is merged; its ordered production plan is controlling.
+- PR #433 research protocol and Phase 4 task note have passed both exact-head Verify runs, but remain open/unmerged at this checkpoint.
+- Mira has been directly instructed in PR #257 to finish the six-point Phase 4 acceptance matrix; no Mira-authored acceptance response has been recorded yet.
+- Chapters One and Two are integrated (#424 and #423). Old Chapter Two PR #283 and Chapter One PR #371 are closed without merging; their old handoff snapshots are historical.
+- PR #414 is a planning build awaiting owner device feedback, not the later Test APK gate. PR #153 audio work remains parked for Phase 8.
+
 ## Current production plan
 - Controlling plan: [Post-Story Development and Delivery Plan](POST-STORY-DEVELOPMENT-PLAN.md).
 - User-approved delivery order: Core Development → Refining & Enhancing → Polishing → Test APK → Final Android Compilation/Delivery.
-- Current main at plan creation: `b699041f43200177f1e6544c6f8d0091356c9601`; re-fetch before every task.
+- Plan creation baseline: `b699041f43200177f1e6544c6f8d0091356c9601`; latest verified main after #432: `7119342548be09d9b5493bf0a4447f68628e692f`. Re-fetch before every task.
 - Current active feature phase: Phase 4 phone ecosystem audit; Mira implements, Avi reviews exact-head evidence and retains merge authority.
 - Audio is explicitly planned in Phase 8 with animation, cinematics and environment presentation. Audio PR #153 remains parked until that phase.
 - Asset-upload hold remains active. Do not inspect, generate, review or integrate held artwork until Candy lifts it.
