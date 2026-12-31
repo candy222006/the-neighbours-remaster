@@ -841,12 +841,13 @@ test('C2-41 is a presence-gated optional Sunday alternative with accurate first-
   assert.equal(arc.getC241OptionalEvent('SUNDAY', 'MORNING', 'shetty-home', [], 2, base), null);
 });
 
-test('the integrated resolver exposes C2-41 before the optional Deepa callback without changing the C2-28 afternoon route', async () => {
-  const arcs = await loadModuleGraph('src/story/arcs/index.ts');
-  const flags = [];
-  const event = arcs.getCharacterArcEvent('SUNDAY', 'MORNING', 'shetty-home', flags, relationships, 3);
-  assert.equal(event?.id, 'c2-41-path-to-stop');
-  assert.equal(event?.character, 'kabir-shetty');
+test('C2-41 is a separate optional daily story activity and does not pre-empt resident callbacks', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const index = await readFile(new URL('../src/story/arcs/index.ts', import.meta.url), 'utf8');
+  assert.match(main, /import \{ getC228MainlineEvent, getC241OptionalEvent \} from '\.\/story\/arcs\/shared-space'/);
+  assert.match(main, /getC241OptionalEvent\(\s*day,\s*period,\s*state\.world\.locationId,\s*state\.flags,\s*state\.world\.week,\s*localPeople\.filter\(person => person\.status === 'around'\)\.map\(person => person\.id\)\s*\)/);
+  assert.match(main, /An optional household visit with Deepa and Kabir/);
+  assert.doesNotMatch(index, /getC241OptionalEvent/);
 
   const shared = await loadModule('src/story/arcs/shared-space.ts');
   const afternoon = shared.getC228MainlineEvent(
@@ -855,4 +856,41 @@ test('the integrated resolver exposes C2-41 before the optional Deepa callback w
   assert.ok(afternoon);
   assert.match(afternoon.text, /I spent the morning with Deepa and Kabir/);
   assert.match(afternoon.text, /does not prove anything about the real square/);
+});
+
+test('C2-12 remains reachable after Candy misses C2-01 and uses an honest independent-progress recap', async () => {
+  const arc = await loadModule('src/story/arcs/shared-space.ts');
+  const recovered = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', ['met-ananya'], 3);
+  assert.ok(recovered);
+  assert.equal(recovered.id, 'c2-shared-space-trial');
+  assert.equal(recovered.completeFlag, 'c2-shared-space-2-complete');
+  assert.match(recovered.text, /I missed the first conversation/);
+  assert.doesNotMatch(recovered.text, /since our first conversation/);
+  assert.equal(recovered.choices.length, 4);
+
+  const observed = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', [
+    'met-ananya', 'c2-shared-space-1-complete', 'c2-participation-observed'
+  ], 3);
+  assert.match(observed.text, /continued without assigning me a role/);
+});
+
+test('C2-12 uses a self-contained conversation when exactly one known resident is present', async () => {
+  const arc = await loadModule('src/story/arcs/shared-space.ts');
+  const solo = sharedEvent(
+    arc, 'SATURDAY', 'AFTERNOON', 'square',
+    ['met-ananya', 'c2-shared-space-1-complete'], 3, ['ananya', 'meera', 'devika']
+  );
+  assert.ok(solo);
+  assert.match(solo.text, /The resident keeps the bench position/);
+  assert.doesNotMatch(solo.text, /The lead asks everyone/);
+  assert.doesNotMatch(solo.text, /Someone asks whether the bench can stay/);
+  assert.match(solo.choices[3].response, /The resident keeps the bench position separate from the noticeboard cover/);
+  assert.doesNotMatch(solo.choices[3].response, /The residents keep the bench position/);
+
+  const group = sharedEvent(
+    arc, 'SATURDAY', 'AFTERNOON', 'square',
+    ['met-ananya', 'met-meera', 'met-devika', 'c2-shared-space-1-complete'], 3
+  );
+  assert.match(group.text, /The residents who are here keep the bench position/);
+  assert.match(group.choices[3].response, /The residents keep the bench position separate from the noticeboard cover/);
 });

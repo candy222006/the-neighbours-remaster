@@ -208,7 +208,11 @@ function trialText(flags: string[], presentCharacters: string[]): string {
       ? 'The chalk marks are still visible from the first conversation. The bench has been moved just enough to test the walking line, and nobody has fixed anything permanently.'
       : has(flags, 'c2-participation-listened')
         ? 'The residents have kept the notes from the first conversation. The practical concerns are written in the words people used, not rewritten as a design brief.'
-        : 'The residents have continued the discussion since our first conversation. A few small changes have been tried, and the square looks a little different from last week.';
+        : has(flags, 'c2-participation-observed')
+        ? 'The residents have continued without assigning me a role. I am seeing the arrangement now, not claiming to have shaped it.'
+        : has(flags, 'c2-shared-space-1-complete')
+          ? 'The residents have continued the discussion since our first conversation. A few small changes have been tried, and the square looks a little different from last week.'
+          : 'I missed the first conversation. The temporary arrangement reflects the residents’ own discussion and observations; I did not communicate a preference or take part in that decision.';
 
   const observations = [
     has(flags, 'met-ananya') && presentCharacters.includes('ananya') ? 'Ananya checks the distance between the bench and the path, then steps back to see it from the entrance.' : '',
@@ -270,9 +274,11 @@ function trialText(flags: string[], presentCharacters: string[]): string {
     ? 'Someone asks whether the bench can stay where it is. Another resident says the path is easier to pass. A third points out that the noticeboard still needs a cover when the rain comes sideways. The arrangement is useful because it can still change.'
     : 'The present resident considers the bench, the walking route and the noticeboard as separate questions. The arrangement is useful because it can still change.';
 
-  const reviewConversation = eligibleCount > 0
-    ? 'The present resident keeps the bench position, the walking route and the noticeboard cover as separate questions. The lead asks everyone to distinguish what they saw from what they think should happen next. The observations do not cancel one another: the bench was easier to reach closer to the tree, the wider route mattered more when it was occupied, and the shade had moved by a later visit. The next useful step is to keep the arrangement temporary and check the route when the bench is occupied. The noticeboard cover can be considered separately. Nobody needs to create a committee, collect a fee or promise a weekly shift before the residents know whether the arrangement works.'
-    : '';
+  const reviewConversation = eligibleCount >= 2
+    ? 'The residents who are here keep the bench position, the walking route and the noticeboard cover as separate questions. The lead asks everyone to distinguish what they saw from what they think should happen next. The observations do not cancel one another: the bench was easier to reach closer to the tree, the wider route mattered more when it was occupied, and the shade had moved by a later visit. The next useful step is to keep the arrangement temporary and check the route when the bench is occupied. The noticeboard cover can be considered separately. Nobody needs to create a committee, collect a fee or promise a weekly shift before the residents know whether the arrangement works.'
+    : eligibleCount === 1
+      ? 'The resident keeps the bench position, the walking route and the noticeboard cover as separate questions. She distinguishes what she has seen from what she would like to examine next. The next useful step is to keep the arrangement temporary and check the route when the bench is occupied. The noticeboard cover can be considered separately; neither question needs a committee, fee or weekly shift.'
+      : '';
 
   return callback + ' ' + observations + ' ' + sharedResidentDialogue(flags, 'trial', presentCharacters) + ' ' + residentFollowThrough + ' ' + householdNotes + ' ' +
     discussionContext + ' ' + reviewConversation + ' ' + leadLine[lead];
@@ -304,6 +310,8 @@ function trialOutcomeAftermath(choiceIndex: 0 | 1 | 2 | 3, flags: string[], pres
   const lines = residents.map(resident => byResident[resident][choiceIndex]);
   if (choiceIndex === 3 && residents.length >= 2) {
     lines.push('The residents keep the bench position separate from the noticeboard cover. They may differ about which question should be answered first, but they can review the route and shade separately. The next step remains theirs; my choice not to direct it is not treated as a problem.');
+  } else if (choiceIndex === 3) {
+    lines.push('The resident keeps the bench position separate from the noticeboard cover and leaves the next step open without treating my choice as a decision for anyone else.');
   } else if (choiceIndex === 2) {
     lines.push('The same route can be compared in ordinary use at different periods. A missed day is not a failed test, and nobody has to rearrange a routine to produce a perfect record.');
   } else if (choiceIndex === 1) {
@@ -614,7 +622,7 @@ export function getSharedSpaceArcEvent(
   if (day !== 'SATURDAY' || period !== 'AFTERNOON' || locationId !== 'square') return null;
   const lead = leadFor(flags, presentCharacters);
 
-  if (!has(flags, 'c2-shared-space-1-complete')) {
+  if (!has(flags, 'c2-shared-space-1-complete') && week < 3) {
     if (week < 2) return null;
     return lead
       ? {
