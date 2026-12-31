@@ -5,10 +5,19 @@ import ts from 'typescript';
 
 async function loadModule(path) {
   const source = await readFile(new URL(path, import.meta.url), 'utf8');
-  const javascript = ts.transpileModule(source, {
-    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
-  }).outputText;
-  return import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  const result = ts.transpileModule(source, {
+    fileName: path,
+    reportDiagnostics: true,
+    compilerOptions: {
+      module: ts.ModuleKind.ESNext,
+      target: ts.ScriptTarget.ES2022,
+      verbatimModuleSyntax: false,
+      isolatedModules: true
+    }
+  });
+  const errors = (result.diagnostics ?? []).filter(item => item.category === ts.DiagnosticCategory.Error);
+  assert.deepEqual(errors.map(item => ts.flattenDiagnosticMessageText(item.messageText, '\n')), []);
+  return import('data:text/javascript;base64,' + Buffer.from(result.outputText).toString('base64'));
 }
 
 const known = (familiarity = 1) => ({ 'kavitha-nayak': { familiarity } });
