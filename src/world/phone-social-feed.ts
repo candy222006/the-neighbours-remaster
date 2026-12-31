@@ -391,7 +391,7 @@ export function createPlayerSocialFeedPost(
     period,
     sequence
   };
-  return [...flags.filter(flag => !flag.startsWith(PLAYER_POST_PREFIX)), PLAYER_POST_PREFIX + JSON.stringify(post)];
+  return [...flags, PLAYER_POST_PREFIX + JSON.stringify(post)];
 }
 
 /** Remove one of the player's own local updates without affecting authored resident posts. */
