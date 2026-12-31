@@ -37,7 +37,8 @@ function conditionalSentences(value: string, residents: EligibleResident[]): str
       if (!match) return sentence;
       const id = residentId(match[1]);
       if (!id || !residents.includes(id)) return '';
-      return sentence.replace(/^If (?:Ananya|Meera|Devika|Kiran|Deepa) (?:is|are) (?:also )?(?:known(?: to Candy)? and )?present,\s*/i, '');
+      const visible = sentence.replace(/^If (?:Ananya|Meera|Devika|Kiran|Deepa) (?:is|are) (?:also )?(?:known(?: to Candy)? and )?present,\s*/i, '');
+      return visible.charAt(0).toUpperCase() + visible.slice(1);
     })
     .filter(Boolean)
     .join(' ');
@@ -86,7 +87,7 @@ function buildText(flags: string[], residents: EligibleResident[]): string {
   out.push(p[14], p[15], p[16], p[17], p[18]);
   if (residents.length) {
     out.push(attended
-      ? p[20].split('\n')[0].replace(/^- \*\*If Candy attended C2-28:\*\*\s*/, '')
+      ? p[20].split('\n')[0].replace(/^(?:- )?\*\*If Candy attended C2-28:\*\*\s*/, '')
       : 'I ask what they have noticed about the temporary arrangement since the trial began. The present resident or residents describe its current use without referring to a review I missed or claiming that a C2-28 outcome was selected.');
     out.push(p[21]);
     if (hasResident('ananya')) out.push(conditionalSentences(p[22], residents), p[23]);
