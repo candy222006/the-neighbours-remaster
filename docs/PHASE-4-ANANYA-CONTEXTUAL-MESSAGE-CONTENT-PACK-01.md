@@ -1,7 +1,7 @@
 # Phase 4 — Ananya C2-46 Private-Message Content Pack 01
 
 **Owner:** Avi — authored content and narrative consequences  
-**Technical owner:** Mira — runtime integration, state, UI, persistence and tests  
+**Technical owner:** Avi — end-to-end runtime integration, state, UI, persistence and tests  
 **Date:** 31 December 2026  
 **Baseline:** `fffc57e7ec9a69819b5ae68f47085cc056a8a38a`  
 **Status:** One text-only candidate for the existing Ananya Private thread. Not integrated into runtime.
@@ -61,7 +61,7 @@ Both responses converge on the same established state: the client owns the room 
 - **Continuity:** C2-46 leaves the lamp/corner question open. The message preserves that uncertainty instead of resolving it off-screen.
 - **No scene duplication:** the conversation does not retell the entire C2-46 scene or repeat its separate discussion about Candy's own room.
 
-## 5. Integration notes for Mira
+## 5. Integration notes
 
 If accepted, add one data record to `src/world/phone-authored-content.ts` and include it in `AUTHORED_PHONE_CONVERSATIONS`:
 
@@ -73,7 +73,7 @@ If accepted, add one data record to `src/world/phone-authored-content.ts` and in
 
 Preserve the existing Meera conversation unchanged. Reuse the current conversation resolver, Private thread, unread badge, Alerts deep-link and active-save-slot retention. Do not add a new schema, contact, thread, state prefix, relationship effect, journal entry or notification type.
 
-The content is not integrated until Mira completes runtime implementation and exact-head verification.
+The content is not integrated until Avi completes runtime implementation and exact-head verification.
 
 ## 6. Explicit non-goals
 
