@@ -100,12 +100,22 @@ test('private family and neighbour threads expose local composers without adding
   assert.match(main, /appendPlayerPhoneComposer\(card, thread\.id, thread\.name\)/);
   assert.match(main, /appendPlayerPhoneMessages\(card, character\)/);
   assert.match(main, /appendPlayerPhoneMessages\(card, thread\.id\)/);
-  assert.match(main, /This note does not create an automatic reply or story effect/);
+  assert.match(main, /It is not delivered to the recipient and does not create a reply or story effect/);
   assert.match(main, /createPlayerPhoneMessage\(state\.flags, recipientId, recipientName/);
   assert.match(main, /label\.htmlFor = draft\.id/);
   assert.match(main, /state\.history\.push\(mode === 'comment'/);
 });
 
+
+test('private and group free-text composers are explicitly local notes, not delivered chat', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /Save a private note for ' \+ recipientName/);
+  assert.match(main, /Write a private note…/);
+  assert.match(main, /send\.textContent = mode === 'comment' \? 'POST COMMENT' : 'SAVE NOTE'/);
+  assert.match(main, /send\.textContent = 'SAVE NOTE'/);
+  assert.match(main, /It is not delivered to the recipient/);
+  assert.match(main, /It is not delivered to neighbours/);
+});
 
 test('player comments stay attached to their original social post', async () => {
   const outbox = await loadModule('../src/world/phone-outbox.ts');
