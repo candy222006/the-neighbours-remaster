@@ -1,7 +1,7 @@
 # Phase 4 Phone Ecosystem — Revised Acceptance Matrix
 
 **Updated:** 31 December 2026  
-**Integrated main:** `e10b649f6d7ea82ebc0a341068b5605a03333849`  
+**Integrated runtime baseline:** `297c8a6630b22c3c90ef4d7ebb6e86a0d21534bb`  
 **Controlling references:** `docs/POST-STORY-DEVELOPMENT-PLAN.md`, `docs/DEVICE-ECOSYSTEM-PLAYER-VALUE-AUDIT-2026-12-31.md`, `docs/RESEARCH-LED-DEVELOPMENT-PROTOCOL.md`.
 
 This matrix distinguishes integrated features, verified evidence and remaining product gaps. A passing PR workflow is not evidence that an unmerged feature is present in the game. Browser emulation is not physical-device acceptance.
@@ -19,12 +19,13 @@ This matrix distinguishes integrated features, verified evidence and remaining p
 
 ## 2. Exact verification record
 
-- **Integrated main:** `e10b649f6d7ea82ebc0a341068b5605a03333849`.
+- **Integrated runtime baseline:** `297c8a6630b22c3c90ef4d7ebb6e86a0d21534bb`.
 - **PR #458 — existing C2-72 incoming Appa call:** exact-head Verify #52999164388 passed 1,212/1,212 automated tests and 40/40 desktop/narrow browser tests; post-merge Main Verify #52999644097 and Pages deploy #52999644192 passed.
 - **PR #461 — profile test loader:** exact-head Verify #53002092081 passed 1,215/1,215 automated tests and 40/40 browser tests; post-merge Main Verify #53002730111 and Pages deploy #53002730104 passed.
-- **PR #460 — social profiles and player feed:** merged as `64097719ad6ddb7aab277b91be8d4e27b04d0c2c` (merge commit `e10b649f6d7ea82ebc0a341068b5605a03333849`). Exact-head Verify #53004180033 passed 1,219/1,219 automated tests and 42/42 desktop/narrow browser tests; post-merge Main Verify #53004694652 and Pages deploy #53004694689 passed.
-- The earlier outgoing-call slice #457 and Meera messaging slice #454 are integrated; their exact-head and post-merge verification records remain on their PRs.
-- Current candidate branch: `avi/phase4-calendar-and-camera-acceptance-2026-12-31`. It adds browser acceptance for the existing invitation → My Plans → phone calendar → exact due alert path and clarifies Camera's illustrated-memory/no-device-camera boundary. It is not yet merged.
+- **PR #460 — social profiles and player feed:** exact-head Verify #53004180033 passed 1,219/1,219 automated tests and 42/42 desktop/narrow browser tests; post-merge Main Verify #53004694652 and Pages deploy #53004694689 passed.
+- **PR #462 — calendar/camera acceptance:** merged as `297c8a6630b22c3c90ef4d7ebb6e86a0d21534bb`. Exact-head Verify #53005882043 passed 1,219/1,219 automated tests and 46/46 desktop/narrow browser tests; post-merge Main Verify #53006451825 and Pages deploy #53006451856 passed.
+- The outgoing-call slice #457 and Meera messaging slice #454 are integrated; their exact-head and post-merge verification records remain on their PRs.
+- The current combined Verify covers the integrated call, messaging, social, reminder, calendar, Camera/Gallery and local handoff test suites. It does not claim physical Android WebView or offline browser-reload acceptance.
 
 ## 3. Integrated acceptance criteria
 
