@@ -159,3 +159,16 @@ The live implementation has one supported call entry path: the player chooses an
 - **Not included:** incoming/ringing/answer/decline/missed states, live AV, notifications for calls, new call dialogue, audio, assets, dependencies or Android packaging. These require real authored triggers or later approved scope.
 
 The implementation is a reusable interaction shell for the four already-authored family choices, not four new story calls. Acceptance is exercised with unit/state-retention tests and desktop plus narrow/touch browser flows for resume, hang-up, response completion and one-time Recent Calls history.
+
+## 10. Incoming-call vertical slice — existing C2-72 Appa call (31 December 2026)
+
+The source audit found one already-authored incoming family call: `getChapterTwoAppaCallEvent` (C2-72). It is available only at the existing Thursday-evening home window, uses the existing `c2-72-appa-call-heard` and `c2-72-complete` outcomes, and already has the `c2-72-missed` outcome when the player leaves the window. This is sufficient to exercise one real incoming-call lifecycle without inventing a new event or schedule.
+
+- The Calls app exposes the existing event as **INCOMING CALL · APPA** only while the original resolver says it is available. The existing daily-life entry routes to the same call.
+- Opening it stores a save-slot-scoped incoming session. The player may answer or decline; decline reuses the existing `c2-72-missed` flag and creates no completed-call history.
+- Answering opens the existing authored story text. Closing the panel preserves the ringing/connected/response-selected state for resumption from Calls.
+- HANG UP before completion uses the existing missed outcome. If the original time window expires, the existing automatic missed-call path also clears the active session.
+- Completing the existing story choice applies its existing flags and journal entry. Recent Calls derives the one completed record from the existing journal title **A call from Appa**.
+- No dialogue, story event, schedule, character, relationship effect, notification, audio, asset, dependency or save-schema version is added. The technical session flag remains `phone-call-session:v1:`; its decoder remains backward-compatible with the outgoing sessions already written by the previous slice.
+
+This is one existing incoming story call, not a general NPC call scheduler or simulated live phone network.
