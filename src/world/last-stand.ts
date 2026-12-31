@@ -135,7 +135,7 @@ export function stepBattle(state:BattleState,input:BattleInput,deltaSeconds:numb
     bot.vx=(bot.x-oldX)/Math.max(dt,.0001);bot.vy=(bot.y-oldY)/Math.max(dt,.0001);
     bot.angle=Math.atan2(target.y-bot.y,target.x-bot.x);
     bot.cooldown-=dt;
-    if(bot.reloadTimer===0&&td<560&&(bot.ammo??0)>0&&bot.cooldown<=0){
+    if((bot.reloadTimer??0)===0&&td<560&&(bot.ammo??0)>0&&bot.cooldown<=0){
       const travel=td/(bot.weapon==='rifle'?480:430);
       const leadX=target.x+(target.vx??0)*travel*.55;
       const leadY=target.y+(target.vy??0)*travel*.55;
