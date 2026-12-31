@@ -113,6 +113,11 @@ function openingText(flags: string[], presentCharacters: string[]): string {
       : ''
   ].filter(Boolean).join(' ');
 
+  const allThreePresent = ['ananya', 'meera', 'devika'].every(id => has(flags, 'met-' + id) && presentCharacters.includes(id));
+  const weatherBeat = allThreePresent
+    ? 'A gust catches the corner of Ananya’s sketchbook. Meera reaches out to stop the page folding over while Devika presses the folder against the breeze. Ananya says the wind is trying to make the drawing less final. Meera says it may be the only thing allowed to change the page today. Devika replies that if they keep holding it open, they might have to agree on something before the paper escapes. Ananya laughs and says she is not accepting a deadline from the weather. Meera lets go once the page lies flat; Devika releases the folder. The moment is brief and familiar, and nobody asks me to decide anything.'
+    : '';
+
   const leadLine: Record<SharedSpaceLead, string> = {
     ananya: '“I have sketched a few ways to arrange the bench, but I want to understand how people actually use the path before I settle on anything.”',
     meera: '“People keep pausing under the tree, then shifting when someone comes through with a bicycle. We should look at how the space is used, not just how it photographs.”',
@@ -128,8 +133,27 @@ function openingText(flags: string[], presentCharacters: string[]): string {
     : 'The resident turns towards me and asks what I have noticed. I am invited to offer an observation, not appointed to settle the question.';
 
   return 'The square is busy this afternoon. A child is balancing a paper cup on the low wall. Someone has left a folded newspaper on the bench, and one corner of the noticeboard is lifting in the breeze. ' +
-    observations + ' ' + sharedResidentDialogue(flags, 'opening', presentCharacters) + ' ' +
+    observations + ' ' + weatherBeat + ' ' + sharedResidentDialogue(flags, 'opening', presentCharacters) + ' ' +
     discussionContext + ' ' + leadLine[lead] + ' ' + invitationContext;
+}
+
+function openingAftermath(presentCharacters: string[]): string {
+  const residents = presentCharacters.filter((id): id is SharedSpaceLead => ['ananya', 'meera', 'devika'].includes(id));
+  if (residents.length >= 2) {
+    const lines = [
+      'The residents who are here agree that the alternatives should stay clear and that the square should be observed at more than one hour. That agreement belongs only to the people present; it does not stand in for anyone absent.',
+      ...(residents.includes('ananya') ? ['Ananya turns the sketch towards the others and draws a second line beside the bench. She keeps it as a possibility, not a recommendation.'] : []),
+      ...(residents.includes('meera') ? ['Meera points out that the drawing cannot show how people adjust when someone is already sitting there. She can document the space without treating a photograph as a resident’s opinion.'] : []),
+      ...(residents.includes('devika') ? ['Devika makes a note distinguishing a concern from a decision. Both observations can be recorded without treating either as a final answer.'] : []),
+      'Nobody assigns me a task. The people who are here continue comparing what they can observe before making their own decisions.'
+    ];
+    return lines.join(' ');
+  }
+  const resident = residents[0];
+  if (resident === 'ananya') return 'Ananya returns to her sketch and keeps the second bench position as a possibility, not a recommendation. She does not ask me to confirm the next step.';
+  if (resident === 'meera') return 'Meera looks from the photograph to the path and notes that another hour would give her a different view. She does not ask me to take a side.';
+  if (resident === 'devika') return 'Devika records the concern as an open question rather than an agreed rule. She leaves the next step with the residents.';
+  return '';
 }
 
 function openingChoices(lead: SharedSpaceLead, flags: string[], presentCharacters: string[]): CharacterArcChoice[] {
@@ -151,9 +175,13 @@ function openingChoices(lead: SharedSpaceLead, flags: string[], presentCharacter
     ]
   };
   const availableResidents = eligibleResidents(flags, presentCharacters);
-  const responseFor = (choiceIndex: 0 | 1 | 2): string => availableResidents
-    .map(resident => availableResidents.length > 1 ? `${speakerFor(resident)}: ${responses[resident][choiceIndex]}` : responses[resident][choiceIndex])
-    .join('\n\n');
+  const aftermath = openingAftermath(presentCharacters);
+  const responseFor = (choiceIndex: 0 | 1 | 2): string => [
+    availableResidents
+      .map(resident => availableResidents.length > 1 ? `${speakerFor(resident)}: ${responses[resident][choiceIndex]}` : responses[resident][choiceIndex])
+      .join('\n\n'),
+    aftermath
+  ].filter(Boolean).join('\n\n');
   return [
     {
       label: 'Ask what people find inconvenient when they actually use the space.',
@@ -186,6 +214,18 @@ function trialText(flags: string[], presentCharacters: string[]): string {
     has(flags, 'met-ananya') && presentCharacters.includes('ananya') ? 'Ananya checks the distance between the bench and the path, then steps back to see it from the entrance.' : '',
     has(flags, 'met-meera') && presentCharacters.includes('meera') ? 'Meera compares the empty-space photographs from the previous week and points out where people naturally pause.' : '',
     has(flags, 'met-devika') && presentCharacters.includes('devika') ? 'Devika has a short draft ready, but she does not read it aloud unless someone asks.' : ''
+  ].filter(Boolean).join(' ');
+
+  const residentFollowThrough = [
+    has(flags, 'met-ananya') && presentCharacters.includes('ananya')
+      ? 'Ananya places the two drawings beside each other. She points to the route line and the space where someone might stand before sitting down. “The drawings were never meant to predict every movement. They show the trade-off clearly enough for the residents to decide what they want to test again.” She adds that if the bench moves, the turn should be checked while somebody is sitting there; an empty bench makes every route look wider.'
+      : '',
+    has(flags, 'met-meera') && presentCharacters.includes('meera')
+      ? 'Meera looks at the photographs on her camera. She has not included faces or framed anyone as an example. The pictures show the bench, the path and the changing shade. “A photograph can help people remember where something was, but it cannot tell them whether a person felt comfortable passing through.”'
+      : '',
+    has(flags, 'met-devika') && presentCharacters.includes('devika')
+      ? 'Devika turns the temporary notice towards the group. It says the layout is still being tested and that residents can raise a concern without accepting a permanent duty. “We can record what we decided to try. We should not write that everyone has agreed to maintain it indefinitely.”'
+      : ''
   ].filter(Boolean).join(' ');
 
   const householdNotes = [
@@ -230,8 +270,49 @@ function trialText(flags: string[], presentCharacters: string[]): string {
     ? 'Someone asks whether the bench can stay where it is. Another resident says the path is easier to pass. A third points out that the noticeboard still needs a cover when the rain comes sideways. The arrangement is useful because it can still change.'
     : 'The present resident considers the bench, the walking route and the noticeboard as separate questions. The arrangement is useful because it can still change.';
 
-  return callback + ' ' + observations + ' ' + sharedResidentDialogue(flags, 'trial', presentCharacters) + ' ' + householdNotes + ' ' +
-    discussionContext + ' ' + leadLine[lead];
+  const reviewConversation = eligibleCount > 0
+    ? 'The present resident keeps the bench position, the walking route and the noticeboard cover as separate questions. The lead asks everyone to distinguish what they saw from what they think should happen next. The observations do not cancel one another: the bench was easier to reach closer to the tree, the wider route mattered more when it was occupied, and the shade had moved by a later visit. The next useful step is to keep the arrangement temporary and check the route when the bench is occupied. The noticeboard cover can be considered separately. Nobody needs to create a committee, collect a fee or promise a weekly shift before the residents know whether the arrangement works.'
+    : '';
+
+  return callback + ' ' + observations + ' ' + sharedResidentDialogue(flags, 'trial', presentCharacters) + ' ' + residentFollowThrough + ' ' + householdNotes + ' ' +
+    discussionContext + ' ' + reviewConversation + ' ' + leadLine[lead];
+}
+
+function trialOutcomeAftermath(choiceIndex: 0 | 1 | 2 | 3, presentCharacters: string[]): string {
+  const residents = presentCharacters.filter((id): id is SharedSpaceLead => ['ananya', 'meera', 'devika'].includes(id));
+  if (residents.length === 0) return '';
+  const byResident: Record<SharedSpaceLead, [string, string, string, string]> = {
+    ananya: [
+      'Ananya returns to the chalk line and adjusts the bench just enough to preserve the wider turn. She checks the approach from the entrance and walks the route herself rather than judging the drawing from beside the bench.',
+      'Ananya marks the walking edge around the shaded bench and checks the turn from the entrance. She leaves enough room for someone to pass without asking the person sitting there to move every time.',
+      'Ananya keeps both sketches and marks the two positions as alternatives rather than moving the bench back and forth without a reason.',
+      'Ananya keeps the two layout sketches without asking anyone to choose immediately.'
+    ],
+    meera: [
+      'Meera offers to photograph the layout from the same entrance point after the check. She keeps the camera on the arrangement and avoids treating a passer-by as proof that the route works.',
+      'Meera points out that the shade will move during the day. One comfortable hour cannot prove the position works at every hour, so the same seat can be compared later.',
+      'Meera says the comparison will only be useful if the photographs are taken from the same viewpoints; otherwise a change in angle could look like a change in the layout.',
+      'Meera can record the different views without making a photograph stand in for a resident’s opinion.'
+    ],
+    devika: [
+      'Devika notes that the clear route is the priority for this part of the trial, without turning one temporary position into a permanent measurement.',
+      'Devika records that the shaded sitting place is being retained during the trial, without promising that it will remain comfortable in every season.',
+      'Devika adds the time and position to the notes without promising that someone will inspect the square every day.',
+      'Devika records the residents’ own next step rather than adding my preference to the note.'
+    ]
+  };
+  const lines = residents.map(resident => byResident[resident][choiceIndex]);
+  if (choiceIndex === 3 && residents.length >= 2) {
+    lines.push('The residents keep the bench position separate from the noticeboard cover. They may differ about which question should be answered first, but they can review the route and shade separately. The next step remains theirs; my choice not to direct it is not treated as a problem.');
+  } else if (choiceIndex === 2) {
+    lines.push('The same route can be compared in ordinary use at different periods. A missed day is not a failed test, and nobody has to rearrange a routine to produce a perfect record.');
+  } else if (choiceIndex === 1) {
+    lines.push('The arrangement remains open to review, with the route question separate from the shade question.');
+  } else {
+    lines.push('The next step is a temporary review of the route while the bench is occupied. Nobody is asked to watch it continuously.');
+  }
+  lines.push('The selected response is not binding. The layout remains temporary, the noticeboard cover remains a separate question, and I am not asked to maintain the chalk marks, check the bench or collect comments.');
+  return lines.join(' ');
 }
 
 function trialChoices(lead: SharedSpaceLead, flags: string[], presentCharacters: string[]): CharacterArcChoice[] {
@@ -256,9 +337,12 @@ function trialChoices(lead: SharedSpaceLead, flags: string[], presentCharacters:
     ]
   };
   const availableResidents = eligibleResidents(flags, presentCharacters);
-  const responseFor = (choiceIndex: 0 | 1 | 2 | 3): string => availableResidents
-    .map(resident => availableResidents.length > 1 ? `${speakerFor(resident)}: ${responses[resident][choiceIndex]}` : responses[resident][choiceIndex])
-    .join('\n\n');
+  const responseFor = (choiceIndex: 0 | 1 | 2 | 3): string => [
+    availableResidents
+      .map(resident => availableResidents.length > 1 ? `${speakerFor(resident)}: ${responses[resident][choiceIndex]}` : responses[resident][choiceIndex])
+      .join('\n\n'),
+    trialOutcomeAftermath(choiceIndex, presentCharacters)
+  ].filter(Boolean).join('\n\n');
   return [
     {
       label: 'Keep the clear path as the first priority.',
