@@ -127,7 +127,7 @@ const activities: Record<string, PersonalActivityEvent> = {
       },
       {
         label: 'Call Arjun.',
-        response: 'He asks whether the old gate is still giving you trouble. You tell him it sticks unless you lift it a little as you pull it shut. He laughs, says he was hoping it might have improved with age, then asks whether you have started finding your way around the lane without having to think about every turn. You tell him you're getting used to the familiar bits and noticing the rest. He says that's how it happens: first you remember the places, then you start having your own small reasons to go back to them. He is between work things and doesn't keep you long. Before ending the call, he reminds you to send a picture if you find something worth showing him. You tell him you'll try to get one that isn't blurry. He says that would already be an improvement.',
+        response: `He asks whether the old gate is still giving you trouble. You tell him it sticks unless you lift it a little as you pull it shut. He laughs, says he was hoping it might have improved with age, then asks whether you have started finding your way around the lane without having to think about every turn. You tell him you're getting used to the familiar bits and noticing the rest. He says that's how it happens: first you remember the places, then you start having your own small reasons to go back to them. He is between work things and doesn't keep you long. Before ending the call, he reminds you to send a picture if you find something worth showing him. You tell him you'll try to get one that isn't blurry. He says that would already be an improvement.`,
         flag: 'personal-call-arjun'
       }
     ]
