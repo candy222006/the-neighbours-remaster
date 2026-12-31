@@ -10,14 +10,22 @@ This block supersedes older dated status snapshots and earlier phase orders belo
 - **Phase 4:** active/reopened. Candy's 31 December product-value review withdrew the earlier no-code acceptance as a product-completion decision. The six-area matrix and exact-main CI runs remain valid evidence for the narrow checks they performed, but did not establish genuinely useful two-way messaging, a full social platform or meaningful call experiences. Read `docs/DEVICE-ECOSYSTEM-PLAYER-VALUE-AUDIT-2026-12-31.md`.
 - **Phase 5:** queued; do not start until Phase 4 is accepted against revised player-facing criteria. Computer currently has four local websites/nine pages, a local mailbox with three generic starter messages, checkbox-heavy Projects/Work, basic productivity tools and three game experiences. It has no social-media platform or YouTube-like video platform/site.
 - **Paused proposal:** the Last Stand career-record task in `docs/research/PHASE-5-LAST-STAND-CAREER-RECORDS.md` is deferred. Do not implement it as the next task without a new explicit handoff after the phone/computer priority review.
-- **Immediate assignment:** refresh current main and PR #257; produce a revised Phase 4 acceptance matrix that verifies player-facing message delivery/response, social-feed interactions, call experience, plan/calendar integration, persistence and real UI flows. Do not treat a local outgoing outbox as delivered NPC messaging.
-- **Research-first rule:** follow `docs/RESEARCH-LED-DEVELOPMENT-PROTOCOL.md`. Each substantial phone/computer task needs its own research brief before implementation. Do not use the Phase 4 or paused Last Stand research as blanket approval.
+- **Immediate assignment:** read the research update and complete the revised Phase 4 acceptance matrix on current main. The research update is on main through PR #433: read `docs/RESEARCH-LED-DEVELOPMENT-PROTOCOL.md`, `docs/research/PHASE-4-PHONE-ECOSYSTEM.md` (including its 31 Dec supplementary section), and the #436 player-value audit. The direct instruction and acceptance criteria are in PR #257's 31 Dec comment. Do not treat a local outgoing outbox as delivered NPC messaging.
+- **Research-first rule:** follow `docs/RESEARCH-LED-DEVELOPMENT-PROTOCOL.md`. Each substantial phone/computer task needs its own research brief before implementation. The Phase 4 ecosystem research is background, not blanket approval; use the new `docs/research/PHASE-4-AUTHORED-PHONE-CONTENT.md` for the authored-content work and require Mira's separate implementation brief for each technical slice.
 - **Ownership:** Mira owns gameplay/technical implementation, app state, persistence and tests. Avi owns authored NPC messages/replies/posts/call dialogue and narrative consequences, plus environment-art, cinematic and soundscape direction. Coordinate asynchronously through PR #257; Candy does not need to relay routine messages.
-- **Story status:** Chapters One and Two are integrated through merged PRs #424 and #423. Do not start Chapter Three or edit narrative content without new Candy-approved scope.
+- **Story status:** Chapters One and Two are integrated through merged PRs #424 and #423. No new chapter is authorized. Avi's current narrative task is the bounded, text-only phone content pack in `docs/PHASE-4-AUTHORED-PHONE-CONTENT-PACK-01.md`; it adds callbacks to existing scenes only and does not create new major choices.
 - **Audio:** explicitly belongs to Phase 8 with animation/cinematics. PR #153 remains parked; inspect its base/diff/dependencies only when Phase 8 is reached.
 - **Artwork:** Candy's asset-upload hold remains active. Do not inspect, generate, source, review or integrate held artwork until Candy explicitly lifts it.
 - **Android:** PR #414 is a planning-build candidate, not the Test APK or final delivery gate. No final APK/device acceptance is claimed.
 - **Tooling debt:** no committed npm lockfile was present at the last audit; schedule lockfile/`npm ci` work for a network-enabled dependency-hygiene pass, not as a reason to interrupt the current feature task.
+
+## Current Candy-authorized technical execution — 31 December 2026
+
+### Research and content handoff correction
+- PR #433's research update is merged into current main. Mira was directly notified in PR #257 comment [#8252597759](https://github.com/candy222006/the-neighbours-remaster/pull/257#issuecomment-8252597759) to read the mandatory protocol, Phase 4 research note and #436 product-value audit before proceeding.
+- Avi's authored content research brief: `docs/research/PHASE-4-AUTHORED-PHONE-CONTENT.md`.
+- Avi's first candidate content pack: `docs/PHASE-4-AUTHORED-PHONE-CONTENT-PACK-01.md`.
+- This is text-only and does not touch runtime code, new chapter beats, held artwork or audio. Mira must map all content to actual current-main IDs/conditions before implementation.
 
 ## Current Candy-authorized technical execution — 30 December 2026
 
