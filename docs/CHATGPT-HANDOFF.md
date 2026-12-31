@@ -1,4 +1,4 @@
-# Current handoff — 31 December 2026
+# Current handoff — 1 January 2027
 
 ## Governing rules
 - Source of truth: `candy222006/the-neighbours-remaster`; refresh main, PRs and Actions before each task.
@@ -40,3 +40,12 @@
 - New plan: `docs/ART-ASSET-PRODUCTION-PLAN.md`. Audit existing repository art first; prioritise environments, especially the grandparents' house and connected spaces; then expand character/social content.
 - Free-tier quotas, watermark rules and commercial rights are variable. Do not promise fixed allowances or require paid services. Verify provider terms at time of use; check every external asset's individual licence.
 - Generated or sourced candidates remain unapproved until Candy explicitly approves them. Keep candidates out of runtime `public/` until approved and optimised.
+
+
+## Landscape title foundation — 1 January 2027
+- Candy confirmed Realme P4 Pro as the primary physical-device target. Keep landscape as canonical; browser CI is not a physical-device test.
+- PR task branch: `avi/landscape-title-screen-foundation`, based on main `cb11a12c34872ae1dcb6687bcfa996ded3356fdb`.
+- Added responsive landscape title-screen composition, safe-area-aware bottom note and short-landscape layout rules in `src/style.css`. Existing start/load/settings/credits controls and save logic are unchanged.
+- Added a grandparents' house visual exploration to `art-bible/environment-reference/grandparents-house-title-candidate.svg`. It is an unapproved concept only and is deliberately excluded from runtime `public/`; no canon or runtime environment art is approved by this pass.
+- The existing loading screen remains the boot entry and existing animated logo/coastal loading artwork are retained. No new loading behaviour or Android wrapper was introduced.
+- Next: run exact-head Verify; review the title composition on desktop/narrow landscape browser emulation. Realme P4 Pro physical verification remains pending until an Android wrapper exists. Environment candidate needs Candy's visual approval before any runtime promotion.

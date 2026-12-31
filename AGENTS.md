@@ -29,7 +29,7 @@ If any document conflicts with current code or another document, do not silently
 - Preserve established character ages, relationships, household details, story continuity and the user's approved canon. Do not invent a replacement canon to make implementation easier.
 - The six principal neighbourhood homes are exactly: the paternal grandparents' existing home, Ananya's, Devika's, Meera's, the Shetty family's and the Nayak family's. Candy lives in his paternal grandparents' property; he does not own it.
 - Isha Shetty and Tara Nayak are friendship-only in the current build. Do not add romance routes/flags for them.
-- Respect the asset-upload hold: do not inspect, modify, generate, review or integrate the user's uploaded art until the user explicitly confirms the upload batch is complete and lifts the hold.
+- Asset-upload hold was explicitly lifted by Candy on 31 December 2026. Character reference images are available; no dedicated environment/location library has been supplied. Preserve uploaded references and treat all new generated/sourced artwork as review-only until Candy explicitly approves it.
 - Android packaging/release is the final milestone. Do not start APK packaging during current gameplay/system work.
 
 ## Working and collaboration rules

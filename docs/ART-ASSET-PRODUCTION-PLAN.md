@@ -90,3 +90,9 @@ Approval is explicit and separate from technical readiness. Do not place review-
 - No arbitrary stock/asset-pack collage.
 - No audio work before Phase 8.
 - No Android packaging as part of this asset-planning slice.
+
+
+## Title-screen exploration — 1 January 2027
+- The first grandparents' house title illustration is stored as an Art Bible review candidate at `art-bible/environment-reference/grandparents-house-title-candidate.svg`.
+- It is not approved, is not part of the runtime asset manifest and must not be treated as final architectural canon.
+- The title-screen layout work uses the existing coastal title artwork until an environment candidate is reviewed and approved. A final cinematic menu background still requires a higher-fidelity environment asset aligned with the approved grandparents' home design.
