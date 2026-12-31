@@ -44,6 +44,14 @@ export const COMPUTER_WEBSITES: ComputerWebsite[] = [
     pageIds: ['learn-digital-safety', 'learn-budgeting']
   },
   {
+    id: 'townline-social',
+    name: 'Townline',
+    address: 'townline.local',
+    category: 'SOCIAL',
+    description: 'A small neighbourhood network for updates, conversations and the people you know.',
+    pageIds: ['townline-feed']
+  },
+  {
     id: 'frame-by-frame',
     name: 'Frame by Frame',
     address: 'framebyframe.local',
@@ -102,6 +110,13 @@ export const COMPUTER_WEB_PAGES: ComputerWebPage[] = [
     body: 'Start by writing down the money you expect to receive during the month. List essential expenses first, such as food, transport and household needs. Then note flexible spending and any amount you want to set aside.\n\nA budget is a plan, not a punishment. Review it after a week and adjust the estimates when real costs differ. Small, consistent notes are more useful than a complicated spreadsheet you never open.',
     keywords: ['budget', 'money', 'finance', 'planning', 'saving'],
     relatedPageIds: ['learn-digital-safety']
+  },
+  {
+    id: 'townline-feed', siteId: 'townline-social', title: 'Townline — neighbourhood updates',
+    category: 'SOCIAL NETWORK', teaser: 'Updates and conversations from people around the neighbourhood.',
+    body: 'Townline is a local social space for residents to share small updates, keep up with familiar faces and take part in conversations at their own pace. Posts appear when their story context becomes known; the site does not invent activity from people the player has not met.\n\nYour own updates are saved in this game slot and are visible across the phone and computer. They are not delivered to residents, and they do not trigger automatic replies or relationship changes. Likes, comments and read state are shared between both devices. Townline works offline as part of the neighbourhood computer.',
+    keywords: ['social', 'townline', 'neighbourhood', 'posts', 'profiles', 'updates', 'people', 'comments'],
+    relatedPageIds: ['notice-community', 'frame-composition']
   },
   {
     id: 'frame-composition', siteId: 'frame-by-frame', title: 'A simple guide to composition',

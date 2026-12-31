@@ -7517,6 +7517,10 @@ function appendComputerWebPageCard(container: HTMLElement, pageId: string): void
 function renderComputerWebsite(container: HTMLElement, siteId: string): void {
   const site = getComputerWebsite(siteId);
   if (!site) return;
+  if (siteId === 'townline-social') {
+    renderComputerSocialSite(container);
+    return;
+  }
   container.innerHTML = '';
   const heading = document.createElement('h3');
   heading.textContent = site.name;
@@ -7532,7 +7536,366 @@ function renderComputerWebsite(container: HTMLElement, siteId: string): void {
   for (const pageId of site.pageIds) appendComputerWebPageCard(container, pageId);
 }
 
+
+function renderComputerSocialSite(container: HTMLElement): void {
+  container.innerHTML = '';
+  const heading = document.createElement('h3');
+  heading.textContent = 'Townline';
+  const address = document.createElement('small');
+  address.textContent = '⌁ townline.local · NEIGHBOURHOOD NETWORK';
+  const intro = document.createElement('p');
+  intro.textContent = 'Updates from people you know, with the same posts, profiles and saved activity as the phone.';
+  const back = document.createElement('button');
+  back.type = 'button';
+  back.textContent = 'BACK TO WEB HOME';
+  back.addEventListener('click', () => renderComputerBrowser(container));
+  container.append(heading, address, intro, back);
+
+  const availableLegacy = neighbourhoodPosts.filter(post => state.flags.includes(post.requiresFlag));
+  const availableAuthored = getPublishedSocialFeedPosts(state.flags);
+  const playerPosts = getPlayerSocialFeedPosts(state.flags);
+  let markedSeen = false;
+  for (const post of [...availableLegacy, ...availableAuthored]) {
+    const seenFlag = 'phone-feed-seen:' + post.id;
+    if (!state.flags.includes(seenFlag)) {
+      state.flags.push(seenFlag);
+      markedSeen = true;
+    }
+  }
+  if (markedSeen) save(true);
+
+  const toolbar = document.createElement('div');
+  toolbar.className = 'computer-social-toolbar';
+  const search = document.createElement('input');
+  search.type = 'search';
+  search.placeholder = 'Search posts and people…';
+  search.setAttribute('aria-label', 'Search Townline posts and people');
+  const people = document.createElement('button');
+  people.type = 'button';
+  people.textContent = 'PEOPLE';
+  people.addEventListener('click', () => renderComputerSocialDirectory(container));
+  const ownProfile = document.createElement('button');
+  ownProfile.type = 'button';
+  ownProfile.textContent = 'YOUR PROFILE';
+  ownProfile.addEventListener('click', () => renderComputerSocialProfile(container, PLAYER_SOCIAL_PROFILE_ID));
+  toolbar.append(search, people, ownProfile);
+  container.append(toolbar);
+
+  const composer = document.createElement('form');
+  composer.className = 'computer-social-composer';
+  const composerLabel = document.createElement('label');
+  composerLabel.textContent = 'SHARE A SMALL UPDATE';
+  const composerInput = document.createElement('textarea');
+  composerInput.maxLength = 240;
+  composerInput.rows = 2;
+  composerInput.placeholder = 'A small thing you noticed today…';
+  composerInput.setAttribute('aria-label', 'Write a Townline update');
+  const composerNote = document.createElement('small');
+  composerNote.textContent = 'Saved only in this game slot. Residents do not receive these updates or reply automatically.';
+  const composerSubmit = document.createElement('button');
+  composerSubmit.type = 'submit';
+  composerSubmit.textContent = 'POST UPDATE';
+  composer.addEventListener('submit', event => {
+    event.preventDefault();
+    const nextFlags = createPlayerSocialFeedPost(state.flags, composerInput.value, state.world.dayIndex, currentPhoneReminderPeriod());
+    if (!nextFlags) {
+      toast('Write a short update of up to 240 characters. Your local feed can hold 20 updates.');
+      return;
+    }
+    state.flags = nextFlags;
+    state.history.push('Townline — saved a personal update to the shared local feed.');
+    recordJournalEntry('people', 'Your Townline feed', 'You saved a personal update to the shared local feed.');
+    save(true);
+    renderComputerSocialSite(container);
+    toast('Update saved to Townline and your phone.');
+  });
+  composer.append(composerLabel, composerInput, composerNote, composerSubmit);
+  container.append(composer);
+
+  const feed = document.createElement('div');
+  feed.className = 'computer-social-feed';
+  const cards: HTMLElement[] = [];
+  const addPost = (post: {
+    id: string; authorId: string; authorName: string; role: string; body: string; stamp: string;
+    authored?: boolean; playerOwned?: boolean;
+  }): void => {
+    const card = document.createElement('article');
+    card.className = 'computer-content-card computer-social-post';
+    card.dataset.computerSocialPost = post.id;
+    const searchText = [post.authorName, post.role, post.body].join(' ').toLocaleLowerCase();
+    card.dataset.searchText = searchText;
+    const postHeader = document.createElement('header');
+    postHeader.className = 'computer-social-post-header';
+    const author = document.createElement('button');
+    author.type = 'button';
+    author.className = 'computer-social-author';
+    author.textContent = post.authorName;
+    author.addEventListener('click', () => renderComputerSocialProfile(container, post.authorId));
+    const stamp = document.createElement('small');
+    stamp.textContent = post.stamp;
+    postHeader.append(author, stamp);
+    const role = document.createElement('small');
+    role.textContent = post.role;
+    const body = document.createElement('p');
+    body.textContent = post.body;
+    card.append(postHeader, role, body);
+
+    if (post.playerOwned) {
+      const local = document.createElement('small');
+      local.className = 'computer-social-local-note';
+      local.textContent = 'LOCAL TO THIS SAVE · SHARED WITH YOUR PHONE';
+      const remove = document.createElement('button');
+      remove.type = 'button';
+      remove.textContent = 'DELETE POST';
+      remove.addEventListener('click', () => {
+        state.flags = removePlayerSocialFeedPost(state.flags, post.id);
+        save(true);
+        renderComputerSocialSite(container);
+      });
+      card.append(local, remove);
+    } else {
+      const likeFlag = 'phone-liked:' + post.id;
+      const like = document.createElement('button');
+      like.type = 'button';
+      like.className = 'computer-social-like';
+      const refreshLike = (): void => {
+        const liked = state.flags.includes(likeFlag);
+        like.textContent = liked ? '♥ LIKED' : '♡ LIKE';
+        like.setAttribute('aria-pressed', String(liked));
+      };
+      refreshLike();
+      like.addEventListener('click', () => {
+        if (state.flags.includes(likeFlag)) state.flags = state.flags.filter(flag => flag !== likeFlag);
+        else {
+          state.flags.push(likeFlag);
+          state.history.push('Townline — liked ' + post.authorName + '’s post.');
+          recordJournalEntry('people', 'Townline', 'You liked a post by ' + post.authorName + '.');
+        }
+        save(true);
+        renderComputerSocialSite(container);
+      });
+      card.append(like);
+
+      if (post.authored) {
+        const authoredPost = availableAuthored.find(item => item.id === post.id);
+        const visibleComments = authoredPost ? getVisibleSocialFeedComments(authoredPost, state.flags, state.relationships) : [];
+        if (visibleComments.length) {
+          const comments = document.createElement('div');
+          comments.className = 'computer-social-comments';
+          const commentsHeading = document.createElement('small');
+          commentsHeading.textContent = 'NEIGHBOUR COMMENTS';
+          comments.append(commentsHeading);
+          for (const comment of visibleComments) {
+            const item = document.createElement('article');
+            item.className = 'computer-social-comment';
+            const commentAuthor = document.createElement('strong');
+            commentAuthor.textContent = comment.authorName;
+            const commentBody = document.createElement('p');
+            commentBody.textContent = comment.body;
+            item.append(commentAuthor, commentBody);
+            comments.append(item);
+          }
+          card.append(comments);
+        }
+      }
+      const recipientId = 'social-post-' + post.id;
+      for (const message of getPlayerPhoneMessages(state.flags, recipientId)) {
+        const item = document.createElement('article');
+        item.className = 'computer-social-comment is-player-comment';
+        const commentAuthor = document.createElement('strong');
+        commentAuthor.textContent = 'You · ' + WORLD_DAYS[message.dayIndex % WORLD_DAYS.length] + ' · ' + message.period;
+        const commentBody = document.createElement('p');
+        commentBody.textContent = message.body;
+        item.append(commentAuthor, commentBody);
+        card.append(item);
+      }
+      const commentForm = document.createElement('form');
+      commentForm.className = 'computer-social-comment-form';
+      const commentInput = document.createElement('textarea');
+      commentInput.maxLength = PLAYER_PHONE_MESSAGE_MAX_LENGTH;
+      commentInput.rows = 2;
+      commentInput.placeholder = 'Write a local comment…';
+      commentInput.setAttribute('aria-label', 'Comment on ' + post.authorName + '’s post');
+      const commentSubmit = document.createElement('button');
+      commentSubmit.type = 'submit';
+      commentSubmit.textContent = 'POST COMMENT';
+      commentForm.addEventListener('submit', event => {
+        event.preventDefault();
+        const result = createPlayerPhoneMessage(state.flags, recipientId, post.authorName, commentInput.value, getObjectiveDayIndex(), currentPhoneReminderPeriod());
+        if (!result) {
+          toast('Your comment is empty or too long.');
+          return;
+        }
+        state.flags = result.flags;
+        state.history.push('Townline — commented on ' + post.authorName + '’s post.');
+        recordJournalEntry('people', 'Comment on ' + post.authorName + '’s Townline post', result.message.body);
+        save(true);
+        renderComputerSocialSite(container);
+        toast('Comment saved to Townline and your phone.');
+      });
+      commentForm.append(commentInput, commentSubmit);
+      card.append(commentForm);
+    }
+    cards.push(card);
+    feed.append(card);
+  };
+
+  for (const post of playerPosts) {
+    addPost({
+      id: post.id, authorId: PLAYER_SOCIAL_PROFILE_ID, authorName: 'You',
+      role: 'YOUR UPDATE · LOCAL TO THIS SAVE',
+      stamp: formatWorldDate(getWorldDate({ ...state.world, dayIndex: post.dayIndex }), false).toUpperCase() + ' · ' + post.period,
+      body: post.body, playerOwned: true
+    });
+  }
+  for (const post of availableAuthored) {
+    const stamp = getSocialFeedPublicationStamp(state.flags, post.id);
+    addPost({
+      id: post.id, authorId: post.authorId, authorName: post.authorName, role: post.role,
+      stamp: stamp ? formatWorldDate(getWorldDate({ ...state.world, dayIndex: stamp.dayIndex }), false).toUpperCase() + ' · ' + stamp.period : 'NEIGHBOURHOOD FEED',
+      body: post.body, authored: true
+    });
+  }
+  for (const post of availableLegacy) {
+    const profileId = getPhoneSocialProfileIdByName(post.author) ?? '';
+    addPost({
+      id: post.id, authorId: profileId, authorName: post.author, role: post.role,
+      stamp: post.day, body: post.body
+    });
+  }
+  if (!cards.length) {
+    const empty = document.createElement('p');
+    empty.className = 'phone-empty';
+    empty.textContent = 'No neighbourhood updates are available yet. As you meet residents, their posts appear here.';
+    feed.append(empty);
+  }
+  search.addEventListener('input', () => {
+    const query = search.value.trim().toLocaleLowerCase();
+    for (const card of cards) card.hidden = !!query && !(card.dataset.searchText ?? '').includes(query);
+  });
+  container.append(feed);
+  const footer = document.createElement('p');
+  footer.className = 'computer-social-footnote';
+  footer.textContent = 'Townline is an offline story space. Resident posts follow what you have learned in the story; your own updates and comments stay local to this save.';
+  container.append(footer);
+}
+
+function renderComputerSocialDirectory(container: HTMLElement): void {
+  container.innerHTML = '';
+  const back = document.createElement('button');
+  back.type = 'button';
+  back.textContent = 'BACK TO TOWNLINE';
+  back.addEventListener('click', () => renderComputerSocialSite(container));
+  const heading = document.createElement('h3');
+  heading.textContent = 'People on Townline';
+  const directory = document.createElement('div');
+  directory.className = 'computer-social-directory';
+  const ids = new Set<string>();
+  for (const post of getPublishedSocialFeedPosts(state.flags)) {
+    ids.add(post.authorId);
+    for (const comment of getVisibleSocialFeedComments(post, state.flags, state.relationships)) ids.add(comment.authorId);
+  }
+  for (const post of neighbourhoodPosts.filter(item => state.flags.includes(item.requiresFlag))) {
+    const id = getPhoneSocialProfileIdByName(post.author);
+    if (id) ids.add(id);
+  }
+  for (const id of PHONE_SOCIAL_PROFILES.map(profile => profile.id).filter(profileId => ids.has(profileId))) {
+    const profile = getPhoneSocialProfile(id);
+    if (!profile) continue;
+    const button = document.createElement('button');
+    button.type = 'button';
+    const name = document.createElement('strong');
+    name.textContent = profile.name;
+    const role = document.createElement('small');
+    role.textContent = profile.role;
+    button.append(name, role);
+    button.addEventListener('click', () => renderComputerSocialProfile(container, id));
+    directory.append(button);
+  }
+  const player = document.createElement('button');
+  player.type = 'button';
+  const playerName = document.createElement('strong');
+  playerName.textContent = 'Your profile';
+  const playerRole = document.createElement('small');
+  playerRole.textContent = 'Your saved updates';
+  player.append(playerName, playerRole);
+  player.addEventListener('click', () => renderComputerSocialProfile(container, PLAYER_SOCIAL_PROFILE_ID));
+  directory.append(player);
+  container.append(back, heading, directory);
+}
+
+function renderComputerSocialProfile(container: HTMLElement, profileId: string): void {
+  const profile = getPhoneSocialProfile(profileId);
+  if (!profile) {
+    toast('That Townline profile is not available.');
+    renderComputerSocialSite(container);
+    return;
+  }
+  container.innerHTML = '';
+  const back = document.createElement('button');
+  back.type = 'button';
+  back.textContent = 'BACK TO TOWNLINE';
+  back.addEventListener('click', () => renderComputerSocialSite(container));
+  const heading = document.createElement('h3');
+  heading.textContent = profile.name;
+  const role = document.createElement('small');
+  role.textContent = profile.role;
+  const bio = document.createElement('p');
+  bio.textContent = profile.bio;
+  const privacy = document.createElement('p');
+  privacy.className = 'computer-social-footnote';
+  privacy.textContent = profileId === PLAYER_SOCIAL_PROFILE_ID
+    ? 'Your updates are local to this save and are not delivered to neighbours.'
+    : 'This profile shows only authored posts already available in your story.';
+  container.append(back, heading, role, bio, privacy);
+  const posts: Array<{ id: string; body: string; stamp: string; role: string; playerOwned?: boolean }> = [];
+  if (profileId === PLAYER_SOCIAL_PROFILE_ID) {
+    for (const post of getPlayerSocialFeedPosts(state.flags)) {
+      posts.push({ id: post.id, body: post.body, role: 'YOUR UPDATE · LOCAL TO THIS SAVE', stamp: formatWorldDate(getWorldDate({ ...state.world, dayIndex: post.dayIndex }), false).toUpperCase() + ' · ' + post.period, playerOwned: true });
+    }
+  } else {
+    for (const post of neighbourhoodPosts.filter(item => state.flags.includes(item.requiresFlag) && getPhoneSocialProfileIdByName(item.author) === profileId)) {
+      posts.push({ id: post.id, body: post.body, role: post.role, stamp: post.day });
+    }
+    for (const post of getPublishedSocialFeedPosts(state.flags).filter(item => item.authorId === profileId)) {
+      const stamp = getSocialFeedPublicationStamp(state.flags, post.id);
+      posts.push({ id: post.id, body: post.body, role: post.role, stamp: stamp ? formatWorldDate(getWorldDate({ ...state.world, dayIndex: stamp.dayIndex }), false).toUpperCase() + ' · ' + stamp.period : 'NEIGHBOURHOOD FEED' });
+    }
+  }
+  if (!posts.length) {
+    const empty = document.createElement('p');
+    empty.className = 'phone-empty';
+    empty.textContent = profileId === PLAYER_SOCIAL_PROFILE_ID ? 'You have not shared an update in this save yet.' : 'No posts from this neighbour are visible yet.';
+    container.append(empty);
+  }
+  for (const post of posts) {
+    const card = document.createElement('article');
+    card.className = 'computer-content-card computer-social-profile-post';
+    const meta = document.createElement('small');
+    meta.textContent = post.role + ' · ' + post.stamp;
+    const body = document.createElement('p');
+    body.textContent = post.body;
+    card.append(meta, body);
+    if (post.playerOwned) {
+      const remove = document.createElement('button');
+      remove.type = 'button';
+      remove.textContent = 'DELETE POST';
+      remove.addEventListener('click', () => {
+        state.flags = removePlayerSocialFeedPost(state.flags, post.id);
+        save(true);
+        renderComputerSocialProfile(container, profileId);
+      });
+      card.append(remove);
+    }
+    container.append(card);
+  }
+}
+
 function renderComputerWebPage(container: HTMLElement, pageId: string): void {
+  if (pageId === 'townline-feed') {
+    renderComputerSocialSite(container);
+    return;
+  }
   const page = getComputerWebPage(pageId);
   if (!page) return;
   const site = getComputerWebsite(page.siteId);

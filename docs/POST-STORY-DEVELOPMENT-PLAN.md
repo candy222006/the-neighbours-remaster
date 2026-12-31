@@ -91,7 +91,9 @@ The integrated phone systems and their save/notification/browser contracts are c
 ### Phase 5 — Computer and substantial games
 **Status: unblocked; next production phase.**
 
-The computer is a useful prototype, not a finished everyday desktop. It has an icon-grid launcher, Workspace, Projects, Work, Browser, Files, Notes, Notebooks, Spreadsheets, Email, Learning, Harbour Days and Arcade. The browser is four fictional local sites/nine static pages; email is a local mailbox with three generic starter messages and no NPC delivery; Projects/Work are largely checkbox-based; no full social-media or YouTube-like video platform exists. See [Phone and Computer — Player-Value Audit](DEVICE-ECOSYSTEM-PLAYER-VALUE-AUDIT-2026-12-31.md).
+**Current bounded slice — PR #466 (unmerged):** Townline, a computer social website using the phone's existing social-feed/profile/save state. The proposed site is offline, exposes only story-eligible resident posts and keeps player posts/comments local to the active save. It is not a second feed backend. The YouTube-like platform remains a separate later slice pending an approved media plan; the Last Stand career-record slice remains deferred.
+
+The computer is a useful prototype, not a finished everyday desktop. It has an icon-grid launcher, Workspace, Projects, Work, Browser, Files, Notes, Notebooks, Spreadsheets, Email, Learning, Harbour Days and Arcade. Before PR #466, the browser had four fictional local sites/nine static pages; the unmerged Townline slice adds a fifth site that reuses the phone's social state. Email is a local mailbox with three generic starter messages and no NPC delivery; Projects/Work are largely checkbox-based; no YouTube-like video platform exists. See [Phone and Computer — Player-Value Audit](DEVICE-ECOSYSTEM-PLAYER-VALUE-AUDIT-2026-12-31.md).
 
 Required work:
 1. Begin with a fresh source-backed audit of current main and existing app modules so no already-integrated work is duplicated.
