@@ -43,7 +43,7 @@ test('Chapter Two runtime story sources contain no Kannada-script text', async (
 
 test('Chapter Two follow-through does not expose author-only instructions or switch out of first person', async () => {
   const source = await readFile(new URL('../src/story/chapter-two-shared-space-followthrough.ts', import.meta.url), 'utf8');
-  assert.match(source, /p\\[20\\]\\.split\\('\\\\n'\\)\\[0\\]/,
+  assert.match(source, /p\[20\]\.split\('\\n'\)\[0\]/,
     'the attended C2-66 path must select only its player-facing question, not the missed-path instruction');
   assert.doesNotMatch(source, /Candy is not asked to collect observations|Nobody asks Candy to choose between them|Candy will be around the square again|Candy says that sounds easier|Nobody asks Candy to approve the wording/,
     'runtime narration must address Candy in first person');
