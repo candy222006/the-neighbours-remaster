@@ -1,9 +1,7 @@
 # Android WebView smoke-test checklist
-
-**Status: prepared, not executed.** The repository currently has no Capacitor/Android wrapper. This checklist becomes executable only after an authorised Android integration branch creates the wrapper and a debug/release APK.
+**Status: prepared, not executed.** The native landscape WebView wrapper and debug APK workflow are part of the repository. A successful CI artifact proves that the APK assembled; it does not prove installation, rendering or lifecycle behaviour on a physical device.
 
 ## Test identity
-
 Record before testing:
 - Repository commit SHA and APK version/build number.
 - Device or emulator model.
@@ -12,7 +10,6 @@ Record before testing:
 - Tester, date, pass/fail, issue links and evidence paths.
 
 ## Required smoke tests
-
 | Area | Procedure | Pass condition |
 |---|---|---|
 | Install / launch | Install a clean build and launch from the Android launcher. | App opens without a blank screen, crash or browser chrome. |
@@ -29,7 +26,6 @@ Record before testing:
 | Repeated launch | Force-stop and relaunch after saving in story and free-roam modes. | Correct slot and latest committed state are restored. |
 
 ## Release gate
-
 - [ ] Every row above has a recorded result.
 - [ ] All critical/high-severity defects are fixed and retested.
 - [ ] Save-slot and migration tests pass on the exact APK build.
@@ -37,4 +33,4 @@ Record before testing:
 - [ ] APK SHA/build identity matches the tested commit.
 - [ ] Device/emulator evidence is attached to the release PR.
 
-A successful GitHub Actions browser build is not an Android smoke test. Do not mark Android delivery complete until an APK is installed and the checklist passes on an Android emulator or physical device.
+A successful GitHub Actions APK build is not an Android smoke test. Do not mark Android delivery complete until an APK is installed and the checklist passes on an Android emulator or physical device.
