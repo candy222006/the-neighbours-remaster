@@ -13,7 +13,7 @@ test('Calendar and Alerts badges count active plans scheduled for today', () => 
   assert.match(counts, /getScheduledObjectivesForDay\(OBJECTIVES, todayIndex, dayContext\)/);
   assert.match(counts, /getObjectiveStatus\(plan, dayContext\) === 'active'/);
   assert.match(counts, /calendar: reminders \+ plansToday/);
-  assert.match(counts, /notifications: messages \+ privateThreads \+ familyCheckIns \+ posts \+ reminders \+ plansToday/);
+  assert.match(counts, /notifications: messages \+ privateThreads \+ familyCheckIns \+ authoredPrivateMessages \+ posts \+ reminders \+ plansToday/);
 });
 
 test('Alerts list uses the same active scheduled-plan source of truth as its badge', () => {
