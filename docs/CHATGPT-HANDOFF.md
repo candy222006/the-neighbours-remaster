@@ -69,3 +69,5 @@
 - Official Ren'Py references were consulted. The game remains on Vite + TypeScript + DOM/CSS + Anime.js; no engine migration.
 - This is a design contract only. Runtime gesture/UX implementation and physical Realme P4 Pro acceptance are still pending. Browser viewport emulation must not be described as physical-device testing.
 - Mira's bounded-work-package proposal on PR #257 (31 Dec 2026) is adopted: one clear outcome, end-to-end bounded implementation and exact-head verification, one concise handoff, no repeated micro-approvals or PR fragmentation, and stop only at genuine authority boundaries. Avi retains end-to-end ownership; Candy retains consequential creative decisions and final merge authority.
+
+- **Rollback clarification (1 Jan 2027):** Candy wants classic VN behaviour: step back through prior dialogue interactions, then ordinary tap/click replays the already-seen sequence from that point until catching up. No separate Roll-forward button or gesture. Preserve state and avoid duplicate one-time side effects. Swipe-right may step back; swipe-left has no default action.
