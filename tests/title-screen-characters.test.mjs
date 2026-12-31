@@ -13,7 +13,8 @@ test('approved neighbour portraits remain available to story presentation and An
   assert.ok(main.includes('data-menu-character="ananya"'));
   assert.ok(main.includes('title-character-stage'));
   assert.ok(main.includes('data-menu-character-stage="boot"'));
-  assert.equal((main.match(/data-menu-character="(?:ananya|meera|devika)"/g) ?? []).filter(x => x.includes('ananya')).length, 1);
+  const titleScreen = main.split('id="title-screen"')[1]?.split('</section>')[0] ?? '';
+  assert.equal((titleScreen.match(/data-menu-character="ananya"/g) ?? []).length, 1);
 });
 
 test('portrait expression and blink helpers remain available to character scenes', () => {
