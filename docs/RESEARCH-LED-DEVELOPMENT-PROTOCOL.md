@@ -64,7 +64,7 @@ Keep THE NEIGHBOURS' established canon and boundaries: first-person Candy POV, h
 
 ## 6. First research pass — Phase 4 phone ecosystem
 
-**Scope:** current Phase 4 audit/acceptance, not a redesign or replacement of existing phone apps.
+**Scope:** current Phase 4 audit/acceptance, not a redesign or replacement of existing phone apps. The full source-backed task note is [docs/research/PHASE-4-PHONE-ECOSYSTEM.md](research/PHASE-4-PHONE-ECOSYSTEM.md).
 
 ### Genre/product patterns observed
 Mature visual-novel phone systems commonly combine several narrative surfaces: branching direct messages, group chats, image messages, social feeds, simulated calls, contacts, notifications and galleries. Some systems let phone interactions set story flags, affect relationship values, unlock gallery memories and advance conversation nodes. This gives the phone a role as a persistent narrative interface rather than a decorative menu.
