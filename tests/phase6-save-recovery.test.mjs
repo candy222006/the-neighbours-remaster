@@ -136,6 +136,25 @@ test('public-place visit counts and return callbacks survive the Phase 6 save re
   assert.ok(retained.includes('public-place-last-visit:provision:42:1'));
 });
 
+test('festival attendance and choice flags survive the generic save cap through the Phase 6 restore helper', async () => {
+  const calendar = await loadModuleGraph('src/world/calendar.ts');
+  const rawFlags = [
+    ...Array.from({ length: 520 }, (_, index) => 'older-flag:' + index),
+    'festival-monsoon-market-stalls',
+    'festival-monsoon-market-2026-visited',
+    'festival-lake-lights-watched',
+    'festival-independence-ceremony',
+    'unrelated-late-flag'
+  ];
+  const retained = calendar.retainFestivalActivityFlags(rawFlags, rawFlags.slice(0, 500));
+
+  assert.ok(retained.includes('festival-monsoon-market-stalls'));
+  assert.ok(retained.includes('festival-monsoon-market-2026-visited'));
+  assert.ok(retained.includes('festival-lake-lights-watched'));
+  assert.ok(retained.includes('festival-independence-ceremony'));
+  assert.equal(retained.includes('unrelated-late-flag'), false);
+});
+
 test('the live save writer and restore path include every Phase 6 persistent ledger and retention helper', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   const saveStart = main.indexOf('function save(quiet = false): boolean');
@@ -157,6 +176,7 @@ test('the live save writer and restore path include every Phase 6 persistent led
   for (const helper of [
     'normalizeSocialMemoryState(candidate.socialMemories)',
     'normalizeResidentActivityState(candidate.residentActivities)',
+    'retainFestivalActivityFlags(',
     'retainHomeKeepsakeFlags(rawFlags,',
     'retainHomePlantCareFlags(rawFlags,',
     'retainRaviStoreStockFlags(rawFlags,',
@@ -165,6 +185,7 @@ test('the live save writer and restore path include every Phase 6 persistent led
     'retainPublicPlaceVisitFlags(rawFlags,'
   ]) assert.ok(restore.includes(helper), 'restoreSave must apply ' + helper);
 
+  assert.match(restore, /retainFestivalActivityFlags\(\s*rawFlags,/);
   assert.match(main, /version: 12/);
   assert.match(main, /PREVIOUS_SLOT_KEY_PREFIXES = \[.*v11-.*v10-.*v9-.*v8-/);
 });
