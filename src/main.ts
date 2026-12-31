@@ -196,17 +196,11 @@ if (!app) throw new Error('App root was not found.');
 
 app.innerHTML = `
 <div class="boot-screen" id="boot-screen" role="status" aria-live="polite">
-  <img class="boot-coastal-art" src="${publicAssetUrl('./assets/animated/coastal-loading.svg')}" alt="" aria-hidden="true">
-  <div class="menu-character-stage boot-character-stage" data-menu-character-stage="boot" aria-hidden="true">
-    <figure class="menu-character-card" data-menu-character="ananya"><div class="title-character-frame"><img alt=""><div class="portrait-motion"><span class="portrait-eyelid portrait-eyelid-left"></span><span class="portrait-eyelid portrait-eyelid-right"></span></div></div><figcaption>Ananya</figcaption></figure>
-    <figure class="menu-character-card" data-menu-character="meera"><div class="title-character-frame"><img alt=""><div class="portrait-motion"><span class="portrait-eyelid portrait-eyelid-left"></span><span class="portrait-eyelid portrait-eyelid-right"></span></div></div><figcaption>Meera</figcaption></figure>
-    <figure class="menu-character-card" data-menu-character="devika"><div class="title-character-frame"><img alt=""><div class="portrait-motion"><span class="portrait-eyelid portrait-eyelid-left"></span><span class="portrait-eyelid portrait-eyelid-right"></span></div></div><figcaption>Devika</figcaption></figure>
-  </div>
   <img class="boot-game-logo" src="${publicAssetUrl('./assets/branding/the-neighbours-animated-logo.svg')}" alt="The Neighbours" fetchpriority="high">
   <p>SETTING THE SCENE</p>
   <span class="boot-caption">A LITTLE WORLD IS WAKING UP</span>
-  <div class="boot-progress-track" role="progressbar" aria-label="Loading essential artwork" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0"><span class="boot-progress-fill" id="boot-progress-fill"></span></div>
-  <span class="boot-progress-status" id="boot-progress-status" aria-live="polite">Preparing artwork · 0/5</span>
+  <div class="boot-progress-track" role="progressbar" aria-label="Loading essential artwork" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><span class="boot-progress-fill" id="boot-progress-fill"></span></div>
+  <span class="boot-progress-status" id="boot-progress-status" aria-live="polite">Preparing artwork · 0/1</span>
 </div>
 <main class="vn-shell">
   <header class="topbar"><div class="wordmark">THE <span>NEIGHBOURS</span></div><nav><span id="active-slot-indicator" class="slot-indicator">SLOT 1</span><button id="map-button">MAP</button><button id="town-life-button">LIFE</button><button id="calendar-button">CALENDAR</button><button id="journal-button">JOURNAL</button><button id="explore-button" hidden>EXPLORE</button><button id="phone-button">PHONE <span id="phone-unread" hidden></span></button><button id="inventory-button">BAG</button><button id="history-button">LOG</button><button id="people-button">PEOPLE</button><button id="menu-button">MENU</button></nav></header>
@@ -214,11 +208,7 @@ app.innerHTML = `
     <div class="scene-art scene-arrival" id="scene-art"><div class="sky"></div><div class="hills"></div><div class="house"></div><div class="mango-tree"></div><div class="ground"></div><div class="atmosphere" aria-hidden="true"></div><div class="foreground" aria-hidden="true"></div><div class="scene-hotspots" id="scene-hotspots" hidden aria-label="Things to inspect in this scene"></div></div>
     <div class="chapter-tag" id="chapter-tag">CHAPTER 01 · A PLACE TO STAY</div>
     <div class="title-screen" id="title-screen">
-      <img class="title-world-art" src="${publicAssetUrl('./assets/animated/title-neighbourhood.svg')}" alt="" aria-hidden="true" fetchpriority="high">
       <div class="title-backdrop-grain" aria-hidden="true"></div>
-      <div class="menu-character-stage title-character-stage" data-menu-character-stage="title" aria-hidden="true">
-        <figure class="menu-character-card" data-menu-character="ananya"><div class="title-character-frame"><img alt=""><div class="portrait-motion"><span class="portrait-eyelid portrait-eyelid-left"></span><span class="portrait-eyelid portrait-eyelid-right"></span></div></div><figcaption>Ananya</figcaption></figure>
-      </div>
       <section class="title-menu-panel" aria-label="Main menu">
         <div class="title-brand-kicker"><span class="brand-rule"></span> A NEIGHBOURHOOD STORY <span class="brand-rule"></span></div>
         <div class="title-brand"><span class="title-brand-small">THE</span><h1>NEIGHBOURS</h1><span class="title-brand-edition">REMASTERED · COASTAL KARNATAKA</span></div>
@@ -9991,19 +9981,26 @@ if (import.meta.env.DEV) {
 }
 
 
+const bootPresentationStartedAt = performance.now();
+const revealBootScreenWhenReady = (bootScreen: HTMLElement | null): void => {
+  const minimumVisibleMs = 6000;
+  const elapsed = performance.now() - bootPresentationStartedAt;
+  window.setTimeout(() => bootScreen?.classList.add('is-ready'), Math.max(0, minimumVisibleMs - elapsed));
+};
+
 const startBootReadiness = (): void => {
   const bootScreen = document.getElementById('boot-screen');
   const progress = bootScreen?.querySelector<HTMLElement>('.boot-progress-track');
   const fill = bootScreen?.querySelector<HTMLElement>('#boot-progress-fill');
   const status = bootScreen?.querySelector<HTMLElement>('#boot-progress-status');
   if (!bootScreen || !progress || !fill || !status) {
-    window.setTimeout(() => bootScreen?.classList.add('is-ready'), 420);
+    revealBootScreenWhenReady(bootScreen);
     return;
   }
 
   const essentialImages = Array.from(
     bootScreen.querySelectorAll<HTMLImageElement>(
-      '.boot-coastal-art, .boot-game-logo, .boot-character-stage img'
+      '.boot-game-logo'
     )
   );
   const settled = new Set<HTMLImageElement>();
@@ -10025,13 +10022,13 @@ const startBootReadiness = (): void => {
       status.textContent = failed
         ? 'Opening with available artwork'
         : 'Ready';
-      window.setTimeout(() => bootScreen.classList.add('is-ready'), 420);
+      revealBootScreenWhenReady(bootScreen);
     }
   };
 
   if (total === 0) {
     status.textContent = 'Ready';
-    window.setTimeout(() => bootScreen.classList.add('is-ready'), 420);
+    revealBootScreenWhenReady(bootScreen);
     return;
   }
 

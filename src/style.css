@@ -1888,7 +1888,7 @@
   background:
     linear-gradient(90deg,rgba(9,17,14,.88) 0%,rgba(10,19,15,.72) 29%,rgba(10,19,15,.12) 62%,rgba(8,15,12,.18) 100%),
     linear-gradient(0deg,rgba(8,14,11,.56),transparent 34%),
-    url('/assets/animated/coastal-title.svg') center/cover no-repeat;
+    none;
 }
 .title-menu-panel{
   width:min(440px,38vw);
@@ -2091,3 +2091,23 @@
  .boot-caption,.boot-progress-status{font-size:6px}
 }
 @media(prefers-reduced-motion:reduce){.boot-screen .boot-coastal-art{mask-image:none}}
+
+
+/* Temporary presentation reset: character reference portraits are never menu/boot scenery.
+   Replace the geometric SVG tableaux only when approved scene art is ready. */
+.boot-character-stage,
+.title-character-stage,
+.title-world-art,
+.boot-screen .boot-coastal-art {
+  display: none !important;
+}
+.boot-screen {
+  background:
+    radial-gradient(ellipse at 50% 42%, rgba(71, 91, 72, .48), transparent 52%),
+    linear-gradient(145deg, #182820 0%, #101a16 55%, #0b1210 100%);
+}
+.title-screen {
+  background:
+    radial-gradient(ellipse at 76% 48%, rgba(65, 83, 67, .32), transparent 48%),
+    linear-gradient(110deg, #111c17 0%, #18271f 52%, #101914 100%) !important;
+}
