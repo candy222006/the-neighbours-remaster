@@ -12,7 +12,7 @@ test('phone reminders and two-way computer handoffs survive save restoration', (
   assert.ok(start >= 0 && end > start);
   assert.match(restore, /flag\.startsWith\('phone-reminder:v1:'\)/);
   assert.match(restore, /flag\.startsWith\('computer-device-handoffs:v1:'\)/);
-  assert.match(restore, /flags: restoredFlagsWithPublicPlaceVisits/);
+  assert.match(restore, /flags: restoredFlagsWithOutdoorObservations/);
   assert.match(main, /addComputerHandoff\(state\.flags, 'to-phone'/);
   assert.match(main, /addComputerHandoff\(state\.flags, 'to-computer'/);
 });
