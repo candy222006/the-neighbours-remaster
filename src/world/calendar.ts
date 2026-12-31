@@ -1,5 +1,5 @@
 import type { LocationId } from '../story/types';
-import type { WorldState } from './daily-loop';
+import type { WorldPeriod, WorldState } from './daily-loop';
 import type { PersonalActivityEvent } from './personal-activities';
 
 export const WORLD_START_DATE = new Date(2026, 5, 8);
@@ -21,6 +21,8 @@ export type TownFestival = {
   day: number;
   locationId: LocationId;
   description: string;
+  /** Additional world periods when this event keeps its location open beyond normal hours. */
+  extendedPeriods?: WorldPeriod[];
 };
 
 export const TOWN_FESTIVALS: TownFestival[] = [
@@ -30,7 +32,8 @@ export const TOWN_FESTIVALS: TownFestival[] = [
     month: 6,
     day: 20,
     locationId: 'market',
-    description: 'The market stays open later than usual. Local stalls put out seasonal produce, snacks and handmade things, while neighbours stop to catch up under the awnings.'
+    description: 'The market stays open later than usual. Local stalls put out seasonal produce, snacks and handmade things, while neighbours stop to catch up under the awnings.',
+    extendedPeriods: ['EVENING']
   },
   {
     id: 'lake-lights',
@@ -179,6 +182,20 @@ export function getWeatherForDate(date: Date): WeatherProfile {
 
 export function getFestivalsForDate(date: Date): TownFestival[] {
   return TOWN_FESTIVALS.filter(festival => festival.month === date.getMonth() + 1 && festival.day === date.getDate());
+}
+
+/** Resolve the authored festival schedule against the game's deterministic day index. */
+export function getFestivalsForDayIndex(dayIndex: number): TownFestival[] {
+  if (!Number.isSafeInteger(dayIndex) || dayIndex < 0) return [];
+  const date = new Date(WORLD_START_DATE.getFullYear(), WORLD_START_DATE.getMonth(), WORLD_START_DATE.getDate() + dayIndex);
+  return getFestivalsForDate(date);
+}
+
+/** Return whether a festival explicitly extends this location's opening period. */
+export function hasFestivalOpeningOverride(locationId: LocationId, period: WorldPeriod, dayIndex: number): boolean {
+  return getFestivalsForDayIndex(dayIndex).some(festival =>
+    festival.locationId === locationId && festival.extendedPeriods?.includes(period)
+  );
 }
 
 export function getUpcomingFestivals(date: Date, limit = 5): Array<{ festival: TownFestival; date: Date }> {

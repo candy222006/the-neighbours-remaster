@@ -45,7 +45,7 @@ import { BOAT_TRIPS, purchaseBoatTrip } from './world/boating';
 import { MALL_EXPERIENCES, purchaseMallExperience } from './world/mall';
 import { getScheduledResidentAvailability } from './world/resident-autonomy';
 import { getTownPresence } from './story/routines';
-import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople, currentWorldDay, currentWorldPeriod, isPublicPlaceOpen, normalizeWorldState, peopleAt, performDailyActivity, reconcileWorldCalendar, retainDailyActivityFlags, travelToPlace, WORLD_DAYS } from './world/daily-loop';
+import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople, currentWorldDay, currentWorldPeriod, isPublicPlaceOpen as isRegularPublicPlaceOpen, normalizeWorldState, peopleAt, performDailyActivity, reconcileWorldCalendar, retainDailyActivityFlags, travelToPlace, WORLD_DAYS } from './world/daily-loop';
 import { applyPersonalActivityCompletionFlags, getPersonalActivityEvent, retainPersonalActivityFlags } from './world/personal-activities';
 import { getAvailableCookingChoiceFlags, prepareCookingChoice } from './world/kitchen-cooking';
 import { getPrivateTimeSummary, recordPrivateTimeSession, retainPrivateTimeState } from './world/private-time';
@@ -87,7 +87,7 @@ import { CAFE_PRODUCTS, CAFE_SEATS, getCafeCustomerPresence, getCafeProduct, get
 import type { HomeHotspot, HomeRoom } from './world/home-rooms';
 import type { PersonalActivityEvent } from './world/personal-activities';
 import type { WorldState, VisiblePerson } from './world/daily-loop';
-import { formatWorldDate, formatWorldMonth, getFestivalActivityEvent, getFestivalsForDate, getUpcomingFestivals, getWeatherForDate, getWorldDate, retainFestivalActivityFlags, WORLD_START_DATE } from './world/calendar';
+import { formatWorldDate, formatWorldMonth, getFestivalActivityEvent, getFestivalsForDate, getUpcomingFestivals, getWeatherForDate, getWorldDate, hasFestivalOpeningOverride, retainFestivalActivityFlags, WORLD_START_DATE } from './world/calendar';
 import type { EconomyState } from './story/types';
 
 const PUBLIC_PLACE_ARRIVAL_DETAILS = {
@@ -2100,6 +2100,15 @@ function renderMarket(): void {
   clearBasket.disabled = itemCount === 0;
   clearBasket.onclick = () => { marketBasket = {}; renderMarket(); };
 }
+function isPublicPlaceOpen(
+  locationId: Parameters<typeof isRegularPublicPlaceOpen>[0],
+  period: Parameters<typeof isRegularPublicPlaceOpen>[1]
+): boolean | null {
+  const regularHours = isRegularPublicPlaceOpen(locationId, period);
+  if (regularHours !== false) return regularHours;
+  return hasFestivalOpeningOverride(locationId, period, state.world.dayIndex);
+}
+
 function recordPublicPlaceVisitNow(placeId: PublicPlaceId): number {
   const result = recordPublicPlaceVisit(placeId, state.world.dayIndex, state.world.periodIndex, state.flags);
   state.flags = result.flags;
@@ -4043,10 +4052,15 @@ function renderDailyLife(): void {
     const festivalAction = $<HTMLButtonElement>('#daily-festival-action');
     const visitedFlag = 'festival-' + festival.id + '-' + currentDate.getFullYear() + '-visited';
     const alreadyVisited = state.flags.includes(visitedFlag);
-    festivalAction.disabled = alreadyVisited;
-    festivalAction.textContent = alreadyVisited ? 'EVENT RECORDED' : state.world.locationId === festival.locationId ? 'TAKE PART' : 'GO TO EVENT';
+    const festivalPlaceOpen = isPublicPlaceOpen(festival.locationId, period);
+    festivalAction.disabled = alreadyVisited || festivalPlaceOpen === false;
+    festivalAction.textContent = alreadyVisited
+      ? 'EVENT RECORDED'
+      : festivalPlaceOpen === false
+        ? 'EVENT CLOSED NOW'
+        : state.world.locationId === festival.locationId ? 'TAKE PART' : 'GO TO EVENT';
     festivalAction.onclick = () => {
-      if (alreadyVisited) return;
+      if (alreadyVisited || isPublicPlaceOpen(festival.locationId, currentWorldPeriod(state.world)) === false) return;
       if (state.world.locationId !== festival.locationId) {
         state.world = travelToPlace(state.world, festival.locationId);
         save(true);

@@ -243,7 +243,7 @@ export function isPublicPlaceOpen(locationId: LocationId, period: WorldPeriod): 
   const activityId = PUBLIC_PLACE_ACTIVITY_IDS[locationId];
   if (!activityId) return null;
   const activity = WORLD_ACTIVITIES.find(candidate => candidate.id === activityId);
-  return activity ? activity.periods.includes(period) : null;
+  return activity ? activity.periods.includes(period) : false;
 }
 
 export function activitiesAt(locationId: LocationId, period: WorldPeriod, flags: string[], day?: WorldDay, dayIndex?: number): DailyActivity[] {
