@@ -398,8 +398,8 @@ export function getC241OptionalEvent(
   const metDeepa = has(flags, 'met-deepa-shetty');
   const metKabir = has(flags, 'met-kabir');
   const introductions = [
-    !metDeepa ? 'Deepa notices me and introduces herself. “I’m Deepa, Isha and Kabir’s mother.”' : '',
-    !metKabir ? 'Kabir looks up from the model. “I’m Kabir. This is my town.” I introduce myself, and he turns the model towards me.' : ''
+    !metDeepa ? 'A woman at the veranda table looks up. “I’m Deepa, Isha and Kabir’s mother.”' : '',
+    !metKabir ? 'A boy beside the cardboard town looks up. “I’m Kabir. This is my town.” I introduce myself, and he turns the model towards me.' : ''
   ].filter(Boolean);
   const c278Context = has(flags, 'c2-78-complete')
     ? 'Kabir remembers showing me the loose stop card. He says he has been thinking about the figure that could not reach it easily.'
@@ -409,8 +409,8 @@ export function getC241OptionalEvent(
     : 'Kabir briefly explains that he changed the bend so the bus can reach both buildings without taking the tree’s space. I have not seen the earlier road-width test.';
 
   const text = [
-    'Kabir has put the cardboard town back together. The road bends around the tree, and the paper bus can reach both buildings. A small stop card sits beside the road, still loose rather than glued to the base.',
     ...introductions,
+    'Kabir has put the cardboard town back together. The road bends around the tree, and the paper bus can reach both buildings. A small stop card sits beside the road, still loose rather than glued to the base.',
     'Deepa is sorting a few things on the veranda table. She glances at the model when Kabir moves one of the paper figures from a building towards the stop.',
     '“You have kept the stop where you can move it,” Deepa says.',
     '“I don’t know if people can get there yet,” Kabir replies.',

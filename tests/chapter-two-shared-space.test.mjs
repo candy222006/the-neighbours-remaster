@@ -832,6 +832,8 @@ test('C2-41 is a presence-gated optional Sunday alternative with accurate first-
   assert.equal(event.advancesTime, false);
   assert.match(event.text, /I’m Deepa, Isha and Kabir’s mother/);
   assert.match(event.text, /I’m Kabir\. This is my town/);
+  assert.ok(event.text.indexOf('I’m Deepa') < event.text.indexOf('Kabir has put the cardboard town'));
+  assert.ok(event.text.indexOf('I’m Kabir') < event.text.indexOf('Kabir has put the cardboard town'));
   assert.match(event.text, /I have not seen the earlier test/);
   assert.match(event.text, /I have not seen the earlier road-width test/);
   assert.match(event.text, /without crossing the bus’s turning space/);
