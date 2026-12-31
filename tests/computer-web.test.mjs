@@ -68,14 +68,14 @@ test('computer browser UI connects search, site navigation, reading history and 
   assert.match(main, /recordJournalEntry\('personal', page\.title, page\.body\)/);
   assert.match(main, /advanceWorldTimeWithinNeighbourHomeVisit\(\)/);
   assert.match(main, /retainComputerWebReadFlags\(rawFlags/);
-  assert.match(main, /siteId === 'townline-social'[\\s\\S]*?renderComputerSocialSite\\(container\\)/);
-  assert.match(main, /function renderComputerSocialSite\\([\\s\\S]*?getPublishedSocialFeedPosts\\(state\\.flags\\)/);
-  assert.match(main, /function renderComputerSocialSite\\([\\s\\S]*?getPlayerSocialFeedPosts\\(state\\.flags\\)/);
-  assert.match(main, /function renderComputerSocialSite\\([\\s\\S]*?createPlayerSocialFeedPost\\(/);
-  assert.match(main, /function renderComputerSocialSite\\([\\s\\S]*?getVisibleSocialFeedComments\\(/);
-  assert.match(main, /function renderComputerSocialSite\\([\\s\\S]*?createPlayerPhoneMessage\\(/);
-  assert.match(main, /function renderComputerSocialSite\\([\\s\\S]*?phone-liked:/);
-  assert.match(main, /function renderComputerSocialSite\\([\\s\\S]*?phone-feed-seen:/);
-  assert.match(main, /function renderComputerSocialProfile\\(/);
+  assert.match(main, /siteId === 'townline-social'[\s\S]*?renderComputerSocialSite\(container\)/);
+  assert.match(main, /function renderComputerSocialSite\([\s\S]*?getPublishedSocialFeedPosts\(state\.flags\)/);
+  assert.match(main, /function renderComputerSocialSite\([\s\S]*?getPlayerSocialFeedPosts\(state\.flags\)/);
+  assert.match(main, /function renderComputerSocialSite\([\s\S]*?createPlayerSocialFeedPost\(/);
+  assert.match(main, /function renderComputerSocialSite\([\s\S]*?getVisibleSocialFeedComments\(/);
+  assert.match(main, /function renderComputerSocialSite\([\s\S]*?createPlayerPhoneMessage\(/);
+  assert.match(main, /function renderComputerSocialSite\([\s\S]*?phone-liked:/);
+  assert.match(main, /function renderComputerSocialSite\([\s\S]*?phone-feed-seen:/);
+  assert.match(main, /function renderComputerSocialProfile\(/);
 
 });
