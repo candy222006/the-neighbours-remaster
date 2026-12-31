@@ -1,3 +1,14 @@
+## Exact-head verification checkpoint — 31 December 2026
+
+- Current Chapter Two branch head: `3861842f51ef65c85261bff5e2f18761e7c3fa05`.
+- GitHub Actions Verify game run [#52924588346](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52924588346) passed on this exact head: **765/765 tests**, story/relationship validation, TypeScript checking and Vite production build all passed.
+- The latest corrections keep Chapter Two dialogue Romanized, remove the C2-66 author-only conditional heading from the attended route, preserve first-person Candy narration, and correct a stale capitalization assertion. The changes do not add scenes, choices, flags or schedule windows.
+- The route counter on this exact head reports **72,192 shortest / 72,271 representative / 72,385 longest** player-facing words across the 61 required entries and seven approved major choices, under full-attendance/full-cast assumptions. These are editorial selected-path estimates, not measured playtime or a typical-route prediction.
+- The build emits a non-blocking large JavaScript chunk warning (approximately 1.29 MB minified). It does not fail the production build.
+- PR #283 remains open, draft and unmerged. The timed story-only playthrough, missed-thread manual checks and fluent native-speaker Romanized Kannada review remain outstanding. No Android-device test or APK readiness is claimed.
+
+---
+
 ## Latest overall Chapter Two story status — 30 December 2026
 
 The current route crosswalk records **61/61 required screenplay entries connected to runtime**. The 63 top-level screenplay sections comprise 61 required entries and two optional sections (C2-41 and C2-63). The Nikhil-only C2-79 café visit is the valid Sunday-morning route; the three-neighbour exchange remains unavailable under the established schedules and is excluded from the selected-path count.

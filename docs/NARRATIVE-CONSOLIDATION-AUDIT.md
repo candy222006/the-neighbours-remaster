@@ -1,3 +1,14 @@
+## Exact-head verification checkpoint — 31 December 2026
+
+- Current Chapter Two branch head: `3861842f51ef65c85261bff5e2f18761e7c3fa05`.
+- GitHub Actions Verify game run [#52924588346](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52924588346) passed on this exact head: **765/765 tests**, story/relationship validation, TypeScript checking and Vite production build all passed.
+- The latest corrections keep Chapter Two dialogue Romanized, remove the C2-66 author-only conditional heading from the attended route, preserve first-person Candy narration, and correct a stale capitalization assertion. The changes do not add scenes, choices, flags or schedule windows.
+- The route counter on this exact head reports **72,192 shortest / 72,271 representative / 72,385 longest** player-facing words across the 61 required entries and seven approved major choices, under full-attendance/full-cast assumptions. These are editorial selected-path estimates, not measured playtime or a typical-route prediction.
+- The build emits a non-blocking large JavaScript chunk warning (approximately 1.29 MB minified). It does not fail the production build.
+- PR #283 remains open, draft and unmerged. The timed story-only playthrough, missed-thread manual checks and fluent native-speaker Romanized Kannada review remain outstanding. No Android-device test or APK readiness is claimed.
+
+---
+
 ## Major-choice cadence adjustment — C2-58 moved to Monday 22 June — 31 December 2026
 
 The chronological audit found C2-01 and C2-58 scheduled on consecutive periods of Saturday 20 June, creating an unnecessary back-to-back major-choice cluster. C2-58 now resolves Monday 22 June evening at the Nayak home, where Rohan is already scheduled to be present. The move spaces the invitation decision away from C2-01 and leaves three days before C2-26's Thursday follow-up. C2-58 now shares Monday 22 June evening with C2-44: complete the non-advancing Nayak-home visit first, then the time-consuming Shetty-home scene. It adds no resident schedule, scene, choice, flag or time cost. C2-58 remains a no-time interaction and retains its first-meeting recovery; the integrated resolver gives it priority over Rohan's legacy first-meeting event in the same Monday-evening window. A missed C2-58 no longer falls through to that legacy introduction before C2-26, which remains the next mainline recovery opportunity. Regression coverage checks the new date, Rohan's actual presence, the retired Saturday slot, all four mutually exclusive outcomes and resolver priority.
