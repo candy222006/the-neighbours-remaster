@@ -239,7 +239,7 @@ export const AUTHORED_SOCIAL_FEED_POSTS: readonly SocialFeedPost[] = [
         authorId: 'devika',
         authorName: 'Devika Menon',
         body: 'A good constraint can make the decision clearer.',
-        // Both sides of this exchange must be known before Devika can comment on Isha\u2019s work.
+        // Devika's acquaintance gate applies independently; the parent post already enforces Isha's context.
         requiresFlags: POST_DEVIKA
       },
       {
