@@ -17,3 +17,7 @@
 ## After Chapter One integration
 - Recheck the combined Chapter One/Two source, screenplay crosswalks, route matrices and automated validations on current main.
 - Only then resume the next Version 1 work according to the master plan.
+
+## Chapter Two continuity note — 31 December 2026
+
+Nikhil's introduction uses the existing `cafe-talked-to-nikhil` conversation flag; `visited-cafe` records location discovery only. Sahana introduces herself by name in her first mainline pharmacy conversation because no earlier authored introduction exists. Neither change creates a new flag or route.
