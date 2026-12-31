@@ -214,6 +214,7 @@ app.innerHTML = `
     <div class="scene-art scene-arrival" id="scene-art"><div class="sky"></div><div class="hills"></div><div class="house"></div><div class="mango-tree"></div><div class="ground"></div><div class="atmosphere" aria-hidden="true"></div><div class="foreground" aria-hidden="true"></div><div class="scene-hotspots" id="scene-hotspots" hidden aria-label="Things to inspect in this scene"></div></div>
     <div class="chapter-tag" id="chapter-tag">CHAPTER 01 · A PLACE TO STAY</div>
     <div class="title-screen" id="title-screen">
+      <img class="title-world-art" src="${publicAssetUrl('./assets/animated/title-neighbourhood.svg')}" alt="" aria-hidden="true" fetchpriority="high">
       <div class="title-backdrop-grain" aria-hidden="true"></div>
       <div class="menu-character-stage title-character-stage" data-menu-character-stage="title" aria-hidden="true">
         <figure class="menu-character-card" data-menu-character="ananya"><div class="title-character-frame"><img alt=""><div class="portrait-motion"><span class="portrait-eyelid portrait-eyelid-left"></span><span class="portrait-eyelid portrait-eyelid-right"></span></div></div><figcaption>Ananya</figcaption></figure>
