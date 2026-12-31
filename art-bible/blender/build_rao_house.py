@@ -25,12 +25,21 @@ world=bpy.data.worlds.new("Humid coastal Karnataka morning") if not bpy.data.wor
 scene.world=world; world.use_nodes=True
 wn=world.node_tree.nodes; wl=world.node_tree.links
 wn.clear()
-bg=wn.new("ShaderNodeBackground"); bg.inputs["Strength"].default_value=.42
-sky=wn.new("ShaderNodeTexSky"); sky.sky_type="NISHITA"; sky.sun_elevation=radians(24); sky.sun_rotation=radians(132)
-sky.air_density=1.15; sky.dust_density=1.1; sky.ozone_density=1.0
-wl.new(sky.outputs["Color"],bg.inputs["Color"])
+bg=wn.new("ShaderNodeBackground"); bg.inputs["Strength"].default_value=.34
+hdri_path=os.path.join(HERE,"assets","overcast_soil_puresky_2k.hdr")
+if os.path.exists(hdri_path):
+    env=wn.new("ShaderNodeTexEnvironment")
+    env.image=bpy.data.images.load(hdri_path,check_existing=True)
+    texcoord=wn.new("ShaderNodeTexCoord")
+    wl.new(texcoord.outputs["Generated"],env.inputs["Vector"])
+    wl.new(env.outputs["Color"],bg.inputs["Color"])
+    world["environment_source"]="Poly Haven — Overcast Soil (Pure Sky), 2K, CC0"
+else:
+    sky=wn.new("ShaderNodeTexSky"); sky.sky_type="NISHITA"; sky.sun_elevation=radians(24); sky.sun_rotation=radians(132)
+    sky.air_density=1.15; sky.dust_density=1.1; sky.ozone_density=1.0
+    wl.new(sky.outputs["Color"],bg.inputs["Color"])
 out=wn.new("ShaderNodeOutputWorld"); wl.new(bg.outputs["Background"],out.inputs["Surface"])
-scene.view_settings.exposure=.25
+scene.view_settings.exposure=-.15
 # Materials
 def material(name, color, rough=.8, scale=30, bump=.1):
     m=bpy.data.materials.new(name); m.diffuse_color=(*color,1); m.use_nodes=True
@@ -170,23 +179,38 @@ def banana(x,y,scale=1):
         mesh("Broad banana leaf",[crown,mid+side,end,mid-side],[(0,1,2,3)],random.choice(leaves)); beam("Banana leaf midrib",crown,end,.025*scale,timber)
 areca(-8.5,5.2,6); areca(8.8,7,5)
 banana(-7.8,-9.5); banana(7.7,-8.7,.92); banana(-11,2.5,.9)
-# Mango tree silhouette and shrubs
-beam("Mango tree trunk",(-13,2,0),(-13.5,2,4.8),.36,bark)
-for dx,dy,dz in [(-2,.1,1.4),(1.8,.2,1.6),(0,1.4,1.8),(-.7,-1.2,1.4)]: beam("Mango branch",(-13.5,2,3.2),(-13.5+dx,2+dy,3.2+dz),.13,bark)
-for i in range(28):
-    loc=(-13.5+random.uniform(-3,3),2+random.uniform(-2.3,2.3),5+random.uniform(-.4,2.1))
-    bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=2,radius=random.uniform(.65,1.15),location=loc)
-    o=bpy.context.object; o.name="Mango canopy"; o.scale=(1,.8,.72); o.data.materials.append(random.choice(leaves))
+# One individually sourced, scanned tropical broadleaf specimen replaces the toy-like canopy.
+pachira_path=os.path.join(HERE,"assets","pachira_aquatica_01_1k.blend")
+if os.path.exists(pachira_path):
+    with bpy.data.libraries.load(pachira_path,link=False) as (data_from,data_to):
+        data_to.objects=[name for name in data_from.objects if name]
+    root=bpy.data.objects.new("Poly Haven Pachira Aquatica 01 — scanned tree",None)
+    scene.collection.objects.link(root)
+    root.location=(-13.2,2.5,0); root.scale=(.92,.92,.92)
+    for obj in data_to.objects:
+        if obj:
+            scene.collection.objects.link(obj)
+            obj.parent=root
+            obj.matrix_parent_inverse=root.matrix_world.inverted()
+    scene["vegetation_source"]="Poly Haven Pachira Aquatica 01 — Rico Cilliers / Rob Tuytel — CC0"
+else:
+    beam("Fallback mango tree trunk",(-13,2,0),(-13.5,2,4.8),.36,bark)
+    for dx,dy,dz in [(-2,.1,1.4),(1.8,.2,1.6),(0,1.4,1.8),(-.7,-1.2,1.4)]:
+        beam("Fallback mango branch",(-13.5,2,3.2),(-13.5+dx,2+dy,3.2+dz),.13,bark)
+    for i in range(28):
+        loc=(-13.5+random.uniform(-3,3),2+random.uniform(-2.3,2.3),5+random.uniform(-.4,2.1))
+        bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=2,radius=random.uniform(.65,1.15),location=loc)
+        o=bpy.context.object; o.name="Fallback mango canopy"; o.scale=(1,.8,.72); o.data.materials.append(random.choice(leaves))
 for i in range(38):
     x=random.choice([-1,1])*random.uniform(6.8,11.5); y=random.uniform(-9,5.5)
     bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=2,radius=random.uniform(.35,.72),location=(x,y,.62))
     o=bpy.context.object; o.name="Garden shrub"; o.scale=(1.3,.85,.8); o.data.materials.append(random.choice(leaves))
 # Lighting and camera
 bpy.ops.object.light_add(type="SUN",location=(-10,-12,18)); sun=bpy.context.object
-sun.name="Soft tropical morning sun"; sun.data.energy=1.35
+sun.name="Soft tropical morning sun"; sun.data.energy=.72
 sun.rotation_euler=(radians(34),radians(-18),radians(-34)); sun.data.angle=radians(24)
 bpy.ops.object.light_add(type="AREA",location=(1,-17,11)); fill=bpy.context.object
-fill.name="Large soft veranda bounce"; fill.data.energy=1900; fill.data.shape="DISK"; fill.data.size=16
+fill.name="Large soft veranda bounce"; fill.data.energy=650; fill.data.shape="DISK"; fill.data.size=16
 fill.rotation_euler=(Vector((0,-2,2.5))-fill.location).to_track_quat("-Z","Y").to_euler()
 bpy.ops.object.camera_add(location=(17.5,-39,9.2)); cam=bpy.context.object
 cam.name="Hero exterior camera — architectural 16:9"
@@ -195,7 +219,7 @@ cam.data.lens=42; cam.data.sensor_width=36; cam.data.dof.use_dof=False; scene.ca
 scene["project"]="THE NEIGHBOURS"; scene["asset_id"]="GH-EXT-PROOF-001"
 scene["asset_status"]="FIRST PROCEDURAL 3D PASS — NOT ART APPROVED"
 scene["canon_note"]="Existing property of grandparents Srinivasa Rao and Saraswathi Rao."
-scene["production_note"]="Second-pass authored procedural scene with Nishita sky, convex tile profiles and architectural camera. No generated images."
+scene["production_note"]="Second-pass authored scene with Poly Haven CC0 pure-sky HDRI and scanned Pachira tree when fetched; convex roof tiles and architectural camera. No generated images."
 bpy.ops.wm.save_as_mainfile(filepath=HERE+"rao_house_exterior_proof.blend")
 bpy.ops.render.render(write_still=True)
 print("Created",HERE+"rao_house_exterior_proof.blend",HERE+"rao_house_exterior_proof.png")
