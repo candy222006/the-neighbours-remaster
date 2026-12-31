@@ -21,7 +21,7 @@ After three consecutive failed genuine attempts on the same blocker:
 
 ## 3. Story and source safety
 
-- Keep Version 1 scope to Chapters One and Two. Do not start Chapters Three–Seven, free-roam integration, APK work or unrelated systems before both chapter gates pass.
+- Version 1 authored story scope on `main` is Chapters One and Two. Both are integrated; Chapter Two runs through the daily-life/resolver layer after Chapter One. Chapters Three–Seven remain drafts, not integrated runtime content, and require their own approved story pass. The current authorized technical workstream is the Phase 4 phone-ecosystem audit; do not divert it into Android packaging, which remains the final delivery gate.
 - Story branches remain separate from technical-tooling branches. Do not rebase, cherry-pick, merge, retarget or mark a story PR ready without the user's explicit authorization.
 - A scene reference is not proof of reachability. Run the story-graph linter and preserve explicit external-entry roots for scenes entered by event resolvers.
 - Before a major story merge, create a dated backup tag for the current `main` head. Then verify save-slot compatibility/migrations, scene references, route reachability and the complete CI suite on the exact candidate commit.
@@ -42,7 +42,7 @@ After three consecutive failed genuine attempts on the same blocker:
 - Contradictory or unresolved required-flag gates.
 - A summary of intentional terminal scenes (which are not automatically errors).
 
-The current runtime source is Chapter One. Chapter Two is still screenplay-led and must be added to this validation surface only when its runtime integration exists; do not pretend a screenplay-only scene is already playable.
+The current graph linter inspects the `chapterOneStory` beat graph; its latest mainline result is 273/273 scenes reachable. Chapter Two is integrated on `main`, but its authored moments are delivered through resolver/event modules and the daily-life layer rather than one contiguous `Beat` graph. Do not describe it as screenplay-only. Its trigger conditions, date windows, choice outcomes, activity links, journal/memory consequences and save restoration are covered by Chapter Two-specific and cross-system tests. When adding resolver-based story moments, add focused tests for availability, prerequisites, expiry/recovery, one-time completion, destination access and save/load; extend the graph linter only if the runtime architecture gains a graph representation for those resolvers.
 
 ## 6. Android WebView smoke-test gate
 
@@ -57,7 +57,7 @@ When Android integration is authorised after both story gates:
 ## 7. Asset manifest and WebP pipeline
 
 - The manifest includes `public/assets` plus files explicitly imported by runtime source (currently the three character portraits in `art-bible/characters`). The rest of `art-bible` remains reference/authoring material.
-- Missing runtime imports fail validation unless they are explicitly recorded in `scripts/asset-deferred-references.json` with a reason. The current still title-environment reference is intentionally deferred; do not substitute unrelated animated art.
+- Missing runtime imports fail validation unless they are intentionally recorded in `scripts/asset-deferred-references.json` with a reason. The current allowlist is empty: the stale title-environment image reference was removed because the file is absent, and the generated manifest now has no deferred references. Do not reintroduce a dead image URL or substitute unrelated animated art for approved environment artwork.
 - Keep a generated asset manifest with path, file type and byte size. Regenerate it when runtime assets change; CI should detect a stale manifest.
 - New photographic/illustrated raster assets should use WebP when visual quality and transparency requirements permit. Keep SVG for vector art and PNG only where alpha fidelity or source requirements justify it.
 - Optimise only approved runtime assets. Never bulk-convert or overwrite source/reference art. Preserve originals in the art-bible/source workflow and compare visual quality before promoting an optimised file.
