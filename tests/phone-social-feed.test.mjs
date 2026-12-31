@@ -203,6 +203,16 @@ test('publication and interaction flags remain isolated between separate saved s
   assert.equal(restoredTwo.includes('phone-feed-seen:meera-rain-line-01'), false);
 });
 
+
+test('main integrates published-feed state with the active save-slot restore path', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /flags: retainSocialFeedFlags\(rawFlags, restoredFlagsWithOutdoorObservations\)/);
+  assert.match(main, /getPublishedSocialFeedPosts\(state\.flags, state\.relationships\)/);
+  assert.match(main, /getNextSocialFeedPostToPublish\(state\.flags, state\.relationships, dayIndex\)/);
+  assert.match(main, /function save\(quiet = false\): boolean/);
+  assert.match(main, /slotStorageKey\(activeSlotId\)/);
+});
+
 test('publication timestamps are valid, stable per post and save-retained with read and like state', async () => {
   const feed = await loadModule('../src/world/phone-social-feed.ts');
   const initial = ['older-story-flag'];
