@@ -10,13 +10,18 @@ export type PhoneCallJournalEntry = {
 export type PhoneCallCharacter = 'lakshmi' | 'raghav' | 'nandini' | 'arjun';
 export type PhoneCallMode = 'voice' | 'video';
 export type PhoneCallPeriod = 'MORNING' | 'AFTERNOON' | 'EVENING' | 'NIGHT';
+export type PhoneCallDirection = 'outgoing' | 'incoming';
+export type PhoneCallPhase = 'ringing' | 'connected' | 'response-selected';
 
 export type PhoneCallSession = {
   version: 1;
   character: PhoneCallCharacter;
   mode: PhoneCallMode;
+  direction: PhoneCallDirection;
+  phase: PhoneCallPhase;
   startedDayIndex: number;
   startedPeriod: PhoneCallPeriod;
+  sourceEventId?: 'c2-72-call-from-appa';
   selectedChoiceFlag?: string;
   selectedChoiceIndex?: number;
 };
@@ -29,6 +34,9 @@ const PHONE_CALL_CHOICE_FLAGS: Record<PhoneCallCharacter, string> = {
   nandini: 'personal-call-nandini',
   arjun: 'personal-call-arjun'
 };
+const INCOMING_CALL_CHOICE_FLAGS = {
+  'c2-72-call-from-appa': 'c2-72-appa-call-heard'
+} as const;
 
 const isPhoneCallCharacter = (value: unknown): value is PhoneCallCharacter =>
   value === 'lakshmi' || value === 'raghav' || value === 'nandini' || value === 'arjun';
@@ -49,22 +57,48 @@ function decodePhoneCallSession(flag: string): PhoneCallSession | null {
       (value.startedDayIndex as number) < 0 ||
       !PHONE_CALL_PERIODS.includes(value.startedPeriod as PhoneCallPeriod)
     ) return null;
+    const direction: PhoneCallDirection = value.direction === undefined ? 'outgoing' : value.direction as PhoneCallDirection;
+    if (direction !== 'outgoing' && direction !== 'incoming') return null;
+    const sourceEventId = value.sourceEventId;
+    if (direction === 'incoming') {
+      if (sourceEventId !== 'c2-72-call-from-appa' || value.character !== 'raghav' || value.mode !== 'voice') return null;
+    } else if (sourceEventId !== undefined) {
+      return null;
+    }
+    const phase: PhoneCallPhase = value.phase === undefined
+      ? value.selectedChoiceFlag !== undefined
+        ? 'response-selected'
+        : direction === 'incoming' ? 'ringing' : 'connected'
+      : value.phase as PhoneCallPhase;
+    if (
+      (phase !== 'ringing' && phase !== 'connected' && phase !== 'response-selected') ||
+      (phase === 'ringing' && direction !== 'incoming')
+    ) return null;
     const session: PhoneCallSession = {
       version: 1,
       character: value.character,
       mode: value.mode,
+      direction,
+      phase,
       startedDayIndex: value.startedDayIndex as number,
       startedPeriod: value.startedPeriod as PhoneCallPeriod
     };
+    if (direction === 'incoming') session.sourceEventId = 'c2-72-call-from-appa';
     if (value.selectedChoiceFlag !== undefined || value.selectedChoiceIndex !== undefined) {
+      const expectedFlag = direction === 'incoming'
+        ? INCOMING_CALL_CHOICE_FLAGS['c2-72-call-from-appa']
+        : PHONE_CALL_CHOICE_FLAGS[session.character];
       if (
-        value.selectedChoiceFlag !== PHONE_CALL_CHOICE_FLAGS[session.character] ||
+        phase !== 'response-selected' ||
+        value.selectedChoiceFlag !== expectedFlag ||
         !Number.isSafeInteger(value.selectedChoiceIndex) ||
         (value.selectedChoiceIndex as number) < 0 ||
         (value.selectedChoiceIndex as number) > 20
       ) return null;
       session.selectedChoiceFlag = value.selectedChoiceFlag;
       session.selectedChoiceIndex = value.selectedChoiceIndex as number;
+    } else if (phase === 'response-selected') {
+      return null;
     }
     return session;
   } catch {
@@ -72,7 +106,7 @@ function decodePhoneCallSession(flag: string): PhoneCallSession | null {
   }
 }
 
-/** Return the single valid, save-backed outgoing family call, if one is active. */
+/** Return the single valid, save-backed family call, if one is active. */
 export function getPhoneCallSession(flags: string[]): PhoneCallSession | null {
   for (const flag of flags) {
     const session = decodePhoneCallSession(flag);
@@ -92,17 +126,50 @@ export function startPhoneCall(
   if (getPhoneCallSession(flags)) return null;
   if (!isPhoneCallCharacter(character) || (mode !== 'voice' && mode !== 'video')) return null;
   if (!Number.isSafeInteger(startedDayIndex) || startedDayIndex < 0 || !PHONE_CALL_PERIODS.includes(startedPeriod)) return null;
-  const session: PhoneCallSession = { version: 1, character, mode, startedDayIndex, startedPeriod };
+  const session: PhoneCallSession = {
+    version: 1, character, mode, direction: 'outgoing', phase: 'connected', startedDayIndex, startedPeriod
+  };
   return [...flags.filter(flag => !flag.startsWith(PHONE_CALL_SESSION_PREFIX)), encodePhoneCallSession(session)];
+}
+
+/** Begin the existing one-time incoming C2-72 Appa call at its authored window. */
+export function startIncomingPhoneCall(
+  flags: string[],
+  startedDayIndex: number,
+  startedPeriod: PhoneCallPeriod
+): string[] | null {
+  if (getPhoneCallSession(flags) || startedDayIndex !== 17 || startedPeriod !== 'EVENING') return null;
+  const session: PhoneCallSession = {
+    version: 1,
+    character: 'raghav',
+    mode: 'voice',
+    direction: 'incoming',
+    phase: 'ringing',
+    startedDayIndex,
+    startedPeriod,
+    sourceEventId: 'c2-72-call-from-appa'
+  };
+  return [...flags.filter(flag => !flag.startsWith(PHONE_CALL_SESSION_PREFIX)), encodePhoneCallSession(session)];
+}
+
+/** Answer an existing incoming call; outgoing calls are already connected on start. */
+export function answerPhoneCall(flags: string[]): string[] | null {
+  const session = getPhoneCallSession(flags);
+  if (!session || session.direction !== 'incoming' || session.phase !== 'ringing') return null;
+  return [...endPhoneCall(flags), encodePhoneCallSession({ ...session, phase: 'connected' })];
 }
 
 /** Persist the exact authored response position so an interrupted call resumes deterministically. */
 export function selectPhoneCallResponse(flags: string[], choiceFlag: string, choiceIndex: number): string[] | null {
   const session = getPhoneCallSession(flags);
-  if (!session || choiceFlag !== PHONE_CALL_CHOICE_FLAGS[session.character]) return null;
-  if (!Number.isSafeInteger(choiceIndex) || choiceIndex < 0 || choiceIndex > 20) return null;
+  if (!session) return null;
+  const expectedFlag = session.direction === 'incoming'
+    ? INCOMING_CALL_CHOICE_FLAGS['c2-72-call-from-appa']
+    : PHONE_CALL_CHOICE_FLAGS[session.character];
+  if (choiceFlag !== expectedFlag || !Number.isSafeInteger(choiceIndex) || choiceIndex < 0 || choiceIndex > 20) return null;
   const next: PhoneCallSession = {
     ...session,
+    phase: 'response-selected',
     selectedChoiceFlag: choiceFlag,
     selectedChoiceIndex: choiceIndex
   };
@@ -140,7 +207,10 @@ export function getPhoneCallHistory(entries: PhoneCallJournalEntry[]): PhoneCall
   return entries
     .filter(entry =>
       entry.category === 'personal' &&
-      (['A call with Amma', 'A call with Appa', 'A call with Akka', 'A call with Arjun', 'A video call with Amma', 'A video call with Akka'].includes(entry.title))
+      ([
+        'A call with Amma', 'A call with Appa', 'A call with Akka', 'A call with Arjun',
+        'A video call with Amma', 'A video call with Akka', 'A call from Appa'
+      ].includes(entry.title))
     )
     .slice()
     .reverse();

@@ -8,7 +8,7 @@
 - Do not claim physical-device tests, human timed playthrough or Kannada review unless performed. Human timed playthrough and separate Kannada review are waived blockers.
 
 ## Integrated baseline
-- Main: `485f15d46ec0e9aacd1939f49362460e6e5c7794` (PR #456 documentation reconciliation).
+- Main: `2a192659ddbfd801bb7d76853c52a9c705f23ab6` (PR #457 outgoing family-call lifecycle).
 - Post-merge Verify [#52988212376](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52988212376): build and phone-browser jobs passed.
 - Pages deploy [#52991368256](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52991368256): build and deploy passed.
 - Post-merge Verify [#52991368249](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52991368249): build and phone-browser jobs passed.
@@ -20,12 +20,13 @@
 - #447 is closed as duplicate; its proposed Arjun response is integrated through #455.
 - Meera C2-47 player-originated messaging is save-backed, multi-turn, authored, delayed to existing schedule windows and deep-linked through Alerts. Legacy free-text composer remains a local note/comment, not delivered NPC messaging.
 - Social feed has eight additional authored posts with gated comments/replies and persistent publication/read/like state. It is not yet a full social platform.
-- Calls now have a bounded outgoing-family-call lifecycle in active implementation: connected state, authored response selection, explicit hang-up/end, resumable save-backed session and journal-derived Recent Calls. No incoming/missed lifecycle or live AV is implied. Video calls remain invitation-gated illustrated scenes.
+- PR #457 completes outgoing family calls for all four existing contacts: connected state, authored response selection, explicit hang-up/end, resumable save-backed session and journal-derived Recent Calls. Video calls remain invitation-gated illustrated scenes, not live AV.
+- The existing C2-72 incoming Appa call is now the next bounded slice. It reuses the existing Thursday-evening home window and `c2-72-missed` outcome; no new event or schedule is authored.
 - Calendar has one authored invitation (Ananya lane clean-up) plus player reminders. Do not invent fake invitations or duplicate the objective/reminder engine.
 - Asset-upload hold remains active; no artwork review/generation/integration. No audio before Phase 8; no Xexy runtime/media while held.
 
 ## Active work
-- Phase 4 completion is the current authorized workstream. Current branch: `avi/phase4-outgoing-family-call-lifecycle-2026-12-31`; exact PR head and Verify evidence are recorded on its pull request. This slice reuses existing family dialogue and adds no incoming call content or family schedule. Next after integration: profile/player interaction layer, meaningful calendar invitation content grounded in existing canon, utility truthfulness and combined acceptance.
+- Phase 4 completion is the current authorized workstream. Current branch: `avi/phase4-incoming-appa-call-2026-12-31`; exact PR head and Verify evidence are recorded on its pull request. After the existing C2-72 incoming call is integrated, continue with text-only social profiles/player-authored feed interaction, calendar/plan value using existing canon, utility truthfulness and combined acceptance.
 - Reassess Camera/Gallery/Shared labels and player value; do not imply physical camera capture or real file sharing.
 - Keep Phase 5 computer/games queued until combined Phase 4 acceptance passes.
 

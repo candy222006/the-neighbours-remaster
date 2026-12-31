@@ -113,7 +113,7 @@ test('C2-72 is wired independently and only its attended path reaches the C2-14 
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   const close = await readFile(new URL('../src/story/chapter-two-close.ts', import.meta.url), 'utf8');
   assert.match(main, /getChapterTwoAppaCallEvent/);
-  assert.match(main, /openPersonalActivity\(chapterTwoAppaCall, false\)/);
+  assert.match(main, /openIncomingAppaCall\(chapterTwoAppaCall\)/);
   assert.match(main, /c2-72-missed/);
   assert.match(close, /c2-72-complete/);
 });
