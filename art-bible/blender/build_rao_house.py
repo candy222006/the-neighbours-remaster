@@ -30,7 +30,7 @@ hdri_path=os.path.join(HERE,"assets","overcast_soil_puresky_2k.hdr")
 if os.path.exists(hdri_path):
     env=wn.new("ShaderNodeTexEnvironment")
     env.image=bpy.data.images.load(hdri_path,check_existing=True)
-    texcoord=wn.new("ShaderNodeTexCoord")
+    texcoord=wn.new("ShaderNodeNewGeometry")
     env.projection="EQUIRECTANGULAR"
     wl.new(texcoord.outputs["Incoming"],env.inputs["Vector"])
     wl.new(env.outputs["Color"],bg.inputs["Color"])
