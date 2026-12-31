@@ -41,7 +41,8 @@ test('title and loading assets use deployment-relative public paths and no delet
   await access(new URL('../public/assets/animated/coastal-loading.svg', import.meta.url));
   await access(new URL('../public/assets/branding/the-neighbours-animated-logo.svg', import.meta.url));
   assert.doesNotMatch(main, /src="\/assets\/(?:animated|branding)\//);
-  assert.doesNotMatch(main, /coastal-title\.svg|data-menu-character-stage="title"/);
+  assert.doesNotMatch(main, /coastal-title\.svg/);
+  assert.match(main, /data-menu-character-stage="title"[\s\S]*?data-menu-character="ananya"/);
   for (const selector of ['.title-menu-panel', '.title-world-note']) {
     assert.ok(styles.includes(selector), `missing title style: ${selector}`);
   }
