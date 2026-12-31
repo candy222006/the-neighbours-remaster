@@ -216,9 +216,10 @@ test('shared-space trial carries only the household details Candy actually learn
 test('the second shared-space stage waits for the first choice and the third world week', async () => {
   const arc = await loadModule('src/story/arcs/shared-space.ts');
   const flags = ['met-ananya', 'c2-shared-space-1-complete', 'c2-participation-trial'];
-  const openingStillAvailable = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', ['met-ananya'], 3);
-  assert.ok(openingStillAvailable);
-  assert.equal(openingStillAvailable.id, 'c2-shared-space-opening');
+  const missedOpeningRecovery = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', ['met-ananya'], 3);
+  assert.ok(missedOpeningRecovery);
+  assert.equal(missedOpeningRecovery.id, 'c2-shared-space-trial');
+  assert.match(missedOpeningRecovery.text, /I missed the first conversation/);
   assert.equal(sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', flags, 2), null);
   const event = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', flags, 3);
   assert.ok(event);

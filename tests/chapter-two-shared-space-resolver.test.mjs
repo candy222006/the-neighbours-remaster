@@ -72,3 +72,15 @@ test('C2-12 reaches the shared-space trial through the integrated resolver after
   assert.ok(people.some(person => person.id === 'meera' && person.status === 'around'));
 });
 
+
+
+test('C2-12 remains reachable through the integrated resolver when the C2-01 window was missed', async () => {
+  const arcs = await loadModuleGraph('src/story/arcs/index.ts');
+  const flags = ['met-ananya', 'met-meera', 'met-devika'];
+  const event = arcs.getCharacterArcEvent(
+    'SATURDAY', 'AFTERNOON', 'square', flags, relationships, 3
+  );
+  assert.equal(event?.id, 'c2-shared-space-trial');
+  assert.equal(event?.completeFlag, 'c2-shared-space-2-complete');
+  assert.match(event.text, /I missed the first conversation/);
+});
