@@ -203,7 +203,7 @@ function trialText(flags: string[], presentCharacters: string[]): string {
     has(flags, 'c2-isha-balance') ? 'Isha has kept the illustration while reducing its space enough for the important information to remain clear.' : ''
   ].filter(Boolean).join(' ');
 
-  const lead = leadFor(flags) ?? 'ananya';
+  const lead = leadFor(flags, presentCharacters) ?? 'ananya';
   const leadLine: Record<SharedSpaceLead, string> = {
     ananya: '“We have seen how people use it. Now we can adjust the layout around the clear path and the places where people actually pause.”',
     meera: '“The photographs show where people pause and where they move through. It is easier to talk about the space when we can see how it is being used.”',
