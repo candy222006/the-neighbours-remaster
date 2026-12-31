@@ -7,32 +7,25 @@
 - No new characters, routes, jobs, schedules, invitations or major story consequences without Candy's creative approval.
 - Do not claim physical-device tests, human timed playthrough or Kannada review unless performed. Human timed playthrough and separate Kannada review are waived blockers.
 
-## Integrated baseline
-- Runtime main: `297c8a6630b22c3c90ef4d7ebb6e86a0d21534bb`.
-- PR #457/#458 complete outgoing and the existing C2-72 incoming Appa family-call lifecycle. Calls use authored story activities and are not live AV.
-- PR #460 integrates text-only profiles for the eight existing feed identities, author/profile links, and save-local player posts (20 maximum, 240 characters each) with deletion. No NPC delivery/replies or relationship effects.
-- PR #461 standardised the profile unit-test loader.
-- PR #462 integrates browser acceptance for the existing Ananya invitation → My Plans → phone calendar → exact due alert route and clarifies Camera's scene-memory/no-device-camera boundary.
-- PR #462 exact-head Verify #53005882043 passed 1,219/1,219 automated tests and 46/46 desktop/narrow browser tests; post-merge Main Verify #53006451825 and Pages deploy #53006451856 passed.
-- Chapters One and Two integrated; Phase 0–3 accepted complete. Phase 4 systems are integrated; Phase 5 remains queued.
+## Integrated baseline and Phase 4 acceptance
+- Phase 4 is accepted complete within its current authored scope. The objective catalogue intentionally remains at one authored invitation: Ananya's Saturday lane clean-up.
+- The single invitation is a content-breadth limitation, not a technical defect. Do not invent extra objectives from Meera's open-ended walk suggestion or Devika's book-pickup offer; those remain ordinary character moments unless later approved as story content.
+- Phone systems integrated: authored/save-backed private messaging and Alerts; bounded neighbourhood feed, gated replies, eight text-only resident profiles and save-local player posts; outgoing/incoming family calls; calendar, My Plans, reminders and exact due-alert routing; illustrated scene-memory Camera/Gallery; save-local phone/computer handoffs.
+- Calls and video-call scenes are authored interactions, not live AV. Camera stores illustrated scene memories and does not access device camera permissions. Shared transfers remain inside the active save. No cloud delivery or remote messaging backend.
+- PR #457/#458 complete outgoing and existing C2-72 incoming family-call lifecycle. PR #460 adds text-only profiles and save-local player feed updates. PR #461 fixes profile test loading. PR #462 verifies the existing invitation → My Plans → calendar → due-alert route and Camera boundary. PR #463 refreshes project handoffs.
+- Latest Phase 4 integrated verification: 1,219/1,219 automated tests and 46/46 desktop/narrow browser tests; Main Verify #53008109044 and Pages deploy #53008109109 passed after the docs handoff merge.
+- Phase 5 is now unblocked: computer and substantial games. Start with a source-backed audit and one bounded vertical slice; do not create empty shells or arbitrary mini-games.
 
-## Phase 4 integrated state
-- #442 call interaction research, #444 calendar/invitation research, #448 social-feed vertical slice, #449 Ananya authored content, #450 Ananya runtime message, #451 revised acceptance, #452 messaging research/content, #454 Meera player-originated messaging and #455 Arjun call response are merged.
-- #447 is closed as duplicate; its proposed Arjun response is integrated through #455.
-- Meera C2-47 player-originated messaging is save-backed, multi-turn, authored, delayed to existing schedule windows and deep-linked through Alerts. Legacy free-text composer remains a local note/comment, not delivered NPC messaging.
-- Social feed has eight authored resident posts, gated comments/replies, persistent publication/read/like state, text-only profiles and save-local player updates. It is a bounded offline social feature, not a general social network.
-- Calls have outgoing and incoming save-backed family flows for the four existing contacts and the existing C2-72 event. Video calls remain invitation-gated illustrated scenes, not live camera/microphone calls.
-- Calendar has one authored invitation (Ananya lane clean-up), the existing weekly resident/place rhythm and personal reminders. The canonical objective → plan → calendar → scheduled activity → journal/memory chain is implemented.
-- Camera saves illustrated scene memories; Gallery displays them. Camera does not access device camera permissions. Shared transfers notes/documents only within the active save, not through cloud/external delivery.
-- Phone state is local/save-slot-backed and does not use a remote messaging backend. Browser CI does not certify offline reload or Android WebView packaging.
-
-## Remaining decision
-- The only substantive Phase 4 content gap is invitation breadth: the objective catalogue contains one authored invitation. Research confirms the existing objective/reminder architecture is the correct model; more invitations/events or NPC social replies require Candy's explicit creative approval. Do not invent filler.
-- After that decision, run any approved authored-content slice and the final combined regression. Do not move to Phase 5 until Phase 4 content acceptance is resolved.
-- Asset-upload hold remains active; no artwork review/generation/integration. No audio before Phase 8; no Xexy runtime/media while held.
+## Phase 5 priorities and constraints
+- The existing computer is a prototype: offline local browser, basic mailbox, Projects/Work and local productivity tools, plus Harbour Days, Last Stand and Tidebound Trail.
+- Prioritise a believable offline web ecosystem and the approved social-media / YouTube-like video experience, but respect the active asset hold. Research the content/media architecture before runtime playback work; do not ship placeholder video controls or source unapproved media.
+- Make email/world communication truthful: local drafts/sent copies are not delivered NPC mail. Reuse coherent social identities/content across phone and computer rather than building disconnected duplicates.
+- Replace checkbox-only project flows with meaningful outputs; connect Files, Notes, Notebooks and Spreadsheets to existing player projects, research or budgeting where useful.
+- Preserve existing games and evaluate their actual player value before adding anything. Last Stand career-record expansion remains deferred.
+- No audio/runtime expansion before Phase 8. No artwork generation, review or integration while the asset-upload hold is active. No Xexy runtime/media while held.
 
 ## Continuity and verification
-- Nikhil's introduction uses `cafe-talked-to-nikhil`; `visited-cafe` records location discovery only. Sahana introduces herself by name in her first mainline pharmacy conversation.
-- Browser CI includes desktop and narrow/touch viewport emulation; it is not a physical handset test.
-- No APK, Android WebView smoke test, human timed playthrough or full-campaign playtime claim is made.
-- Keep this handoff at 50 lines or fewer; refresh exact SHA, branch/PR/head, files, tests, results and next action after each meaningful slice.
+- Chapters One and Two are integrated; Phase 0–3 are accepted complete. Chapter Three is not to be started as a substitute for the Phase 5 feature sequence.
+- Browser CI uses desktop and narrow/touch viewport emulation; it is not a physical handset test.
+- No APK, Android WebView smoke test, offline reload acceptance, human timed playthrough, Kannada fluency review or full-campaign playtime claim is made.
+- Keep one bounded implementation slice active at a time; avoid workflow floods and shared-file collisions.
