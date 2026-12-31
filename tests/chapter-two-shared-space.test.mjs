@@ -851,8 +851,8 @@ test('C2-41 is a presence-gated optional Sunday alternative with accurate first-
   assert.match(event.text, /I have not seen the earlier road-width test/);
   assert.match(event.text, /without crossing the bus’s turning space/);
   assert.match(event.text, /The real square is different; the people who use it still have to decide what works there/);
-  assert.match(event.text, /He is already looking at the bend again/);
-  assert.doesNotMatch(event.text, /If I mention the square|If Candy mentions the square|The scene ends with Kabir/);
+  assert.ok(event.text.endsWith('The real square is different; the people who use it still have to decide what works there.”'));
+  assert.doesNotMatch(event.text, /If I mention the square|If Candy mentions the square|The scene ends with Kabir|Nothing is glued down/);
   assert.equal(event.choices.length, 1);
   assert.deepEqual(event.choices[0].effects.map(effect => effect.flag), ['met-deepa-shetty', 'met-kabir']);
 

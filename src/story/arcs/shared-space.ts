@@ -430,12 +430,11 @@ export function getC241OptionalEvent(
     'I ask whether the path works for both buildings. Kabir tests the figure from each side, notices that one route is still awkward, shifts the strip slightly and tries again.',
     'I ask what happens when two people arrive together. Kabir places a second figure beside the first. They can wait without standing in the road, though he wants to make the waiting space a little wider.',
     'I let him test the route without suggesting a layout. Deepa watches as Kabir moves the bus and both figures through the model. He adjusts the strip himself and leaves it loose.',
-    'Kabir takes a pencil and marks a small line where the path meets the waiting place. He does not name the stop or glue anything down. He leaves the bus road, the walking path and the open patch as separate pieces. Nothing is glued down.',
+    'Kabir takes a pencil and marks a small line where the path meets the waiting place. He does not name the stop or glue anything down. He leaves the bus road, the walking path and the open patch as separate pieces.',
     '“I think people can get there now. I still have to see if the bus can come back the other way.”',
     'Deepa says he can test that another day. She does not turn the unfinished model into homework or ask him to complete it for anyone. Kabir puts the figures beside the model and leaves the path where it is.',
     'He asks whether the model should look exactly like the real town. “A little. But I can change things.”',
     'Deepa says a model lets him move things around and see what happens. “The real square is different; the people who use it still have to decide what works there.”',
-    'Kabir leaves the figures beside the model and keeps the path loose. Deepa returns to the things she was sorting. He is already looking at the bend again.'
   ].join('\n\n');
 
   const effects: ChoiceEffect[] = [
@@ -464,7 +463,7 @@ export function getC241OptionalEvent(
     text,
     choices: [{
       label: 'Finish the visit.',
-      response: 'Kabir leaves the path loose so he can test the return route another day. Deepa leaves the next decision with him. The model remains his, and nothing from it becomes an instruction for the real square.',
+      response: 'Kabir leaves the path loose. Deepa lets him keep the next decision, and nothing from the model becomes a decision for the real square.',
       effects
     }]
   };
