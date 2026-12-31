@@ -1,3 +1,7 @@
+> **Current Chapter Two status — 31 December 2026:** Chapter Two is integrated into `main` through PR #423 (squash commit `c9e9a90e8347e937ddd84a511ee54d1db5c8091b`). The former source PR #283 is closed and unmerged because the clean integration candidate superseded its divergent branch; it is not pending. Current `main` is `b6f930cc88cf67b7c0721d78bbf028a47fffd4cf`; exact-head Verify run [#52960502514](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52960502514) passed **1,170/1,170 tests**, story/relationship validation, TypeScript, production build and production-bundle checks. The owner-waived timed story-only playthrough and separate fluent-Kannada sign-off are not blockers and were not performed. Source-level missed-thread/presence coverage is the accepted review basis. Do not claim measured playtime, human playthrough, Android-device testing or APK readiness. See [the current Chapter Two continuity audit](CHAPTER-2-CURRENT-MAINLINE-CONTINUITY-AUDIT-2026-12-31.md). Historical PR/acceptance notes below are retained as dated records and are superseded by this status line where they conflict.
+
+---
+
 ## Latest exact-head Chapter Two verification — 31 December 2026
 
 - Runtime/source and test head: `7ceaca259dafef7e05e7fb3846f369b5cc29fc04`. Verify game [#52928171805](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52928171805) passed **765/765 tests**, story/relationship validation, TypeScript checks and the Vite production build.
