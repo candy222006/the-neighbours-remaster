@@ -8,24 +8,26 @@
 - Do not claim physical-device tests, human timed playthrough or Kannada review unless performed. Human timed playthrough and separate Kannada review are waived blockers.
 
 ## Integrated baseline
-- Main: `f980f285303f144b9f5160dd1009f58a5f9919e5`.
-- PR #458 integrated the existing C2-72 incoming Appa call lifecycle. Exact-head Verify #52999164388 passed 1,212/1,212 automated tests and 40/40 desktop/narrow browser tests.
-- Post-merge Main Verify #52999644097 and Pages deploy #52999644192 passed.
+- Main: `e10b649f6d7ea82ebc0a341068b5605a03333849`.
+- PR #457 outgoing family-call lifecycle and #458 the existing C2-72 incoming Appa call are integrated. Both preserve the four existing family contacts and authored outcomes; calls are not live AV.
+- PR #460 integrated text-only profiles for the eight existing feed identities, profile links, and save-local player posts (20 maximum, 240 characters each) with deletion. No NPC delivery/replies or relationship effects.
+- PR #460 exact-head Verify #53004180033 passed 1,219/1,219 tests and 42/42 desktop/narrow browser tests; post-merge Verify #53004694652 and Pages deploy #53004694689 passed.
+- PR #461 standardised the profile test loader; exact-head and post-merge Verify passed 1,215/1,215 tests and 40/40 browser tests. Pages deploy #53002730104 passed.
 - Chapters One and Two integrated; Phase 0–3 accepted complete. Phase 4 active; Phase 5 queued.
 
 ## Phase 4 integrated state
 - #442 call interaction research, #444 calendar/invitation research, #448 social-feed vertical slice, #449 Ananya authored content, #450 Ananya runtime message, #451 revised acceptance, #452 messaging research/content, #454 Meera player-originated messaging and #455 Arjun call response are merged.
 - #447 is closed as duplicate; its proposed Arjun response is integrated through #455.
 - Meera C2-47 player-originated messaging is save-backed, multi-turn, authored, delayed to existing schedule windows and deep-linked through Alerts. Legacy free-text composer remains a local note/comment, not delivered NPC messaging.
-- Social feed has eight authored resident posts with gated comments/replies and persistent publication/read/like state.
-- #457 outgoing calls and #458 the existing incoming Appa call now provide save-backed family-call flows for the four existing family contacts and the existing C2-72 event. Video calls remain invitation-gated illustrated scenes, not live AV.
-- Calendar has one authored invitation (Ananya lane clean-up) plus player reminders. Do not invent fake invitations or duplicate the objective/reminder engine.
+- Social feed has eight authored resident posts, gated comments/replies, persistent publication/read/like state, text-only profiles and save-local player updates. It is a bounded social feature, not a general social network.
+- Calls have outgoing and incoming save-backed family flows for the four existing contacts and the existing C2-72 event. Video calls remain invitation-gated illustrated scenes, not live camera/microphone calls.
+- Calendar has one authored invitation (Ananya lane clean-up), the existing weekly resident/place rhythm and personal reminders. Do not invent invitations or duplicate the objective/reminder engine.
+- Camera saves illustrated scene memories; Gallery displays them. Shared transfers notes/documents within the active save. These are not physical camera capture, cloud sharing or external delivery.
 - Asset-upload hold remains active; no artwork review/generation/integration. No audio before Phase 8; no Xexy runtime/media while held.
 
 ## Active work
-- PR #460: text-only profiles for the existing eight feed identities, author-to-profile navigation, and a bounded save-local player feed composer (20 posts, 240 characters) with deletion. It creates no NPC delivery/replies or relationship changes.
-- PR #461: aligns the profile unit test with the repository's standard TypeScript loader; merge after exact-head checks pass.
-- Remaining after social: calendar/plan value grounded in existing canon; Camera/Gallery/Shared truthfulness; combined save-slot/offline/notification/browser acceptance.
+- Current branch: `avi/phase4-calendar-and-camera-acceptance-2026-12-31`. It adds browser acceptance for the existing invitation → My Plans → calendar → exact alert route and clarifies Camera's no-device-camera boundary.
+- Remaining after this slice: combined save-slot/offline/notification/browser acceptance and decide whether the single authored invitation is sufficient. Adding invitations, new events or NPC social replies requires Candy's creative approval.
 - Keep Phase 5 computer/games queued until combined Phase 4 acceptance passes.
 
 ## Continuity and verification
