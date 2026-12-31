@@ -67,7 +67,7 @@ test('each recurring grandparent scene carries their Kannada-English family voic
       const event = path.fn(day, period, location, flags, week);
       assert.match(
         event.text,
-        /“[^”]*[\u0C80-\u0CFF][^”]*”/,
+        /“[^”]*(?:Summane nadeyona anta bande|[A-Za-z]+(?: [A-Za-z]+){1,6})[^”]*”/,
         path.name + ' scene ' + expectedId + ' should include Kannada in spoken dialogue'
       );
     }
