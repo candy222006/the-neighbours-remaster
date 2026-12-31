@@ -1,13 +1,13 @@
 ## Latest verified Chapter Two checkpoint — 31 December 2026
 
-- Last verified PR #283 runtime/source head: `fb5fb2e71896ce50b9778aa0dca76227832ac3f4`. Verify game [#52871778944](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52871778944) passed on this exact code head: **762/762 tests**, story/relationship validation, TypeScript checking and Vite production build. The current branch has only documentation-status changes since that verified code head.
+- Last verified PR #283 runtime/source head: `13216f44ce3b06f8faab2d1afe982a2567edede7`. Verify game [#52873411565](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52873411565) passed on this exact code head: **762/762 tests**, story/relationship validation, TypeScript checking and Vite production build. Main currently points to `973dd4ccb005f84ddb4eb9048e0f192420af852a`; PR #283 and PR #371 remain separate, open, draft and unmerged.
 - The route parser reports **72,192 shortest / 72,271 representative / 72,385 longest** player-facing words across 61 required entries and seven major choices under full-attendance/full-cast assumptions. These are editorial selected-path estimates, not measured playtime or a typical-playthrough prediction.
 - The eight shared-period pairs requiring a no-time secondary interaction remain protected by source-level regression tests and explicit route-order notes; all sixteen same-date/period groupings have been audited.
 - The runtime crosswalk records 61/61 required entries connected. Optional C2-41 is now a separate Shetty-home story activity and does not pre-empt the C2-13 Deepa callback; C2-63 remains unscheduled.
 - C2-01 missed-window recovery, presence-gated C2-12 choice responses, private-trial continuity and C2-14 reflection (including prior participation when the later trial is private) are regression-tested. The seven approved major choices remain unchanged.
 - PR #283 remains open, draft and unmerged. PR #371 remains separate, open, draft and unmerged. No manual playthrough, native-speaker review, Android test or APK readiness is claimed.
 
-## Isha callback window and exact-head verification — 31 December 2026
+## Earlier Isha callback window verification — 31 December 2026
 
 - The optional Isha print-test callback now resolves on **Saturday morning from world Week Four onward**, after `met-isha` and `isha-arc-3-complete`. The Week Three Saturday-morning window remains reserved for C2-60 coursework.
 - The callback uses Isha's existing Shetty-home availability. It does not create a new schedule, flag, scene, choice or relationship system.
@@ -109,8 +109,6 @@ The screenplay has **63 top-level headings**: 61 required entries plus optional 
 The C2-74 missed-C2-16 first-meeting recovery is author-only and excluded from the selected-path count. When Candy missed C2-16, Shankar introduces Basavaraj before Basavaraj's ordinary greeting; the already-met path retains the familiar greeting. The regression test checks this order without adding player-facing words or runtime flags.
 
 Chapter One PR #371 remains open, draft and unmerged at source/test head `67168c7da5e9e7a153323d3d16562f8e05f15cf8`; Verify game **#3452 passed** on that exact head. No timed story-only playthrough, manual playtest, Android-device test, runtime integration or APK build is claimed. No rebase or merge, Chapter Three or gameplay integration during this story pass.
-
----
 
 ---
 ---

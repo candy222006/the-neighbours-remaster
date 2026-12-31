@@ -1,6 +1,6 @@
 ## Latest Chapter Two story checkpoint — 31 December 2026
 
-- Last verified PR #283 runtime/source head: `fb5fb2e71896ce50b9778aa0dca76227832ac3f4`. Verify game [#52871778944](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52871778944) passed on this exact code head: **762/762 tests**, story/relationship validation, TypeScript checking and Vite production build. The current branch has only a documentation-status refresh since that verified code head.
+- Last verified PR #283 runtime/source head: `13216f44ce3b06f8faab2d1afe982a2567edede7`. Verify game [#52873411565](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52873411565) passed on this exact code head: **762/762 tests**, story/relationship validation, TypeScript checking and Vite production build. Main currently points to `973dd4ccb005f84ddb4eb9048e0f192420af852a`; PR #283 and PR #371 remain separate, open, draft and unmerged. No merge or rebase was performed.
 - All **61 required Chapter Two screenplay entries are connected to runtime**. The two optional top-level entries are C2-41 (now a separate no-time Shetty-home story activity) and C2-63 (archived and unscheduled). C2-28 morning remains an alternative to C2-41, not an additional required scene.
 - C2-41 requires Deepa and Kabir to be actually present, recovers only missing first meetings, and is offered separately from the C2-13 Deepa callback so it does not take priority away from that callback.
 - C2-01/C2-12 now preserve actual acquaintance and presence for every resident line. If C2-01 is missed, C2-12 remains reachable in its later scheduled window with an honest resident-led recap. Candy-only trial paths distinguish an earlier private visit, an earlier resident-led conversation, and a missed opening; C2-14's close preserves that history.
@@ -11,7 +11,7 @@
 
 ---
 
-## Latest combined story audit checkpoint — 31 December 2026
+## Previous combined story audit checkpoint — 31 December 2026 (superseded by the checkpoint above)
 
 - PR #283 remains **open, draft and unmerged** at exact source/test head `c8fb384b4a60e40f829cc933ca6b1f8a7a5f4774`. Verify game **#52833538914 passed**: **744/744 tests**, story/relationship validation, TypeScript checking and Vite production build. The selected-path parser in that run reports **72,067 shortest / 72,146 representative / 72,260 longest** player-facing words across 61 required entries and seven major choices, under full-attendance/full-cast assumptions. These are editorial estimates, not measured playtime.
 - Isha's optional print-test callback now uses her existing **Saturday-morning window from world Week Four onward**, after `isha-arc-3-complete`. It no longer competes with the existing Week Three coursework scene or Isha's own arc. The dedicated callback test, shared-space follow-through test and date-boundary regression were aligned with the new window. No new scene, choice, flag or schedule was added.
@@ -22,7 +22,7 @@
 
 ---
 
-## Latest combined story route-accessibility checkpoint — 31 December 2026
+## Previous combined story route-accessibility checkpoint — 31 December 2026 (historical)
 
 - PR #283 remains **open, draft and unmerged**. Verified source/test head: 099476753cdee9134233f6628985bf3a31dd356a. Verify game **#52829547182 passed** with **743/743 tests**, story/relationship validation, TypeScript checking and Vite production build. Later matrix/audit/handoff refreshes are documentation-only.
 - Final-night regression: when C2-82 is missed, C2-84 remains unavailable as its dependent scene, but C2-14 still closes Chapter Two on Monday. Guarded by `tests/chapter-two-date-boundary-close.test.mjs`; no runtime change.
@@ -51,7 +51,7 @@ C2-83 is available only after Candy has met Meera and completed C2-61's existing
 
 ---
 
-## Latest Chapter Two verification checkpoint — 30 December 2026
+## Previous Chapter Two verification checkpoint — 30 December 2026 (historical)
 
 PR #283 remains **open, draft and unmerged** on `avi/chapter-two-mainline-expansion-1`, based on `main` at `912dd4f2667a7a6112468115667c1c9915576d23`. The latest story/test head is `499f4958caa6a05925ed0a366b5ce750fd48ff5e`; Verify game **#3564 passed on that exact head** with **614/614 tests**, story/relationship validation, TypeScript checking and Vite production build. [Run #3564](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52611448159).
 
@@ -62,8 +62,6 @@ The screenplay has **63 top-level headings**: 61 required entries plus optional 
 The C2-74 missed-C2-16 first-meeting recovery is author-only and excluded from the selected-path count. When Candy missed C2-16, Shankar introduces Basavaraj before Basavaraj's ordinary greeting; the already-met path retains the familiar greeting. The regression test checks this order without adding player-facing words or runtime flags.
 
 Chapter One PR #371 remains open, draft and unmerged at source/test head `67168c7da5e9e7a153323d3d16562f8e05f15cf8`; Verify game **#3452 passed** on that exact head. No timed story-only playthrough, manual playtest, Android-device test, runtime integration or APK build is claimed. No rebase or merge, Chapter Three or gameplay integration during this story pass.
-
----
 
 ---
 ---
