@@ -10,7 +10,7 @@
 
 This audit's detailed phone/computer inventory below is a dated pre-final-Phase-4 snapshot, not the current implementation ledger. PR #464 has since been merged: Phase 4 is accepted complete within its deliberately narrow authored scope, with one invitation (Ananya's Saturday lane clean-up). The latest Phase 4 baseline remains 1,219/1,219 automated tests and 46/46 desktop/narrow browser tests. Current phone details are recorded in `docs/CHATGPT-HANDOFF.md` and `docs/PHASE-4-REVISED-PHONE-ACCEPTANCE-MATRIX-2026-12-31.md`.
 
-Phase 5 is now active. The first bounded runtime slice is Townline, a computer social website reusing the phone's shared feed/profile/like/read/player-post/comment state. It does not add duplicate social data, remote delivery or automatic NPC replies. This slice is being developed on `avi/phase5-townline-shared-social`; it is not yet merged. The YouTube-like platform still requires a researched, approved local-media plan and remains subject to the asset/audio holds. Last Stand career-record expansion remains deferred.
+Phase 5 is now active. The first bounded runtime slice is Townline, a computer social website reusing the phone's shared feed/profile/like/read/player-post/comment state. It does not add duplicate social data, remote delivery or automatic NPC replies. This slice is being developed on PR #466 (`avi/phase5-townline-shared-social-clean`); it is not yet merged. The YouTube-like platform still requires a researched, approved local-media plan and remains subject to the asset/audio holds. Last Stand career-record expansion remains deferred.
 
 ## Executive decision
 
