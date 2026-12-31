@@ -100,3 +100,34 @@ No engine migration and no new dependency are justified by this research. Contin
 - [Monogatari](https://monogatari.io/) — browser-based open visual-novel architecture.
 - [Pixi'VN](https://pixi-vn.com/) — modular web visual-novel engine reference with Ink, TypeScript and JSON story options plus character/scene transition APIs; its exact licence and production maturity were not established in this pass, so do not adopt or copy until verified.
 - [Ren'Py Android packaging](https://www.renpy.org/doc/html/android.html) — packaging reference only; our established WebView/manual APK workflow remains authoritative.
+
+
+### Additional independent review — 31 December 2026
+
+This supplementary pass strengthens the initial Phase 4 research. These references are additive; they do not change the Phase 4 scope or imply new implementation.
+
+**Official Ren'Py technical documentation**
+- [Screens and Screen Language](https://www.renpy.org/doc/html/screens.html): separates story imagery from UI screens and actions; useful for keeping phone presentation separate from state transitions.
+- [Saving, Loading, and Rollback](https://www.renpy.org/doc/html/save_load_rollback.html): explains which runtime elements are restored, including current statement, visible images/screens, music and mutable game state.
+- [Persistent Data](https://www.renpy.org/doc/html/persistent.html): shows why cross-run unlock state (such as a gallery) should be distinct from a per-run save.
+- [Image Gallery, Music Room and Replay](https://www.renpy.org/doc/html/rooms.html): gallery unlocks can use explicit conditions; replay can return to the invoking game context without changing it.
+- [Audio](https://www.renpy.org/doc/html/audio.html): separate channels/mixers, queue/fade behaviour and independent volume controls.
+
+**Additional open-source source inspection**
+- [Monogatari](https://github.com/Monogatari/Monogatari), MIT: its TypeScript/browser VN documentation and README identify mobile-responsive presentation, PWA/offline support, save/load, rollback, history, auto/skip, multimedia and explicit asset preload/unload. This is a relevant browser platform reference; no migration is recommended.
+- [Galgame Web Engine](https://github.com/bettercallcaleb/galgame-web-engine), MIT: inspected `docs/ARCHITECTURE.md`, `docs/STORY_SCHEMA.md`, `js/engine-state2.js`, `js/engine-story.js` and `js/engine-ui.js`. Its implementation uses an explicit current-node/variable state, typed node handlers, save snapshots, rollback/history, CG unlocks and separate BGM/SFX controls. Its small localStorage save model is not a substitute for our versioned multi-slot save system; adopt principles, not code or architecture wholesale.
+
+**Public adult-VN design/developer references**
+- [Jury AVN — Game Mechanics](https://www.jury-avn.com/game-mechanics): developer describes layered choices, route progress influencing later scene variation and the corresponding render/content multiplication cost. Lesson: allow meaningful state-dependent variation, but avoid combinatorial scene explosion.
+- [Bound by Night — developer note](https://boundbynight.itch.io/bbn-vn/devlog/226444/bts-sex-and-violence-in-bound-by-night): developer describes intimate scenes as serving plot or relationship development rather than appearing as disconnected rewards.
+- [Amai Works — Choices Part 2: Exploration](https://amai-works.itch.io/complex-relations/devlog/210011/choices-part-2-exploration): developer argues choices should be relevant, understandable and lead to meaningful near-term outcomes.
+- [Love vs Lust feature overview](https://www.macgaming.com/news/love-vs-lust-the-story-of-a-gigolo-on-mac): secondary coverage describes a phone, journal, gallery and replay theatre as connected player-facing systems. This is a feature observation, not evidence of internal code.
+
+**Additional lessons for THE NEIGHBOURS**
+- Keep the phone a coherent narrative surface backed by canonical, persisted state; derived badges should not become independently mutable counters.
+- Keep player-authored outbox entries distinct from NPC-authored communication. Do not invent replies or unread events.
+- Later replay/gallery features should separate per-slot story state from cross-run unlock state, and replay must not mutate the active campaign.
+- Relationship values, route commitment and explicit scene consent are separate state concepts. A numeric relationship score never grants consent.
+- Intimate scenes should be character-led, opt-in, have ongoing check-ins and a genuine stop/defer option, then carry meaningful aftermath and later continuity.
+- Branching variation should be selected deliberately: use conditional scenes and recombination where appropriate rather than rendering every permutation.
+- Keep the current Vite + TypeScript + DOM/CSS + browser APIs + Anime.js stack unless a task-specific comparison proves a material advantage to changing it.
