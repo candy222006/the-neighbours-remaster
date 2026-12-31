@@ -119,3 +119,18 @@ test('malformed or conflicting delivery records are discarded safely', async () 
   const retained = module.retainMeeraPlayerConversationFlags(conflicting, prerequisites);
   assert.equal(retained.some(flag => flag.startsWith('phone-player-originated:v1:')), false);
 });
+
+test('phone integration uses exact alert targets, existing schedule data and no journal/story side effects', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /deliverDueMeeraPlayerReply/);
+  assert.match(main, /allScheduledPeople\(WORLD_DAYS\[dayIndex % WORLD_DAYS\.length\], WORLD_PERIODS\[periodIndex\]/);
+  assert.match(main, /targetId: message\.id/);
+  assert.match(main, /data-phone-target = message\.id/);
+  assert.match(main, /markMeeraPlayerMessagesRead/);
+  const renderer = main.slice(
+    main.indexOf('function appendMeeraPlayerOriginatedConversation'),
+    main.indexOf('function renderPrivatePhoneThreads')
+  );
+  assert.doesNotMatch(renderer, /recordJournalEntry|state\.history\.push|state\.relationships/);
+  assert.match(main, /retainMeeraPlayerConversationFlags\(rawFlags, restoredFlagsWithPhoneConversations\)/);
+});
