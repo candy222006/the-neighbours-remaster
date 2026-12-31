@@ -42,7 +42,7 @@ test('Townline is a discoverable computer website with a real authored landing p
   const page = web.getComputerWebPage('townline-feed');
   assert.ok(page);
   assert.equal(page.siteId, site.id);
-  assert.ok(page.body.includes('shared between the phone and computer'));
+  assert.ok(page.body.includes('visible across the phone and computer'));
   assert.ok(web.searchComputerWeb('social neighbourhood updates').some(item => item.id === 'townline-feed'));
 });
 
