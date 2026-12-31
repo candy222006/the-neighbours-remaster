@@ -214,6 +214,9 @@ app.innerHTML = `
     <div class="chapter-tag" id="chapter-tag">CHAPTER 01 · A PLACE TO STAY</div>
     <div class="title-screen" id="title-screen">
       <div class="title-backdrop-grain" aria-hidden="true"></div>
+      <div class="menu-character-stage title-character-stage" data-menu-character-stage="title" aria-hidden="true">
+        <figure class="menu-character-card" data-menu-character="ananya"><div class="title-character-frame"><img alt=""><div class="portrait-motion"><span class="portrait-eyelid portrait-eyelid-left"></span><span class="portrait-eyelid portrait-eyelid-right"></span></div></div><figcaption>Ananya</figcaption></figure>
+      </div>
       <section class="title-menu-panel" aria-label="Main menu">
         <div class="title-brand-kicker"><span class="brand-rule"></span> A NEIGHBOURHOOD STORY <span class="brand-rule"></span></div>
         <div class="title-brand"><span class="title-brand-small">THE</span><h1>NEIGHBOURS</h1><span class="title-brand-edition">REMASTERED · COASTAL KARNATAKA</span></div>
