@@ -1,13 +1,28 @@
-# Android
+# Android WebView wrapper
+The repository includes a lightweight native Android WebView host for the Vite game.
 
-Android packaging will be integrated after the browser-based game foundation is stable.
+## Development APK
+The **Build Android debug APK** GitHub Actions workflow builds the web game, packages its production files as local Android assets, and assembles an installable debug APK. It runs for relevant pull requests and pushes to main, or can be started manually from Actions.
 
-Target: a lightweight Android WebView wrapper with offline local assets, **landscape-only screen orientation**, predictable back-button behaviour, safe-area handling and reliable save persistence.
+Download the **the-neighbours-debug-apk** artifact from a successful workflow run. This is a debug-signed development build, not a Play Store release or a claim of device acceptance.
 
-The game is landscape-first. When the native Android project is introduced, configure the main activity for landscape orientation (and ensure configuration changes do not silently rotate the game into portrait). Verify the lock on a physical device before calling Android orientation complete.
+## Wrapper behaviour
+- Landscape-only activity orientation.
+- Offline local assets served through AndroidX WebViewAssetLoader at the appassets origin.
+- JavaScript and DOM storage enabled for the existing game runtime and local saves.
+- File/content URL access disabled; no network permission is requested.
+- System-bar insets are applied to the WebView.
+- Android Back sends Escape to an active game modal/cutscene before exiting.
+- WebView timers pause and resume with the Activity lifecycle.
 
-The APK build workflow will be documented and verified separately. A workflow file existing in the repository does not count as a verified build until a successful build artifact has been installed and tested on a device.
+## Build locally
+From the repository root:
+```bash
+npm install
+npm run build
+gradle -p android assembleDebug
+```
+Requires Android SDK platform 35, JDK 17 and Gradle 8.9.
 
-## Smoke testing
-
-The required Android WebView acceptance checklist is maintained in [`WEBVIEW-SMOKE-TEST.md`](WEBVIEW-SMOKE-TEST.md). It is a prepared gate only; no Android wrapper, APK install or device test is currently claimed.
+## Acceptance status
+The workflow verifies compilation and packages the offline web build. It does **not** replace the manual Android WebView smoke test in WEBVIEW-SMOKE-TEST.md. Install and test the APK on the Realme P4 Pro before claiming physical-device acceptance or release readiness.
