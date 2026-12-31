@@ -224,12 +224,12 @@ For each Mira-owned vertical slice:
 2. Define the acceptance gap and smallest justified scope.
 3. Complete and link the task-specific research brief before implementation.
 4. State the recommended design/technology and why it fits this repository.
-3. Implement on a fresh branch from current main; avoid overlapping files or coordinate serial integration.
-4. Add tests for success, failure, persistence, offline and regression paths as applicable.
-5. Run the full required Verify workflow on the exact PR head.
-6. Report PR, branch, head SHA, changed files, dependencies, test evidence and anything not tested in PR #257.
-7. Avi reviews the exact diff and evidence; fixes are requested before merge where necessary.
-8. Update roadmap/handoff only with verified outcomes.
+5. Implement on a fresh branch from current main; avoid overlapping files or coordinate serial integration.
+6. Add tests for success, failure, persistence, offline and regression paths as applicable.
+7. Run the full required Verify workflow on the exact PR head.
+8. Report PR, branch, head SHA, changed files, dependencies, test evidence and anything not tested in PR #257.
+9. Avi reviews the exact diff and evidence; fixes are requested before merge where necessary.
+10. Update roadmap/handoff only with verified outcomes.
 
 A feature is not complete because a screen, button, data type, placeholder or authored test exists. Completion requires reachable player-facing behaviour, correct rules, persistence where appropriate, cross-system consistency, failure/recovery handling, automated coverage and approved integration.
 
