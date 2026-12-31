@@ -74,7 +74,8 @@ import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWard
 import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior';
 import type { PetId } from './world/pets/types';
 import { createHarbourState, normaliseHarbourState, restockHarbour, buyHarbourUpgrade, setHarbourPrice, openHarbourDay, getHarbourForecast, HARBOUR_UPGRADES } from './world/harbour-days';
-import { createBattleState, stepBattle, reloadBattleWeapon, battleAliveCount, getBattleRadar, type BattleState, type BattleInput } from './world/last-stand';
+import { createBattleState, stepBattle, reloadBattleWeapon, battleAliveCount, type BattleState, type BattleInput } from './world/last-stand';
+import { drawLastStandArena } from './world/last-stand-renderer';
 import { createTideboundState, getTideboundProgress, recordTideboundClear, setTideboundLastLevel, stepTideboundState, TIDEBOUND_LEVELS, TIDEBOUND_TILE_SIZE, type TideboundState } from './world/computer-adventure';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS, getComputerNotes, hasLegacyComputerNote, replaceComputerNotes, MAX_COMPUTER_NOTES, MAX_COMPUTER_NOTE_BODY_LENGTH, MAX_COMPUTER_NOTE_TITLE_LENGTH, type ComputerNote, getComputerUserFiles, replaceComputerUserFiles, MAX_COMPUTER_USER_FILES, MAX_COMPUTER_USER_FILE_NAME_LENGTH, MAX_COMPUTER_USER_FILE_CONTENT_LENGTH, type ComputerUserFile, retainComputerTaskFlags } from './world/computer';
 import { COMPUTER_WEBSITES, getComputerWebsite, getComputerWebPage, searchComputerWeb, retainComputerWebReadFlags } from './world/computer-web';
@@ -6377,35 +6378,23 @@ function renderBattleArena(container: HTMLElement, desktop: boolean): void {
   const keys=new Set<string>();
   const setMessage=(value:string)=>{message.textContent=value;};
   const draw=()=>{
-    const p=battleState.player,camX=p.x-canvas.width/2,camY=p.y-canvas.height/2;
-    ctx.clearRect(0,0,canvas.width,canvas.height);
-    ctx.fillStyle='#426d4c';ctx.fillRect(0,0,canvas.width,canvas.height);
-    ctx.save();ctx.translate(-camX,-camY);
-    ctx.fillStyle='#5d7650';
-    for(let x=0;x<1800;x+=90)for(let y=0;y<1200;y+=90){ctx.globalAlpha=((x/90+y/90)%2)*.06+.02;ctx.fillRect(x,y,88,88);}ctx.globalAlpha=1;
-    ctx.strokeStyle='#a9c58a';ctx.lineWidth=4;ctx.setLineDash([15,12]);ctx.beginPath();ctx.arc(battleState.zoneX,battleState.zoneY,battleState.zoneRadius,0,Math.PI*2);ctx.stroke();ctx.setLineDash([]);
-    ctx.fillStyle='#354e3c';for(let i=0;i<18;i++){const x=140+(i*271)%1500,y=100+(i*193)%1000;ctx.fillRect(x-30,y-22,60,44);ctx.strokeStyle='#8a9975';ctx.lineWidth=3;ctx.strokeRect(x-30,y-22,60,44);ctx.fillStyle='#354e3c';}
-    for(const item of battleState.loot){ctx.fillStyle=item.kind==='medkit'?'#d8e8dc':item.kind==='rifle'?'#d8b16c':item.kind==='armour'?'#6eb3b2':'#e5d18c';ctx.beginPath();ctx.arc(item.x,item.y,11,0,Math.PI*2);ctx.fill();ctx.fillStyle='#17251b';ctx.font='bold 12px sans-serif';ctx.textAlign='center';ctx.fillText(item.kind==='medkit'?'＋':item.kind==='rifle'?'R':item.kind==='armour'?'A':'•',item.x,item.y+4);}
-    for(const bullet of battleState.bullets){ctx.fillStyle=bullet.owner===0?'#f9e2a0':'#ff9c76';ctx.beginPath();ctx.arc(bullet.x,bullet.y,4,0,Math.PI*2);ctx.fill();}
-    const units=[...battleState.bots,p];for(const unit of units){if(!unit.alive)continue;ctx.save();ctx.translate(unit.x,unit.y);ctx.rotate(unit.angle);ctx.fillStyle=unit.id===0?'#e7d2a4':'#cf7868';ctx.strokeStyle=unit.id===0?'#fff0c8':'#5c2925';ctx.lineWidth=3;ctx.beginPath();ctx.arc(0,0,15,0,Math.PI*2);ctx.fill();ctx.stroke();ctx.fillStyle='#26342b';ctx.fillRect(3,-4,22,8);ctx.restore();if(unit.id!==0){ctx.fillStyle='#1d2a20';ctx.fillRect(unit.x-17,unit.y-27,34,5);ctx.fillStyle='#d97c69';ctx.fillRect(unit.x-17,unit.y-27,34*unit.hp/100,5);}}
-    ctx.restore();
-    // Fixed tactical radar: full-arena contacts remain visible as the camera follows the player.
-    const radar=getBattleRadar(battleState),rw=154,rh=112,rx=canvas.width-rw-14,ry=14,pad=9;
-    ctx.save();ctx.fillStyle='#101b17d9';ctx.strokeStyle='#d9c79b99';ctx.lineWidth=1.5;
-    ctx.beginPath();ctx.roundRect(rx,ry,rw,rh,8);ctx.fill();ctx.stroke();
-    ctx.fillStyle='#d9c79b';ctx.font='bold 9px system-ui';ctx.textAlign='left';ctx.fillText('TACTICAL RADAR',rx+pad,ry+13);
-    const mx=rx+pad,my=ry+22,mw=rw-pad*2,mh=rh-31;
-    ctx.strokeStyle='#a7b99455';ctx.lineWidth=1;ctx.strokeRect(mx,my,mw,mh);
-    ctx.strokeStyle='#c9d7a8';ctx.setLineDash([4,3]);ctx.beginPath();ctx.ellipse(mx+radar.zone.x*mw,my+radar.zone.y*mh,radar.zone.radiusX*mw,radar.zone.radiusY*mh,0,0,Math.PI*2);ctx.stroke();ctx.setLineDash([]);
-    for(const contact of radar.contacts){
-      ctx.beginPath();ctx.arc(mx+contact.x*mw,my+contact.y*mh,contact.kind==='player'?4:contact.kind==='opponent'?2.8:2,0,Math.PI*2);
-      ctx.fillStyle=contact.kind==='player'?'#fff0ad':contact.kind==='opponent'?'#ed8c79':contact.lootKind==='medkit'?'#d8e8dc':contact.lootKind==='rifle'?'#d8b16c':contact.lootKind==='armour'?'#6eb3b2':'#e5d18c';ctx.fill();
-    }
-    ctx.restore();
-    const pct=Math.max(0,p.hp)/100;hud.health.textContent=String(Math.ceil(p.hp));hud.armour.textContent=String(Math.ceil(battleState.armour));hud.kills.textContent=String(battleState.kills);hud.ammo.textContent=battleState.ammo+' / '+battleState.reserve;hud.alive.textContent=String(battleAliveCount(battleState));hud.zone.textContent='ZONE '+Math.round(battleState.zoneRadius)+'m';
+    const p=battleState.player;
+    drawLastStandArena(ctx,battleState,canvas.width,canvas.height);
+    const pct=Math.max(0,p.hp)/100;
+    hud.health.textContent=String(Math.ceil(p.hp));
+    hud.armour.textContent=String(Math.ceil(battleState.armour));
+    hud.kills.textContent=String(battleState.kills);
+    hud.ammo.textContent=battleState.ammo+' / '+battleState.reserve;
+    hud.alive.textContent=String(battleAliveCount(battleState));
+    hud.zone.textContent='ZONE '+Math.round(battleState.zoneRadius)+'m';
     if(battleState.messageTimer>0)setMessage(battleState.message);
-    const healthColor=pct<.3?'#e47a6d':'#d8e8ca';hud.health.style.color=healthColor;
-    if(battleState.ended){overlay.hidden=false;overlay.querySelector('strong')!.textContent=battleState.result==='victory'?'VICTORY':'ELIMINATED';overlay.querySelector('span')!.textContent=battleState.result==='victory'?'YOU ARE THE LAST ONE STANDING':'YOU SURVIVED '+Math.floor(battleState.elapsed)+' SECONDS';start.textContent='PLAY AGAIN';}
+    hud.health.style.color=pct<.3?'#e47a6d':'#d8e8ca';
+    if(battleState.ended){
+      overlay.hidden=false;
+      overlay.querySelector('strong')!.textContent=battleState.result==='victory'?'VICTORY':'ELIMINATED';
+      overlay.querySelector('span')!.textContent=battleState.result==='victory'?'YOU ARE THE LAST ONE STANDING':'YOU SURVIVED '+Math.floor(battleState.elapsed)+' SECONDS';
+      start.textContent='PLAY AGAIN';
+    }
   };
   const aimAtNearest=()=>{const p=battleState.player;const target=battleState.bots.filter(b=>b.alive).sort((a,b)=>Math.hypot(a.x-p.x,a.y-p.y)-Math.hypot(b.x-p.x,b.y-p.y))[0];if(target){input.aimX=target.x-p.x;input.aimY=target.y-p.y;}};
   const loop=(now:number)=>{if(!running)return;if((desktop&&$('#computer-modal').hidden)||(!desktop&&($('#phone-modal').hidden||activePhoneTab!=='games'))){stopBattleArena();return;}const dt=Math.min(.05,(now-last)/1000||0);last=now;
