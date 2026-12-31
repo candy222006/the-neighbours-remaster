@@ -1,11 +1,13 @@
-# Phase 5 Research Brief — Last Stand career records
+> **Priority correction (31 December 2026):** This was the first proposed Phase 5 slice, but Candy has since clarified that the phone/computer ecosystems remain too shallow and that the current messaging/social/media experience is not complete. This proposal is paused. The controlling priority is the [Phone and Computer — Player-Value Audit](../DEVICE-ECOSYSTEM-PLAYER-VALUE-AUDIT-2026-12-31.md).
+
+# Deferred Phase 5 Research Brief — Last Stand career records
 
 **Task:** Add a compact, save-backed career record for the existing Last Stand game  
 **Owner:** Mira (implementation and tests); Avi (research, creative boundary and review)  
 **Date:** 31 December 2026  
 **Current main:** `ea6155bc9a9b34087e79ff4601265d51d4790d78`  
 **Phase:** Core Development — Phase 5, Computer and substantial games  
-**Status:** Research completed before implementation; no runtime code or dependency change is included in this brief.
+**Status:** DEFERRED by Candy's 31 December 2026 product-value review. This research is retained for later consideration; it is not the active task and must not be implemented ahead of the reopened Phone ecosystem and revised computer priorities. No runtime code or dependency change is included in this brief.
 
 ## 1. Player-facing problem and acceptance gap
 
