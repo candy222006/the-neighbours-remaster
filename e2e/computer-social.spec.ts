@@ -75,5 +75,6 @@ test('Townline shares feed interactions and player updates with the phone', asyn
   const phonePost = page.locator('[data-phone-target="ananya-room-principle-01"]');
   await expect(phonePost).toContainText('A small change can make a room feel different.');
   await expect(phonePost.locator('[data-social-post-like="ananya-room-principle-01"]')).toHaveAttribute('aria-pressed', 'true');
-  await expect(page.locator('[data-player-feed-post="player-post-1"]')).toContainText('I noticed the rain settling along the lane today.');
+  await activate(page.locator('#phone-feed-posts').getByRole('button', { name: 'YOUR PROFILE' }));
+  await expect(page.locator('#phone-feed-posts .phone-feed-profile-post').filter({ hasText: 'I noticed the rain settling along the lane today.' })).toBeVisible();
 });
