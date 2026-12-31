@@ -1272,3 +1272,11 @@ C2-79 is available Sunday 28 June morning at Corner Café while Nikhil is alread
 ## C2-82 Sunday-night family pause and C2-84 sequence — 30 December 2026
 
 C2-82 is available only at the grandparents' home during the Sunday-night period, after the ordinary Sunday-evening household window, and only while both Ajja and Ajji are scheduled there. It does not advance time. Its Lake Lights callback is attendance-gated. C2-84 is now gated behind `c2-82-complete`, ensuring the veranda conversation precedes the final book-on-shelf scene in the same night. If C2-82 is missed by leaving the night period, C2-84 is not offered later as though the sequence occurred.
+
+## Current owner decision — acceptance gates updated (31 December 2026)
+
+The project owner has explicitly waived the human timed story-only playthrough and the separate fluent-Kannada sign-off as Chapter Two acceptance requirements. These are **not outstanding blockers** and must not be used to hold Chapter Two completion or the next project step.
+
+The accepted basis for Chapter Two story review is the source-level continuity/route audit and automated validation. The exact documentation-head Verify run [#52930456658](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52930456658) passed; the preceding source/test checkpoint passed **765/765 tests**, story/relationship validation, TypeScript checks and the Vite production build.
+
+This waiver does not convert unperformed manual checks into completed tests. Do not claim a measured 5–6-hour playtime, human playthrough, native-speaker Kannada review, Android-device test, deployment or APK readiness. Preserve those distinctions in future status reports.
