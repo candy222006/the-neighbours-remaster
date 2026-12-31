@@ -125,7 +125,7 @@ test('phone integration uses exact alert targets, existing schedule data and no 
   assert.match(main, /deliverDueMeeraPlayerReply/);
   assert.match(main, /allScheduledPeople\(WORLD_DAYS\[dayIndex % WORLD_DAYS\.length\], WORLD_PERIODS\[periodIndex\]/);
   assert.match(main, /targetId: message\.id/);
-  assert.match(main, /bubble\\.dataset\\.phoneTarget = message\\.id/);
+  assert.match(main, /bubble\.dataset\.phoneTarget = message\.id/);
   assert.match(main, /markMeeraPlayerMessagesRead/);
   const renderer = main.slice(
     main.indexOf('function appendMeeraPlayerOriginatedConversation'),
