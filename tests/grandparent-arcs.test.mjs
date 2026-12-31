@@ -65,11 +65,18 @@ test('each recurring grandparent scene carries their Kannada-English family voic
   for (const path of paths) {
     for (const [day, period, location, flags, expectedId, , week = 1] of path.steps) {
       const event = path.fn(day, period, location, flags, week);
-      assert.match(
-        event.text,
-        /“[^”]*(?:Summane nadeyona anta bande|[A-Za-z]+(?: [A-Za-z]+){1,6})[^”]*”/,
-        path.name + ' scene ' + expectedId + ' should include Kannada in spoken dialogue'
-      );
+      const romanisedLines = {
+        'ajja-arc-walk': /Summane nadeyona anta bande/,
+        'ajja-arc-notebook': /Adannella naane nodikollabekilla/,
+        'ajja-arc-route': /Nanage ishtavaada daari ellarigu sarihogutte antilla/,
+        'ajja-arc-close': /Patti illa, kelasavoo illa/,
+        'ajji-arc-cuttings': /Idu chennagide alva/,
+        'ajji-arc-boundary': /gida hanchodu olleyadu/,
+        'ajji-arc-exchange': /Idu maatra nannadu/,
+        'ajji-arc-close': /Idakke swalpa samaya idtini/
+      };
+      assert.match(event.text, romanisedLines[expectedId],
+        path.name + ' scene ' + expectedId + ' should include its authored Romanised Kannada line');
     }
   }
 
@@ -77,8 +84,8 @@ test('each recurring grandparent scene carries their Kannada-English family voic
   const ajji = grandparents.getAjjiArcEvent('SATURDAY', 'AFTERNOON', 'market', [
     'ajji-arc-1-complete', 'ajji-arc-2-complete'
   ]);
-  assert.match(ajja.text, /ಸುಮ್ಮನೆ ನಡೆಯೋಣ/);
-  assert.match(ajji.text, /ಇದು ಮಾತ್ರ ನನ್ನದು/);
+  assert.match(ajja.text, /Summane nadeyona anta bande/);
+  assert.match(ajji.text, /Idu maatra nannadu/);
 });
 
 test('grandparent story moments are available at their authored schedule locations', () => {
