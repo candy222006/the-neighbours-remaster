@@ -185,7 +185,7 @@ test('the live save writer and restore path include every Phase 6 persistent led
     'retainPublicPlaceVisitFlags(rawFlags,'
   ]) assert.ok(restore.includes(helper), 'restoreSave must apply ' + helper);
 
-  assert.match(restore, /retainFestivalActivityFlags\\(\\s*rawFlags,/);
+  assert.match(restore, /retainFestivalActivityFlags\(\s*rawFlags,/);
   assert.match(main, /version: 12/);
   assert.match(main, /PREVIOUS_SLOT_KEY_PREFIXES = \[.*v11-.*v10-.*v9-.*v8-/);
 });
