@@ -33,8 +33,10 @@ Provide the quality-of-life behaviours players expect from polished visual novel
 ### Reading and dialogue
 - Dialogue advance by tap/click or the established keyboard action.
 - History/log with speaker attribution and readable dialogue replay.
-- Rollback to earlier dialogue states, preserving the engine's actual state-restoration semantics.
-- Roll-forward to re-advance through dialogue that was rolled back, where a forward history exists. This is not merely the ordinary next-line action.
+- **Rollback:** step back through previously presented dialogue interactions, one at a time (or repeatedly), restoring the corresponding story state so the player can reread text they tapped past.
+- **Replay after rollback:** the player does not need a separate Roll-forward button or gesture. The ordinary dialogue tap advances from the rolled-back point through the already-seen sequence in its original order until the player catches up to their former position. After catching up, ordinary taps continue new dialogue.
+- Preserve the existing sequence/state while replaying. Do not duplicate side effects, award money/items twice, resend messages, or re-trigger one-time events merely because the player is rereading. If the player makes a different permitted choice, branch handling must be explicit and state-consistent.
+- Keep the History screen as a separate read-only transcript; selecting a history entry may offer a deliberate jump-back only if supported, but simply browsing history must not alter story state.
 - Auto-forward with a configurable delay and a clear pause/stop action.
 - Skip controls with preferences for previously read non-choice passages; never silently skip unresolved choices or unread critical content.
 - Per-slot read-text tracking and dialogue speed remain respected.
@@ -69,8 +71,8 @@ Ren'Py's official gesture recognizer classifies swipes into eight compass direct
 |---|---|---|
 | Swipe up | Open the compact game/quick menu | Ignore when starting on a choice, text input, scrollable panel or active drag. |
 | Swipe down | Toggle dialogue/interface visibility | When hidden, preserve a visible reveal handle and accessible reveal shortcut. |
-| Swipe right | Roll back one dialogue interaction | Only in active dialogue; never when interacting with a map, phone, inventory list or scrollable content. |
-| Swipe left | Roll forward through rolled-back history | Only when a forward-history entry exists; otherwise no action. |
+| Swipe right | Step back to the previous dialogue interaction | Only in active dialogue; never when interacting with a map, phone, inventory list or scrollable content. |
+| Swipe left | No default action | Leave unassigned to avoid inventing a separate forward command; normal tap/click replays the rolled-back sequence. |
 | Long-press on dialogue area | Open contextual reading controls (history, auto-forward, skip, hide UI) | Do not advance dialogue on release; cancel if movement exceeds the long-press radius. |
 | Long-press on a character/object hotspot | Show its contextual inspection/action affordance | Must not trigger a purchase, irreversible choice or intimate action. |
 | Configurable multi-direction gesture | Optional accessibility/help or user-assigned action | Off by default until explicitly enabled and explained in Settings. |
@@ -84,7 +86,7 @@ These are project defaults proposed for usability, not claims about Ren'Py's def
 - Prevent browser page navigation/overscroll from hijacking game gestures where the game surface owns the interaction; preserve normal scrolling inside phone apps and long content.
 - Never interpret a gesture as both a dialogue action and a UI action.
 - Never bind a single casual swipe to a destructive or consequential action.
-- Rollback/roll-forward gestures operate only in a valid dialogue context and show subtle feedback.
+- Rollback gestures operate only in a valid dialogue context and show subtle feedback. There is no dedicated roll-forward gesture: normal dialogue tap/click replays forward through the rolled-back sequence.
 - Long-press must not conflict with text selection, native accessibility, browser context menus or hotspot activation.
 - Respect reduced motion and touch accessibility settings. Provide non-gesture alternatives for every action.
 - Test on narrow landscape touch emulation and, later, the actual Realme P4 Pro. Emulation is not physical-device acceptance.
@@ -119,7 +121,7 @@ Do not present unavailable apps or unimplemented stats as functional. Reuse cano
 
 Settings is the complete preferences surface. It should expose all supported Ren'Py-inspired features and gesture mappings even though the gameplay HUD remains minimal. Organise options by Reading, Controls, Interface, Accessibility, Audio and Save/Load. Do not show controls for systems that do not exist yet.
 
-The quick menu should be compact and context-sensitive. It may provide icon-only access to Save, Load, History, Auto-forward, Skip, Rollback/Roll-forward, Settings and Hide UI when those actions are valid. Phone and Map remain distinct in-world entry points.
+The quick menu should be compact and context-sensitive. It may provide icon-only access to Save, Load, History, Auto-forward, Skip, Rollback, Settings and Hide UI when those actions are valid. Do not add a separate Roll-forward control: normal dialogue tap/click replays the rolled-back sequence. Phone and Map remain distinct in-world entry points.
 
 ## Visual and interaction quality bar
 
@@ -137,7 +139,7 @@ The quick menu should be compact and context-sensitive. It may provide icon-only
 1. **Design contract:** this document and the current menu art-direction document agree on the minimal gameplay surface and complete supporting screen family.
 2. **Source-backed implementation audit:** map each requirement to existing code, tests and actual behaviour. Mark existing, partial, missing or intentionally deferred. Do not rebuild existing functionality.
 3. **Interaction foundation:** implement and test contextual quick menu, hide/reveal behaviour and touch gesture recognizer in a bounded slice.
-4. **Reading controls:** verify rollback/roll-forward, history, auto-forward, skip rules and per-slot read tracking.
+4. **Reading controls:** verify stepwise rollback, normal-tap replay through the rolled-back sequence, history, auto-forward, skip rules and per-slot read tracking. No separate roll-forward button or gesture.
 5. **Save/menu family:** verify save/load/autosave/quick-save, confirmations, screenshots and preferences without weakening migration or slot isolation.
 6. **Phone and map refinement:** keep player stats inside phone apps; keep map and phone distinct; reuse existing state and navigation.
 7. **Responsive QA:** desktop and narrow landscape browser tests first, then physical Android WebView/Realme P4 Pro acceptance when the wrapper exists.
@@ -153,3 +155,8 @@ Acceptance requires real interactions, correct state/persistence, no dead contro
 - Ren'Py — Customizing the Keymap: https://www.renpy.org/doc/html/keymap.html
 
 The gesture direction mapping and interaction safeguards above are our own proposed design for THE NEIGHBOURS. Ren'Py is a reference, not the target engine.
+
+
+## Clarification: rollback and replay semantics
+
+Candy clarified the intended behaviour on 1 January 2027: rollback is primarily a way to recover dialogue the player tapped past. For example, if the player speeds through a scene and then notices an important line, they can step back to the earlier dialogue and reread it. From that point, an ordinary tap shows the next line in the original sequence; continued taps replay the already-seen lines until the player catches up, after which normal new dialogue continues. This is the standard rollback/replay experience, not a separate player-facing "roll-forward" mode or gesture. The implementation must preserve state and avoid duplicating one-time side effects during replay.
