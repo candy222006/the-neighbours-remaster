@@ -1,12 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" role="img" aria-labelledby="title desc">
-<title id="title">The Neighbours</title><desc id="desc">An illustrated neighbourhood gate with a rising sun, home silhouettes and flowing coastal lines.</desc>
+<title id="title">The Neighbours</title>
+<desc id="desc">The Neighbours title framed by living vines, tropical leaves and small birds, above a quiet green neighbourhood beneath the Western Ghats.</desc>
 <defs>
- <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0c9"/><stop offset=".48" stop-color="#d9b77e"/><stop offset="1" stop-color="#a77c4d"/></linearGradient>
- <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#a9c2a4"/><stop offset="1" stop-color="#527568"/></linearGradient>
- <radialGradient id="halo"><stop stop-color="#e8c98f" stop-opacity=".32"/><stop offset="1" stop-color="#e8c98f" stop-opacity="0"/></radialGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0ce"/><stop offset=".5" stop-color="#d9b77e"/><stop offset="1" stop-color="#a77c4d"/></linearGradient>
+ <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9bb98a"/><stop offset="1" stop-color="#426b4d"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#e8c98f" stop-opacity=".3"/><stop offset="1" stop-color="#e8c98f" stop-opacity="0"/></radialGradient>
  <filter id="glow"><feGaussianBlur stdDeviation="7"/></filter>
+ <g id="leaf-shape"><path d="M0 0C-16-20-14-39 1-49C17-34 17-15 0 0Z" fill="url(#leaf)"/><path d="M0-2 1-43" stroke="#d4dfb9" stroke-opacity=".58" stroke-width="1.3"/></g>
+ <g id="bird" fill="#283f32" stroke="#d5c39e" stroke-width="1.1" stroke-linejoin="round"><path d="M0 0q8-10 18-3q8 5 14-2q-2 12-14 12q-7 0-12-4l-8 5 3-9Z"/><path d="M11-4q-2-9 5-12q7 3 4 10" fill="none"/><circle cx="18" cy="-5" r="1" fill="#f3e4c7" stroke="none"/></g>
 </defs>
-<g transform="translate(450 154)">
+<!-- living branches framing the wordmark -->
+<g fill="none" stroke="#597b52" stroke-width="4" stroke-linecap="round">
+ <path d="M95 320C72 255 103 205 140 170S178 95 160 54"><animate attributeName="d" dur="9s" repeatCount="indefinite" values="M95 320C72 255 103 205 140 170S178 95 160 54;M95 320C80 255 115 205 145 170S186 95 160 54;M95 320C72 255 103 205 140 170S178 95 160 54"/></path>
+ <path d="M805 320C828 255 797 205 760 170S722 95 740 54"><animate attributeName="d" dur="10s" repeatCount="indefinite" values="M805 320C828 255 797 205 760 170S722 95 740 54;M805 320C820 255 785 205 755 170S714 95 740 54;M805 320C828 255 797 205 760 170S722 95 740 54"/></path>
+ <path d="M130 210q40-20 52-55M118 265q-30-25-39-55M770 210q-40-20-52-55M782 265q30-25 39-55"/>
+</g>
+<g>
+ <use href="#leaf-shape" transform="translate(142 173) rotate(-42) scale(.9)"/>
+ <use href="#leaf-shape" transform="translate(105 236) rotate(-68) scale(.75)"/>
+ <use href="#leaf-shape" transform="translate(163 116) rotate(32) scale(.72)"/>
+ <use href="#leaf-shape" transform="translate(758 173) rotate(42) scale(.9)"/>
+ <use href="#leaf-shape" transform="translate(795 236) rotate(68) scale(.75)"/>
+ <use href="#leaf-shape" transform="translate(737 116) rotate(-32) scale(.72)"/>
+ <use href="#leaf-shape" transform="translate(122 292) rotate(-70) scale(.55)"/>
+ <use href="#leaf-shape" transform="translate(778 292) rotate(70) scale(.55)"/>
+</g>
+<!-- perched birds -->
+<path d="M106 89q36 5 67-2M729 87q34 7 67 0" fill="none" stroke="#795d43" stroke-width="3" stroke-linecap="round"/>
+<use href="#bird" transform="translate(135 82) scale(.8)"/>
+<use href="#bird" transform="translate(755 79) scale(.7)"/>
+<g transform="translate(450 145)">
  <circle r="126" fill="url(#halo)"><animate attributeName="r" values="116;132;116" dur="7s" repeatCount="indefinite"/></circle>
  <circle r="68" cy="-16" fill="#e7c58c" opacity=".12" filter="url(#glow)"/>
  <path d="M-54 18a54 54 0 0 1 108 0" fill="none" stroke="url(#gold)" stroke-width="2" opacity=".9"/>
@@ -18,9 +41,8 @@
   <path d="M47 66V34l24-18 25 18v32H79V46H64v20z"/>
  </g>
  <g fill="#f1d7a6"><rect x="-61" y="39" width="7" height="12" rx="1"/><rect x="-1" y="30" width="8" height="13" rx="1"/><rect x="68" y="43" width="7" height="10" rx="1"/></g>
- <path d="M-130 82q42-17 84 0t84 0 92 0" fill="none" stroke="url(#sea)" stroke-width="4" stroke-linecap="round" stroke-dasharray="420" stroke-dashoffset="420"><animate attributeName="stroke-dashoffset" from="420" to="0" dur="2.2s" fill="freeze"/></path>
+ <path d="M-130 82q42-17 84 0t84 0 92 0" fill="none" stroke="#a9c2a4" stroke-width="4" stroke-linecap="round" stroke-dasharray="420" stroke-dashoffset="420"><animate attributeName="stroke-dashoffset" from="420" to="0" dur="2.2s" fill="freeze"/></path>
  <path d="M-112 96q36-12 72 0t72 0 72 0" fill="none" stroke="url(#gold)" stroke-width="2" stroke-linecap="round" opacity=".75"><animate attributeName="d" values="M-112 96q36-12 72 0t72 0 72 0;M-112 96q36 12 72 0t72 0 72 0;M-112 96q36-12 72 0t72 0 72 0" dur="6s" repeatCount="indefinite"/></path>
- <path d="M-112-72q-12-15-24-5m248 5q12-15 24-5" fill="none" stroke="#e8d6b7" stroke-width="2" stroke-linecap="round" opacity=".7"><animate attributeName="opacity" values=".3;.8;.3" dur="5s" repeatCount="indefinite"/></path>
 </g>
 <g text-anchor="middle" fill="#f0e4cd">
  <text x="450" y="315" font-family="Georgia, 'Times New Roman', serif" font-size="27" letter-spacing="12" fill="#d9bd94">THE</text>
