@@ -19,7 +19,7 @@ export type SocialFeedPost = {
   role: string;
   body: string;
   requiresFlags: readonly string[];
-  requiresRelationship?: { characterId: string; minimumFamiliarity: number };
+  requiresRelationship?: { characterId: string; familiarityGreaterThan: number };
   comments: readonly SocialFeedComment[];
 };
 
