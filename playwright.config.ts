@@ -13,7 +13,7 @@ export default defineConfig({
   },
   projects: [
     { name: 'chromium-desktop', use: { ...devices['Desktop Chrome'] } },
-    { name: 'chromium-realme-p4-pro-viewport', use: { ...devices['Pixel 7'], viewport: { width: 360, height: 787 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true } }
+    { name: 'chromium-realme-p4-pro-viewport', use: { ...devices['Pixel 7'], viewport: { width: 787, height: 360 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true } }
   ],
   webServer: {
     command: 'npm run dev -- --host 127.0.0.1 --port 4173 --strictPort',
