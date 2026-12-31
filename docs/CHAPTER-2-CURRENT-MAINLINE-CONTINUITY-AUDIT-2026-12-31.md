@@ -28,7 +28,7 @@ The canonical screenplay contains **63 unique top-level C2 scene headings**:
 
 No duplicate top-level C2 scene IDs were found.
 
-The dated screenplay progression contains **62 visit rows**: 61 required entries plus the two separate C2-28 morning/afternoon segments. The route matrix contains **63 dated rows**, adding optional C2-41. All 62 dated screenplay rows were checked against the 2026 calendar; **zero weekday/date mismatches** were found.
+The dated screenplay progression contains **62 visit rows**: 61 required entries plus the two separate C2-28 morning/afternoon segments. The route matrix contains **63 dated rows**, adding optional C2-41. A row-by-row crosswalk confirms that all **62 required screenplay rows match the corresponding route-matrix scene/date rows exactly**; there are no missing or extra required rows. All 62 dated screenplay rows were checked against the 2026 calendar; **zero weekday/date mismatches** were found.
 
 The canonical story window is 15–29 June 2026. The seven approved major choice moments remain:
 1. C2-01 — opening perspective and contribution.
