@@ -211,9 +211,19 @@ Start only after Test APK acceptance.
 
 ## 8. Working cadence and acceptance contract
 
+### 8.1 Mandatory task-specific research gate
+
+Before every substantial Avi- or Mira-owned task, follow [Research-Led Development Protocol](RESEARCH-LED-DEVELOPMENT-PROTOCOL.md). Research mature/adult visual-novel design patterns relevant to that exact task, inspect suitable open-source implementations and licences, compare current technology options against our Vite + TypeScript + DOM/CSS + browser APIs + Anime.js stack, then record what was learned and the chosen approach. Research must precede implementation, not be written retrospectively.
+
+Each task PR must link its research brief or clearly state why the task qualifies for the tiny maintenance exception. Do not copy proprietary assets/code, assume a GitHub repository is open-source without a licence, add dependencies without a fit/maintenance/licence/performance review, or migrate engines without a separate approved proposal. Research is focused and time-boxed; it must lead to a decision and implementation, not become a new delay loop.
+
+**First research pass:** Phase 4 phone-ecosystem findings and the initial design/technology decision are recorded in [the research protocol](RESEARCH-LED-DEVELOPMENT-PROTOCOL.md#6-first-research-pass--phase-4-phone-ecosystem). Mira should read this before completing the Phase 4 audit. Each later Phase 5–9 task and each Refining/Polishing task requires its own task-specific research note; do not reuse the Phase 4 findings as a substitute.
+
 For each Mira-owned vertical slice:
 1. Refresh main, open PRs, branch heads and existing implementation.
-2. State the acceptance gap and smallest justified scope.
+2. Define the acceptance gap and smallest justified scope.
+3. Complete and link the task-specific research brief before implementation.
+4. State the recommended design/technology and why it fits this repository.
 3. Implement on a fresh branch from current main; avoid overlapping files or coordinate serial integration.
 4. Add tests for success, failure, persistence, offline and regression paths as applicable.
 5. Run the full required Verify workflow on the exact PR head.
@@ -250,3 +260,4 @@ A feature is not complete because a screen, button, data type, placeholder or au
 | 31 Dec 2026 | Chapters One and Two are integrated; Phase 3 is accepted; current main baseline is `b699041f43200177f1e6544c6f8d0091356c9601`. | Continue at Phase 4 phone audit. |
 | 31 Dec 2026 | Audio is explicitly included in Phase 8 alongside animation, cinematics and environment presentation. | Keep #153 parked until Phase 8; preserve the asset-upload hold. |
 | 31 Dec 2026 | Delivery order formalised: Core Development → Refining & Enhancing → Polishing → Test APK → Final Android Compilation/Delivery. | Do not start Android packaging before the Test APK gate. |
+| 31 Dec 2026 | Research-led development is mandatory before every substantial task. Initial Phase 4 phone-ecosystem research is documented separately. | Read RESEARCH-LED-DEVELOPMENT-PROTOCOL.md; attach a task-specific brief to each feature PR before coding. |
