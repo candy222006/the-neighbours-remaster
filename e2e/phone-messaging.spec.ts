@@ -138,7 +138,7 @@ test('Meera player-originated message waits for her next around window and compl
   await expect(conversation).toContainText('Meera will reply in her next available window. Expected: MONDAY · EVENING.');
   await expect(conversation).not.toContainText('A little. I stopped asking');
 
-  // Tuesday afternoon is not Meera's authored around window; the reply stays pending.
+  // Monday afternoon is not Meera's authored around window; the reply stays pending.
   await moveSandboxClockAndReopenPhone(page, 0, 1);
   await activate(page.locator('#phone-app-tabs').getByRole('button', { name: 'PRIVATE' }));
   await expect(conversation).toContainText('Meera will reply in her next available window.');

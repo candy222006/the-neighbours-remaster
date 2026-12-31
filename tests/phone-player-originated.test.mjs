@@ -52,6 +52,9 @@ test('a pending reply skips busy windows and is delivered once at its stored due
   const module = await loadModule();
   const started = module.startMeeraPlayerConversation(prerequisites, 'leave-print-open', 0, 0, scheduleAt(2, 0));
   assert.ok(started);
+  const storedDue = module.getMeeraPendingReplyDue(started);
+  const unrelatedChanges = [...started, 'relationship:meera:trust:8', 'unrelated:flag'];
+  assert.deepEqual(module.getMeeraPendingReplyDue(unrelatedChanges), storedDue);
   const early = module.deliverDueMeeraPlayerReply(started, 1, 3);
   assert.equal(early.changed, false);
   assert.equal(module.getMeeraPlayerConversationState(early.flags).stage, 'waiting-first-reply');
@@ -133,4 +136,15 @@ test('phone integration uses exact alert targets, existing schedule data and no 
   );
   assert.doesNotMatch(renderer, /recordJournalEntry|state\.history\.push|state\.relationships/);
   assert.match(main, /retainMeeraPlayerConversationFlags\(rawFlags, restoredFlagsWithPhoneConversations\)/);
+});
+
+test('Meera B1 retains its own final acknowledgement', async () => {
+  const module = await loadModule();
+  const started = module.startMeeraPlayerConversation(prerequisites, 'leave-print-open', 0, 0, scheduleAt(0, 2));
+  const firstReply = module.deliverDueMeeraPlayerReply(started, 0, 2);
+  const chosen = module.chooseMeeraSecondResponse(firstReply.flags, 'take-time', 0, 2, scheduleAt(1, 2));
+  assert.ok(chosen);
+  const final = module.deliverDueMeeraPlayerReply(chosen, 1, 2);
+  assert.equal(module.getMeeraPlayerConversationState(final.flags).messages[3].body,
+    'I will. It feels easier when I don\'t treat every unfinished decision as a problem to solve.');
 });
