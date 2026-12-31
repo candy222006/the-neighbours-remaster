@@ -1843,3 +1843,36 @@
 .phone-feed-comment>p{margin:0;color:#d4d7ca;font:11px/1.5 Georgia,serif;overflow-wrap:anywhere}
 .phone-feed-post-authored>header span{max-width:48%;text-align:right;line-height:1.4}
 .phone-feed-post-authored [data-social-post-like]{min-height:44px;touch-action:manipulation}
+
+
+/* Townline: the computer view reuses the phone's save-backed social state. */
+.computer-social-toolbar{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.computer-social-toolbar input{flex:1 1 220px;min-width:0;padding:10px 12px;border:1px solid #a9c1aa66;background:#0e1916;color:#e5eddf;font:13px Georgia,serif}
+.computer-social-toolbar button,.computer-social-composer>button,.computer-social-post>button,.computer-social-comment-form>button,.computer-social-directory>button{padding:9px 12px;border:1px solid #a9c1aa77;background:#a9c1aa12;color:#dbe5d6;font-size:8px;font-weight:900;letter-spacing:.1em}
+.computer-social-composer{display:grid;gap:8px;margin:14px 0;padding:14px;border:1px solid #a9c1aa44;background:#ffffff08}
+.computer-social-composer>label{color:#d9e4d6;font-size:9px;font-weight:900;letter-spacing:.12em}
+.computer-social-composer textarea,.computer-social-comment-form textarea{width:100%;min-height:56px;resize:vertical;padding:10px;border:1px solid #a9c1aa55;background:#0e1916;color:#e5eddf;font:13px/1.5 Georgia,serif}
+.computer-social-composer>small,.computer-social-footnote{color:#a8b7a6;font-size:10px;line-height:1.5}
+.computer-social-feed{display:grid;gap:10px}
+.computer-social-post{gap:9px}
+.computer-social-post[hidden]{display:none}
+.computer-social-post-header{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.computer-social-post-header>small{color:#a8c0aa;font-size:8px;font-weight:800;letter-spacing:.1em;text-align:right}
+.computer-social-author{padding:0;border:0;background:none;color:#e1d5bb;font:16px Georgia,serif;text-align:left}
+.computer-social-post>small{color:#a8c0aa;font-size:8px;font-weight:800;letter-spacing:.1em}
+.computer-social-post>p{margin:0;color:#dfe5d9;font:13px/1.65 Georgia,serif}
+.computer-social-like{justify-self:start}
+.computer-social-local-note{color:#a8c0aa;font-size:8px;font-weight:900;letter-spacing:.1em}
+.computer-social-comments{display:grid;gap:7px;margin-top:4px;padding-top:10px;border-top:1px solid #ffffff18}
+.computer-social-comments>small{color:#a8c0aa;font-size:8px;font-weight:900;letter-spacing:.12em}
+.computer-social-comment{padding:8px 10px;border-left:2px solid #a9c1aa66;background:#ffffff08}
+.computer-social-comment.is-player-comment{border-left-color:#d5b58a88}
+.computer-social-comment>strong{color:#d7dfd2;font-size:9px}
+.computer-social-comment>p{margin:4px 0 0;color:#cbd5c8;font:12px/1.5 Georgia,serif}
+.computer-social-comment-form{display:grid;gap:7px;margin-top:8px}
+.computer-social-directory{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.computer-social-directory>button{display:grid;gap:5px;justify-items:start;min-height:58px;text-align:left}
+.computer-social-directory>button>strong{font:15px Georgia,serif}
+.computer-social-directory>button>small{color:#a8c0aa;font-size:8px}
+.computer-social-profile-post{margin-top:10px}
+@media(max-width:560px){.computer-social-directory{grid-template-columns:1fr}.computer-social-toolbar input{flex-basis:100%}}
