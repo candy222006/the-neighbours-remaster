@@ -5,7 +5,7 @@ async function activate(locator: Locator): Promise<void> {
   else await locator.click();
 }
 
-async function openPhoneSandbox(page: Page, flags: string[]): Promise<void> {
+async function openPhoneSandbox(page: Page, flags: string[], clock?: { dayIndex: number; periodIndex: number }): Promise<void> {
   await page.goto('/');
   await activate(page.locator('#start-button'));
   await expect(page.locator('#save-slots-modal')).toBeVisible();
@@ -33,6 +33,11 @@ async function openPhoneSandbox(page: Page, flags: string[]): Promise<void> {
   for (const flag of flags) {
     await page.locator('#dev-flag').fill(flag);
     await activate(page.locator('#dev-add-flag'));
+  }
+  if (clock) {
+    await page.locator('#dev-day').fill(String(clock.dayIndex));
+    await page.locator('#dev-period').selectOption(String(clock.periodIndex));
+    await activate(page.locator('#dev-set-clock'));
   }
 
   // Keep the temporary sandbox state active while exposing the actual game UI.
@@ -102,6 +107,94 @@ test('the exact unread message alert opens the Meera conversation on a narrow ph
   await expect(conversation).toBeFocused();
 });
 
+
+async function moveSandboxClockAndReopenPhone(page: Page, dayIndex: number, periodIndex: number): Promise<void> {
+  await activate(page.locator('#phone-modal button[aria-label="Close phone"]'));
+  const drawer = page.locator('#neighbours-dev-drawer');
+  await drawer.evaluate(element => { (element as HTMLElement).hidden = false; });
+  await page.locator('#dev-day').fill(String(dayIndex));
+  await page.locator('#dev-period').selectOption(String(periodIndex));
+  await activate(page.locator('#dev-set-clock'));
+  await drawer.evaluate(element => { (element as HTMLElement).hidden = true; });
+  await activate(page.locator('#phone-button'));
+  await expect(page.locator('#phone-modal')).toBeVisible();
+}
+
+const meeraMessagingPrerequisites = [
+  'met-meera',
+  'c2-47-complete',
+  'c2-47-consent-respected',
+  'c2-47-private-folder',
+  'phone-conversation:v1:meera-c2-47:reply:reassure'
+];
+
+test('Meera player-originated message waits for her next around window and completes a two-turn transcript', async ({ page }) => {
+  await openPhoneSandbox(page, meeraMessagingPrerequisites, { dayIndex: 0, periodIndex: 0 });
+  await activate(page.locator('#phone-app-tabs').getByRole('button', { name: 'PRIVATE' }));
+  const conversation = page.locator('[data-phone-target="meera-c2-47-player-followup-01"]');
+  await expect(conversation).toBeVisible();
+  await activate(conversation.locator('[data-phone-player-choice="ask-selection"]'));
+  await expect(conversation).toContainText('Did the rest of the selection feel easier after you stepped away from it?');
+  await expect(conversation).toContainText('Meera will reply in her next available window. Expected: MONDAY · EVENING.');
+  await expect(conversation).not.toContainText('A little. I stopped asking');
+
+  // Monday afternoon is not Meera's authored around window; the reply stays pending.
+  await moveSandboxClockAndReopenPhone(page, 0, 1);
+  await activate(page.locator('#phone-app-tabs').getByRole('button', { name: 'PRIVATE' }));
+  await expect(conversation).toContainText('Meera will reply in her next available window.');
+  await expect(conversation).not.toContainText('A little. I stopped asking');
+
+  // Her existing Monday-evening around window materialises the exact authored reply.
+  await moveSandboxClockAndReopenPhone(page, 0, 2);
+  await expect(page.locator('#phone-unread')).toBeVisible();
+  await activate(page.locator('#phone-app-tabs').getByRole('button', { name: 'ALERTS' }));
+  const firstAlert = page.locator('.phone-notification').filter({
+    hasText: 'A little. I stopped asking which frame would make the strongest impression'
+  });
+  await expect(firstAlert).toBeVisible();
+  await activate(firstAlert.getByRole('button', { name: 'OPEN' }));
+  const firstReply = conversation.locator('[data-phone-target="meera-c2-47-player-followup-01:first-reply"]');
+  await expect(firstReply).toBeFocused();
+  await expect(firstReply).toContainText('DELIVERED');
+  await activate(conversation.locator('[data-phone-player-choice="better-way"]'));
+  await expect(conversation).toContainText('That sounds like a better way to look at it.');
+  await expect(conversation).toContainText('Meera will reply in her next available window. Expected: TUESDAY · EVENING.');
+  await expect(conversation).not.toContainText('It is, at least for now.');
+
+  // Tuesday afternoon is still a busy window; the final acknowledgement remains pending.
+  await moveSandboxClockAndReopenPhone(page, 1, 1);
+  await activate(page.locator('#phone-app-tabs').getByRole('button', { name: 'PRIVATE' }));
+  await expect(conversation).toContainText('Meera will reply in her next available window.');
+  await expect(conversation).not.toContainText('It is, at least for now.');
+  await moveSandboxClockAndReopenPhone(page, 1, 2);
+  await activate(page.locator('#phone-app-tabs').getByRole('button', { name: 'ALERTS' }));
+  const finalAlert = page.locator('.phone-notification').filter({
+    hasText: 'It is, at least for now. I am leaving the print where it is'
+  });
+  await expect(finalAlert).toBeVisible();
+  await activate(finalAlert.getByRole('button', { name: 'OPEN' }));
+  const finalReply = conversation.locator('[data-phone-target="meera-c2-47-player-followup-01:final-reply"]');
+  await expect(finalReply).toBeFocused();
+  await expect(finalReply).toContainText('DELIVERED');
+  await expect(conversation.locator('[data-phone-player-choice]')).toHaveCount(0);
+});
+
+test('Meera alternate opening and second response retain their authored branch-specific wording', async ({ page }) => {
+  await openPhoneSandbox(page, meeraMessagingPrerequisites, { dayIndex: 0, periodIndex: 0 });
+  await activate(page.locator('#phone-app-tabs').getByRole('button', { name: 'PRIVATE' }));
+  const conversation = page.locator('[data-phone-target="meera-c2-47-player-followup-01"]');
+  await activate(conversation.locator('[data-phone-player-choice="leave-print-open"]'));
+  await expect(conversation).toContainText('Do you think you\'ll come back to that print later?');
+  await expect(conversation).toContainText('Meera will reply in her next available window.');
+  await moveSandboxClockAndReopenPhone(page, 0, 2);
+  await activate(page.locator('#phone-app-tabs').getByRole('button', { name: 'PRIVATE' }));
+  await expect(conversation).toContainText('Probably. Not because it has to be published.');
+  await activate(conversation.locator('[data-phone-player-choice="question"]'));
+  await expect(conversation).toContainText('Maybe it can stay a question for a while.');
+  await moveSandboxClockAndReopenPhone(page, 1, 2);
+  await activate(page.locator('#phone-app-tabs').getByRole('button', { name: 'PRIVATE' }));
+  await expect(conversation).toContainText('I like that. It does not need an answer today.');
+});
 
 test('Ananya C2-46 stays unavailable when completion is missing', async ({ page }) => {
   await openPhoneSandbox(page, ['met-ananya']);

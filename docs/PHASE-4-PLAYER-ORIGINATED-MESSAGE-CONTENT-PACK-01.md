@@ -4,7 +4,7 @@
 **Contact/thread:** existing `meera` Private thread  
 **Candidate stable authored ID:** `meera-c2-47-player-followup-01`  
 **Source context:** integrated Meera C2-47 phone continuation (`meera-c2-47`)  
-**Status:** authored content proposal for implementation; not runtime-integrated.
+**Status:** runtime implementation is on branch `avi/phase4-player-originated-meera-messaging-2026-12-31`; exact-head verification is pending.
 
 ## 1. Purpose
 
@@ -133,6 +133,10 @@ Required behaviour:
 - Open each exact alert; confirm the correct thread/message is focused and only that message is marked read.
 - Close/reopen phone, save/restore and switch save slots at sent, pending, first-reply, second-choice and completed stages; confirm no duplication or leakage.
 - Confirm the old local-note composer does not create an NPC reply.
+
+## Implementation note — 31 December 2026
+
+The authored exchange is being integrated as a save-slot-backed transcript under the separate `phone-player-originated:v1:` namespace. The existing local-note/comment outbox remains separate and is now labelled as a saved local note in the UI. Reply due windows are resolved from Meera's existing `around` schedule and stored when each player message is sent. Incoming messages have individual unread state and exact Alerts targets. No journal, relationship, social-memory or story-event effect is added. The implementation is pending exact-head CI and browser verification.
 
 ## 8. Scope exclusions
 

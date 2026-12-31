@@ -28,6 +28,7 @@ import { createPlayerPhoneMessage, getPlayerPhoneMessages, retainPlayerPhoneMess
 import { getNextSocialFeedPostToPublish, getPublishedSocialFeedPosts, getSocialFeedPublicationStamp, getVisibleSocialFeedComments, recordSocialFeedPublication, retainSocialFeedFlags } from './world/phone-social-feed';
 import { AUTHORED_PHONE_CONVERSATIONS } from './world/phone-authored-content';
 import { chooseAuthoredPhoneConversationResponse, getAuthoredPhoneConversationResponse, isAuthoredPhoneConversationAvailable, isAuthoredPhoneConversationUnread, markAuthoredPhoneConversationRead, retainAuthoredPhoneConversationFlags } from './world/phone-conversations';
+import { MEERA_PLAYER_ORIGINATED_CONVERSATION, chooseMeeraSecondResponse, deliverDueMeeraPlayerReply, getMeeraPendingReplyDue, getMeeraPlayerConversationState, getUnreadMeeraPlayerMessages, isMeeraPlayerConversationAvailable, markMeeraPlayerMessagesRead, retainMeeraPlayerConversationFlags, startMeeraPlayerConversation } from './world/phone-player-originated';
 import { getVideoCallInvitation } from './world/video-calls';
 import { createPhoneReminder, deletePhoneReminder, getDuePhoneReminders, getPhoneReminders, setPhoneReminderCompleted, updatePhoneReminder, type PhoneReminder, type PhoneReminderPeriod } from './world/phone-reminders';
 import { getDailySocialExchange } from './world/social-dialogue';
@@ -48,7 +49,7 @@ import { BOAT_TRIPS, purchaseBoatTrip } from './world/boating';
 import { MALL_EXPERIENCES, purchaseMallExperience } from './world/mall';
 import { getScheduledResidentAvailability } from './world/resident-autonomy';
 import { getTownPresence } from './story/routines';
-import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople, currentWorldDay, currentWorldPeriod, isPublicPlaceOpen as isRegularPublicPlaceOpen, normalizeWorldState, peopleAt, performDailyActivity, reconcileWorldCalendar, retainDailyActivityFlags, travelToPlace, WORLD_DAYS } from './world/daily-loop';
+import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople, currentWorldDay, currentWorldPeriod, isPublicPlaceOpen as isRegularPublicPlaceOpen, normalizeWorldState, peopleAt, performDailyActivity, reconcileWorldCalendar, retainDailyActivityFlags, travelToPlace, WORLD_DAYS, WORLD_PERIODS } from './world/daily-loop';
 import { applyPersonalActivityCompletionFlags, getPersonalActivityEvent, retainPersonalActivityFlags } from './world/personal-activities';
 import { getAvailableCookingChoiceFlags, prepareCookingChoice } from './world/kitchen-cooking';
 import { getPrivateTimeSummary, recordPrivateTimeSession, retainPrivateTimeState } from './world/private-time';
@@ -413,6 +414,7 @@ function getPhoneAppIndicatorCounts(): { messages: number; private: number; feed
   const messages = unlockedPhoneMessages().filter(message => !state.readMessages.includes(message.id)).length;
   const privateThreads = phoneThreads.filter(thread => state.flags.includes(thread.requiresFlag) && !state.flags.includes('phone-thread-read:' + thread.id)).length;
   const authoredPrivateMessages = AUTHORED_PHONE_CONVERSATIONS.filter(conversation => isAuthoredPhoneConversationUnread(conversation, state.flags)).length;
+  const playerOriginatedPrivateMessages = getUnreadMeeraPlayerMessages(state.flags).length;
   const legacyPosts = neighbourhoodPosts.filter(post => state.flags.includes(post.requiresFlag) && !state.flags.includes('phone-feed-seen:' + post.id)).length;
   const authoredPosts = getPublishedSocialFeedPosts(state.flags).filter(post => !state.flags.includes('phone-feed-seen:' + post.id)).length;
   const posts = legacyPosts + authoredPosts;
@@ -422,10 +424,10 @@ function getPhoneAppIndicatorCounts(): { messages: number; private: number; feed
     .filter(plan => getObjectiveStatus(plan, dayContext) === 'active').length;
   return {
     messages,
-    private: privateThreads + familyCheckIns + authoredPrivateMessages,
+    private: privateThreads + familyCheckIns + authoredPrivateMessages + playerOriginatedPrivateMessages,
     feed: posts,
     calendar: reminders + plansToday,
-    notifications: messages + privateThreads + familyCheckIns + authoredPrivateMessages + posts + reminders + plansToday
+    notifications: messages + privateThreads + familyCheckIns + authoredPrivateMessages + playerOriginatedPrivateMessages + posts + reminders + plansToday
   };
 }
 
@@ -583,7 +585,7 @@ function renderPhone(): void {
     footer.textContent = 'OFFLINE GAMES · YOUR PROGRESS STAYS IN THIS SAVE SLOT';
     renderPhoneGames($('#phone-games-content'));
   } else if (activePhoneTab === 'messages') {
-    footer.textContent = 'GROUP MESSAGES · YOUR SENT NOTES STAY IN THIS THREAD';
+    footer.textContent = 'GROUP MESSAGES · YOUR SAVED NOTES STAY IN THIS THREAD';
     const messages = $('#phone-messages');
     messages.innerHTML = '';
     const available = unlockedPhoneMessages();
@@ -613,7 +615,7 @@ function renderPhone(): void {
       if (playerMessages.length) {
         const sentHeading = document.createElement('p');
         sentHeading.className = 'phone-sent-heading';
-        sentHeading.textContent = 'YOUR SENT MESSAGES';
+        sentHeading.textContent = 'YOUR SAVED NOTES';
         messages.append(sentHeading);
       }
       for (const message of playerMessages) {
@@ -625,7 +627,7 @@ function renderPhone(): void {
         const sender = document.createElement('strong');
         sender.textContent = 'You';
         const day = document.createElement('span');
-        day.textContent = WORLD_DAYS[message.dayIndex % WORLD_DAYS.length] + ' · ' + message.period;
+        day.textContent = WORLD_DAYS[message.dayIndex % WORLD_DAYS.length] + ' · ' + message.period + ' · LOCAL NOTE';
         meta.append(sender, day);
         const body = document.createElement('p');
         body.className = 'phone-message-body';
@@ -644,10 +646,14 @@ function renderPhone(): void {
     const draft = $('#phone-message-draft') as HTMLTextAreaElement;
     const count = $('#phone-message-count');
     const send = $('#phone-message-send') as HTMLButtonElement;
+    const composerLabel = composer.querySelector('label');
+    if (composerLabel) composerLabel.textContent = 'Save a local note to Lane Residents';
+    draft.placeholder = 'Write a local note…';
+    send.textContent = 'SAVE NOTE';
     const groupJoined = state.flags.includes('joined-lane-group');
     const note = $('#phone-message-composer-note');
     note.textContent = groupJoined
-      ? 'Your message is saved with this game slot. Neighbours reply only when a story message arrives; sending a note does not create an automatic reply.'
+      ? 'Your text is saved as a local note in this game slot. It is not delivered to neighbours and does not create an automatic reply.'
       : 'Join the Lane Residents group through the story before sending a message here.';
     draft.disabled = !groupJoined;
     const updateDraftState = (): void => {
@@ -665,13 +671,13 @@ function renderPhone(): void {
         return;
       }
       state.flags = result.flags;
-      state.history.push('Phone — sent a message to the Lane Residents group.');
-      recordJournalEntry('people', 'Message to Lane Residents', result.message.body);
+      state.history.push('Phone — saved a local note in the Lane Residents group.');
+      recordJournalEntry('people', 'Note to Lane Residents', result.message.body);
       draft.value = '';
       updateDraftState();
       save(true);
       renderPhone();
-      toast('Message sent to the Lane Residents group.');
+      toast('Note saved in the Lane Residents group.');
     };
   } else if (activePhoneTab === 'private') {
     footer.textContent = 'PRIVATE CONVERSATIONS · YOUR REPLIES ARE REMEMBERED';
@@ -721,6 +727,7 @@ function renderPhone(): void {
 
 function openPhone(): void {
   clearAutoSkipTimer();
+  materializeDueMeeraPlayerReply();
   activePhoneTab = 'home';
   renderPhone();
   $('#phone-modal').hidden = false;
@@ -938,7 +945,7 @@ function renderFamilyPhoneThreads(container: HTMLElement): void {
   }
 }
 
-function appendPlayerPhoneMessages(parent: HTMLElement, recipientId: string, headingText = 'YOUR SENT MESSAGES'): void {
+function appendPlayerPhoneMessages(parent: HTMLElement, recipientId: string, headingText = 'YOUR SAVED NOTES'): void {
   const messages = getPlayerPhoneMessages(state.flags, recipientId);
   if (!messages.length) return;
   const heading = document.createElement('p');
@@ -949,7 +956,7 @@ function appendPlayerPhoneMessages(parent: HTMLElement, recipientId: string, hea
     const bubble = document.createElement('article');
     bubble.className = 'phone-player-message-bubble';
     const meta = document.createElement('small');
-    meta.textContent = 'YOU · ' + WORLD_DAYS[message.dayIndex % WORLD_DAYS.length] + ' · ' + message.period;
+    meta.textContent = 'YOU · ' + WORLD_DAYS[message.dayIndex % WORLD_DAYS.length] + ' · ' + message.period + ' · LOCAL NOTE';
     const body = document.createElement('p');
     body.textContent = message.body;
     bubble.append(meta, body);
@@ -961,26 +968,26 @@ function appendPlayerPhoneComposer(parent: HTMLElement, recipientId: string, rec
   const form = document.createElement('form');
   form.className = 'phone-player-message-composer';
   const label = document.createElement('label');
-  label.textContent = mode === 'comment' ? 'Add a comment' : 'Write to ' + recipientName;
+  label.textContent = mode === 'comment' ? 'Add a comment' : 'Save a private note for ' + recipientName;
   const draft = document.createElement('textarea');
   draft.id = 'phone-private-message-' + recipientId;
   label.htmlFor = draft.id;
   draft.rows = 2;
   draft.maxLength = PLAYER_PHONE_MESSAGE_MAX_LENGTH;
-  draft.placeholder = mode === 'comment' ? 'Write a comment…' : 'Write a private message…';
+  draft.placeholder = mode === 'comment' ? 'Write a comment…' : 'Write a private note…';
   const actions = document.createElement('div');
   actions.className = 'phone-message-composer-actions';
   const count = document.createElement('small');
   count.textContent = '0 / ' + PLAYER_PHONE_MESSAGE_MAX_LENGTH;
   const send = document.createElement('button');
   send.type = 'submit';
-  send.textContent = 'SEND MESSAGE';
+  send.textContent = mode === 'comment' ? 'POST COMMENT' : 'SAVE NOTE';
   send.disabled = true;
   actions.append(count, send);
   const note = document.createElement('p');
   note.id = 'phone-private-message-note-' + recipientId;
   note.className = 'phone-message-composer-note';
-  note.textContent = mode === 'comment' ? 'Saved with this game slot. Comments do not create automatic replies or relationship changes.' : 'Saved with this game slot. This note does not create an automatic reply or story effect.';
+  note.textContent = mode === 'comment' ? 'Saved with this game slot. Comments do not create automatic replies or relationship changes.' : 'Saved only in this game slot. It is not delivered to the recipient and does not create a reply or story effect.';
   draft.setAttribute('aria-describedby', note.id);
   const update = (): void => {
     count.textContent = draft.value.length + ' / ' + PLAYER_PHONE_MESSAGE_MAX_LENGTH;
@@ -997,11 +1004,11 @@ function appendPlayerPhoneComposer(parent: HTMLElement, recipientId: string, rec
     state.flags = result.flags;
     state.history.push(mode === 'comment'
       ? 'Neighbourhood feed — commented on ' + recipientName + '’s post.'
-      : 'Phone — sent a private message to ' + recipientName + '.');
-    recordJournalEntry('people', mode === 'comment' ? 'Comment on ' + recipientName + '’s post' : 'Message to ' + recipientName, result.message.body);
+      : 'Phone — saved a private note for ' + recipientName + '.');
+    recordJournalEntry('people', mode === 'comment' ? 'Comment on ' + recipientName + '’s post' : 'Private note for ' + recipientName, result.message.body);
     save(true);
     renderPhone();
-    toast(mode === 'comment' ? 'Comment saved on the post.' : 'Message sent to ' + recipientName + '.');
+    toast(mode === 'comment' ? 'Comment saved on the post.' : 'Private note saved for ' + recipientName + '.');
   };
   form.append(label, draft, actions, note);
   parent.append(form);
@@ -1057,6 +1064,110 @@ function appendAuthoredPhoneConversation(parent: HTMLElement, conversation: type
   parent.append(section);
 }
 
+function appendMeeraPlayerOriginatedConversation(parent: HTMLElement): void {
+  const conversationState = getMeeraPlayerConversationState(state.flags);
+  if (!conversationState && !isMeeraPlayerConversationAvailable(state.flags)) return;
+
+  const section = document.createElement('section');
+  section.className = 'phone-authored-conversation phone-player-originated-thread';
+  section.dataset.phoneTarget = MEERA_PLAYER_ORIGINATED_CONVERSATION.id;
+  const heading = document.createElement('header');
+  const title = document.createElement('strong');
+  title.textContent = 'A FOLLOW-UP CONVERSATION';
+  const recipient = document.createElement('span');
+  recipient.textContent = MEERA_PLAYER_ORIGINATED_CONVERSATION.recipientName;
+  heading.append(title, recipient);
+  section.append(heading);
+
+  if (!conversationState) {
+    const intro = document.createElement('p');
+    intro.className = 'phone-thread-response';
+    intro.textContent = 'You have already spoken about the uncertain print. Send Meera one of these follow-ups if you would like to continue the conversation.';
+    section.append(intro);
+    const choices = document.createElement('div');
+    choices.className = 'phone-reply-choices phone-authored-response-choices';
+    for (const opening of MEERA_PLAYER_ORIGINATED_CONVERSATION.openings) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.dataset.phonePlayerChoice = opening.id;
+      button.textContent = opening.label;
+      button.addEventListener('click', () => {
+        const nextFlags = startMeeraPlayerConversation(
+          state.flags, opening.id, state.world.dayIndex, state.world.periodIndex, isMeeraAroundAt
+        );
+        if (!nextFlags) {
+          toast('That follow-up is no longer available.');
+          return;
+        }
+        state.flags = nextFlags;
+        save(true);
+        renderPhone();
+        toast('Message sent to Meera.');
+      });
+      choices.append(button);
+    }
+    section.append(choices);
+    parent.append(section);
+    return;
+  }
+
+  for (const message of conversationState.messages) {
+    const bubble = document.createElement('article');
+    bubble.className = 'phone-bubble ' + (message.sender === 'player' ? 'phone-bubble-outgoing' : 'phone-bubble-incoming');
+    bubble.dataset.phoneTarget = message.id;
+    const meta = document.createElement('small');
+    meta.textContent = (message.sender === 'player' ? 'YOU' : 'MEERA') + ' · ' +
+      WORLD_DAYS[message.dayIndex % WORLD_DAYS.length] + ' · ' + message.period + ' · ' +
+      (message.delivery === 'sent' ? 'SENT' : message.read ? 'DELIVERED' : 'NEW');
+    const body = document.createElement('p');
+    body.textContent = message.body;
+    bubble.append(meta, body);
+    section.append(bubble);
+  }
+
+  if (conversationState.stage === 'waiting-first-reply' || conversationState.stage === 'waiting-final-reply') {
+    const due = getMeeraPendingReplyDue(state.flags);
+    if (due) {
+      const pending = document.createElement('p');
+      pending.className = 'phone-thread-response phone-message-pending';
+      pending.textContent = 'SENT · Meera will reply in her next available window. Expected: ' +
+        WORLD_DAYS[due.dayIndex % WORLD_DAYS.length] + ' · ' + WORLD_PERIODS[due.periodIndex] + '.';
+      section.append(pending);
+    }
+  } else if (conversationState.stage === 'awaiting-second-choice') {
+    const prompt = document.createElement('p');
+    prompt.className = 'phone-thread-response';
+    prompt.textContent = 'Choose how you would like to respond.';
+    section.append(prompt);
+    const opening = MEERA_PLAYER_ORIGINATED_CONVERSATION.openings.find(item => item.id === conversationState.openingChoiceId);
+    const choices = document.createElement('div');
+    choices.className = 'phone-reply-choices phone-authored-response-choices';
+    for (const response of opening?.responses ?? []) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.dataset.phonePlayerChoice = response.id;
+      button.textContent = response.label;
+      button.addEventListener('click', () => {
+        const nextFlags = chooseMeeraSecondResponse(
+          state.flags, response.id, state.world.dayIndex, state.world.periodIndex, isMeeraAroundAt
+        );
+        if (!nextFlags) {
+          toast('That response is no longer available.');
+          return;
+        }
+        state.flags = nextFlags;
+        save(true);
+        renderPhone();
+        toast('Reply sent to Meera.');
+      });
+      choices.append(button);
+    }
+    section.append(choices);
+  }
+
+  parent.append(section);
+}
+
 function renderPrivatePhoneThreads(): void {
   const container = $('#phone-private-threads');
   container.innerHTML = '';
@@ -1076,6 +1187,18 @@ function renderPrivatePhoneThreads(): void {
   for (const conversation of conversationsToMarkRead) {
     if (isAuthoredPhoneConversationUnread(conversation, state.flags)) {
       state.flags = markAuthoredPhoneConversationRead(state.flags, conversation);
+      markedRead = true;
+    }
+  }
+  const meeraTarget = selectedPhoneTarget?.tab === 'private' ? selectedPhoneTarget.id : null;
+  const shouldMarkAllMeeraMessages = meeraTarget === null || meeraTarget === 'meera' ||
+    meeraTarget === MEERA_PLAYER_ORIGINATED_CONVERSATION.id;
+  const meeraMessageTarget = meeraTarget?.startsWith(MEERA_PLAYER_ORIGINATED_CONVERSATION.id + ':') ? meeraTarget : undefined;
+  if (shouldMarkAllMeeraMessages || meeraMessageTarget) {
+    const before = state.flags;
+    const after = markMeeraPlayerMessagesRead(before, shouldMarkAllMeeraMessages ? undefined : meeraMessageTarget);
+    if (after.join('\\n') !== before.join('\\n')) {
+      state.flags = after;
       markedRead = true;
     }
   }
@@ -1159,6 +1282,7 @@ function renderPrivatePhoneThreads(): void {
     for (const conversation of AUTHORED_PHONE_CONVERSATIONS.filter(item => item.recipientId === thread.id)) {
       appendAuthoredPhoneConversation(card, conversation);
     }
+    if (thread.id === 'meera') appendMeeraPlayerOriginatedConversation(card);
     appendPlayerPhoneMessages(card, thread.id);
     appendPlayerPhoneComposer(card, thread.id, thread.name);
     container.append(card);
@@ -1755,6 +1879,9 @@ function renderPhoneNotifications(): void {
     if (isAuthoredPhoneConversationUnread(conversation, state.flags)) {
       notifications.push({ title: 'Private message · ' + conversation.recipientName, detail: conversation.message, tab: 'private', targetId: conversation.id });
     }
+  }
+  for (const message of getUnreadMeeraPlayerMessages(state.flags)) {
+    notifications.push({ title: 'Private message · Meera Iyer', detail: message.body, tab: 'private', targetId: message.id });
   }
   for (const message of getFamilyCheckIns(getObjectiveDayIndex())) {
     if (!state.readMessages.includes(message.id)) {
@@ -3062,7 +3189,8 @@ function restoreSave(raw: string): boolean {
     const restoredFlagsWithTeaStallStock = retainTeaStallStockFlags(rawFlags, restoredFlagsWithRaviStoreStock, restoredWorld.dayIndex);
     const restoredFlagsWithPlayerMessages = retainPlayerPhoneMessageFlags(rawFlags, restoredFlagsWithTeaStallStock);
     const restoredFlagsWithPhoneConversations = retainAuthoredPhoneConversationFlags(rawFlags, restoredFlagsWithPlayerMessages, AUTHORED_PHONE_CONVERSATIONS);
-    const restoredFlagsWithPublicPlaceVisits = retainPublicPlaceVisitFlags(rawFlags, restoredFlagsWithPhoneConversations, restoredWorld.dayIndex);
+    const restoredFlagsWithMeeraPlayerMessages = retainMeeraPlayerConversationFlags(rawFlags, restoredFlagsWithPhoneConversations);
+    const restoredFlagsWithPublicPlaceVisits = retainPublicPlaceVisitFlags(rawFlags, restoredFlagsWithMeeraPlayerMessages, restoredWorld.dayIndex);
     const restoredFlagsWithOutdoorObservations = retainSocialFeedFlags(rawFlags, retainOutdoorObservationFlags(rawFlags, restoredFlagsWithPublicPlaceVisits));
     state = {
       version: 12,
@@ -3145,6 +3273,7 @@ function restoreSave(raw: string): boolean {
         activeNeighbourVisit.visitNumber
       );
     }
+    materializeDueMeeraPlayerReply(false);
     return true;
   } catch {
     return false;
@@ -5355,10 +5484,24 @@ function renderNeighbourHomeExploration(): void {
   }
 }
 
+function materializeDueMeeraPlayerReply(saveChanges = true): boolean {
+  const result = deliverDueMeeraPlayerReply(state.flags, state.world.dayIndex, state.world.periodIndex);
+  if (!result.changed) return false;
+  state.flags = result.flags;
+  if (saveChanges) save(true);
+  return true;
+}
+
+function isMeeraAroundAt(flags: readonly string[], dayIndex: number, periodIndex: number): boolean {
+  return allScheduledPeople(WORLD_DAYS[dayIndex % WORLD_DAYS.length], WORLD_PERIODS[periodIndex], [...flags], dayIndex)
+    .some(person => person.id === 'meera' && person.status === 'around');
+}
+
 function finalizeWorldTimeAdvance(): void {
   activeNeighbourVisit = synchronizeNeighbourHomeVisitDay(activeNeighbourVisit, state.world.dayIndex);
   // Materialise the new window even when the player stays inside a device or shop UI.
   recordAmbientSocialMemoriesForCurrentWindow(false);
+  materializeDueMeeraPlayerReply();
 }
 
 function advanceWorldTimeWithinNeighbourHomeVisit(): void {

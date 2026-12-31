@@ -2,9 +2,9 @@
 
 **Owner:** Avi — project-wide creative and technical coordination  
 **Date:** 31 December 2026  
-**Current integrated baseline:** `fffc57e7ec9a69819b5ae68f47085cc056a8a38a`  
-**Related candidates:** #448 social feed (open/unmerged), #450 Ananya contextual message (open/unmerged).  
-**Status:** Research and authored content proposal only. No runtime code, tests, assets, audio, save data or dependencies changed. The companion Meera content pack is a candidate, not runtime-integrated.
+**Current integrated baseline at implementation start:** `273f9cf095c2ed07ad53753cd6267dc0168e64e3`  
+**Related integrations:** #448 social feed and #450 Ananya contextual message are now merged; #449 content, #451 handoff and #452 this research/content proposal are also merged.  
+**Status:** Research and authored content proposal are merged. Runtime implementation is in progress on `avi/phase4-player-originated-meera-messaging-2026-12-31`; it is not yet merged or CI-verified.
 
 ## 1. Player-facing problem
 
@@ -179,9 +179,9 @@ Only after this multi-turn loop is proven should additional contact conversation
 
 **Reject:** arbitrary free-text semantic interpretation, generic instant replies, real-time wall-clock delivery, server/AI dependencies, copied dialogue frameworks, automatic relationship effects, new contacts, new NPC schedules and any Xexy/media work.
 
-**Companion authored content:** `docs/PHASE-4-PLAYER-ORIGINATED-MESSAGE-CONTENT-PACK-01.md` proposes two Meera C2-47 follow-up intents, each with a distinct outgoing message and delayed authored reply. It reuses Meera's existing contact/thread, C2-47 knowledge gates, and current schedule data; it creates no new story event, relationship consequence or schedule. This content is a candidate and is not runtime-integrated.
+**Companion authored content:** `docs/PHASE-4-PLAYER-ORIGINATED-MESSAGE-CONTENT-PACK-01.md` defines two Meera C2-47 follow-up intents, each with a distinct outgoing message, delayed authored reply and branch-specific second turn. It reuses Meera's existing contact/thread, exact C2-47 gates and existing schedule; it creates no new story event, relationship consequence or schedule.
 
-**Next implementation gate:** reconcile/merge the reviewed #448 and #450 candidates through the project owner's normal merge approval, then implement the bounded Meera player-originated message slice on a fresh branch from the then-current main. Revalidate the exact gates, response flag contract and Meera schedule against that current source before coding. This brief and companion pack are research/content proposals, not runtime authorization to expand story scope.
+**Implementation update — 31 December 2026:** the runtime branch adds a separate versioned save-flag transcript, deterministic delivery at the next stored Meera `around` window, per-message read state and exact Alerts targets. It preserves the old arbitrary-text outbox as a clearly labelled local-note/comment feature. No journal, relationship, social-memory or story-event effect is added. State/unit and browser interaction tests have been authored; exact-head CI is pending. The feature is not yet merged.
 
 ## Sources
 

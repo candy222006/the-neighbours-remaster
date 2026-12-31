@@ -63,9 +63,9 @@ test('group chat composer renders sent messages without inventing NPC replies or
   assert.match(main, /createPlayerPhoneMessage\(state\.flags, 'lane-residents', 'Lane Residents', draft\.value/);
   assert.match(main, /getPlayerPhoneMessages\(state\.flags, 'lane-residents'\)/);
   assert.match(main, /bubble\.className = 'phone-message phone-message-outgoing'/);
-  assert.match(main, /recordJournalEntry\('people', 'Message to Lane Residents'/);
+  assert.ok(main.includes("recordJournalEntry('people', 'Note to Lane Residents'"));
   assert.match(main, /draft\.value = ''/);
-  assert.match(main, /sending a note does not create an automatic reply/);
+  assert.match(main, /It is not delivered to neighbours and does not create an automatic reply/);
   const indicators = main.slice(main.indexOf('function getPhoneAppIndicatorCounts'), main.indexOf('function updatePhoneBadge'));
   assert.doesNotMatch(indicators, /getPlayerPhoneMessages/);
 });
@@ -100,12 +100,24 @@ test('private family and neighbour threads expose local composers without adding
   assert.match(main, /appendPlayerPhoneComposer\(card, thread\.id, thread\.name\)/);
   assert.match(main, /appendPlayerPhoneMessages\(card, character\)/);
   assert.match(main, /appendPlayerPhoneMessages\(card, thread\.id\)/);
-  assert.match(main, /This note does not create an automatic reply or story effect/);
+  assert.match(main, /It is not delivered to the recipient and does not create a reply or story effect/);
   assert.match(main, /createPlayerPhoneMessage\(state\.flags, recipientId, recipientName/);
   assert.match(main, /label\.htmlFor = draft\.id/);
   assert.match(main, /state\.history\.push\(mode === 'comment'/);
 });
 
+
+test('private and group free-text composers are explicitly local notes, not delivered chat', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /Save a private note for ' \+ recipientName/);
+  assert.match(main, /Write a private note…/);
+  assert.match(main, /send\.textContent = mode === 'comment' \? 'POST COMMENT' : 'SAVE NOTE'/);
+  assert.match(main, /composerLabel\.textContent = 'Save a local note to Lane Residents'/);
+  assert.match(main, /draft\.placeholder = 'Write a local note…'/);
+  assert.match(main, /send\.textContent = 'SAVE NOTE'/);
+  assert.match(main, /It is not delivered to the recipient/);
+  assert.match(main, /It is not delivered to neighbours/);
+});
 
 test('player comments stay attached to their original social post', async () => {
   const outbox = await loadModule('../src/world/phone-outbox.ts');
