@@ -3693,3 +3693,11 @@ C2-43 now explicitly distinguishes Chapter One's provisional plant-watering shee
 ## Exact-head verification — public-place meeting-state alignment — 30 December 2026
 
 Verify game **#3512 passed** on exact story/parser/test head `8970f11e4050aa2d8cbba0876e187cba24837884`: **613/613 tests**, story/relationship validation, TypeScript checking and Vite production build succeeded. The selected-path parser returned **71,895 / 71,974 / 72,088** shortest/representative/longest. The route matrix now distinguishes Nikhil's conversation flag from café discovery and Sahana's self-introduction from pharmacy discovery. Companion checkpoint refresh is documentation-only; no screenplay or runtime source changed.
+
+## Current owner decision — acceptance gates updated (31 December 2026)
+
+The project owner has explicitly waived the human timed story-only playthrough and the separate fluent-Kannada sign-off as Chapter Two acceptance requirements. These are **not outstanding blockers** and must not be used to hold Chapter Two completion or the next project step.
+
+The accepted basis for Chapter Two story review is the source-level continuity/route audit and automated validation. The exact documentation-head Verify run [#52930456658](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52930456658) passed; the preceding source/test checkpoint passed **765/765 tests**, story/relationship validation, TypeScript checks and the Vite production build.
+
+This waiver does not convert unperformed manual checks into completed tests. Do not claim a measured 5–6-hour playtime, human playthrough, native-speaker Kannada review, Android-device test, deployment or APK readiness. Preserve those distinctions in future status reports.
