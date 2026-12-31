@@ -1,5 +1,11 @@
 # Mira — Current Technical Handoff
 
+## Mandatory research-first rule — 31 December 2026
+
+Before every substantial task, study the specific problem through mature/adult visual-novel design, relevant open-source code and current technology. Inspect our own implementation first, verify licences before reuse, compare options against the existing TypeScript/browser/Android-WebView architecture, record lessons and a recommendation, then implement the smallest justified slice. Link the research brief in the task PR before coding. Do not migrate engines or add dependencies by default.
+
+**Read:** [Research-Led Development Protocol](RESEARCH-LED-DEVELOPMENT-PROTOCOL.md). The initial Phase 4 phone-system research is included there. Future Phase 5+ tasks require fresh task-specific research; do not treat one general study as permanent approval.
+
 ## New controlling production plan — 31 December 2026
 
 **Read first:** [Post-Story Development and Delivery Plan](POST-STORY-DEVELOPMENT-PLAN.md).
