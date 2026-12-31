@@ -48,7 +48,7 @@ The intended experience is a substantial inhabited world: travel between destina
 
 ## 3. Stage I — Core Development
 
-The ordered technical phases below remain the execution order. Phases 0–3 are recorded as complete on the current project baseline; do not repeat them without a concrete defect. The earliest incomplete phase is Phase 4.
+The ordered technical phases below remain the execution order. Phases 0–4 are accepted complete on current main; do not repeat them without a concrete defect. The earliest incomplete phase is Phase 5.
 
 ### Phase 0 — Project-state reconciliation
 **Status: complete on the recorded baseline; refresh live state before each task.**
@@ -76,7 +76,9 @@ The ordered technical phases below remain the execution order. Phases 0–3 are 
 - Non-blocking depth improvements belong in Refining & Enhancing.
 
 ### Phase 4 — Phone ecosystem
-**Status: active now. Mira implements; Avi reviews.**
+**Status: accepted complete on 31 December 2026 (no-code acceptance).**
+
+Avi independently accepted Mira's six-area evidence-backed matrix in PR #257 against current main `ea6155bc9a9b34087e79ff4601265d51d4790d78`. Verify run #52949285178 and Pages deployment #52949285159 both completed successfully on that exact commit. No new phone implementation was justified. Source-wiring tests are not browser E2E; full airplane-mode coverage and physical Android testing remain unclaimed and belong to later acceptance gates. The current-week calendar presentation remains a non-blocking Refining & Enhancing candidate.
 - Audit the six existing acceptance areas against current main and tests before adding screens.
 - Verify message threads/replies/read state, call history, calendar/reminders, notification routing, invitations → decision → plan/calendar → event → journal/memory/callback, offline/save-slot consistency and dead-end controls.
 - Reuse existing phone, contacts, camera/gallery, My Plans and phone/computer handoffs.
@@ -86,7 +88,9 @@ The ordered technical phases below remain the execution order. Phases 0–3 are 
 **Exit:** every phone acceptance criterion has source/test evidence, cross-system state is consistent and every visible control has a truthful action.
 
 ### Phase 5 — Computer and substantial games
-**Status: queued after Phase 4.**
+**Status: active from 31 December 2026.**
+
+The first bounded slice is the Last Stand career-record improvement. Research is documented in [Phase 5 Research Brief — Last Stand career records](research/PHASE-5-LAST-STAND-CAREER-RECORDS.md). Mira owns implementation and tests; Avi owns review. Do not broaden the slice into a new game or desktop-engine rewrite.
 - Reconcile the existing desktop/workspace, browser, email, files, notes, notebooks, spreadsheets, projects and game runners.
 - Improve meaningful workflows and cross-device handoffs; do not add placeholder apps.
 - Prioritise substantial, replayable experiences with real controls, progression/session outcomes and reliable exit/resume behaviour.
@@ -217,7 +221,7 @@ Before every substantial Avi- or Mira-owned task, follow [Research-Led Developme
 
 Each task PR must link its research brief or clearly state why the task qualifies for the tiny maintenance exception. Do not copy proprietary assets/code, assume a GitHub repository is open-source without a licence, add dependencies without a fit/maintenance/licence/performance review, or migrate engines without a separate approved proposal. Research is focused and time-boxed; it must lead to a decision and implementation, not become a new delay loop.
 
-**First research pass:** the task-specific Phase 4 findings are recorded in [docs/research/PHASE-4-PHONE-ECOSYSTEM.md](research/PHASE-4-PHONE-ECOSYSTEM.md), alongside the general [Research-Led Development Protocol](RESEARCH-LED-DEVELOPMENT-PROTOCOL.md). Mira should read both before completing the Phase 4 audit. Each later Phase 5–9 task and each Refining/Polishing task requires its own task-specific research note; do not reuse the Phase 4 findings as a substitute.
+**Completed Phase 4 research:** the phone findings are recorded in [docs/research/PHASE-4-PHONE-ECOSYSTEM.md](research/PHASE-4-PHONE-ECOSYSTEM.md). **Current Phase 5 task research:** [Last Stand career records](research/PHASE-5-LAST-STAND-CAREER-RECORDS.md). Each later substantial Phase 5–9 task and each Refining/Polishing task requires its own task-specific research note; do not reuse either brief as a blanket approval.
 
 For each Mira-owned vertical slice:
 1. Refresh main, open PRs, branch heads and existing implementation.
