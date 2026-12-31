@@ -1179,12 +1179,18 @@ function renderNeighbourhoodFeed(): void {
   const authoredAvailable = getPublishedSocialFeedPosts(state.flags, state.relationships);
 
   let markedSeen = false;
-  const availableIds = [...available.map(post => post.id), ...authoredAvailable.map(post => post.id)];
   const postsToMarkSeen = selectedPhoneTarget?.tab === 'feed'
-    ? availableIds.filter(id => id === selectedPhoneTarget?.id)
-    : availableIds;
-  for (const postId of postsToMarkSeen) {
-    const seenFlag = 'phone-feed-seen:' + postId;
+    ? available.filter(post => post.id === selectedPhoneTarget?.id)
+    : available;
+  for (const post of postsToMarkSeen) {
+    const seenFlag = 'phone-feed-seen:' + post.id;
+    if (!state.flags.includes(seenFlag)) { state.flags.push(seenFlag); markedSeen = true; }
+  }
+  const authoredPostsToMarkSeen = selectedPhoneTarget?.tab === 'feed'
+    ? authoredAvailable.filter(post => post.id === selectedPhoneTarget?.id)
+    : authoredAvailable;
+  for (const post of authoredPostsToMarkSeen) {
+    const seenFlag = 'phone-feed-seen:' + post.id;
     if (!state.flags.includes(seenFlag)) { state.flags.push(seenFlag); markedSeen = true; }
   }
   if (markedSeen) save(true);
@@ -3057,7 +3063,7 @@ function restoreSave(raw: string): boolean {
     const restoredFlagsWithPlayerMessages = retainPlayerPhoneMessageFlags(rawFlags, restoredFlagsWithTeaStallStock);
     const restoredFlagsWithPhoneConversations = retainAuthoredPhoneConversationFlags(rawFlags, restoredFlagsWithPlayerMessages, AUTHORED_PHONE_CONVERSATIONS);
     const restoredFlagsWithPublicPlaceVisits = retainPublicPlaceVisitFlags(rawFlags, restoredFlagsWithPhoneConversations, restoredWorld.dayIndex);
-    const restoredFlagsWithOutdoorObservations = retainOutdoorObservationFlags(rawFlags, restoredFlagsWithPublicPlaceVisits);
+    const restoredFlagsWithOutdoorObservations = retainSocialFeedFlags(rawFlags, retainOutdoorObservationFlags(rawFlags, restoredFlagsWithPublicPlaceVisits));
     state = {
       version: 12,
       mode: candidate.mode === 'free-roam' ? 'free-roam' : 'story',
@@ -3120,7 +3126,7 @@ function restoreSave(raw: string): boolean {
         ajja: memoriesFor('ajja'),
         ajji: memoriesFor('ajji')
       },
-      flags: retainSocialFeedFlags(rawFlags, restoredFlagsWithOutdoorObservations),
+      flags: restoredFlagsWithOutdoorObservations,
       neighbourHomeVisitNumbers: normalizeNeighbourHomeVisitNumbers(candidate.neighbourHomeVisitNumbers, restoredFlagsWithTeaStallStock)
     };
     const savedVisit = state.mode === 'free-roam' && restoredWorld.started
