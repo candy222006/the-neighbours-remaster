@@ -43,7 +43,7 @@ test('an interrupted family call resumes the exact selected response and complet
   await expect(callModal).toBeVisible();
   await expect(page.locator('#family-call-status')).toContainText('CONNECTED');
   await expect(page.locator('#family-call-hangup')).toBeVisible();
-  await expect(page.locator('#personal-activity-text')).toContainText('old gate');
+  await expect(page.locator('#personal-activity-text')).toContainText('It has been a little while since you spoke properly.');
 
   // Closing the presentation is an interruption, not a completed call.
   await activate(callModal.locator('[data-close="personal-activity-modal"]'));
