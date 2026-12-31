@@ -25,6 +25,7 @@ import { getFamilyCallArcEvent } from './story/arcs/family';
 import { getFamilyCheckIns, type FamilyCheckIn, type FamilyCheckInCharacter } from './story/family-checkins';
 import { getFamilyCallJournalTitle, getPhoneCallHistory } from './world/phone-calls';
 import { createPlayerPhoneMessage, getPlayerPhoneMessages, retainPlayerPhoneMessageFlags, PLAYER_PHONE_MESSAGE_MAX_LENGTH } from './world/phone-outbox';
+import { getNextSocialFeedPostToPublish, getPublishedSocialFeedPosts, getSocialFeedPublicationStamp, getVisibleSocialFeedComments, recordSocialFeedPublication, retainSocialFeedFlags, type SocialFeedPost } from './world/phone-social-feed';
 import { AUTHORED_PHONE_CONVERSATIONS } from './world/phone-authored-content';
 import { chooseAuthoredPhoneConversationResponse, getAuthoredPhoneConversationResponse, isAuthoredPhoneConversationAvailable, isAuthoredPhoneConversationUnread, markAuthoredPhoneConversationRead, retainAuthoredPhoneConversationFlags } from './world/phone-conversations';
 import { getVideoCallInvitation } from './world/video-calls';
@@ -412,7 +413,9 @@ function getPhoneAppIndicatorCounts(): { messages: number; private: number; feed
   const messages = unlockedPhoneMessages().filter(message => !state.readMessages.includes(message.id)).length;
   const privateThreads = phoneThreads.filter(thread => state.flags.includes(thread.requiresFlag) && !state.flags.includes('phone-thread-read:' + thread.id)).length;
   const authoredPrivateMessages = AUTHORED_PHONE_CONVERSATIONS.filter(conversation => isAuthoredPhoneConversationUnread(conversation, state.flags)).length;
-  const posts = neighbourhoodPosts.filter(post => state.flags.includes(post.requiresFlag) && !state.flags.includes('phone-feed-seen:' + post.id)).length;
+  const legacyPosts = neighbourhoodPosts.filter(post => state.flags.includes(post.requiresFlag) && !state.flags.includes('phone-feed-seen:' + post.id)).length;
+  const authoredPosts = getPublishedSocialFeedPosts(state.flags, state.relationships).filter(post => !state.flags.includes('phone-feed-seen:' + post.id)).length;
+  const posts = legacyPosts + authoredPosts;
   const familyCheckIns = getFamilyCheckIns(getObjectiveDayIndex()).filter(message => !state.readMessages.includes(message.id)).length;
   const reminders = getDuePhoneReminders(state.flags, getObjectiveDayIndex(), currentPhoneReminderPeriod()).length;
   const plansToday = getScheduledObjectivesForDay(OBJECTIVES, todayIndex, dayContext)
@@ -427,6 +430,7 @@ function getPhoneAppIndicatorCounts(): { messages: number; private: number; feed
 }
 
 function updatePhoneBadge(): void {
+  if (ensureSocialFeedPublicationStamp()) save(true);
   const unread = getPhoneAppIndicatorCounts().notifications;
   const badge = $('#phone-unread');
   badge.hidden = unread === 0;
@@ -551,6 +555,7 @@ function renderPhoneGames(container: HTMLElement): void {
 }
 
 function renderPhone(): void {
+  if (ensureSocialFeedPublicationStamp()) save(true);
   if (activePhoneTab !== 'games') {
     if (activeBattleSurface === 'phone') stopBattleArena();
     if (activeTideboundSurface === 'phone' && tideboundStop) { tideboundStop(); tideboundStop = null; }
@@ -1159,20 +1164,31 @@ function renderPrivatePhoneThreads(): void {
     container.append(card);
   }
 }
+function ensureSocialFeedPublicationStamp(): boolean {
+  const dayIndex = getObjectiveDayIndex();
+  const nextPost = getNextSocialFeedPostToPublish(state.flags, state.relationships, dayIndex);
+  if (!nextPost) return false;
+  state.flags = recordSocialFeedPublication(state.flags, nextPost.id, dayIndex, currentPhoneReminderPeriod());
+  return true;
+}
+
 function renderNeighbourhoodFeed(): void {
   const container = $('#phone-feed-posts');
   container.innerHTML = '';
   const available = neighbourhoodPosts.filter(post => state.flags.includes(post.requiresFlag));
+  const authoredAvailable = getPublishedSocialFeedPosts(state.flags, state.relationships);
+
   let markedSeen = false;
+  const availableIds = [...available.map(post => post.id), ...authoredAvailable.map(post => post.id)];
   const postsToMarkSeen = selectedPhoneTarget?.tab === 'feed'
-    ? available.filter(post => post.id === selectedPhoneTarget?.id)
-    : available;
-  for (const post of postsToMarkSeen) {
-    const seenFlag = 'phone-feed-seen:' + post.id;
+    ? availableIds.filter(id => id === selectedPhoneTarget?.id)
+    : availableIds;
+  for (const postId of postsToMarkSeen) {
+    const seenFlag = 'phone-feed-seen:' + postId;
     if (!state.flags.includes(seenFlag)) { state.flags.push(seenFlag); markedSeen = true; }
   }
   if (markedSeen) save(true);
-  if (!available.length) {
+  if (!available.length && !authoredAvailable.length) {
     const empty = document.createElement('p');
     empty.className = 'phone-empty';
     empty.textContent = 'Posts from your neighbours will appear here as you get to know them.';
@@ -1214,7 +1230,73 @@ function renderNeighbourhoodFeed(): void {
     appendPlayerPhoneComposer(card, 'social-post-' + post.id, post.author, 'comment');
     container.append(card);
   }
+
+  for (const post of authoredAvailable) {
+    const card = document.createElement('article');
+    card.className = 'phone-feed-post phone-feed-post-authored';
+    card.dataset.phoneTarget = post.id;
+    card.dataset.socialPostAuthor = post.authorId;
+    const heading = document.createElement('header');
+    const author = document.createElement('strong');
+    author.textContent = post.authorName;
+    const stamp = getSocialFeedPublicationStamp(state.flags, post.id);
+    const published = document.createElement('span');
+    published.textContent = stamp
+      ? formatWorldDate(getWorldDate({ ...state.world, dayIndex: stamp.dayIndex }), false).toUpperCase() + ' · ' + stamp.period
+      : 'NEW POST';
+    heading.append(author, published);
+    const role = document.createElement('small');
+    role.textContent = post.role;
+    const body = document.createElement('p');
+    body.textContent = post.body;
+    const likeFlag = 'phone-liked:' + post.id;
+    const liked = state.flags.includes(likeFlag);
+    const like = document.createElement('button');
+    like.type = 'button';
+    like.textContent = liked ? '♥ LIKED' : '♡ LIKE';
+    like.setAttribute('aria-pressed', String(liked));
+    like.dataset.socialPostLike = post.id;
+    like.addEventListener('click', () => {
+      if (state.flags.includes(likeFlag)) state.flags = state.flags.filter(flag => flag !== likeFlag);
+      else {
+        state.flags.push(likeFlag);
+        state.history.push('Neighbourhood feed — liked ' + post.authorName + '’s post.');
+        recordJournalEntry('people', 'Neighbourhood feed', 'You liked a post by ' + post.authorName + '.');
+      }
+      save(true);
+      renderPhone();
+    });
+    card.append(heading, role, body, like);
+
+    const visibleComments = getVisibleSocialFeedComments(post, state.flags, state.relationships);
+    if (visibleComments.length) {
+      const comments = document.createElement('div');
+      comments.className = 'phone-feed-comments';
+      const commentsHeading = document.createElement('small');
+      commentsHeading.className = 'phone-feed-comments-heading';
+      commentsHeading.textContent = 'NEIGHBOUR COMMENTS';
+      comments.append(commentsHeading);
+      for (const comment of visibleComments) {
+        const item = document.createElement('article');
+        item.className = comment.replyToId ? 'phone-feed-comment is-reply' : 'phone-feed-comment';
+        item.dataset.socialCommentId = comment.id;
+        item.dataset.socialCommentAuthor = comment.authorId;
+        const commentAuthor = document.createElement('strong');
+        commentAuthor.textContent = comment.authorName;
+        const commentBody = document.createElement('p');
+        commentBody.textContent = comment.body;
+        item.append(commentAuthor, commentBody);
+        comments.append(item);
+      }
+      card.append(comments);
+    }
+
+    appendPlayerPhoneMessages(card, 'social-post-' + post.id, 'YOUR COMMENTS');
+    appendPlayerPhoneComposer(card, 'social-post-' + post.id, post.authorName, 'comment');
+    container.append(card);
+  }
 }
+
 type PhonePhotoContext = { id: string; background: string; title: string; caption: string };
 function getCurrentPhonePhotoContext(): PhonePhotoContext {
   const beat = story[state.beatId];
@@ -1677,6 +1759,17 @@ function renderPhoneNotifications(): void {
     if (state.flags.includes(post.requiresFlag) && !state.flags.includes('phone-feed-seen:' + post.id)) {
       notifications.push({ title: 'New neighbourhood post · ' + post.author, detail: post.body, tab: 'feed', targetId: post.id });
     }
+  }
+  const authoredFeedPosts = getPublishedSocialFeedPosts(state.flags, state.relationships);
+  for (const post of authoredFeedPosts) {
+    if (state.flags.includes('phone-feed-seen:' + post.id)) continue;
+    const stamp = getSocialFeedPublicationStamp(state.flags, post.id);
+    notifications.push({
+      title: 'New neighbourhood post · ' + post.authorName,
+      detail: (stamp ? formatWorldDate(getWorldDate({ ...state.world, dayIndex: stamp.dayIndex }), false) + ' · ' + stamp.period + ' — ' : '') + post.body,
+      tab: 'feed',
+      targetId: post.id
+    });
   }
   for (const reminder of getDuePhoneReminders(state.flags, getObjectiveDayIndex(), currentPhoneReminderPeriod())) {
     notifications.push({ title: 'Reminder · ' + reminder.title, detail: formatWorldDate(phoneReminderDate(reminder.dayIndex)) + ' · ' + reminder.period, tab: 'calendar', targetId: reminder.id, dayIndex: reminder.dayIndex });
@@ -3027,7 +3120,7 @@ function restoreSave(raw: string): boolean {
         ajja: memoriesFor('ajja'),
         ajji: memoriesFor('ajji')
       },
-      flags: restoredFlagsWithOutdoorObservations,
+      flags: retainSocialFeedFlags(rawFlags, restoredFlagsWithOutdoorObservations),
       neighbourHomeVisitNumbers: normalizeNeighbourHomeVisitNumbers(candidate.neighbourHomeVisitNumbers, restoredFlagsWithTeaStallStock)
     };
     const savedVisit = state.mode === 'free-roam' && restoredWorld.started
