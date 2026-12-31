@@ -35,6 +35,28 @@ export const MEERA_C247_CONVERSATION: AuthoredPhoneConversation = {
   ]
 };
 
+
+export const ANANYA_C246_CONVERSATION: AuthoredPhoneConversation = {
+  id: 'ananya-c2-46',
+  recipientId: 'ananya',
+  recipientName: 'Ananya Rao',
+  requiredFlags: ['met-ananya', 'c2-46-complete'],
+  message: "The client sent a note after trying the chair arrangement. The route to the window is easier now, but the corner beside the cabinet is still darker than they expected. I'm going back to look at the room at the hour they usually use it before suggesting anything about the lamp.",
+  responses: [
+    {
+      id: 'observe-the-room',
+      label: 'That seems better than guessing from a photograph.',
+      followUp: "Exactly. The picture showed me what changed, not how the room feels at that hour. I'll look first, then talk through options with them."
+    },
+    {
+      id: 'leave-the-decision',
+      label: "At least the chair wasn't the whole answer.",
+      followUp: "No, but it was a useful start. I don't want to replace something just to make a drawing look finished. The room belongs to them; the next decision does too."
+    }
+  ]
+};
+
 export const AUTHORED_PHONE_CONVERSATIONS: readonly AuthoredPhoneConversation[] = [
-  MEERA_C247_CONVERSATION
+  MEERA_C247_CONVERSATION,
+  ANANYA_C246_CONVERSATION
 ];

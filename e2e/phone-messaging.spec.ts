@@ -101,3 +101,52 @@ test('the exact unread message alert opens the Meera conversation on a narrow ph
   await expect(conversation).toBeVisible();
   await expect(conversation).toBeFocused();
 });
+
+
+test('Ananya C2-46 stays unavailable when completion is missing', async ({ page }) => {
+  await openPhoneSandbox(page, ['met-ananya']);
+  await activate(page.locator('#phone-app-tabs').getByRole('button', { name: 'PRIVATE' }));
+  await expect(page.locator('[data-phone-target="ananya-c2-46"]')).toHaveCount(0);
+});
+
+test('Ananya C2-46 stays unavailable when the introduction is missing', async ({ page }) => {
+  await openPhoneSandbox(page, ['c2-46-complete']);
+  await activate(page.locator('#phone-app-tabs').getByRole('button', { name: 'PRIVATE' }));
+  await expect(page.locator('[data-phone-target="ananya-c2-46"]')).toHaveCount(0);
+  await expect(page.locator('#phone-unread')).toBeHidden();
+});
+
+test('Ananya C2-46 message offers the two authored replies and the matching follow-up', async ({ page }) => {
+  await openPhoneSandbox(page, ['met-ananya', 'c2-46-complete']);
+  await activate(page.locator('#phone-app-tabs').getByRole('button', { name: 'PRIVATE' }));
+  const conversation = page.locator('[data-phone-target="ananya-c2-46"]');
+  await expect(conversation).toBeVisible();
+  await expect(conversation).toContainText('The client sent a note after trying the chair arrangement.');
+  await activate(conversation.locator('[data-phone-response="observe-the-room"]'));
+  await expect(conversation).toContainText('That seems better than guessing from a photograph.');
+  await expect(conversation).toContainText('Exactly. The picture showed me what changed, not how the room feels at that hour.');
+  await expect(conversation.locator('[data-phone-response]')).toHaveCount(0);
+});
+
+test('Ananya C2-46 second authored reply renders its distinct follow-up', async ({ page }) => {
+  await openPhoneSandbox(page, ['met-ananya', 'c2-46-complete']);
+  await activate(page.locator('#phone-app-tabs').getByRole('button', { name: 'PRIVATE' }));
+  const conversation = page.locator('[data-phone-target="ananya-c2-46"]');
+  await expect(conversation).toBeVisible();
+  await activate(conversation.locator('[data-phone-response="leave-the-decision"]'));
+  await expect(conversation).toContainText('At least the chair wasn\'t the whole answer.');
+  await expect(conversation).toContainText('No, but it was a useful start. I don\'t want to replace something just to make a drawing look finished. The room belongs to them; the next decision does too.');
+  await expect(conversation.locator('[data-phone-response]')).toHaveCount(0);
+});
+
+test('the Ananya C2-46 unread alert opens the exact existing Private conversation', async ({ page }) => {
+  await openPhoneSandbox(page, ['met-ananya', 'c2-46-complete']);
+  await expect(page.locator('#phone-unread')).toBeVisible();
+  await activate(page.locator('#phone-app-tabs').getByRole('button', { name: 'ALERTS' }));
+  const alert = page.locator('.phone-notification').filter({ hasText: 'The client sent a note after trying the chair arrangement.' });
+  await expect(alert).toBeVisible();
+  await activate(alert.getByRole('button', { name: 'OPEN' }));
+  const conversation = page.locator('[data-phone-target="ananya-c2-46"]');
+  await expect(conversation).toBeVisible();
+  await expect(conversation).toBeFocused();
+});
