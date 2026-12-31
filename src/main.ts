@@ -28,6 +28,7 @@ import { createPlayerPhoneMessage, getPlayerPhoneMessages, retainPlayerPhoneMess
 import { getNextSocialFeedPostToPublish, getPublishedSocialFeedPosts, getSocialFeedPublicationStamp, getVisibleSocialFeedComments, recordSocialFeedPublication, retainSocialFeedFlags } from './world/phone-social-feed';
 import { AUTHORED_PHONE_CONVERSATIONS } from './world/phone-authored-content';
 import { chooseAuthoredPhoneConversationResponse, getAuthoredPhoneConversationResponse, isAuthoredPhoneConversationAvailable, isAuthoredPhoneConversationUnread, markAuthoredPhoneConversationRead, retainAuthoredPhoneConversationFlags } from './world/phone-conversations';
+import { MEERA_PLAYER_ORIGINATED_CONVERSATION, chooseMeeraSecondResponse, deliverDueMeeraPlayerReply, getMeeraPendingReplyDue, getMeeraPlayerConversationState, getUnreadMeeraPlayerMessages, isMeeraPlayerConversationAvailable, markMeeraPlayerMessagesRead, retainMeeraPlayerConversationFlags, startMeeraPlayerConversation } from './world/phone-player-originated';
 import { getVideoCallInvitation } from './world/video-calls';
 import { createPhoneReminder, deletePhoneReminder, getDuePhoneReminders, getPhoneReminders, setPhoneReminderCompleted, updatePhoneReminder, type PhoneReminder, type PhoneReminderPeriod } from './world/phone-reminders';
 import { getDailySocialExchange } from './world/social-dialogue';
@@ -48,7 +49,7 @@ import { BOAT_TRIPS, purchaseBoatTrip } from './world/boating';
 import { MALL_EXPERIENCES, purchaseMallExperience } from './world/mall';
 import { getScheduledResidentAvailability } from './world/resident-autonomy';
 import { getTownPresence } from './story/routines';
-import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople, currentWorldDay, currentWorldPeriod, isPublicPlaceOpen as isRegularPublicPlaceOpen, normalizeWorldState, peopleAt, performDailyActivity, reconcileWorldCalendar, retainDailyActivityFlags, travelToPlace, WORLD_DAYS } from './world/daily-loop';
+import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople, currentWorldDay, currentWorldPeriod, isPublicPlaceOpen as isRegularPublicPlaceOpen, normalizeWorldState, peopleAt, performDailyActivity, reconcileWorldCalendar, retainDailyActivityFlags, travelToPlace, WORLD_DAYS, WORLD_PERIODS } from './world/daily-loop';
 import { applyPersonalActivityCompletionFlags, getPersonalActivityEvent, retainPersonalActivityFlags } from './world/personal-activities';
 import { getAvailableCookingChoiceFlags, prepareCookingChoice } from './world/kitchen-cooking';
 import { getPrivateTimeSummary, recordPrivateTimeSession, retainPrivateTimeState } from './world/private-time';
@@ -413,6 +414,7 @@ function getPhoneAppIndicatorCounts(): { messages: number; private: number; feed
   const messages = unlockedPhoneMessages().filter(message => !state.readMessages.includes(message.id)).length;
   const privateThreads = phoneThreads.filter(thread => state.flags.includes(thread.requiresFlag) && !state.flags.includes('phone-thread-read:' + thread.id)).length;
   const authoredPrivateMessages = AUTHORED_PHONE_CONVERSATIONS.filter(conversation => isAuthoredPhoneConversationUnread(conversation, state.flags)).length;
+  const playerOriginatedPrivateMessages = getUnreadMeeraPlayerMessages(state.flags).length;
   const legacyPosts = neighbourhoodPosts.filter(post => state.flags.includes(post.requiresFlag) && !state.flags.includes('phone-feed-seen:' + post.id)).length;
   const authoredPosts = getPublishedSocialFeedPosts(state.flags).filter(post => !state.flags.includes('phone-feed-seen:' + post.id)).length;
   const posts = legacyPosts + authoredPosts;
@@ -422,10 +424,10 @@ function getPhoneAppIndicatorCounts(): { messages: number; private: number; feed
     .filter(plan => getObjectiveStatus(plan, dayContext) === 'active').length;
   return {
     messages,
-    private: privateThreads + familyCheckIns + authoredPrivateMessages,
+    private: privateThreads + familyCheckIns + authoredPrivateMessages + playerOriginatedPrivateMessages,
     feed: posts,
     calendar: reminders + plansToday,
-    notifications: messages + privateThreads + familyCheckIns + authoredPrivateMessages + posts + reminders + plansToday
+    notifications: messages + privateThreads + familyCheckIns + authoredPrivateMessages + playerOriginatedPrivateMessages + posts + reminders + plansToday
   };
 }
 
@@ -721,6 +723,7 @@ function renderPhone(): void {
 
 function openPhone(): void {
   clearAutoSkipTimer();
+  materializeDueMeeraPlayerReply();
   activePhoneTab = 'home';
   renderPhone();
   $('#phone-modal').hidden = false;
@@ -1159,6 +1162,7 @@ function renderPrivatePhoneThreads(): void {
     for (const conversation of AUTHORED_PHONE_CONVERSATIONS.filter(item => item.recipientId === thread.id)) {
       appendAuthoredPhoneConversation(card, conversation);
     }
+    if (thread.id === 'meera') appendMeeraPlayerOriginatedConversation(card);
     appendPlayerPhoneMessages(card, thread.id);
     appendPlayerPhoneComposer(card, thread.id, thread.name);
     container.append(card);
@@ -1755,6 +1759,9 @@ function renderPhoneNotifications(): void {
     if (isAuthoredPhoneConversationUnread(conversation, state.flags)) {
       notifications.push({ title: 'Private message · ' + conversation.recipientName, detail: conversation.message, tab: 'private', targetId: conversation.id });
     }
+  }
+  for (const message of getUnreadMeeraPlayerMessages(state.flags)) {
+    notifications.push({ title: 'Private message · Meera Iyer', detail: message.body, tab: 'private', targetId: message.id });
   }
   for (const message of getFamilyCheckIns(getObjectiveDayIndex())) {
     if (!state.readMessages.includes(message.id)) {
@@ -3062,7 +3069,8 @@ function restoreSave(raw: string): boolean {
     const restoredFlagsWithTeaStallStock = retainTeaStallStockFlags(rawFlags, restoredFlagsWithRaviStoreStock, restoredWorld.dayIndex);
     const restoredFlagsWithPlayerMessages = retainPlayerPhoneMessageFlags(rawFlags, restoredFlagsWithTeaStallStock);
     const restoredFlagsWithPhoneConversations = retainAuthoredPhoneConversationFlags(rawFlags, restoredFlagsWithPlayerMessages, AUTHORED_PHONE_CONVERSATIONS);
-    const restoredFlagsWithPublicPlaceVisits = retainPublicPlaceVisitFlags(rawFlags, restoredFlagsWithPhoneConversations, restoredWorld.dayIndex);
+    const restoredFlagsWithMeeraPlayerMessages = retainMeeraPlayerConversationFlags(rawFlags, restoredFlagsWithPhoneConversations);
+    const restoredFlagsWithPublicPlaceVisits = retainPublicPlaceVisitFlags(rawFlags, restoredFlagsWithMeeraPlayerMessages, restoredWorld.dayIndex);
     const restoredFlagsWithOutdoorObservations = retainSocialFeedFlags(rawFlags, retainOutdoorObservationFlags(rawFlags, restoredFlagsWithPublicPlaceVisits));
     state = {
       version: 12,
@@ -3145,6 +3153,7 @@ function restoreSave(raw: string): boolean {
         activeNeighbourVisit.visitNumber
       );
     }
+    materializeDueMeeraPlayerReply(false);
     return true;
   } catch {
     return false;
@@ -5355,10 +5364,24 @@ function renderNeighbourHomeExploration(): void {
   }
 }
 
+function materializeDueMeeraPlayerReply(saveChanges = true): boolean {
+  const result = deliverDueMeeraPlayerReply(state.flags, state.world.dayIndex, state.world.periodIndex);
+  if (!result.changed) return false;
+  state.flags = result.flags;
+  if (saveChanges) save(true);
+  return true;
+}
+
+function isMeeraAroundAt(flags: readonly string[], dayIndex: number, periodIndex: number): boolean {
+  return allScheduledPeople(WORLD_DAYS[dayIndex % WORLD_DAYS.length], WORLD_PERIODS[periodIndex], [...flags], dayIndex)
+    .some(person => person.id === 'meera' && person.status === 'around');
+}
+
 function finalizeWorldTimeAdvance(): void {
   activeNeighbourVisit = synchronizeNeighbourHomeVisitDay(activeNeighbourVisit, state.world.dayIndex);
   // Materialise the new window even when the player stays inside a device or shop UI.
   recordAmbientSocialMemoriesForCurrentWindow(false);
+  materializeDueMeeraPlayerReply();
 }
 
 function advanceWorldTimeWithinNeighbourHomeVisit(): void {
