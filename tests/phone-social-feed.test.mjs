@@ -188,9 +188,9 @@ test('publication and interaction flags remain isolated between separate saved s
     getItem: key => values.get(key) ?? null,
     setItem: (key, value) => values.set(key, value)
   };
-  const slotOneFlags = feed.recordSocialFeedPublication([], 'meera-rain-line-01', 3, 'MORNING');
+  const slotOneFlags = feed.recordSocialFeedPublication(['met-meera', 'c2-47-complete', 'c2-47-consent-respected'], 'meera-rain-line-01', 3, 'MORNING');
   slotOneFlags.push('phone-feed-seen:meera-rain-line-01', 'phone-liked:meera-rain-line-01');
-  const slotTwoFlags = feed.recordSocialFeedPublication([], 'ananya-room-principle-01', 4, 'EVENING');
+  const slotTwoFlags = feed.recordSocialFeedPublication(['met-ananya'], 'ananya-room-principle-01', 4, 'EVENING');
   slots.writeSaveSlot(storage, 'slot-one', 'active-slot', 'slot-one', JSON.stringify({ flags: slotOneFlags }));
   slots.writeSaveSlot(storage, 'slot-two', 'active-slot', 'slot-two', JSON.stringify({ flags: slotTwoFlags }));
 
@@ -206,7 +206,8 @@ test('publication and interaction flags remain isolated between separate saved s
 
 test('main integrates published-feed state with the active save-slot restore path', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  assert.match(main, /flags: retainSocialFeedFlags\(rawFlags, restoredFlagsWithOutdoorObservations\)/);
+  assert.match(main, /const restoredFlagsWithOutdoorObservations = retainSocialFeedFlags\(rawFlags, retainOutdoorObservationFlags\(rawFlags, restoredFlagsWithPublicPlaceVisits\)\)/);
+  assert.match(main, /flags: restoredFlagsWithOutdoorObservations/);
   assert.match(main, /getPublishedSocialFeedPosts\(state\.flags, state\.relationships\)/);
   assert.match(main, /getNextSocialFeedPostToPublish\(state\.flags, state\.relationships, dayIndex\)/);
   assert.match(main, /function save\(quiet = false\): boolean/);
