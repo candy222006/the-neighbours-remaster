@@ -146,3 +146,20 @@ All these screens should share typography, frame language, spacing, transitions,
 - Do not invent new locations or alter the established house architecture.
 - Do not replace the runtime architecture or introduce a new engine as part of this UI task.
 - Final environment artwork and any major character placement require Candy's visual approval before entering runtime.
+
+
+## 9. Research references
+
+These references informed interface conventions and visual-design principles; they are not assets to copy.
+
+- Ren'Py, Screens and Screen Language: https://www.renpy.org/doc/html/screens.html
+- Ren'Py, Special Screen Names (main menu, navigation, save/load): https://www.renpy.org/doc/html/screen_special.html
+- Ren'Py, GUI Customization Guide: https://www.renpy.org/doc/html/gui.html
+- Ren'Py, Saving, Loading and Rollback: https://www.renpy.org/doc/html/save_load_rollback.html
+- Ren'Py tutorial UX overview: https://www.renpy.org/doc/html/tutorial.html
+- Vintage Romantic GUI (example of one visual system spanning title, dialogue, choices, save/load, preferences, history and gallery): https://julliet-tales.itch.io/vintage-romantic-gui
+- Negligee: Spring Clean UI case study (main menu, settings, load/save, gallery and pause UI): https://motionlessani.artstation.com/projects/WKLaWJ
+- Stolen Destiny GUI case study (story tone reflected in title screen, hover states and preferences): https://kellygibbsdesign.com/ux_game.html
+- Dark Coffee UI design process (consistent interface language across main menu, pause and settings): https://gamedev.net/blogs/entry/2298427-making-the-interface-part-of-the-comic-ui-design-i
+- Coffee Talk screenshot reference: https://www.mobygames.com/game/138352/coffee-talk/screenshots/
+- Our Life: Beginnings & Always official Steam page: https://store.steampowered.com/app/1129190/Our_Life_Beginnings_Always/
