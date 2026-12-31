@@ -178,3 +178,70 @@ test('save retention preserves valid conversation state, rejects malformed flags
   ]);
   assert.equal(state.getAuthoredPhoneConversationResponse(conversation, retained).id, 'reassure');
 });
+
+
+test('Ananya C2-46 conversation requires both exact story prerequisites', async () => {
+  const content = await loadModule('phone-authored-content');
+  const state = await loadModule('phone-conversations');
+  const conversation = content.ANANYA_C246_CONVERSATION;
+
+  assert.equal(state.isAuthoredPhoneConversationAvailable(conversation, ['met-ananya']), false);
+  assert.equal(state.isAuthoredPhoneConversationAvailable(conversation, ['c2-46-complete']), false);
+  assert.equal(state.isAuthoredPhoneConversationAvailable(conversation, ['met-ananya', 'c2-46-missed']), false);
+  assert.equal(state.isAuthoredPhoneConversationAvailable(conversation, ['met-ananya', 'c2-46-complete']), true);
+  assert.deepEqual(conversation.requiredFlags, ['met-ananya', 'c2-46-complete']);
+  assert.equal(conversation.requiredExactlyOneFlags, undefined);
+});
+
+test('Ananya C2-46 responses preserve Avi authored wording and converge without extra effects', async () => {
+  const content = await loadModule('phone-authored-content');
+  const state = await loadModule('phone-conversations');
+  const conversation = content.ANANYA_C246_CONVERSATION;
+  const eligible = ['met-ananya', 'c2-46-complete'];
+
+  assert.equal(conversation.id, 'ananya-c2-46');
+  assert.equal(conversation.recipientId, 'ananya');
+  assert.equal(conversation.message, "The client sent a note after trying the chair arrangement. The route to the window is easier now, but the corner beside the cabinet is still darker than they expected. I'm going back to look at the room at the hour they usually use it before suggesting anything about the lamp.");
+  const observe = state.chooseAuthoredPhoneConversationResponse(eligible, conversation, 'observe-the-room');
+  const leave = state.chooseAuthoredPhoneConversationResponse(eligible, conversation, 'leave-the-decision');
+  assert.ok(observe);
+  assert.ok(leave);
+  assert.equal(state.getAuthoredPhoneConversationResponse(conversation, observe).followUp,
+    "Exactly. The picture showed me what changed, not how the room feels at that hour. I'll look first, then talk through options with them.");
+  assert.equal(state.getAuthoredPhoneConversationResponse(conversation, leave).followUp,
+    "No, but it was a useful start. I don't want to replace something just to make a drawing look finished. The room belongs to them; the next decision does too.");
+  assert.equal(state.chooseAuthoredPhoneConversationResponse(observe, conversation, 'leave-the-decision'), null);
+  assert.deepEqual(observe.filter(flag => flag.startsWith('phone-conversation:v1:')), [
+    'phone-conversation:v1:ananya-c2-46:reply:observe-the-room'
+  ]);
+});
+
+test('Ananya C2-46 read and reply state survives retention and remains isolated by save slot', async () => {
+  const content = await loadModule('phone-authored-content');
+  const state = await loadModule('phone-conversations');
+  const conversation = content.ANANYA_C246_CONVERSATION;
+  const eligible = ['met-ananya', 'c2-46-complete'];
+  const slotOne = state.chooseAuthoredPhoneConversationResponse(
+    state.markAuthoredPhoneConversationRead(eligible, conversation), conversation, 'observe-the-room'
+  );
+  const slotTwo = [...eligible];
+  const raw = [...Array.from({ length: 520 }, (_, index) => 'old-flag-' + index), ...slotOne];
+  const retained = state.retainAuthoredPhoneConversationFlags(raw, raw.slice(0, 500), [
+    content.MEERA_C247_CONVERSATION, conversation
+  ]);
+  assert.ok(retained.includes('met-ananya'));
+  assert.ok(retained.includes('c2-46-complete'));
+  assert.equal(state.getAuthoredPhoneConversationResponse(conversation, retained).id, 'observe-the-room');
+  assert.equal(state.isAuthoredPhoneConversationUnread(conversation, retained), false);
+  assert.equal(state.getAuthoredPhoneConversationResponse(conversation, slotTwo), null);
+});
+
+test('Ananya authored message is routed through the existing Private thread, unread badge and exact Alerts target', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const content = await loadModule('phone-authored-content');
+  assert.ok(content.AUTHORED_PHONE_CONVERSATIONS.some(item => item.id === 'ananya-c2-46'));
+  assert.match(main, /for \(const conversation of AUTHORED_PHONE_CONVERSATIONS\.filter\(item => item\.recipientId === thread\.id\)\)/);
+  assert.match(main, /targetId: conversation\.id/);
+  assert.match(main, /data-phone-target/);
+  assert.match(main, /authoredPrivateMessages/);
+});
