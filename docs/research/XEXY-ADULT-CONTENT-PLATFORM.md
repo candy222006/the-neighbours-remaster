@@ -14,7 +14,7 @@ Candy has authorized **Xexy**, an adult-only fictional media platform accessible
 The intended repeatable loop is:
 
 1. Enter the clearly labelled 18+ area.
-2. Browse a curated catalogue by category, tags, format and search.
+2. Browse a curated catalogue of adult erotic/sexually arousing fictional media by category, tags, format and search.
 3. Open a content detail page with title, synopsis, content labels and media format.
 4. View an actual approved local image/gallery or play an actual approved local video.
 5. Save/favourite, bookmark a point where appropriate, or add to a private list.
@@ -40,7 +40,7 @@ Current project stack is Vite + TypeScript + DOM/CSS + browser APIs + Anime.js, 
 ### Adult visual-novel phone and optional-content patterns
 
 - **Overexposed (developer's public product/devlog):** describes a VN whose story is presented through phone apps such as messages, bookings, social posts, ephemeral media, photos, calendar and mail. Its optional relationship content is explicitly opt-in and can be disabled in settings. The developer states its cast is fictional adults and its content is 18+. This is a public product description, not source-code evidence. Lesson: optional adult material should be clearly separated from the main story, opt-in, and controllable. Source: https://www.patreon.com/notmyphonegames/posts/hello-meet-171618597
-- **Affair Phone developer log:** describes a Godot 4 phone-centred adult VN, with character-specific chat UI, branching choices and image/dialogue variants. This is a small development log, not proof of a complete production system. Lesson: the phone can be a diegetic interface, but content/state should remain explicit and authored rather than pretending a static chat mockup is a full social platform. Source: https://skollrage.itch.io/affair-phone/devlog/1141170/devlog-001-devlog-001-chat-app-gui-game-logic-and-emily-character-design
+- **Affair Phone developer log:** describes a Godot 4 phone-centred adult VN, with character-specific chat UI, branching choices and image/dialogue variants. This is a small development log, not proof of a complete production system. Lesson: the phone can be a diegetic interface, but content/state should remain explicit and authored rather than pretending a static chat mockup is a full social platform. Source: https://skollrage.itch.io/affair-phone/devlog/1141170/devlog-001-chat-app-gui-game-logic-and-emily-character-design
 - The merged research protocol and Phase 4 phone note already document adult-VN lessons: earned and separate intimacy opt-in; scene availability from explicit story flags; galleries/replay not mutating the live campaign; no sexual content for minors or friendship-only characters.
 
 ### Open-source source inspection
@@ -143,7 +143,7 @@ Do not add Stash, PeerTube, a server, a database, a third-party player framework
 The following are intentionally not guessed in this brief:
 - the first approved content formats and catalogue size;
 - whether the first library is still-image/gallery-led, video-led or mixed;
-- the final content categories and visual identity;
+- the final content categories, erotic-content range and visual identity;
 - whether any independent fictional creator identities are needed (default: no named creator NPCs);
 - the actual media assets and their provenance/licences.
 
