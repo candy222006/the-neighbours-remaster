@@ -1964,3 +1964,19 @@
 @media (prefers-reduced-motion:reduce){
  .boot-progress-fill{transition:none}
 }
+
+
+/* The main menu features one familiar face, with breathing/blink motion handled by the shared portrait system. */
+.title-character-stage{z-index:2;right:0;bottom:0;width:min(58%,860px);height:88%;gap:0;opacity:1;mask-image:linear-gradient(0deg,#000 0%,#000 78%,transparent 100%)}
+.title-character-stage .menu-character-card{flex:1 1 100%;width:100%;max-width:540px}
+.title-character-stage .title-character-frame{height:100%}
+.title-character-stage .menu-character-card figcaption{margin-bottom:22px}
+@media(max-width:700px){
+ .title-character-stage{right:-5%;bottom:0;width:76%;height:58%;opacity:.38;mask-image:linear-gradient(0deg,#000 0%,#000 58%,transparent 100%)}
+ .title-character-stage .menu-character-card{max-width:none}
+ .title-character-stage .menu-character-card figcaption{display:none}
+}
+@media(max-width:430px){
+ .title-character-stage{right:-10%;width:82%;height:48%;opacity:.28}
+}
+@media(prefers-reduced-motion:reduce){.title-character-stage .menu-character-card,.title-character-stage .title-character-frame>img{animation:none!important}}
