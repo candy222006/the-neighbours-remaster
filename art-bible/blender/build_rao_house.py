@@ -12,11 +12,25 @@ HERE=bpy.path.abspath("//")
 bpy.ops.object.select_all(action="SELECT"); bpy.ops.object.delete(use_global=False)
 scene=bpy.context.scene
 preview=os.environ.get("NEIGHBOURS_PREVIEW")=="1"
-scene.render.engine="CYCLES"; scene.cycles.samples=12 if preview else 64; scene.cycles.use_denoising=True
-scene.render.resolution_x=1280 if preview else 2560; scene.render.resolution_y=720 if preview else 1440; scene.render.resolution_percentage=100
+scene.render.engine="CYCLES"; scene.cycles.samples=24 if preview else 96; scene.cycles.use_denoising=True
+scene.cycles.preview_samples=16
+scene.render.resolution_x=1600 if preview else 2560; scene.render.resolution_y=900 if preview else 1440; scene.render.resolution_percentage=100
+scene.render.image_settings.color_depth="8"
+scene.render.film_transparent=False
 scene.render.image_settings.file_format="PNG"; scene.render.image_settings.color_mode="RGBA"
-scene.view_settings.view_transform="AgX"; scene.render.filepath=HERE+"rao_house_exterior_proof.png"
-scene.world.color=(0.20,0.24,0.28)
+scene.view_settings.view_transform="AgX"
+scene.view_settings.look="AgX - Medium High Contrast"
+scene.render.filepath=HERE+"rao_house_exterior_proof.png"
+world=bpy.data.worlds.new("Humid coastal Karnataka morning") if not bpy.data.worlds else bpy.data.worlds[0]
+scene.world=world; world.use_nodes=True
+wn=world.node_tree.nodes; wl=world.node_tree.links
+wn.clear()
+bg=wn.new("ShaderNodeBackground"); bg.inputs["Strength"].default_value=.42
+sky=wn.new("ShaderNodeTexSky"); sky.sky_type="NISHITA"; sky.sun_elevation=radians(24); sky.sun_rotation=radians(132)
+sky.air_density=1.15; sky.dust_density=1.1; sky.ozone_density=1.0
+wl.new(sky.outputs["Color"],bg.inputs["Color"])
+out=wn.new("ShaderNodeOutputWorld"); wl.new(bg.outputs["Background"],out.inputs["Surface"])
+scene.view_settings.exposure=.25
 # Materials
 def material(name, color, rough=.8, scale=30, bump=.1):
     m=bpy.data.materials.new(name); m.diffuse_color=(*color,1); m.use_nodes=True
@@ -100,12 +114,16 @@ ridge_z=6.35; eave_z=4.25; half_d=5.05; half_w=7.35
 for side in (-1,1):
     mesh("Roof underlay",[(-half_w,.1,ridge_z),(half_w,.1,ridge_z),(half_w,side*half_d,eave_z),(-half_w,side*half_d,eave_z)],[(0,1,2,3)],wood)
     angle=math.atan2(ridge_z-eave_z,half_d)
-    for row in range(12):
-        t=(row+.35)/12; y=side*(.18+t*half_d); z=ridge_z-t*(ridge_z-eave_z)+.045
-        for col in range(27):
-            x=-half_w+.14+col*((2*half_w-.28)/26)
-            tile=cube("Individual Mangalore terracotta roof tile",(x,y,z),(.49,math.sqrt(half_d**2+(ridge_z-eave_z)**2)/12*1.34,.095),random.choice(tiles),.04)
+    for row in range(13):
+        t=(row+.25)/13; y=side*(.12+t*half_d); z=ridge_z-t*(ridge_z-eave_z)+.055
+        for col in range(29):
+            x=-half_w+.12+col*((2*half_w-.24)/28)
+            bpy.ops.mesh.primitive_uv_sphere_add(segments=12, ring_count=8, radius=1, location=(x,y,z))
+            tile=bpy.context.object; tile.name="Convex overlapping Mangalore clay roof tile"
+            tile.scale=(.255,math.sqrt(half_d**2+(ridge_z-eave_z)**2)/13*.78,.075)
             tile.rotation_euler[0]=side*angle
+            tile.data.materials.append(random.choice(tiles))
+            for poly in tile.data.polygons: poly.use_smooth=True
 for x in [(-half_w+i*.42) for i in range(int(2*half_w/.42)+1)]:
     cap=cyl("Terracotta ridge cap",(x,.1,ridge_z+.1),.15,.48,tiles[1],12); cap.rotation_euler[1]=pi/2
 for y in (-half_d,half_d): beam("Roof eave fascia",(-half_w,y,eave_z),(half_w,y,eave_z),.12,wood)
@@ -165,16 +183,19 @@ for i in range(38):
     o=bpy.context.object; o.name="Garden shrub"; o.scale=(1.3,.85,.8); o.data.materials.append(random.choice(leaves))
 # Lighting and camera
 bpy.ops.object.light_add(type="SUN",location=(-10,-12,18)); sun=bpy.context.object
-sun.name="Soft tropical morning sun"; sun.data.energy=2; sun.rotation_euler=(radians(28),radians(-22),radians(-28)); sun.data.angle=radians(18)
-bpy.ops.object.light_add(type="AREA",location=(0,-12,10)); fill=bpy.context.object
-fill.name="Large sky fill"; fill.data.energy=1500; fill.data.shape="DISK"; fill.data.size=12; fill.rotation_euler=(radians(22),0,0)
-bpy.ops.object.camera_add(location=(19,-31,12.2)); cam=bpy.context.object
-cam.name="Hero exterior camera 16:9"; cam.rotation_euler=(Vector((0,-1,3.1))-cam.location).to_track_quat("-Z","Y").to_euler()
-cam.data.lens=48; cam.data.sensor_width=36; scene.camera=cam
+sun.name="Soft tropical morning sun"; sun.data.energy=1.35
+sun.rotation_euler=(radians(34),radians(-18),radians(-34)); sun.data.angle=radians(24)
+bpy.ops.object.light_add(type="AREA",location=(1,-17,11)); fill=bpy.context.object
+fill.name="Large soft veranda bounce"; fill.data.energy=1900; fill.data.shape="DISK"; fill.data.size=16
+fill.rotation_euler=(Vector((0,-2,2.5))-fill.location).to_track_quat("-Z","Y").to_euler()
+bpy.ops.object.camera_add(location=(17.5,-39,9.2)); cam=bpy.context.object
+cam.name="Hero exterior camera — architectural 16:9"
+cam.rotation_euler=(Vector((0,-1.8,3.15))-cam.location).to_track_quat("-Z","Y").to_euler()
+cam.data.lens=42; cam.data.sensor_width=36; cam.data.dof.use_dof=False; scene.camera=cam
 scene["project"]="THE NEIGHBOURS"; scene["asset_id"]="GH-EXT-PROOF-001"
 scene["asset_status"]="FIRST PROCEDURAL 3D PASS — NOT ART APPROVED"
 scene["canon_note"]="Existing property of grandparents Srinivasa Rao and Saraswathi Rao."
-scene["production_note"]="Original procedural geometry/materials only; no external or generated images."
+scene["production_note"]="Second-pass authored procedural scene with Nishita sky, convex tile profiles and architectural camera. No generated images."
 bpy.ops.wm.save_as_mainfile(filepath=HERE+"rao_house_exterior_proof.blend")
 bpy.ops.render.render(write_still=True)
 print("Created",HERE+"rao_house_exterior_proof.blend",HERE+"rao_house_exterior_proof.png")
