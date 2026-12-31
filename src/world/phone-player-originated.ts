@@ -1,4 +1,6 @@
-import { allScheduledPeople, WORLD_DAYS, WORLD_PERIODS, type WorldPeriod } from './daily-loop';
+export type WorldPeriod = 'MORNING' | 'AFTERNOON' | 'EVENING' | 'NIGHT';
+const WORLD_PERIODS: readonly WorldPeriod[] = ['MORNING', 'AFTERNOON', 'EVENING', 'NIGHT'];
+export type MeeraScheduleResolver = (flags: readonly string[], dayIndex: number, periodIndex: number) => boolean;
 
 export const MEERA_PLAYER_ORIGINATED_CONVERSATION = {
   id: 'meera-c2-47-player-followup-01',
@@ -198,7 +200,8 @@ export function getMeeraPlayerConversationState(flags: readonly string[]): Meera
 export function findNextMeeraAroundWindow(
   flags: readonly string[],
   fromDayIndex: number,
-  fromPeriodIndex: number
+  fromPeriodIndex: number,
+  isMeeraAroundAt: MeeraScheduleResolver
 ): MeeraDueWindow | null {
   if (!Number.isSafeInteger(fromDayIndex) || fromDayIndex < 0 ||
       !Number.isInteger(fromPeriodIndex) || fromPeriodIndex < 0 || fromPeriodIndex >= WORLD_PERIODS.length) return null;
@@ -207,11 +210,7 @@ export function findNextMeeraAroundWindow(
     const absolute = current + offset;
     const dayIndex = Math.floor(absolute / WORLD_PERIODS.length);
     const periodIndex = absolute % WORLD_PERIODS.length;
-    const day = WORLD_DAYS[dayIndex % WORLD_DAYS.length];
-    const period = WORLD_PERIODS[periodIndex];
-    const meeraIsAround = allScheduledPeople(day, period, [...flags], dayIndex)
-      .some(person => person.id === 'meera' && person.status === 'around');
-    if (meeraIsAround) return { dayIndex, periodIndex };
+    if (isMeeraAroundAt(flags, dayIndex, periodIndex)) return { dayIndex, periodIndex };
   }
   return null;
 }
@@ -220,11 +219,12 @@ export function startMeeraPlayerConversation(
   flags: readonly string[],
   openingChoiceId: string,
   dayIndex: number,
-  periodIndex: number
+  periodIndex: number,
+  isMeeraAroundAt: MeeraScheduleResolver
 ): string[] | null {
   if (!isMeeraPlayerConversationAvailable(flags)) return null;
   const opening = MEERA_PLAYER_ORIGINATED_CONVERSATION.openings.find(item => item.id === openingChoiceId);
-  const due = findNextMeeraAroundWindow(flags, dayIndex, periodIndex);
+  const due = findNextMeeraAroundWindow(flags, dayIndex, periodIndex, isMeeraAroundAt);
   if (!opening || !due) return null;
   const state: MeeraPlayerConversationState = {
     conversationId: MEERA_PLAYER_ORIGINATED_CONVERSATION.id,
@@ -249,7 +249,8 @@ export function chooseMeeraSecondResponse(
   flags: readonly string[],
   responseId: string,
   dayIndex: number,
-  periodIndex: number
+  periodIndex: number,
+  isMeeraAroundAt: MeeraScheduleResolver
 ): string[] | null {
   const state = getMeeraPlayerConversationState(flags);
   if (!state || state.stage !== 'awaiting-second-choice' ||
@@ -257,7 +258,7 @@ export function chooseMeeraSecondResponse(
       !Number.isInteger(periodIndex) || periodIndex < 0 || periodIndex >= WORLD_PERIODS.length) return null;
   const opening = MEERA_PLAYER_ORIGINATED_CONVERSATION.openings.find(item => item.id === state.openingChoiceId);
   const response = opening?.responses.find(item => item.id === responseId);
-  const due = findNextMeeraAroundWindow(flags, dayIndex, periodIndex);
+  const due = findNextMeeraAroundWindow(flags, dayIndex, periodIndex, isMeeraAroundAt);
   if (!opening || !response || !due) return null;
   const next: MeeraPlayerConversationState = {
     conversationId: state.conversationId,
