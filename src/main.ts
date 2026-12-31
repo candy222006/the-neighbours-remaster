@@ -1805,7 +1805,7 @@ function renderPhoneCamera(): void {
   capture.addEventListener('click', capturePhonePhoto);
   container.append(preview, capture);
   const note = document.createElement('p');
-  note.textContent = 'The camera saves a small memory of the place and moment you are currently in.';
+  note.textContent = 'Saves the illustrated scene and place as a memory in your gallery. This does not access your device camera.';
   container.append(note);
 }
 function capturePhonePhoto(): void {
