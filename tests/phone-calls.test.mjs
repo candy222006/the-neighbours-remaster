@@ -94,7 +94,7 @@ test('phone launcher indicators reuse the existing unread and due-reminder sourc
     'getDuePhoneReminders(state.flags, getObjectiveDayIndex(), currentPhoneReminderPeriod())'
   ]) assert.ok(helper.includes(source), 'indicator source includes ' + source);
   assert.match(helper, /private: privateThreads \+ familyCheckIns/);
-  assert.match(helper, /notifications: messages \+ privateThreads \+ familyCheckIns \+ posts \+ reminders/);
+  assert.match(helper, /notifications: messages \+ privateThreads \+ familyCheckIns \+ authoredPrivateMessages \+ posts \+ reminders/);
   const homeStart = main.indexOf('function renderPhoneHome(): void');
   const homeEnd = main.indexOf('function renderPhone(): void', homeStart);
   const home = main.slice(homeStart, homeEnd);
