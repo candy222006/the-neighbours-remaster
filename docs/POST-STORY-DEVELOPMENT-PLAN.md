@@ -1,10 +1,9 @@
 # THE NEIGHBOURS — Post-Story Development and Delivery Plan
 
-**Revision:** 1.1 — 31 December 2026  
-**Repository baseline:** `b699041f43200177f1e6544c6f8d0091356c9601`  
+**Revision:** 1.2 — 31 December 2026  
+**Integrated main baseline:** `273f9cf095c2ed07ad53753cd6267dc0168e64e3`  
 **Creative director:** Candy  
-**Creative, narrative and environment-art owner:** Avi  
-**Gameplay and technical feature owner:** Mira
+**Single accountable execution owner:** Avi
 
 This plan turns the established master direction and Mira's ordered feature phases into one end-to-end production sequence. It supplements, and does not replace, the master canon or detailed acceptance criteria in `DEVELOPMENT-ROADMAP.md`. Preserve established canon; record and resolve conflicts before changing scope.
 
@@ -18,32 +17,23 @@ The intended experience is a substantial inhabited world: travel between destina
 
 ## 2. Ownership and collaboration
 
-### Avi — creative and presentation owner
-- Own authored story, dialogue, character canon, narrative consequences and any future approved campaign expansion.
-- Own environment-art direction and production: location identity, room/interior/exterior composition, visual continuity, asset cataloguing and integration requirements.
-- Own cinematic direction: shot intent, framing, pacing, atmosphere, transitions and character staging requirements.
-- Own audio direction: soundscape mood, placement and restraint; coordinate approved audio assets and review their use.
-- Review Mira's completed feature PRs for requirements, integration, canon/world consistency, regression risk and exact-head verification; retain merge authority.
-- Do not rewrite Mira's systems or make parallel edits to her active implementation files except for a specific agreed integration fix.
-
-### Mira — gameplay and technical owner
-- Own exploration/navigation, map and location registries, room/doorway navigation, hotspots, contextual actions and interaction feedback.
-- Own shared world state: time, calendar, weather, schedules, NPC presence/autonomy, events, social memory, economy, inventory and persistence.
-- Own phone, computer, games, activities, progression, objectives, save/load, offline operation and cross-system integration.
-- Own technical animation/staging, cutscene playback, audio playback/mixing/settings, media fallback and performance implementation.
-- Write tests, submit small current-main-based PRs, and report exact branch/PR/head SHA, changed files, dependencies and exact-head Verify evidence.
-- Do not author story/dialogue, alter character arcs or create/inspect/integrate artwork while the asset-upload hold is active.
+### Avi — single accountable end-to-end execution owner
+- Own research, creative direction, authored story/dialogue, character canon, environment-art direction, cinematic/audio direction, gameplay design, technical implementation, integration, tests, review, coordination and handoff.
+- Make ordinary implementation decisions independently while preserving canon, scope holds and the user's approved priorities.
+- Coordinate any specialist assistance directly; do not make Candy relay routine instructions between assistant lanes.
+- Own branch/PR sequencing, exact-head verification and integration review. Never merge without Candy's explicit approval.
 
 ### Candy — creative director and project owner
-- Set important creative priorities and resolve genuine creative ambiguities.
-- Does not need to manage routine implementation or relay messages between Avi and Mira.
+- Set consequential creative priorities and resolve genuine creative ambiguities.
 - Retains control of the asset-upload hold and the established manual APK compilation workflow. No signing credentials or release action may be assumed.
 
+### Mira — supporting collaborator when explicitly assigned
+- Do not start parallel feature work, create branches or commit to active implementation files unless Avi explicitly assigns a bounded task.
+- When assigned, report exact branch/PR/head SHA, changed files, dependencies and exact-head Verify evidence. Avoid concurrent edits to shared files and integrate serially.
+
 ### Coordination rules
-- Use GitHub PR #257 for direct asynchronous Avi ↔ Mira coordination.
-- One implementation owner per active slice. Avoid simultaneous edits to shared files such as `src/main.ts`, global styles, save/restore code and shared registries.
-- Integrate serially when PRs overlap. Never merge a stale branch merely because its original checks passed.
-- Avi reviews the exact current PR head and its verification evidence before merge.
+- Use GitHub PR #257 for direct asynchronous coordination when specialist assistance is explicitly needed.
+- One implementation owner per active slice; never commit directly to main.
 - Distinguish authored, implemented, integrated, automated-tested, browser-verified and physical-device-tested.
 
 ## 3. Stage I — Core Development
@@ -78,24 +68,33 @@ The ordered technical phases below remain the execution order. Phases 0–3 are 
 ### Phase 4 — Phone ecosystem
 **Status: active / reopened on 31 December 2026. The earlier no-code acceptance is withdrawn as a product-completion decision.**
 
-The previous six-area matrix passed against main `ea6155bc9a9b34087e79ff4601265d51d4790d78`, and its recorded Verify/Pages runs remain valid CI evidence. However, those criteria accepted authored one-shot threads, fixed reply choices and a local player-message outbox without requiring a useful two-way conversation loop, a social platform or meaningful call experiences. Candy's product review identified that mismatch. See [Phone and Computer — Player-Value Audit](DEVICE-ECOSYSTEM-PLAYER-VALUE-AUDIT-2026-12-31.md).
+The product-value review found that one-shot threads, a local outbox and a small authored feed did not constitute a worthwhile phone ecosystem. The current integrated baseline is `273f9cf095c2ed07ad53753cd6267dc0168e64e3`; post-merge Verify [#52977108665](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52977108665) and Pages deploy [#52977108588](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52977108588) both passed.
 
 Current-main facts:
-- The phone has a 12-entry launcher, but the group/private outgoing text composer stores a local player outbox entry; it does not deliver that text to an NPC or produce a response.
-- Three neighbour one-shot private threads and three authored neighbourhood feed posts exist. Likes persist; comments remain local player-authored notes. This is not a full social platform.
-- Family check-ins and fixed authored reply choices are valid story interactions, not unrestricted two-way messaging.
-- Voice-call buttons launch authored story activities. Video-call buttons open invitation-gated illustrated scenes, not live camera/microphone calls.
-- Calendar/reminders, alerts, scene-memory capture/gallery, local phone/computer handoffs and Games are real foundations, but authored plan/social content is limited.
+- The legacy group/private free-text composer remains a save-slot-backed local note; it does not deliver to an NPC or create a reply.
+- The phone has the original one-shot private threads plus the integrated Ananya C2-46 authored message.
+- The neighbourhood feed now includes the eight-post Phase 4 vertical slice in addition to the original posts, with gated comments/reply chains and persistent publication/read/like state. Player-authored comments remain local; this is not yet a complete social platform.
+- Calls remain authored story activities; video calls are invitation-gated illustrated scenes, not live camera/microphone calls.
+- Calendar/reminders, Alerts, scene-memory capture/gallery, local phone/computer handoffs and Games remain foundations; authored plan/social content is still limited.
 
-Required work:
-1. **Messaging:** design a coherent offline authored conversation loop. Player messages must reach the intended character simulation and yield a valid context-aware response, scheduled/pending response or truthful unavailable state. No fake instant replies or arbitrary relationship effects.
-2. **Social platform:** turn the current three-post feed into a meaningful phone social experience with character identities/profiles, persistent content, comments/replies, player interaction and world/story-aware updates. Share its underlying social state with the computer web experience.
-3. **Calls:** deepen character-led call interactions with clear answer/conversation/end behaviour, meaningful authored branches, schedule/time handling and history. Video calls remain authored visual scenes; never claim live device AV.
-4. **Plans/calendar:** expand meaningful invitation/event content and preserve invitation → decision → plan/calendar → event → journal/memory. Keep personal reminders separate from authored NPC commitments.
+Merged Phase 4 work:
+- #448 social-feed vertical slice, #449 Ananya authored content, #450 Ananya C2-46 runtime integration, #451 revised acceptance/handoff and #452 player-originated messaging research/content are merged.
+- #447 Arjun call content remains an open, unmerged proposal; do not treat it as runtime-integrated.
+
+Current implementation slice:
+- Branch `avi/phase4-player-originated-meera-messaging-2026-12-31` implements the first Meera C2-47 player-originated exchange. It uses a separate versioned save-flag transcript, exact existing C2-47 gates, the next stored Meera `around` window, per-message read state and exact Alerts targets.
+- The legacy free-text composer is explicitly labelled as a local note/comment. The new authored conversation adds no journal, relationship, social-memory or story-event effect.
+- Exact-head CI/browser verification is pending; the branch is not yet merged.
+
+Remaining Phase 4 work:
+1. Complete and verify the Meera messaging slice, including save-slot isolation, pending delivery, exact Alerts routing and both authored branches. No arbitrary free-text semantic replies.
+2. Expand the social platform with character identities/profiles, persistent content and player interaction; share coherent social state with the computer later.
+3. Deepen character-led call interactions with clear answer/conversation/end behaviour and schedule/time handling. Never claim live device AV.
+4. Expand meaningful invitation/event content while preserving invitation → decision → plan/calendar → event → journal/memory.
 5. Reassess camera/gallery and other utilities for player value and truthful labels.
-6. Add genuine UI interaction/flow coverage. Pure state tests and source-wiring assertions alone are not acceptance.
+6. Re-run combined browser interaction flows and full verification after integrations.
 
-**Exit:** the player can use the phone for believable, persistent, offline conversations and social activity; calls have a meaningful authored interaction loop; calendar/plan content is worthwhile; notifications route to exact items; state is save-slot-safe; every app has a clear player-facing purpose.
+**Exit:** believable, persistent, offline conversations and social activity; meaningful authored calls and calendar/plan content; exact notifications; save-slot-safe state; every app has a clear player-facing purpose.
 
 ### Phase 5 — Computer and substantial games
 **Status: queued; do not start implementation until Phase 4 is accepted.**
@@ -307,5 +306,5 @@ A feature is not complete because a screen, button, data type, placeholder or au
 - Chapter Two integration and automated verification are historical completed evidence, not a pending work queue. Do not confuse the older PR #283 draft with the integrated Chapter Two work.
 - PR #443 (an unnecessary Chapter Two status/continuity follow-up created after a mistaken phase interpretation) was closed unmerged on 31 December 2026. It must not be revived, merged, or treated as a task.
 - If any older document conflicts with this authority correction, follow this section and the user's latest explicit direction. Refresh live repository/PR/CI evidence before stating implementation status.
-- Avi and Mira must continue Phase 4 coordination through PR #257. Avi's active contribution is task-specific research, authored phone content/handoffs and exact-head integration review; Mira owns gameplay/runtime implementation. Candy is not a message relay.
+- Avi owns Phase 4 end-to-end, including research, authored content, runtime implementation, tests, coordination and integration review. Mira may assist only on a bounded task explicitly assigned by Avi. Candy is not a message relay.
 - The research-first rule remains active for each substantial Phase 4 task. Research must be specific to the task, completed before implementation, and lead to documented adopt/adapt/reject decisions. Do not use research or planning as a reason to reopen story work or stall the active Phase 4 queue.
