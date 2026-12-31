@@ -3995,7 +3995,7 @@ He checks the open patch. It remains mostly clear, and the tree has not moved. T
 - **Let him test the route without suggesting a layout.**  
   Deepa watches as Kabir moves the bus and both figures through the model. He adjusts the strip himself and leaves it loose.
 
-Kabir takes a pencil and marks a small line where the path meets the waiting place. He does not name the stop or glue anything down. The bus route, path and open patch can still change independently.
+Kabir takes a pencil and marks a small line where the path meets the waiting place. He does not name the stop or glue anything down. He leaves the bus road, the walking path and the open patch as separate pieces. Nothing is glued down.
 
 **KABIR:** I think people can get there now. I still have to see if the bus can come back the other way.
 
@@ -4005,9 +4005,9 @@ He asks whether the model should look exactly like the real town.
 
 **KABIR:** A little. But I can change things.
 
-Deepa says that is the point of making a model. It can help him think about where people move without proving that one arrangement will work for everyone outside. If Candy mentions the square, she keeps the distinction clear: Kabir's model is his own town, not a vote or a design instruction for the residents.
+Deepa says a model lets him move things around and see what happens. **DEEPA:** The real square is different; the people who use it still have to decide what works there.
 
-The scene ends with Kabir keeping ownership of the next test. Deepa has helped him think about access without taking over. Candy has joined the conversation without becoming the person who approves the model.
+Kabir leaves the figures beside the model and keeps the path loose. Deepa returns to the things she was sorting. He is already looking at the bend again.
 
 If the player takes this route instead of C2-28's green-path morning segment, the afternoon C2-28 review remains available. It may include a neutral note that the residents have heard a child's perspective about reaching a waiting place, but it must not claim Kabir's model proves anything about the real square. The scene does not determine the residents' bench decision or create a public maintenance responsibility.
 
