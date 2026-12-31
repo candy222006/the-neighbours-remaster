@@ -762,3 +762,16 @@ Consolidated 598 characters of repeated course-decision and house-responsibility
 ### C2-43 plant-watering / maintenance continuity — 30 December 2026
 
 Clarified that Chapter One's provisional watering sheet covers volunteered plant-watering days only. It is separate from the general maintenance rota that residents have not agreed to in C2-43, and it does not assign repairs or wider upkeep of the square. C2-43's exception discussion concerns a possible future voluntary maintenance arrangement. Regression coverage added; no choice, route, flag or schedule changed.
+
+
+## Chapter Two current route and continuity verification — 31 December 2026
+
+The latest exact selected-path parser reports **72,024 shortest / 72,103 representative / 72,217 longest player-facing words** across the 61 required mainline entries and seven approved major choices. The shortest selected path clears the approved 72,000-word editorial floor by 24 words. This is a reproducible full-attendance/full-cast editorial estimate, not a measured playthrough, typical-route prediction or guarantee of five hours of play. The route counter excludes C2-04, C2-13, C2-41, C2-63 and the optional C2-28 morning segment; it selects one branch per major choice and excludes author-only recovery/continuity material.
+
+Exact source/test head `7ceaca259dafef7e05e7fb3846f369b5cc29fc04` passed Verify game [#52928171805](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52928171805) with **765/765 tests**, story/relationship validation, TypeScript checks and Vite production build. The documentation-only checkpoint `6a69dbe5032bad3d86ca27a008ebaa37e465489f` passed [#52929454199](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52929454199) with the same full validation/build result.
+
+The dated screenplay progression and route matrix were independently checked: 62 dated screenplay rows (61 required entries plus C2-28's morning/afternoon split) and 63 route-matrix rows (the same route plus optional C2-41); all weekday labels match the calendar. The world calendar starts Monday 8 June, so its Week 3 Wednesday is 24 June; C2-69's Week 3 Wednesday runtime gate therefore matches the dated route rather than falling after the chapter close. C2-63 remains archived and unscheduled.
+
+C2-46 remains Ananya's client-room follow-through, separate from C2-19's shared-square drawings. The C2-46/C2-51/C2-77/C2-79 knowledge chain, missed-scene recovery and C2-14 attendance-gated memories were rechecked. The scheduled C2-79 visit remains Candy and Nikhil only; its optional three-neighbour exchange is excluded from the selected-path count because those neighbours are not scheduled at the café in that window. C2-74's non-time-advancing tea-stall conversation precedes time-costing C2-46 in their shared Tuesday-morning period.
+
+No story/runtime defect was found in this cross-check, and no scene, dialogue, choice, flag, schedule or presence window was changed. The seven major choices remain unchanged. Human timed story-only playthrough, manual missed-thread execution and fluent Karnataka Kannada sign-off remain outstanding; no measured runtime, Android-device test or APK readiness is claimed. Chapter Three remains out of scope until Chapter Two passes its human acceptance gates.

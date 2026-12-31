@@ -1,3 +1,9 @@
+## Calendar-base and route-count cross-check — 31 December 2026
+
+The apparent C2-69 Week 3 Wednesday versus 24 June date difference is not a defect: `WORLD_START_DATE` is Monday 8 June 2026, so Week 3 Wednesday is 24 June. C2-69's runtime gate and route-matrix date agree. The dated screenplay progression and route matrix contain 62 and 63 rows respectively (61 required entries plus the C2-28 segment split; the matrix additionally includes optional C2-41), and every weekday label matches the 2026 calendar.
+
+The latest selected-path parser reports **72,024 shortest / 72,103 representative / 72,217 longest** words under full-attendance/full-cast assumptions. This is an editorial estimate only. Exact source/test head `7ceaca259dafef7e05e7fb3846f369b5cc29fc04` passed Verify game #52928171805; documentation checkpoint `6a69dbe5032bad3d86ca27a008ebaa37e465489f` passed Verify game #52929454199, both with 765/765 tests, story/relationship validation, TypeScript and production build.
+
 ## Independent route, knowledge and client-room cross-check — 31 December 2026
 
 - Exact source/test head `7ceaca259dafef7e05e7fb3846f369b5cc29fc04` passed Verify game [#52928171805](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52928171805): **765/765 tests**, story/relationship validation, TypeScript checks and Vite production build. Documentation checkpoint `d0ba3ed0ff35d16e236d995ccec184810aafcdcf` passed [#52928830181](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52928830181) with the same **765/765** result and successful validation/build.
