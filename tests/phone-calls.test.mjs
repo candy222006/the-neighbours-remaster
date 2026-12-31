@@ -237,3 +237,14 @@ test('family call launcher resumes the saved day and selected response without d
   assert.match(main, /retainPhoneCallFlags\(rawFlags, restoredFlagsWithOutdoorObservations\)/);
   assert.match(main, /phone-call-session:v1:/);
 });
+
+test('video family calls retain their distinct Recent Calls title', async () => {
+  const { getFamilyCallJournalTitle, getPhoneCallHistory } = await loadModule('../src/world/phone-calls.ts');
+  assert.equal(getFamilyCallJournalTitle('personal-call-lakshmi', 'video'), 'A video call with Amma');
+  assert.equal(getFamilyCallJournalTitle('personal-call-nandini', 'video'), 'A video call with Akka');
+  const history = getPhoneCallHistory([{
+    id: 'video-1', date: 'MONDAY', period: 'EVENING', category: 'personal',
+    title: getFamilyCallJournalTitle('personal-call-lakshmi', 'video'), body: 'An invited illustrated scene.'
+  }]);
+  assert.deepEqual(history.map(entry => entry.title), ['A video call with Amma']);
+});
