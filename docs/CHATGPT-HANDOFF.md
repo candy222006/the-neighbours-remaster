@@ -49,3 +49,12 @@
 - Added a grandparents' house visual exploration to `art-bible/environment-reference/grandparents-house-title-candidate.svg`. It is an unapproved concept only and is deliberately excluded from runtime `public/`; no canon or runtime environment art is approved by this pass.
 - The existing loading screen remains the boot entry and existing animated logo/coastal loading artwork are retained. No new loading behaviour or Android wrapper was introduced.
 - Next: run exact-head Verify; review the title composition on desktop/narrow landscape browser emulation. Realme P4 Pro physical verification remains pending until an Android wrapper exists. Environment candidate needs Candy's visual approval before any runtime promotion.
+
+
+## Visual-novel menu research — 1 January 2027
+- Candy approved proceeding with a proper VN menu research/art-direction pass after noting that the first layout work had not been preceded by enough research.
+- Added `docs/VISUAL-NOVEL-MENU-ART-DIRECTION.md`: research findings, title/menu family requirements, Realme P4 Pro landscape constraints, interaction/accessibility principles, asset approval gates and production sequence.
+- Research references include Ren'Py official screen/menu/save-load documentation, custom VN GUI examples, and interface case studies for Negligee: Spring Clean, Stolen Destiny and Dark Coffee.
+- Current implementation is a layout foundation only. It is not the final art-directed title screen. Do not describe it as finished or as a complete VN menu family.
+- Design direction: full-bleed canon-checked environment art; bespoke controls integrated into negative space; consistent title/save/load/settings/gallery/history/pause/confirmation screens; responsive landscape composition; accessible touch/focus states; no browser/dashboard visual language.
+- Next production gate: audit the grandparents' house canon and existing environment material, then create a text-only composition sheet before any final artwork. The house SVG remains an unapproved Art Bible candidate and must not be promoted to runtime without Candy's approval.
