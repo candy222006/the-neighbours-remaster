@@ -1,37 +1,34 @@
 # Current handoff — 31 December 2026
 
 ## Governing rules
-- Source of truth: `candy222006/the-neighbours-remaster`; refresh live main, open PRs and Actions before each task.
-- Avi owns end-to-end execution. Candy retains consequential creative decisions and merge approval. Never make Candy relay routine instructions.
-- One bounded task per branch/PR; never commit directly to main. No merge without Candy's explicit approval.
-- No new story events, routes, characters, jobs, schedules or relationship consequences without approval.
-- Do not claim physical-device testing, human timed playthrough or Kannada review unless performed. Human timed playthrough and separate Kannada review are waived blockers.
+- Source of truth: `candy222006/the-neighbours-remaster`; refresh main, PRs and Actions before each task.
+- Avi owns end-to-end execution and routine coordination. Candy retains consequential creative decisions and the asset hold.
+- One bounded task per branch/PR; never commit directly to main. Avi may merge routine bounded PRs after exact-head required verification passes, under Candy's standing authorization. Stop for consequential creative decisions or scope changes.
+- No new characters, routes, jobs, schedules or major story consequences outside the approved scope.
+- Do not claim physical-device tests, human timed playthrough or Kannada review unless performed. Human timed playthrough and separate Kannada review are waived blockers.
 
-## Integrated main
-- Main: `0dc4d1dc6a1c136bd4d90feb01f33687a70c89a5`.
-- PR #454 (delayed player-originated Meera messaging) merged as this commit.
-- Post-merge Verify [#52985365785](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52985365785) passed both build and phone-browser jobs; Pages deploy [#52985365816](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52985365816) passed.
-- PRs #448–#452 are merged. Chapters One and Two integrated; Phase 0–3 accepted complete; Phase 4 phone active/reopened; Phase 5 computer/games queued.
+## Integrated baseline
+- Main: `c6736453290ec2ca41c70e04d25ab698ff9b63ef` (PR #455).
+- Post-merge Verify [#52988212376](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52988212376): build and phone-browser jobs passed.
+- Pages deploy [#52988212341](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52988212341): build and deploy passed.
+- Chapters One and Two integrated; Phase 0–3 accepted complete. Phase 4 active; Phase 5 queued.
 
-## Phase 4 current facts
-- PR #454 adds save-backed Meera C2-47 player-originated two-way authored messaging: two opening intents, branch-specific turns, delayed replies at stored existing schedule windows, per-message unread state and exact Alerts routing.
-- Legacy arbitrary-text private/group composer remains a local note/comment, not delivered NPC messaging.
-- Social feed has original posts plus eight authored posts, gated replies and persistent publication/read/like state; it is not a complete social platform.
-- Calls remain authored activities; video calls are illustrated scenes, not live AV. No incoming/ringing/answer/decline/missed lifecycle, pause/resume or persisted active call yet.
-- Calendar/invitation catalogue remains limited. Asset-upload hold remains active; no audio before Phase 8 and no Xexy runtime/media while assets are held.
-- Android packaging/device acceptance remains final.
+## Phase 4 integrated state
+- #448 social-feed vertical slice, #449 Ananya authored content, #450 Ananya runtime message, #451 revised acceptance, #452 messaging research/content, #454 Meera player-originated messaging and #455 Arjun call response are merged.
+- #442 call interaction research and #444 calendar/invitation research are merged.
+- #447 is closed as duplicate; its proposed Arjun response is integrated through #455.
+- Meera C2-47 player-originated messaging is save-backed, multi-turn, authored, delayed to existing schedule windows and deep-linked through Alerts. Legacy free-text composer remains a local note/comment, not delivered NPC messaging.
+- Social feed has eight additional authored posts with gated comments/replies and persistent publication/read/like state. It is not yet a full social platform.
+- Calls remain authored activities plus journal-derived Recent Calls; no ringing/answer/decline/missed/in-progress lifecycle yet. Video calls remain illustrated scenes, not live AV.
+- Calendar has one authored invitation (Ananya lane clean-up) plus player reminders. Do not invent fake invitations or duplicate the objective/reminder engine.
+- Asset-upload hold remains active; no artwork review/generation/integration. No audio before Phase 8; no Xexy runtime/media while held.
 
-## Active task
-- PR #455 — integrate the existing Arjun family-call authored replacement only. Branch: `avi/phase4-arjun-call-runtime-copy-2026-12-31`.
-- Scope: replace only the existing `personal-call-arjun` response using the authored candidate from PR #447; preserve label, flag, Recent Calls title, journal behaviour and intentional absence of an Arjun family-arc continuation. Add a focused regression test.
-- Explicitly no new call state machine, event, callback, schedule, relationship effect, audio, asset or dependency.
-- PR #454's merged verification is not evidence for PR #455. Record exact-head checks for #455 when available.
+## Active work
+- Phase 4 completion is the current authorized workstream. Next: design and implement a bounded, persistent outgoing call lifecycle using the merged call research and current schedule/save contracts; then finish the social-profile/player-interaction and calendar invitation gaps with grounded existing canon/content.
+- Reassess Camera/Gallery/Shared labels and player value; do not imply physical camera capture or real file sharing.
+- Keep Phase 5 computer/games queued until combined Phase 4 acceptance passes.
 
-## Continuity reminders
-- Nikhil's introduction uses `cafe-talked-to-nikhil`, not `visited-cafe`; café discovery alone does not mean they have met.
-- No separate Sahana conversation handler or meeting flag exists; location discovery does not imply they have met.
-
-## Next action
-- Verify PR #455 on its exact head, review its diff, and leave it open for Candy's merge approval.
-- After #455 integration, continue Phase 4 call lifecycle research/implementation in one bounded slice. Do not start Phase 5 until Phase 4 acceptance.
-- No APK, physical handset test or full campaign playthrough is claimed.
+## Verification boundary
+- Browser CI includes desktop and narrow/touch viewport emulation; it is not a physical handset test.
+- No APK, Android WebView smoke test, human timed playthrough or full-campaign playtime claim is made.
+- Keep handoff at 50 lines or fewer; update exact SHA, PR/head, files, tests, results and next task after each meaningful slice.
