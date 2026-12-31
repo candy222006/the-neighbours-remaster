@@ -1703,17 +1703,18 @@
 .title-menu-panel,.title-world-note,.title-bottom-note{z-index:2}
 .boot-screen{overflow:hidden}
 .boot-coastal-art{position:absolute;bottom:-2%;left:50%;width:min(720px,100vw);height:auto;max-height:58vh;transform:translateX(-50%);opacity:.72;pointer-events:none}
-.boot-screen .boot-mark,.boot-screen p,.boot-screen .boot-caption,.boot-loading-rule{position:relative;z-index:1}
+.boot-screen .boot-mark,.boot-screen p,.boot-screen .boot-caption,.boot-progress-track{position:relative;z-index:1}
 .boot-screen .boot-mark{margin-top:-7vh;text-shadow:0 2px 18px #07110e88}
 .boot-screen p{margin-top:10px}
-.boot-loading-rule{display:block;width:clamp(110px,18vw,190px);height:1px;margin-top:10px;background:linear-gradient(90deg,transparent,#d9bd94,transparent);transform-origin:left;animation:loading-rule-breathe 2.8s ease-in-out infinite}
-@keyframes loading-rule-breathe{0%,100%{opacity:.38;transform:scaleX(.55)}50%{opacity:.95;transform:scaleX(1)}}
+.boot-progress-track{position:relative;z-index:3;display:block;width:clamp(150px,22vw,230px);height:3px;margin-top:10px;overflow:hidden;border-radius:999px;background:rgba(226,210,184,.2);box-shadow:0 0 18px rgba(7,17,14,.35)}
+.boot-progress-fill{display:block;width:0;height:100%;border-radius:inherit;background:linear-gradient(90deg,#b99469,#f0d6ae);box-shadow:0 0 10px rgba(226,195,151,.45);transition:width .2s ease}
+.boot-progress-status{position:relative;z-index:3;min-height:1em;color:#c5c8bb;font-size:8px;letter-spacing:.16em;text-align:center;text-shadow:0 1px 8px #07110e}
 @media(max-width:700px){
  .boot-coastal-art{width:120vw;max-width:none;max-height:46vh}
  .boot-screen .boot-mark{margin-top:-4vh}
 }
 @media(prefers-reduced-motion:reduce){
- .boot-loading-rule{animation:none;opacity:.7}
+ .boot-progress-track{animation:none;opacity:.7}
  .boot-coastal-art{display:none}
 }
 
@@ -1739,7 +1740,7 @@
 .boot-character-stage .menu-character-card figcaption{display:none}
 .boot-character-stage .title-character-frame>img{filter:drop-shadow(0 12px 18px #050c0a88)}
 .boot-screen .boot-coastal-art{z-index:0}
-.boot-screen .boot-mark,.boot-screen p,.boot-screen .boot-caption,.boot-loading-rule{z-index:2}
+.boot-screen .boot-mark,.boot-screen p,.boot-screen .boot-caption,.boot-progress-track{z-index:2}
 @keyframes menu-neighbour-arrive{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
 @keyframes menu-neighbour-breathe{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(0,-3px,0) scale(1.006,1.01)}}
 @media(max-width:700px){
@@ -1947,9 +1948,35 @@
  .boot-character-stage{height:40vh;width:min(62vw,650px)}
  .boot-screen .boot-game-logo+p{margin-top:0}
  .boot-caption{font-size:7px}
- .boot-loading-rule{margin-top:4px}
+ .boot-progress-track{margin-top:4px}
 }
 @media (max-width:700px) and (orientation:landscape){
  .boot-game-logo{width:min(48vw,390px);max-height:40vh}
  .boot-character-stage{width:60vw;height:37vh}
 }
+
+
+/* Real boot asset readiness; progress advances only when each critical image settles. */
+@media (orientation:landscape) and (max-height:520px){
+ .boot-progress-track{width:clamp(120px,18vw,190px);margin-top:4px}
+ .boot-progress-status{font-size:7px}
+}
+@media (prefers-reduced-motion:reduce){
+ .boot-progress-fill{transition:none}
+}
+
+
+/* The main menu features one familiar face, with breathing/blink motion handled by the shared portrait system. */
+.title-character-stage{z-index:2;right:0;bottom:0;width:min(58%,860px);height:88%;gap:0;opacity:1;mask-image:linear-gradient(0deg,#000 0%,#000 78%,transparent 100%)}
+.title-character-stage .menu-character-card{flex:1 1 100%;width:100%;max-width:540px}
+.title-character-stage .title-character-frame{height:100%}
+.title-character-stage .menu-character-card figcaption{margin-bottom:22px}
+@media(max-width:700px){
+ .title-character-stage{right:-5%;bottom:0;width:76%;height:58%;opacity:.38;mask-image:linear-gradient(0deg,#000 0%,#000 58%,transparent 100%)}
+ .title-character-stage .menu-character-card{max-width:none}
+ .title-character-stage .menu-character-card figcaption{display:none}
+}
+@media(max-width:430px){
+ .title-character-stage{right:-10%;width:82%;height:48%;opacity:.28}
+}
+@media(prefers-reduced-motion:reduce){.title-character-stage .menu-character-card,.title-character-stage .title-character-frame>img{animation:none!important}}

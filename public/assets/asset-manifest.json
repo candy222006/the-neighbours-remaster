@@ -19,7 +19,7 @@
     {
       "path": "public/assets/animated/coastal-loading.svg",
       "format": "svg",
-      "bytes": 2069
+      "bytes": 5054
     },
     {
       "path": "public/assets/animated/coastal-title.svg",
@@ -29,7 +29,7 @@
     {
       "path": "public/assets/branding/the-neighbours-animated-logo.svg",
       "format": "svg",
-      "bytes": 3086
+      "bytes": 5021
     }
   ],
   "deferredReferences": []

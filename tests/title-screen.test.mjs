@@ -18,10 +18,14 @@ test('cinematic title menu preserves the established save and settings entry poi
   assert.ok(main.includes("$('#start-button').addEventListener('click', () => openSaveSlots('new'))"));
 });
 
-test('boot screen waits for page load and then fades away without blocking the game', () => {
+test('boot screen reports essential artwork readiness and fades away without blocking the game', () => {
   assert.ok(main.includes('id="boot-screen" role="status" aria-live="polite"'));
-  assert.ok(main.includes("document.readyState === 'complete'"));
-  assert.ok(main.includes("window.addEventListener('load', dismissBootScreen, { once: true })"));
+  assert.ok(main.includes('role="progressbar" aria-label="Loading essential artwork"'));
+  assert.ok(main.includes("'.boot-coastal-art, .boot-game-logo, .boot-character-stage img'"));
+  assert.ok(main.includes('Preparing artwork'));
+  assert.ok(main.includes('image.addEventListener(\'load\''));
+  assert.ok(main.includes('image.addEventListener(\'error\''));
+  assert.ok(main.includes('window.setTimeout(() => settle(image, true), 9000)'));
   assert.ok(main.includes("classList.add('is-ready')"));
   assert.ok(styles.includes('.boot-screen.is-ready'));
   assert.ok(styles.includes('@media(prefers-reduced-motion:reduce)'));
@@ -37,8 +41,9 @@ test('title and loading assets use deployment-relative public paths and no delet
   await access(new URL('../public/assets/animated/coastal-loading.svg', import.meta.url));
   await access(new URL('../public/assets/branding/the-neighbours-animated-logo.svg', import.meta.url));
   assert.doesNotMatch(main, /src="\/assets\/(?:animated|branding)\//);
-  assert.doesNotMatch(main, /coastal-title\.svg|data-menu-character-stage="title"/);
-  for (const selector of ['.title-menu-panel', '.title-world-note']) {
+  assert.doesNotMatch(main, /coastal-title\.svg/);
+  assert.match(main, /data-menu-character-stage="title"[\s\S]*?data-menu-character="ananya"/);
+  for (const selector of ['.title-menu-panel', '.title-world-note', '.title-character-stage']) {
     assert.ok(styles.includes(selector), `missing title style: ${selector}`);
   }
   assert.ok(styles.includes('@media(max-width:700px)'));

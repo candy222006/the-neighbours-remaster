@@ -204,7 +204,8 @@ app.innerHTML = `
   <img class="boot-game-logo" src="${publicAssetUrl('./assets/branding/the-neighbours-animated-logo.svg')}" alt="The Neighbours" fetchpriority="high">
   <p>SETTING THE SCENE</p>
   <span class="boot-caption">A LITTLE WORLD IS WAKING UP</span>
-  <span class="boot-loading-rule" aria-hidden="true"></span>
+  <div class="boot-progress-track" role="progressbar" aria-label="Loading essential artwork" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0"><span class="boot-progress-fill" id="boot-progress-fill"></span></div>
+  <span class="boot-progress-status" id="boot-progress-status" aria-live="polite">Preparing artwork · 0/5</span>
 </div>
 <main class="vn-shell">
   <header class="topbar"><div class="wordmark">THE <span>NEIGHBOURS</span></div><nav><span id="active-slot-indicator" class="slot-indicator">SLOT 1</span><button id="map-button">MAP</button><button id="town-life-button">LIFE</button><button id="calendar-button">CALENDAR</button><button id="journal-button">JOURNAL</button><button id="explore-button" hidden>EXPLORE</button><button id="phone-button">PHONE <span id="phone-unread" hidden></span></button><button id="inventory-button">BAG</button><button id="history-button">LOG</button><button id="people-button">PEOPLE</button><button id="menu-button">MENU</button></nav></header>
@@ -213,6 +214,9 @@ app.innerHTML = `
     <div class="chapter-tag" id="chapter-tag">CHAPTER 01 · A PLACE TO STAY</div>
     <div class="title-screen" id="title-screen">
       <div class="title-backdrop-grain" aria-hidden="true"></div>
+      <div class="menu-character-stage title-character-stage" data-menu-character-stage="title" aria-hidden="true">
+        <figure class="menu-character-card" data-menu-character="ananya"><div class="title-character-frame"><img alt=""><div class="portrait-motion"><span class="portrait-eyelid portrait-eyelid-left"></span><span class="portrait-eyelid portrait-eyelid-right"></span></div></div><figcaption>Ananya</figcaption></figure>
+      </div>
       <section class="title-menu-panel" aria-label="Main menu">
         <div class="title-brand-kicker"><span class="brand-rule"></span> A NEIGHBOURHOOD STORY <span class="brand-rule"></span></div>
         <div class="title-brand"><span class="title-brand-small">THE</span><h1>NEIGHBOURS</h1><span class="title-brand-edition">REMASTERED · COASTAL KARNATAKA</span></div>
@@ -9997,8 +10001,58 @@ if (import.meta.env.DEV) {
 }
 
 
-const dismissBootScreen = (): void => {
-  window.setTimeout(() => document.getElementById('boot-screen')?.classList.add('is-ready'), 420);
+const startBootReadiness = (): void => {
+  const bootScreen = document.getElementById('boot-screen');
+  const progress = bootScreen?.querySelector<HTMLElement>('.boot-progress-track');
+  const fill = bootScreen?.querySelector<HTMLElement>('#boot-progress-fill');
+  const status = bootScreen?.querySelector<HTMLElement>('#boot-progress-status');
+  if (!bootScreen || !progress || !fill || !status) {
+    window.setTimeout(() => bootScreen?.classList.add('is-ready'), 420);
+    return;
+  }
+
+  const essentialImages = Array.from(
+    bootScreen.querySelectorAll<HTMLImageElement>(
+      '.boot-coastal-art, .boot-game-logo, .boot-character-stage img'
+    )
+  );
+  const settled = new Set<HTMLImageElement>();
+  let failed = 0;
+  const total = essentialImages.length;
+
+  const settle = (image: HTMLImageElement, didFail = false): void => {
+    if (settled.has(image)) return;
+    settled.add(image);
+    if (didFail) failed += 1;
+
+    const readyCount = settled.size;
+    progress.setAttribute('aria-valuemax', String(total));
+    progress.setAttribute('aria-valuenow', String(readyCount));
+    fill.style.width = `${total ? (readyCount / total) * 100 : 100}%`;
+    status.textContent = `Preparing artwork · ${readyCount}/${total}`;
+
+    if (readyCount === total) {
+      status.textContent = failed
+        ? 'Opening with available artwork'
+        : 'Ready';
+      window.setTimeout(() => bootScreen.classList.add('is-ready'), 420);
+    }
+  };
+
+  if (total === 0) {
+    status.textContent = 'Ready';
+    window.setTimeout(() => bootScreen.classList.add('is-ready'), 420);
+    return;
+  }
+
+  for (const image of essentialImages) {
+    if (image.complete) {
+      settle(image, image.naturalWidth === 0);
+      continue;
+    }
+    image.addEventListener('load', () => settle(image), { once: true });
+    image.addEventListener('error', () => settle(image, true), { once: true });
+    window.setTimeout(() => settle(image, true), 9000);
+  }
 };
-if (document.readyState === 'complete') dismissBootScreen();
-else window.addEventListener('load', dismissBootScreen, { once: true });
+startBootReadiness();
