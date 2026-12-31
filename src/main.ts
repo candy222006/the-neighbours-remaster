@@ -7892,6 +7892,10 @@ function renderComputerSocialProfile(container: HTMLElement, profileId: string):
 }
 
 function renderComputerWebPage(container: HTMLElement, pageId: string): void {
+  if (pageId === 'townline-feed') {
+    renderComputerSocialSite(container);
+    return;
+  }
   const page = getComputerWebPage(pageId);
   if (!page) return;
   const site = getComputerWebsite(page.siteId);
