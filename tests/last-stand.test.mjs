@@ -104,9 +104,8 @@ test('a player elimination increments the player elimination count exactly once'
   state.loot = [];
   state.player.x = 600;
   state.player.y = 600;
-  state.ammo = 12;
-  game.fireBattleWeapon(state, 1, 0);
-  for (let i = 0; i < 20 && state.bots[0].alive; i++) game.stepBattle(state, idle, 0.05);
+  state.bullets = [{ x: 700, y: 600, vx: 0, vy: 0, owner: 0, life: 1, damage: 34 }];
+  game.stepBattle(state, idle, 0.05);
   assert.equal(state.kills, 1);
   assert.equal(state.player.kills, 1);
 });
@@ -157,7 +156,7 @@ test('opponents actively rotate back toward the safe zone instead of waiting out
 
 test('rifle-equipped opponents fire more damaging aimed shots and consume ammunition', () => {
   const state = game.createBattleState(33);
-  const bot = { id: 1, x: 600, y: 600, hp: 100, alive: true, angle: 0, cooldown: 0, bot: true, kills: 0, ammo: 12, reserve: 24, weapon: 'rifle', armour: 0 };
+  const bot = { id: 1, x: 600, y: 600, hp: 100, alive: true, angle: 0, cooldown: 0, bot: true, kills: 0, ammo: 12, reserve: 24, weapon: 'rifle', armour: 0, reloadTimer: 0 };
   state.player.x = 900;
   state.player.y = 600;
   state.bots = [bot];
@@ -170,6 +169,7 @@ test('rifle-equipped opponents fire more damaging aimed shots and consume ammuni
 test('opponent ammunition requires a timed reload instead of infinite firing', () => {
   const state = game.createBattleState(34);
   const bot = state.bots[0];
+  state.loot = [];
   bot.ammo = 0;
   bot.reserve = 12;
   bot.cooldown = 100;
