@@ -5,7 +5,8 @@
 ## Baseline and scope
 
 - Branch: `avi/chapter-two-mainline-expansion-1`
-- Last verified runtime/source head: `7ceaca259dafef7e05e7fb3846f369b5cc29fc04`
+- Last verified runtime/source head: `7ceaca259dafef7e05e7fb3846f369b5cc29fc04` (exact-head CI passed; see run below).
+- Latest documentation head before this protocol update: `d0ba3ed0ff35d16e236d995ccec184810aafcdcf`; Verify game [#52928830181](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52928830181) passed **765/765 tests**, story/relationship validation, TypeScript checks and Vite production build.
 - Current documentation head before this protocol: `17ea75197a5d5ee2379c22c2a895d795a5a77768`
 - Latest exact-head CI: [Verify game #52928171805](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52928171805), **765/765 tests passed**, story/relationship validation, TypeScript and Vite production build passed.
 - Documentation-only checkpoint head `9735431afaa2dbefdf699c5f4545608dd2f58db9` also passed [Verify game #52928504110](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52928504110), with **765/765 tests** and successful validation/build.

@@ -1,3 +1,15 @@
+## Independent route, knowledge and client-room cross-check — 31 December 2026
+
+- Exact source/test head `7ceaca259dafef7e05e7fb3846f369b5cc29fc04` passed Verify game [#52928171805](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52928171805): **765/765 tests**, story/relationship validation, TypeScript checks and Vite production build. Documentation checkpoint `d0ba3ed0ff35d16e236d995ccec184810aafcdcf` passed [#52928830181](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52928830181) with the same **765/765** result and successful validation/build.
+- Rechecked C2-46 against its complete screenplay section, runtime event and first-meeting tests. It remains Ananya's client-room follow-through, separate from C2-19's shared-square drawings. The C2-51 attended callback and neutral missed-scene recap are distinct; the exact existing Ananya introduction is gated by `met-ananya`. The client remains unnamed, and Candy is neither assistant nor client.
+- Rechecked the C2-46 knowledge chain: C2-77 introduces the children's paper bridge if C2-46 was missed and uses the familiar callback if attended. C2-79 uses the bridge callback only when Candy has the relevant earlier knowledge; if both earlier scenes were missed, it introduces the project without assuming he heard the family call. The full neighbour exchange requires all three women to be known and naturally present; the current scheduled café route remains Candy and Nikhil only.
+- C2-14's C2-46 and C2-77 memories remain gated by their own completion flags. No callback assigns knowledge from a missed scene.
+- Independently counted the dated progression tables: **62 screenplay rows** (61 required entries plus the split C2-28 morning/afternoon segments) and **63 route-matrix rows** (the same route plus optional C2-41). Every weekday label matches the 2026 calendar. C2-63 remains archived and unscheduled.
+- C2-74 and C2-46 share Tuesday 23 June morning at different locations; the documented order is the non-advancing tea-stall conversation first, then C2-46, which retains its normal time cost. The period-collision coverage protects this sequence.
+- This pass found no story or runtime defect requiring a change. No scene, dialogue, choice, flag, schedule or presence window was altered. Human timed playthrough, manual missed-thread execution and native-speaker Romanized Kannada sign-off remain outstanding.
+
+---
+
 ## Latest exact-head Chapter Two verification — 31 December 2026
 
 - Runtime/source and test head: `7ceaca259dafef7e05e7fb3846f369b5cc29fc04`. Verify game [#52928171805](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52928171805) passed **765/765 tests**, story/relationship validation, TypeScript checks and the Vite production build.
