@@ -1,0 +1,45 @@
+name: Render grandparents house environment preview
+
+on:
+  pull_request:
+    paths:
+      - "art-bible/blender/**"
+      - ".github/workflows/render-rao-house-proof.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    name: Blender headless preview
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Install Blender 4.5 LTS
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fL --retry 3 "https://download.blender.org/release/Blender4.5/blender-4.5.17-linux-x64.tar.xz" -o /tmp/blender.tar.xz
+          mkdir -p /tmp/blender
+          tar -xf /tmp/blender.tar.xz -C /tmp/blender --strip-components=1
+          /tmp/blender/blender --version
+
+      - name: Build and render low-cost review image
+        working-directory: art-bible/blender
+        env:
+          NEIGHBOURS_PREVIEW: "1"
+        run: /tmp/blender/blender -b --python build_rao_house.py
+
+      - name: Upload editable scene and rendered preview
+        uses: actions/upload-artifact@v4
+        with:
+          name: grandparents-house-blender-preview
+          path: |
+            art-bible/blender/rao_house_exterior_proof.blend
+            art-bible/blender/rao_house_exterior_proof.png
+          if-no-files-found: error
+          retention-days: 14
