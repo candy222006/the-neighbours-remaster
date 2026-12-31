@@ -57,7 +57,7 @@ To regenerate the runtime asset manifest after adding/removing files, run `npm r
 
 ## Current implementation
 
-The playable story follows Candy's first week in town, Monday through Sunday. Chapter One is a self-contained seven-day arc; Chapter Two begins only after Chapter One is complete. Its current systems include:
+The integrated Version 1 authored story covers Candy's arrival week and the following two-week everyday-life chapter. Chapter One is a self-contained seven-day arc (8–14 June 2026). After its completion, the player enters the daily-life layer, where Chapter Two unfolds from 15–28 June through the existing world clock, schedules, phone and activity resolvers. Chapter Two's runtime integration is part of `main`, not a separate unmerged candidate. Its 61 required screenplay entries are connected to runtime, with seven approved major choices, optional C2-41 and the Monday 29 June date-boundary close. Its current systems include:
 
 - Branching dialogue, conditional choices, persistent relationship dimensions, memories and event flags.
 - A four-period daily loop (morning, afternoon, evening and night), with time-cost activities, place access and authored NPC schedules.
@@ -68,7 +68,6 @@ The playable story follows Candy's first week in town, Monday through Sunday. Ch
 - Phone contacts, private/group neighbourhood messages, a neighbourhood feed, calendar, notifications, camera/gallery memories and a first My Plans invitation tracker.
 - A town map and LIFE panel that share authored neighbour-presence data, with schedule-gated visits to five enterable neighbour homes and a separate grandparents’ home explorer.
 - Optional multi-stage stories for Ananya, Meera, Devika, the four younger neighbours, both grandparents and immediate-family members Lakshmi and Nandini; Raghav and Arjun remain supporting family roles.
-- Chapter Two's full story expansion is prepared on a separate integration candidate: all 61 required screenplay entries are connected to runtime, with seven approved major choices, optional C2-41 and the Monday 29 June date-boundary close. The candidate is being checked against the current mainline; it is not yet merged into `main`.
 - Seven enterable destinations: Ravi Stores, Old Junction tea stall, Kavya's Bakery, Sahana Pharmacy, Mitra Garments, the morning market and Corner Café.
 - A wallet, inventory and transaction history, plus a save-backed first-person wardrobe with three starter outfits and three purchasable complete sets at Mitra Garments.
 - Optional scene observations, character presentation metadata, portrait motion and animated scene entrances.
@@ -82,7 +81,7 @@ The current experience is still a story-driven prototype, not a finished life si
 
 The automated test suite, TypeScript checks and production build are verified in GitHub Actions. This confirms the browser build, not Android delivery.
 
-The environmental artwork phase is deliberately deferred until the non-art game systems and Chapter One are complete. There is no verified installable Android build or real-device playtest yet. Android packaging, device UX, offline interruption testing, audio and final visual polish remain part of the roadmap.
+The user-controlled asset-upload hold remains active: do not inspect, review, generate substitutes for, or integrate uploaded artwork until the user explicitly lifts it. Runtime environment-art integration and final visual polish remain future work. The `main` branch does not contain a completed Android WebView wrapper, installable APK or real-device acceptance; Android packaging, lifecycle/offline interruption testing and device UX remain final delivery gates. A complete audio system is also not yet implemented.
 
 ## Documentation
 - [Game design](docs/GAME-DESIGN.md)
