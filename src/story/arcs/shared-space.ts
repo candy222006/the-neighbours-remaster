@@ -137,8 +137,8 @@ function openingText(flags: string[], presentCharacters: string[]): string {
     discussionContext + ' ' + leadLine[lead] + ' ' + invitationContext;
 }
 
-function openingAftermath(presentCharacters: string[]): string {
-  const residents = presentCharacters.filter((id): id is SharedSpaceLead => ['ananya', 'meera', 'devika'].includes(id));
+function openingAftermath(flags: string[], presentCharacters: string[]): string {
+  const residents = eligibleResidents(flags, presentCharacters);
   if (residents.length >= 2) {
     const lines = [
       'The residents who are here agree that the alternatives should stay clear and that the square should be observed at more than one hour. That agreement belongs only to the people present; it does not stand in for anyone absent.',
@@ -175,7 +175,7 @@ function openingChoices(lead: SharedSpaceLead, flags: string[], presentCharacter
     ]
   };
   const availableResidents = eligibleResidents(flags, presentCharacters);
-  const aftermath = openingAftermath(presentCharacters);
+  const aftermath = openingAftermath(flags, presentCharacters);
   const responseFor = (choiceIndex: 0 | 1 | 2): string => [
     availableResidents
       .map(resident => availableResidents.length > 1 ? `${speakerFor(resident)}: ${responses[resident][choiceIndex]}` : responses[resident][choiceIndex])
@@ -278,8 +278,8 @@ function trialText(flags: string[], presentCharacters: string[]): string {
     discussionContext + ' ' + reviewConversation + ' ' + leadLine[lead];
 }
 
-function trialOutcomeAftermath(choiceIndex: 0 | 1 | 2 | 3, presentCharacters: string[]): string {
-  const residents = presentCharacters.filter((id): id is SharedSpaceLead => ['ananya', 'meera', 'devika'].includes(id));
+function trialOutcomeAftermath(choiceIndex: 0 | 1 | 2 | 3, flags: string[], presentCharacters: string[]): string {
+  const residents = eligibleResidents(flags, presentCharacters);
   if (residents.length === 0) return '';
   const byResident: Record<SharedSpaceLead, [string, string, string, string]> = {
     ananya: [
@@ -341,7 +341,7 @@ function trialChoices(lead: SharedSpaceLead, flags: string[], presentCharacters:
     availableResidents
       .map(resident => availableResidents.length > 1 ? `${speakerFor(resident)}: ${responses[resident][choiceIndex]}` : responses[resident][choiceIndex])
       .join('\n\n'),
-    trialOutcomeAftermath(choiceIndex, presentCharacters)
+    trialOutcomeAftermath(choiceIndex, flags, presentCharacters)
   ].filter(Boolean).join('\n\n');
   return [
     {
