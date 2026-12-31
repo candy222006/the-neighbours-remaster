@@ -28,7 +28,9 @@ async function openTownline(page: Page): Promise<void> {
   await expect(drawer).toBeVisible();
   await drawer.locator('#dev-scene').selectOption('sunday-end');
   await activate(drawer.locator('#dev-jump'));
-  await expect(page.locator('#start-free-roam')).toBeVisible();
+  const endingNext = page.locator('#next-button');
+  if ((await endingNext.textContent())?.includes('SKIP TEXT')) await activate(endingNext);
+  await expect(page.locator('#chapter-complete')).toBeVisible();
   await drawer.locator('#dev-flag').fill('met-ananya');
   await activate(drawer.locator('#dev-add-flag'));
   await drawer.evaluate(element => { (element as HTMLElement).hidden = true; });
