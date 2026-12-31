@@ -195,3 +195,23 @@ This is an explicit canon correction and takes precedence over any wording that 
 ## Grandparents' household pets
 
 Srinivasa and Saraswathi Rao's home has two resident pets: **Bhoora**, a calm, affectionate Indian indie dog, and **Malli**, an independent, observant domestic short-haired cat. Their appearances, household ties, daily routines and interaction boundaries are recorded in [PET-CANON.md](PET-CANON.md). They are household residents, not chores or progression gates.
+
+## Adult romance and intimate-content scope — approved direction (28 December 2026)
+
+The current-build adult-content roster contains five adult characters, with deliberately different narrative scope:
+
+- **Primary routes:** Meera Iyer (28), Ananya Rao (34) and Devika Menon (34). These receive the fullest relationship progression, the most substantial route scenes and the largest intimate-content allocation.
+- **Secondary routes:** Deepa Shetty (43) and Kavitha Nayak (45). Both are eligible for adult romance and intimate content, but their routes are shorter and more selective, with fewer scenes and a smaller visual-content allocation than the primary three.
+
+Deepa and Kavitha remain married within the established household canon: Deepa to Kiran Shetty, and Kavitha to Sandeep Nayak. Their secondary routes are written as consensual adult extramarital relationships, not by erasing or replacing their spouses. The emotional, relational and practical consequences must remain part of the story. Do not portray the marriages as secretly ended or assume that a private attraction automatically means an affair has begun.
+
+For all five routes:
+- Attraction develops through character-specific interaction and earned mutual interest; no character is instantly available.
+- A romance milestone is not consent to sexual activity. Each intimate encounter requires a fresh, explicit player choice from both the narrative framing and the character's clear willingness.
+- Every encounter needs a meaningful stop/defer path and a coherent aftermath. A refusal or delay must not punish the character or silently damage an otherwise earned relationship.
+- All participants must be adults, alert, willing and able to stop. No coercion, intoxication, professional dependence, financial leverage or pressure.
+- Keep family members and minors entirely outside sexual framing. Deepa's children and Kavitha's children are never leverage, setup or participants in adult scenes.
+- Do not add route flags, runtime scenes, CG assets or intimate-scene implementations until the relevant later-chapter screenplay and route logic are separately developed and approved.
+
+Chapter Two remains non-romantic for Deepa and Kavitha. Preserve their existing family, work and neighbourhood arcs without inserting flirtation or intimate encounters into the current chapter.
+

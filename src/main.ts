@@ -15,6 +15,11 @@ import { applyPortraitMotion, startNaturalBlink } from './animation/portrait-mot
 import type { Beat, CharacterKey, RelationshipStats, SceneInteraction } from './story/types';
 import { applyChoiceEffects, getAvailableChoices } from './story/progression';
 import { getCharacterArcEvent } from './story/arcs';
+import { getChapterTwoAppaCallEvent, getChapterTwoIshaVersionEvent, getChapterTwoLaneWithoutLightsEvent, getChapterTwoNandiniSampleLessonEvent, getChapterTwoShankarConversationEvent, getChapterTwoAjjiKitchenMomentEvent, getChapterTwoSahanaLabelEvent, getChapterTwoAnanyaBridgeFollowThroughEvent, getChapterTwoSandeepDeliveryConversationEvent, getChapterTwoCafeTableMomentEvent, getChapterTwoVerandaFamilyPauseEvent } from './story/chapter-two-late-mainline';
+import { getChapterTwoFamilyEveningEvent, getChapterTwoFirstFollowThroughEvent, getChapterTwoTrialConclusionEvent } from './story/chapter-two-shared-space-followthrough';
+import { getChapterTwoFamilyMidpointEvent } from './story/chapter-two-family-midpoint';
+import { getChapterTwoFinalSceneEvent } from './story/chapter-two-final-scene';
+import { getC228MainlineEvent, getC241OptionalEvent } from './story/arcs/shared-space';
 import { getChapterTwoCloseEvent } from './story/chapter-two-close';
 import { getFamilyCallArcEvent } from './story/arcs/family';
 import { getFamilyCheckIns, type FamilyCheckIn, type FamilyCheckInCharacter } from './story/family-checkins';
@@ -3763,7 +3768,268 @@ function renderDailyLife(): void {
   $('#daily-weather-label').textContent = weather.label.toUpperCase() + ' · ' + weather.temperature + '°C';
   $('#daily-weather-detail').textContent = weather.description;
   recordAmbientSocialMemoriesForCurrentWindow();
-  const chapterTwoClose = getChapterTwoCloseEvent(state.world.dayIndex, state.flags);
+  if (
+    state.mode === 'free-roam' &&
+    (state.world.dayIndex > 16 || (state.world.dayIndex === 16 && state.world.periodIndex > 2)) &&
+    !state.flags.includes('c2-20-complete') &&
+    !state.flags.includes('c2-20-missed')
+  ) {
+    state.flags.push('c2-20-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    (state.world.dayIndex > 10 || (state.world.dayIndex === 10 && state.world.periodIndex > 2)) &&
+    !state.flags.includes('c2-43-complete') &&
+    !state.flags.includes('c2-43-missed')
+  ) {
+    state.flags.push('c2-43-missed');
+    if (!state.flags.includes('c2-devika-agreement-complete')) state.flags.push('c2-devika-agreement-complete');
+    if (!state.flags.includes('c2-devika-exception-complete')) state.flags.push('c2-devika-exception-complete');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    (state.world.dayIndex > 18 || (state.world.dayIndex === 18 && state.world.periodIndex > 0)) &&
+    !state.flags.includes('c2-47-complete') &&
+    !state.flags.includes('c2-47-missed')
+  ) {
+    state.flags.push('c2-47-missed');
+    if (!state.flags.includes('meera-arc-2-complete')) state.flags.push('meera-arc-2-complete');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    (state.world.dayIndex > 12 || (state.world.dayIndex === 12 && state.world.periodIndex > 2)) &&
+    !state.flags.includes('c2-58-complete') &&
+    !state.flags.includes('c2-58-missed')
+  ) {
+    state.flags.push('c2-58-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    (state.world.dayIndex > 17 || (state.world.dayIndex === 17 && state.world.periodIndex > 2)) &&
+    !state.flags.includes('c2-26-complete') &&
+    !state.flags.includes('c2-26-missed')
+  ) {
+    state.flags.push('c2-26-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    (state.world.dayIndex > 12 || (state.world.dayIndex === 12 && state.world.periodIndex > 0)) &&
+    !state.flags.includes('c2-60-complete') &&
+    !state.flags.includes('c2-60-missed')
+  ) {
+    state.flags.push('c2-60-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    (state.world.dayIndex > 20 || (state.world.dayIndex === 20 && state.world.periodIndex > 1)) &&
+    !state.flags.includes('c2-28-complete') &&
+    !state.flags.includes('c2-28-missed')
+  ) {
+    state.flags.push('c2-28-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex === 20 &&
+    !state.flags.includes('c2-66-complete') &&
+    !state.flags.includes('c2-66-missed') &&
+    (
+      (state.flags.includes('c2-28-complete') && state.world.periodIndex > 1) ||
+      (state.flags.includes('c2-28-missed') && state.world.periodIndex > 2)
+    )
+  ) {
+    state.flags.push('c2-66-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex === 20 &&
+    state.world.periodIndex > 2 &&
+    (state.flags.includes('c2-66-complete') || state.flags.includes('c2-66-missed')) &&
+    !state.flags.includes('c2-32-complete') &&
+    !state.flags.includes('c2-32-missed')
+  ) {
+    state.flags.push('c2-32-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex === 20 &&
+    state.world.periodIndex > 2 &&
+    (state.flags.includes('c2-32-complete') || state.flags.includes('c2-32-missed')) &&
+    !state.flags.includes('c2-71-complete') &&
+    !state.flags.includes('c2-71-missed')
+  ) {
+    state.flags.push('c2-71-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex > 16 &&
+    !state.flags.includes('c2-64-complete') &&
+    !state.flags.includes('c2-64-missed')
+  ) {
+    state.flags.push('c2-64-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex >= 17 &&
+    (state.world.dayIndex > 17 || state.world.periodIndex > 1) &&
+    state.flags.includes('met-isha') &&
+    state.flags.includes('isha-arc-3-complete') &&
+    !state.flags.includes('c2-68-complete') &&
+    !state.flags.includes('c2-68-missed')
+  ) {
+    state.flags.push('c2-68-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex >= 17 &&
+    (state.world.dayIndex > 17 || state.world.periodIndex > 2) &&
+    !state.flags.includes('c2-72-complete') &&
+    !state.flags.includes('c2-72-missed')
+  ) {
+    state.flags.push('c2-72-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex >= 19 &&
+    (state.world.dayIndex > 19 || state.world.periodIndex > 0) &&
+    !state.flags.includes('c2-70-complete') &&
+    !state.flags.includes('c2-70-missed')
+  ) {
+    state.flags.push('c2-70-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex >= 19 &&
+    (state.world.dayIndex > 19 || state.world.periodIndex > 2) &&
+    !state.flags.includes('c2-73-complete') &&
+    !state.flags.includes('c2-73-missed')
+  ) {
+    state.flags.push('c2-73-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex >= 15 &&
+    (state.world.dayIndex > 15 || state.world.periodIndex > 0) &&
+    !state.flags.includes('c2-74-complete') &&
+    !state.flags.includes('c2-74-missed')
+  ) {
+    state.flags.push('c2-74-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex >= 16 &&
+    (state.world.dayIndex > 16 || state.world.periodIndex > 1) &&
+    !state.flags.includes('c2-69-complete') &&
+    !state.flags.includes('c2-69-missed')
+  ) {
+    state.flags.push('c2-69-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex >= 14 &&
+    (state.world.dayIndex > 14 || state.world.periodIndex > 0) &&
+    !state.flags.includes('c2-75-complete') &&
+    !state.flags.includes('c2-75-missed')
+  ) {
+    state.flags.push('c2-75-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex >= 16 &&
+    (state.world.dayIndex > 16 || state.world.periodIndex > 0) &&
+    !state.flags.includes('c2-76-complete') &&
+    !state.flags.includes('c2-76-missed')
+  ) {
+    state.flags.push('c2-76-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex >= 18 &&
+    (state.world.dayIndex > 18 || state.world.periodIndex > 0) &&
+    !state.flags.includes('c2-77-complete') &&
+    !state.flags.includes('c2-77-missed')
+  ) {
+    state.flags.push('c2-77-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex >= 21 &&
+    (state.world.dayIndex > 21 || state.world.periodIndex > 2) &&
+    (
+      state.flags.includes('c2-kiran-repair-complete') ||
+      state.flags.includes('c2-44-complete') ||
+      state.flags.includes('c2-20-complete') ||
+      state.flags.includes('c2-21-complete')
+    ) &&
+    !state.flags.includes('c2-80-complete') &&
+    !state.flags.includes('c2-80-missed')
+  ) {
+    state.flags.push('c2-80-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex >= 18 &&
+    (state.world.dayIndex > 18 || state.world.periodIndex > 2) &&
+    !state.flags.includes('c2-81-complete') &&
+    !state.flags.includes('c2-81-missed')
+  ) {
+    state.flags.push('c2-81-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex >= 20 &&
+    (state.world.dayIndex > 20 || state.world.periodIndex > 0) &&
+    !state.flags.includes('c2-79-complete') &&
+    !state.flags.includes('c2-79-missed')
+  ) {
+    state.flags.push('c2-79-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex > 20 &&
+    !state.flags.includes('c2-82-complete') &&
+    !state.flags.includes('c2-82-missed')
+  ) {
+    state.flags.push('c2-82-missed');
+    save(true);
+  }
+  if (
+    state.mode === 'free-roam' &&
+    state.world.dayIndex >= 16 &&
+    (state.world.dayIndex > 16 || state.world.periodIndex > 2) &&
+    !state.flags.includes('c2-83-complete') &&
+    !state.flags.includes('c2-83-missed')
+  ) {
+    state.flags.push('c2-83-missed');
+    save(true);
+  }
+
+
+
+
+  const chapterTwoClose = getChapterTwoCloseEvent(state.world.dayIndex, state.flags, state.world.periodIndex);
   if (chapterTwoClose) {
     openPersonalActivity(chapterTwoClose, false);
     return;
@@ -3904,10 +4170,17 @@ function renderDailyLife(): void {
   const activities = $('#daily-activities');
   activities.innerHTML = '';
   const localPeople = peopleAt(day, period, state.world.locationId, state.flags, state.world.dayIndex);
-  const arcCandidate = getCharacterArcEvent(day, period, state.world.locationId, state.flags, state.relationships, state.world.week);
-  const characterArc = arcCandidate && localPeople.some(person => person.id === arcCandidate.character && person.status === 'around')
-    ? arcCandidate
-    : null;
+  const arcFlags = localPeople.some(person => person.id === 'meera' && person.status === 'around')
+    ? [...state.flags, '__meera-present']
+    : state.flags;
+  const arcCandidate = getCharacterArcEvent(day, period, state.world.locationId, arcFlags, state.relationships, state.world.week);
+  const arcCharacterPresent = arcCandidate && (
+    arcCandidate.requiresCharacterPresence === false ||
+    localPeople.some(person => person.id === arcCandidate.character && person.status === 'around')
+  );
+  const c2KabirCastPresent = arcCandidate?.id !== 'c2-20-kabir-model' ||
+    localPeople.some(person => person.id === 'kiran-shetty' && person.status === 'around');
+  const characterArc = arcCandidate && arcCharacterPresent && c2KabirCastPresent ? arcCandidate : null;
   const availableActivities = activitiesAt(state.world.locationId, period, state.flags, day, state.world.dayIndex)
     .filter(activity => activity.id !== 'ananya-garden' || localPeople.some(person => person.id === 'ananya' && person.status === 'around'));
   if (!availableActivities.length) {
@@ -4048,6 +4321,423 @@ function renderDailyLife(): void {
       }
     });
     activities.append(button);
+  }
+
+
+  const chapterTwoVerandaFamilyPause = getChapterTwoVerandaFamilyPauseEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags,
+    localPeople.map(person => person.id)
+  );
+  if (chapterTwoVerandaFamilyPause) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoVerandaFamilyPause.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'An ordinary Sunday-night conversation with Ajja and Ajji.';
+    const cost = document.createElement('small');
+    cost.textContent = 'DOES NOT ADVANCE TIME';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoVerandaFamilyPause, false));
+    activities.append(storyButton);
+  }
+
+  const chapterTwoFinalScene = getChapterTwoFinalSceneEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags
+  );
+  if (chapterTwoFinalScene) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoFinalScene.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'A quiet personal moment at home.';
+    const cost = document.createElement('small');
+    cost.textContent = 'DOES NOT ADVANCE TIME';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoFinalScene, false));
+    activities.append(storyButton);
+  }
+
+
+
+
+
+  const chapterTwoSahanaLabel = getChapterTwoSahanaLabelEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags,
+    localPeople.filter(person => person.status === 'around').map(person => person.id)
+  );
+  if (chapterTwoSahanaLabel) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoSahanaLabel.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'A quiet first conversation with Sahana at the pharmacy.';
+    const cost = document.createElement('small');
+    cost.textContent = 'USES THIS PART OF THE DAY';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoSahanaLabel));
+    activities.append(storyButton);
+  }
+
+  const chapterTwoAnanyaBridge = getChapterTwoAnanyaBridgeFollowThroughEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags,
+    localPeople.filter(person => person.status === 'around').map(person => person.id)
+  );
+  if (chapterTwoAnanyaBridge) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoAnanyaBridge.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'A neighbourly visit while Ananya’s children test their paper bridge.';
+    const cost = document.createElement('small');
+    cost.textContent = 'DOES NOT ADVANCE TIME';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoAnanyaBridge, false));
+    activities.append(storyButton);
+  }
+
+
+
+  const chapterTwoCafeTableMoment = getChapterTwoCafeTableMomentEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags,
+    localPeople.filter(person => person.status === 'around').map(person => person.id)
+  );
+  if (chapterTwoCafeTableMoment) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoCafeTableMoment.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'A quiet café pause between errands.';
+    const cost = document.createElement('small');
+    cost.textContent = 'USES THIS PART OF THE DAY';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoCafeTableMoment));
+    activities.append(storyButton);
+  }
+
+  const chapterTwoSandeepConversation = getChapterTwoSandeepDeliveryConversationEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags,
+    state.relationships['sandeep-nayak'],
+    localPeople.map(person => person.id)
+  );
+  if (chapterTwoSandeepConversation) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoSandeepConversation.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'A short conversation with Sandeep after a delivery schedule changes.';
+    const cost = document.createElement('small');
+    cost.textContent = 'DOES NOT ADVANCE TIME';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openCharacterArc(chapterTwoSandeepConversation));
+    activities.append(storyButton);
+  }
+
+  const chapterTwoAjjiKitchenMoment = getChapterTwoAjjiKitchenMomentEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags,
+    localPeople.filter(person => person.status === 'around').map(person => person.id)
+  );
+  if (chapterTwoAjjiKitchenMoment) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoAjjiKitchenMoment.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'A quiet breakfast with Ajji.';
+    const cost = document.createElement('small');
+    cost.textContent = 'DOES NOT ADVANCE TIME';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoAjjiKitchenMoment, false));
+    activities.append(storyButton);
+  }
+
+  const chapterTwoShankarConversation = getChapterTwoShankarConversationEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags,
+    localPeople.filter(person => person.status === 'around').map(person => person.id)
+  );
+  if (chapterTwoShankarConversation) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoShankarConversation.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'A conversation with Basavaraj and Shankar at the tea stall.';
+    const cost = document.createElement('small');
+    cost.textContent = 'DOES NOT ADVANCE TIME';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoShankarConversation, false));
+    activities.append(storyButton);
+  }
+
+  const chapterTwoNandiniSampleLesson = getChapterTwoNandiniSampleLessonEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags
+  );
+  if (chapterTwoNandiniSampleLesson) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoNandiniSampleLesson.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'A call with Nandini about the course sample she tried.';
+    const cost = document.createElement('small');
+    cost.textContent = 'DOES NOT ADVANCE TIME';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoNandiniSampleLesson, false));
+    activities.append(storyButton);
+  }
+
+  const chapterTwoFamilyMidpoint = getChapterTwoFamilyMidpointEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags
+  );
+  if (chapterTwoFamilyMidpoint) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoFamilyMidpoint.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'A quiet evening with Ajja and Ajji.';
+    const cost = document.createElement('small');
+    cost.textContent = 'DOES NOT ADVANCE TIME';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoFamilyMidpoint, false));
+    activities.append(storyButton);
+  }
+
+  const chapterTwoFirstFollowThrough = getChapterTwoFirstFollowThroughEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags,
+    localPeople
+      .filter(person => person.status === 'around' &&
+        ['ananya', 'meera', 'devika', 'kiran-shetty', 'deepa-shetty'].includes(person.id) &&
+        state.flags.includes('met-' + person.id))
+      .map(person => person.id)
+  );
+  if (chapterTwoFirstFollowThrough) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoFirstFollowThrough.event.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'The square’s temporary arrangement in ordinary use.';
+    const cost = document.createElement('small');
+    cost.textContent = chapterTwoFirstFollowThrough.advancesTime
+      ? 'USES THIS PART OF THE DAY'
+      : 'DOES NOT ADVANCE TIME';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () =>
+      openPersonalActivity(chapterTwoFirstFollowThrough.event, chapterTwoFirstFollowThrough.advancesTime)
+    );
+    activities.append(storyButton);
+  }
+
+  const chapterTwoFamilyEvening = getChapterTwoFamilyEveningEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags,
+    localPeople.filter(person => person.status === 'around').map(person => person.id)
+  );
+  if (chapterTwoFamilyEvening) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoFamilyEvening.event.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'A quiet evening with Ajja and Ajji.';
+    const cost = document.createElement('small');
+    cost.textContent = 'DOES NOT ADVANCE TIME';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoFamilyEvening.event, false));
+    activities.append(storyButton);
+  }
+
+  const chapterTwoTrialConclusion = getChapterTwoTrialConclusionEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags,
+    localPeople
+      .filter(person => person.status === 'around' &&
+        ['ananya', 'meera', 'devika', 'kiran-shetty', 'deepa-shetty'].includes(person.id) &&
+        state.flags.includes('met-' + person.id))
+      .map(person => person.id)
+  );
+  if (chapterTwoTrialConclusion) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoTrialConclusion.event.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'The residents’ temporary arrangement, after an ordinary day of use.';
+    const cost = document.createElement('small');
+    cost.textContent = 'DOES NOT ADVANCE TIME';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoTrialConclusion.event, false));
+    activities.append(storyButton);
+  }
+
+  const chapterTwoLaneWithoutLights = getChapterTwoLaneWithoutLightsEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags,
+    localPeople.map(person => person.id)
+  );
+  if (chapterTwoLaneWithoutLights) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoLaneWithoutLights.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'A brief power cut changes the rhythm of the lane.';
+    const cost = document.createElement('small');
+    cost.textContent = 'DOES NOT ADVANCE TIME';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoLaneWithoutLights, false));
+    activities.append(storyButton);
+  }
+
+  const chapterTwoIshaVersion = getChapterTwoIshaVersionEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags,
+    localPeople.some(person => person.id === 'isha-shetty' && person.status === 'around')
+  );
+  if (chapterTwoIshaVersion) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoIshaVersion.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'Isha decides which version of her composition she wants to continue.';
+    const cost = document.createElement('small');
+    cost.textContent = 'DOES NOT ADVANCE TIME';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoIshaVersion, false));
+    activities.append(storyButton);
+  }
+
+  const chapterTwoAppaCall = getChapterTwoAppaCallEvent(
+    state.world.dayIndex,
+    state.world.periodIndex,
+    state.world.locationId,
+    state.flags
+  );
+  if (chapterTwoAppaCall) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoAppaCall.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'A one-time call with Raghav, independent of the earlier Amma and Nandini conversation.';
+    const cost = document.createElement('small');
+    cost.textContent = 'DOES NOT ADVANCE TIME';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoAppaCall, false));
+    activities.append(storyButton);
+  }
+
+  const chapterTwoQuietView = getC228MainlineEvent(
+    day,
+    period,
+    state.world.locationId,
+    arcFlags,
+    state.world.week
+  );
+  if (chapterTwoQuietView) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoQuietView.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = chapterTwoQuietView.advancesTime === false
+      ? 'An optional quiet comparison on the green path.'
+      : 'A separate observation of the shared square.';
+    const cost = document.createElement('small');
+    cost.textContent = chapterTwoQuietView.advancesTime === false
+      ? 'DOES NOT ADVANCE TIME'
+      : 'USES THIS PART OF THE DAY';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openCharacterArc(chapterTwoQuietView));
+    activities.append(storyButton);
+  }
+
+  const chapterTwoShettyAlternative = getC241OptionalEvent(
+    day,
+    period,
+    state.world.locationId,
+    state.flags,
+    state.world.week,
+    localPeople.filter(person => person.status === 'around').map(person => person.id)
+  );
+  if (chapterTwoShettyAlternative) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = 'STORY MOMENT · ' + chapterTwoShettyAlternative.title.toUpperCase();
+    const detail = document.createElement('span');
+    detail.textContent = 'An optional household visit with Deepa and Kabir.';
+    const cost = document.createElement('small');
+    cost.textContent = 'DOES NOT ADVANCE TIME';
+    storyButton.append(label, detail, cost);
+    storyButton.addEventListener('click', () => openCharacterArc(chapterTwoShettyAlternative));
+    activities.append(storyButton);
   }
 
   const people = $('#daily-people');
@@ -7181,6 +7871,11 @@ function openCharacterArc(event: CharacterArcEvent): void {
         recordJournalEntry('people', event.speaker + ' · ' + event.title, choice.response, 'arc:' + event.id);
         applyChoiceEffects(state, choice.effects);
         if (!state.flags.includes(event.completeFlag)) state.flags.push(event.completeFlag);
+        const preserveWindowForKabirRecovery =
+          event.id === 'kabir-first-meeting' &&
+          state.flags.includes('c2-20-missed') &&
+          state.world.dayIndex === 19 &&
+          state.world.periodIndex === 1;
         if (event.id === 'ananya-ch1-w5-close') {
           const outcomeFlag = 'ananya-ch1-outcome-' + (event.ending ?? 'cordial');
           for (const flag of ['ananya-ch1-complete', outcomeFlag]) {
@@ -7189,7 +7884,7 @@ function openCharacterArc(event: CharacterArcEvent): void {
           const outcomeMemory = 'Ananya Chapter One outcome: ' + (event.ending ?? 'cordial') + '. Key choices are preserved in the chapter flags.';
           if (!state.memories.ananya.includes(outcomeMemory)) state.memories.ananya.push(outcomeMemory);
         }
-        if (state.mode === 'free-roam') advanceWorldTimeWithinNeighbourHomeVisit();
+        if (state.mode === 'free-roam' && event.advancesTime !== false && !preserveWindowForKabirRecovery) advanceWorldTimeWithinNeighbourHomeVisit();
         $('#character-arc-modal').hidden = true;
         save(true);
         if (state.mode === 'free-roam') renderDailyLife();

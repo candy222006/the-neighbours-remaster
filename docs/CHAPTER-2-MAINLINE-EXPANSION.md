@@ -1,4 +1,614 @@
+## Latest Chapter Two runtime integration checkpoint — 31 December 2026
+
+**The required runtime ledger remains 61/61.** The current branch now also reconciles the two optional top-level routes: C2-41 is a separate Sunday-morning Shetty-home story activity (not a resolver event, so it cannot pre-empt C2-13), while C2-63 remains archived and unscheduled. C2-41 is mutually exclusive with C2-28 morning, does not advance time, requires Deepa and Kabir to be present, and has first-meeting recovery for either character.
+
+**C2-01/C2-12 attendance and recovery:** shared-space opening and trial dialogue is gated by both prior acquaintance and actual presence. Choice responses include all eligible residents who are present, while solo-resident scenes remain self-contained. If C2-01 was missed in its original window, the later C2-12 trial remains reachable and explicitly attributes earlier progress to residents. Candy-only trial text and C2-14 close reflections distinguish a private first visit, an attended resident-led opening, and a missed opening.
+
+**Last verified runtime/source head:** `13216f44ce3b06f8faab2d1afe982a2567edede7`; the current documentation head before the acceptance protocol was `5d06844fc5eb8b86820082a4502dae7fbadf95fa`. Verify game [#52873895239](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52873895239) passed on that exact documentation head with **762/762 tests**, story/relationship validation, TypeScript checking and Vite production build. Main currently points to `973dd4ccb005f84ddb4eb9048e0f192420af852a`; PR #283 remains separate, open, draft and unmerged. The route parser reports **72,192 / 72,271 / 72,385** shortest/representative/longest selected-path words. At 240 WPM the shortest is approximately 5 h 01 min, within the 5–6-hour Chapter Two planning band; this remains an editorial estimate, not measured runtime.
+
+**Source-level acceptance audit:** all 61 required entries have runtime connections; the 63 dated route rows match screenplay date/weekday metadata; all sixteen same-date/period groupings and eight non-advancing follow-throughs have regression coverage; the seven major choice/callback paths and key missed-thread/presence boundaries are tested. This is not manual route certification.
+
+**Still outstanding:** the timed normal-route playthrough and missed-thread checks, plus fluent native-speaker Romanized Kannada sign-off. Follow [docs/CHAPTER-2-PLAYTHROUGH-ACCEPTANCE.md](CHAPTER-2-PLAYTHROUGH-ACCEPTANCE.md). No manual playthrough, Android-device test or APK build is claimed. PR #283 remains open, draft and unmerged; Chapter Three and new gameplay/system work remain out of scope.
+
+---
+
+## Previous Chapter Two runtime integration checkpoint — 30 December 2026 (historical)
+
+This pass connects twenty-seven additional required screenplay entries to runtime:
+
+- **C2-15** — Ajja's scheduled morning observation at the grandparents' home.
+- **C2-16** — Basavaraj's Tuesday tea-stall conversation, gated by his existing schedule; no relationship-system entry was added for him.
+- **C2-17** — Meera's Wednesday green-path scene, with a first-meeting recovery path and the existing acquaintance flag.
+- **C2-19** — Ananya's Friday home scene, gated by both `met-ananya` and her actual scheduled presence.
+- **C2-22** — the noticeboard draft, with exactly one C2-43 wording callback selected from recorded flags; no contact route is invented. Isha is not scheduled at the board in this window, so the Candy-only version is used.
+- **C2-23** — the Tuesday-afternoon rain observation on the green path. It is Candy-only, follows the deterministic rain day, and records no diagnosis, repair, safety assessment or bench decision.
+- **C2-24** — the after-school square observation; children remain unnamed and do not become spokespeople for the layout.
+- **C2-25** — Kavitha and Sandeep's note is recorded as neither approval nor opposition; no new reporting channel or volunteer duty is created.
+- **C2-26** — Rohan's full no-host game scene, with the exact C2-58 first-meeting recovery, one matching invitation callback or missed-scene recap, and no extra low-stakes player choice.
+- **C2-28** — both separate Sunday segments: the no-time-cost quiet morning view and the independent afternoon square scene with the four preserved major outcomes. The afternoon includes the unnamed passer-by exchange without creating a contact route or monitoring duty.
+- **C2-29** — Ajji's evening conversation, gated by her existing home presence.
+- **C2-32** — the Sunday-evening grandparents' veranda scene, available only in their shared scheduled home window. It preserves their independent voices and creates no new chore or relationship progression.
+- **C2-36** — the pre-trial visit keeps Candy an ordinary user, not an organiser or assigned observer.
+- **C2-37** — Tara's post-trial conversation is a separate mainline event after resident-arc and C2-13 callback priority. It uses one C2-48 callback path; if C2-48 was missed, Tara gives a brief recap. The optional Tara arc remains separate and reachable afterward.
+- **C2-48** — Tara's Friday-evening rehearsal conversation, with a first-meeting recovery path that sets `met-tara` only when needed. Rohan is not assumed to be present.
+- **C2-53** — Devika's Tuesday-evening personal work-boundary scene, using the screenplay's full dialogue and first-person narration. It is separate from C2-43's shared-space wording; the legacy agreement prompt is excluded from this window.
+- **C2-54** — Kavya's Sunday-afternoon bakery scene, using her established presence. The visit records `visited-bakery` and `bakery-talked-to-kavya` only when absent; it adds no job, purchase obligation or stock-management system.
+- **C2-56** — Ravi's Tuesday-evening provision-store scene. Ravi recognises Candy through the grandparents' long-standing connection; the visit sets the existing `visited-provision` discovery flag only when absent and creates no errand or purchase.
+- **C2-65** — the established Monsoon Welcome Market on Saturday morning. It remains a Candy-only public gathering; Ramesh is familiar only after C2-50, and the story visit sets the existing `visited-market` discovery flag if needed. No purchase or festival-completion task is added.
+
+The early resolver handles C2-15/16/17/19/21/22/23/24/25/29/32/36/42/44/45/46/48/51; C2-28 resolves through `getC228MainlineEvent` as separate morning and afternoon triggers; C2-37 remains after resident arcs and the C2-13 callback. C2-26 resolves through `getRohanChapterTwoEvent` with the full screenplay, exact C2-58 first-meeting recovery, one matching callback or missed-scene recap, and a single continuation. C2-53 resolves through `getDevikaPersonalWorkBoundaryEvent` before the legacy Devika agreement event. C2-32 requires Ajja and Ajji's existing shared evening presence; C2-53 requires Devika's scheduled presence and `met-devika`. No extra low-stakes player choice, client NPC, professional task or forced romance progression was introduced.
+
+The previous ledger count of seven connected required entries is superseded by this pass: **44 of 61** are now recorded as runtime-connected, with **17** still requiring integration. This is not a claim that Chapter Two is complete or fully playable.
+
+Verify game **#3756 passed** on exact head `354b3cf5b1b5814160223334dbe025538095090d`: **635/635 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3756](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52656077354).
+
+No Android-device playthrough or APK build is claimed. PR #283 remains open, draft and unmerged; PR #371 remains separate and untouched.
+
+---
+
+## Early Chapter Two runtime integration checkpoint — 30 December 2026
+
+- Connected **C2-15**, **C2-17** and **C2-19** to scheduled runtime events in `src/story/arcs/chapter-two-early-mainline.ts`.
+- C2-15 is available at the grandparents' home on Monday 15 June morning when Ajja is present. It preserves his own limited view of the square and does not turn his optional lake-walk invitation into a task.
+- C2-17 is available on the green path on Wednesday 17 June morning when Meera is present. The missed-introduction path introduces her and records `met-meera`; the known path uses the familiar greeting. The generic Meera recovery/arc event is suppressed only in this reserved window so it cannot replace the authored mainline scene.
+- C2-19 is available at Ananya's home on Friday 19 June morning only when `met-ananya` is already present and Ananya is actually around. It is not exposed as a Candy-only fallback.
+- These are linear scene continuations, not three new player-facing choices. The existing resident-arc priority order is preserved.
+- Verify game **#3732 passed** on exact source/test head `51c30d9287cc895a0b493cb010bb2005e3c04bd5`: **627/627 tests**, story/relationship validation, TypeScript checking and Vite production build passed. [Run #3732](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52653487297).
+- The previous ledger recorded seven required entries as runtime-connected; this pass adds three more, bringing that recorded count to **10 of 61**. The remaining **51** still require integration. Chapter Two is not yet fully runtime-integrated or playtested.
+
+---
+
+## Previous Chapter Two runtime integration checkpoint — 30 December 2026 (historical)
+
+- C2-20, C2-62, C2-78 and C2-84 are now connected to runtime. C2-20's missed-window route is recovered through the existing first-meeting event before C2-78 in the same Saturday afternoon; C2-62 is gated on C2-20 and provides the book-location state used by C2-84. C2-14 follows C2-84 or the final-night window if C2-84 was missed.
+- Verify game **#3618 passed** on exact source/test head `e53c3b525437818bda19a4ed191cd604e4e7318c`: **617/617 tests**, story/relationship validation, TypeScript and Vite production build passed. [Run #3618](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52616230601).
+- Verify game **#3620 passed** on documentation head `8a70bedb93d684366b960a5f01f2da97cd7fdc79`: **617/617 tests**, story/relationship validation, TypeScript and Vite production build passed. [Run #3620](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52616394846).
+- Seven of the 61 required mainline entries are runtime-connected; the other **54 remain screenplay-only**. The full Chapter Two route is not yet integrated or playtested.
+
+---
+
+## C2-74 missed-C2-16 dialogue order corrected — 30 December 2026
+
+The missed-C2-16 path now places Shankar's introduction of Basavaraj before Basavaraj's ordinary greeting. The attended-C2-16 path keeps the familiar greeting. Basavaraj still introduces Shankar in the following exchange, so neither first-meeting state invents prior acquaintance or duplicates an introduction. The regression test checks the actual dialogue order, not merely the presence of the lines. No new flag, runtime behaviour, schedule or route is introduced.
+
+---
+
+## C2-83 missed-C2-61 fallback removed — 30 December 2026
+
+C2-83 is available only after Candy has met Meera and completed C2-61's existing photo-essay introduction (`met-meera` and `c2-meera-photo-essay-complete`). The earlier missed-C2-61 branch inside C2-83 was unreachable under that gate and contradicted the explicit availability rule. It has been removed. If C2-61 is missed, omit C2-83 and its C2-14 callback; Chapter Three may introduce Meera's current project without claiming Candy saw the June prints. No new flag or runtime behaviour is introduced.
+
+---
+
+## Earlier Chapter Two verification checkpoint — 30 December 2026
+
+PR #283 remains **open, draft and unmerged** on `avi/chapter-two-mainline-expansion-1`, based on `main` at `912dd4f2667a7a6112468115667c1c9915576d23`. The latest story/test head is `499f4958caa6a05925ed0a366b5ce750fd48ff5e`; Verify game **#3564 passed on that exact head** with **614/614 tests**, story/relationship validation, TypeScript checking and Vite production build. [Run #3564](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52611448159).
+
+The exact selected-path route output from that run is **71,899 shortest / 71,978 representative / 72,092 longest** player-facing words across 61 required entries and seven major choices, under full-attendance/full-cast assumptions. The shortest path is **101 words below** the 72,000-word editorial floor. This is an editorial route estimate, not measured runtime or a typical-playthrough prediction. Do not pad mechanically.
+
+The screenplay has **63 top-level headings**: 61 required entries plus optional C2-41 and C2-63. The route matrix has **63 dated rows**: 61 required entries plus the C2-28 morning alternative and C2-41 alternate; C2-63 remains optional and unscheduled. Canonical chronology is Monday 15 June–Monday 29 June 2026.
+
+The C2-74 missed-C2-16 first-meeting recovery is author-only and excluded from the selected-path count. When Candy missed C2-16, Shankar introduces Basavaraj before Basavaraj's ordinary greeting; the already-met path retains the familiar greeting. The regression test checks this order without adding player-facing words or runtime flags.
+
+Chapter One PR #371 remains open, draft and unmerged at source/test head `67168c7da5e9e7a153323d3d16562f8e05f15cf8`; Verify game **#3452 passed** on that exact head. No timed story-only playthrough, manual playtest, Android-device test, runtime integration or APK build is claimed. No rebase or merge, Chapter Three or gameplay integration during this story pass.
+
+---
+
+## Chapter Two chronological route reconciliation — 29 December 2026
+
+A fresh comparison of the current screenplay headings and dated route matrix confirms 63 screenplay headings: 61 required entries plus optional C2-41 and C2-63. The route matrix has 63 dated rows: 61 required entries plus the optional C2-28 morning observation and C2-41 alternate; C2-63 remains optional and unscheduled. The latest story/parser/test source head `5c50f6f1309aa105d4c9d1ed650e0f6ac44fd24f` passed Verify game #3492 with **613/613 tests**, story/relationship validation, TypeScript and Vite production build. The selected-path parser reports **71,868 / 71,941 / 72,061** (shortest/representative/longest) under full-attendance/full-cast assumptions and seven major choices; the shortest is 132 words below the 72,000-word editorial floor. A later documentation-only head `12dcceccf251e107f4d45c068943017cf8d0263e` passed Verify game #3495 with the same 613/613 tests and production build. This is not measured runtime. C2-37 is set at the town square in the screenplay and the route matrix now matches it. C2-46 remains Ananya's client-room follow-through from C2-51, not a shared-square scene. The earlier “62 mainline visit rows” wording was inaccurate and is corrected below.
+
+---
+
+## C2-28 agency and route-map reconciliation — 29 December 2026
+
+- C2-28 now gives Candy a clear, informal way to pass one observation to the residents through the unnamed local user already present. The comment is one neighbour's view; residents compare it with their own notes and choose the next step. C2-66/C2-71/C2-14 preserve attended/missed knowledge. No new named NPC, formal contact route, ongoing duty or runtime state was added.
+- Reconciled the 63-row route matrix against the canonical screenplay chronology: **61 required entries plus two optional/alternate rows** (C2-28 morning and C2-41 alternate) match the screenplay's intended order. C2-63 remains optional and unscheduled. Corrected eight stale date/time entries and moved C2-14 to Monday 6 July, later morning. Added a regression comparison.
+- C2-43 retains the `met-devika` gate. Chapter One's mandatory Thursday 11 June 2026 market-folder encounter introduces Devika and sets the flag; both folder-return choices converge on `thursday-devika-intro`. The former Wednesday 17 June tea-stall fallback was not present in the current Chapter One runtime and has been removed from the C2-43 scene and C2-06 summary. The C2-28 question matches its four recommendation options.
+- The later exact-head Verify #3229 passed on `94cb9ed5e3e6ade5e8b4d0b7dfb9ba61b1c8f99d`: **582/582 tests**, story/relationship validation, TypeScript and Vite production build. Route count remains **72,352 shortest / 72,403 representative / 72,554 longest**. This is a selected-path editorial estimate, not measured playtime. Non-blocking bundle-size and Node/punycode deprecation warnings remain.
+- Feature-branch pushes trigger the verification workflow. Chapter Two remains the only active story scope; no runtime integration, APK work or later-chapter work began.
+
+---
+
+## C2-14 two-week closing language — 29 December 2026
+
+Corrected the final reflection's remaining singular-week references. The close now says the two weeks are not unfinished merely because some decisions remain open, and the acknowledgement label refers to letting the three weeks settle. The old-game reflection now refers to the stay rather than “this week.” Added route-count test assertions. No choice, route, flag, schedule or runtime event changed.
+
+---
+
+## C2-71 named-resident presence audit — 29 December 2026
+
+Removed unguarded character-specific references from the shared-square conclusion. The paving report, noticeboard-cover boundary and passerby exchange are now described without assuming Ananya, Meera or Devika is present; the eligible resident dialogue remains individually gated. The group-decision path and one-/zero-resident fallbacks remain governed by the existing continuity rules. Updated the regression test to check the neutral wording and absence of unearned named-character dialogue.
+
+---
+
+## C2-79 natural co-presence gate — 29 December 2026
+
+The Corner Café social exchange now plays only when Ananya, Meera and Devika are each already known and naturally present. If any is unknown or unavailable, the named-neighbour exchange is omitted rather than forcing an incomplete gathering or showing dialogue for an unacquainted character. Nikhil/Candy's café visit and a neutral closing remain. Added a regression assertion.
+
+---
+
+## C2-76 Sahana first-meeting clarity — 29 December 2026
+
+Sahana now introduces herself by name in her first mainline pharmacy conversation: "Good morning. I'm Sahana. Looking for something?" The prior greeting assumed Candy knew her despite no earlier authored introduction. Added a regression assertion; no new flag, route or medical system is created.
+
+---
+
+## C2-74 Basavaraj missed-scene recovery — 29 December 2026
+
+Fixed a first-meeting gap in the Old Junction tea-stall scene. If Candy missed C2-16, Shankar now introduces Basavaraj before the conversation; Basavaraj gives his name without a new persistent flag, then uses the ordinary greeting. Players who attended C2-16 retain the familiar greeting. Added a regression assertion. No new route or task is created.
+
+---
+
+## C2-72 Arjun callback alignment — 29 December 2026
+
+Adjusted Candy's reference to Arjun's Chapter One advice: he now remembers Arjun telling him to enjoy the slower pace while he has it, rather than claiming Arjun gave the same specific advice about replacing an old game. Added a regression assertion. This ties the callback to the actual Week One family conversation.
+
+---
+
+## C2-84 physical-state note and three-week wording — 29 December 2026
+
+Aligned C2-84's closing continuity note with both actual retrieval paths: drawer after attending C2-62, bag if C2-62 was missed; both lead to the shelf. Added assertions for the note. Removed remaining stale two-week references from the Chapter Two opening and C2-14 closing reflection, and expanded the chronology regression test.
+
+This earlier checkpoint's route count was pending; the newer C2-28 agency and route-map reconciliation at the top records the exact-head result.
+
+---
+
+## Chapter Two chronology and verification correction — 29 December 2026
+
+Corrected the master screenplay metadata to the actual authored span, Monday 15 June–Monday 6 July 2026 (three weeks), replacing the stale 15–28 June/two-week description. Added a regression assertion.
+
+The route counter's attendance regexes and their regression test are now corrected. Earlier 72,110 / 72,161 / 72,312 totals were produced against older parser and screenplay hashes and are historical only. No current-head exact route count is claimed; Node tests, story validation and CI remain pending.
+
+---
+
+## C2-14 screenplay cleanup and exact route recount — 29 December 2026
+
+Removed 695 words of author-only route-count and historical verification notes from the screenplay after the closing continuity note. These records belong in the route inventory, not the player-facing script. The corrected parser was executed against the cleaned exact screenplay and returned **72,110 shortest / 72,161 representative / 72,312 longest**. The route count is unchanged because the removed tail was already inside the C2-14 continuity exclusion. Isolated V8 execution only; Node tests/CI remain unrun.
+
+---
+
+## C2-70 Kavitha field-notebook character beat — 29 December 2026
+
+Added a 256-word player-facing beat to Kavitha's personal field notebook. She keeps an earlier mistaken plant label visible rather than hiding the correction, explains why a question mark is more honest than an unsupported identification, and describes sketching a plant when taking a specimen would be inappropriate. This deepens her as a curious person outside her teaching and family roles without turning the scene into a lesson or task. Added a regression assertion.
+
+The corrected route counter was executed in isolated V8 against the exact screenplay/parser source: **72,110 shortest / 72,161 representative / 72,312 longest**. Full-attendance/full-cast editorial route estimate; not a timed playthrough. Node tests and CI remain unrun.
+
+---
+
+## Route counter regex correction — 29 December 2026
+
+Source inspection found double-escaped digit and whitespace tokens in the attendance/missed-scene filtering expressions of `scripts/count-chapter-two-route.mjs`. Corrected the patterns and added a regression test for the exact source escapes.
+
+All current route totals and the five-hour completion claim are withdrawn until the corrected counter and test suite execute on the exact head. No route count or runtime is currently verified.
+
+---
+
+## C2-84 Ajji dialogue attendance gate — 29 December 2026
+
+The book's physical location already varied correctly in C2-84: drawer if C2-62 was attended, bag if missed. Ajji's next line still referred unconditionally to the drawer. It now uses the drawer remark only on the attended-C2-62 path; if C2-62 was missed, she uses a location-neutral line. Added a regression assertion. The full-attendance dialogue is unchanged after the parser strips the attendance prefix, so no selected-path word-count delta.
+
+---
+
+## C2-71 single-resident outcome clarification — 29 December 2026
+
+Refined the one-resident variation: the matching C2-28 outcome is reported by the present neighbour as a decision already reached through ordinary resident conversations, not staged as a live group exchange. The variation explicitly omits the disagreement, passerby exchange and both lines from the resident who preferred the original bench position. The player-facing observation sentence is now neutral enough to work whether one or several eligible residents are present.
+
+Added regression assertions for the report-only treatment and omitted second-resident lines. This common player-facing wording adds **1 word** relative to the preceding C2-71 edit. Updated arithmetic route estimate: **72,040 / 72,091 / 72,242**. Not a fresh parser run, Node/CI result or measured playthrough.
+
+---
+
+## C2-71 resident-presence gate — 29 December 2026
+
+Corrected the final shared-square scene so the player-facing version matches the residents actually available. The eligible group is explicitly Ananya, Meera, Devika and Deepa, each only if already known and naturally present. Two or more present residents use the existing full discussion. Exactly one present resident reports the limited decision already reached through ordinary conversations; the disagreement and all lines/actions implying a second resident are omitted. With no eligible resident, Candy sees only the visible temporary arrangement and does not claim to know the decision.
+
+The ending now distinguishes one-resident and no-resident paths. Attendance instructions were moved into the author-only continuity note rather than left in player-facing prose. Added a regression assertion that checks the three attendance states and keeps the instructions out of the counted scene text.
+
+The full-attendance player-facing tokenizer delta is **−7 words**. Updated arithmetic selected-path estimate: **72,039 / 72,090 / 72,241**. This applies the delta to the previous arithmetic estimate; it is not a fresh parser run, Node/CI result or measured playthrough.
+
+---
+
+## C2-71 resident-presence gate — 29 December 2026
+
+Corrected the final shared-square scene so the player-facing scene matches the residents actually available. The eligible group is explicitly Ananya, Meera, Devika and Deepa, each only if already known and naturally present. Two or more present residents use the existing full discussion. Exactly one present resident reports the limited decision already reached through ordinary conversations; the disagreement and all lines/actions implying a second resident are omitted. With no eligible resident, Candy sees only the visible temporary arrangement and does not claim to know the decision.
+
+The scene ending now also distinguishes one-resident and no-resident paths. Added a regression assertion. The full-attendance parser route is unchanged because its three-resident group path remains intact; no selected-path word-count delta. Node/CI remains pending.
+
+---
+
+## C2-62/C2-84 book-state continuity — 29 December 2026
+
+Resolved the full book-location chain rather than forcing one state across missed-scene paths. C2-62 now explicitly moves the book from the bag into the drawer after the family conversation. In C2-84, the neutral "where I left it" wording supports both states: drawer if C2-62 was attended, bag if it was missed. The book moves onto the shelf in either path. The charger remains on the bedside table. C2-14's callback now refers to moving the book onto the shelf, not specifically from the drawer.
+
+Added a regression test for both attendance states. The player-facing tokenizer delta from this correction is **+10 words**; applying it to the previous 72,036 / 72,087 / 72,238 arithmetic estimate gives **72,046 / 72,097 / 72,248**. This remains an arithmetic update, not a fresh parser run or measured runtime.
+
+---
+
+## C2-14 date-boundary ordering — 29 December 2026
+
+Clarified that C2-14 occurs after the world moves beyond Sunday 28 June, on Monday 29 June, after the final-night scene C2-84. This preserves the date-boundary close while making the C2-84 attendance-gated book callback chronologically possible. Added a regression assertion; no selected-path word-count change.
+
+---
+
+## C2-79 Ananya paper-bridge knowledge gate — 29 December 2026
+
+Extended the C2-79 continuity fallback: if Candy missed both C2-46 and C2-77, Ananya introduces the children's paper-bridge school project before mentioning its road extension. The familiar "another engineering project" question remains for players who attended either earlier scene. Added a regression assertion for the missed-both path.
+
+Author-only variation; no selected-path word-count change or new child identity/task.
+
+---
+
+## C2-77 missed-scene context recovery — 29 December 2026
+
+Added an explicit C2-46-missed variation to Ananya's paper-bridge scene. If Candy attended C2-46, the familiar "has the bridge survived?" question remains. If he missed it, Ananya introduces the children's school project and Candy asks what they are testing; the earlier offscreen call is not assumed. Added a regression assertion for the alternate exchange.
+
+The variation is author-only continuity guidance; selected-path word totals do not change. No new scene, child identity, task or schedule.
+
+---
+
+## C2-84 book-location continuity correction — 29 December 2026
+
+Corrected the final book payoff to match C2-62's established state. At the midpoint the book remains in Candy's bag; C2-84 now finds it there and moves it to the shelf. The charger remains on the bedside table as established in C2-62. The missed-C2-62 fallback now also describes the bag-to-shelf action. No new offscreen move into the drawer is assumed.
+
+Added a regression assertion for the bag-to-shelf continuity. Token count is unchanged; the route estimate remains unchanged. Node/CI execution remains pending.
+
+---
+
+## C2-79 Nikhil first-meeting dialogue — 29 December 2026
+
+Made the C2-79 missed-C2-52 recovery executable as authored dialogue: Nikhil introduces himself as the café owner and asks whether Candy would like the window table. The familiar "Same table?" greeting remains exclusive to the route where Candy attended C2-52. No persistent route flag is created. Added a regression assertion for the exact introduction line; test execution remains pending.
+
+No selected-path count change; the recovery is author-only.
+
+---
+
+## Chapter-order schedule and callback audit — 29 December 2026
+
+Checked all 63 screenplay headings against their provisional date windows. All 61 required entries are present in the route counter. No required scenes collide in the same date/period. The only shared window is intentional: optional C2-41 is an alternative to C2-28's Sunday-morning green-path segment; C2-28's morning and afternoon segments remain separate.
+
+Confirmed that all twenty-one new third-week entries C2-64–C2-84 have attendance-gated closing callbacks in C2-14. C2-71's callback additionally requires that Candy heard an eligible resident-led review. The seven major choice groups and the matched C2-28/C2-66/C2-71 outcome remain unchanged.
+
+The late first-meeting recovery audit added four blocks in C2-21, C2-79, C2-80 and C2-81, in addition to C2-78's recovery from the previous pass. These five blocks are author-only and excluded by the route parser. The aggregate recovery-exclusion total has not been re-run on the current head and should not be quoted.
+
+---
+
+## Late Chapter Two missed-acquaintance recovery audit — 29 December 2026
+
+Extended the recovery audit to the third-week scenes and found four further gaps:
+
+- **C2-21:** Kiran now introduces himself if Candy missed both C2-44 and C2-20; the existing `met-kiran-shetty` flag and first-meeting memory are set.
+- **C2-80:** Kiran can still be introduced if Candy also missed C2-21; the same existing acquaintance state is used.
+- **C2-81:** Sandeep introduces himself if C2-45 was missed, using the existing resident acquaintance record rather than a new route flag.
+- **C2-79:** Nikhil's familiar "Same table?" greeting is used only if C2-52 was attended. Otherwise he introduces himself as the café owner; no persistent route flag is created.
+
+Together with the earlier C2-78 Kabir recovery, this closes the remaining late-chapter first-meeting gaps found in the pass. Added regression assertions to `tests/chapter-two-route-count.test.mjs`; Node/CI execution remains pending.
+
+The four new author-only recovery blocks add **232 excluded words**. Total exclusions: **23 blocks / 1,331 words**. Selected-path estimate remains **72,036 / 72,087 / 72,238** because these recovery blocks are excluded. No new scene, route flag, choice, schedule or system.
+
+---
+
+## C2-78 Kabir first-meeting recovery — 29 December 2026
+
+Added a first-meeting recovery to C2-78 for the route where Candy missed both C2-20 and optional C2-41. Kabir now introduces himself naturally before showing the movable bus-stop card and sets the existing `met-kabir` flag/first-meeting memory. If either earlier scene was attended, the introduction is omitted. No new flag or route is created.
+
+The parser excludes this author-only recovery block, so selected-path word totals do not change. Recovery exclusions increase to **19 blocks / 1,099 words**.
+
+---
+
+## Late Chapter Two closing-scene polish — 29 December 2026
+
+Tightened C2-71 and C2-84 after reviewing the late chapter's emotional and shared-space payoffs.
+
+- **C2-71:** Removed duplicate explanatory passages that repeated the same positions already expressed by Ananya, Meera and Devika in direct dialogue, and repeated Deepa/Kiran's earlier boundaries. Preserved the selected C2-28 outcome, the resident disagreement, the passerby's practical notice question, and the residents' limited decision to retain the temporary arrangement.
+- **C2-84:** Condensed repeated reflections after Candy moves the book to the shelf. Preserved the physical action, the Ajja/Ajji exchange, the C2-62 attendance-gated childhood memory and the distinction between making room for a book and deciding how long to stay.
+- Restored natural Kannada-English code-switching in C2-72, C2-73, C2-75 and C2-81 (`Sari`, `Ayyo`, `Swalpa wait`). These are character-appropriate conversational phrases, not a quota-driven insert.
+
+Screenplay commit: `ec7ed1ca937edb6763ebf03baf316f073bfae011`. Net common-prose change under the committed parser's Unicode tokenizer: **−283 words**. The previous exact parser baseline was 72,319 / 72,370 / 72,521; applying the verified common-prose delta gives an arithmetic estimate of **72,036 / 72,087 / 72,238**. This is not a fresh parser execution. The shortest estimate remains 36 words above the 72,000 floor; no measured playtime or new CI result is claimed.
+
+---
+
+
+
+## 61-entry route recount — 28 December 2026
+
+The Chapter Two counter now includes **61 required entries**, including C2-64–C2-84. C2-66 and C2-71 select the same C2-28 outcome branch as the original Sunday review, so the four follow-through alternatives are not double-counted. Full-attendance callbacks are counted; recovery blocks, author-only fallbacks and conditional markers are excluded.
+
+Exact route-counter output against the current screenplay snapshot:
+- Shortest **72,319** words
+- Representative **72,370** words
+- Longest **72,521** words
+
+At 240 WPM, the shortest route is approximately **5 h 1 min**. The approved 72,000-word / 5-hour lower bound is met by 319 words; the route is still below the 6-hour upper end. This is a full-attendance/full-cast selected-path estimate, not a measured playthrough. No GitHub CI or Node test run is claimed. The route-count test now guards the 72,000-word floor and asserts all twenty-one added scenes are included.
+
+
+
+## Exact 60-entry route recount — 28 December 2026
+
+The Chapter Two route counter was expanded from 40 to **60 required entries**. It now includes all twenty new third-week scenes, strips the new attendance-gated callback headings and full-attendance condition prefixes, and matches the C2-66/C2-71 follow-through outcomes to the same C2-28 choice selected earlier.
+
+Exact route-counter output against the current screenplay snapshot:
+- Shortest **68,385** words
+- Representative **68,436** words
+- Longest **68,587** words
+
+At 240 WPM, the shortest is approximately **4 h 45 min**, leaving **3,615 words** to reach the approved 72,000-word lower bound. The 5–6-hour target is not yet met. No padding will be added simply to satisfy the number; the remaining expansion must come from genuine character, family, neighbourhood or shared-space progression. This is a full-attendance/full-cast selected-path estimate, not a measured playthrough. CI/Node tests have not been run on this head.
+
+
+
+## C2-83 — The folder she closes — 28 December 2026
+
+Added a personal Meera scene on Thursday 25 June evening. She reviews the monsoon photo essay, keeps the wider frame she prefers and chooses not to publish yet because she wants more time to understand the sequence. The title remains provisional and Meera-owned. If C2-61 was missed, she introduces the essay as new. This is not a romance milestone, client delivery or request for Candy to edit the work. C2-14 callback is attendance-gated.
+
+
+## C2-81–C2-82 — Sandeep and grandparents' closing beats — 28 December 2026
+
+Added C2-81 to show Sandeep's logistics judgement through a routine weather delay: he adjusts the delivery window and gives an honest update rather than pressuring a driver. Added C2-82 as a quiet Sunday evening with Ajja and Ajji, making the two-week stay feel emotionally complete without turning it into a farewell or forcing Candy to decide how long he will remain. Both callbacks in C2-14 are attendance-gated.
+
+
+## C2-79 — A table between errands — 28 December 2026
+
+Added a casual Sunday-morning Corner Café encounter where Ananya, Meera and Devika may appear only when already known and naturally present. They speak about their own lives and unfinished plans, not the square or a new shared project. Each leaves independently; no meeting, romance milestone or recurring gathering is created. C2-14's callback is attendance-gated.
+
+
+## C2-76–C2-80 — supporting destination, family and report follow-through — 28 December 2026
+
+Added four more distinct beats:
+
+- **C2-76:** Sahana's first mainline interaction at the existing pharmacy. Her character is established through careful product-label explanations and customer privacy, without turning the scene into medical advice or a required purchase.
+- **C2-77:** Ananya's children continue the paper-bridge project introduced in C2-46. Ananya lets them experiment; Candy remains a guest and does not become a helper or tutor.
+- **C2-78:** Kabir makes his bus stop a separate movable card, advancing the model-town question without adult takeover or a claim about the real square.
+- **C2-80:** Kiran receives an acknowledgement that the paving report reached the responsible channel. No assessment, repair or safety conclusion is invented, and Kiran does not become a coordinator.
+
+The four scenes add supporting-local, family, child-led and professional-boundary progression. C2-14 callbacks are attendance-gated. No new gameplay system or player duty.
+
+
+## C2-72–C2-75 — family and supporting-local expansion — 28 December 2026
+
+Added four distinct scenes to give the third week more than a shared-space aftermath:
+
+- **C2-72:** Candy and Raghav have a direct father-son phone call. Raghav is warm and practical, has his own work, and does not pressure Candy to return or promise a visit.
+- **C2-73:** Nandini follows through on the sample lesson she said she would inspect in C2-57. She has not enrolled and chooses to compare one more course before deciding; her schedule and decision remain her own.
+- **C2-74:** Shankar, the established retired bus conductor and tea-stall regular, appears with Basavaraj. Their different perspectives show the town's public spaces as places where people wait as well as travel. This is not another route-directions lesson.
+- **C2-75:** Candy shares breakfast with Ajji. The moment is about ordinary company, not a chore, tutorial or caretaking role.
+
+C2-14 now includes attendance-gated callbacks for each scene. No new system, daily-contact obligation, task, family visit date or recurring household duty is created.
+
+
+## C2-68–C2-71 — third-week character and trial closure — 28 December 2026
+
+Added four scenes that move distinct arcs forward rather than extending the same conversations:
+
+- **C2-68 — Isha:** a follow-up to her personal college composition. She tests the revised page with a classmate and chooses the version she wants to continue; Candy does not edit or approve it.
+- **C2-69 — Tara:** a follow-up to the next music-group rehearsal. The group keeps a shared transition that retains Tara's original idea while incorporating another member's useful change. Her competitive spark remains; she learns to share authorship.
+- **C2-70 — Kavitha:** a personal field notebook of pressed leaves and observations, distinct from C2-45's family scheduling and her professional teaching. It reveals an interest she keeps for herself without creating a new system or task.
+- **C2-71 — Shared-space close:** residents review the limited C2-28 outcome after another week. The review is presence/acquaintance-gated; if Candy has no eligible resident to hear, he does not learn the decision. The arrangement remains provisional and no new major choice, committee or duty is created.
+
+C2-14 has attendance-gated callbacks for these scenes. The two-week campaign now closes after Sunday 28 June. Exact parser and CI are still pending; no selected-path total is claimed.
+
+
+## C2-67 — Lake Lights Evening and C2-57 schedule move — 28 December 2026
+
+Added **C2-67 — A lake full of small lights** to Sunday 21 June evening, using the established Lake Lights Evening already defined in the calendar. Candy visits with Ajja and Ajji; known neighbours may appear only when naturally present. The scene keeps the lamps away from the water and the walking path clear, and gives the lake a public gathering atmosphere distinct from C2-55's ordinary walk. No new festival, task, flag or system is created.
+
+Moved C2-57's family call from Sunday 21 June evening to Tuesday 23 June evening so it no longer competes with the established lake event. The call's content and Nandini's independent course decision remain unchanged. C2-14 now has an attendance-gated C2-67 callback.
+
+Screenplay commits: `3ce717331208e56595591dcbd36925d44bdb73a3` and `d7a69ef4c41d713b559264050e5e1f54f2b25795`. Exact parser/CI pending; no selected-path count is claimed.
+
+
+## C2-65 and C2-66 — market life and the first trial follow-through — 28 December 2026
+
+**C2-65 — The market under the awnings** was added to Saturday 20 June morning, using the established Monsoon Welcome Market already present in the calendar. The scene is distinct from C2-50's ordinary Tuesday market visit: seasonal stalls, handmade goods, longer browsing and a glimpse of Isha/Tara's friendship when both are known and present. It does not invent a festival or replace the existing festival activity.
+
+**C2-66 — The first follow-through** was added to Sunday 28 June afternoon. It carries forward exactly one C2-28 outcome and shows its first ordinary use: the small bench adjustment, the improved notice position, the deliberately open patch, or the decision to wait. If C2-28 was missed, the scene gives only the current visible state. It does not make the player responsible for monitoring the square or turn the temporary action into a final decision.
+
+C2-14 now has attendance-gated callbacks for C2-65 and C2-66, as well as C2-64. The selected-path parser and CI have not yet been run at the new head; no updated route total is claimed.
+
+
+## Chapter Two third-week expansion — 28 December 2026
+
+The first structural expansion moves the date-boundary close from Monday 29 June to Monday 6 July, extending the Chapter Two campaign window through Sunday 5 July. The reason is narrative, not arithmetic: the two-week draft ended immediately after the shared-space trial, leaving no room for a meaningful aftermath or for the neighbourhood to feel like a lived-in place beyond the trial itself.
+
+### C2-64 — The lane without lights
+
+Added a one-off Monday 29 June evening scene around a brief neighbourhood power cut. Candy, Ajja and Ajji remain the guaranteed cast; neighbours appear only if already known and naturally present outside their homes. Small independent details (Kabir's shadow bus, families using rechargeable lamps, a book being put aside, Meera choosing not to photograph the moment) create an ensemble glimpse without turning the outage into an emergency or a new recurring event. The scene has no major choice, task, flag, relationship change, repair duty or simulation feature.
+
+- Screenplay commit: `14346715bee555550cdd6d445a4cec7a79043322`; callback/date-boundary commit: `d90e96804fa89f6deafef60808df3baa739b6a55`.
+- Added **1,584** scene tokens, plus an attendance-gated closing callback. This is new prose, not a verified selected-path count. Exact-head parser and CI remain pending.
+- C2-14 now closes after Sunday 5 July; its callback for the power-cut scene appears only if Candy attended C2-64.
+
+The remaining third-week material must earn its place through consequences of the C2-28 next-step choice, new character decisions or distinct everyday-life interactions. Do not fill every calendar period, create a festival that is not scheduled in canon, or turn the square into a permanent committee project. The 72,000-word selected-path floor remains unmet; no updated route total is claimed until the exact parser is executed and audited.
+## C2-14 Kabir model closing callback — 28 December 2026
+
+Added a C2-20-attendance-gated closing callback. If Candy saw Kabir's Wednesday model scene, he remembers that Kabir left the bus-stop question open: the bus's turning space and the place where people wait are separate questions, and the model remains Kabir's to change. If C2-20 was missed, the callback is omitted. This pays off the new C2-20 setup without claiming Kabir reached a final design.
+
+- Screenplay commit: `80b9fe74f465c02be642273c19dfc80b60b5fa38`.
+- Added **62 tokens** to the full-attendance path under the committed parser tokenizer. Arithmetic route estimate: **50,095 / 50,156 / 50,283** shortest/representative/longest. Shortest remains **21,905 words** below 72,000. Not a fresh parser execution or measured runtime.
+
+---
+
+## C2-14 closing reflection knowledge-safety correction — 28 December 2026
+
+Removed unconditional named observations about Ajja's lake walk, Ajji's market choices and shopkeepers' familiarity from the closing reflection. Those details depended on specific scenes and could overstate what Candy knew if he missed them. Replaced them with a general reflection about residents' independent routines and work continuing beyond a conversation. Explicit choice and attendance-gated callbacks elsewhere in C2-14 remain intact.
+
+- Screenplay commit: `f7baf6bce1928d39a91e48652e4afbaf7ebd9b66`.
+- Net change: **−19 tokens** under the committed tokenizer. Arithmetic route estimate: **50,033 / 50,094 / 50,221** shortest/representative/longest. Shortest remains **21,967 words** below the 72,000-word floor. Not a fresh parser execution or measured runtime.
+
+---
+
+## C2-14 Nandini course callback and knowledge gate — 28 December 2026
+
+Replaced the unconditional closing statement that Nandini would keep thinking about her course with a neutral line about her making her own decisions. Added a C2-57-attendance-gated callback: if Candy took the family call, he remembers that Nandini was comparing the course with her actual available time and had not enrolled; he does not assume she has since decided. This preserves her autonomy and avoids claiming Candy knows about the course if he missed the call.
+
+- Screenplay commit: `05402268e2ba12a6983f89e06f25e3a1479452bc`.
+- Net common-prose delta: **66 tokens** under the committed parser tokenizer. Arithmetic route estimate: **50,052 / 50,113 / 50,240** shortest/representative/longest. Shortest remains **21,948 words** below the 72,000-word floor. Not a fresh parser execution or measured runtime.
+
+---
+
+## C2-14 Meera photo-essay closing callback — 28 December 2026
+
+Added a C2-61-attendance-gated closing reflection in C2-14. Candy may remember *Between showers* only if he visited Meera during the personal photo-essay scene; the title remains provisional and Meera's own, with no implied publication or promise to Candy. If C2-61 was missed, the paragraph is omitted.
+
+- Screenplay commit: `bbdd1b7c86e35ffab24f8285a2bae16779e8c8d4`.
+- Added **54 tokens** to the full-attendance path under the committed parser tokenizer. Arithmetic route estimate: **49,986 / 50,047 / 50,174** shortest/representative/longest. Shortest remains **22,014 words** below the 72,000-word floor. Not a fresh parser execution or measured runtime.
+
+---
+
+## Full first-meeting and missed-scene recovery audit — 28 December 2026
+
+Rechecked the first-meeting/recovery chain across the required scenes and the optional C2-41 route. The chains now remain self-contained: Meera can be introduced at C2-17, recovered at C2-59/C2-47/C2-28, and her home visit C2-61 is skipped until she is known; Kiran can be recovered in C2-20 after missed C2-44; Isha and Deepa have C2-60 recovery; Rohan and Tara have C2-26/C2-37 recovery; Kavitha/Sandeep's C2-45 introduction is not falsely assumed by the public note in C2-25. C2-41 now introduces Deepa/Kabir only if C2-42/C2-20 were missed.
+
+C2-47/C2-28 Meera recovery text explicitly uses the existing `met-meera` flag. No new flags or introductions were added. The audit found no further unsupported acquaintance or knowledge claims.
+
+---
+
+## C2-61 provisional-title knowledge gate — 28 December 2026
+
+Updated C2-61's cross-chapter continuity note after integrating *Between showers* as Meera's provisional working title. If Candy attended C2-61, a later reference may recall that title, while preserving its provisional status and Meera's authorship. If he missed C2-61, a later scene must not assume he saw the prints or knows the title. No Chapter Three screenplay work was started.
+
+---
+
+## C2-41 optional Shetty-route first-meeting recovery — 28 December 2026
+
+Added explicit first-meeting recovery for Deepa and Kabir to the optional Sunday-morning Shetty-home route. If C2-42 or C2-20 was missed, the unfamiliar resident introduces themself and the existing `met-deepa-shetty` / `met-kabir` flag plus first-meeting memory is set only for that person. Known residents do not repeat their introduction. This keeps the optional route self-contained without implying Candy attended either earlier scene.
+
+C2-41 remains optional and excluded from the normal-route word target. No new flag, cast, schedule, choice or system.
+
+---
+
+## Meera first-meeting recovery flag consistency — 28 December 2026
+
+Clarified the C2-47 and C2-28 Meera recovery text to name the existing `met-meera` flag and first-meeting memory explicitly, matching C2-17 and C2-59. No new flag or introduction was created. This is an authoring-clarity correction; the parser excludes the recovery blocks, so selected-route word totals do not change.
+
+---
+
+## C2-20 Kabir's unresolved bus-stop question — 28 December 2026
+
+Added a short child-led setup after Kabir asks whether his model needs a bus stop. He tests a blank card in two positions, discovers that the bus's turning space and a person's waiting space are separate questions, and leaves the placement undecided. Kiran asks a question but does not solve the model. This gives C2-41's optional Sunday-morning bus-stop scene a clearer progression from the mandatory Wednesday model beat without importing the optional scene into the normal route.
+
+- Screenplay commit: `eb732bb2aac6362de7228edb71185e2b1b5c0f08`.
+- Added **134 common tokens** under the committed parser tokenizer. Arithmetic route estimate: **49,932 / 49,993 / 50,120** shortest/representative/longest. Shortest remains **22,068 words** below the 72,000-word floor. Not a fresh parser execution or measured runtime.
+- No new choice, cast, location, schedule, flag, task or system.
+
+---
+
+## C2-61 Meera photo-essay editorial progression — 28 December 2026
+
+Selectively integrated the strongest distinct beat from the archived C2-63 continuation into the existing C2-61 home visit. Meera tests the bus-shelter print in two positions, recognises that it works as a visible pause rather than a conclusion, checks that the photographs were taken on different days, and writes *Between showers* as a provisional working title. The sequence remains her own and is not presented as a chronological record or a finished publication.
+
+C2-63 is now explicitly archived source material, not a separate Chapter Two encounter. Its sequencing/title beat is integrated; do not schedule a second Meera home visit without a new window and duplication review.
+
+- Screenplay commit: `d23aadfc1718558f4d64d372c1468cb571aa2073`.
+- Added **150 tokens** of common player-facing prose under the committed parser tokenizer. Arithmetic route estimate: **49,798 / 49,859 / 49,986** shortest/representative/longest. Shortest remains **22,202 words** below the 72,000-word floor. This is a tokenizer-based arithmetic update, not a fresh parser execution or measured runtime.
+
+---
+
+## C2-01 shared-character texture — 28 December 2026
+
+Added a short, presence-gated group moment for the route where Ananya, Meera and Devika are all already known to Candy and present. A gust catches Ananya's sketchbook; Meera steadies the page and Devika holds her folder down. Their brief joke gives the three a natural moment of familiarity before the shared-space discussion. It does not pre-empt C2-01's first actual conversation about the square, add a new decision, or assign Candy a role.
+
+- Screenplay commit: `f61abf0d1f6999c15335585361e0b0ffb4834cd3`.
+- Common prose adds **136 tokens** under the committed parser's exact Unicode tokenizer when the all-three-known/present condition is met. Arithmetic route estimate becomes **49,648 / 49,709 / 49,836** shortest/representative/longest, from the previous 49,512 / 49,573 / 49,700 baseline. Shortest remains **22,352 words** below the 72,000-word floor. This is a common-prose arithmetic delta, not a fresh parser run or measured runtime.
+- No new scene, choice, NPC, location, schedule, flag, task or system.
+
+---
+
+## C2-45 Kavitha's private field notebook — 28 December 2026
+
+Added a short, concrete personal beat after Kavitha adjusts the next day's biology lesson. She keeps a small notebook of pressed leaves and brief observations that predates her teaching career. Sandeep remembers helping her keep one leaf flat on the way home; their exchange gives the marriage a small shared memory without turning the scene romantic or changing its family boundaries. Kavitha explains that the notebook is personal, not a school register or a collection she must complete.
+
+This adds a facet beyond her classroom role while remaining distinct from Deepa's plant care and school-administration boundaries. It does not create a new hobby system, task, schedule, NPC, route flag or player choice.
+
+- Screenplay commit: `8b949bc6225523cf6f52b737f7841797668f93ef`.
+- The inserted common prose adds **273 tokens** under the committed parser's exact Unicode word-token pattern. The previous exact parser baseline was 49,239 / 49,300 / 49,427; arithmetic update is **49,512 / 49,573 / 49,700** shortest/representative/longest. This is a common-prose delta, not a fresh parser execution or measured runtime. Shortest remains **22,488 words** below the 72,000-word floor.
+- Exact-head CI and full parser execution remain pending.
+
+---
+
+## Recheck of remaining companion candidates — 28 December 2026
+
+Re-opened four previously deferred companion scenes against the current master screenplay and the latest main-branch schedule:
+
+- **C2-V04 — Rohan and Kabir's model conversation:** the child-led question about explaining the route is distinct in isolation, but its proposed Nayak-home window has no verified shared Rohan/Kabir presence. C2-20 already gives Kabir a Wednesday-evening model progression with Kiran; C2-41 is the separate Sunday-morning Deepa/Kabir alternative. Do not add Rohan by changing the schedule or move the scene into an unrelated visit.
+- **C2-N01 — Ananya and Devika's wording disagreement:** repeats the existing proposal/legibility exchange already carried by C2-01/C2-12 and Devika's C2-43 → C2-22 wording path. No additional mainline beat.
+- **C2-N03 — Kiran and Rohan on the green path:** the two residents do not share a verified Week Three path window. The scene also restates the square-use/observation boundary already represented by the mainline. Keep it as optional source material, not a scheduled encounter.
+- **C2-W05 — Rohan and Tara at the square:** their authored Saturday-evening locations differ (Rohan at Nayak home, Tara at the square); the other candidate evening does not provide a shared location either. Its different-hours observation repeats the existing trial thread.
+
+**Decision:** none can be promoted without creating an unsupported presence window or duplicating existing progression. The current master screenplay remains the source of truth. No screenplay change.
+
+---
+
+## Shetty and Nayak adult-household progression audit — 28 December 2026
+
+Reviewed the current full scenes for Kiran, Deepa, Kavitha and Sandeep against their later callbacks and each other's roles.
+
+- **Kiran — C2-44 / C2-20 / C2-21:** C2-44 establishes his professional evidence boundary through a separate site-plan/client example. C2-20 uses him in a different capacity: a parent asking questions while Kabir owns the model. C2-21 then applies the earlier boundary to one specific paving report, with a short recovery if C2-44 was missed. Kiran is not made the neighbourhood inspector or repair provider.
+- **Deepa — C2-42 / C2-60:** C2-42 grounds her school-administrator role in permission and careful handling of classroom work, while her plant offer remains conditional and creates no care duty. C2-60 later gives Isha a separate mother-daughter exchange: Deepa reports what she sees as a non-designer and leaves authorship and the final decision with Isha.
+- **Kavitha and Sandeep — C2-45 / C2-25:** C2-45 shows their independent work constraints and the way they check Tara's transport preference before promising a lift. Their written note is the same note later seen at C2-25; it records absence and availability, not approval, opposition or an exception from a rota.
+- The school/plant material in C2-42 and Kavitha's biology lesson in C2-45 have distinct functions: Deepa's school-office permission boundary versus Kavitha's classroom observation and teaching adjustment. Neither scene claims the children's drawings are a vote on the square.
+
+**Decision:** these scenes already contain distinct adult roles, household relationships and consequences. No extra dialogue was added. No scene, schedule, choice, flag or relationship gate changed.
+
+---
+
+## Mainline chronology and resident-availability audit — 28 December 2026
+
+Compared all 40 required screenplay entries and their date/period/location/cast notes against the current `main` schedule source, `src/world/daily-loop.ts` at main head `c9f2d021b12c2bac2d4a476654a45d1b0b026df0` (file blob `3c2251f3ca820b4c228ce4b013359fd44861afed`).
+
+The named-resident windows line up with the authored schedule: Ajja's Monday-morning home and Friday-afternoon lake windows; Ajji's Tuesday-afternoon market window; Basavaraj Tuesday morning; Ananya's Thursday market, Friday home and Tuesday home windows; Meera's Wednesday/Friday/Sunday morning green-path windows and Wednesday home evening; Devika's Tuesday/Thursday home evenings; Kiran's Monday/Friday evenings; Deepa's morning availability; Isha's Thursday afternoon and Saturday morning; Kabir's Wednesday evening; Kavitha/Sandeep Sunday morning; Rohan's Saturday/Thursday evenings; and Tara's Friday home and Saturday post-rehearsal square windows. Nikhil, Ramesh, Leela and Kavya are also present during the café, market and bakery periods used by their scenes.
+
+The two shared-square anchors remain aligned with the Saturday-afternoon availability of the eligible Ananya/Meera/Devika residents. The Sunday C2-28 morning/afternoon split does not hold a scene open across a period change. C2-62 is a family-at-home night coda: Ajja and Ajji are physically home and winding down, not presented as available for a free-roam visit or as being somewhere their schedule excludes.
+
+**Decision:** no schedule-window or chronology correction was warranted. This is a screenplay-to-schedule audit only; it does not authorise changing the schedule/system implementation or treating screenplay-only scenes as runtime-integrated. No screenplay changes.
+
+---
+
+## Seven-choice payoff and recovery-chain audit — 28 December 2026
+
+A second pass checked the seven major choices against their later callbacks and the relevant first-meeting/knowledge recovery paths. This was a continuity audit, not a prose-expansion pass.
+
+- **C2-01 → C2-12 → C2-14:** the opening choice is carried forward only when an eligible resident-led conversation actually occurred. A Candy-only opening or missed scene does not become resident knowledge; C2-12's four outcomes and the closing reflection remain distinct.
+- **C2-28 → C2-14:** the Sunday afternoon choice has four matched closing callbacks. The morning segment remains optional and does not gate the afternoon review.
+- **C2-43 → C2-22:** each of the four wording priorities has one corresponding written-note outcome. If C2-43 was missed, the notice remains independently understandable and does not invent a prior conversation with Devika.
+- **C2-47 → C2-14:** each of the four editorial choices has one matching memory. The passer-by image remains private; the permission possibility is not treated as consent or a promise to find the person.
+- **C2-58 → C2-26:** the four invitation memories map one-to-one to four short update lines. They do not imply that the group met, that an invitation was sent when it was left unsent, or that a recurring event exists.
+- **C2-60's C2-22 callback:** Isha refers to the noticeboard exchange only when Candy and Isha actually spoke. Merely reading the notice does not create shared knowledge.
+- **Meera's recovery chain:** C2-17, C2-59 and C2-47 provide successive public introductions; C2-61 is skipped while Meera remains unknown. Each recovery is self-contained and does not replay an introduction after the meeting flag exists.
+
+**Decision:** no contradictory choice/callback pairing or unsupported knowledge claim was found in these audited paths. No screenplay change was warranted. The selected-path duration target remains unmet; this audit does not certify runtime or full runtime integration. Chapter Two only; no systems or Chapter Three work.
+
+---
+
+## C2-16 / C2-52 / C2-54 / C2-56 town-texture audit — 28 December 2026
+
+Reviewed the full scenes after the earlier consolidation passes. They already contain four distinct kinds of lived town interaction, so no additional customer or passer-by material was added:
+
+- **C2-16 — Basavaraj:** two customers have different route constraints; Candy's own directions exercise gives him a personal learning moment; Basavaraj's work rhythm and optional receipt sketch keep the exchange grounded. Another route example would repeat the scene's point.
+- **C2-52 — Nikhil:** the window-table handover, the customer's tea-sweetness feedback and Nikhil's measured response establish hospitality through specific behaviour. The scene already shows him respecting quiet customers and not promising to remember unstated preferences. No further café customer exchange is needed.
+- **C2-54 — Kavya:** the small-batch decision, oven judgement and rain interruption form a complete bakery work sequence. Candy remains a customer; no shop-management task or promise is added.
+- **C2-56 — Ravi:** his recognition of Candy through the grandparents, the stockout exchange and the changing store layout establish familiarity without inventing a close childhood friendship or turning the visit into an errand.
+
+**Decision:** defer further expansion in these four scenes. This closes the current town-texture candidate pass, not the Chapter Two duration target. The selected-path count remains unverified at the current screenplay head and the approved lower target remains unmet. No screenplay, route, choice, cast, schedule, flag, task or system changed.
+
+---
+
+## C2-32 / C2-50 / C2-60 full-scene expansion audit — 28 December 2026
+
+A close read of three remaining household scenes found distinct player-facing progression already in place. No prose was added merely to increase the route count.
+
+- **C2-32 — The hour when nobody stops:** the temporary seat adjustment is a lived household interaction, not a miniature version of the public-square trial. Ajja and Ajji's remembered bus journey is an affectionate disagreement in which each remembers different practical details; their shared travel preferences and the radio exchange add present-day familiarity. It does not duplicate C2-62's newly added book memory, which concerns Candy's childhood habit and his present decision to unpack. Another general exchange about belonging or another travel memory would be repetitive.
+- **C2-50 — The list Ajji already knows:** Ajji's market judgement is expressed through concrete choices about quantity, freshness, price and what the household can use. Ramesh and Leela have distinct vendor interactions, and the scene gives Ajji an independent outing rather than assigning Candy an errand. More customer exchanges or another explanation of her practical judgement would dilute the existing progression.
+- **C2-60 — A page that belongs to her:** Isha's personal rain-composition assignment is distinct from her prototype in C2-49 and the actual public notice in C2-22. Deepa's response offers observation without taking authorship; Candy's four responses do not decide the submission; Isha's exchange with Tara gives the friendship a small, natural callback. The scrap-sheet revision and her decision to leave it unresolved provide a complete creative beat. Another explanation of design ownership or visual hierarchy would repeat it.
+
+**Decision:** defer further expansion in these three scenes. This is a scope/duplication decision, not a claim that Chapter Two has met its approved duration. The selected-path word target remains unmet and exact-head parser/CI verification remains pending. Continue to the next candidate only where a genuinely missing interaction or character progression can be identified. No screenplay, choice, route gate, cast, location, schedule, flag, task or system changed.
+
+---
+
 # Chapter Two — Mainline Expansion (First Draft)
+
+## C2-62 — Family memory as a small progression beat (28 December 2026)
+
+The family midpoint now connects Candy's present act of putting a book in the drawer to an ordinary childhood habit Ajji and Ajja remember: he used to bring a book on visits, leave it packed until the final evening, and tell Ajja the ending on the way home. This adds a specific shared memory rather than another abstract reassurance about belonging. It does not imply that Candy has decided to extend his stay, and it does not change the grandparents' independent routines. No new choice or runtime contract.
+
+---
 
 ## Consolidation status — 27 December 2026
 
@@ -1503,3 +2113,457 @@ The scene ends with Kabir deciding what he wants to build next, not with an adul
 ## Current master-script selected-path reference — 28 December 2026
 
 This document remains source material; `docs/CHAPTER-2-SCRIPT.md` is the current master screenplay. The latest parser of the master script returns 40,710 shortest / 41,016 representative / 41,252 longest words across all 39 designated mainline units, selecting one non-menu dialogue variation from each of 28 variation blocks, one option at each of seven major choices and one attended callback per state. It excludes optional scenes, first-meeting recoveries, author notes and everyday-activity outcomes. The count is a full scheduled-mainline selected path, not measured playtime or a guarantee of a normal route. Do not treat the older 45,849 full-section inventory in this draft as a player-facing route count.
+
+
+## Current master-script route-count checkpoint — 28 December 2026
+
+The older 40,710 / 41,016 / 41,252 figures in this planning document are superseded by the reproducible parser on the current master screenplay. Exact-head Verify #2614 reported **54,793 shortest / 54,831 representative / 54,916 longest** player-facing words under full-attendance/full-cast selected-path assumptions, including the C2-37 Tara and C2-24 child-led square expansions. These are not typical-playthrough totals or measured runtime. The shortest route remains 17,207 words below the 72,000-word lower target. The later C2-54 Kavya craft expansion is not yet included; Verify #2619 is pending on screenplay commit `dc3ba7732e9d9946c4c355a708eff513c6243d88`.
+
+
+## Current master-script route-count checkpoint — 28 December 2026 (after C2-48 consolidation)
+
+The earlier checkpoint above is superseded by a fresh selected-path recount against the current master screenplay. The current totals are **55,375 shortest / 55,413 representative / 55,498 longest words** across 40 required mainline entries and seven major choices. C2-28 afternoon only is counted; C2-41 and C2-63, first-meeting recoveries, author/continuity notes and everyday-activity outcomes are excluded. The count includes the C2-62 family midpoint and the consolidated C2-48 rehearsal scene.
+
+This assumes full attendance and full cast availability at C2-01/C2-12. It is a selected-path script estimate, not a mandatory/typical route or measured runtime. The 72,000-word minimum remains 16,625 words above the shortest path. No five-to-six-hour duration claim is supported.
+
+
+## Chapter Two continuity and choice-payoff pass — 28 December 2026
+
+The full screenplay audit added conditional first-meeting recovery to C2-20 (Kabir, plus Kiran if C2-44 was missed), C2-42 (Deepa), C2-44 (Kiran) and C2-45 (the unfamiliar Nayak parent or parents). Existing acquaintance records are reused; no new route flag or romance route is created. The route parser excludes the full conditional recovery paragraphs from its selected-path estimate.
+
+Choice payoff was strengthened without adding prompts: C2-43's selected wording emphasis carries into C2-22; C2-28's selected Sunday-review outcome carries into C2-14; C2-47's selected third-print outcome carries into C2-14. Each callback is selected by the matching choice index and is omitted if the originating scene was missed. The seven major choices remain the Chapter Two limit.
+
+C2-48 was consolidated to remove repeated rehearsal explanation while preserving Tara's independent decision and C2-37 payoff. C2-42 received no further story expansion; only its missed-first-meeting recovery was added. No new NPC, location, schedule, task, system or Candy responsibility was introduced.
+
+
+## Verified route-count checkpoint after continuity audit — 28 December 2026
+
+The current route counter passed Verify game run **#2681** on screenplay/parser commit `2f4a831ea95f8ed1fd7352cd915cd1b4f8c7523e`. Exact selected-path output: **55,461 shortest / 55,516 representative / 55,600 longest** across 40 required mainline entries and seven major choices. This includes the C2-62 midpoint, consolidated C2-48, and attended-only C2-28/C2-43/C2-47 callbacks. It excludes C2-41/C2-63, full first-meeting recovery paragraphs, author/continuity notes and everyday-activity outcomes. Full attendance/full cast are assumed; the shortest path is 16,539 words below the 72,000-word lower target. This is not measured playtime.
+
+
+## Kabir first-meeting distinction — 28 December 2026
+
+C2-07 / `c2-kabir-bridge` is not Kabir's first meeting; it is a later optional week-three callback. If the earlier Saturday-afternoon first meeting is missed, required C2-20 supplies the introduction. The optional C2-07 callback must not suppress C2-12's Saturday 27 June afternoon review.
+
+
+## C2-60 household progression — 28 December 2026
+
+Deepa is scheduled at Shetty home on Saturday morning with Isha. C2-60 now includes a brief mother-daughter exchange in which Deepa gives a non-designer first impression of Isha's independent coursework and leaves the final decision to Isha. The unnamed classmate preview message was replaced by this existing household relationship. C2-60 also supplies Deepa's first-meeting recovery if C2-42 was missed, using the existing `met-deepa-shetty` memory. No new NPC, choice, flag, deadline or academic outcome was added.
+
+
+## Chapter Two continuity and local-voice pass — 28 December 2026
+
+- Corrected the C2-46 scene-index label and C2-51 continuity note: C2-46 is Ananya's client-room follow-up and personal exchange with Candy, not a shared-square drawing or resident-trial scene. The chronological progression is C2-51 to C2-46.
+- Grounded Deepa's established school-administrator role in C2-42. The student drawings originate in a teacher-led classroom exercise and reach her through the school office; she checks permission before any use outside class. The drawings remain prompts for questions, not a public survey or vote.
+- Added a light, situational Kannada-English code-switching pass across the fourteen-day chapter in line with the current voice guide. Phrases are character-specific and conversational, not a fixed quota or repeated catchphrase.
+- C2-60 now includes a brief message between Isha and Tara about their separate creative work. It shows their existing friendship without making them collaborators, adding a shared project or introducing romance. Isha retains ownership of her coursework.
+- The seven major choices and existing route/presence/knowledge gates remain unchanged. No new NPC, location, schedule, task, system, persistent route flag or Candy responsibility was added.
+
+
+## Latest Chapter Two selected-path recount — 28 December 2026
+
+Verify game run **#2770** passed on PR head `cb858ee2083dc9a4aab7bdcedbdece762091ad8e`: story/relationship validation, **703/703 tests**, TypeScript and Vite production build passed. The corrected route counter reports **55,757 shortest / 55,811 representative / 55,918 longest player-facing words** across 40 required mainline entries and seven major choices. A separate hand-written recount independently matched all three totals. The counter jointly matches C2-01/C2-12, C2-12/C2-14, C2-28/C2-14, C2-43/C2-22, C2-47/C2-14 and C2-58/C2-26 choice/callback paths; C2-60 is independent. It assumes all three eligible residents are known/present at C2-01/C2-12, so Ananya leads both, and includes one C2-57 prologue-motivation callback when its flag exists. It excludes C2-04/C2-13/C2-41/C2-63, C2-28 morning, the C2-12 author-facing household-memory catalogue, first-meeting recovery alternatives, author/continuity notes and non-player-facing branch labels. The parser audit confirms **14 first-meeting recovery blocks / 795 author-only words** and **one household-memory catalogue / 40 author-only words** excluded. The representative figure is the lower median-length branch per matched choice group, not a typical route. The shortest path remains **16,243 words below** the 72,000-word minimum.
+
+The raw screenplay file contains **82,478 words across 42 top-level C2 sections**, including all branches, optional material and author-facing text; it is not a route count. The latest narrative pass corrected C2-46's client-room continuity, grounded Deepa's school-administrator role in C2-42, added situational Kannada-English code-switching across the chapter, and showed Isha and Tara's established friendship in C2-60. The seven major choices, existing route gates and resident ownership remain unchanged. Chapter Two is still the only active chapter; do not start Chapter Three.
+
+
+## Current selected-path recount and editorial batch — 28 December 2026
+
+Verify game **#2943 passed** on screenplay commit `47808a7d1569e791ea1b930387e690ed910d776e`: story/relationship validation passed, **732/732 tests passed**, TypeScript checking and Vite production build succeeded. The route parser reports **52,859 shortest / 52,920 representative / 53,047 longest** player-facing words across 40 required entries and seven major choices. It excludes 15 first-meeting recovery blocks / 866 author-only words, one household-memory catalogue / 40 words and the C2-22 presence fallback / 340 words; optional C2-41/C2-63 and author/continuity material are not in the selected route. Full-attendance/full-cast assumptions apply; the representative figure is the lower median branch per matched choice group. This is a selected-path text estimate, not a typical playthrough or measured runtime. At 240 WPM the shortest estimate is about **3 h 40 min**, still **19,141 words below** the 72,000-word lower target. The 5–6-hour target remains unmet.
+
+The verified editorial batch removed **3,810 characters** of repeated narration/explanation across C2-29 (1,047), C2-25 (1,240), C2-46 (729) and C2-52 (794), preserving each scene's distinct action and character progression. C2-63 is now correctly unscheduled: every remaining Monday/Wednesday/Friday Meera-home evening is occupied by a required mainline scene. It remains optional, screenplay-only and excluded from the route count.
+
+The subsequent C2-63 no-slot correction is on screenplay commit `1f8bad82388f56cb712ba92d4bf13b42f6ee4941` and route-matrix commit `7f918f0da0ff5226e1834985de406c942a63b545`. Verify game **#2947** is running on the later handoff head `a566813002593e05f4a5a6d55d14854ebb39c05c`; do not claim that latest exact-head pass until it completes. The route count above is from #2943 before the optional-only C2-63 schedule wording correction; that correction is excluded from route totals.
+
+
+## Chronological editorial checkpoint — 28 December 2026
+
+- C2-23 and C2-24 received a 2,340-character repetition/continuity polish. Preserved the rainy route observation and drainage uncertainty; the children's game, disagreement and smaller child's walking-pace participation. No route structure, choices, cast, schedules, flags or systems changed.
+- Six-scene repetition consolidation total is now **6,150 characters** (C2-29, C2-25, C2-46, C2-52, C2-23 and C2-24). Latest screenplay commit: `f1cdd8d9e06c22479b97ede677f4b300f5afef85`. Exact-head verification and route recount pending.
+
+
+## Chronological editorial checkpoint — C2-26 — 28 December 2026
+
+- C2-26 tightened by 994 characters, consolidating repeated hosting/routine reflections while preserving Rohan's route callbacks, the shared game beats, Candy's mobile-game reflection and the low-pressure invitation.
+- Seven-scene repetition consolidation total: **7,144 characters**. Latest screenplay commit: `4816d6abf2121f82cec4d2015d71a338ef35da53`; exact-head verification and route recount pending.
+
+
+## Chronological editorial checkpoint — C2-36 / C2-37 — 28 December 2026
+
+- C2-36 tightened by 1,641 characters, retaining Candy's lived sit/stand/bag test and his boundary against becoming the trial's reporter.
+- C2-37 tightened by 650 characters, retaining Tara's specific rehearsal experiment, both C2-48 callback paths, and her ownership of the next rehearsal.
+- Nine-scene repetition consolidation total: **9,435 characters**. Latest screenplay commit: `5cce8343d96d027f8126507f2e37eafbe029c5c8`; exact-head verification and route recount pending.
+
+
+## Latest route-bearing verification — 28 December 2026
+
+- Verify game **#2962 passed** on commit `ebf2bee28fee0b5dbecc5db9e26ce1da5d23ede6`, including screenplay head `e9b188236c4b956740addaaf0622f4608d27cd54`: **736/736 tests**, story/relationship validation, TypeScript and Vite build passed.
+- Route parser: **51,823 / 51,884 / 52,011** shortest/representative/longest across 40 required entries and seven major choices. Excludes 15 first-meeting recovery blocks / 866 words, one household-memory catalogue / 40 words, C2-22 presence fallback / 340 words, optional C2-41/C2-63 and author/continuity material. Selected-path estimate, not measured playtime. Shortest remains 20,177 words below the 72,000-word lower target.
+- Eleven-scene repetition consolidation: **12,117 characters**. Chapter Three remains untouched.
+
+
+## Next mainline expansion phase — after C2-14 closing audit — 28 December 2026
+
+The C2-14 close has now received a repetition/continuity pass. The next task is not to inflate every scene uniformly. The current verified selected-path baseline before the C2-14 trim was 51,823 / 51,884 / 52,011 words; the 72,000-word shortest-path floor remains unmet. Recount after the new edit before treating any number as current.
+
+### Expansion principles
+
+- Add only player-facing material that changes a relationship, reveals a new facet of an established character, advances an existing independent arc, or gives a meaningful lived experience of the town.
+- Prefer new action and interaction over additional narrator summaries. Do not repeat the shared-square debate, the same professional-boundary explanation, or the same "not a finished decision" caveat.
+- Keep the existing 40 required screenplay entries, seven major choices, scene windows, acquaintance/presence gates and callback rules intact unless a continuity audit proves a correction is necessary.
+- Do not add NPCs, locations, schedule periods, tasks, chores, systems, new romance routes or new major choices to solve the length gap. Optional C2-41/C2-63 remain excluded from the shortest-route target.
+- For each expanded scene, make the new material survive the shortest selected path. Do not count mutually exclusive alternatives twice or rely on optional attendance to reach the target.
+- Keep route branches comparably substantial where possible; a long preferred branch must not conceal a much shorter valid branch.
+- Keep all adult-romance content within already established adult routes and their approved chronology. Chapter Two's current Deepa/Kavitha scenes remain non-romantic; no intimacy is to be inserted into household/family scenes.
+
+### Candidate expansion order
+
+1. **C2-48 / C2-37 — Tara's rehearsal arc:** add a distinct practical rehearsal problem and a clearer emotional progression from private perfectionism to asking the group one useful question. Do not repeat the existing two-recording discussion or decide the group's final arrangement for them.
+2. **C2-53 — Devika outside work:** deepen her personal evening and dry humour through a new, concrete interaction that is not another legal-boundary explanation. Keep Candy a guest, not a confidant-by-default, adviser or caretaker.
+3. **C2-59 / C2-61 — Meera's three separate work modes:** clarify the difference between commissioned work, shared-space documentation and her personal photo essay through distinct actions, not another consent lecture or repeated client-scope explanation. Preserve her ownership of the photographs and the right to leave the essay unfinished.
+4. **C2-51 / C2-46 — Ananya's design progression:** add a concrete client-use test or consequence that moves beyond the already established chair/route/lamp diagnosis. Keep her family responsibilities and professional boundaries present without turning Candy into a client or assistant.
+5. **C2-26 / C2-58 — Rohan's friendship:** enrich the shared activity with a specific reciprocal moment and show his independent interests without creating a recurring game-night obligation or a new group event.
+6. **C2-55 / C2-62 / C2-32 — Ajja, Ajji and family life:** add ordinary, character-specific moments that show their lives continuing independently; avoid turning Ajja into a source of polished maxims or repeating the existing travel-memory and gravity exchanges.
+7. **C2-42 / C2-45 / C2-60 — Shetty and Nayak household depth:** use Deepa's school-administrator perspective, Kavitha's teaching and Sandeep's work only where a fresh, concrete detail advances their own lives. Keep Isha and Tara friendship-only and Kabir age-appropriate.
+8. **C2-16 / C2-52 / C2-54 / C2-56 — town texture:** add distinct lived encounters only where a scene currently needs a missing interaction; do not add more generic customer exchanges or repeat shopkeeper hospitality.
+
+This is an editorial sequence, not a word quota per scene. Each candidate must pass a duplication check against the full master screenplay before prose is added. Recount the shortest route after each coherent batch. If the shortest path remains below target, continue only where a real character/story gap remains; never pad to a number.
+
+### Immediate next scene
+
+C2-48 was compared line by line with C2-37. Both already use the longer/shorter transition test and Tara's decision to stop revising alone; adding another private rehearsal explanation would repeat the established progression. Defer C2-48 unless a genuinely new group or personal beat is found.
+
+C2-53 is the first expansion in this phase. A short personal-reading beat has been added after Devika closes her work for the night. It is intentionally modest: the next expansion should add a different kind of interaction, not another explanation of her professional boundaries. Continue with C2-59/C2-61 and C2-51/C2-46 only after checking their current full text for duplication. No Chapter Three or systems work begins during this phase.
+
+
+### Completed expansion beats in this phase
+
+- **C2-53:** Added Devika's paperback/reading exchange after she closes the client work. It gives her a private evening detail and dry humour without repeating the legal-boundary material.
+- **C2-26:** Added Rohan's brief exploration of a slower solo game he already owns. The beat shows his independent taste and comfort with optional discovery, distinct from the shared group-game rounds and hosting thread.
+
+Both additions are player-facing mainline prose and are intended to count on the selected path. Their exact parser contribution is pending; do not estimate it from raw word counts.
+
+- **C2-48:** Added a short personal music beat after Tara frames her rehearsal question. It shows why she enjoys playing with the group and gives the scene a positive note distinct from C2-37's later report of what the group actually tested. The transition mechanics and next-rehearsal ownership remain unchanged.
+
+
+## Updated route-length checkpoint after first expansion beats — 28 December 2026
+
+The last verified parser baseline was 51,823 / 51,884 / 52,011. C2-14, C2-53, C2-26 and C2-48 then received common-prose edits only; no branch selection or route gate changed. Applying the parser's exact Unicode token pattern to those text deltas gives **52,581 shortest / 52,642 representative / 52,769 longest**, a net increase of 758 words. At 240 WPM, the shortest estimate is about 3 h 39 min, still 19,419 words below the 72,000-word lower target. This is an arithmetic update from the verified baseline, not a full exact-head workflow run or measured runtime.
+
+
+## Second expansion audit — Meera and Ananya work scenes — 28 December 2026
+
+A full-scene comparison was completed for C2-59, C2-61, C2-51 and C2-46 before adding more prose.
+
+- **C2-59 — Meera's commissioned work:** already has a concrete client scope change, Meera's written separation of the agreed delivery from the extra request, the client's acceptance, and her distinction between commissioned work and personal photographs. A further explanation of scope, estimates, editing time or the personal essay would repeat material already present. No expansion added.
+- **C2-61 — Meera's personal monsoon essay:** already establishes the project as self-directed, develops the sequence through the road, shelter, shutters and drying chairs, uses the gap as a deliberate pause, and leaves the title and final selection open. Further talk about not needing a client, not forcing a finished project, or keeping the photographs private would repeat the scene's existing beats. No expansion added.
+- **C2-51 — Ananya's client brief:** already moves from the client's vague description to specific use-pattern questions, sample-card uncertainty, the chair route and the decision to observe the room at the family's actual busy hour. A second explanation of diagnosing a room or avoiding unnecessary purchases would repeat the established point. No expansion added.
+- **C2-46 — Ananya's client follow-through and personal exchange:** already shows the client's independent chair adjustment, the remaining lighting question, Ananya's refusal to declare the project finished, and a separate conversation about Candy's own room. Another furniture test or another explanation of client ownership would duplicate the existing progression. No expansion added.
+
+This is a deliberate **defer**, not a claim that the four scenes are complete in every editorial respect. They currently contain enough distinct action and character progression that the next words should not be added there merely to increase the route count. The next candidate must contribute a new relationship beat, personal choice or lived interaction not already represented in these scenes. No branch, route, choice, schedule, flag, cast member or system changed in this audit.
+
+
+## C2-46 — Ananya's family life enters the room — 28 December 2026
+
+After the full-scene audit, C2-46 received one distinct domestic beat rather than another client-design explanation. During the existing phone call, one of Ananya's children asks about the paper-bridge school project. Ananya tells them to leave it where it is until she gets home, jokes that yesterday it was a waterfall and today it has become structural engineering, and ends the call. This uses the already established children's science-model thread without naming or adding a character.
+
+The beat gives Ananya a glimpse of her family life in the middle of a professional visit and lets her humour appear outside client work. It does not turn Candy into a helper, introduce a romantic milestone, add a choice or flag, or change her household schedule. The scene's client outcome and personal-room exchange remain intact.
+
+Screenplay commit: `c5724f8a8d74785e01ff26d33332f8f97bd89ce6`. Exact-head parser and CI verification are pending; no updated route count is claimed.
+
+
+## C2-29 — Candy's own evening — 28 December 2026
+
+C2-29 now continues briefly after Candy leaves the square. At home he opens his laptop to look up a question about low-light phone cameras, follows the explanation into sensor size, exposure and image processing, then realises more time has passed than he intended. The beat reflects the established Candy canon: technology/science curiosity, computer use and the tendency to follow an interesting question without turning it into a task or productivity goal.
+
+This is a new player-facing character beat, not another square observation. It gives Candy a small piece of ordinary life alongside the residents' arcs and makes his later C2-46 remark about moving his laptop between desk and bed feel more grounded. No new activity system, task, flag, schedule or choice is introduced.
+
+Screenplay commit: `d586f45d9fe455ea6e0788818d88575a8818100a`. The addition is +114 parser-token words. Combined with the C2-46 Ananya family beat (+81), the arithmetic selected-path estimate from the previous +758 baseline becomes **52,776 / 52,837 / 52,964** shortest/representative/longest. This is not a fresh parser run or measured runtime; exact-head verification remains pending.
+
+
+## C2-46 attendance-gate correction — 28 December 2026
+
+A full continuity check found that the C2-14 closing prose already phrased the client-room memory conditionally, but the screenplay did not explicitly label it as an attendance-gated callback. Added an author-facing gate immediately above the callback paragraph and updated the route-count script to exclude the gate text while retaining the callback in the full-attendance route. This preserves the existing C2-46 → C2-14 memory only for players who attended the client-room follow-up.
+
+The route matrix now also records C2-46's brief offscreen family call about one child's school model, in addition to the client-room follow-through and Candy's personal-room exchange. The client-room arc remains distinct from the shared-square design work in C2-19. No new character, choice, flag, schedule, task, system or romance milestone was added.
+
+
+## C2-29 cast/location note — 28 December 2026
+
+The square observation remains Candy-only; Ajji appears in the return-home coda at the grandparents' home. The screenplay metadata and route matrix now make that distinction explicit. A test guards the two-part cast/location description.
+
+
+## C2-16 editorial pass — 28 December 2026
+
+Basavaraj's Tuesday-morning scene was consolidated to avoid repeatedly explaining that route choice depends on the passenger's actual needs. Both customer examples remain because they show different constraints; Candy's own directions exercise and the optional receipt sketch remain the scene's personal progression. No route gate or destination dependency was added. Exact-head verification and route recount are pending.
+
+
+## C2-20 editorial consolidation — 28 December 2026
+
+C2-20 was tightened by removing repeated demonstrations of the same bus-turn problem and repeated explanations of the open patch. The scene still has a clear child-led progression: test the bend, consider the pedestrian, protect both uses, distinguish a deliberately blank space from an unfinished road, and leave a possible building unattached. Kiran remains a question-asking adult, not a co-designer. No route or runtime contract changed. Exact-head verification and route recount are pending.
+
+
+## C2-26 final transition trim — 28 December 2026
+
+Removed a back-to-back duplicate saying the evening would not become another group-night plan. The preceding sentence already establishes that boundary. The personal solo-game beat and Candy's gaming reflection remain intact. No runtime contract changed; exact-head verification and route recount are pending.
+
+
+## C2-22 notice-design consolidation — 28 December 2026
+
+The Isha-present route was tightened by removing repeated explanations of the notice's legibility and undecided contact route. The scene retains a concrete sequence: diagnose from the reader's position, identify the route line and blank contact box, revise the page, compare two print sizes and choose the larger version for the trial. Isha's authorship and the Candy-only fallback remain intact. No new public communication process or duty is implied. Exact-head verification and route recount remain pending.
+
+
+## C2-55 lake-walk consolidation — 28 December 2026
+
+C2-55 was tightened to reduce repeated explanations of Ajja's casual familiarity with other walkers and his independence from scheduled companionship. The scene retains the woman he knows through repeated encounters, their natural conversation, the uneven-path observation boundary, the bird/water pause and Candy's optional companionship. No new obligation, recurring meeting or route gate was added. Exact-head verification and route recount remain pending.
+
+
+## C2-49 / C2-22 design progression — 28 December 2026
+
+C2-49 was tightened to establish Isha's prototype thinking without duplicating C2-22's later real-notice test. It retains the three information blocks, the *Still being decided* hierarchy experiment, her ownership boundary, Candy's unprimed-reader feedback and the doorway test. C2-22 remains the practical application using the residents' actual wording. No design assignment or public-notice authority is created. Exact-head verification and route recount remain pending.
+
+
+## C2-44 — Kiran's professional boundary consolidation — 28 December 2026
+
+C2-44 was compared with its later payoff in C2-21. The original scene repeatedly explained that an observation is not an inspection, that a photograph cannot establish a cause, and that a neighbour must not become an informal inspector. The revision removes those repeated formulations while keeping the distinct actions and progression: Kiran's site-plan example, the water-direction arrow, the client's repeated request for reassurance, his deletion of an unsupported “probably” answer, the precise reply he sends, and Candy's own boundary about not having observed anything confidently at the square. C2-21 remains the later applied example involving the paving concern. No new route or responsibility was introduced.
+
+
+## C2-19 — Ananya's two-view drawing and lived-use test — 28 December 2026
+
+C2-19 was consolidated after a full read. The earlier version explained several times that a drawing cannot settle a real-use question and that the trial should not be staged. The revised scene retains the actual progression: Ananya's lived-in family table and shifting weekend plan; the two approach views and their different first impressions; her stated preference and shade trade-off; a distinct client-room analogy; the tracing-paper movement test; the two practical questions; and her instruction not to ask residents to repeat movements for the drawing. Her recommendation remains clearly hers, the residents retain the decision, and Candy is not made its courier or defender. The absent/unknown Ananya fallback remains intact. No new route or responsibility was added.
+
+
+## C2-61 — Meera's personal photo essay consolidation — 28 December 2026
+
+The second expansion audit found C2-61's personal project progression already distinct from the shared-square record and freelance work. A later close read identified repeated sequence reshuffling and repeated assurances that the project had no client, deadline or public obligation. Removed 866 characters while preserving the actual progression: the town-after-rain subject, the different kinds of waiting in two prints, the loose sequence, a photograph deliberately kept aside, the non-chronological/no-causation boundary, Candy's observation that a gap can be intentional, and Meera's decision to keep looking without promising a finished product. Meera retains authorship; Candy does not choose the images, title or sequence. No new route or responsibility.
+
+
+## Exact selected-path recount and companion-candidate audit — 28 December 2026
+
+The repository's committed `scripts/count-chapter-two-route.mjs` was executed against the exact current master screenplay at branch head `454957d21cb41a22c33c985a9c54394478bad4a6`. The parser blob was `1a0c98f28079fd69c97838475079480ca1067690`; the screenplay blob was `7de9b46a4c8c487ea4b6e72009f8a28559fedfb3`.
+
+- **49,239 shortest / 49,300 representative / 49,427 longest** player-facing words across 40 required screenplay entries and seven major choices.
+- The shortest path is **22,761 words below** the 72,000-word lower target (about 3 h 25 min at 240 WPM). This is a selected-path screenplay estimate under full-attendance/full-cast assumptions, not measured runtime or proof of runtime integration.
+- The parser selects matched branches and callbacks for C2-01/C2-12, C2-28/C2-14, C2-43/C2-22, C2-47/C2-14 and C2-58/C2-26; it selects one branch at C2-60. It assumes Ananya is the lead at C2-01/C2-12, all 40 required scenes are attended, and the C2-22 Isha-present route is used. It excludes 15 first-meeting recovery blocks / 865 words, one C2-12 household-memory catalogue / 40 words, the C2-22 Candy-only fallback / 340 words, optional C2-04/C2-13/C2-41/C2-63, C2-28 morning, and author/continuity text.
+- The older arithmetic estimates are superseded. No GitHub Actions run is associated with the screenplay head for push or pull_request; no CI/build/test claim is made for this recount.
+
+A companion-material audit found no candidate safe to promote as a new mandatory encounter without repeating existing beats or inventing a schedule/route dependency:
+
+- **C2-M01–M05:** retain the recorded dispositions. M01 lacks a valid five-resident window and overlaps C2-28/C2-14; M02/M03 repeat C2-29/C2-28; M04 repeats C2-22/Devika's wording; M05 adds an ungrounded exception procedure.
+- **C2-W01–W05 (eighth-pass):** W01 repeats the rain/route and professional-boundary material in C2-23/C2-21; W02 repeats the bench adjustment and close in C2-28/C2-14; W03 repeats Deepa/Ajji planting material in C2-42/C2-04; W04 repeats Devika's agreement/work-boundary material in C2-43/C2-53; W05 has no established shared Rohan/Tara window and restates the different-hours square premise.
+- **C2-N01–N05 (ninth-pass):** N01 duplicates the notice wording arc; N02 is already selectively represented by the C2-49/C2-47 design connection; N03 has no confirmed Kiran/Rohan shared window; N04 duplicates the optional C2-41 Deepa/Kabir model conversation; N05 duplicates C2-32's household disagreement.
+- **C2-V01–V05 (seventh-pass):** V01 repeats the square-use progression; V02 repeats Isha's notice/design progression; V03 repeats the observation/commitment boundary; V04 overlaps Kabir's model and Rohan's existing arc; V05 repeats the C2-12/C2-14 closing reflection.
+
+The full reread of C2-15, C2-17, C2-37 and C2-53 also found their existing character progression distinct and sufficient for their current purpose; no prose was added. This closes the current companion-candidate audit, not the duration target. Continue searching for genuinely new character decisions, relationships or consequences rather than promoting duplicate material or padding scenes.
+
+
+## Three-week chronology map reconciliation — 29 December 2026
+
+Superseded 29 December chronology note: C2-57 is Tuesday 23 June and the V1 chapter closes after Sunday 28 June, with C2-14 on Monday 29 June. The scene itself was correct; the map was not. There is no C2-57/C2-67 collision: C2-67 remains Sunday 21 June evening for Lake Lights Evening.
+
+The current map includes C2-65 (20 June morning), C2-67 (21 June evening), all remaining C2-64 and C2-66 through C2-84 entries within the two-week window, C2-57 on 23 June evening, and C2-14 after C2-84 on 29 June. The obsolete C2-14 first-draft outline is explicitly labelled historical and superseded. The old 16-scene expansion paragraph now points to the current 61-entry screenplay and distinguishes screenplay content from runtime triggers.
+
+Added regression coverage: Chapter Two playable-order map matches the full three-week screenplay chronology. The exact committed route-counter source was executed in isolated V8 against screenplay blob 895ce096ad84ffd39c3c50aa0736bcdcd02b97a5 and parser blob 4d1823751fe5b95c40c0681098b1a6af5009aa7e: 72,233 shortest / 72,284 representative / 72,435 longest across 61 required entries and seven major choices. This is a full-attendance/full-cast selected-path editorial estimate, not measured playtime or proof of runtime integration. Exclusions: 24 first-meeting recovery blocks / 1,393 words, one household-memory catalogue / 40 words, and the C2-22 Candy-only fallback / 340 words; optional C2-04/C2-13/C2-41/C2-63, C2-28 morning and author/continuity text are excluded.
+
+The new regression test has been added but the Node test runner, story/relationship validation, TypeScript check, Vite build and GitHub Actions have not been run on the current head. No timed playthrough is claimed. Chapter Two only; no runtime/system changes, Chapter Three, Mira systems review, merge/rebase or APK work.
+
+
+## C2-57 date-relative dialogue correction — 29 December 2026
+
+After reconciling the playable-order map, a second stale detail became visible: Nandini's line still said Candy had been there "nearly two weeks", although C2-57 is Tuesday 30 June and the chapter begins Monday 15 June. Changed it to "just over two weeks" and added a regression assertion. Exact-source route parser rerun against screenplay blob 56dbd3837809f14bca5ebc06e003455518d99f6e and parser blob 4d1823751fe5b95c40c0681098b1a6af5009aa7e: **72,234 shortest / 72,285 representative / 72,436 longest**. The one-word increase is the only player-facing route-count delta from the previous exact-source run. Isolated V8 execution only; Node tests, story validation, typecheck, build, CI and timed playthrough remain unrun.
+
+
+## Third-week schedule and priority reconciliation — 29 December 2026
+
+A follow-up audit against the live Chapter Two character-event windows found several third-week screenplay scenes assigned to occupied or unavailable periods. The screenplay now respects the established schedules and priorities:
+- C2-69 is Tuesday 30 June night at Nayak home, after Tara's Tuesday-evening café window and outside her Monday/Wednesday/Thursday-afternoon Chapter Two message windows. C2-57 remains Tuesday evening, so the two do not collide.
+- C2-83 is Wednesday 24 June evening at Meera's home, within her Monday/Wednesday/Friday-evening home window. It is gated on the existing `met-meera` and `c2-meera-photo-essay-complete` flags; if the first-meeting/photo-essay event is pending, that event takes priority and C2-83 plus its closing callback are omitted.
+- C2-68 remains Saturday 27 June afternoon, after Isha's existing Saturday-morning print-test window; its first-meeting recovery is retained.
+- C2-75 is scheduled Monday 22 June morning, clear of Ajja's Thursday-morning home event. C2-82 is scheduled Sunday 28 June night, after Ajji's existing Sunday-evening home event.
+- C2-80 moves to Monday 29 June evening, within Kiran's Monday/Wednesday/Friday home window, and is available only after the existing `c2-kiran-repair-complete` event. If that higher-priority event remains pending, it runs first and C2-80 plus its closing callback are omitted.
+- C2-64 moves to Wednesday 1 July night; C2-72 moves to Thursday 2 July evening; C2-77 remains Thursday afternoon; C2-81 and C2-78 remain Friday morning/afternoon; C2-70/C2-68/C2-73 occupy Saturday morning/afternoon/evening; C2-79/C2-71/C2-82 occupy Sunday morning/afternoon/night.
+
+The route-counter author-note filter now excludes every `**Continuity...:**` heading, including the newly used `Continuity and availability` label. Before this fix, those author-only gates were incorrectly counted as player-facing prose. Exact-source parser rerun in isolated V8 against screenplay blob `b40eca548e07b8f1ae62fc39240796b841e682a6` and parser blob `7015a35831fe7a62a896585996c822946033cf78`: **72,234 shortest / 72,285 representative / 72,436 longest** across 61 required entries and seven major choices. The 21 third-week windows match their scene headers; all 21 have attendance-gated C2-14 callbacks. This remains a full-attendance selected-path estimate, not measured playtime or proof of runtime integration.
+
+Regression tests now cover the corrected chronology, date-relative family dialogue, third-week availability gates and continuity-heading exclusions. They have been added but not run with Node. No GitHub Actions runs exist for the current head; story validation, typecheck, build and timed playthrough remain unverified. Chapter Two only; no runtime/system edits, Chapter Three, Mira systems review, merge/rebase or APK work.
+
+
+## C2-77 acquaintance gate — 29 December 2026
+
+The final third-week first-meeting pass found that C2-77 was a private Ananya home visit without an explicit acquaintance prerequisite. Added the existing `met-ananya` gate: if Candy has not met her, her established first-meeting recovery keeps priority and C2-77 plus its C2-14 callback are omitted. If he has met her but missed C2-46, the existing two-line paper-bridge context recovery remains available. No new flag or introduction was added.
+
+Exact-source route parser rerun after this author-only continuity change remains **72,234 / 72,285 / 72,436** across 61 required entries. Isolated V8 only; Node test runner, GitHub CI, typecheck, build, story validation and timed playthrough remain unrun.
+
+
+## Exact route recount and callback-gate verification — 29 December 2026
+
+The committed route counter was executed in isolated V8 against the current screenplay blob `32fdb9b9626cab179e62f8bb899a44f9d1e830f5` and parser blob `7015a35831fe7a62a896585996c822946033cf78` at source checkpoint `673bf33e2380d1c4f340a51411c5c62b3abc9a48`:
+
+- **72,237 shortest / 72,288 representative / 72,439 longest** across 61 required entries and seven major choices. The shortest selected path clears the 72,000-word five-hour editorial floor by 237 words at 240 WPM. It remains a screenplay estimate, not measured playtime or proof that all entries are integrated into runtime.
+- The 61 required entries are distinct from optional C2-41 and C2-63. All required entries have provisional windows, locations, cast and mainline roles, and all 61 appear in the playable-order map.
+- All 21 third-week scenes C2-64–C2-84 have one attendance-gated C2-14 callback. C2-64 independently gates each neighbour's presence; C2-71 supports two-resident, one-resident and no-resident outcomes; C2-79 does not force a partial or unacquainted neighbour gathering.
+- Corrected C2-14's C2-46 client-room callback gate so it sits immediately above the memory paragraph. Updated regression extraction to identify exact level-two scene headings instead of relying on numeric scene order or matching historical subheadings. Stale expectations were aligned with current Nikhil, Ananya, resident-review and Ajji wording; no player-facing story prose was rewritten.
+- A custom in-memory harness executed all 25 Chapter Two route-test assertion bodies against the exact source files: **25/25 passed**. The subprocess result in the first test was supplied from the independently executed parser. This is not an actual Node test-runner invocation; `npm test`, build, CI and timed playthrough remain unverified.
+
+Continue the Chapter Two-only quality and route-accessibility pass. Do not begin Chapter Three or gameplay integration until Chapter Two passes its official verification gates.
+
+
+## Public-place discovery continuity correction — 29 December 2026
+
+The Chapter Two mainline now treats its own visits to existing public places as discovery, so optional first-discovery activities are not prerequisites for story access or later map access:
+
+- C2-50/C2-65: existing `visited-market`.
+- C2-52/C2-79: existing `visited-cafe` records location discovery; Nikhil's first introduction is gated by `cafe-talked-to-nikhil`, the actual conversation flag. A café visit alone does not imply Candy has met him.
+- C2-54: existing `visited-bakery` plus `bakery-talked-to-kavya`; conditional introduction when the conversation flag is absent.
+- C2-56: existing `visited-provision`.
+- C2-76: existing `visited-pharmacy` records location discovery only. Sahana always introduces herself because the current game has no separate conversation handler or meeting flag.
+
+These flags are already present in the game; no new flags or systems are added. Chapter One already sets `visited-tea-stall` through both tea-stall choices, so C2-74 inherits that existing continuity.
+
+The author-only C2-79 greeting alternatives were removed from player-facing text. The exact route counter now returns **72,222 / 72,273 / 72,424** (shortest/representative/longest) across 61 required entries and seven major choices. This supersedes the previous 72,237 / 72,288 / 72,439 estimate, which included conditional author instructions in the count. The shortest path clears the 72,000-word editorial floor by 222 words at 240 WPM; it is not measured playtime.
+
+Custom in-memory harness: **26/26** test assertion bodies passed. Official Node tests, GitHub Actions, build and timed playthrough remain outstanding. Continue Chapter Two-only story quality and route-accessibility review.
+
+
+## C2-70 first-meeting data-model correction — 29 December 2026
+
+C2-70 no longer instructs the game to set a nonexistent `met-kavitha-nayak` flag. Kavitha's first-meeting memory uses her existing `kavitha-nayak` resident-acquaintance record, matching C2-45's handling for the Nayak parents. No new persistent route flag is introduced. A regression assertion protects the rule.
+
+The exact route count remains **72,222 shortest / 72,273 representative / 72,424 longest**. The custom in-memory Chapter Two assertion harness now passes **27/27**; this is not an actual Node test-runner invocation, CI run or build.
+
+
+## Final business first-meeting state refinement — 29 December 2026
+
+- The current `talkToNikhil` handler sets existing `cafe-talked-to-nikhil`. C2-52 and C2-79 use that flag for Nikhil's first introduction; `visited-cafe` remains a separate discovery flag. Both scenes set the discovery flag if absent and set the conversation flag after the interaction.
+- No Sahana conversation handler/meeting flag exists in the current game. C2-76 always introduces her; `visited-pharmacy` only records discovery and does not suppress the introduction.
+- Kavya uses existing `bakery-talked-to-kavya`. No new meeting flags are added.
+
+Custom in-memory harness: **27/27**. Route estimate unchanged at **72,222 / 72,273 / 72,424**. Official Node test runner, CI and build remain outstanding.
+
+
+## C2-12 single-resident and C2-16 first-meeting continuity — 29 December 2026
+
+- The older level-three C2-01 and C2-12 runtime-source drafts are now explicitly marked as superseded by the expanded mainline C2-01/C2-12 sections later in the screenplay. They retain their historical source text but are not separate route visits or duplicate runtime events.
+- C2-12 now works when exactly one eligible resident is present: the present lead carries the observation, no second resident or group agreement is invented, and the four outcomes remain resident-led and reversible. A regression test protects the single-resident wording.
+- C2-16 now gives Basavaraj a clear spoken introduction before the route conversation. C2-74's existing Shankar-led first-meeting recovery remains for players who missed C2-16; no new persistent flag is added. A regression test protects both sides.
+- Exact-head Verify game **#3248 passed** on `3318560e927dd5cbb82a4b1d7081ce587921401a`: **584/584 tests**, story/relationship validation, TypeScript checking and Vite production build all succeeded.
+- The route-counter assertions passed in CI, but no new exact shortest/representative/longest route figure is published in this checkpoint; do not repeat the previous count as a fresh recount. These are editorial estimates, not measured playtime.
+- PR #283 remains open, draft and unmerged. No rebase, merge, runtime integration or APK work. Continue the Chapter Two-only story and continuity audit; do not start Chapter Three.
+
+
+## C2-01/C2-66 resident-presence audit and exact-head verification — 29 December 2026
+
+- **C2-01 opening:** The canonical expanded scene now has distinct multi-resident, exactly-one-resident and Candy-only paths. A single available neighbour speaks only from their own observation; absent neighbours are not implied to have compared views, spoken or agreed. The three major-choice outcomes remain unchanged and the private Candy-only path does not set a resident agreement.
+- **C2-66 follow-through:** The full discussion is limited to two or more named residents who are already known and actually present. The one-resident path uses only that person's own observation; the no-resident path remains Candy-only. Every named speaker's dialogue is gated by actual presence, including Kiran and Deepa.
+- Regression tests cover both single-resident cases and the C2-66 no-resident fallback.
+- Exact-head Verify game **#3258 passed** on `d089253a84d9d2c52d551806ae612d53dfadab20`: **586/586 tests**, story/relationship validation, TypeScript checking and Vite production build all succeeded.
+- Fresh full-attendance Chapter Two route-parser output on that exact head: **72,793 shortest / 72,832 representative / 72,979 longest player-facing words** across 61 required entries and seven major choices. At 240 WPM, the shortest estimate is about **5 h 03 min**. This is a selected-path editorial estimate, not measured playtime or proof of runtime integration. The representative path remains a lower-median branch selection, not a typical-playthrough estimate.
+- PR #283 remains open, draft and unmerged. No rebase, merge, runtime integration or APK work. Chapter Two story/continuity/route-accessibility review continues; Chapter Three remains out of scope.
+
+
+## C2-60 / C2-71 / C2-79 attendance-path closure — 29 December 2026
+
+- **C2-60:** Deepa's entrance, first-meeting recovery and feedback now occur only on the path where she is actually present. Isha's choice remains available whether Deepa is present or absent; the absent path does not claim Deepa saw or commented on the coursework.
+- **C2-71:** The ending now has explicit group (two or more eligible residents), single-resident and Candy-only paths. The single-resident path has named dialogue for Ananya, Meera, Devika or Deepa; the no-resident path observes only the visible arrangement and does not claim Candy heard a decision. The C2-28 observation callback is restricted to resident-present paths, and the four C2-28 outcome descriptions state visible changes rather than unconditional group decisions.
+- **C2-79:** The all-three-known-and-present gate now matches the player-facing exchange. If any one of Ananya, Meera or Devika is unknown or unavailable, the named-neighbour exchange is omitted; the café visit and Nikhil exchange remain. No partial or unacquainted gathering is implied.
+- No new scene, major choice, resident, location, flag, schedule, system, romance milestone or Candy responsibility was added.
+- Exact-head Verify game **#3284 passed** on `b2d56cda551c32d182cea53e351ceede3906484e`: story/relationship validation, **591/591 tests**, TypeScript checking and Vite production build all succeeded. The existing large-bundle warning is non-fatal.
+- Exact route parser: **73,245 shortest / 73,305 representative / 73,440 longest** player-facing words across 61 required entries and seven major choices. These are full-attendance selected-path editorial estimates, not measured playtime.
+- PR #283 remains open, draft and unmerged. No rebase, merge, gameplay integration, Chapter Three or APK work.
+
+
+## Schedule/chronology regression gate — 29 December 2026
+
+The route matrix's 63 dated rows were compared with each screenplay scene's own provisional-window/setting metadata and the 2026 calendar. All 63 rows match; all 61 required entries have matching scene dates and correct weekdays. Added an automated regression test for this comparison. Exact-head Verify game #3289 passed on `d4789c5bcab9a7eaffa162b1faa6518bf4790433` with **593/593 tests**, story/relationship validation, TypeScript and production build. No schedule correction was required.
+
+
+## C2-80 conditional availability audit — 29 December 2026
+
+The full-attendance route model now records C2-80's existing prerequisite: `c2-kiran-repair-complete` must be set by the separate Kiran household event in an earlier valid Shetty-home window. If that event is still pending, it takes priority and C2-80 plus its C2-14 callback are omitted. The route matrix and parser assumptions now match the screenplay. Verify game #3291 passed on exact head `332c88d6b55d7ff8912d6bc67887c14fc264205a` with **594/594 tests** and a successful production build.
+
+
+## Final full-attendance count and qualifications — 29 December 2026
+
+The audited route count is **71,709 / 71,782 / 71,902** (shortest/representative/longest). It assumes all 61 required entries are attended, all eligible speakers are present on the C2-66/C2-71 group paths, relevant acquaintance flags are already set, C2-83 follows completion of C2-61, and C2-80 follows the separate Kiran household event. The shortest path is 291 words below the nominal 72,000-word floor (about 4 h 59 min at 240 WPM); no filler was added. Exact-head Verify #3298 passed with **596/596 tests** and a successful production build. This is an editorial word-count estimate, not measured playtime.
+
+
+### C2-43 plant-watering / maintenance distinction — 30 December 2026
+
+C2-43 now distinguishes the limited plant-watering sheet established in Chapter One from a general maintenance rota for the shared square. The plant sheet covers volunteered watering days only; it does not assign repairs or wider upkeep. The exception question concerns a possible future voluntary maintenance arrangement. The seven-choice structure and all route outcomes remain unchanged.
+
+
+## C2-55 runtime connection — 30 December 2026
+
+C2-55 now uses Wednesday 24 June afternoon at the lake. The original Friday slot collided with Ajja's existing Friday-afternoon lake-arc stage because the Chapter Two mainline resolver has priority over the grandparent arc. Wednesday preserves Ajja's established lake-walk schedule while leaving the Friday arc slot untouched. The runtime event is presence-gated, non-time-advancing, and uses the screenplay dialogue without adding a new player choice, relationship gain, task or recurring obligation.
+
+
+## C2-55 runtime connection — 30 December 2026
+
+C2-55 is connected at Wednesday 24 June afternoon, when Ajja is present at the lake on his established schedule. The original Friday afternoon slot was unsafe: getCharacterArcEvent resolves the Chapter Two mainline event before the grandparents' arc, so C2-55 would have hidden Ajja's existing Friday-afternoon arc stage. Moving C2-55 to Wednesday preserves that arc. The event is presence-gated, does not advance time, and adds no relationship effect or recurring obligation. C2-56 remains aligned to world week two, because the world calendar begins Monday 8 June and Chapter Two's Tuesday 16 June is world week two.
+
+
+## C2-58 / C2-59 / C2-60 runtime completion — 30 December 2026
+
+C2-58 now carries the complete shared conversation after each of its four mutually exclusive invitation choices, and it is gated on Rohan's scheduled presence. C2-60 is gated on Isha's scheduled presence; Deepa's existing Saturday-morning schedule supplies the established mother-daughter exchange and first-meeting recovery. C2-59 is connected at Wednesday 24 June morning through a dedicated Meera mainline event. It is resolved before the optional Meera photo-essay arc so the required freelance-scope scene cannot be hidden by an unfinished optional stage. Its only first-meeting effect is the existing met-meera memory; no client identity, fee, deadline or additional work obligation is invented. The connected-entry ledger is now 38 of 61, with 23 remaining; this is not a claim of full route verification or manual playability.
+
+
+## C2-61 runtime connection — 30 December 2026
+
+C2-61 now resolves as its own Wednesday 17 June evening visit at Meera's home, only after the existing met-meera flag is present. It carries the full personal monsoon photo-essay conversation from the screenplay and does not assume Candy attended C2-17; prior familiarity is enough. The dedicated event is resolved before the separate optional home photo-essay event, which remains available on a later home evening. C2-61 creates no new relationship effect, client task, publication obligation or additional player choice. The connected-entry ledger is now 39 of 61, with 22 remaining; no full-route or device-playthrough claim is made.
+
+
+## C2-49 / C2-50 / C2-52 runtime connection — 30 December 2026
+
+C2-49 is now explicitly non-time-advancing and regression-tested against Isha's Thursday-afternoon Shetty-home schedule. C2-50 is connected as Ajji's Tuesday-afternoon shared market outing, sets only the existing market-discovery flag if absent, and leaves Ajji's optional plant-exchange arc available after the mainline scene. C2-52 is connected at Corner Café on Wednesday afternoon, uses Nikhil's established schedule and conditionally sets only the existing café discovery/conversation flags. No extra shopping duty, purchase obligation, table ownership, customer roster or Nikhil-specific relationship system is created. The ledger now records 42 of 61 required entries connected, with 19 remaining.
+
+
+## C2-67 runtime connection — 30 December 2026
+
+C2-67 now resolves Sunday 21 June evening at the lake. The one-off schedule places Ajja and Ajji at the established Lake Lights Evening without adding a new festival mechanic or marking the separate festival activity complete. Conditional appearances for Meera, Kavitha/Sandeep and Rohan/Tara are omitted because their current schedules do not place them at the lake in that window. Ajji's optional fourth arc stage is deferred to Sunday evening from Week Three onward, when she is back at home; it remains intact and tested. The connected-entry ledger is now 43 of 61, with 18 remaining.
+
+
+## C2-57 runtime connection — 30 December 2026
+
+C2-57 has been repositioned to Tuesday 23 June evening, keeping it inside the approved 15–28 June chapter window. The dialogue now reflects a little over a week in town, rather than two weeks. Its motivation callback reads only the existing prologue flags (`stay-motivation-grandparents`, `stay-motivation-neighbourhood` or `stay-motivation-rhythm`); absent flags produce no inferred callback. The scene sets no optional family-call stage, creates no visit plan and does not assume Appa joins. The mainline call is prioritised before Ajji's separate optional home conversation, which remains available afterwards. The ledger now records 44 of 61 required entries connected, with 17 remaining.
+
+
+## Two-week date reconciliation — 30 December 2026
+
+The 61 required Chapter Two screenplay entries remain in scope; the date boundary is not extended. The 17 previously late-dated entries have been moved into the 15–28 June window, with C2-84 on Sunday 28 June night and C2-14 closing after the date changes to Monday 29 June. C2-57 remains Tuesday 23 June evening, C2-67 remains Sunday 21 June evening, and C2-78 is moved to Saturday 27 June afternoon. The remaining 17 entries still require runtime connection; this schedule correction does not count them as implemented.
+
+
+## V1 two-week chronology correction — 30 December 2026
+
+The prior third-week extension was not approved for Version 1 and is superseded. The canonical campaign window is Monday 15 June through Sunday 28 June 2026; C2-14 closes on Monday 29 June. The current screenplay and route matrix have been corrected to that boundary. C2-57 is Tuesday 23 June evening, with Nandini's line "just over a week"; C2-66 is Sunday 28 June afternoon; C2-75 and C2-80 remain Monday 22 June; C2-78 is Saturday 27 June afternoon; C2-84 is Sunday 28 June night. Historical expansion notes above must not be treated as current schedule or scope.
+
+
+## C2-71 two-week follow-through correction — 30 December 2026
+
+C2-71 remains Sunday 28 June evening, immediately after C2-66's first follow-through. Its role is now a brief resident check-in on the first ordinary use, not a review after another week. The temporary arrangement remains provisional, no permanent decision is made, and resident attendance remains gated. References to an additional week in older expansion notes are superseded.
+
+
+## C2-64 and C2-68 runtime integration — 30 December 2026
+
+C2-64 now plays as a non-time-consuming Wednesday-night scene at the grandparents' home, requiring Ajja and Ajji to be present. The current schedule has no named neighbours naturally outside on that night, so the runtime uses the Candy/Ajja/Ajji path and does not summon residents from their homes.
+
+C2-68 now plays Thursday afternoon at Shetty home only when Isha is already known, her existing three-stage arc is complete and she is naturally present. It preserves the authored classmate-feedback sequence and leaves the composition decision with Isha. Both scenes add attendance-gated C2-14 callbacks; no new choice, schedule, character or gameplay system is introduced.
+
+
+## C2-72 Appa call runtime integration — 30 December 2026
+
+The one-time Thursday-evening call with Raghav is now available at the grandparents' home. It does not route through the Lakshmi/Nandini family-call handler, does not join C2-57 and makes no promise about a visit date. Attendance and missed-window flags protect the C2-14 callback without adding a recurring contact system.
+
+
+## C2-70 Kavitha notebook runtime integration — 30 December 2026
+
+The Saturday-morning field-notebook scene is now connected through the normal character-arc resolver and requires Kavitha's existing home presence. A missed first meeting is recovered through the existing `kavitha-nayak` familiarity record; if she is already known, no duplicate introduction is shown. No new acquaintance flag, collection mechanic or player task is added.
+
+
+## C2-73 Nandini sample-lesson follow-up runtime integration — 30 December 2026
+
+The full screenplay is connected as a Saturday-evening home story moment. It remains separate from the optional family-call arc, uses one continuation, consumes the evening, records a missed window after the evening closes, and supplies an attendance-only C2-14 callback. The course decision stays with Nandini; no task or enrolment is imposed on Candy.
+
+
+## C2-74 Shankar tea-stall conversation runtime integration — 30 December 2026
+
+The full C2-74 conversation is connected as a Tuesday-morning tea-stall story moment. It requires the existing Basavaraj and Shankar schedule records; Shankar's only schedule adjustment is a single-day exception for this date. The missed-C2-16 introduction is ordered before Basavaraj's ordinary greeting, while attended players receive no duplicate introduction. The scene is one-time, has no player task or new acquaintance system, and supplies an attendance-only C2-14 callback.

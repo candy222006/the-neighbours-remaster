@@ -26,6 +26,11 @@ async function loadModuleGraph(path, cache = new Map()) {
 }
 
 const stats = { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 };
+
+test('Devika story dialogue uses real paragraph breaks', async () => {
+  const source = await readFile(new URL('../src/story/arcs/devika.ts', import.meta.url), 'utf8');
+  assert.equal(source.includes(".join('\\\\n\\\\n')"), false);
+});
 const keys = [
   'ananya', 'meera', 'devika', 'isha-shetty', 'kabir-shetty',
   'kiran-shetty', 'deepa-shetty', 'rohan-nayak', 'tara-nayak',
@@ -101,10 +106,10 @@ test('the shared-square trial carries only the exception outcome actually chosen
     ['c2-exception-swap', /names tasks rather than fixed households/],
     ['c2-exception-voluntary', /arrangement stays small and voluntary/]
   ];
-  const untouched = shared.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', base, 3);
+  const untouched = shared.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', base, 3, ['ananya']);
   assert.ok(untouched);
   for (const [flag, phrase] of cases) {
-    const event = shared.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', [...base, flag], 3);
+    const event = shared.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', [...base, flag], 3, ['ananya']);
     assert.ok(event);
     assert.match(event.text, phrase);
   }

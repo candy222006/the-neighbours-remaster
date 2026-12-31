@@ -27,12 +27,12 @@ async function loadModuleGraph(path, cache = new Map()) {
 
 const stats = { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 };
 
-test('Isha’s Chapter Two print test waits for her existing arc and the third world week', async () => {
+test('Isha’s Chapter Two print test waits for her existing arc and the fourth world week', async () => {
   const youth = await loadModuleGraph('src/story/arcs/youth.ts');
   const flags = ['met-isha', 'isha-arc-3-complete'];
-  assert.equal(youth.getIshaChapterTwoEvent('TUESDAY', 'AFTERNOON', 'shetty-home', flags, 2), null);
-  assert.equal(youth.getIshaChapterTwoEvent('TUESDAY', 'AFTERNOON', 'shetty-home', ['met-isha'], 3), null);
-  assert.equal(youth.getIshaChapterTwoEvent('TUESDAY', 'AFTERNOON', 'shetty-home', flags, 3).id, 'c2-isha-print-test');
+  assert.equal(youth.getIshaChapterTwoEvent('TUESDAY', 'AFTERNOON', 'shetty-home', flags, 3), null);
+  assert.equal(youth.getIshaChapterTwoEvent('SATURDAY', 'MORNING', 'shetty-home', ['met-isha'], 4), null);
+  assert.equal(youth.getIshaChapterTwoEvent('SATURDAY', 'MORNING', 'shetty-home', flags, 4).id, 'c2-isha-print-test');
 });
 
 test('Isha’s print test uses only her authored Shetty-home availability windows and is recoverable', async () => {
@@ -41,26 +41,26 @@ test('Isha’s print test uses only her authored Shetty-home availability window
   const flags = ['met-isha', 'isha-arc-3-complete'];
 
   for (const [day, period, dayIndex] of [
-    ['TUESDAY', 'AFTERNOON', 15],
-    ['THURSDAY', 'AFTERNOON', 17],
-    ['SATURDAY', 'MORNING', 19]
+    ['SATURDAY', 'MORNING', 26]
   ]) {
-    const scene = youth.getIshaChapterTwoEvent(day, period, 'shetty-home', flags, 3);
+    const scene = youth.getIshaChapterTwoEvent(day, period, 'shetty-home', flags, 4);
     assert.ok(scene, day);
     assert.equal(scene.id, 'c2-isha-print-test');
     assert.ok(world.peopleAt(day, period, 'shetty-home', flags, dayIndex).some(person => person.id === 'isha-shetty'));
   }
 
-  assert.equal(youth.getIshaChapterTwoEvent('SATURDAY', 'AFTERNOON', 'shetty-home', flags, 3), null);
-  assert.equal(youth.getIshaChapterTwoEvent('THURSDAY', 'EVENING', 'shetty-home', flags, 3), null);
-  assert.equal(youth.getIshaChapterTwoEvent('THURSDAY', 'AFTERNOON', 'shetty-home', [...flags, 'c2-isha-print-test-complete'], 3), null);
-  assert.equal(youth.getIshaChapterTwoEvent('THURSDAY', 'AFTERNOON', 'nayak-home', flags, 3), null);
+  assert.equal(youth.getIshaChapterTwoEvent('TUESDAY', 'AFTERNOON', 'shetty-home', flags, 3), null);
+  assert.equal(youth.getIshaChapterTwoEvent('SATURDAY', 'MORNING', 'shetty-home', flags, 3), null);
+  assert.equal(youth.getIshaChapterTwoEvent('SATURDAY', 'AFTERNOON', 'shetty-home', flags, 4), null);
+  assert.equal(youth.getIshaChapterTwoEvent('THURSDAY', 'EVENING', 'shetty-home', flags, 4), null);
+  assert.equal(youth.getIshaChapterTwoEvent('SATURDAY', 'MORNING', 'shetty-home', [...flags, 'c2-isha-print-test-complete'], 4), null);
+  assert.equal(youth.getIshaChapterTwoEvent('SATURDAY', 'MORNING', 'nayak-home', flags, 4), null);
 });
 
 test('Isha’s three print-test choices preserve distinct friendship memories without romance stats', async () => {
   const youth = await loadModuleGraph('src/story/arcs/youth.ts');
   const progression = await loadModuleGraph('src/story/progression.ts');
-  const scene = youth.getIshaChapterTwoEvent('THURSDAY', 'AFTERNOON', 'shetty-home', ['met-isha', 'isha-arc-3-complete'], 3);
+  const scene = youth.getIshaChapterTwoEvent('SATURDAY', 'MORNING', 'shetty-home', ['met-isha', 'isha-arc-3-complete'], 4);
   const expected = ['c2-isha-distance-test', 'c2-isha-hierarchy', 'c2-isha-balance'];
 
   for (const [index, choice] of scene.choices.entries()) {
@@ -89,17 +89,17 @@ test('the integrated resolver preserves Isha’s existing arc and then exposes C
   const first = arcs.getCharacterArcEvent('THURSDAY', 'AFTERNOON', 'shetty-home', ['met-isha'], relationships, 3);
   assert.equal(first.id, 'isha-arc-brief');
 
-  const c2 = arcs.getCharacterArcEvent('THURSDAY', 'AFTERNOON', 'shetty-home', ['met-isha', 'isha-arc-1-complete', 'isha-arc-2-complete', 'isha-arc-3-complete'], relationships, 3);
+  const c2 = arcs.getCharacterArcEvent('SATURDAY', 'MORNING', 'shetty-home', ['met-isha', 'isha-arc-1-complete', 'isha-arc-2-complete', 'isha-arc-3-complete'], relationships, 4);
   assert.equal(c2.id, 'c2-isha-print-test');
 });
 
 test('the shared-square trial reflects only the Isha print-test outcome actually chosen', async () => {
   const shared = await loadModuleGraph('src/story/arcs/shared-space.ts');
   const base = ['met-ananya', 'c2-shared-space-1-complete'];
-  const distance = shared.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', [...base, 'c2-isha-distance-test'], 3);
-  const hierarchy = shared.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', [...base, 'c2-isha-hierarchy'], 3);
-  const balance = shared.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', [...base, 'c2-isha-balance'], 3);
-  const untouched = shared.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', base, 3);
+  const distance = shared.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', [...base, 'c2-isha-distance-test'], 3, ['ananya']);
+  const hierarchy = shared.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', [...base, 'c2-isha-hierarchy'], 3, ['ananya']);
+  const balance = shared.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', [...base, 'c2-isha-balance'], 3, ['ananya']);
+  const untouched = shared.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', base, 3, ['ananya']);
 
   assert.match(distance.text, /distance test beside the revised print/);
   assert.match(hierarchy.text, /event, date and location ahead/);

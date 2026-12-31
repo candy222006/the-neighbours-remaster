@@ -73,7 +73,7 @@ export const sceneInteractions: Record<string, SceneInteraction[]> = {
   ],
   'saturday-arrival': [
     { id: 'saplings', label: 'Saplings', title: 'The young plants', detail: 'The saplings are small enough to fit in one hand. Their leaves are bright and slightly curled, still holding beads of water from the morning.', x: 25, y: 57 },
-    { id: 'community-table', label: 'Refreshments', title: 'The refreshments table', detail: 'A steel kettle, paper cups and a plate of banana buns are arranged beneath the shade. Someone has already written “ಚಹಾ” on a cardboard sign.', x: 77, y: 44 }
+    { id: 'community-table', label: 'Refreshments', title: 'The refreshments table', detail: 'A steel kettle, paper cups and a plate of banana buns are arranged beneath the shade. Someone has already written “Chaha” on a cardboard sign.', x: 77, y: 44 }
   ],
   'saturday-team': [
     { id: 'fresh-soil', label: 'Fresh soil', title: 'The turned earth', detail: 'The soil is dark and damp. It clings to the spade in heavy pieces, releasing that deep earthy smell when it falls back into the bed.', x: 32, y: 59 },
