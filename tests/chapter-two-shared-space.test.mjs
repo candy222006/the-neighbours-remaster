@@ -89,6 +89,7 @@ test('the shared-space scene selects only a resident Candy has already met', asy
     assert.ok(event);
     assert.equal(event.character, scenario.expected);
     for (const name of scenario.absent) assert.equal(event.text.includes(name), false);
+    assert.doesNotMatch(event.text, /The residents have different ideas|conversation continues between them|Another resident says/);
   }
   const privateOpening = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', [], 2);
   assert.ok(privateOpening);
@@ -387,10 +388,15 @@ test('shared-space scenes include resident-to-resident exchanges only for people
   assert.equal(onlyAnanyaPresent.character, 'ananya');
   assert.match(onlyAnanyaPresent.text, /Ananya has a sketchbook/);
   assert.doesNotMatch(onlyAnanyaPresent.text, /Meera|Devika/);
+  assert.doesNotMatch(onlyAnanyaPresent.text, /The residents have different ideas|conversation continues between them/);
 
   const nobodyPresent = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', ['met-ananya', 'met-meera', 'met-devika'], 2, []);
   assert.equal(nobodyPresent.character, 'candy');
   assert.doesNotMatch(nobodyPresent.text, /Ananya|Meera|Devika/);
+
+  const soloTrial = sharedEvent(arc, 'SATURDAY', 'AFTERNOON', 'square', ['met-ananya', 'met-meera', 'met-devika', 'c2-shared-space-1-complete'], 3, ['ananya']);
+  assert.equal(soloTrial.character, 'ananya');
+  assert.doesNotMatch(soloTrial.text, /Meera|Devika|Another resident says|A third points out/);
 });
 
 

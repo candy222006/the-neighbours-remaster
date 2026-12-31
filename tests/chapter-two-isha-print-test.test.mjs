@@ -96,10 +96,10 @@ test('the integrated resolver preserves Isha’s existing arc and then exposes C
 test('the shared-square trial reflects only the Isha print-test outcome actually chosen', async () => {
   const shared = await loadModuleGraph('src/story/arcs/shared-space.ts');
   const base = ['met-ananya', 'c2-shared-space-1-complete'];
-  const distance = shared.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', [...base, 'c2-isha-distance-test'], 3);
-  const hierarchy = shared.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', [...base, 'c2-isha-hierarchy'], 3);
-  const balance = shared.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', [...base, 'c2-isha-balance'], 3);
-  const untouched = shared.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', base, 3);
+  const distance = shared.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', [...base, 'c2-isha-distance-test'], 3, ['ananya']);
+  const hierarchy = shared.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', [...base, 'c2-isha-hierarchy'], 3, ['ananya']);
+  const balance = shared.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', [...base, 'c2-isha-balance'], 3, ['ananya']);
+  const untouched = shared.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', base, 3, ['ananya']);
 
   assert.match(distance.text, /distance test beside the revised print/);
   assert.match(hierarchy.text, /event, date and location ahead/);

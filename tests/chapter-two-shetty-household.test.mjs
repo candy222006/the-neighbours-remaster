@@ -204,5 +204,5 @@ test('the integrated resolver gives C2-44 and C2-21 priority over the legacy Kir
 test('the main arc resolver adds Shetty adults after existing principal, youth, grandparent and shared-space priorities', async () => {
   const index = await readFile(new URL('../src/story/arcs/index.ts', import.meta.url), 'utf8');
   assert.match(index, /import \{ getShettyHouseholdArcEvent \} from '\.\/shetty-household'/);
-  assert.match(index, /getSharedSpaceArcEvent\(day, period, locationId, flags, week\)\s*\?\? getShettyHouseholdArcEvent\(day, period, locationId, flags, week\)/);
+  assert.match(index, /getSharedSpaceArcEvent\(day, period, locationId, flags, week, presentCharacters\)\s*\?\? getShettyHouseholdArcEvent\(day, period, locationId, flags, week\)/);
 });

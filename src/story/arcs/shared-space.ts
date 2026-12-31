@@ -99,7 +99,7 @@ function openingText(flags: string[], presentCharacters: string[]): string {
       ? 'Ananya has a sketchbook open against her forearm. Three quick drawings show a wider path, a shaded bench and a noticeboard that does not block the entrance.'
       : '',
     has(flags, 'met-meera') && presentCharacters.includes('meera')
-      ? 'Meera is looking across the square without lifting her camera. She watches how people move between the tree and the path, then photographs the empty stretch after the group moves aside.'
+      ? 'Meera is looking across the square without lifting her camera. She watches how people move between the tree and the path, then photographs the empty stretch after people have moved through.'
       : '',
     has(flags, 'met-devika') && presentCharacters.includes('devika')
       ? has(flags, 'returned-devika-folder')
@@ -114,11 +114,17 @@ function openingText(flags: string[], presentCharacters: string[]): string {
     devika: '“Before anyone treats the noticeboard or a rota as a rule, we should be clear about what residents have actually agreed to.”'
   };
 
+  const eligibleCount = ['ananya', 'meera', 'devika'].filter(id => has(flags, 'met-' + id) && presentCharacters.includes(id)).length;
+  const discussionContext = eligibleCount >= 2
+    ? 'The residents have different ideas about what the space needs. Nobody is arguing for the sake of it; they are describing different parts of the same place.'
+    : 'The resident who is here is considering one part of the square, without claiming to speak for anyone else.';
+  const invitationContext = eligibleCount >= 2
+    ? 'The conversation continues between them. I am invited to offer an observation, not appointed to settle the question.'
+    : 'The resident turns towards me and asks what I have noticed. I am invited to offer an observation, not appointed to settle the question.';
+
   return 'The square is busy this afternoon. A child is balancing a paper cup on the low wall. Someone has left a folded newspaper on the bench, and one corner of the noticeboard is lifting in the breeze. ' +
-    observations + ' ' + sharedResidentDialogue(flags, 'opening', presentCharacters) +
-    ' The residents have different ideas about what the space needs. Nobody is arguing for the sake of it; they are describing different parts of the same place. ' +
-    leadLine[lead] +
-    ' The conversation continues between them. I am invited to offer an observation, not appointed to settle the question.';
+    observations + ' ' + sharedResidentDialogue(flags, 'opening', presentCharacters) + ' ' +
+    discussionContext + ' ' + leadLine[lead] + ' ' + invitationContext;
 }
 
 function openingChoices(lead: SharedSpaceLead): CharacterArcChoice[] {
@@ -210,10 +216,13 @@ function trialText(flags: string[], presentCharacters: string[]): string {
     devika: '“We have enough to review the arrangement. We should record what worked and leave the parts that need adjustment open.”'
   };
 
-  return callback + ' ' + observations + ' ' + sharedResidentDialogue(flags, 'trial', presentCharacters) + ' ' + householdNotes +
-    ' Someone asks whether the bench can stay where it is. Another resident says the path is easier to pass. A third points out that the noticeboard still needs a cover when the rain comes sideways. ' +
-    'The arrangement is useful because it can still change. ' +
-    leadLine[lead];
+  const eligibleCount = ['ananya', 'meera', 'devika'].filter(id => has(flags, 'met-' + id) && presentCharacters.includes(id)).length;
+  const discussionContext = eligibleCount >= 2
+    ? 'Someone asks whether the bench can stay where it is. Another resident says the path is easier to pass. A third points out that the noticeboard still needs a cover when the rain comes sideways. The arrangement is useful because it can still change.'
+    : 'The present resident considers the bench, the walking route and the noticeboard as separate questions. The arrangement is useful because it can still change.';
+
+  return callback + ' ' + observations + ' ' + sharedResidentDialogue(flags, 'trial', presentCharacters) + ' ' + householdNotes + ' ' +
+    discussionContext + ' ' + leadLine[lead];
 }
 
 function trialChoices(lead: SharedSpaceLead): CharacterArcChoice[] {

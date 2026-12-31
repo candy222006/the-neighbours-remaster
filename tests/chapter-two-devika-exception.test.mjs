@@ -106,10 +106,10 @@ test('the shared-square trial carries only the exception outcome actually chosen
     ['c2-exception-swap', /names tasks rather than fixed households/],
     ['c2-exception-voluntary', /arrangement stays small and voluntary/]
   ];
-  const untouched = shared.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', base, 3);
+  const untouched = shared.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', base, 3, ['ananya']);
   assert.ok(untouched);
   for (const [flag, phrase] of cases) {
-    const event = shared.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', [...base, flag], 3);
+    const event = shared.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', [...base, flag], 3, ['ananya']);
     assert.ok(event);
     assert.match(event.text, phrase);
   }
