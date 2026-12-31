@@ -3,8 +3,8 @@ import { expect, test } from '@playwright/test';
 test('loading presentation has a deliberate minimum duration and title menu fits landscape', async ({ page }) => {
   const navigationStartedAt = Date.now();
   await page.goto('/');
-  await expect(page.locator('#boot-screen')).toHaveClass(/is-ready/, { timeout: 15_000 });
-  expect(Date.now() - navigationStartedAt).toBeGreaterThanOrEqual(2300);
+  await expect(page.locator('#boot-screen')).toHaveClass(/is-ready/, { timeout: 12_000 });
+  expect(Date.now() - navigationStartedAt).toBeGreaterThanOrEqual(5800);
 
   const boot = page.locator('#boot-screen');
   await expect(boot.locator('.boot-game-logo')).toBeVisible();

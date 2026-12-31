@@ -15,7 +15,7 @@ test('title screen does not reference placeholder environment artwork', () => {
 });
 
 test('boot presentation uses a minimum display duration and does not use character references as loading art', () => {
-  assert.match(main, /minimumVisibleMs = 2400/);
+  assert.match(main, /minimumVisibleMs = 6000/);
   assert.match(main, /revealBootScreenWhenReady\(bootScreen\)/);
   assert.doesNotMatch(main, /coastal-loading\.svg|boot-character-stage/);
   assert.match(main, /the-neighbours-animated-logo\.svg/);

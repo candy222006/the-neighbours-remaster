@@ -9983,7 +9983,7 @@ if (import.meta.env.DEV) {
 
 const bootPresentationStartedAt = performance.now();
 const revealBootScreenWhenReady = (bootScreen: HTMLElement | null): void => {
-  const minimumVisibleMs = 2400;
+  const minimumVisibleMs = 6000;
   const elapsed = performance.now() - bootPresentationStartedAt;
   window.setTimeout(() => bootScreen?.classList.add('is-ready'), Math.max(0, minimumVisibleMs - elapsed));
 };

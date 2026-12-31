@@ -91,6 +91,6 @@ Acceptance requires:
 2. no hand-drawn geometric placeholder SVG presented as finished environment art;
 3. individually recorded scene assets and licence evidence;
 4. layered scene depth and coherent lighting;
-5. reduced-motion support and a meaningful, honest loading sequence;
+5. reduced-motion support and a meaningful, honest loading sequence that remains visible for at least 6 seconds and normally transitions within 9 seconds (never less than 5 or more than 10 seconds under ordinary asset loading);
 6. screenshot review at 787×360 and a wider 20:9 landscape viewport;
 7. no claim of Android device acceptance until installed and checked on hardware.

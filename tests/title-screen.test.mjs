@@ -26,7 +26,7 @@ test('boot screen reports only its actual essential logo readiness and has a del
   assert.ok(main.includes('image.addEventListener(\'load\''));
   assert.ok(main.includes('image.addEventListener(\'error\''));
   assert.ok(main.includes('window.setTimeout(() => settle(image, true), 9000)'));
-  assert.ok(main.includes('minimumVisibleMs = 2400'));
+  assert.ok(main.includes('minimumVisibleMs = 6000'));
   assert.ok(main.includes("classList.add('is-ready')"));
   assert.ok(styles.includes('.boot-screen.is-ready'));
   assert.ok(styles.includes('@media(prefers-reduced-motion:reduce)'));
