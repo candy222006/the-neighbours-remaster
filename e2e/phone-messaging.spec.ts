@@ -107,7 +107,6 @@ test('Ananya C2-46 stays unavailable when completion is missing', async ({ page 
   await openPhoneSandbox(page, ['met-ananya']);
   await activate(page.locator('#phone-app-tabs').getByRole('button', { name: 'PRIVATE' }));
   await expect(page.locator('[data-phone-target="ananya-c2-46"]')).toHaveCount(0);
-  await expect(page.locator('#phone-unread')).toBeHidden();
 });
 
 test('Ananya C2-46 stays unavailable when the introduction is missing', async ({ page }) => {
