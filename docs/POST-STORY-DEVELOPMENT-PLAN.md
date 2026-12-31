@@ -1,4 +1,4 @@
-> **Live execution correction — 31 December 2026:** Integrated `main` is `f980f285303f144b9f5160dd1009f58a5f9919e5`. PR #458 integrates the existing C2-72 incoming Appa call; exact-head Verify #52999164388 passed 1,212/1,212 automated tests and 40/40 desktop/narrow browser tests. Post-merge Main Verify #52999644097 and Pages deploy #52999644192 passed. Both outgoing and incoming family-call flows are integrated. Active PR #460 adds text-only profiles and save-local player feed updates; PR #461 corrects its profile test loader. Remaining Phase 4 work: grounded calendar/plan value, Camera/Gallery/Shared truthfulness, and combined acceptance. Phase 5 remains queued; asset and Phase 8 audio holds remain active.
+> **Live execution correction — 31 December 2026 (Phase 4 accepted):** Phase 4 is accepted complete within the current authored scope: one invitation, Ananya's Saturday lane clean-up. The existing phone systems and acceptance contracts are integrated; the latest recorded combined run passed 1,219/1,219 automated tests and 46/46 desktop/narrow browser tests, with Main Verify #53008109044 and Pages deploy #53008109109 passing after PR #463. Meera's open-ended walk and Devika's book pickup remain character moments, not scheduled commitments. Phase 5 is unblocked. The asset-upload hold and Phase 8 audio hold remain active.
 
 # THE NEIGHBOURS — Post-Story Development and Delivery Plan
 
@@ -68,41 +68,42 @@ The ordered technical phases below remain the execution order. Phases 0–3 are 
 - Non-blocking depth improvements belong in Refining & Enhancing.
 
 ### Phase 4 — Phone ecosystem
-**Status: integrated systems complete; final content acceptance awaits Candy's decision on invitation breadth.**
+**Status: accepted complete within the current authored scope — 31 December 2026.**
 
-**Integrated runtime baseline:** `297c8a6630b22c3c90ef4d7ebb6e86a0d21534bb`. PR #457/#458 complete outgoing and the existing C2-72 incoming family-call lifecycle. PR #460 integrates text-only profiles, author navigation and save-local player feed updates. PR #461 standardises the profile test loader. PR #462 verifies the existing Ananya invitation → My Plans → phone calendar → exact due alert route and clarifies Camera's scene-memory boundary.
-
-PR #462 exact-head Verify #53005882043 passed 1,219/1,219 automated tests and 46/46 desktop/narrow browser tests. Post-merge Main Verify #53006451825 and Pages deploy #53006451856 passed.
+The integrated phone systems and their save/notification/browser contracts are complete. Candy's direction is to preserve the existing single invitation rather than add objectives solely to make the calendar look fuller.
 
 **Integrated player-facing systems**
 - Meera C2-47 player-originated messaging is save-backed, multi-turn and authored, delayed to existing schedule windows and deep-linked through Alerts. Arbitrary free-text messages remain local notes/comments; they do not produce fabricated NPC replies.
-- The neighbourhood feed has the eight-post authored slice, gated comments/replies, persistent publication/read/like state, text-only profiles for the eight existing identities, and save-local player posts with a 20-post/240-character bound and deletion. Player posts are not delivered to residents and create no NPC reply or relationship effect.
-- Outgoing and incoming family calls are save-backed for the four existing contacts and the existing C2-72 Appa event. Calls have clear connected/answer/decline/end/resume states and journal-derived history. Video calls remain invitation-gated illustrated scenes, not live AV.
+- The neighbourhood feed has eight authored resident posts, gated comments/replies, persistent publication/read/like state, text-only profiles for the eight existing identities, and save-local player posts with a 20-post/240-character bound and deletion. Player posts are not delivered to residents and create no NPC reply or relationship effect.
+- Outgoing and incoming family calls are save-backed for the four existing contacts and the existing C2-72 Appa event. Calls have connected/answer/decline/end/resume states and journal-derived history. Video calls remain invitation-gated illustrated scenes, not live AV.
 - Calendar, My Plans, Alerts, personal reminders, scene-memory Camera/Gallery and local phone/computer handoffs are grounded in existing state. Browser coverage verifies the current invitation → decision → plan → calendar → due alert path.
 - Camera saves an illustrated scene/place memory and does not access device camera permissions. Gallery displays saved moments. Shared transfers notes/documents within the active save; it is not cloud or external sharing.
+- The authored objective catalogue intentionally contains one invitation: Ananya's Saturday lane clean-up. Meera's open-ended walk suggestion and Devika's book-pickup offer remain character moments, not scheduled commitments.
 
-**Final content gate**
-- The authored objective catalogue contains one invitation: Ananya's Saturday lane clean-up. The current system is coherent and fully wired; the content breadth is narrow.
-- Research confirms the current objective/reminder architecture is the correct model. More invitations, events, recurring commitments or NPC social replies are creative content, not a technical gap. Candy must approve that expansion before any new event or authored response is added.
-- Do not manufacture filler, turn Rohan's C2-58 invitation-writing scene into a player commitment, or convert Meera's open-ended walk line into a scheduled event without approval.
+**Acceptance boundary**
+- The single invitation is accepted as the current content scope; it is not represented as a broad calendar/event catalogue.
+- No extra invitations, recurring commitments, NPC replies, relationship consequences or schedules are to be invented as filler. Future expansion requires a genuine story basis and the normal creative approval.
+- PR #457/#458, #460–#463 integrated the call, social/profile, invitation acceptance and handoff work. Latest combined Phase 4 verification recorded 1,219/1,219 automated tests and 46/46 desktop/narrow browser tests; Main Verify #53008109044 and Pages deploy #53008109109 passed.
+- These checks do not certify offline reload, Android WebView packaging, physical handset behaviour or human playthrough.
 
-**Exit:** all existing phone systems and their save/notification/browser contracts are integrated and verified. Phase 4 is fully accepted only after Candy decides whether the single invitation is sufficient or approves a bounded authored-content expansion. Phase 5 remains queued until then.
+**Exit:** Phase 4 is accepted complete within the deliberately narrow authored invitation scope. Phase 5 may proceed.
 
 ### Phase 5 — Computer and substantial games
-**Status: queued; do not start implementation until Phase 4 is accepted.**
+**Status: unblocked; next production phase.**
 
-The current computer is a useful prototype, not a finished everyday desktop. It has an icon-grid launcher, Workspace, Projects, Work, Browser, Files, Notes, Notebooks, Spreadsheets, Email, Learning, Harbour Days and Arcade. The browser is four fictional local sites/nine static pages; email is a local mailbox with three generic starter messages and no NPC delivery; Projects/Work are largely checkbox-based; no full social-media or YouTube-like video platform exists. See [Phone and Computer — Player-Value Audit](DEVICE-ECOSYSTEM-PLAYER-VALUE-AUDIT-2026-12-31.md).
+The computer is a useful prototype, not a finished everyday desktop. It has an icon-grid launcher, Workspace, Projects, Work, Browser, Files, Notes, Notebooks, Spreadsheets, Email, Learning, Harbour Days and Arcade. The browser is four fictional local sites/nine static pages; email is a local mailbox with three generic starter messages and no NPC delivery; Projects/Work are largely checkbox-based; no full social-media or YouTube-like video platform exists. See [Phone and Computer — Player-Value Audit](DEVICE-ECOSYSTEM-PLAYER-VALUE-AUDIT-2026-12-31.md).
 
-Required work after Phase 4:
-1. Expand the browser into a believable offline web ecosystem with meaningful fictional sites and searchable content.
-2. Add the requested social-media experience and YouTube-like video platform/site. Phone and computer should share coherent social identities/content rather than duplicate disconnected systems.
-3. Video playback needs a researched local-media approach and approved assets. Do not ship an empty player shell or violate the active asset-upload hold. Coordinate any required media/audio-runtime dependency with Phase 8 before implementation.
-4. Connect NPC/world email only where authored incoming messages and response loops exist; distinguish drafts/local sent copies from delivered in-world mail.
-5. Replace checkbox-only Projects/Work with substantive interactions and useful outputs. Connect Files, Notes, Notebooks and Spreadsheets to player projects, research or budgeting; consolidate overlap if appropriate.
-6. Preserve and deepen Harbour Days, Last Stand and Tidebound Trail based on actual player value. Do not add arbitrary games or puzzle/board/card mini-games.
-7. Research whether a richer desktop/window/taskbar environment materially improves immersion before adding framework complexity.
+Required work:
+1. Begin with a fresh source-backed audit of current main and existing app modules so no already-integrated work is duplicated.
+2. Expand the browser into a believable offline web ecosystem with meaningful fictional sites and searchable content.
+3. Add the approved social-media experience and YouTube-like video platform/site. Phone and computer should share coherent social identities/content rather than duplicate disconnected systems.
+4. Research a local-media approach and required approved assets before implementing playback. The active asset hold remains in force: do not generate, review or integrate artwork/media, and do not ship an empty player shell. Coordinate runtime/audio dependencies with Phase 8.
+5. Connect NPC/world email only where authored incoming messages and response loops exist; distinguish drafts/local sent copies from delivered in-world mail.
+6. Replace checkbox-only Projects/Work with substantive interactions and useful outputs. Connect Files, Notes, Notebooks and Spreadsheets to player projects, research or budgeting; consolidate overlap if appropriate.
+7. Preserve and deepen Harbour Days, Last Stand and Tidebound Trail based on actual player value. Do not add arbitrary games or puzzle/board/card mini-games.
+8. Research whether a richer desktop/window/taskbar environment materially improves immersion before adding framework complexity.
 
-The previously researched Last Stand career-record slice is deferred. It is not the next task by default.
+The previously researched Last Stand career-record slice remains deferred; it is not the next task by default.
 
 **Exit:** computer browsing, social/media experiences, communications, projects and games provide worthwhile repeat use; state is offline and save-slot-safe; phone/computer social content is shared; no placeholder apps or misleading controls remain.
 
