@@ -2,7 +2,7 @@
 
 ## Governing rules
 - Source of truth: `candy222006/the-neighbours-remaster`; refresh main, PRs and Actions before each task.
-- Avi owns end-to-end execution and routine coordination. Candy retains consequential creative decisions and the asset hold.
+- Avi owns end-to-end execution and routine coordination. Candy retains consequential creative decisions and final approval of generated/sourced art before it becomes canon or runtime content.
 - One bounded task per branch/PR; no direct-to-main commits. Routine bounded PRs may merge after exact-head required verification passes under Candy's standing authorization.
 - No new characters, routes, jobs, schedules, invitations or major story consequences without Candy's creative approval.
 - Do not claim physical-device tests, human timed playthrough or Kannada review unless performed. Human timed playthrough and separate Kannada review are waived blockers.
@@ -21,11 +21,11 @@
 
 ## Phase 5 priorities and constraints
 - The existing computer is a prototype: offline local browser, basic mailbox, Projects/Work and local productivity tools, plus Harbour Days, Last Stand and Tidebound Trail.
-- Prioritise a believable offline web ecosystem and the approved social-media / YouTube-like video experience. The asset-upload hold remains active: do not inspect, review, generate, source, modify or integrate uploaded artwork/media; do not ship placeholder video controls or a player without approved playable media. See the Phase 5 social/video media plan.
+- Prioritise a believable offline web ecosystem and the approved social-media / YouTube-like video experience. Candy lifted the asset-upload hold on 31 Dec 2026; currently available visual inputs are character reference images only, with no separate environment, social-photo or video library. Audit existing art and environment concepts, then follow `docs/ART-ASSET-PRODUCTION-PLAN.md`. Preserve environment-first priority. Use free/no-cost sources selectively, verify individual licences and current provider terms, and keep all generated/sourced candidates review-only until Candy approves them. No paid subscription is assumed. Do not ship placeholder video controls or a player without approved playable media.
 - Make email/world communication truthful: local drafts/sent copies are not delivered NPC mail. Reuse coherent social identities/content across phone and computer rather than building disconnected duplicates.
 - Replace checkbox-only project flows with meaningful outputs; connect Files, Notes, Notebooks and Spreadsheets to existing player projects, research or budgeting where useful.
 - Preserve existing games and evaluate their actual player value before adding anything. Last Stand career-record expansion remains deferred.
-- No audio/runtime expansion before Phase 8. No artwork generation, review or integration while the asset-upload hold is active. No Xexy runtime/media while held.
+- No audio/runtime expansion before Phase 8. Asset generation/review is now permitted, but no candidate becomes canon or runtime content without Candy's approval. No Xexy runtime/media.
 
 ## Continuity and verification
 - Chapters One and Two are integrated; Phase 0–3 are accepted complete. Chapter Three is not to be started as a substitute for the Phase 5 feature sequence.
@@ -33,3 +33,10 @@
 - Browser CI uses desktop and narrow/touch viewport emulation; it is not a physical handset test.
 - No APK, Android WebView smoke test, offline reload acceptance, human timed playthrough, Kannada fluency review or full-campaign playtime claim is made.
 - Keep one bounded implementation slice active at a time; avoid workflow floods and shared-file collisions.
+
+
+## Asset production checkpoint — 1 January 2027
+- Asset hold lifted by Candy on 31 Dec 2026. Only character reference images are currently supplied; no dedicated environment, social-photo or video assets are available.
+- New plan: `docs/ART-ASSET-PRODUCTION-PLAN.md`. Audit existing repository art first; prioritise environments, especially the grandparents' house and connected spaces; then expand character/social content.
+- Free-tier quotas, watermark rules and commercial rights are variable. Do not promise fixed allowances or require paid services. Verify provider terms at time of use; check every external asset's individual licence.
+- Generated or sourced candidates remain unapproved until Candy explicitly approves them. Keep candidates out of runtime `public/` until approved and optimised.
