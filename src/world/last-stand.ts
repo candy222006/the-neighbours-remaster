@@ -82,11 +82,14 @@ export function stepBattle(state:BattleState,input:BattleInput,deltaSeconds:numb
   if(input.fire)fireBattleWeapon(state,input.aimX||Math.cos(p.angle),input.aimY||Math.sin(p.angle));
   for(const bot of state.bots){
     if(!bot.alive)continue;
-    bot.reloadTimer=Math.max(0,(bot.reloadTimer??0)-dt);
-    if(bot.reloadTimer===0&&(bot.ammo??0)<=0&&(bot.reserve??0)>0){
-      const capacity=bot.weapon==='rifle'?24:12,load=Math.min(capacity,bot.reserve??0);
-      bot.ammo=load;bot.reserve=(bot.reserve??0)-load;bot.reloadTimer=0;
+    if((bot.reloadTimer??0)>0){
+      bot.reloadTimer=Math.max(0,(bot.reloadTimer??0)-dt);
+      if(bot.reloadTimer===0){
+        const capacity=bot.weapon==='rifle'?24:12,load=Math.min(capacity-(bot.ammo??0),bot.reserve??0);
+        bot.ammo=(bot.ammo??0)+load;bot.reserve=(bot.reserve??0)-load;
+      }
     }
+    if((bot.ammo??0)<=0&&(bot.reserve??0)>0&&(bot.reloadTimer??0)===0)bot.reloadTimer=1.1;
     const playerDistance=distance(bot,p);
     const nearestOpponent=state.bots.filter(other=>other.alive&&other.id!==bot.id)
       .reduce<BattleUnit>((best,other)=>distance(bot,other)<distance(bot,best)?other:best,p);
