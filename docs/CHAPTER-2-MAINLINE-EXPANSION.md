@@ -1,3 +1,7 @@
+> **Archive status — 31 December 2026:** This expansion file is retained as historical/source reference. Chapter Two is now integrated into `main` through PR #423; the old PR #283 is closed unmerged and superseded. Current Chapter Two acceptance and verification status is recorded in [the current continuity audit](CHAPTER-2-CURRENT-MAINLINE-CONTINUITY-AUDIT-2026-12-31.md). Historical PR #283 status lines below are archival and must not be read as current state.
+
+---
+
 ## Latest Chapter Two runtime integration checkpoint — 31 December 2026
 
 **The required runtime ledger remains 61/61.** The current branch now also reconciles the two optional top-level routes: C2-41 is a separate Sunday-morning Shetty-home story activity (not a resolver event, so it cannot pre-empt C2-13), while C2-63 remains archived and unscheduled. C2-41 is mutually exclusive with C2-28 morning, does not advance time, requires Deepa and Kabir to be present, and has first-meeting recovery for either character.
