@@ -54,7 +54,7 @@ const relationships = Object.fromEntries(keys.map(key => [key, {
 }]));
 
 function sharedEvent(arc, day, period, locationId, flags, week, presentCharacters = ['ananya', 'meera', 'devika'].filter(id => flags.includes('met-' + id))) {
-  return sharedEvent(arc, day, period, locationId, flags, week, presentCharacters);
+  return arc.getSharedSpaceArcEvent(day, period, locationId, flags, week, presentCharacters);
 }
 
 test('the Chapter Two shared-space opening is available in week two at the scheduled square gathering', async () => {
