@@ -33,6 +33,10 @@ jobs:
           tar -xf /tmp/blender.tar.xz -C /tmp/blender --strip-components=1
           /tmp/blender/blender --version
 
+      - name: Fetch reviewed Poly Haven CC0 sky and vegetation source files
+        working-directory: art-bible/blender
+        run: python3 download_polyhaven_assets.py
+
       - name: Build and render low-cost review image
         working-directory: art-bible/blender
         env:
