@@ -1937,3 +1937,19 @@
 @media (prefers-reduced-motion:reduce){
  .title-menu-panel,.title-world-note{animation:none}
 }
+
+
+/* Landscape boot composition and Android gesture-safe spacing. */
+.boot-screen{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+@media (orientation:landscape) and (max-height:520px){
+ .boot-screen{gap:8px}
+ .boot-game-logo{width:min(48vw,430px);max-height:43vh;margin:-1vh auto 0}
+ .boot-character-stage{height:40vh;width:min(62vw,650px)}
+ .boot-screen .boot-game-logo+p{margin-top:0}
+ .boot-caption{font-size:7px}
+ .boot-loading-rule{margin-top:4px}
+}
+@media (max-width:700px) and (orientation:landscape){
+ .boot-game-logo{width:min(48vw,390px);max-height:40vh}
+ .boot-character-stage{width:60vw;height:37vh}
+}
