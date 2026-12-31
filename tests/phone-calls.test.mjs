@@ -190,3 +190,50 @@ test('Arjun family call uses the bounded authored replacement without changing i
   assert.equal(arjun.flag, 'personal-call-arjun');
   assert.equal(arjun.response, "He asks whether the old gate is still giving you trouble. You tell him it sticks unless you lift it a little as you pull it shut. He laughs, says he was hoping it might have improved with age, then asks whether you have started finding your way around the lane without having to think about every turn. You tell him you're getting used to the familiar bits and noticing the rest. He says that's how it happens: first you remember the places, then you start having your own small reasons to go back to them. He is between work things and doesn't keep you long. Before ending the call, he reminds you to send a picture if you find something worth showing him. You tell him you'll try to get one that isn't blurry. He says that would already be an improvement.");
 });
+
+test('outgoing family call state is single-session, validated and save-slot scoped', async () => {
+  const { getPhoneCallSession, startPhoneCall, selectPhoneCallResponse, endPhoneCall } = await loadModule('../src/world/phone-calls.ts');
+  const firstSlot = ['met-ananya'];
+  const secondSlot = ['met-meera'];
+  const started = startPhoneCall(firstSlot, 'arjun', 'voice', 4, 'EVENING');
+  assert.ok(started);
+  assert.deepEqual(getPhoneCallSession(started), {
+    version: 1, character: 'arjun', mode: 'voice', startedDayIndex: 4, startedPeriod: 'EVENING'
+  });
+  assert.equal(startPhoneCall(started, 'lakshmi', 'voice', 4, 'EVENING'), null);
+  assert.equal(startPhoneCall(secondSlot, 'lakshmi', 'voice', 4, 'EVENING')?.length, 2);
+  assert.equal(getPhoneCallSession(secondSlot)?.character, 'lakshmi');
+  assert.equal(getPhoneCallSession(started)?.character, 'arjun');
+  assert.equal(selectPhoneCallResponse(started, 'personal-call-lakshmi', 0), null);
+  const selected = selectPhoneCallResponse(started, 'personal-call-arjun', 0);
+  assert.ok(selected);
+  assert.equal(getPhoneCallSession(selected)?.selectedChoiceIndex, 0);
+  assert.equal(getPhoneCallSession(selected)?.selectedChoiceFlag, 'personal-call-arjun');
+  assert.deepEqual(endPhoneCall(selected), ['met-ananya']);
+});
+
+test('active outgoing call survives dedicated save-flag retention and malformed state is discarded', async () => {
+  const { getPhoneCallSession, startPhoneCall, retainPhoneCallFlags, endPhoneCall } = await loadModule('../src/world/phone-calls.ts');
+  const started = startPhoneCall(['met-nandini'], 'nandini', 'video', 18, 'NIGHT');
+  assert.ok(started);
+  const retained = retainPhoneCallFlags(started, ['met-nandini', 'older-critical-flag']);
+  assert.deepEqual(getPhoneCallSession(retained), {
+    version: 1, character: 'nandini', mode: 'video', startedDayIndex: 18, startedPeriod: 'NIGHT'
+  });
+  assert.deepEqual(retainPhoneCallFlags(['phone-call-session:v1:{broken'], ['met-nandini']), ['met-nandini']);
+  assert.deepEqual(endPhoneCall(retained), ['met-nandini', 'older-critical-flag']);
+});
+
+test('family call launcher resumes the saved day and selected response without duplicating history', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /startPhoneCall\(state\.flags, character, mode, getObjectiveDayIndex\(\), currentWorldPeriod\(state\.world\)\)/);
+  assert.match(main, /getFamilyCheckIns\(session\.startedDayIndex\)/);
+  assert.match(main, /getPhoneCallSession\(state\.flags\)/);
+  assert.match(main, /selectPhoneCallResponse\(state\.flags, choice\.flag, availableChoices\.indexOf\(choice\)\)/);
+  assert.match(main, /phoneCallSession\?\.selectedChoiceIndex/);
+  assert.match(main, /RESUME CALL/);
+  assert.match(main, /family-call-hangup/);
+  assert.match(main, /state\.flags = endPhoneCall\(state\.flags\)/);
+  assert.match(main, /retainPhoneCallFlags\(rawFlags, restoredFlagsWithOutdoorObservations\)/);
+  assert.match(main, /phone-call-session:v1:/);
+});
