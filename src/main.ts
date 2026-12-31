@@ -2124,13 +2124,24 @@ function recordPublicPlaceActivityVisit(activityId: string): void {
     'visit-store': 'provision',
     'tea-break': 'tea',
     'visit-bakery': 'bakery',
+    'browse-bakery-counter': 'bakery',
     'visit-pharmacy': 'pharmacy',
+    'browse-pharmacy-shelves': 'pharmacy',
     'visit-clothing-store': 'clothing-store',
+    'browse-clothing-racks': 'clothing-store',
     'visit-market': 'market',
+    'browse-market': 'market',
+    'browse-market-stalls': 'market',
     'visit-cafe': 'cafe',
+    'settle-at-cafe': 'cafe',
     'visit-boutique': 'boutique',
+    'browse-boutique': 'boutique',
     'visit-barber-shop': 'barber-shop',
+    'browse-barber-menu': 'barber-shop',
     'visit-boathouse': 'boathouse',
+    'boat-shoreline-loop': 'boathouse',
+    'boat-reed-bed-drift': 'boathouse',
+    'boat-lake-circuit': 'boathouse',
     'visit-mall': 'mall',
     'mall-matinee': 'mall',
     'mall-arcade-session': 'mall',
@@ -4234,6 +4245,7 @@ function renderDailyLife(): void {
       if (boatTrip) {
         const purchase = purchaseBoatTrip(state.economy, boatTrip.id);
         if (!purchase.ok) { toast(purchase.reason === 'insufficient-funds' ? 'Not enough cash for that boat trip.' : 'That boat trip is unavailable.'); return; }
+        recordPublicPlaceActivityVisit(result.activity.id);
         state.world = result.state;
         state.economy = purchase.economy;
         state.history.push(day + ' · ' + period + ' — ' + result.activity.label + '. ' + purchase.trip.resultText);
