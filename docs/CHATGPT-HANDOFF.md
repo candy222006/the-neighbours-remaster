@@ -16,7 +16,7 @@
 - Latest Phase 4 integrated verification: 1,219/1,219 automated tests and 46/46 desktop/narrow browser tests; Main Verify #53008109044 and Pages deploy #53008109109 passed after the docs handoff merge.
 - Phase 5 is now unblocked: computer and substantial games. Start with a source-backed audit and one bounded vertical slice; do not create empty shells or arbitrary mini-games.
 - PR #466 (Townline) merged to main as `442733e5c2047703deaa9df17c6b19135bb76a0a`. It adds the fifth offline Harbour Web site and shares the phone's save-backed feed, eight text-only profiles, likes, read markers, local player posts and local comments. It adds no media playback, duplicate social state, NPC delivery or automatic replies.
-- Post-merge Pages deploy #53016326264 passed; Main Verify #53016326039 was still running at the latest check. Do not treat the merge as fully verified until that run completes.
+- Post-merge Pages deploy #53016326264 and Main Verify #53016326039 both passed on merge commit `442733e5c2047703deaa9df17c6b19135bb76a0a`.
 - The next bounded Phase 5 task is the social/video media plan in `docs/research/PHASE-5-SOCIAL-VIDEO-PLATFORM.md`. It recommends extending shared social content, local native video playback only after a real approved media catalogue exists, and a provenance manifest. This PR is research/design only; no runtime code or media assets are added.
 
 ## Phase 5 priorities and constraints
