@@ -23,7 +23,7 @@ import { getC228MainlineEvent, getC241OptionalEvent } from './story/arcs/shared-
 import { getChapterTwoCloseEvent } from './story/chapter-two-close';
 import { getFamilyCallArcEvent } from './story/arcs/family';
 import { getFamilyCheckIns, type FamilyCheckIn } from './story/family-checkins';
-import { endPhoneCall, getFamilyCallJournalTitle, getPhoneCallHistory, getPhoneCallSession, retainPhoneCallFlags, selectPhoneCallResponse, startPhoneCall, type PhoneCallCharacter, type PhoneCallMode } from './world/phone-calls';
+import { endPhoneCall, getFamilyCallJournalTitle, getPhoneCallHistory, getPhoneCallSession, retainPhoneCallFlags, selectPhoneCallResponse, startPhoneCall, type PhoneCallMode } from './world/phone-calls';
 import { createPlayerPhoneMessage, getPlayerPhoneMessages, retainPlayerPhoneMessageFlags, PLAYER_PHONE_MESSAGE_MAX_LENGTH } from './world/phone-outbox';
 import { getNextSocialFeedPostToPublish, getPublishedSocialFeedPosts, getSocialFeedPublicationStamp, getVisibleSocialFeedComments, recordSocialFeedPublication, retainSocialFeedFlags } from './world/phone-social-feed';
 import { AUTHORED_PHONE_CONVERSATIONS } from './world/phone-authored-content';
@@ -733,7 +733,7 @@ function openPhone(): void {
   $('#phone-modal').hidden = false;
 }
 
-type PhoneFamilyCallCharacter = PhoneCallCharacter;
+type PhoneFamilyCallCharacter = FamilyCheckInCharacter | 'raghav' | 'arjun';
 
 function openFamilyCall(character: PhoneFamilyCallCharacter, mode: PhoneCallMode = 'voice'): void {
   const activity = getPersonalActivityEvent('family-call');
