@@ -23,9 +23,9 @@
 - **#449 Ananya authored content — open/ready/unmerged**; source for #450. No Rohan contact/thread was created.
 - **#447 Arjun call content — open/ready/unmerged**; documentation-only candidate for existing call. **#446 Raghav call content/research is merged**, but neither candidate is runtime-integrated by that fact.
 - **#442 call interaction research** and **#444 calendar/invitation research** are merged. Calls remain authored story interactions; video calls are illustrated scenes, not live AV. Calendar has one authored invitation plus personal reminders.
-- **#451 revised Phase 4 matrix/handoff** is documentation-only; exact Verify #52975547532 passed both jobs on head `c80ef9ad2f54d02cbcc8cad5f62b4430dc963d5e`. The Nikhil/Sahana continuity notes are present in the handoff.
-- **#452 player-originated messaging research** is documentation-only; exact Verify #52975369859 passed both jobs on head `32e282464a87b7cbea9804d4d636287f36021bb6`. It defines the next researched messaging implementation slice.
-- #453 was a duplicate draft research note created during the takeover audit; it has been closed in favour of the more complete #452 brief.
+- **#451 revised Phase 4 matrix/handoff** is documentation-only, open and ready for review. The handoff preserves the Nikhil/Sahana continuity notes; the matrix distinguishes integrated main behaviour from unmerged candidates.
+- **#452 player-originated messaging research and Meera content pack** is documentation-only, draft/unmerged; current head `081c764a1d84f07c2ae650dedebd06bbb1f2db9b` is undergoing exact-head Verify. It defines a multi-turn authored Meera conversation using existing C2-47 context and schedule data; it is not runtime-integrated.
+- #453 was a duplicate draft research note and is closed in favour of #452. No runtime work was lost.
 - #448/#450 browser runs include desktop and narrow/touch viewport emulation, not physical handset acceptance. PR review does not authorize merge; obtain Candy's explicit merge decision.
 
 ## Remaining Phase 4 gaps
