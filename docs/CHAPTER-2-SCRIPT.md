@@ -148,7 +148,8 @@ The dates below are intended anchors. During implementation, availability window
 | Thu 18 Jun, evening | C2-43 — What an agreement can actually promise | Devika's plain-language limits and a voluntary exception; no rota is assumed. |
 | Fri 19 Jun, morning | C2-19 — The drawing from the entrance | Ananya presents two viable layout options and states her recommendation with its trade-off. |
 | Fri 19 Jun, evening | C2-48 — The version she hasn't sent | Tara's rehearsal process begins with a focused request for useful feedback. |
-| Sat 20 Jun, morning | C2-65 — The market under the awnings | Established Monsoon Welcome Market; ordinary seasonal town life, with Isha/Tara only if both are known and present. |
+| Sat 20 Jun, morning | C2-60 — A page that belongs to her | Isha returns to her own visual-communication coursework; distinct from the neighbourhood notice. |
+| Sat 20 Jun, morning | C2-65 — The market under the awnings | Established Monsoon Welcome Market; ordinary seasonal town life with vendors and visitors. |
 | Sat 20 Jun, afternoon | C2-01 — A place people use differently | Existing opening anchor; preserve current route variants and presence rules. |
 | Sun 21 Jun, morning | C2-45 — The time they can actually give | Kavitha and Sandeep explain their availability and create the written note later seen at the noticeboard. |
 | Sun 21 Jun, afternoon | C2-54 — The last tray isn't the last batch | Kavya makes a small-batch decision based on the bakery's actual afternoon rhythm. |
@@ -175,7 +176,7 @@ The dates below are intended anchors. During implementation, availability window
 | Wed 24 Jun, night | C2-62 — The house after the last light | Candy returns to his grandparents' home; a quiet family midpoint about belonging without turning the stay into a duty. |
 | Wed 24 Jun, night | C2-64 — The lane without lights | Brief power cut creates an ordinary shared neighbourhood moment; no emergency or new system. |
 | Thu 25 Jun, afternoon | C2-68 — The version she sent | Isha shares the first impression of her own coursework; Candy does not approve or edit it. |
-| Thu 25 Jun, afternoon | C2-22 — A notice for someone arriving late | Isha tests whether a newcomer can understand the current state; Devika's wording boundary is integrated as a written note. |
+| Thu 25 Jun, afternoon | C2-22 — A notice for someone arriving late | Candy reads the notice alone and tests whether a newcomer can understand the current state; Devika's wording boundary is integrated as a written note. |
 | Thu 25 Jun, evening | C2-72 — A call from Appa | Candy and Raghav share a warm conversation without pressure to shorten the stay. |
 | Thu 25 Jun, evening | C2-26 — A game without a host | Rohan's friendship develops through reciprocal, unstructured time. |
 | Fri 26 Jun, morning | C2-77 — The bridge that stayed up | Ananya's children continue their paper-bridge experiment; Candy is a neighbour, not a helper or tutor. |
@@ -183,7 +184,6 @@ The dates below are intended anchors. During implementation, availability window
 | Fri 26 Jun, afternoon | C2-36 — The day before the trial | Candy approaches the trial as an ordinary user, not an organiser or assigned observer. |
 | Fri 26 Jun, evening | C2-81 — The route he won't rush | Sandeep handles a delivery delay honestly and leaves ordinary decisions with his team. |
 | Fri 26 Jun, evening | C2-21 — The work that cannot be promised | Kiran separates an observation, a report and a professional inspection. |
-| Sat 20 Jun, morning | C2-60 — A page that belongs to her | Isha returns to her own visual-communication coursework; distinct from the neighbourhood notice. |
 | Sat 27 Jun, morning | C2-70 — The names in the notebook | Kavitha's private field notebook shows curiosity beyond teaching and family logistics. |
 | Sat 27 Jun, afternoon | C2-78 — The stop on a separate card | Kabir tests a movable bus-stop card and retains ownership of his model. |
 | Sat 27 Jun, afternoon | C2-12 — A week on the ground | Existing trial anchor; retain all four participation outcomes. |
@@ -1676,7 +1676,17 @@ The diagram is small, but it gives me enough to understand which part of the squ
 
 I read the wording about maintenance. It asks people to keep the walking route clear, but it does not say that every household has accepted a rota or that someone who notices a problem must repair it. The distinction matters. A person can understand what is being tried without being handed a responsibility that was never discussed.
 
-I step back towards the path and look at the page from the distance where someone might notice it while passing. The heading is clear. The smaller details take longer, but the temporary status is visible before the rest. It is not a complete record of the conversations that led here, and it does not need to be. It tells someone arriving late what is planned and what remains undecided.
+I read the word “may” again. It is doing more work than it looks like. The notice does not say the bench will be removed, or that the seat is closed. It says it may be moved during a temporary trial. That leaves room for the residents to test a position and decide later, instead of pretending the drawing has already settled the question. Someone arriving without the earlier conversations should be able to understand that this is a trial, not a permanent change.
+
+I look at the diagram from the entrance, then from the green-path side. From one angle the arrow seems to stop beside the bench; from the other it points through the narrow gap. I can work out what it means because I know the square, but someone who has not heard the conversations may not. The notice says the route should stay clear, but it could show where the route begins more clearly. A diagram should help a person orient themselves, not make them guess which line matters.
+
+The wording about the bench leaves a practical question. If it may be moved, can someone still sit there during the trial? The note says people may pause beside it when doing so does not block the route. That preserves ordinary use without promising that every position will work. It does not say the bench is reserved for anyone, or that people should avoid the area. The difference matters to a person who relies on that seat while waiting or resting.
+
+The empty contact box looks unfinished at first. I imagine someone expecting a name or number and finding nothing. But the residents have not agreed who should receive comments. Filling it with one person's details would make that person responsible before they had accepted anything. A review date would be another promise; it should not appear until the residents have decided when and how to review the trial. Leaving both blank is more honest than inventing a contact or deadline.
+
+I think about the maintenance line again. It asks people to keep the route clear, not to repair the bench, sweep the square or take responsibility for every problem. Someone can still speak to a resident when they see one, but the notice does not create a reporting channel. It is better to leave that distinction visible than to make the page sound complete by inventing a process. If residents later agree on a voluntary arrangement, it can be explained separately.
+
+From a few steps back, the heading and date are easy to see; the smaller text takes longer. A person arriving late should be able to tell what is planned, when it is planned, and whether the arrangement is permanent before reading every detail. The page does not need to retell the conversations that came before it. It needs to orient someone without making them feel they have agreed to anything or inherited a task.
 
 I leave the notice where it is. I do not know who prepared the draft, and I have not been asked to explain it to anyone else. I can read it, understand the limits of the trial and continue with my day.
 

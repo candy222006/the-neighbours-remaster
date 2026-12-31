@@ -238,7 +238,7 @@ test('C2-60 is Isha’s four-choice coursework scene with Isha and Deepa first-m
 
   const known = youth.getIshaMainlineDesignEvent('SATURDAY', 'MORNING', 'shetty-home', [
     'met-isha', 'met-deepa-shetty', 'c2-49-complete'
-  ], 3);
+  ], 2);
   assert.ok(known);
   assert.doesNotMatch(known.text, /I’m Isha/);
   assert.doesNotMatch(known.text, /I’m Deepa, Isha and Kabir’s mother/);
