@@ -1,0 +1,56 @@
+# Grandparents' House — Blender Environment Workbench
+
+**Asset ID:** `GH-EXT-PROOF-001`  
+**Status:** first editable procedural 3D construction pass; not art-approved and not integrated into runtime.
+
+## What this pass builds
+
+`build_rao_house.py` creates an editable Blender scene for the existing Srinivasa and Saraswathi Rao property:
+
+- spacious contemporary family-home massing with a Mangalore-tile gable roof;
+- individual overlapping terracotta roof tiles, exposed rafters and deep eaves;
+- shaded veranda, stone-based columns, timber entrance and broad windows;
+- restrained laterite boundary, open gate, stone arrival path and front steps;
+- custom procedural coconut/areca palms, banana plants, mango canopy and garden shrubs;
+- layered green ridge behind the property;
+- 16:9 architectural camera, tropical daylight and editable procedural materials.
+
+This is 3D geometry rendered into a 2D background. It is not a painted background, generated image, stock collage or CSS illustration. The current scene is a first construction pass; proportions, camera, materials and botanical forms need a proper render review and revision.
+
+## Build
+
+Use Blender 4.5 LTS or newer:
+
+```bash
+blender -b --python build_rao_house.py
+```
+
+The script saves `rao_house_exterior_proof.blend` and renders `rao_house_exterior_proof.png` beside itself. Output is 2560×1440 with Cycles denoising. For a fast preview, temporarily lower `scene.cycles.samples` to 16; final review should use at least 64 samples and inspect roof repetition, plant silhouettes, contact shadows, facade scale and crop safety.
+
+## Asset provenance and licence plan
+
+The current script uses **original procedural geometry and procedural materials only**. No external model, texture, HDRI, reference photograph or generated image is embedded. This keeps the construction pass reproducible and avoids unverified redistribution.
+
+Researched CC0 candidates for a later, individually reviewed realism pass:
+
+| Candidate | Creator / evidence | Licence | Proposed use / decision |
+|---|---|---|---|
+| [Pachira Aquatica 01](https://polyhaven.com/a/pachira_aquatica_01) | Rico Cilliers (modeling), Rob Tuytel (scanning); 77K tris, 6.9m wide | CC0 per Poly Haven | Tropical broadleaf candidate for a garden specimen/background silhouette. Inspect downloaded model and scale before use; not yet downloaded or integrated. |
+| [Island Tree 03](https://polyhaven.com/a/island_tree_03) | Rico Cilliers / Rob Tuytel; coastal tree, 5M tris, 8.5m wide | CC0 per Poly Haven | Possible distant greenery source only; high polygon count means LOD/decimation is required. Not a coconut-palm substitute. |
+| [Palm Tree Bark](https://polyhaven.com/a/palm_tree_bark) | Dimitrios Savva (photography), Rico Cilliers (processing) | CC0 per Poly Haven | PBR bark texture candidate for custom palm trunks. Test 2K/4K scale and colour before integration. |
+| [Shrub 03](https://polyhaven.com/a/shrub_03) | Poly Haven model library | CC0 per Poly Haven | Small planted-bed candidate only after botanical review; do not assume regional fit from the listing. |
+
+Poly Haven states that its HDRIs, textures and 3D models are CC0 and may be used commercially without attribution: https://polyhaven.com/en/license. Every selected file still needs its own downloaded-file record, source URL, creator, resolution/format, modifications and intended layer in the asset register. A library listing is not proof that a specific model suits the Rao property.
+
+## Acceptance gates before runtime use
+
+1. Run the script in Blender and inspect the actual 2560×1440 render at full resolution.
+2. Replace weak or obviously procedural-looking plant forms with individually inspected high-quality CC0 assets or improved authored meshes.
+3. Check the architecture against coastal-Karnataka references: contemporary family home, Mangalore tiles, shaded veranda, deep eaves, timber, restrained laterite/stone and planted setbacks. It must not read as a mansion, resort, apartment or generic villa.
+4. Test crops at 787×360 and 20:9 landscape; keep the full roofline and veranda legible.
+5. Create a separate loading-camera composition only after the house scene passes review.
+6. Keep this proof out of runtime until visual review and asset-register approval.
+
+## Execution limitation
+
+The initial authoring container has no Blender executable and cannot resolve external download hosts. The source has been syntax-checked, but the `.blend` file and rendered PNG have **not** been produced or visually verified here. Do not represent this script as a completed render. Blender must execute it before any visual-quality claim is made.
