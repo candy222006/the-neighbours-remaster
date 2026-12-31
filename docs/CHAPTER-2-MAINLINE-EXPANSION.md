@@ -4,11 +4,10 @@
 
 **C2-01/C2-12 attendance and recovery:** shared-space opening and trial dialogue is gated by both prior acquaintance and actual presence. Choice responses include all eligible residents who are present, while solo-resident scenes remain self-contained. If C2-01 was missed in its original window, the later C2-12 trial remains reachable and explicitly attributes earlier progress to residents. Candy-only trial text and C2-14 close reflections distinguish a private first visit, an attended resident-led opening, and a missed opening.
 
-**Exact-head verification:** PR #283 head `fb5fb2e71896ce50b9778aa0dca76227832ac3f4`; Verify game [#52871778944](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52871778944) passed **762/762 tests**, story/relationship validation, TypeScript checking and Vite production build. The route parser reports **72,192 / 72,271 / 72,385** shortest/representative/longest selected-path words. This is a full-attendance/full-cast editorial estimate, not measured runtime.
+**Last verified runtime/source head:** `fb5fb2e71896ce50b9778aa0dca76227832ac3f4`; Verify game [#52871778944](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52871778944) passed **762/762 tests**, story/relationship validation, TypeScript checking and Vite production build. The current branch has only documentation-status changes since that verified code head. The route parser reports **72,192 / 72,271 / 72,385** shortest/representative/longest selected-path words. This is a full-attendance/full-cast editorial estimate, not measured runtime.
 
 **Still outstanding:** final route-by-route continuity and voice review, a timed story-only playthrough and native-speaker Romanized Kannada review. No manual playthrough, Android-device test or APK build is claimed. PR #283 remains open, draft and unmerged; Chapter Three and new gameplay/system work remain out of scope.
 
----
 ---
 
 ## Latest Chapter Two runtime integration checkpoint — 30 December 2026

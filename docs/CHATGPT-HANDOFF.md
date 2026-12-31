@@ -1,6 +1,6 @@
 ## Latest Chapter Two story checkpoint — 31 December 2026
 
-- Exact PR #283 head: `fb5fb2e71896ce50b9778aa0dca76227832ac3f4`. Verify game [#52871778944](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52871778944) passed on this exact head: **762/762 tests**, story/relationship validation, TypeScript checking and Vite production build.
+- Last verified PR #283 runtime/source head: `fb5fb2e71896ce50b9778aa0dca76227832ac3f4`. Verify game [#52871778944](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52871778944) passed on this exact code head: **762/762 tests**, story/relationship validation, TypeScript checking and Vite production build. The current branch has only a documentation-status refresh since that verified code head.
 - All **61 required Chapter Two screenplay entries are connected to runtime**. The two optional top-level entries are C2-41 (now a separate no-time Shetty-home story activity) and C2-63 (archived and unscheduled). C2-28 morning remains an alternative to C2-41, not an additional required scene.
 - C2-41 requires Deepa and Kabir to be actually present, recovers only missing first meetings, and is offered separately from the C2-13 Deepa callback so it does not take priority away from that callback.
 - C2-01/C2-12 now preserve actual acquaintance and presence for every resident line. If C2-01 is missed, C2-12 remains reachable in its later scheduled window with an honest resident-led recap. Candy-only trial paths distinguish an earlier private visit, an earlier resident-led conversation, and a missed opening; C2-14's close preserves that history.
@@ -9,7 +9,6 @@
 - PR #283 remains open, draft and unmerged. PR #371 remains separate, open, draft and unmerged. No merge/rebase, manual playthrough, native-speaker review, Android-device test or APK readiness is claimed.
 - Remaining story gates: final route-by-route continuity and voice review, a timed story-only playthrough covering representative and missed-thread routes, and a fluent native-speaker review of Romanized Kannada. Chapter Three, new free-roam systems, environment art, audio and Android packaging remain parked until those gates pass.
 
----
 ---
 
 ## Latest combined story audit checkpoint — 31 December 2026
@@ -68,7 +67,6 @@ Chapter One PR #371 remains open, draft and unmerged at source/test head `67168c
 
 ---
 ---
----
 
 ---
 
@@ -81,7 +79,6 @@ Chapter One PR #371 remains open, draft and unmerged at source/test head `67168c
 - Documentation head `02221d6538843ed8bef2fcbcb93f6e0de6bfeea3` passed Verify game **#3590**: **615/615 tests**, story/relationship validation, TypeScript checking and Vite production build. [Run #3590](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52614441008).
 - This is a final-scene/close integration only. The other **57 required Chapter Two mainline entries remain screenplay-only** and still need controlled runtime integration. Do not describe the full 61-entry chapter as playable or complete. The full timed playthrough remains outstanding.
 
----
 ---
 
 ## Current Chapter Two execution checkpoint — 29 December 2026

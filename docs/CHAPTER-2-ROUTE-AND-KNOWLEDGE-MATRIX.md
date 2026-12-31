@@ -1,10 +1,10 @@
 ## Latest verified Chapter Two checkpoint — 31 December 2026
 
-- Exact PR #283 head: `fb5fb2e71896ce50b9778aa0dca76227832ac3f4`. Verify game [#52871778944](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52871778944) passed on this exact head: **762/762 tests**, story/relationship validation, TypeScript checking and Vite production build.
+- Last verified PR #283 runtime/source head: `fb5fb2e71896ce50b9778aa0dca76227832ac3f4`. Verify game [#52871778944](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52871778944) passed on this exact code head: **762/762 tests**, story/relationship validation, TypeScript checking and Vite production build. The current branch has only documentation-status changes since that verified code head.
 - The route parser reports **72,192 shortest / 72,271 representative / 72,385 longest** player-facing words across 61 required entries and seven major choices under full-attendance/full-cast assumptions. These are editorial selected-path estimates, not measured playtime or a typical-playthrough prediction.
 - The eight shared-period pairs requiring a no-time secondary interaction remain protected by source-level regression tests and explicit route-order notes; all sixteen same-date/period groupings have been audited.
 - The runtime crosswalk records 61/61 required entries connected. Optional C2-41 is now a separate Shetty-home story activity and does not pre-empt the C2-13 Deepa callback; C2-63 remains unscheduled.
-- C2-01 missed-window recovery, presence-gated C2-12 choice responses, private-trial continuity and C2-14 reflection are regression-tested. The seven approved major choices remain unchanged.
+- C2-01 missed-window recovery, presence-gated C2-12 choice responses, private-trial continuity and C2-14 reflection (including prior participation when the later trial is private) are regression-tested. The seven approved major choices remain unchanged.
 - PR #283 remains open, draft and unmerged. PR #371 remains separate, open, draft and unmerged. No manual playthrough, native-speaker review, Android test or APK readiness is claimed.
 
 ## Isha callback window and exact-head verification — 31 December 2026
@@ -112,7 +112,6 @@ Chapter One PR #371 remains open, draft and unmerged at source/test head `67168c
 
 ---
 
----
 ---
 ---
 
@@ -508,7 +507,7 @@ The date/location anchors in Section 2 were checked against the master screenpla
 
 The current screenplay contains **63 top-level scene headings**: 61 required mainline entries and two optional sections (C2-41 and C2-63). The dated route matrix contains 63 rows: 61 required entries plus the optional C2-28 morning segment and C2-41 alternate. C2-63 remains optional and unscheduled.
 
-The exact-head selected-path parser reports **72,067 shortest / 72,146 representative / 72,260 longest** player-facing words across the 61 required entries and seven major choices, under full-attendance/full-cast assumptions. The shortest route clears the 72,000-word editorial floor by **67 words**. At 240 WPM these text estimates are approximately 5 h 00 min / 5 h 01 min / 5 h 01 min. The representative value is the lower median-length branch per matched choice group, not a prediction of a typical playthrough.
+The exact-head selected-path parser reports **72,192 shortest / 72,271 representative / 72,385 longest** player-facing words across the 61 required entries and seven major choices, under full-attendance/full-cast assumptions. The shortest route clears the 72,000-word editorial floor by **192 words**. At 240 WPM these text estimates are approximately 5 h 01 min / 5 h 01 min / 5 h 02 min. The representative value is the lower median-length branch per matched choice group, not a prediction of a typical playthrough.
 
 The parser jointly matches C2-01 with its C2-12 carry-forward; C2-12 choice/outcome with the C2-14 reflection; C2-28 choice/outcome with its C2-14 callback; C2-43 with the C2-22 wording callback; C2-47 with its C2-14 callback; and C2-58 with the C2-26 invitation callback. It selects one branch at each of the seven approved major choices and assumes the relevant named residents are known and naturally present where the full-attendance route requires them.
 
