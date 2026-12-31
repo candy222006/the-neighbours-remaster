@@ -129,8 +129,10 @@ const FAMILY_CALL_JOURNAL_TITLES: Record<string, string> = {
 };
 
 /** Return the canonical Recent Calls title for a completed family-call activity choice. */
-export function getFamilyCallJournalTitle(choiceFlag: string): string | null {
-  return FAMILY_CALL_JOURNAL_TITLES[choiceFlag] ?? null;
+export function getFamilyCallJournalTitle(choiceFlag: string, mode: PhoneCallMode = 'voice'): string | null {
+  const title = FAMILY_CALL_JOURNAL_TITLES[choiceFlag];
+  if (!title) return null;
+  return mode === 'video' ? title.replace(/^A call with /, 'A video call with ') : title;
 }
 
 /** Calls are already persisted in the journal; expose only completed family-call entries. */
