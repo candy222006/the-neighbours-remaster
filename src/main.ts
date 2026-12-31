@@ -25,7 +25,7 @@ import { getFamilyCallArcEvent } from './story/arcs/family';
 import { getFamilyCheckIns, type FamilyCheckIn, type FamilyCheckInCharacter } from './story/family-checkins';
 import { getFamilyCallJournalTitle, getPhoneCallHistory } from './world/phone-calls';
 import { createPlayerPhoneMessage, getPlayerPhoneMessages, retainPlayerPhoneMessageFlags, PLAYER_PHONE_MESSAGE_MAX_LENGTH } from './world/phone-outbox';
-import { getNextSocialFeedPostToPublish, getPublishedSocialFeedPosts, getSocialFeedPublicationStamp, getVisibleSocialFeedComments, recordSocialFeedPublication, retainSocialFeedFlags, type SocialFeedPost } from './world/phone-social-feed';
+import { getNextSocialFeedPostToPublish, getPublishedSocialFeedPosts, getSocialFeedPublicationStamp, getVisibleSocialFeedComments, recordSocialFeedPublication, retainSocialFeedFlags } from './world/phone-social-feed';
 import { AUTHORED_PHONE_CONVERSATIONS } from './world/phone-authored-content';
 import { chooseAuthoredPhoneConversationResponse, getAuthoredPhoneConversationResponse, isAuthoredPhoneConversationAvailable, isAuthoredPhoneConversationUnread, markAuthoredPhoneConversationRead, retainAuthoredPhoneConversationFlags } from './world/phone-conversations';
 import { getVideoCallInvitation } from './world/video-calls';
