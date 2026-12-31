@@ -30,10 +30,11 @@ async function openTownline(page: Page): Promise<void> {
   await activate(drawer.locator('#dev-add-flag'));
   await drawer.locator('#dev-scene').selectOption('sunday-end');
   await activate(drawer.locator('#dev-jump'));
+  // The developer drawer overlays the dialogue controls; close it before advancing.
+  await drawer.evaluate(element => { (element as HTMLElement).hidden = true; });
   const endingNext = page.locator('#next-button');
   if ((await endingNext.textContent())?.includes('SKIP TEXT')) await activate(endingNext);
   await expect(page.locator('#chapter-complete')).toBeVisible();
-  await drawer.evaluate(element => { (element as HTMLElement).hidden = true; });
   await activate(page.locator('#start-free-roam'));
   await expect(page.locator('#daily-life-screen')).toBeVisible();
 
