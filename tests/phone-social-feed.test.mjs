@@ -60,6 +60,7 @@ test('comments and post-author replies have independent knowledge gates and pare
   const feed = await loadModule('../src/world/phone-social-feed.ts');
   const ananya = feed.AUTHORED_SOCIAL_FEED_POSTS.find(post => post.id === 'ananya-room-principle-01');
   assert.ok(ananya);
+  assert.deepEqual(feed.getVisibleSocialFeedComments(ananya, ['returned-devika-folder'], known()).map(item => item.id), []);
   assert.deepEqual(feed.getVisibleSocialFeedComments(ananya, ['met-ananya'], known()).map(item => item.id), []);
   assert.deepEqual(feed.getVisibleSocialFeedComments(ananya, ['met-ananya', 'returned-devika-folder'], known()).map(item => item.id), [
     'ananya-room-devika-comment',
