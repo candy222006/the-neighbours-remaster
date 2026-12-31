@@ -775,3 +775,11 @@ The dated screenplay progression and route matrix were independently checked: 62
 C2-46 remains Ananya's client-room follow-through, separate from C2-19's shared-square drawings. The C2-46/C2-51/C2-77/C2-79 knowledge chain, missed-scene recovery and C2-14 attendance-gated memories were rechecked. The scheduled C2-79 visit remains Candy and Nikhil only; its optional three-neighbour exchange is excluded from the selected-path count because those neighbours are not scheduled at the café in that window. C2-74's non-time-advancing tea-stall conversation precedes time-costing C2-46 in their shared Tuesday-morning period.
 
 No story/runtime defect was found in this cross-check, and no scene, dialogue, choice, flag, schedule or presence window was changed. The seven major choices remain unchanged. Human timed story-only playthrough, manual missed-thread execution and fluent Karnataka Kannada sign-off remain outstanding; no measured runtime, Android-device test or APK readiness is claimed. Chapter Three remains out of scope until Chapter Two passes its human acceptance gates.
+
+## Current owner decision — acceptance gates updated (31 December 2026)
+
+The project owner has explicitly waived the human timed story-only playthrough and the separate fluent-Kannada sign-off as Chapter Two acceptance requirements. These are **not outstanding blockers** and must not be used to hold Chapter Two completion or the next project step.
+
+The accepted basis for Chapter Two story review is the source-level continuity/route audit and automated validation. The exact documentation-head Verify run [#52930456658](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52930456658) passed; the preceding source/test checkpoint passed **765/765 tests**, story/relationship validation, TypeScript checks and the Vite production build.
+
+This waiver does not convert unperformed manual checks into completed tests. Do not claim a measured 5–6-hour playtime, human playthrough, native-speaker Kannada review, Android-device test, deployment or APK readiness. Preserve those distinctions in future status reports.
