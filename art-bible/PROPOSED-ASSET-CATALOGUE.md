@@ -176,7 +176,7 @@ No pack is automatically approved. Every individual item must be inspected and a
 - [ambientCG](https://ambientcg.com/) — CC0 material maps and HDRIs; use only as material inputs in authored art. Licence: https://docs.ambientcg.com/license/
 - [OpenGameArt](https://opengameart.org/) — item-specific licences vary; check the exact item page and attribution terms.
 - [itch.io visual-novel environment assets](https://itch.io/game-assets/free/genre-visual-novel/tag-environment) — pack-specific terms; inspect each asset at full resolution.
-- [Potat0Master House Exterior Mini Pack](https://potat0master.itch.io/free-visual-novel-backgrounds-house-exterior-mini-pack) — 24 variants, commercial-use terms stated by creator; inspect for regional/style fit before any proposal to use.
+- [Potat0Master House Exterior Mini Pack](https://potat0master.itch.io/free-visual-novel-backgrounds-house-exterior-mini-pack) — 24 variants, creator states no generative AI and royalty-free commercial use; inspected preview shows a generic two-storey yellow house behind a high block perimeter wall. **Rejected for the Rao home**: architecture, compound treatment and composition do not establish the canon's spacious coastal-Karnataka family property.
 - [Potat0Master Mansion Pack](https://potat0master.itch.io/free-visual-novel-backgrounds-mansion-pack) — 77 variants; candidate for room-composition study, not automatic use in the Rao home.
 
 ## K. Review and approval protocol
