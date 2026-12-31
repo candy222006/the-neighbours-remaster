@@ -671,7 +671,7 @@
 .phone-contact-directory .phone-contact strong{color:#f0d2a9;font:15px Georgia,serif}
 .phone-contact-directory .phone-contact span{color:#b9c0b2;font-size:10px}
 .phone-privacy-note{margin:12px 0 0!important;padding:10px 0 0!important;border-top:1px solid #ffffff18!important;border-bottom:0!important;color:#9eaa9d!important;font:11px/1.5 Georgia,serif!important}
-@media(max-width:540px){.phone-app-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.phone-contact-directory{grid-template-columns:1fr}.phone-app-content{max-height:62vh}}
+@media(max-width:540px){.phone-app-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.phone-contact-directory,.phone-feed-profile-directory{grid-template-columns:1fr}.phone-app-content{max-height:62vh}}
 
 
 /* In-world desktop and its offline applications. */
@@ -1815,6 +1815,25 @@
 
 
 /* Authored neighbourhood-feed conversations remain visually attached to their post. */
+/* Text-only neighbourhood profiles and save-local player updates. */
+.phone-feed-toolbar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 12px}
+.phone-feed-toolbar-button,.phone-feed-back{min-height:44px;padding:10px;border:1px solid #d5b58a66;background:#d5b58a0d;color:#f0d7b5;font-size:9px;font-weight:900;letter-spacing:.1em;touch-action:manipulation}
+.phone-feed-toolbar-button:disabled{opacity:.5}
+.phone-feed-profile-link{padding:0;border:0;background:transparent;color:#f0d2a9;font:16px Georgia,serif;text-align:left;cursor:pointer;touch-action:manipulation}
+.phone-feed-comment>.phone-feed-profile-link{display:block;margin-bottom:4px;color:#e4d1b4;font:12px Georgia,serif}
+.phone-feed-profile-heading{margin:12px 0 4px;color:#f0d2a9;font:22px Georgia,serif}
+.phone-feed-profile-intro,.phone-feed-profile-bio,.phone-feed-profile-note{margin:6px 0 12px;color:#d4d7ca;font:12px/1.6 Georgia,serif}
+.phone-feed-profile-role{display:block;color:#9eaa9d;font-size:9px;font-weight:900;letter-spacing:.1em;text-transform:uppercase}
+.phone-feed-profile-directory{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.phone-feed-profile-card{display:grid;gap:6px;min-height:70px;padding:12px;border:1px solid #ffffff20;background:#ffffff07;text-align:left;touch-action:manipulation}
+.phone-feed-profile-card strong{color:#f0d2a9;font:15px Georgia,serif}
+.phone-feed-profile-card small{color:#9eaa9d;font-size:9px;line-height:1.4}
+.phone-feed-profile-post{margin:8px 0;padding:11px;border:1px solid #ffffff20;background:#ffffff07}
+.phone-feed-profile-post>small{display:block;margin-bottom:7px;color:#9eaa9d;font-size:8px;font-weight:900;letter-spacing:.08em;line-height:1.5}
+.phone-feed-profile-post>p{margin:0;color:#e0dacc;font:12px/1.6 Georgia,serif;overflow-wrap:anywhere}
+.phone-feed-delete-post{min-height:40px;margin-top:8px;padding:8px 11px;border:1px solid #d5b58a66;background:#d5b58a0d;color:#f0d7b5;font-size:9px;font-weight:900;letter-spacing:.1em;touch-action:manipulation}
+.phone-player-feed-composer>small{color:#66715f;font-size:9px;line-height:1.45}
+.phone-player-feed-composer>button{min-height:42px;padding:9px;border:1px solid #71836a;background:#e1e8d9;color:#40523c;font-size:9px;font-weight:900;letter-spacing:.1em;touch-action:manipulation}
 .phone-feed-post-authored{min-width:0}
 .phone-feed-comments{display:grid;gap:8px;margin:4px 0 12px;padding-top:10px;border-top:1px solid #ffffff18}
 .phone-feed-comments-heading{color:#9eaa9d;font-size:8px;font-weight:900;letter-spacing:.12em}
