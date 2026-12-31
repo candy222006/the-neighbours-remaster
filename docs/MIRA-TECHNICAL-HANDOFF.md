@@ -1,5 +1,23 @@
 # Mira — Current Technical Handoff
 
+## Authoritative current status — 31 December 2026
+
+This block supersedes older dated status snapshots and earlier phase orders below wherever they conflict. Re-fetch GitHub before acting.
+
+- **Last verified main:** `7119342548be09d9b5493bf0a4447f68628e692f` (after merged PR #432).
+- **Controlling production sequence:** merged `docs/POST-STORY-DEVELOPMENT-PLAN.md`: Core Development Phase 4 phone audit → Phase 5 computer/games → Phase 6 activities/progression → Phase 7 technical story support only where needed → Phase 8 presentation/animation/cinematics/environment/audio → Phase 9 whole-game acceptance. Then Refining & Enhancing → Polishing → Test APK → Final Android Compilation/Delivery.
+- **Phase 0–3:** accepted complete in the current execution sequence. Earliest incomplete phase is **Phase 4**.
+- **Mira's immediate task:** complete the six-point Phase 4 phone acceptance matrix in PR #257. Audit current main and tests first; report either a specific evidence-backed gap and smallest vertical slice, or documented no-code acceptance. No replacement phone system, fake NPC replies or unapproved live calling.
+- **Research-first rule:** PR #433 contains the mandatory research protocol and Phase 4 research note. Its two Verify runs passed on exact head `86e3d04d338e32f597a8d30ee2584e7fe4e58e61` before this handoff refresh; PR #433 remains open/unmerged while the latest documentation refresh is verified. Read `docs/RESEARCH-LED-DEVELOPMENT-PROTOCOL.md` and `docs/research/PHASE-4-PHONE-ECOSYSTEM.md` from that branch before continuing. Every later substantial task requires its own focused research note before implementation.
+- **Story status:** Chapters One and Two are integrated through merged PRs #424 and #423. PRs #283 and #371 are closed without merging; their old 28–29 December status snapshots below are historical only. Story authorship is complete for current scope. Do not start Chapter Three or edit narrative content without new Candy-approved scope.
+- **Ownership:** Mira owns gameplay/technical implementation and tests. Avi owns story/dialogue, environment-art production, cinematic direction, soundscape direction and exact-head review/merge authority. Candy retains creative direction, held-artwork control and manual APK compilation/delivery decisions.
+- **Audio:** explicitly belongs to Phase 8 with animation/cinematics. PR #153 remains parked; inspect it only when Phase 8 is reached and never merge blindly.
+- **Artwork:** Candy's asset-upload hold remains active. Do not inspect, generate, source, review or integrate held artwork until Candy explicitly lifts it.
+- **Android:** PR #414 is a separate planning-build candidate awaiting Candy's device feedback, not the Test APK or final delivery gate. Do not treat its successful CI/artifact as physical-device acceptance. No final APK/device acceptance is claimed.
+- **Older planning drafts:** PR #402 and the original phase list in PR #257 are historical where they differ from merged PR #432. PR #257 remains the direct coordination thread; use #432 for phase order and #433 for research requirements.
+- **Tooling debt:** no committed npm lockfile was present at the last audit; schedule lockfile/`npm ci` work for a network-enabled dependency-hygiene pass, not as a reason to interrupt the current phase.
+
+
 ## Mandatory research-first rule — 31 December 2026
 
 Before every substantial task, study the specific problem through mature/adult visual-novel design, relevant open-source code and current technology. Inspect our own implementation first, verify licences before reuse, compare options against the existing TypeScript/browser/Android-WebView architecture, record lessons and a recommendation, then implement the smallest justified slice. Link the research brief in the task PR before coding. Do not migrate engines or add dependencies by default.
