@@ -14,9 +14,9 @@ test('title screen does not reference missing environment artwork or a rotating 
   assert.ok(!styles.includes('.title-scene-art'));
 });
 
-test('boot loading ambience remains local and reduced-motion aware', () => {
+test('boot loading ambience remains local, animated and reduced-motion aware', () => {
   assert.ok(main.includes("publicAssetUrl('./assets/animated/coastal-loading.svg')"));
-  assert.ok(loadingAsset.includes('<animate attributeName="d"'));
+  assert.ok(loadingAsset.includes('<animateTransform'));
   assert.ok(loadingAsset.includes('radialGradient'));
   assert.ok(styles.includes('@media(prefers-reduced-motion:reduce)'));
 });
