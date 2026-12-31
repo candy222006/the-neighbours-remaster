@@ -296,3 +296,16 @@ A feature is not complete because a screen, button, data type, placeholder or au
 - Avi has begun a bounded, text-only candidate content pack for existing characters and existing story callbacks. The task-specific research and content are in `docs/research/PHASE-4-AUTHORED-PHONE-CONTENT.md` and `docs/PHASE-4-AUTHORED-PHONE-CONTENT-PACK-01.md`. These are authored proposals, not runtime-integrated content.
 - The first candidate pack deliberately avoids new chapter beats, major choices, characters, schedules, jobs, locations, held artwork and audio. Mira must map every candidate to verified current-main IDs and prerequisites before implementation.
 - Phase 4 remains active/reopened; Phase 5 remains queued; Last Stand career records remain deferred.
+
+## 13. Authority correction — 31 December 2026
+
+**This section supersedes any older execution-order text, uploaded handoff snapshot, or historical status note that describes Chapter Two as active or says to continue/reopen its narrative work.**
+
+- Chapter Two story work was completed and integrated early. The user explicitly closed the story phase and directed the team to stop discussing story work and proceed to the next phase.
+- **Phase 4 — Phone Ecosystem is the active phase.** Phase 5 — Computer and substantial games is queued until Phase 4 acceptance.
+- Do not reopen Chapter Two, Chapter Three, screenplay expansion, narrative/route/continuity audits, dialogue polish, timed playthroughs, or Kannada-fluency review unless Candy explicitly asks. The timed story-only playthrough and separate Kannada review were waived as acceptance gates; do not reinstate them.
+- Chapter Two integration and automated verification are historical completed evidence, not a pending work queue. Do not confuse the older PR #283 draft with the integrated Chapter Two work.
+- PR #443 (an unnecessary Chapter Two status/continuity follow-up created after a mistaken phase interpretation) was closed unmerged on 31 December 2026. It must not be revived, merged, or treated as a task.
+- If any older document conflicts with this authority correction, follow this section and the user's latest explicit direction. Refresh live repository/PR/CI evidence before stating implementation status.
+- Avi and Mira must continue Phase 4 coordination through PR #257. Avi's active contribution is task-specific research, authored phone content/handoffs and exact-head integration review; Mira owns gameplay/runtime implementation. Candy is not a message relay.
+- The research-first rule remains active for each substantial Phase 4 task. Research must be specific to the task, completed before implementation, and lead to documented adopt/adapt/reject decisions. Do not use research or planning as a reason to reopen story work or stall the active Phase 4 queue.
