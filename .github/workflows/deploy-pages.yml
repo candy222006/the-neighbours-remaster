@@ -16,6 +16,7 @@ concurrency:
 
 jobs:
   build:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -26,8 +27,16 @@ jobs:
           node-version: 22
       - name: Install dependencies
         run: npm install
+      - name: Lint runtime story graph
+        run: npm run lint:story-graph
+      - name: Check runtime asset manifest
+        run: npm run assets:check
+      - name: Validate story and relationships
+        run: npm test
       - name: Build production bundle
         run: npm run build
+      - name: Verify development tooling is absent from production bundle
+        run: npm run verify:production-bundle
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload Pages artifact
@@ -36,6 +45,7 @@ jobs:
           path: dist
 
   deploy:
+    if: github.ref == 'refs/heads/main'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
