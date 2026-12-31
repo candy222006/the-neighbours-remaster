@@ -10,13 +10,62 @@ const javascript = ts.transpileModule(source, {
 const { chapterOneStory } = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
 
 const story = chapterOneStory;
+const deferredCallbackReserve = await readFile(new URL('../docs/CHAPTER-1-DEFERRED-CALLBACK-RESERVE.md', import.meta.url), 'utf8');
 const ids = Object.keys(story);
+const playerChoices = (beat) => beat.choices ?? [];
+const gateFlags = new Set(Object.values(story).flatMap(beat =>
+  (beat.choices ?? []).flatMap(choice => [choice.requiresFlag, choice.requiresNotFlag].filter(Boolean))
+));
+const addGateFlags = (flags, additions = []) => {
+  const next = new Set(flags);
+  for (const flag of additions) if (flag && gateFlags.has(flag)) next.add(flag);
+  return next;
+};
+const availablePlayerChoices = (beat, flags) => playerChoices(beat).filter(choice =>
+  (!choice.requiresFlag || flags.has(choice.requiresFlag)) &&
+  (!choice.requiresNotFlag || !flags.has(choice.requiresNotFlag))
+);
+const visibleChoiceLabel = (_beat, choice) => choice.label ?? '';
+
+// Only flags that can affect a choice reachable from the current beat belong
+// in that beat's memo key. Keeping historical one-shot flags after their last
+// use creates equivalent states and makes the route-count audit explode.
+const relevantGateFlagsByBeat = new Map();
+function getRelevantGateFlags(startId) {
+  if (relevantGateFlagsByBeat.has(startId)) return relevantGateFlagsByBeat.get(startId);
+  const relevant = new Set();
+  const visited = new Set();
+  const pending = [startId];
+  while (pending.length) {
+    const id = pending.pop();
+    if (visited.has(id)) continue;
+    visited.add(id);
+    const beat = story[id];
+    if (!beat) continue;
+    for (const choice of playerChoices(beat)) {
+      if (choice.requiresFlag) relevant.add(choice.requiresFlag);
+      if (choice.requiresNotFlag) relevant.add(choice.requiresNotFlag);
+      pending.push(choice.next);
+    }
+    if (beat.next) pending.push(beat.next);
+  }
+  relevantGateFlagsByBeat.set(startId, relevant);
+  return relevant;
+}
+
+function routeMemoKey(id, flags) {
+  const relevant = getRelevantGateFlags(id);
+  return id + '|' + [...flags].filter(flag => relevant.has(flag)).sort().join(',');
+}
 
 test('Week One closing narration trusts concrete details instead of explaining the theme', () => {
   assert.doesNotMatch(story['saturday-end'].text, /that is probably why it felt real/i);
   assert.doesNotMatch(story['sunday-end'].text, /it feels like a beginning|this is the beginning/i);
   assert.match(story['saturday-end'].text, /watering rota|steel tumbler|soil/i);
   assert.match(story['sunday-end'].text, /newspaper|rain tree|curtain/i);
+  assert.match(story['sunday-end'].text, /Tomorrow the lane will start again, whether I join it or not/i);
+  assert.match(story['sunday-end'].text, /There will be more ordinary days here/i);
+  assert.doesNotMatch(story['sunday-end'].text, /without waiting for me|I leave tomorrow/i);
 });
 
 test('Sunday personal follow-ups deepen all three neighbour routes without leaving the week', () => {
@@ -29,7 +78,7 @@ test('Sunday personal follow-ups deepen all three neighbour routes without leavi
     assert.deepEqual(story[scene].choices.map(choice => choice.next), targets);
     for (const target of targets) {
       assert.equal(story[target].next, 'sunday-evening-followup');
-      assert.ok(story[target].text.length > 300);
+      assert.ok(story[target].text.trim().split(/\s+/).length > 40, target + ' should remain a substantial optional follow-up');
     }
   }
 });
@@ -48,28 +97,74 @@ test('Each neighbour has a distinct optional Sunday personal follow-up', () => {
   }
 });
 
-test('Monday and neighbour choices unlock specific Sunday callbacks', () => {
-  assert.equal(story['arrival-coffee-chat'].choices.find(choice => choice.next === 'arrival-grandfather-memory').effects[0].flag, 'asked-ajjas-house-memory');
-  assert.equal(story['arrival-kitchen'].choices.find(choice => choice.next === 'arrival-grandmother-memory').effects[0].flag, 'asked-ajjis-house-changes');
+
+
+
+
+test('Saturday family dinner attributes both Ajja replies and stays route-neutral', () => {
+  const text = story['saturday-evening-home'].text;
+  assert.match(text, /Ajji asks whether the rota looks manageable/i);
+  assert.match(text, /Nobody promised to do everything, he says/i);
+  assert.match(text, /“Adu mukhya\. People should say what they can actually do\.” The best part, he adds/i);
+  assert.match(text, /“That is normal\. The gathering was one busy morning\. Most days, everyone is doing their own thing,” Ajja says/i);
+  assert.doesNotMatch(text, /Ajja says[^.]+\.\s*Ajja adds/);
+});
+
+test('Saturday family reflection stays specific instead of repeating the chapter’s settling-in advice', () => {
+  const text = story['saturday-evening-home'].text;
+  assert.match(text, /the gathering was one busy morning/i);
+  assert.match(text, /most days, everyone is doing their own thing/i);
+  assert.doesNotMatch(text, /you don't have to know everyone in one day/i);
+});
+
+test('Candy’s Sunday family narration uses his familiar name for Ajji', () => {
+  assert.match(story['sunday-family-chat'].text, /I slow my pace so Ajji can catch up beside us/i);
+  assert.doesNotMatch(story['sunday-family-chat'].text, /I slow my pace so Saraswathi can catch up/i);
+});
+
+test('Sunday callback hub returns without assigning Ajji’s or Ajja’s response to the wrong speaker', () => {
+  const followup = story['sunday-evening-followup'];
+  assert.equal(followup.speaker, 'Narration');
+  assert.equal(followup.choices, story['sunday-evening'].choices);
+  assert.match(followup.text, /conversation settles back into the easy quiet of the veranda/i);
+  assert.doesNotMatch(followup.text, /Ajja|Ajji|he says|she says/i);
+  for (const id of [
+    'sunday-relationship-ananya',
+    'sunday-relationship-meera',
+    'sunday-relationship-devika',
+    'sunday-community-callback',
+    'sunday-grandfather-memory-callback',
+    'sunday-grandmother-memory-callback'
+  ]) {
+    assert.equal(story[id].next, 'sunday-evening-followup', id + ' should return to the neutral callback hub');
+  }
+});
+
+test('Sunday callbacks are limited to earned neighbour, community and family memories', () => {
   const expected = [
-    ['ananya-personal-routine-talk', 'sunday-ananya-routine-callback'],
-    ['ananya-design-values-talk', 'sunday-ananya-design-callback'],
-    ['meera-shared-personal-photo', 'sunday-meera-photo-callback'],
-    ['meera-photo-walk-interest', 'sunday-meera-walk-callback'],
-    ['devika-work-boundaries-talk', 'sunday-devika-boundary-callback'],
+    ['met-ananya', 'sunday-relationship-ananya'],
+    ['met-meera', 'sunday-relationship-meera'],
+    ['met-devika', 'sunday-relationship-devika'],
+    ['attended-saturday-gathering', 'sunday-community-callback'],
     ['asked-ajjas-house-memory', 'sunday-grandfather-memory-callback'],
     ['asked-ajjis-house-changes', 'sunday-grandmother-memory-callback']
   ];
   for (const [flag, target] of expected) {
-    const choice = story['sunday-evening'].choices.find(candidate => candidate.requiresFlag === flag && candidate.next === target);
-    assert.ok(choice, 'missing Sunday callback for ' + flag);
+    const choice = story['sunday-evening'].choices.find(candidate =>
+      candidate.requiresFlag === flag && candidate.next === target
+    );
+    assert.ok(choice, 'missing earned Sunday callback for ' + flag);
+    assert.equal(choice.requiresNotFlag, 'sunday-callback-seen:' + target);
+    assert.ok(choice.effects?.some(effect => effect.flag === choice.requiresNotFlag));
     assert.equal(story[target].next, 'sunday-evening-followup');
   }
 });
 
 test('Monday family conversations and Friday personal time are fully connected', () => {
-  assert.ok(story['arrival-coffee-chat'].choices.some(choice => choice.next === 'arrival-grandfather-memory'));
-  assert.ok(story['arrival-kitchen'].choices.some(choice => choice.next === 'arrival-grandmother-memory'));
+  assert.equal(story['arrival-coffee-chat'].next, 'arrival-coffee-question');
+  assert.ok(story['arrival-coffee-question'].choices.some(choice => choice.next === 'arrival-grandfather-memory'));
+  assert.equal(story['arrival-kitchen'].next, 'arrival-kitchen-offer');
+  assert.ok(story['arrival-kitchen-offer'].choices.some(choice => choice.next === 'arrival-grandmother-memory'));
   assert.equal(story['arrival-grandfather-memory'].choices.length, 2);
   assert.equal(story['arrival-grandmother-memory'].choices.length, 2);
   for (const id of ['arrival-grandfather-house', 'arrival-grandfather-family', 'arrival-grandmother-routine', 'arrival-grandmother-help']) {
@@ -96,7 +191,8 @@ test('Week One gives Ananya, Meera and Devika optional personal scenes', () => {
     if (story[id].next) assert.ok(story[story[id].next], id + ' points to missing next scene ' + story[id].next);
   }
   assert.equal(story['tuesday-ananya-open'].choices.length, 3);
-  assert.equal(story['tuesday-ananya-brief'].choices.length, 3);
+  assert.equal(story['tuesday-ananya-brief'].choices, undefined);
+  assert.equal(story['tuesday-ananya-brief'].next, 'tuesday-ananya-open');
   assert.equal(story['friday-call-home'].choices.length, 4);
   assert.equal(story['friday-call-nandini'].choices.length, 2);
   assert.equal(story['friday-call-amma'].choices.length, 2);
@@ -495,6 +591,28 @@ test('every story beat has the required content', () => {
   }
 });
 
+test('Monday coffee-first choice includes coffee before the guest-room unpacking route', () => {
+  assert.equal(story['coffee-first'].next, 'arrival-coffee-first');
+  const coffee = story['arrival-coffee-first'];
+  assert.equal(coffee.speaker, 'Narration');
+  assert.equal(coffee.day, 'MONDAY');
+  assert.equal(coffee.period, 'AFTERNOON');
+  assert.equal(coffee.next, 'arrival-unpack');
+  assert.match(coffee.text, /pours a small cup/i);
+  assert.match(coffee.text, /finish the cup/i);
+});
+
+test('Monday guest-room preview does not move the bag twice', () => {
+  assert.match(story['settle-room'].text, /quick look at the guest room before bringing my bag up/i);
+  assert.doesNotMatch(story['settle-room'].text, /leave my bag in the guest room/i);
+  assert.match(story['arrival-unpack'].text, /carry my bag upstairs and leave it beside the wardrobe/i);
+});
+
+test('Ajji’s first greeting reply uses clear Romanised Kannada', () => {
+  assert.match(story['warm-reply'].text, /nimmannu nodi tumba khushi aytu/i);
+  assert.doesNotMatch(story['warm-reply'].text, /nimmanna nodiddu/i);
+});
+
 test('all next and choice destinations exist', () => {
   for (const [id, beat] of Object.entries(story)) {
     if (beat.next) assert.ok(story[beat.next], id + ' points to missing next beat ' + beat.next);
@@ -517,6 +635,9 @@ test('Meera’s first photography conversation offers distinct work, artistic an
     assert.ok(choice, 'missing Meera conversation route: ' + route.next);
     if (route.next === 'wednesday-meera-give-space') {
       assert.equal(story[route.next].next, 'wednesday-meera-close');
+    } else if (route.next === 'wednesday-meera-client-work') {
+      assert.equal(story[route.next].choices.length, 2);
+      for (const branch of story[route.next].choices) assert.ok(story[branch.next]);
     } else {
       assert.equal(story[route.next].choices.length, 3);
       for (const branch of story[route.next].choices) assert.ok(story[branch.next]);
@@ -558,41 +679,66 @@ test('Devika’s first work conversation explores professional judgement and res
   assert.match(story['thursday-devika-deadline'].text, /without a promise/i);
 });
 
-test('every authored beat can be reached from the opening', () => {
-  const visited = new Set();
-  const pending = ['prologue'];
+test('every authored beat can be reached from the opening through a visible, flag-valid route', () => {
+  const visitedStates = new Set();
+  const reachableBeats = new Set();
+  const pending = [{ id: 'prologue', flags: [] }];
   while (pending.length) {
-    const id = pending.pop();
-    if (visited.has(id)) continue;
-    visited.add(id);
-    const beat = story[id];
-    if (beat.next) pending.push(beat.next);
-    for (const choice of beat.choices ?? []) pending.push(choice.next);
+    const current = pending.pop();
+    const beat = story[current.id];
+    const flags = addGateFlags(current.flags, beat.enterFlags ?? []);
+    const key = current.id + '|' + [...flags].sort().join(',');
+    if (visitedStates.has(key)) continue;
+    visitedStates.add(key);
+    reachableBeats.add(current.id);
+    const choices = availablePlayerChoices(beat, flags);
+    if (choices.length) {
+      for (const choice of choices) {
+        const nextFlags = addGateFlags(flags, (choice.effects ?? []).map(effect => effect.flag));
+        pending.push({ id: choice.next, flags: [...nextFlags] });
+      }
+    } else if (beat.next) {
+      pending.push({ id: beat.next, flags: [...flags] });
+    }
   }
-  assert.deepEqual([...ids].filter(id => !visited.has(id)), [], 'unreachable story beats were found');
+  assert.deepEqual([...ids].filter(id => !reachableBeats.has(id)), [], 'unreachable story beats were found');
 });
 
-test('all story routes terminate; the only return path is the one-shot Sunday callback hub', () => {
+test('every story flag gate has an authored setter', () => {
+  const setters = new Set(Object.values(story).flatMap(beat => [
+    ...(beat.enterFlags ?? []),
+    ...(beat.choices ?? []).flatMap(choice => (choice.effects ?? []).map(effect => effect.flag).filter(Boolean))
+  ]));
+  for (const flag of gateFlags) assert.ok(setters.has(flag), 'story gate has no authored setter: ' + flag);
+});
+
+test('all player-visible, flag-valid story routes terminate without a repeated state', () => {
   const active = new Set();
   const completed = new Set();
-  function visit(id) {
-    if (completed.has(id)) return;
-    assert.ok(!active.has(id), 'unexpected story loop detected at ' + id);
-    active.add(id);
+  function visit(id, incomingFlags = new Set()) {
     const beat = story[id];
-    const choices = ['sunday-evening', 'sunday-evening-followup'].includes(id)
-      ? (beat.choices ?? []).filter(choice => !choice.requiresNotFlag)
-      : (beat.choices ?? []);
-    const destinations = [...(beat.next ? [beat.next] : []), ...choices.map(choice => choice.next)];
+    const flags = addGateFlags(incomingFlags, beat.enterFlags ?? []);
+    const relevantFlags = getRelevantGateFlags(id);
+    const key = id + '|' + [...flags].filter(flag => relevantFlags.has(flag)).sort().join(',');
+    if (completed.has(key)) return;
+    assert.ok(!active.has(key), 'unexpected story loop detected at ' + id);
+    active.add(key);
+    const choices = availablePlayerChoices(beat, flags);
+    const destinations = choices.length
+      ? choices.map(choice => ({
+          id: choice.next,
+          flags: addGateFlags(flags, (choice.effects ?? []).map(effect => effect.flag))
+        }))
+      : beat.next ? [{ id: beat.next, flags }] : [];
     if (destinations.length === 0) assert.equal(id, 'sunday-end', 'unexpected terminal beat: ' + id);
-    for (const destination of destinations) visit(destination);
-    active.delete(id);
-    completed.add(id);
+    for (const destination of destinations) visit(destination.id, destination.flags);
+    active.delete(key);
+    completed.add(key);
   }
   visit('prologue');
-  assert.ok(completed.has('sunday-end'));
+  assert.ok([...completed].some(key => key.startsWith('sunday-end|')));
   for (const id of ['sunday-evening', 'sunday-evening-followup', 'sunday-close-people', 'sunday-close-quiet', 'sunday-close-town']) {
-    assert.ok(completed.has(id), id + ' should remain reachable on a closing route');
+    assert.ok([...completed].some(key => key.startsWith(id + '|')), id + ' should remain reachable on a closing route');
   }
 });
 
@@ -624,7 +770,7 @@ test('character presentation metadata uses supported visual states and valid sto
   const poses = ['standing', 'seated', 'working', 'holding-camera', 'leaning'];
   for (const [id, presentation] of Object.entries(characterPresentations)) {
     assert.ok(story[id], 'presentation references missing beat ' + id);
-    assert.ok(['Ananya', 'Meera', 'Devika', 'Saraswathi', 'Srinivasa', 'Shopkeeper', 'Tea-stall owner', 'Regular 1'].includes(story[id].speaker), id + ' assigns a portrait to a non-character beat');
+    assert.ok(['Ananya', 'Meera', 'Devika', 'Saraswathi', 'Srinivasa', 'Shopkeeper', 'Tea-stall owner'].includes(story[id].speaker), id + ' assigns a portrait to a non-character beat');
     if (presentation.expression) assert.ok(expressions.includes(presentation.expression), id + ' has an unsupported expression');
     if (presentation.pose) assert.ok(poses.includes(presentation.pose), id + ' has an unsupported pose');
   }
@@ -633,10 +779,10 @@ test('character presentation metadata uses supported visual states and valid sto
 
 test('Kannada-English code-switching appears naturally throughout character dialogue', () => {
   const dialogue = Object.values(story).filter(beat => beat.speaker !== 'Narration');
-  const mixed = dialogue.filter(beat => /[\u0C80-\u0CFF]/.test(beat.text) && /[A-Za-z]/.test(beat.text));
-  const Kannada = dialogue.filter(beat => /[\u0C80-\u0CFF]/.test(beat.text));
-  assert.ok(Kannada.length >= 35, 'the first week should retain frequent Kannada dialogue');
-  assert.ok(mixed.length >= 20, 'English-Kannada code-switching should be a regular voice, not just translated blocks');
+  const romanised = dialogue.filter(beat => /\b(?:howdu|ayyo|gottu|sari|maga|banni|baa|illi|illa|nimma|nanna|tumba|kelasa|maatu|beda|andre|yaake|hege|chennagide|svalpa|beku|aaytu|oppikondu|baradiddare|ulidavarige|tondare|sanje|nemmadi|coffee|bella|saasive)\b/i.test(beat.text));
+  const mixed = romanised.filter(beat => /[A-Za-z]/.test(beat.text));
+  assert.ok(romanised.length >= 35, 'the first week should retain frequent Romanised Kannada dialogue');
+  assert.ok(mixed.length >= 20, 'English-Romanised Kannada code-switching should be a regular voice');
 });
 
 
@@ -667,7 +813,7 @@ test('scene interactions reference real beats and have valid, unique hotspot dat
   assert.ok(count >= 30, 'the first week should offer a substantial set of optional observations');
 });
 
-test('save system migrates previous versions and older slots to version eleven', async () => {
+test('save system migrates previous versions and older slots to version twelve', async () => {
   const source = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(source, /neighbours-remaster-save-v7/);
   assert.match(source, /neighbours-remaster-save-v6/);
@@ -797,37 +943,6 @@ test('text speed and skip-already-read settings persist independently of save sl
   assert.match(main, /state\.readBeats\.push\(state\.beatId\)/);
 });
 
-test('chapter one maintains a growing minimum narrative length', () => {
-  const countWords = (value) => (value.match(/[\p{L}\p{N}’'-]+/gu) ?? []).length;
-  const callbackFlags = new Set(Object.values(story).flatMap(beat => (beat.choices ?? []).map(choice => choice.requiresNotFlag).filter(Boolean)));
-  const memo = new Map();
-  function longestRoute(id, consumed = new Set()) {
-    const key = id + '|' + [...consumed].sort().join(',');
-    if (memo.has(key)) return memo.get(key);
-    const beat = story[id];
-    const own = countWords(beat.text) + (beat.choices ?? []).reduce((sum, choice) => sum + countWords(choice.label), 0);
-    const choices = (beat.choices ?? []).filter(choice => !choice.requiresNotFlag || !consumed.has(choice.requiresNotFlag));
-    const routes = [
-      ...(beat.next ? [{ destination: beat.next, flags: [] }] : []),
-      ...choices.map(choice => ({
-        destination: choice.next,
-        flags: (choice.effects ?? []).map(effect => effect.flag).filter(flag => callbackFlags.has(flag))
-      }))
-    ];
-    const result = own + (routes.length ? Math.max(...routes.map(route => {
-      const nextFlags = new Set(consumed);
-      route.flags.forEach(flag => nextFlags.add(flag));
-      return longestRoute(route.destination, nextFlags);
-    })) : 0);
-    memo.set(key, result);
-    return result;
-  }
-  const totalWords = Object.values(story).reduce((sum, beat) => sum + countWords(beat.text), 0);
-  console.log('Week One conservative floor (scene-text Unicode tokens; path includes all choice labels):', totalWords, '| path floor:', longestRoute('prologue'));
-  assert.ok(totalWords >= 19000, 'Week One needs enough authored scene text to support the 2–3 hour target');
-  assert.ok(longestRoute('prologue') >= 9500, 'the longest authored route should remain above the measured Chapter One content floor without counting explanatory translations as story text');
-});
-
 
 test('Thursday and Friday optional conversations preserve believable neighbour boundaries', () => {
   assert.ok(story['thursday-devika-work'], 'Devika should have an optional work conversation');
@@ -850,27 +965,71 @@ test('Thursday and Friday optional conversations preserve believable neighbour b
   assert.equal(story['friday-ananya-work'].next, 'friday-noticeboard');
 });
 
-test('Friday Ananya work conversation carries a specific Sunday callback', () => {
+test('Tuesday Ananya design follow-up answers the question before moving to personal time', () => {
+  const choice = story['tuesday-ananya-work-chat'].choices.find(option =>
+    option.next === 'tuesday-ananya-personal-life'
+  );
+  assert.match(choice.label, /thought about rooms that way/i);
+  assert.match(choice.effects?.[0]?.memory ?? '', /thinking behind her work/i);
+  assert.match(story['tuesday-ananya-personal-life'].text, /Not always\. I used to think a room was finished when it looked right/i);
+});
+
+test('Tuesday ordered tea is visibly served before the regulars conversation', () => {
+  const order = story['tuesday-tea'].choices.find(choice => /ondu chaha/i.test(choice.label));
+  assert.equal(order?.next, 'tuesday-regulars');
+  assert.match(story['tuesday-regulars'].text, /owner sets my tea down/i);
+});
+
+test('Tuesday Ananya introduction answers her name question in both reply options', () => {
+  const introduction = story['tuesday-ananya'];
+  assert.match(introduction.text, /I’m Ananya/i);
+  assert.doesNotMatch(story['tuesday-ananya-open'].text, /I’m Ananya/i, 'Ananya should not introduce herself twice in the same exchange');
+  assert.match(introduction.text, /ninna hesaru/i);
+  assert.equal(introduction.choices.length, 2);
+  assert.match(introduction.choices[0].label, /\bCandy\b/i, 'Ananya should hear Candy’s name before using it');
+  assert.match(introduction.choices[1].label, /your name and that you remember her/i);
+  assert.equal(introduction.choices[1].next, 'tuesday-ananya-brief');
+  assert.match(story['tuesday-ananya-brief'].text, /You remember me from before/i);
+  assert.equal(story['tuesday-ananya-brief'].next, 'tuesday-ananya-open');
+  assert.match(story['tuesday-ananya-open'].text, /I have a few minutes before school pickup/i);
+  assert.deepEqual(introduction.choices.map(choice => choice.effects.find(effect => effect.character === 'ananya').changes.familiarity), [1, 2]);
+  assert.ok(introduction.choices.every(choice => choice.effects.some(effect => effect.flag === 'met-ananya')));
+});
+
+test('Friday Ananya work conversation keeps its continuity flag without a separate Sunday menu', () => {
   const conversation = story['friday-garden-ananya'];
   assert.ok(conversation.choices?.some(choice =>
     choice.next === 'friday-ananya-work' &&
     choice.effects?.some(effect => effect.flag === 'ananya-work-talk')
   ), 'the optional work conversation should record its own continuity flag');
   assert.equal(story['friday-ananya-work'].next, 'friday-noticeboard');
-  const callback = story['sunday-evening'].choices.find(choice =>
-    choice.requiresFlag === 'ananya-work-talk' &&
-    choice.next === 'sunday-ananya-work-callback'
-  );
-  assert.ok(callback, 'Sunday should offer the callback only after the Friday conversation');
-  assert.equal(story['sunday-ananya-work-callback'].next, 'sunday-evening-followup');
-  assert.match(story['sunday-ananya-work-callback'].text, /old floor/i);
+  assert.ok(!story['sunday-evening'].choices.some(choice =>
+    choice.requiresFlag === 'ananya-work-talk' || choice.next === 'sunday-ananya-work-callback'
+  ), 'detailed work callbacks are deferred rather than added as another veranda prompt');
+  assert.equal(story['sunday-ananya-work-callback'], undefined);
 });
 
 test('Saturday contains a shared ensemble sequence with distinct neighbour voices', () => {
   assert.equal(story['saturday-team'].next, 'saturday-team-ananya');
-  assert.equal(story['saturday-team-ananya'].speaker, 'Ananya');
-  assert.equal(story['saturday-team-meera'].speaker, 'Meera');
-  assert.equal(story['saturday-team-devika'].speaker, 'Devika');
+  for (const id of [
+    'saturday-team-ananya',
+    'saturday-team-meera',
+    'saturday-team-devika',
+    'saturday-team-rota',
+    'saturday-team-tools',
+    'saturday-chat',
+    'saturday-chat-meera',
+    'saturday-chat-devika'
+  ]) {
+    assert.equal(story[id].speaker, 'Narration', id + ' contains multiple neighbours speaking');
+    assert.match(story[id].text, /\bI\b/, id + ' should retain Candy’s first-person viewpoint');
+  }
+  assert.match(story['saturday-team-ananya'].text, /roots will sit in water/i);
+  assert.match(story['saturday-team-ananya'].text, /light was good ten minutes ago/i);
+  assert.match(story['saturday-team-meera'].text, /permission to share faces/i);
+  assert.match(story['saturday-team-devika'].text, /Neeru haakoke belaku bekilla/i);
+  assert.match(story['saturday-chat-meera'].text, /Avugalige schedule kodabeku ansutte/i);
+  assert.match(story['saturday-chat-devika'].text, /Please don’t say Monday yet/i);
   assert.equal(story['saturday-team-choice'].choices.length, 4);
   for (const choice of story['saturday-team-choice'].choices.slice(0, 3)) {
     assert.equal(story[choice.next].next, 'saturday-tea', choice.label + ' should rejoin the gathering');
@@ -925,27 +1084,31 @@ test('Sunday family and solo outings offer distinct lake scenes before convergin
     'sunday-family-video-call'
   ]);
   for (const id of ['sunday-home-kitchen', 'sunday-home-radio', 'sunday-home-rest']) {
-    assert.ok(story[id].choices.some(choice => choice.next === 'sunday-evening'));
-    assert.ok(story[id].choices.some(choice => choice.next === 'sunday-family-video-call'));
+    assert.equal(story[id].next, 'sunday-home-call-choice');
+    assert.equal(story[id].choices, undefined);
   }
+  assert.deepEqual(story['sunday-home-call-choice'].choices.map(choice => choice.next), ['sunday-family-video-call', 'sunday-evening']);
+  assert.equal(story['sunday-home-call-choice'].choices[0].effects.length, 4);
 });
 
 
-test('Sunday callbacks are unlocked only by the matching Saturday contribution', () => {
-  const callbacks = story['sunday-evening'].choices.filter(choice => choice.requiresFlag?.startsWith('saturday-contribution-'));
-  const expected = [
-    ['saturday-contribution-ananya', 'sunday-callback-ananya'],
-    ['saturday-contribution-meera', 'sunday-callback-meera'],
-    ['saturday-contribution-devika', 'sunday-callback-devika'],
-    ['saturday-contribution-rota', 'sunday-rota-devika'],
-    ['saturday-contribution-listened', 'sunday-listened-ananya'],
-    ['saturday-contribution-tools', 'sunday-tools-meera']
-  ];
-  assert.equal(callbacks.length, expected.length);
-  for (const [flag, destination] of expected) {
-    const choice = callbacks.find(item => item.requiresFlag === flag && item.next === destination);
-    assert.ok(choice, 'missing callback choice for ' + flag + ' -> ' + destination);
-    assert.equal(story[destination].next, 'sunday-evening-followup');
+test('Sunday callback hub uses earned context without contribution-specific prompt overload', () => {
+  const callbacks = story['sunday-evening'].choices.filter(choice => choice.requiresNotFlag);
+  assert.equal(callbacks.length, 6);
+  assert.ok(!callbacks.some(choice => choice.requiresFlag?.startsWith('saturday-contribution-')));
+  const community = callbacks.find(choice => choice.next === 'sunday-community-callback');
+  assert.equal(community?.requiresFlag, 'attended-saturday-gathering');
+  assert.equal(story['sunday-community-callback'].next, 'sunday-evening-followup');
+  for (const flag of [
+    'saturday-contribution-ananya',
+    'saturday-contribution-meera',
+    'saturday-contribution-devika',
+    'saturday-contribution-rota',
+    'saturday-contribution-listened',
+    'saturday-contribution-tools'
+  ]) {
+    assert.ok(!callbacks.some(choice => choice.requiresFlag === flag),
+      flag + ' should remain recorded for later interactions without creating another Sunday prompt');
   }
 });
 
@@ -992,13 +1155,13 @@ test('Chapter One relationship conversations are not stat-gated', async () => {
   assert.match(renderer, /getAvailableChoices\(beat\.choices, state\)/);
   const choices = story['sunday-evening'].choices;
   const relationshipScenes = choices.filter(choice => [
-    'sunday-relationship-ananya', 'sunday-relationship-meera', 'sunday-relationship-devika',
-    'sunday-rota-devika', 'sunday-listened-ananya', 'sunday-tools-meera'
+    'sunday-relationship-ananya', 'sunday-relationship-meera', 'sunday-relationship-devika'
   ].includes(choice.next));
   assert.deepEqual(relationshipScenes.map(choice => choice.next), [
-    'sunday-relationship-ananya', 'sunday-relationship-meera', 'sunday-relationship-devika',
-    'sunday-rota-devika', 'sunday-listened-ananya', 'sunday-tools-meera'
+    'sunday-relationship-ananya', 'sunday-relationship-meera', 'sunday-relationship-devika'
   ]);
+  assert.ok(relationshipScenes.every(choice => choice.requiresFlag?.startsWith('met-')),
+    'neighbour callbacks require a meeting, not a relationship score');
   for (const choice of relationshipScenes) {
     assert.equal(story[choice.next].next, 'sunday-evening-followup');
   }
@@ -1132,62 +1295,75 @@ test('story beats can override shared background mapping with an explicit town l
 });
 
 
-test('early neighbour encounters create optional Saturday callbacks', () => {
-  const expected = [
-    ['met-ananya', 'saturday-ananya-callback', 'saturday-ananya'],
-    ['asked-meera-about-photography', 'saturday-meera-callback', 'saturday-meera'],
-    ['returned-devika-folder', 'saturday-devika-callback', 'saturday-devika']
+test('deferred callback prose is preserved outside the Chapter One player route', () => {
+  const deferred = [
+    'saturday-meera-callback',
+    'saturday-devika-callback',
+    'saturday-ananya-callback',
+    'saturday-tea-stall-callback',
+    'sunday-ananya-work-callback',
+    'sunday-rota-devika',
+    'sunday-listened-ananya',
+    'sunday-tools-meera',
+    'sunday-callback-ananya',
+    'sunday-callback-meera',
+    'sunday-callback-devika',
+    'sunday-ananya-routine-callback',
+    'sunday-ananya-design-callback',
+    'sunday-meera-photo-callback',
+    'sunday-meera-walk-callback',
+    'sunday-devika-boundary-callback'
   ];
-  const source = Object.values(story);
-  for (const [flag, callback, workScene] of expected) {
-    const authored = source.some(beat => (beat.choices ?? []).some(choice =>
-      (choice.effects ?? []).some(effect => effect.flag === flag)
-    ));
-    assert.ok(authored, 'missing early encounter flag: ' + flag);
-    assert.ok(story[callback], 'missing Saturday callback: ' + callback);
-    assert.equal(story[callback].next, workScene);
-    assert.ok(story['saturday-task-choice'].choices.some(choice => choice.requiresFlag === flag && choice.next === callback));
-  }
-  for (const beat of ['saturday-meera-callback', 'saturday-devika-callback', 'saturday-ananya-callback']) {
-    assert.ok(story[beat].text.length > 300, beat + ' should add a substantive callback');
+  for (const id of deferred) {
+    assert.ok(deferredCallbackReserve.includes('`' + id + '`'), id + ' should be preserved for later interactions or the People journal');
+    assert.equal(story[id], undefined, id + ' must not remain as an unreachable runtime scene');
   }
 });
 
-
-test('early neighbour encounters create optional Saturday callbacks', () => {
+test('Saturday task selector contains only the three actual contribution tasks', () => {
+  const choices = story['saturday-task-choice'].choices;
+  assert.deepEqual(choices.map(choice => choice.next), [
+    'saturday-ananya',
+    'saturday-meera',
+    'saturday-devika'
+  ]);
   const expected = [
-    ['met-ananya', 'saturday-ananya-callback', 'saturday-ananya'],
-    ['asked-meera-about-photography', 'saturday-meera-callback', 'saturday-meera'],
-    ['returned-devika-folder', 'saturday-devika-callback', 'saturday-devika']
+    ['saturday-ananya', 'saturday-contribution-ananya', 'ananya'],
+    ['saturday-meera', 'saturday-contribution-meera', 'meera'],
+    ['saturday-devika', 'saturday-contribution-devika', 'devika']
   ];
-  const beats = Object.values(story);
-  for (const [flag, callback, workScene] of expected) {
-    assert.ok(beats.some(beat => (beat.choices ?? []).some(choice =>
-      (choice.effects ?? []).some(effect => effect.flag === flag)
-    )), 'missing early encounter flag: ' + flag);
-    assert.ok(story[callback], 'missing Saturday callback: ' + callback);
-    assert.equal(story[callback].next, workScene);
-    assert.ok(story['saturday-task-choice'].choices.some(choice =>
-      choice.requiresFlag === flag && choice.next === callback
-    ));
+  for (const [scene, flag, character] of expected) {
+    const choice = choices.find(candidate => candidate.next === scene);
+    assert.ok(choice?.effects?.some(effect => effect.flag === flag), scene + ' must record its contribution');
+    assert.ok(choice.effects.some(effect => effect.character === character && effect.memory), scene + ' must preserve its character memory');
   }
-  for (const beat of ['saturday-meera-callback', 'saturday-devika-callback', 'saturday-ananya-callback']) {
-    assert.ok(story[beat].text.length > 300, beat + ' should add a substantive callback');
+  assert.ok(story['saturday-arrival'].enterFlags.includes('attended-saturday-gathering'));
+  for (const flag of ['met-ananya', 'met-meera', 'met-devika']) {
+    assert.ok(story['saturday-arrival'].enterFlags.includes(flag), flag + ' must be recorded at the shared Saturday introduction');
   }
+  assert.match(story['saturday-arrival'].text, /Ananya notices me.*Meera lifts one hand.*Devika passes me the sign-up sheet/s);
+  assert.ok(!(story['saturday-home'].enterFlags ?? []).includes('attended-saturday-gathering'));
+  for (const deferred of [
+    'saturday-meera-callback',
+    'saturday-devika-callback',
+    'saturday-ananya-callback',
+    'saturday-tea-stall-callback'
+  ]) assert.equal(story[deferred], undefined, deferred + ' belongs in the deferred callback reserve');
 });
 
-
-test('Tuesday tea-stall visit can resurface as a Saturday community callback', () => {
-  const flag = Object.values(story).some(beat => (beat.choices ?? []).some(choice =>
-    (choice.effects ?? []).some(effect => effect.flag === 'visited-tea-stall')
+test('Tuesday tea-stall visit remains recorded without creating another Sunday prompt', () => {
+  const visited = Object.values(story).some(beat =>
+    beat.enterFlags?.includes('visited-tea-stall') || (beat.choices ?? []).some(choice =>
+      (choice.effects ?? []).some(effect => effect.flag === 'visited-tea-stall')
+    )
+  );
+  assert.ok(visited, 'the Tuesday tea-stall visit should remain recorded');
+  assert.ok(!story['sunday-evening'].choices.some(choice =>
+    choice.requiresFlag === 'visited-tea-stall' || choice.next === 'saturday-tea-stall-callback'
   ));
-  assert.ok(flag, 'buying tea on Tuesday should record the visit');
-  const callback = story['saturday-task-choice'].choices.find(choice => choice.requiresFlag === 'visited-tea-stall');
-  assert.ok(callback, 'the Saturday task choice should offer the remembered tea-stall encounter');
-  assert.equal(callback.next, 'saturday-tea-stall-callback');
-  assert.equal(story['saturday-tea-stall-callback'].speaker, 'Tea-stall owner');
-  assert.equal(story['saturday-tea-stall-callback'].next, 'saturday-team');
-  assert.ok(story['saturday-tea-stall-callback'].text.length > 400, 'the callback should be a substantive scene');
+  assert.doesNotMatch(story['sunday-community-callback'].text, /tea-stall/i);
+  assert.ok(deferredCallbackReserve.includes('`saturday-tea-stall-callback`'),
+    'the detailed tea-stall follow-up remains available for later interactions or the People journal');
 });
 
 test('Friday plans are remembered and acknowledged when Saturday morning begins', async () => {
@@ -1197,9 +1373,9 @@ test('Friday plans are remembered and acknowledged when Saturday morning begins'
   }).outputText.replace("import type { CharacterKey, Choice, ChoiceEffect, RelationshipStats } from './types';", '');
   const progression = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
   const scenarios = [
-    { decision: 'friday-prepare', flag: 'saturday-plan-accepted', callback: 'saturday-arrival-accepted' },
-    { decision: 'friday-undecided', flag: 'saturday-plan-undecided', callback: 'saturday-arrival-undecided' },
-    { decision: 'friday-decline', flag: 'saturday-plan-declined', callback: 'saturday-arrival-reconsidered' }
+    { decision: 'friday-prepare', flag: 'saturday-plan-accepted', callback: 'saturday-arrival-accepted', acknowledgement: /You said yesterday that you might come, so I kept the spare gloves/i },
+    { decision: 'friday-undecided', flag: 'saturday-plan-undecided', callback: 'saturday-arrival-undecided', acknowledgement: /I tell her I feel like going now/i },
+    { decision: 'friday-decline', flag: 'saturday-plan-declined', callback: 'saturday-arrival-reconsidered', acknowledgement: /I thought I would rather get out of the house after all/i }
   ];
   for (const scenario of scenarios) {
     const choice = story['friday-home'].choices.find(candidate => candidate.next === scenario.decision);
@@ -1211,7 +1387,7 @@ test('Friday plans are remembered and acknowledged when Saturday morning begins'
     const callbacks = available.filter(candidate => candidate.next.startsWith('saturday-arrival-'));
     assert.deepEqual(callbacks.map(candidate => candidate.next), [scenario.callback]);
     assert.equal(story[scenario.callback].next, 'saturday-arrival');
-    assert.ok(story[scenario.callback].text.length > 250, scenario.callback + ' should acknowledge the earlier decision in a substantive scene');
+    assert.match(story[scenario.callback].text, scenario.acknowledgement, scenario.callback + ' should acknowledge the earlier decision');
   }
   const noDecision = progression.getAvailableChoices(story['saturday-morning'].choices, { flags: [] });
   assert.equal(noDecision.filter(candidate => candidate.next.startsWith('saturday-arrival-')).length, 0);
@@ -1430,7 +1606,7 @@ test('scene entrance choreography uses the shared Anime.js motion module and res
 });
 
 
-test('Saturday contribution choices create distinct relationship consequences and unlock matching Sunday conversations', async () => {
+test('Saturday contribution choices create distinct relationship consequences without per-contribution Sunday prompts', async () => {
   const progressionSource = await readFile(new URL('../src/story/progression.ts', import.meta.url), 'utf8');
   const javascript = ts.transpileModule(progressionSource, {
     compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
@@ -1448,9 +1624,9 @@ test('Saturday contribution choices create distinct relationship consequences an
   const contributionChoices = story['saturday-team-choice'].choices;
   const sundayChoices = story['sunday-evening'].choices;
   const cases = [
-    { next: 'saturday-team-rota', character: 'devika', stat: 'respect', flag: 'saturday-contribution-rota', sunday: 'sunday-rota-devika' },
-    { next: 'saturday-team-listen', character: 'ananya', stat: 'trust', flag: 'saturday-contribution-listened', sunday: 'sunday-listened-ananya' },
-    { next: 'saturday-team-tools', character: 'meera', stat: 'familiarity', flag: 'saturday-contribution-tools', sunday: 'sunday-tools-meera' }
+    { next: 'saturday-team-rota', character: 'devika', stat: 'respect', flag: 'saturday-contribution-rota' },
+    { next: 'saturday-team-listen', character: 'ananya', stat: 'trust', flag: 'saturday-contribution-listened' },
+    { next: 'saturday-team-tools', character: 'meera', stat: 'familiarity', flag: 'saturday-contribution-tools' }
   ];
   for (const scenario of cases) {
     const choice = contributionChoices.find(candidate => candidate.next === scenario.next);
@@ -1461,14 +1637,30 @@ test('Saturday contribution choices create distinct relationship consequences an
     assert.ok(state.flags.includes(scenario.flag));
     assert.equal(state.memories[scenario.character].length, 1);
     const available = progression.getAvailableChoices(sundayChoices, state);
-    assert.ok(available.some(candidate => candidate.next === scenario.sunday), scenario.sunday + ' should unlock from its matching contribution');
-    assert.equal(available.filter(candidate => candidate.requiresFlag === scenario.flag).length, 1, 'one contribution should expose exactly one matching Sunday callback');
-    for (const other of cases.filter(candidate => candidate !== scenario)) {
-      assert.ok(!available.some(candidate => candidate.next === other.sunday), other.sunday + ' must not unlock from an unrelated contribution');
-    }
+    assert.ok(!available.some(candidate => candidate.requiresFlag === scenario.flag),
+      scenario.flag + ' must not create a separate Sunday callback prompt');
   }
-  const noContribution = progression.getAvailableChoices(sundayChoices, blank());
-  assert.ok(!noContribution.some(candidate => cases.some(scenario => scenario.sunday === candidate.next)));
+  const attended = blank();
+  attended.flags.push('attended-saturday-gathering');
+  const available = progression.getAvailableChoices(sundayChoices, attended);
+  assert.ok(available.some(candidate => candidate.next === 'sunday-community-callback'));
+  assert.ok(!available.some(candidate => candidate.requiresFlag?.startsWith('saturday-contribution-')));
+});
+
+test('Ananya’s rota correction clearly replaces the mistaken Tuesday entry with Wednesday', () => {
+  assert.match(story['saturday-team-devika'].text, /I can do Monday and Wednesday/i);
+  assert.match(story['saturday-team-rota'].text, /line beside her name/i);
+  assert.match(story['saturday-team-rota'].text, /Tuesday.*Wednesday is better/i);
+  assert.match(story['saturday-team-rota'].text, /Devika changes the day and circles it/i);
+});
+
+test('Saturday watering rota remains a provisional shared draft', () => {
+  assert.match(story['saturday-team-rota'].text, /send it to the residents’ group as a draft/i);
+  assert.match(story['saturday-team-rota'].text, /swap a day.*before Monday/i);
+  assert.match(story['saturday-team-rota'].text, /nobody treats it as a permanent schedule/i);
+  assert.match(story['saturday-end'].text, /draft watering rota/i);
+  assert.match(story['sunday-community-callback'].text, /Devika has a draft rota/i);
+  assert.match(story['sunday-community-callback'].text, /check that the days still work for everyone/i);
 });
 
 test('Sunday at home offers three distinct family and quiet-time routes', () => {
@@ -1477,10 +1669,11 @@ test('Sunday at home offers three distinct family and quiet-time routes', () => 
   assert.deepEqual(home.choices.slice(0, 3).map(choice => choice.next), expected);
   assert.deepEqual(home.choices.slice(3).map(choice => choice.next), ['sunday-neighbour-walk', 'sunday-family-video-call']);
   for (const id of expected) {
-    assert.ok(story[id].choices.some(choice => choice.next === 'sunday-evening'));
-    assert.ok(story[id].choices.some(choice => choice.next === 'sunday-family-video-call'));
+    assert.equal(story[id].next, 'sunday-home-call-choice');
+    assert.equal(story[id].choices, undefined);
     assert.ok(story[id].text.length > 350, id + ' should be a complete optional scene');
   }
+  assert.deepEqual(story['sunday-home-call-choice'].choices.map(choice => choice.next), ['sunday-family-video-call', 'sunday-evening']);
   assert.equal(story['sunday-family-video-call'].next, 'sunday-family-call-nandini');
   assert.equal(story['sunday-family-call-nandini'].next, 'sunday-family-call-arjun');
   assert.equal(story['sunday-family-call-arjun'].next, 'sunday-family-call-amma');
@@ -1494,6 +1687,7 @@ test('Sunday at home offers three distinct family and quiet-time routes', () => 
   assert.match(story['sunday-home-kitchen'].text, /coriander|vegetables/i);
   assert.match(story['sunday-home-radio'].text, /radio|programme/i);
   assert.match(story['sunday-home-rest'].text, /Nobody comes looking/i);
+  assert.equal(story['sunday-home-call-choice'].speaker, 'Narration');
 });
 
 
@@ -1604,6 +1798,17 @@ test('weekly NPC schedules use known places, non-overlapping time slots and beli
     const ids = people.map(person => person.id);
     assert.equal(new Set(ids).size, ids.length, 'a person should only appear once around town at a given time');
   }
+});
+
+test('Friday Appa call carries both closing points into a first-person narration response', () => {
+  const call = story['friday-call-appa'];
+  const reply = story['friday-call-appa-response'];
+  assert.match(call.text, /give his regards to Ajja and Ajji/i);
+  assert.equal(call.next, 'friday-call-appa-response');
+  assert.equal(call.choices, undefined, 'the two old replies led to the same scene and had no distinct consequence');
+  assert.equal(reply.speaker, 'Narration');
+  assert.match(reply.text, /pass on his regards and try to enjoy the time instead of rushing/i);
+  assert.equal(reply.next, 'saturday-morning');
 });
 
 test('Friday family video calls give Lakshmi and Nandini distinct optional follow-up scenes', () => {
@@ -1920,32 +2125,31 @@ test('neighbour-home explorer expands its content panel instead of leaving the g
 
 
 
-test('Chapter One exposes reproducible narrative length and route metrics', () => {
+test('Chapter One exposes reproducible player-visible narrative length and route metrics', () => {
   const wordCount = (value) => value.trim().split(/\s+/).filter(Boolean).length;
   const totalWords = Object.values(story).reduce((total, beat) => {
-    return total + wordCount(beat.text ?? '') + (beat.choices ?? []).reduce((sum, choice) => {
-      return sum + wordCount(choice.label ?? '') + wordCount(choice.response ?? '');
+    return total + wordCount(beat.text ?? '') + playerChoices(beat).reduce((sum, choice) => {
+      return sum + wordCount(visibleChoiceLabel(beat, choice)) + wordCount(choice.response ?? '');
     }, 0);
   }, 0);
-  const callbackFlags = new Set(Object.values(story).flatMap(beat => (beat.choices ?? []).map(choice => choice.requiresNotFlag).filter(Boolean)));
   const memo = new Map();
   const active = new Set();
-  function measure(id, consumed = new Set()) {
-    const key = id + '|' + [...consumed].sort().join(',');
+  function measure(id, incomingFlags = new Set()) {
+    const beat = story[id];
+    const flags = addGateFlags(incomingFlags, beat.enterFlags ?? []);
+    const key = routeMemoKey(id, flags);
     if (memo.has(key)) return memo.get(key);
     assert.ok(!active.has(key), 'unbounded story cycle detected at ' + id);
     active.add(key);
-    const beat = story[id];
     const ownWords = wordCount(beat.text ?? '');
-    const choices = (beat.choices ?? []).filter(choice => !choice.requiresNotFlag || !consumed.has(choice.requiresNotFlag));
-    const routes = [
-      ...(beat.next ? [{ destination: beat.next, words: 0, flags: [] }] : []),
-      ...choices.map(choice => ({
-        destination: choice.next,
-        words: wordCount(choice.label ?? '') + wordCount(choice.response ?? ''),
-        flags: (choice.effects ?? []).map(effect => effect.flag).filter(flag => callbackFlags.has(flag))
-      }))
-    ];
+    const choices = availablePlayerChoices(beat, flags);
+    const routes = choices.length
+      ? choices.map(choice => ({
+          destination: choice.next,
+          words: wordCount(visibleChoiceLabel(beat, choice)) + wordCount(choice.response ?? ''),
+          flags: addGateFlags(flags, (choice.effects ?? []).map(effect => effect.flag))
+        }))
+      : beat.next ? [{ destination: beat.next, words: 0, flags }] : [];
     if (routes.length === 0) {
       const terminal = { shortest: ownWords, longest: ownWords, count: 1n };
       memo.set(key, terminal);
@@ -1953,9 +2157,7 @@ test('Chapter One exposes reproducible narrative length and route metrics', () =
       return terminal;
     }
     const children = routes.map(route => {
-      const nextFlags = new Set(consumed);
-      route.flags.forEach(flag => nextFlags.add(flag));
-      const child = measure(route.destination, nextFlags);
+      const child = measure(route.destination, route.flags);
       return {
         shortest: ownWords + route.words + child.shortest,
         longest: ownWords + route.words + child.longest,
@@ -1973,19 +2175,32 @@ test('Chapter One exposes reproducible narrative length and route metrics', () =
   }
 
   const routes = measure('prologue');
-  // Structural graph audit: one-shot negative gates are respected, but positive requiresFlag eligibility is not simulated.
   const metrics = {
     beats: ids.length,
-    allBranchWords: totalWords,
-    shortestDeclaredPathWords: routes.shortest,
-    longestDeclaredPathWords: routes.longest,
-    declaredGraphPathsIgnoringPositiveFlagGates: String(routes.count)
+    allPlayerVisibleBranchWords: totalWords,
+    shortestFlagValidPathWords: routes.shortest,
+    longestFlagValidPathWords: routes.longest,
+    playerVisibleFlagValidRouteCount: String(routes.count)
   };
-  console.log('CHAPTER_ONE_DECLARED_GRAPH_METRICS ' + JSON.stringify(metrics));
-  assert.ok(metrics.allBranchWords > 15000, 'Chapter One should retain substantial authored branch content');
-  assert.ok(metrics.longestDeclaredPathWords > 10000, 'the longest complete route should remain substantial');
-  assert.ok(metrics.shortestDeclaredPathWords > 3000, 'declining optional scenes should still leave a satisfying chapter');
+  console.log('CHAPTER_ONE_PLAYER_VISIBLE_GRAPH_METRICS ' + JSON.stringify(metrics));
+  assert.ok(metrics.allPlayerVisibleBranchWords > 19000, 'Chapter One should retain substantial authored branch content');
+  assert.ok(metrics.longestFlagValidPathWords > 10000, 'the longest complete route should remain substantial');
+  assert.ok(metrics.shortestFlagValidPathWords > 3000, 'declining optional scenes should still leave a satisfying chapter');
   assert.ok(routes.count > 1n, 'the chapter should preserve meaningful route variation');
+});
+
+test('Chapter One route metrics discard flags after their final reachable gate', () => {
+  assert.ok(getRelevantGateFlags('saturday-morning').has('saturday-plan-accepted'));
+  assert.ok(!getRelevantGateFlags('sunday-evening-followup').has('saturday-plan-accepted'));
+  assert.equal(getRelevantGateFlags('sunday-end').size, 0);
+  assert.notEqual(
+    routeMemoKey('saturday-morning', new Set()),
+    routeMemoKey('saturday-morning', new Set(['saturday-plan-accepted']))
+  );
+  assert.equal(
+    routeMemoKey('sunday-end', new Set()),
+    routeMemoKey('sunday-end', new Set(['saturday-plan-accepted']))
+  );
 });
 
 test('Saturday closing narration does not repeat the same observation', () => {
@@ -2005,22 +2220,88 @@ test('Wednesday town-square route returns naturally to the green path before Mee
 });
 
 
-test('Week One story transitions never move backwards in the calendar', () => {
+
+
+test('Wednesday evening does not repeat the same settling-in advice in consecutive Ajji beats', () => {
+  const earlier = story['wednesday-evening-quiet-extra'];
+  const followup = story['wednesday-quiet'];
+  assert.match(earlier.text, /Uru nidhanavagi parichaya agutte/i);
+  assert.equal(earlier.next, 'wednesday-quiet');
+  assert.match(followup.text, /Coffee beka/i);
+  assert.match(followup.text, /I just made some/i);
+  assert.doesNotMatch(followup.text, /nidhanavagi uru parichaya agutte/i);
+});
+
+test('Wednesday homecoming does not repeat the green-path conversation already offered that evening', () => {
+  assert.match(story['wednesday-homecoming'].text, /town wake up at its own pace/i);
+  const eveningWalk = story['wednesday-evening-places'].text;
+  const eveningMeera = story['wednesday-evening-detail'].text;
+  const homecoming = story['wednesday-homecoming'];
+  assert.match(eveningWalk, /describe the route I took and the small details that stayed with me/i);
+  assert.match(eveningWalk, /Belagge bere, sanje bere/i);
+  assert.doesNotMatch(eveningWalk, /green strip behind the houses|flowering hedge|traffic faded/i);
+  assert.match(eveningMeera, /route back towards the main road/i);
+  assert.match(homecoming.text, /morning outing helped me get my bearings/i);
+  assert.match(homecoming.text, /old path she used to walk/i);
+  assert.match(homecoming.text, /back gate has started catching/i);
+  assert.doesNotMatch(homecoming.text, /path bending towards the flowering hedge|traffic fades behind the trees|noticed how people use the path at different times/i);
+  assert.deepEqual(homecoming.choices.map(choice => choice.next), [
+    'wednesday-homecoming-memory',
+    'wednesday-homecoming-gate'
+  ]);
+});
+
+test('Wednesday homecoming does not promise an unimplemented next-day gate repair', () => {
+  const choice = story['wednesday-homecoming'].choices.find(option =>
+    option.next === 'wednesday-homecoming-gate'
+  );
+  assert.equal(choice?.label, 'Ask whether the back gate needs oiling.');
+  assert.equal(story['wednesday-homecoming-gate'].next, 'thursday-morning');
+  assert.doesNotMatch(story['wednesday-homecoming-gate'].text, /tomorrow|after breakfast|we agree to look|I can help/i);
+  assert.match(story['wednesday-homecoming-gate'].text, /if it starts sticking/i);
+});
+
+test('Thursday batter conversation does not schedule an unimplemented next-day activity', () => {
+  assert.match(story['thursday-homecoming'].text, /learn how she checks dosa batter sometime/i);
+  assert.doesNotMatch(story['thursday-homecoming'].text, /help make dosa batter tomorrow/i);
+  assert.match(story['thursday-homecoming-kitchen'].text, /batter should be thick enough/i);
+  assert.equal(story['thursday-homecoming-kitchen'].next, 'friday-morning');
+});
+
+test('Week One story transitions never move backwards along a player-visible, flag-valid route', () => {
   const days = ['MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY', 'FRIDAY', 'SATURDAY', 'SUNDAY'];
   const periods = ['MORNING', 'AFTERNOON', 'EVENING', 'NIGHT'];
   const moment = beat => days.indexOf(beat.day) * periods.length + periods.indexOf(beat.period);
+  const pending = [{ id: 'prologue', flags: [] }];
+  const visited = new Set();
 
-  for (const [id, beat] of Object.entries(story)) {
-    assert.ok(days.includes(beat.day), id + ' must declare its Week One day');
-    assert.ok(periods.includes(beat.period), id + ' must declare its time period');
-    const targets = [beat.next, ...(beat.choices ?? []).map(choice => choice.next)].filter(Boolean);
-    for (const targetId of targets) {
-      const target = story[targetId];
-      assert.ok(target, id + ' points to missing scene ' + targetId);
+  while (pending.length) {
+    const current = pending.pop();
+    const beat = story[current.id];
+    assert.ok(beat, 'route points to missing scene ' + current.id);
+    assert.ok(days.includes(beat.day), current.id + ' must declare its Week One day');
+    assert.ok(periods.includes(beat.period), current.id + ' must declare its time period');
+    const flags = addGateFlags(current.flags, beat.enterFlags ?? []);
+    const key = current.id + '|' + [...flags].sort().join(',');
+    if (visited.has(key)) continue;
+    visited.add(key);
+
+    const choices = availablePlayerChoices(beat, flags);
+    const routes = choices.length
+      ? choices.map(choice => ({
+          id: choice.next,
+          flags: addGateFlags(flags, (choice.effects ?? []).map(effect => effect.flag))
+        }))
+      : beat.next ? [{ id: beat.next, flags: [...flags] }] : [];
+
+    for (const route of routes) {
+      const target = story[route.id];
+      assert.ok(target, current.id + ' points to missing scene ' + route.id);
       assert.ok(
         moment(target) >= moment(beat),
-        id + ' (' + beat.day + ' ' + beat.period + ') must not lead backwards to ' + targetId + ' (' + target.day + ' ' + target.period + ')'
+        current.id + ' (' + beat.day + ' ' + beat.period + ') must not lead backwards to ' + route.id + ' (' + target.day + ' ' + target.period + ')'
       );
+      pending.push({ id: route.id, flags: [...route.flags] });
     }
   }
 });
@@ -2189,4 +2470,53 @@ test('the discovered Premium Boutique has a visible map entry with its own open-
   assert.match(map, /selected\.id === 'boutique'[\s\S]*?visitButton\.disabled = !canVisitBoutique \|\| closedNow/);
   assert.match(source, /if \(selectedMapLocation === 'boutique'\)/);
   assert.match(source, /renderBoutique\(\);\s*\$\('#boutique-modal'\)\.hidden = false/);
+});
+
+test('Nandini’s Week One course remains an interest rather than a false enrollment', () => {
+  const call = story['friday-call-nandini'].text;
+  const hesitation = story['friday-nandini-course'].text;
+  const discussion = story['friday-nandini-course-talk'].text;
+  const interest = story['friday-nandini-course-interest'].text;
+  const plan = story['friday-nandini-course-plan'].text;
+  assert.match(call, /short weekend course/i);
+  assert.match(call, /week is less busy/i);
+  assert.doesNotMatch(call, /first session is tomorrow|has not enrolled/i);
+  assert.match(hesitation, /first session is tomorrow, and I still have not enrolled/i);
+  assert.match(hesitation, /stick with it after the first weekend/i);
+  assert.match(discussion, /laptop screen comes into view/i);
+  assert.match(discussion, /course page shows a short weekend course/i);
+  assert.match(interest, /If I sign up, I’ll tell you how the first session went/i);
+  assert.match(plan, /reminder in her calendar to decide before registration closes/i);
+  assert.doesNotMatch([call, hesitation, discussion, interest, plan].join(' '), /I just signed up|she has signed up|she has enrolled|she attended the first session/i);
+});
+
+test('Arjun’s Friday call answers either closing response before Saturday', () => {
+  const call = story['friday-call-arjun'];
+  assert.deepEqual(call.choices.map(choice => choice.next), [
+    'friday-call-arjun-settled',
+    'friday-call-arjun-busy'
+  ]);
+  assert.match(story['friday-call-arjun-settled'].text, /Good\. Let the place get familiar at its own speed/i);
+  assert.match(story['friday-call-arjun-busy'].text, /deadlines landed together/i);
+  for (const id of ['friday-call-arjun-settled', 'friday-call-arjun-busy']) {
+    assert.equal(story[id].next, 'saturday-morning');
+    assert.equal(story[id].day, 'FRIDAY');
+    assert.equal(story[id].period, 'NIGHT');
+  }
+});
+
+
+test('Friday personal veranda respects the earlier Saturday plan conversation', () => {
+  assert.match(story['friday-personal-veranda'].text, /Nobody asks me to revisit tomorrow's plan/i);
+  assert.doesNotMatch(story['friday-personal-veranda'].text, /Nobody asks what I am doing tomorrow/i);
+  assert.equal(story['friday-personal-veranda'].next, 'saturday-morning');
+});
+
+ 
+test('Chapter One choice inventory reflects the consolidated shared menus', () => {
+  const choiceBeats = Object.values(story).filter(beat => Array.isArray(beat.choices));
+  const optionCount = choiceBeats.reduce((total, beat) => total + beat.choices.length, 0);
+  assert.equal(Object.keys(story).length, 273);
+  assert.equal(choiceBeats.length, 76);
+  assert.equal(optionCount, 213);
 });

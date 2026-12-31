@@ -7,7 +7,7 @@
 **Language:** English-led, with frequent, natural Kannada-English code-switching throughout the chapter. Kannada should be heard regularly in family talk, neighbour banter, greetings, teasing, everyday instructions and local conversations—not confined to the tea stall.  
 **Production note:** This is a first-pass screenplay and branching reference, not final engine data. Stage directions describe what the player sees or hears; they do not imply a third-person view of Candy.
 
-**Runtime authority (26 December 2026):** The current implementation is `src/story/chapter-1.ts`, with progression rules in `src/story/progression.ts` and route expectations covered by the story tests. This screenplay is not a verbatim export of the runtime. Where dialogue, choices, flags or scene order differ, the runtime is authoritative until the line-by-line reconciliation is complete.
+**Runtime authority (29 December 2026):** The current implementation is `src/story/chapter-1.ts`, with progression rules in `src/story/progression.ts` and route expectations covered by the story tests. This screenplay is not a verbatim export of the runtime. Where dialogue, choices, flags or scene order differ, the runtime is authoritative until the line-by-line reconciliation is complete.
 
 ---
 
@@ -42,9 +42,9 @@ The optional lane WhatsApp invitation remains an explicit opt-in because it is a
 
 **Dialogue rule:** greetings, routine follow-up questions, ordinary topic changes, and repeated "ask about X" branches should become continuous authored conversation. Do not require Candy to select a response every time someone speaks. Keep ordinary activity and route decisions where they genuinely determine how he spends time (for example, a walk, a shop stop or staying home), but do not disguise those as mandatory story choices. The player must not fear that declining a side conversation will hide the central story.
 
-The current src/story/chapter-1.ts contains many more choice arrays than this editorial target, including optional dialogue topics and activity routing. The runtime remains authoritative today; the later narrative/runtime consolidation must distinguish true story choices from ordinary activity selection and convert routine dialogue menus to flowing conversation. Do not claim this target is already implemented.
+The four central story-choice moments are implemented: the prologue motivation lens, the Saturday resident-led contribution, the Saturday group-support response as the work winds down, and the Sunday closing reflection. The runtime also retains optional dialogue-topic choices and genuine activity/route decisions; these are not additional central story-choice moments. Continue reviewing routine dialogue menus for low-stakes duplicate prompts, but preserve distinct information, relationship outcomes and player agency. The runtime remains authoritative.
 
-**High-priority menu consolidation:** The current Sunday evening callback hub exposes up to seventeen optional callbacks as separate prompts. Do not make the player browse or select every remembered detail. During the later story/runtime pass, surface a small number of the most relevant callbacks naturally in the veranda conversation, strictly gated by what Candy actually experienced; leave the remaining details available for later ordinary interactions or the People journal. The final closing reflection remains one separate choice. Likewise, the four non-task follow-up options in the Saturday task selector are callback material, not additional task choices.
+**High-priority menu consolidation — implemented in the current runtime:** the Sunday veranda hub now exposes at most six optional callbacks: three general neighbour callbacks gated by `met-*` flags, one Saturday-community callback gated by `attended-saturday-gathering`, and the two grandparents' house-memory callbacks gated by the exact conversation flags. Each is one-shot and returns to the hub; the three closing responses remain separate. Twelve detailed callbacks are preserved in `docs/CHAPTER-1-DEFERRED-CALLBACK-RESERVE.md` for later ordinary interactions or the People journal. The Saturday task selector now contains only the three actual tasks. Its four non-task follow-ups are also preserved in the reserve document rather than being presented as tasks.
 
 ---
 
@@ -81,21 +81,21 @@ Do not expose these flags to the player. They exist to support authored callback
 
 > **Flag note:** The state list above is illustrative first-pass planning, not the exact runtime schema. Do not copy its names or assume it is exhaustive; use the flags and effects in `src/story/chapter-1.ts` and `src/story/progression.ts`.
 
-## Runtime reconciliation index — 26 December 2026
+## Runtime reconciliation index — 29 December 2026
 
 This index maps the first-pass screenplay to the current playable structure. It records important route differences so future edits do not reintroduce continuity errors. It is a navigation aid, **not** a line-by-line replacement of the screenplay below.
 
-**Opening screenplay status:** P01–P04 and the revised M01–M05 above are editorial screenplay drafts only. The executable runtime still begins at `arrival`; no prologue, new `stay_motivation` flag or revised gate/dinner dialogue has been implemented or tested. The runtime remains authoritative until the later story/runtime reconciliation.
+**Opening implementation status — updated 29 December 2026:** P01–P03 are now implemented in the new-game runtime. Fresh games begin at `prologue`, continue through `prologue-motivation`, one of three motivation branches, and `prologue-departure`, then enter the existing `arrival` sequence. The road transition described as P04 is folded into the departure text and arrival beat rather than represented by a separate scene key. Exactly one `stay-motivation-*` flag is recorded. Existing saves retain their saved `beatId` (including saves already at `arrival`); they are not reset. The runtime in `src/story/chapter-1.ts` and `src/main.ts` is authoritative; the screenplay below remains a design/reference document, not verbatim runtime dialogue.
 
 | Day | Runtime structure and current behaviour |
 |---|---|
-| Monday | Runtime begins at `arrival` and expands the first-pass M01–M05 into the gate welcome, room, kitchen/coffee, afternoon veranda, evening veranda and dinner. The two optional family-memory conversations set `asked-ajjas-house-memory` and `asked-ajjis-house-changes`, which unlock their matching Sunday callbacks. The first-pass travel choices, family-photo inspection, distant Ananya cameo and Monday gathering-introduction choice are not current runtime beats. See the detailed crosswalk below. |
+| Monday | A fresh game begins with the implemented prologue (`prologue` → `prologue-motivation` → one of three short response branches → `prologue-departure`), then reaches `arrival` in the afternoon. The existing arrival sequence continues through the gate welcome, guest room, kitchen/coffee, veranda conversations and dinner. The two optional family-memory conversations set `asked-ajjas-house-memory` and `asked-ajjis-house-changes`, unlocking their matching Sunday callbacks. Existing saves already at `arrival` continue from their saved scene. The first-pass travel choices, family-photo inspection, distant Ananya cameo and Monday gathering-introduction choice are not current runtime beats. See the detailed crosswalk below. |
 | Tuesday | `tuesday-breakfast` offers help, breakfast conversation or leaving a little later; every route still proceeds to the shop. The tea stall is always visited, but Candy may order tea or decline; both choices record the visit, while the regulars' conversation occurs only if he stays. Ananya's garden introduction follows either tea choice, with optional deeper conversation and an opt-in lane WhatsApp invitation. The afternoon homecoming branches to kitchen or veranda. See the detailed crosswalk below. |
-| Wednesday | `wednesday-morning` sends Candy along the green path, through the town square and back to the green path, or to ask Ajja for directions. Meera's first encounter occurs on the path and can be accepted, delayed briefly or missed. The evening Meera-specific recap requires `met-meera`; route-neutral walk and quiet responses remain available otherwise. The later night homecoming uses details shared by the path/square routes and never assumes Candy met Meera. See the detailed crosswalk below. |
+| Wednesday | `wednesday-morning` sends Candy along the green path, through the town square and back to the green path, or to ask Ajja for directions. Meera's first encounter occurs on the path and can be accepted, delayed briefly or missed. The evening Meera-specific recap requires `met-meera`; route-neutral walk and quiet responses remain available otherwise. Both branches now converge on one shared bakery conversation; the Meera branch identifies her through Candy's description, while the route-neutral branch does not assume he met her. The later night homecoming uses details shared by the path/square routes and never assumes Candy met Meera. See the detailed crosswalk below. |
 | Thursday | `thursday-morning` offers three ways to prepare for the same market errand; every route reaches the market. Reviewing Ajji's list and asking Ajja for directions are optional. The drizzle/awning choice rejoins the shopping route before the Devika folder encounter. The first meeting happens during the market sequence; the later home conversation about returning the folder is optional. Night-time homecoming has its own kitchen/neighbour follow-ups. See the detailed crosswalk below. |
 | Friday | `friday-morning` offers reading with Ajja, gardening with Ajji or a solo green-path walk. The optional Ananya introduction is attached to the garden route, not the path. The afternoon noticeboard can be read in detail or glanced at; the evening records accepted/undecided/declined Saturday plans. Night branches to an optional family call or personal time, with distinct Nandini/Amma follow-ups and a route-neutral notebook. See the detailed crosswalk below. |
-| Saturday | `saturday-morning` resolves the Friday plan (accepted/undecided/declined), offers a fresh decision or supplies-first route, and always preserves a stay-home choice. The attended route begins at `saturday-arrival` (which records all three principal neighbours as met), moves through a character-led task and a staged ensemble sequence, then branches through contribution/follow-up choices and the tea break. The stay-home route has its own domestic morning, afternoon recap and `saturday-home-end`; it never visits the shared corner. Both routes converge on the family dinner and optional garden/neighbour reflections before Sunday. See the detailed crosswalk below for the older S02–S05 material that has been expanded or replaced. |
-| Sunday | `sunday-morning` branches to the family lake outing, solo outing or stay-home route. The lake routes can continue to `sunday-lakeside`, detour through optional personal visits, or make the family group call; the home route offers kitchen/radio/rest activities, an optional neighbourhood walk and the same call. Ananya, Meera and Devika can each be met on the Sunday walk even if their earlier introduction was missed; entering the visit records the meeting and memory. `sunday-evening` is the veranda conversation with flag-gated callbacks, followed by the one-shot `sunday-evening-followup` callback hub and the terminal `sunday-end` night scene. The first-pass U03 passive gate/visual observations, U04 dining-area structure and U05 dusk timing are not literal runtime sequences; see the detailed crosswalk below. |
+| Saturday | `saturday-morning` resolves the Friday plan (accepted/undecided/declined), offers a fresh decision or supplies-first route, and always preserves a stay-home choice. The attended route begins at `saturday-arrival` (which records all three principal neighbours as met), moves through a character-led task and a staged ensemble sequence, then branches through contribution/follow-up choices and the tea break. Devika's watering rota is shared as a draft; residents can still confirm or swap days before Monday, so it is not a permanent schedule. The stay-home route has its own domestic morning, afternoon recap and `saturday-home-end`; it never visits the shared corner. Both routes converge on the family dinner and optional garden/neighbour reflections before Sunday. See the detailed crosswalk below for the older S02–S05 material that has been expanded or replaced. |
+| Sunday | `sunday-morning` branches to the family lake outing, solo outing or stay-home route. The lake routes can continue to `sunday-lakeside`, detour through optional personal visits, or make the family group call; the home route offers kitchen/radio/rest activities, an optional neighbourhood walk and one shared `sunday-home-call-choice` after any of the three home activities. The Sunday walk's personal visits are available only for neighbours already introduced: each requires its existing `met-*` flag and does not create a first meeting. If Meera's Wednesday introduction was missed, the Saturday gathering introduces her only if Candy attends; otherwise C2-17 or C2-59 provides the later recovery. Ananya's Tuesday and Devika's Thursday introductions are unavoidable on their authored routes. `sunday-evening` is the veranda conversation with flag-gated callbacks, followed by the one-shot `sunday-evening-followup` callback hub and the terminal `sunday-end` night scene. The first-pass U03 passive gate/visual observations, U04 dining-area structure and U05 dusk timing are not literal runtime sequences; see the detailed crosswalk below. |
 
 
 
@@ -112,7 +112,7 @@ The first-pass M01–M05 outline is a compact design sketch. The playable Monday
 |---|---|---|
 | M01 — The turn into the lane | `arrival` → `gate` → `grandmother` → `warm-reply` or `tease-reply` → `grandfather` → `road-reply` or `traffic-reply`. | The drive and lane arrival are narrated without a player-facing look/time/ask choice. The first interactive choices begin with how Candy greets Ajji and responds to Ajja's question about the journey. |
 | M02 — At the gate | `gate`, `grandmother`, `grandfather` and their reply scenes. | The first-pass welcome is expanded into two short exchanges. Candy can greet Ajji warmly or tease her, then respond to Ajja about the road/traffic. These choices change the tone of the welcome without changing the route. |
-| M03 — The guest room | `inside` → `room` → `settle-room` or `coffee-first` → `arrival-unpack` → `arrival-window`. | The current choice is whether to freshen up before coffee or have coffee first. The room is described through unpacking and noticing its changed details; the first-pass interactive family-photo inspection and `inspected_family_photo` flag are not implemented in this scene. Do not claim Candy inspected or remembered that photograph on Monday. |
+| M03 — The guest room | `inside` → `room` → `settle-room` → `arrival-unpack` → `arrival-window`, or `coffee-first` → `arrival-coffee-first` → `arrival-unpack` → `arrival-window`. | The current choice is whether to freshen up before coffee or have coffee first. The room is described through unpacking and noticing its changed details; the first-pass interactive family-photo inspection and `inspected_family_photo` flag are not implemented in this scene. Do not claim Candy inspected or remembered that photograph on Monday. |
 | M04 — First look outside | `arrival-kitchen` → help/rest or the optional grandmother-memory branch; `arrival-coffee-chat` → family/town/quiet or the optional grandfather-memory branch; then `veranda-evening` → town-changes/neighbours/quiet. | The first-pass single veranda conversation is split into an afternoon kitchen/coffee sequence and a separate evening veranda choice. The runtime does not introduce Ananya as a visible figure across the road on Monday. The deeper family-memory branches are optional and set `asked-ajjis-house-changes` or `asked-ajjas-house-memory`; the matching Sunday callback options require those flags. |
 | M05 — Dinner at home | `dinner` → `dinner-full` or `dinner-more` → `day-end`. | Dinner is an ordinary meal exchange about appetite and household habits. The first-pass question about a residents' activity and `heard_about_gathering` flag are not in the Monday runtime. The Saturday activity is encountered later through the Tuesday passing notice and Friday's interactive noticeboard. |
 | End of Monday | `day-end` → Tuesday breakfast. | The runtime closes the day with the house settling and practical care from Ajji, rather than the first-pass generic closing paragraph. The route remains a quiet arrival day; it does not imply Candy has already met neighbours or learned the Saturday plan. |
@@ -131,7 +131,7 @@ The first-pass T01–T06 outline has been expanded and two forms of optionality 
 | T02 — The walk to the main road | `tuesday-lane`. | The lane narration mentions the handwritten Saturday notice as passing environmental detail. The first-pass explicit read/keep-walking interaction and `noticed_noticeboard` flag are not present in this runtime beat. The actual interactive noticeboard reading is on Friday at `friday-noticeboard`; do not claim Candy inspected or read it on Tuesday. |
 | T03 — The provision shop | `tuesday-shop` → `tuesday-shop-chat` → `tuesday-shop-followup` → `tuesday-tea`. | The shopkeeper recognises Candy from childhood and remembers the family. Candy chooses between two natural replies; the follow-up carries the biscuit-jar memory and the shopkeeper points him towards the tea stall. The first-pass questions about town changes and asking where the tea stall is are not separate runtime choices. |
 | T04 — Tea stall | `tuesday-tea` → either `tuesday-regulars` → `tuesday-regulars-chat` → Ananya, or directly to Ananya. | The tea-stall stop is not optional in the current route. Candy can order a less-sweet tea or politely decline; both choices set `visited-tea-stall` because he stopped there. Only ordering leads into the older regulars' conversation and sets the stay/regulars context. Declining skips that exchange. Do not describe the visit as “had tea” or claim Candy heard the regulars if he declined. |
-| T05 — Ananya near the gate | `tuesday-ananya` → `tuesday-ananya-open` or `tuesday-ananya-brief` → optional garden/work/personal conversation → `tuesday-ananya-bye` → `tuesday-ananya-task`. | Ananya is encountered in her garden with a parcel and a small interruption from her day, rather than at the gate with a phone-only greeting. The first introduction is short by default; the player may ask about her plants or design work, or let her return to the task. Her lane WhatsApp invitation is opt-in: only accepting sets `joined-lane-group` and opens `tuesday-ananya-group-joined`. |
+| T05 — Ananya near the gate | `tuesday-ananya` → `tuesday-ananya-open` or `tuesday-ananya-brief` → shared `tuesday-ananya-open` topic menu → optional garden/work/personal conversation → `tuesday-ananya-bye` → `tuesday-ananya-task`. | Ananya is encountered in her garden with a parcel and a small interruption from her day, rather than at the gate with a phone-only greeting. The two introduction replies now converge on one shared follow-up menu; the remembered-introduction route uses `tuesday-ananya-brief` before reaching it. The player may ask about her plants or design work, or let her return to the task. Her lane WhatsApp invitation remains opt-in: only accepting sets `joined-lane-group` and opens `tuesday-ananya-group-joined`. |
 | T06 — Back home | `tuesday-end` → `tuesday-homecoming` → `tuesday-homecoming-kitchen` or `tuesday-homecoming-veranda` → Wednesday. | The afternoon homecoming is an added, substantial family scene. Candy can help Ajji sort vegetables or sit with Ajja. The veranda branch lets Ajja tell him about the regulars' long-running road argument; that is Ajja's own local knowledge, not a claim that Candy heard the argument on the declined-tea route. |
 
 **Route and continuity guards already present:** `tests/chapter-one-missed-encounters.test.mjs` checks that both tea choices record the visit, neither grants an Ananya relationship effect, the declined route does not claim Candy heard the regulars, and the lane WhatsApp group requires explicit acceptance. It also checks the accuracy of the tea-stall callback. The source route test confirms all destinations exist and every transition is chronological.
@@ -147,8 +147,8 @@ The first-pass W01–W04 outline places Meera on the veranda and offers a café 
 | W01 — A sound from outside | `wednesday-morning` → `wednesday-path` or `wednesday-square` (or `wednesday-ask` → path) → `wednesday-meera`. | Meera is not introduced across the road from the grandparents' veranda. The standard first meeting takes place on the green path after the town-route choice. The town-square route deliberately returns to the residential edge and green path before Meera appears; this avoids a location jump. |
 | W02 — The day opens up | `wednesday-morning` → path/square exploration → `wednesday-meera`. | The first-pass stay-home/café split is not the current Wednesday chapter structure. The café remains an enterable town destination in the wider game, but it is not a Wednesday story branch. The player instead chooses the green path, town square or asking Ajja for nearby directions. |
 | W03 — A small independent beat | `wednesday-meera` → `wednesday-meera-hello`, `wednesday-meera-wait` or `wednesday-meera-missed`. | The first proper encounter is optional. Greeting or waiting leads into Meera's introduction and conversation; choosing to keep walking uses the missed route and does not set `met-meera`. The runtime does not include the first-pass automatic camera-bag departure scene or an Ananya cameo here. |
-| Meera's expanded conversation | `wednesday-meera-work` → photography/work follow-ups → optional personal-photo or path-walk scenes → respectful close. | The first-pass three short topic choices have grown into a fuller conversation about client work, personal photography, what she notices and whether Candy should give her space. The player's choices shape the depth of the meeting without forcing intimacy or making her miss her work deadline. |
-| W04 — Evening at home | `wednesday-afternoon` → `wednesday-evening` → Meera-specific detail, shared-route places recap or quiet response → `wednesday-end`. | The evening recap is conditional. The Meera-specific option requires `met-meera`; otherwise Candy can describe the walk or keep the answer general. The two recaps use only details shared by the green-path and town-square routes, not watercourse/square details that may not have been seen. |
+| Meera's expanded conversation | `wednesday-meera-work` → photography/work follow-ups → optional personal-photo or path-walk scenes → respectful close. | The first-pass three short topic choices have grown into a fuller conversation about client work, personal photography, what she notices and whether Candy should give her space. The personal-photo branch now shows the photograph before Candy reacts to it, and the optional invitation to walk again receives a direct but noncommittal answer. The player's choices shape the depth of the meeting without forcing intimacy or making her miss her work deadline. |
+| W04 — Evening at home | `wednesday-afternoon` → `wednesday-evening` → Meera-specific detail, shared-route places recap or quiet response. The two detailed branches converge on `wednesday-evening-bakery` before `wednesday-end`. | The Meera-specific option requires `met-meera`; otherwise Candy can describe the walk or keep the answer general. The bakery invitation is now one shared follow-up instead of repeating the same exchange in both branches. The two recaps use only details shared by the green-path and town-square routes, not watercourse/square details that may not have been seen. |
 | Additional night homecoming | `wednesday-homecoming` → optional `wednesday-homecoming-memory` or `wednesday-homecoming-gate` → Thursday. | This later household conversation is an added runtime scene beyond W04. It is grounded in the green strip/path and ordinary home maintenance, and does not imply Candy met Meera if he chose to keep walking. |
 
 **Route and continuity guards already present:** `tests/story.test.mjs` checks that the town-square route returns naturally to the green path before Meera appears. `tests/chapter-one-missed-encounters.test.mjs` checks that the Meera-specific evening recap is hidden when the meeting was missed and that the shared route summary does not claim the watercourse or square was visited. The broader route test confirms all authored scenes remain reachable and every transition stays chronological.
@@ -181,7 +181,7 @@ The first-pass F01–F04 outline has been expanded and some of its encounter pla
 | F02 — The green path | `friday-path` → `friday-path-pause` → either `friday-path-stay` or `friday-noticeboard`. | The playable path scene is a quiet solo walk with an optional pause. The first-pass Meera/Ananya encounter-selection block is not used on this route; do not spawn either neighbour here. The optional Friday Ananya introduction is instead attached to the garden branch: `friday-garden` → `friday-garden-ananya`, with a choice to ask about her work or let her return to her day. That scene records `met-ananya`. |
 | F03 — The notice | `friday-noticeboard` → either `friday-notice-read` → `friday-neighbour-note` → `friday-home`, or a quick-look route directly to `friday-home`. | The noticeboard is an authored afternoon beat with a choice about how closely to read the plan. The current runtime does not use the first-pass optional Srinivasa exchange as a required part of this scene. The notice details and Ananya's plant list appear on the read-details route. |
 | F04 — Evening preparation | `friday-home` → `friday-prepare`, `friday-undecided` or `friday-decline` → `friday-end`. | The player records one of `saturday-plan-accepted`, `saturday-plan-undecided` or `saturday-plan-declined`. The accepted route continues through `friday-gloves`; undecided and declined routes keep their own responses. Saturday morning later respects these states while still allowing a change of mind or a supplies-first route. |
-| Friday night — family or personal time | `friday-end` → `friday-call-home` or `friday-personal-evening`. | The family route offers a choice among Nandini, Arjun, Amma and Appa. Nandini's call can deepen into the course or sibling-banter/room-tour threads; Amma's call can deepen into her own routine or the guest-room memories. Arjun and Appa have shorter distinct conversations. The personal route offers the notebook or veranda; the notebook uses only household moments available regardless of missed shop and neighbour encounters. All routes continue to Saturday morning. |
+| Friday night — family or personal time | `friday-end` → `friday-call-home` or `friday-personal-evening`. | The family route offers a choice among Nandini, Arjun, Amma and Appa. Nandini's call can deepen into the course or sibling-banter/room-tour threads; she is interested in a weekend course but has not enrolled, preserving the later Chapter Two callback where she is still deciding. Amma's call can deepen into her own routine or the guest-room memories. Arjun and Appa have shorter distinct conversations; Arjun's two possible closing responses now receive distinct follow-up replies before Saturday. The personal route offers the notebook or veranda; the notebook uses only household moments available regardless of missed shop and neighbour encounters. All routes continue to Saturday morning. |
 
 **Route and continuity guards already present:** `tests/story.test.mjs` checks that Friday's mutually exclusive morning choices do not create a false shared recap, that the optional Ananya garden introduction records `met-ananya`, and that the notebook remains truthful across missed introductions. It also checks the distinct optional family follow-ups. `tests/chapter-one-missed-encounters.test.mjs` checks the notebook's route-neutral content.
 
@@ -193,15 +193,15 @@ The first-pass S01–S05 sequence is an outline, not a literal description of th
 
 | First-pass section | Executable runtime | Reconciliation |
 |---|---|---|
-| S01 — Morning at the shared corner | Plan and arrival: `saturday-morning` → one of `saturday-arrival-accepted`, `saturday-arrival-undecided`, `saturday-arrival-reconsidered` or `saturday-supplies` → `saturday-arrival`. | The Friday plan is respected but not binding: Candy can confirm, decide after leaving it open, change his mind after declining, or join after helping Ajji pack. The stay-home option remains available. Entering `saturday-arrival` records `met-ananya`, `met-meera` and `met-devika`; do not award those meeting flags on the stay-home route. |
-| S02 — Choose a task | `saturday-task-choice` → Ananya's sapling task, Meera's photography task or Devika's sign-up-table task. Contextual re-engagement choices can lead through `saturday-ananya-callback`, `saturday-meera-callback`, `saturday-devika-callback` or the Tuesday tea-stall recognition scene. | The old path-clearing / planting / water-supplies list is not the current choice set. The playable options are character-led and use prior encounters only for the relevant callback. The selected task records the corresponding Saturday contribution flag, memory and relationship effect. |
+| S01 — Morning at the shared corner | Plan and arrival: `saturday-morning` → one of `saturday-arrival-accepted`, `saturday-arrival-undecided`, `saturday-arrival-reconsidered` or `saturday-supplies` → `saturday-arrival`. | The Friday plan is respected but not binding: Candy can confirm, decide after leaving it open, change his mind after declining, or join after helping Ajji pack. The stay-home option remains available. Entering `saturday-arrival` records `met-ananya`, `met-meera`, `met-devika` and `attended-saturday-gathering`; do not award those flags on the stay-home route. |
+| S02 — Choose a task | `saturday-task-choice` contains exactly three options: Ananya's sapling task, Meera's photography task or Devika's sign-up-table task. | The old path-clearing / planting / water-supplies list is not the current choice set. Four non-task follow-ups have been removed from this selector and preserved in `docs/CHAPTER-1-DEFERRED-CALLBACK-RESERVE.md` for later ordinary interactions or the People journal. The selected task records the corresponding Saturday contribution flag, memory and relationship effect. |
 | S03 — The neighbours together | `saturday-team` → `saturday-team-ananya` → `saturday-team-meera` → `saturday-team-devika` → `saturday-team-choice`. | The first-pass single ensemble exchange has expanded into a staged sequence. It shows the three neighbours' existing familiarity, different responsibilities and ordinary disagreements without making Candy the centre of every exchange. Optional personal conversations after the initial task return to this shared sequence. |
-| Additional contribution / maintenance beat | `saturday-team-choice` → one of `saturday-team-rota`, `saturday-team-listen`, `saturday-team-tools` or `saturday-team-maintenance` and its character-specific response. | These are a second, distinct contribution choice, not a replacement for the initial task. Rota/listening/tools choices set their own flags and unlock matching Sunday callbacks; maintenance responses have their own relationship/memory effects. |
+| Additional contribution / maintenance beat | `saturday-team-choice` → one of `saturday-team-rota`, `saturday-team-listen`, `saturday-team-tools` or `saturday-team-maintenance` and its character-specific response. | These are a second, distinct support-role choice, not a replacement for the initial task. The selected response records its own flag/memory. The Sunday veranda surfaces one general community callback only if Candy attended, rather than a separate prompt for every contribution. |
 | S04 — Tea after the work | `saturday-tea` → `saturday-chat` → `saturday-chat-meera` → `saturday-chat-devika`, or `saturday-quiet`. | Tea is an explicit social/quiet choice. The group route has short sequential exchanges; the quiet route lets Candy observe without forcing another conversation. Both proceed to the attended evening close. |
 | S05 — After the gathering | Attended: `saturday-end`. Stay-home: `saturday-home` → one of the kitchen/tools/quiet domestic scenes → `saturday-home-later` → one of three grandparents' afternoon recaps → `saturday-home-end`. | The stay-home route is not a shortened version of the shared-corner scene. It does not send Candy outside or imply that he attended. The attended and stay-home routes converge only at `saturday-evening-home`, followed by `saturday-evening-home-reflection` and an optional family-garden or neighbour-contribution follow-up before `sunday-morning`. |
-| Family dinner and reflection | `saturday-evening-home` → `saturday-evening-home-reflection` → `saturday-evening-garden` or `saturday-evening-neighbours` → `sunday-morning`. | Ajja and Ajji supply broad details about the morning for either route. The neighbour follow-up asks what each person contributed rather than repeating the setup. Contribution-specific Sunday callbacks are available only when the corresponding task flag was earned. |
+| Family dinner and reflection | `saturday-evening-home` → `saturday-evening-home-reflection` → `saturday-evening-garden` or `saturday-evening-neighbours` → `sunday-morning`. | Ajja and Ajji supply broad details about the morning for either route. The neighbour follow-up asks what each person contributed rather than repeating the setup. Sunday offers one general community callback only if Candy attended; detailed contribution-specific callbacks are deferred for later ordinary interactions or the People journal. |
 
-**Route and continuity guards already present:** `tests/chapter-one-missed-encounters.test.mjs` checks that stay-home routes remain home, the dinner reflection is accurate when Candy missed all three introductions, and Sunday contribution callbacks match the task actually completed. `tests/story.test.mjs` checks Saturday contribution outcomes, route reachability and that all Week One transitions remain chronological.
+**Route and continuity guards already present:** `tests/chapter-one-missed-encounters.test.mjs` checks that stay-home routes remain home, the dinner reflection is accurate when Candy missed all three introductions, the task selector contains only the three actual tasks, and the community callback requires attendance. `tests/story.test.mjs` checks Saturday contribution outcomes, route reachability and that all Week One transitions remain chronological.
 
 **Remaining reconciliation rule:** The first-pass S02 task list and compressed S03/S04/S05 sequence are historical design intent. Do not reintroduce path-clearing, a generic water-supplies task, or a single forced all-character tea conversation without first reconciling against the executable graph.
 
@@ -213,23 +213,23 @@ The first-pass U01–U05 outline remains useful as an intent record, but the pla
 |---|---|---|
 | U01 — Sunday morning | `sunday-morning` | The opening invitation is Saraswathi's, with three explicit choices: go with Srinivasa and Saraswathi, go alone, or stay home. The choice is not stored as a required `sunday_outing` flag; the route itself carries the selection. |
 | U02 — The lake or riverside | Family: `sunday-family` → `sunday-family-chat` → one of `sunday-family-changes`, `sunday-family-tea` or `sunday-family-listen` → `sunday-lakeside`. Solo: `sunday-solo` → `sunday-solo-stop` → an optional observation branch → `sunday-lakeside`. | The family route contains a longer conversation about the grandparents' old Sunday routines; the solo route has its own quieter observations. The two routes are distinct before they converge at the lake scene. Do not replace these with one generic outing dialogue. |
-| U03 — A familiar return | `sunday-lakeside` → direct evening, `sunday-neighbour-walk`, or `sunday-family-video-call`. The home route begins at `sunday-home` and can reach the same optional walk or call. | The first-pass description of automatically seeing a neighbour at a gate or noticing their belongings is superseded by an explicit optional afternoon detour. The player may visit Ananya at her garden, Meera at her studio, and Devika at the tea stall. These introductions remain available if the corresponding earlier meeting was missed; the chosen visit records the matching `met-*` flag and memory. Each visit has its own personal follow-up and returns to the Sunday evening conversation. Do not imply that all three are automatically encountered. |
-| U04 — The week in conversation | `sunday-evening` and `sunday-evening-followup` share the veranda callback menu. Up to 17 optional callbacks are available; contextual options are gated by the event flags that justify them, and every callback is consumed once. Each response returns to the follow-up hub. The three closing choices remain available and lead through `sunday-close-people`, `sunday-close-quiet` or `sunday-close-town` to `sunday-end`. | The runtime conversation is on the veranda in the evening, not a fixed dining-area recap. The player can explore several earned callbacks without being forced to take them all. A consumed callback disappears, while other eligible callbacks and all three closing choices remain available. The optional family group call is a separate multi-scene sequence (`sunday-family-video-call` through `sunday-family-call-close`) and returns to `sunday-evening`; it is not a mandatory checklist at dinner. |
+| U03 — A familiar return | `sunday-lakeside` → direct evening, `sunday-neighbour-walk`, or `sunday-family-video-call`. The home route begins at `sunday-home`; kitchen, radio and rest activities converge on one shared `sunday-home-call-choice` before the call or evening. | The first-pass description of automatically seeing a neighbour at a gate or noticing their belongings is superseded by an explicit optional afternoon detour. The player may visit Ananya at her garden, Meera at her studio, and Devika at the tea stall. These introductions remain available if the corresponding earlier meeting was missed; the chosen visit records the matching `met-*` flag and memory. Each visit has its own personal follow-up and returns to the Sunday evening conversation. Do not imply that all three are automatically encountered. |
+| U04 — The week in conversation | `sunday-evening` and `sunday-evening-followup` share the veranda callback menu. The home-route family-call prompt is shared across its three activity branches, so the same decision is not repeated after each activity. Six optional callbacks are available at most: Ananya, Meera, Devika, the attended Saturday gathering, Ajja's house memory and Ajji's guest-room memory. Each is gated by the relevant meeting/attendance/conversation flag, consumed once and returns to the follow-up hub. The three closing choices remain available and lead through `sunday-close-people`, `sunday-close-quiet` or `sunday-close-town` to `sunday-end`. | The runtime conversation is on the veranda in the evening, not a fixed dining-area recap. The detailed callbacks removed from the hub are preserved in `docs/CHAPTER-1-DEFERRED-CALLBACK-RESERVE.md` for later ordinary interactions or the People journal. The optional family group call remains a separate multi-scene sequence (`sunday-family-video-call` through `sunday-family-call-close`) and returns to `sunday-evening`; it is not a mandatory checklist at dinner. |
 | U05 — Closing image | `sunday-end` | The actual terminal scene is timestamped Sunday night and closes Chapter One before daily-life mode unlocks. The first-pass dusk description is a visual-tone reference, not the runtime's exact time or prose. |
 
-**Route and continuity guards already present:** `tests/story.test.mjs` checks the family/solo lake distinction, Sunday personal follow-ups, flag-gated Saturday callbacks, Sunday home activities, and the finite callback-hub route structure. `tests/chapter-one-sunday-callbacks.test.mjs` checks all 17 one-shot callbacks, multiple selections before closing and the three persistent closing choices. `tests/chapter-one-missed-encounters.test.mjs` checks all three Sunday first-meeting recovery visits, their recorded meeting flags/memories, and access to the group call from the home, lake and neighbour routes.
+**Route and continuity guards already present:** `tests/story.test.mjs` checks the family/solo lake distinction, Sunday personal follow-ups, the three-task Saturday selector, the attendance-gated community callback, Sunday home activities and route accessibility. `tests/chapter-one-sunday-callbacks.test.mjs` checks all six one-shot callbacks, multiple selections before closing and the three persistent closing choices. `tests/chapter-one-missed-encounters.test.mjs` checks all three Sunday first-meeting recovery visits, their recorded meeting flags/memories, and access to the group call from the home, lake and neighbour routes.
 
 **Remaining reconciliation rule:** Do not copy the original U03 gate-visibility bullets or U04 dinner dialogue into runtime as if they were still active. If the screenplay is later rewritten as a clean production script, use the scene map above as the source structure and retain the first-pass paragraphs only as historical design intent.
 
 **Verified runtime metrics (26 December 2026):** 263 authored beats; 23,526 all-branch words; 5,420 shortest-route words; 10,849 longest-route words. These are generated content metrics, not estimated playtime. GitHub Actions run [#51979093350](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51979093350) passed 265 tests, story/relationship validation, TypeScript checking and the production build.
 
-**Seven-day crosswalk audit:** Monday–Sunday now each have a scene-by-scene route crosswalk. A static reference check confirmed 264 runtime scene keys and no unresolved scene/flag references in the crosswalks. The Sunday crosswalk now records the one-shot follow-up hub. This is a documentation-reference check, not a playtest or a line-by-line dialogue audit.
+**Seven-day crosswalk audit — historical count:** Monday–Sunday have scene-by-scene route crosswalks. The earlier 26 December reference check counted 264 runtime scene keys; the current source contains 260 after the prologue, callback/menu and Wednesday recap changes. The old count is historical, not a current source count. The Sunday crosswalk now records the one-shot follow-up hub. The crosswalk is a navigation aid, not a playtest or a line-by-line dialogue audit; a fresh scene-by-scene reference reconciliation remains part of the current editorial pass.
 
 **Still outstanding:** The route-level crosswalk does not certify dialogue line by line, stage directions, Kannada-English naturalness, character knowledge, optional-scene pacing or every callback's narrative accuracy. Continue those editorial passes against the current runtime. Do not copy first-pass text into the engine without checking the runtime.
 
 # PROLOGUE — BEFORE THE STAY
 
-**Status:** Structural prologue screenplay drafted (P01–P03), pending campaign consolidation. Not runtime content and not dialogue-polished.  
+**Status:** P01–P03 are implemented in the new-game runtime. The prose in this section is a screenplay reference, not a verbatim copy of the player-facing runtime dialogue; `src/story/chapter-1.ts` is authoritative. Romanised Kannada in the runtime follows `docs/KANNADA-ENGLISH-VOICE-GUIDE.md`. The separate P04 road transition is folded into `prologue-departure` and `arrival`.
 **Placement:** Immediately before Monday's existing `arrival` beat.  
 **Purpose:** Give the player a reason to care about this arrival before the game asks them to meet the neighbourhood.
 
@@ -272,9 +272,9 @@ The player is not required to be instantly sociable. Quietness, curiosity, warmt
 
 ### Consolidation and implementation boundary
 
-This prologue is a structural addition to the Chapter One screenplay only. It does not yet define runtime scene keys, flags, message payloads, schedule periods or save migration. Those are deferred until the whole campaign is stitched and the opening's final dialogue is written. The eventual implementation must preserve first-person Candy POV, landscape scene presentation, the existing family check-in system, and clean save progression.
+The prologue is now implemented for fresh games. Runtime scene keys are `prologue`, `prologue-motivation`, the three `prologue-motivation-*` response branches and `prologue-departure`; the three choice effects record exactly one `stay-motivation-*` flag before converging on `arrival`. The immediate branch dialogue is the current payoff. No later conditional callback currently reads these motivation flags; the older callback sketch below is a future design note, not an implemented scene. Existing saves retain their saved scene and are not forced back through the prologue.
 
-## Integrated prologue — P01 to P03 — 28 December 2026
+## Integrated prologue — P01 to P03 — 29 December 2026
 
 **Status:** Integrated into the new-game story entry. Existing saves that already begin at `arrival` are not reset.  
 **Time:** Monday 8 June 2026, morning.  
@@ -292,7 +292,7 @@ The invitation came a few weeks ago. Ajja asked whether I would stay for a longe
 
 **CANDY:** She didn't have to do that.
 
-**AMMA:** ಗೊತ್ತು. She wanted to. And your Ajja has already told me he is not planning your days for you. So don't arrive thinking you have to make yourself useful every minute.
+**AMMA:** Gottu. She wanted to. And your Ajja has already told me he is not planning your days for you. So don't arrive thinking you have to make yourself useful every minute.
 
 I smile. That sounds like him: offering freedom while quietly preparing three suggestions for what I should see first.
 
@@ -378,11 +378,11 @@ The gate opens before I can reach for the latch.
 
 [PORTRAIT: Saraswathi — bright, affectionate]
 
-**SARASWATHI:** ಅಯ್ಯೋ, ಅವನನ್ನ ಒಳಗೆ ಬರಲು ಬಿಡಿ. ಬಾ, ಒಳಗೆ ಬಾ. (Let him come inside first. Come in.)
+**SARASWATHI:** Ayyo, avananna olage baralu bidi. Baa, olage baa. (Let him come inside first. Come in.)
 
 **CANDY:** It's good to see you both.
 
-**SARASWATHI:** ನಮಗೂ ಖುಷಿ ಕಣೋ. ಈ ಸಲ ಸ್ವಲ್ಪ ದಿನ ಇರ್ತೀಯಲ್ಲ? (We're happy too. You'll stay for a while this time, won't you?)
+**SARASWATHI:** Namgoo khushi kano. Ee sala swalpa dina irtiyalla? (We're happy too. You'll stay for a while this time, won't you?)
 
 **CANDY:** That's the plan.
 
@@ -404,12 +404,14 @@ She gives him a look. He steps aside to let me through the gate.
 
 A small, familiar argument begins and ends without either of them trying to win. I am not being welcomed like a stranger, but they are not pretending I know every part of their current life either.
 
-**[CALLBACK — use only the matching P01 motivation memory]**
-- **If `stay_motivation = grandparents`:** Saraswathi says there is no need to plan every evening with them; sitting together while the house carries on is enough.
-- **If `stay_motivation = neighbourhood`:** Srinivasa says he will point out the main road and the nearest shop, but the rest of the neighbourhood can introduce itself in its own time.
-- **If `stay_motivation = rhythm`:** Saraswathi says the house has its own pace and Candy does not need to learn it all on the first day.
+**[FUTURE CALLBACK SKETCH — NOT IMPLEMENTED IN THE CURRENT RUNTIME]**
+- **If `stay-motivation-grandparents` is later used:** Saraswathi could say there is no need to plan every evening with them; sitting together while the house carries on is enough.
+- **If `stay-motivation-neighbourhood` is later used:** Srinivasa could say he will point out the main road and the nearest shop, but the rest of the neighbourhood can introduce itself in its own time.
+- **If `stay-motivation-rhythm` is later used:** Saraswathi could say the house has its own pace and Candy does not need to learn it all on the first day.
 
-**SARASWATHI:** ಬಾ, ಮೊದಲು ಒಳಗೆ ಬಾ. ದಾರಿಯಲ್ಲಿ ನಿಂತುಕೊಂಡೇ ಮಾತಾಡಬೇಡ. (Come inside first. Don't stand talking in the lane.)
+These lines are retained as future callback material only. The current runtime records one motivation flag and pays off the choice in the immediate prologue branch; no later scene currently reads these flags.
+
+**SARASWATHI:** Baa, modalu olage baa. Daariyalli nintukonde maatadabeda. (Come inside first. Don't stand talking in the lane.)
 
 ## M03 — The guest room
 
@@ -425,7 +427,7 @@ Saraswathi opens the cupboard. There are empty hangers and a cleared drawer. A l
 
 **CANDY:** You didn't have to do all that.
 
-**SARASWATHI:** ಗೊತ್ತು ಕಣೋ. ಮಾಡಬೇಕು ಅನಿಸ್ತು, ಅಷ್ಟೇ. (I know. I wanted to, that's all.)
+**SARASWATHI:** Gottu kano. Maadbeku ansittu, ashte. (I know. I wanted to, that's all.)
 
 She places a bottle of water on the desk and points out the extra blanket. The room has been prepared for someone who will be here long enough to need ordinary space, not just a bed for the night.
 
@@ -451,7 +453,7 @@ She leaves the door partly open.
 
 Srinivasa sits with a newspaper folded beside him.
 
-**SRINIVASA:** ಬಾ, ಇಲ್ಲಿ ಕೂತ್ಕೋ. ಹೊರಗೆ ಬೆಳಕು ಚೆನ್ನಾಗಿದೆ. (Come, sit here. The light is nice outside.)
+**SRINIVASA:** Baa, illi kootko. Horage belaku chennagide. (Come, sit here. The light is nice outside.)
 
 **CANDY:** You still sit here most evenings?
 
@@ -471,7 +473,7 @@ He folds the newspaper and tells me the provision shop is still near the main ro
 
 **CANDY:** I might have a look around tomorrow.
 
-**SRINIVASA:** ಸರಿ. ಒಂದೇ ಮಧ್ಯಾಹ್ನದಲ್ಲಿ ಇಡೀ ಊರು ಕಲಿತುಬಿಡಬೇಕು ಅಂತ ಹೊರಡಬೇಡ. (All right. Don't set out thinking you'll learn the whole town in one afternoon.)
+**SRINIVASA:** Sari. Onde madhyaanadalli idee ooru kalitubidabeku anta horadabeda. (All right. Don't set out thinking you'll learn the whole town in one afternoon.)
 
 He returns to the newspaper. I sit beside him. The silence is comfortable, but it is not the silence of a place I have already learned. I am beginning to notice what I do not know.
 
@@ -483,13 +485,13 @@ He returns to the newspaper. I sit beside him. The silence is comfortable, but i
 
 [SFX] Ceiling fan, plates, distant television from another house.
 
-**SARASWATHI:** ಇನ್ನೂ ಸ್ವಲ್ಪ ಹಾಕಲಾ? ತಗೋ, ತಗೋ. (Shall I serve you a little more? Go on.)
+**SARASWATHI:** Innu swalpa haakala? Tago, tago. (Shall I serve you a little more? Go on.)
 
 **CANDY:** There's still food on my plate.
 
 **SARASWATHI:** Then finish that first.
 
-**SRINIVASA:** ಅವಳ ಜೊತೆ ಮಾತಾಡಿ ಗೆಲ್ಲೋಕೆ ಆಗಲ್ಲ. (You can't win an argument with her.)
+**SRINIVASA:** Avala jote maatadi geloke aagalla. (You can't win an argument with her.)
 
 **SARASWATHI:** You can serve yourself.
 
@@ -531,11 +533,11 @@ Tomorrow I will wake up here. That is a different kind of knowing.
 
 [BG] Morning light. The house is already awake. Saraswathi is moving between the kitchen and dining area; Srinivasa reads the newspaper.
 
-**Saraswathi:** "ಎದ್ದೆಯಾ? ಬಾ, ತಿಂಡಿ ತಿನ್ನು." (You're up? Come, have breakfast.)
+**Saraswathi:** "Eddiya? Baa, tindi tinnu." (You're up? Come, have breakfast.)
 
 **Candy:** "Looks like it."
 
-**Srinivasa:** "ಇವತ್ತು ಸೂರ್ಯ ಪಶ್ಚಿಮದಲ್ಲಿ ಉದಯಿಸಿದ್ದಾನೇನೋ." (Looks like the sun rose in the west today.)
+**Srinivasa:** "Ivattu soorya pashchimadalli udayisidaaneno." (Looks like the sun rose in the west today.)
 
 **Candy:** "Good morning to you too."
 
@@ -545,7 +547,7 @@ She names two ordinary items from the pantry. Keep the list short and practical.
 
 **Candy:** "Sure."
 
-**Saraswathi:** "ಬರೆದು ಕೊಡ್ತೀನಿ. ಹಸಿವಾದಾಗ ನಿನ್ನ ನೆನಪಿನ ಮೇಲೆ ನಂಬಿಕೆ ಇಡೋಕೆ ಆಗಲ್ಲ." (I'll write it down. Can't trust your memory when you're hungry.)
+**Saraswathi:** "Baredu kodtini. Hasivaadaaga ninna nenapina mele nambike idoke aagalla." (I'll write it down. Can't trust your memory when you're hungry.)
 
 **Srinivasa:** "He gets that from your side."
 
@@ -598,11 +600,11 @@ The shopkeeper gathers the items, then looks up.
 
 **Candy:** "Yes. My grandparents are Srinivasa and Saraswathi."
 
-**Shopkeeper:** "ಓಹೋ, ಅವರ ಮೊಮ್ಮಗನಾ? ಚಿಕ್ಕವನಿದ್ದಾಗ ಇಲ್ಲಿ ಬರ್ತಿದ್ದೆ ಅಲ್ವಾ?" (Oh, their grandson? You used to come here when you were little, right?)
+**Shopkeeper:** "Oho, avara mommagana? Chikkavaniddaga illi bartidde alva?" (Oh, their grandson? You used to come here when you were little, right?)
 
 **Candy:** "I think so. I don't remember the shop very well."
 
-**Shopkeeper:** "ಆಗ ಬಿಸ್ಕತ್ ಡಬ್ಬಿಗಳೇ ನಿನ್ನ ಕಣ್ಣಿಗೆ ಬೀಳ್ತಿದ್ದವು!" (Back then, you only had eyes for the biscuit jars!)
+**Shopkeeper:** "Aaga biscuit dabbigale ninna kannige beelthiddavu!" (Back then, you only had eyes for the biscuit jars!)
 
 **Candy:** "That sounds believable."
 
@@ -626,31 +628,31 @@ The shopkeeper gathers the items, then looks up.
 
 **Time:** Late morning  
 **Location:** Tea stall  
-**Characters:** Tea-stall owner, two older regulars
+**Characters:** Tea-stall owner, Shankar (retired bus conductor), Basavaraj (auto-rickshaw driver)
 
 [BG] A small roadside tea stall with a few stools, a kettle, steel tumblers and a newspaper folded on the counter. Not a tourist café.
 
 [SFX] Kettle hiss, cups touching the counter, passing scooters.
 
-Two older men are talking in Kannada. Their tone is animated but friendly.
+Shankar, a retired bus conductor, and Basavaraj, an auto-rickshaw driver, are talking in Kannada. Their tone is animated but friendly. Shankar's comments tend towards routes and old notices; Basavaraj brings the practical perspective of someone who spends his working day on the road.
 
-**Regular 1:** "ಅವನು ಮತ್ತೆ ಅದೇ ಮಾತು ಶುರು ಮಾಡಿದ್ದಾನೆ."  
+**Shankar:** "Avanu matte ade maatu shuru maadiddane."  
 *(He's started on the same thing again.)*
 
-**Regular 2:** "ನೀನು ಕೇಳೋದನ್ನೇ ನಿಲ್ಲಿಸು."  
+**Basavaraj:** "Ninu kelodanne nilisu."  
 *(Then stop listening to him.)*
 
 They laugh. The owner notices Candy waiting.
 
-**Tea-stall owner:** "ಚಹಾ ಬೇಕಾ? ಸಕ್ಕರೆ ಕಡಿಮೆಯಾ, ಜಾಸ್ತಿಯಾ?" (Tea? Less sugar or more?)
+**Tea-stall owner:** "Chaha beka? Sakkare kadimeya, jaastiya?" (Tea? Less sugar or more?)
 
-**Candy:** "ಹೌದು, ಒಂದು ಚಹಾ ಕೊಡಿ. ಸಕ್ಕರೆ ಸ್ವಲ್ಪ ಕಡಿಮೆ." (Yes, one tea please. A little less sugar.)
+**Candy:** "Howdu, ondu chaha kodi. Sakkare swalpa kadime." (Yes, one tea please. A little less sugar.)
 
 **Tea-stall owner:** "First time here?"
 
 **Candy:** "I've been in town before. Just haven't been around much recently."
 
-**Tea-stall owner:** "ರಾವ್ ಅವರ ಮನೆಯವರಾ?" (Are you from the Rao household?)
+**Tea-stall owner:** "Rao avara maneyavara?" (Are you from the Rao household?)
 
 **Candy:** "Yes."
 
@@ -662,17 +664,17 @@ They laugh. The owner notices Candy waiting.
 
 The regulars glance over.
 
-**Regular 1:** "ಶ್ರೀನಿವಾಸರ ಮನೆಯ ಹುಡುಗನಾ?" (The boy from Srinivasa's house?)
+**Shankar:** "Srinivasara maneya hudugana?" (The boy from Srinivasa's house?)
 
-**Regular 2:** "ಹೌದು, ಹಾಗೇ ಕಾಣ್ತಾನೆ." (Yes, looks like him.)
+**Basavaraj:** "Howdu, haage kaantane." (Yes, looks like him.)
 
 The owner gives a small nod toward them.
 
 **Tea-stall owner:** "They're asking if you're from Srinivasa's house."
 
-**Candy:** "ಹೌದು, ಅವರ ಮೊಮ್ಮಗ ನಾನು." (Yes, I'm their grandson.)
+**Candy:** "Howdu, avara mommaga nanu." (Yes, I'm their grandson.)
 
-**Regular 1:** "ಅದ್ಭುತ. ಮನೆಗೆ ನಮ್ಮ ನಮಸ್ಕಾರ ಹೇಳಪ್ಪ." (Good. Give our regards to the family.)
+**Shankar:** "Adbhuta. Manege namma namaskaara helappa." (Good. Give our regards to the family.)
 
 **Candy:** "I will."
 
@@ -681,14 +683,14 @@ The tea arrives.
 [CHOICE]
 1. **Stay for a few minutes.**
    - The regulars drift back into their argument about a local road repair. Candy can listen without being required to join.
-   - **Regular 2:** "ನಮ್ಮ ಕಾಲದಲ್ಲಿ ಈ ರಸ್ತೆ..."  
+   - **Basavaraj:** "Namma kaaladalli ee raste..."  
      *(In our time, this road...)*
-   - **Regular 1:** "ನಿನ್ನ ಕಾಲದಲ್ಲಿ ಎಲ್ಲವೂ ಚೆನ್ನಾಗಿತ್ತು ಅಂತೆ!"  
+   - **Shankar:** "Ninna kaaladalli ellavoo chennagittu ante!"  
      *(According to you, everything was better in your time!)*
    - Candy: *They seem to have had this argument before. Probably many times.*
    - [FLAG] stayed_at_tea_stall = true
 2. **Thank the owner and head back.**
-   - **Tea-stall owner:** "ರಸ್ತೆ ದಾಟುವಾಗ ಹುಷಾರು. ಆ ತಿರುವಿನಲ್ಲಿ ಗಾಡಿಗಳು ಜೋರಾಗಿ ಬರ್ತವೆ." (Be careful crossing. Vehicles come fast around that bend.)
+   - **Tea-stall owner:** "Raste daatuvaaga hushaaru. Aa tiruvinalli gaadigalu joraagi bartave." (Be careful crossing. Vehicles come fast around that bend.)
    - [FLAG] stayed_at_tea_stall = false
 
 [FLAG] visited_tea_stall = true  
@@ -706,7 +708,7 @@ Candy approaches the gate. Ananya looks up.
 
 [PORTRAIT: Ananya — friendly, slightly occupied]
 
-**Ananya:** "ಹಾಯ್! ನೀನು ಶ್ರೀನಿವಾಸ ಅಂಕಲ್ ಅವರ ಮೊಮ್ಮಗ ಅಲ್ವಾ?" (Hi! You're Srinivasa uncle's grandson, right?)
+**Ananya:** "Hi! Ninu Srinivasa uncle avara mommaga alva?" (Hi! You're Srinivasa uncle's grandson, right?)
 
 **Candy:** "Yeah. Candy."
 
@@ -714,7 +716,7 @@ Candy approaches the gate. Ananya looks up.
 
 **Candy:** "It's what everyone calls me."
 
-**Ananya:** "ನಾನು ಅನನ್ಯ. ಸರಿಯಾಗಿ ಪರಿಚಯ ಆಗಿರಲಿಲ್ಲ. ಹಿಂದೆ ಒಮ್ಮೆ ನೋಡಿದ ನೆನಪು—ಆಗ ನೀನು ತುಂಬಾ ಚಿಕ್ಕವನಿದ್ದೆ." (I'm Ananya. We haven't properly met. I think I saw you once when you were much younger.)
+**Ananya:** "Nanu Ananya. Sariyaagi parichaya aagirallilla. Hinde omme nodida nenapu—aga ninu tumba chikkavanidde." (I'm Ananya. We haven't properly met. I think I saw you once when you were much younger.)
 
 **Candy:** "That was probably a while ago."
 
@@ -724,7 +726,7 @@ Candy approaches the gate. Ananya looks up.
 
 She shifts the parcel to her other hand. Her phone lights up.
 
-**Ananya:** "ಸಾರಿ, ಸ್ವಲ್ಪ ಕೆಲಸದಲ್ಲಿ ಇದ್ದೀನಿ. ನೀನು ಆರಾಮಾಗಿ ಹೊಂದಿಕೊಳ್ಳುತ್ತಿದ್ದೀಯಾ?" (Sorry, I'm in the middle of something. Are you settling in all right?)
+**Ananya:** "Sorry, swalpa kelasadalli iddini. Ninu aaraamagi hondikolluttiddiya?" (Sorry, I'm in the middle of something. Are you settling in all right?)
 
 [CHOICE]
 1. **"Still getting used to the place."**
@@ -738,7 +740,7 @@ She shifts the parcel to her other hand. Her phone lights up.
 
 Her phone lights again.
 
-**Ananya:** "ಈ ಫೋನ್ ತಗೊಳ್ಳಬೇಕು. ಮತ್ತೆ ಸಿಗೋಣ, Candy. ಚೆನ್ನಾಗಿರು." (I should take this call. See you around, Candy. Take care.)
+**Ananya:** "Ee phone tagolbeku. Matte sigona, Candy. Chennagiru." (I should take this call. See you around, Candy. Take care.)
 
 **Candy:** "Sure. See you."
 
@@ -802,7 +804,7 @@ Candy steps outside. Meera notices him looking.
 
 [PORTRAIT: Meera — curious, easy smile]
 
-**Meera:** "ಓಹ್, ಹೊಸಬರು ಬಂದಿದ್ದಾರಲ್ಲ! ನೀನೇನಾ?" (Oh, we have a newcomer! Is that you?)
+**Meera:** "Oh, hosabaru bandiddaralla! Neene na?" (Oh, we have a newcomer! Is that you?)
 
 **Candy:** "Am I that obvious?"
 
@@ -810,7 +812,7 @@ Candy steps outside. Meera notices him looking.
 
 **Candy:** "Candy."
 
-**Meera:** "ಚೆನ್ನಾಗಿದೆ ಹೆಸರು. ನೆನಪಿಟ್ಟುಕೊಳ್ಳೋಕೆ ಸುಲಭ." (Nice name. Easy to remember.)
+**Meera:** "Chennagide hesaru. Nenapittukolloke sulabha." (Nice name. Easy to remember.)
 
 **Candy:** "Convenient."
 
@@ -835,7 +837,7 @@ She lifts her camera, checks the screen and lowers it again.
    - [FLAG] meera_topic = photography
 2. **Comment on the garden.**
    - **Candy:** "You have a lot of plants."
-   - **Meera:** "ಗಿಡಗಳನ್ನ ತಗೊಳ್ತಾನೇ ಇದ್ದೀನಿ. ಈಗ ಸ್ವಲ್ಪ ಜಾಸ್ತಿಯೇ ಆಗಿದೆ ಅನ್ಸುತ್ತೆ." (I keep buying plants. I think it's getting a bit much.)
+   - **Meera:** "Gidagalanna tagoltane iddini. Iga swalpa jaastiye aagide ansutte." (I keep buying plants. I think it's getting a bit much.)
    - **Candy:** "You could stop buying them."
    - **Meera:** "That's a very practical suggestion. I won't be following it."
    - [FLAG] meera_topic = garden
@@ -988,7 +990,7 @@ If Candy is with Srinivasa:
 If Candy is alone:
 **Candy:** "Hello. I'm Candy. I live with Srinivasa and Saraswathi Rao for a while."
 
-**Devika:** "ಓಹ್, ಸ್ವಾಗತ. ನಾನು ದೇವಿಕಾ. ಇಲ್ಲೇ ನಾಲ್ಕು ಮನೆ ಮುಂದೆ ಇರುತ್ತೇನೆ." (Oh, welcome. I'm Devika. I live a few houses down.)
+**Devika:** "Oh, swaagata. Nanu Devika. Ille naalku mane munde iruttene." (Oh, welcome. I'm Devika. I live a few houses down.)
 
 **Candy:** "Nice to meet you."
 
@@ -1000,13 +1002,13 @@ If Candy is alone:
 2. **"It's been good so far."**
    - **Devika:** "Good. Your grandparents are well known here."
 3. **Ask what she does.**
-   - **Devika:** "ನಾನು legal consulting ಮಾಡುತ್ತೇನೆ. ಸಲಹೆ, ಡಾಕ್ಯುಮೆಂಟ್‌ಗಳ review—ಓದೋಕೆ ಯಾರಿಗೂ ಆಸೆ ಬರದಷ್ಟು paperwork ಇರುತ್ತೆ." (I work in legal consulting: advice, document reviews, and too much paperwork.)
+   - **Devika:** "Nanu legal consulting maaduttene. Salahe, documents review—odoke yaarigu aase baradashtu paperwork irutte." (I work in legal consulting: advice, document reviews, and too much paperwork.)
    - **Candy:** "Sounds relaxing."
    - **Devika:** "It is not."
 
 Her phone vibrates with a reminder.
 
-**Devika:** "ನಾನು ಈಗ ಕೆಲಸಕ್ಕೆ ಹಿಂತಿರುಗಬೇಕು. ಪರಿಚಯವಾಗಿ ಸಂತೋಷವಾಯಿತು. ಮತ್ತೆ ಸಿಗೋಣ." (I need to get back to work. It was nice meeting you. See you again.)
+**Devika:** "Nanu iga kelasakke hintirugabeku. Parichayavaagi santoshavaayitu. Matte sigona." (I need to get back to work. It was nice meeting you. See you again.)
 
 **Candy:** "You too."
 
@@ -1068,7 +1070,7 @@ If market skipped:
 
 [BG] Overcast light. The house is quiet. A newspaper rests on the table; a few plants need watering.
 
-**Saraswathi:** "ನಾನು ಹಿಂದುಗಡೆ ಸ್ವಲ್ಪ ಕೆಲಸ ನೋಡ್ಕೊಂಡು ಬರ್ತೀನಿ. ಚಹಾ ಬೇಕಿದ್ರೆ ಇದೆ, ಹಾಕಿಕೋ." (I'll be at the back for a bit. Tea is there if you want some; help yourself.)
+**Saraswathi:** "Nanu hindugade swalpa kelasa nodkond barteeni. Chaha bekidre ide, haakiko." (I'll be at the back for a bit. Tea is there if you want some; help yourself.)
 
 **Candy:** "All right."
 
@@ -1097,12 +1099,12 @@ Candy: *The air is cooler here. The road noise is mostly gone.*
 
 Optional encounter selection should depend on availability and avoid guaranteeing a specific character:
 - **Meera, if available:** She is taking a few photographs of the light through the trees.
-  - **Meera:** "ಊರಿನ ಶಾಂತವಾದ ಜಾಗ ಹುಡುಕಿಕೊಂಡು ಬಂದಿದ್ದೀಯಾ ಅನ್ಸುತ್ತೆ." (Looks like you've found the quiet side of town.)
+  - **Meera:** "Oorina shaantavaada jaaga hudukikondu bandiddiya ansutte." (Looks like you've found the quiet side of town.)
   - **Candy:** "I was looking for somewhere to walk."
   - **Meera:** "Good choice. The light is better after rain."
   - [CHOICE] Ask what she's photographing / say hello and continue.
 - **Ananya, if available:** She is walking briskly while taking a short break from errands.
-  - **Ananya:** "ಸ್ವಲ್ಪ ವಿರಾಮ ತಗೊಳ್ತಿದ್ದೀಯಾ?" (Taking a little break?)
+  - **Ananya:** "Swalpa viraama tagoltiddiya?" (Taking a little break?)
   - **Candy:** "Something like that."
   - **Ananya:** "Good. I keep telling myself I should do this more often."
   - Her phone rings; she excuses herself naturally.
@@ -1129,7 +1131,7 @@ If he already read it:
 - Candy: *The paper is still pinned crookedly. Someone has added a time beside the heading.*
 
 Optional line from Srinivasa if present:
-**Srinivasa:** "ನಾಳೆ ಒಂದಷ್ಟು ಜನ ಹೋಗ್ತೀವಿ. ದೊಡ್ಡದೇನಿಲ್ಲ—ದಾರಿಯಲ್ಲಿರೋ ಕಸ, ಒಣ ಎಲೆ ಸ್ವಲ್ಪ ತೆಗೆಯೋದು, ಒಂದೆರಡು ಗಿಡ ನೆಡೋದು. ಆಮೇಲೆ ಚಹಾ ಕುಡಿದು ಬರೋದು." (A few of us are going tomorrow. Nothing big: clear some litter and leaves, plant a few things, then have tea.)
+**Srinivasa:** "Naale ondashtu jana hogtevi. Doddadenilla—daariyalliro kasa, ona ele swalpa tegeyodu, onderadu gida nedodu, aamele chaha kudidu barodu." (A few of us are going tomorrow. Nothing big: clear some litter and leaves, plant a few things, then have tea.)
 
 **Candy:** "Do you need help?"
 
@@ -1137,7 +1139,7 @@ Optional line from Srinivasa if present:
 
 [CHOICE]
 1. **"I'll come along."**
-   - **Srinivasa:** "ಒಳ್ಳೆಯದು. ಮಣ್ಣು ತಾಗಿದ್ರೂ ಪರವಾಗಿಲ್ಲ ಅನ್ನೋ ಬಟ್ಟೆ ಹಾಕ್ಕೊಂಡು ಬಾ." (Good. Wear something you don't mind getting dirty.)
+   - **Srinivasa:** "Olleyadu. Mannu tagidru paravagilla anno batte haakkondu baa." (Good. Wear something you don't mind getting dirty.)
    - [FLAG] saturday_intent = join
 2. **"I'll see how I feel."**
    - **Srinivasa:** "Fair enough."
@@ -1194,7 +1196,7 @@ If joining:
 
 Saraswathi hands over an old towel or a pair of gloves.
 
-**Saraswathi:** "ಇದನ್ನ ಹಾಕ್ಕೋ. ನೀರು ಕುಡಿಯೋದನ್ನ ಮರೀಬೇಡ, ಆಯ್ತಾ?" (Use these. Don't forget to drink water, all right?)
+**Saraswathi:** "Idanna haakko. Neeru kudiyodanna mareebeda, ayta?" (Use these. Don't forget to drink water, all right?)
 
 **Candy:** "I will."
 
@@ -1204,11 +1206,11 @@ Ananya is helping organise a small pile of supplies. Meera is photographing the 
 
 The three neighbours greet each other naturally before turning to Candy.
 
-**Ananya:** "ಬಂದೇ ಬಿಟ್ಟೆಯಲ್ಲ!" (You made it!)
+**Ananya:** "Bande bittiyalla!" (You made it!)
 
-**Meera:** "ಚೆನ್ನಾಯ್ತು. ಇನ್ನೊಂದು ಜೊತೆ ಕೈಗಳು ಸಿಕ್ಕಿದವು." (Good. One more pair of hands.)
+**Meera:** "Chennaytu. Innondu jote kaigalu sikkidavu." (Good. One more pair of hands.)
 
-**Devika:** "ಅವನಿಗೆ ಇಷ್ಟ ಇದ್ದರೆ ಮಾತ್ರ. ಈಗಿರುವವರಿಂದಲೂ ಕೆಲಸ ಆಗುತ್ತದೆ." (Only if he wants to. We have enough people.)
+**Devika:** "Avanige ishta iddare maatra. Igaruvavarindaloo kelasa aagutte." (Only if he wants to. We have enough people.)
 
 **Candy:** "I can help."
 
@@ -1221,20 +1223,20 @@ The three neighbours greet each other naturally before turning to Candy.
    - [FLAG] gathering_contribution = path
 2. **Help with the plants.**
    - Ananya is arranging small plants near the edge.
-   - **Ananya:** "ಈ ಗಿಡ ಸ್ವಲ್ಪ ಹಿಡಿದುಕೊಳ್ತೀಯಾ? ನಾನು ಮಣ್ಣು ಹಾಕ್ತೀನಿ." (Could you hold this plant while I add the soil?)
+   - **Ananya:** "Ee gida swalpa hididukoltiya? Nanu mannu haaktini." (Could you hold this plant while I add the soil?)
    - **Candy:** "Like this?"
-   - **Ananya:** "ಹೌದು, ಹಾಗೇ. ಮಣ್ಣನ್ನ ತುಂಬಾ ಒತ್ತಬೇಡ." (Yes, just like that. Don't press the soil too hard.)
+   - **Ananya:** "Howdu, haage. Mannanna tumba ottabeda." (Yes, just like that. Don't press the soil too hard.)
    - [FLAG] gathering_contribution = planting
 3. **Help carry water and supplies.**
    - Meera hands Candy an empty watering can.
-   - **Meera:** "ನಿನಗೆ ಇವತ್ತಿನ ಕೆಲಸ ನೀರು ಹಂಚೋದು. ತುಂಬಾ ದೊಡ್ಡ ಹುದ್ದೆ ಅಲ್ವಾ!" (Your job today is handing out water. Very prestigious, isn't it?)
+   - **Meera:** "Ninage ivattina kelasa neeru hanchodu. Tumba dodda hudde alva!" (Your job today is handing out water. Very prestigious, isn't it?)
    - **Candy:** "I was hoping for something with a title."
    - **Meera:** "Chief Water Officer."
    - [FLAG] gathering_contribution = supplies
 4. **Observe first, then decide.**
    - Candy watches the residents coordinate for a short while.
    - Devika notices.
-   - **Devika:** "ನಿನಗೆ ಅನುಕೂಲವಾದಾಗ ಸೇರಿಕೋ. ಯಾರೂ ಸಮಯ ನೋಡ್ತಾ ಇಲ್ಲ." (Join whenever you're comfortable. Nobody is timing you.)
+   - **Devika:** "Ninage anukoolavaadaaga seriko. Yaaroo samaya nodta illa." (Join whenever you're comfortable. Nobody is timing you.)
    - Player can then choose one of the three tasks.
 
 [FLAG] helped_at_gathering = true
@@ -1288,7 +1290,7 @@ Tea and simple snacks are set out. People sit or stand in small groups. Do not f
 
 [CHOICE]
 1. **Sit near Srinivasa.**
-   - **Srinivasa:** "ಬೆಳಿಗ್ಗೆ ಮಾಡಿದ ಕೆಲಸಕ್ಕೆ ಚೆನ್ನಾಗಿದೆ." (Not bad for a morning's work.)
+   - **Srinivasa:** "Beligge maadida kelasakke chennagide." (Not bad for a morning's work.)
    - **Candy:** "You make it sound like we built a bridge."
    - **Srinivasa:** "Give us time."
 2. **Join Meera's conversation.**
@@ -1300,7 +1302,7 @@ Tea and simple snacks are set out. People sit or stand in small groups. Do not f
    - **Candy:** "Barely."
    - **Devika:** "You'll recover."
 4. **Speak with Ananya.**
-   - **Ananya:** "ಸಹಾಯ ಮಾಡಿದ್ದಕ್ಕೆ ಧನ್ಯವಾದ. ಹೆಚ್ಚು ಜನ ಬಂದರೆ ಇಂಥ ಕೆಲಸ ಸ್ವಲ್ಪ ಸುಲಭ ಆಗುತ್ತೆ." (Thanks for helping. These things are easier when more people show up.)
+   - **Ananya:** "Sahaaya maadiddakke dhanyavaada. Hechchu jana bandare intha kelasa swalpa sulabha aagutte." (Thanks for helping. These things are easier when more people show up.)
    - **Candy:** "It was a small job."
    - **Ananya:** "Small jobs are usually the ones that get left for someone else."
 
@@ -1433,7 +1435,7 @@ Candy: *A week ago, these houses were just houses. Now I know a few names, a few
 **Location:** Dining area  
 **Characters:** Srinivasa, Saraswathi
 
-**Saraswathi:** "ಹಾಗಾದರೆ, ಮೊದಲ ವಾರ ಹೇಗಿತ್ತು? ಊರು ಸ್ವಲ್ಪ ಪರಿಚಯ ಆಯ್ತಾ?" (So, how was your first week? Getting to know the town?)
+**Saraswathi:** "Haagaadare, modala vaara hegittu? Ooru swalpa parichaya ayta?" (So, how was your first week? Getting to know the town?)
 
 [CHOICE]
 1. **"Quiet, in a good way."**
@@ -1454,12 +1456,12 @@ Candy: *A week ago, these houses were just houses. Now I know a few names, a few
 
 Keep callbacks to one or two per playthrough. Do not turn dinner into a checklist of everything the player did.
 
-[CALLBACK — show exactly one short line from the P01 motivation; this is not a menu or an additional choice. Draft Kannada; final proofreading deferred.]
-- If stay_motivation = grandparents: **Saraswathi:** "ಈ ಸಲ ನಮ್ಮ ಜೊತೆ ಸಾಮಾನ್ಯ ದಿನಗಳನ್ನೂ ಕಳೆಯೋಕೆ ಆಯ್ತು. ಅದೇ ಚೆನ್ನಾಗಿದೆ." (This time we got to share the ordinary days too. That's what is nice.)
+[FUTURE CALLBACK PROPOSAL — NOT CURRENT RUNTIME: show at most one short line from the selected P01 motivation only if a later scene has a natural place for it. This is not a new menu or additional choice. Do not assume the callback appears in the current build.]
+- If stay_motivation = grandparents: **Saraswathi:** "Ee sala namma jote saamanya dinagalannoo kaleyoke aytu. Ade chennagide." (This time we got to share the ordinary days too. That's what is nice.)
 - If stay_motivation = neighbourhood: **Srinivasa:** "You know more than the road now. You know where the shops are, and when the lane gets busy."
 - If stay_motivation = rhythm: **Saraswathi:** "You didn't have to decide what every day was for before it began."
 
-**Saraswathi:** "ಇಲ್ಲಿ ಆರಾಮಾಗಿ ಇರು. ಏನೂ ಆತುರ ಇಲ್ಲ." (Take it easy here. There's no hurry.)
+**Saraswathi:** "Illi aaraamagi iru. Eno aatura illa." (Take it easy here. There's no hurry.)
 
 **Candy:** "I know."
 
@@ -1531,10 +1533,10 @@ Kannada is a regular part of the spoken world, not a rare garnish. The target is
 - Neighbours should use Kannada phrases and short clauses where they would plausibly do so, while retaining their distinct voices. Ananya's warmth, Meera's playful spontaneity and Devika's measured precision should remain recognisable.
 - Candy should also use Kannada naturally when replying to locals and family. Do not make him speak unnaturally formal textbook Kannada or force Kannada into every sentence.
 - Shopkeepers, vendors, tea-stall regulars and residents can use more Kannada than the central cast, especially among people who already know one another.
-- Use Kannada in greetings, reactions, fillers and everyday expressions (for example: ಅಯ್ಯೋ, ಹೌದಾ, ಸರಿ, ಪರವಾಗಿಲ್ಲ, ಸ್ವಲ್ಪ, ಬಾ, ನೋಡೋಣ, ಏನಪ್ಪಾ, ಆಯ್ತಾ?) as well as complete short sentences.
+- Use Kannada in greetings, reactions, fillers and everyday expressions (for example: `Ayyo`, `Howda`, `Sari`, `paravagilla`, `svalpa`, `baa`, `nodona`, `enappa`, `ayta?`) as well as complete short sentences.
 - Avoid the opposite mistake: do not turn every character into the same voice or make every line bilingual. Code-switching should reflect relationship, age, context and comfort.
 - English remains the main reading language. For less obvious Kannada lines, convey meaning through the reply, action or occasional concise parenthetical gloss. Do not translate every familiar phrase; let the player absorb recurring expressions.
-- Keep Kannada script in the authored source. Do not replace it with romanised Kannada.
+- Write all player-facing Kannada in readable Roman letters. Do not leave Kannada Unicode in the authored runtime source; follow `docs/KANNADA-ENGLISH-VOICE-GUIDE.md`. Internal linguistic notes may use Kannada script only when strictly necessary.
 - Have a fluent Kannada speaker review spelling, colloquial register, dialect fit and naturalness before voice recording or final release. These lines are a stronger direction pass, not a claim that every expression is final.
 
 **Frequency target:** In ordinary family/local conversations, Kannada should appear in most exchanges, often as a phrase or clause within an English sentence. Across a full chapter, the player should hear Kannada repeatedly on every day, not only at the tea stall or community event.
@@ -1805,3 +1807,483 @@ These are current source-derived authoring metrics, not measured playtime. They 
 The in-world phone already provides distinct daily check-ins from Amma and Nandini from Day One through the first six weeks. Those messages have character-specific prompts and optional replies, with family chats, contacts, notifications and direct calls available from the start. Chapter One's Monday closing narration now acknowledges the two incoming family check-ins without reproducing their content in the screenplay. The Friday individual calls and Sunday group video call remain optional; the daily phone system carries the ordinary contact on days when Candy does not call.
 
 The executable story source is `src/story/chapter-1.ts`. The daily message system and its six-week coverage are implemented in `src/story/family-checkins.ts` and tested in `tests/family-checkins.test.mjs`. The Monday narrative acknowledgement is covered in `tests/story.test.mjs`.
+
+
+## Runtime editorial correction — 29 December 2026
+
+The current Chapter One runtime remains `src/story/chapter-1.ts`; this screenplay is a planning reference, not a verbatim runtime export. The runtime correction branch `avi/chapter-one-dialogue-flow-roman-kannada` makes the following player-facing changes:
+
+- Kannada is written only in Roman letters. No Kannada Unicode characters remain in the Chapter One runtime source.
+- Spellings favour immediate readability (for example, `Howdu`, `tumba`, `nanu`, `ninu`, `hogbeku`) rather than academic-looking doubled vowels.
+- Three low-stakes neighbour-response menus were rewritten as concise first-person narrated exchanges. Their selected responses remain visible in the scene, and each beat advances through the ordinary **CONTINUE** action without hiding a dialogue line.
+- Meaningful choices and actual activity decisions remain interactive. The four central story-choice target remains the editorial authority; routine topic prompts are not to be counted as central choices.
+- Regression tests were updated for Romanised Kannada, missed-scene dialogue and the continue-only beats. The last recorded CI run before these corrections failed four tests; the corrections have not yet received a new exact-head CI run. Do not claim verification until a fresh run passes.
+
+This pass does not claim to have completed the full Chapter One continuity, pacing, choice-accessibility or runtime reconciliation audit. Those remain open release gates.
+
+
+## Exact-head verification correction — 29 December 2026
+
+The earlier status note above is superseded by the completed GitHub Actions run. Verify game run [#52381852989](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52381852989) completed successfully on the Chapter One code/test head `5f13ac40fdde3e756390554cfd1d9b40d900c211`. The job completed all of the following successfully:
+
+- Story and relationship validation.
+- Full automated test command.
+- TypeScript checking.
+- Vite production build.
+
+The exact-head result confirms that the Romanised Kannada assertions, missed-encounter expectations, visible-response safeguards and existing regression suite pass together on that code commit. It does **not** close the broader editorial release gates: full chronology/knowledge audit, route accessibility, choice-cadence review, prose repetition and runtime-to-screenplay reconciliation remain in progress. No manual playthrough or measured playtime is claimed. PR #371 remains open, draft and unmerged while the complete Chapter One audit continues.
+
+
+## Choice-collapse correction — 29 December 2026
+
+The initial 25-beat collapse was too broad: several no-effect choices still led to distinct dialogue, information or activity branches. Those alternatives are meaningful even when they do not change relationship stats. They have been restored as interactive choices.
+
+The three rewritten beats are `saturday-ananya-personal`, `saturday-meera-personal` and `saturday-devika-personal`. Each now contains its chosen first-person response in visible narration and uses the existing next-beat CONTINUE action. The temporary `autoChoice` mechanism was removed from the story type and renderer so no authored response can be silently hidden. Regression coverage checks that the selected response remains visible and no choice menu is shown.
+
+This correction supersedes the earlier 25-beat scope. The graph tests now follow the choices the player actually sees rather than counting hidden alternatives as playable routes.
+
+
+## Romanised Kannada readability pass — 29 December 2026
+
+A conservative spelling pass now uses the agreed familiar forms consistently across the runtime: `howdu`, `nod-` forms, `hog-` forms, `hel-` forms and simpler everyday spellings where the longer transliteration was unnecessarily academic. English loanwords inside Kannada sentences retain normal English spelling (for example, `traffic`, `room`, `camera`, `photo`, `brand`, `paper`, `notice` and `bakery`). Proper names use their established English spellings. The voice test guards representative examples and rejects the most distracting phonetic English spellings. This is a readability standard, not a claim of formal linguistic transliteration.
+
+
+## Visible-response correction — 29 December 2026
+
+The three remaining low-stakes response beats no longer use a hidden automatic-choice field. Each is authored as a first-person narrated exchange containing the chosen Candy response, then advances through the standard CONTINUE button. This preserves the dialogue instead of silently dropping the response label. The renderer and Beat type no longer contain the temporary `autoChoice` mechanism.
+
+
+## Current implementation checkpoint — 29 December 2026
+
+The temporary `autoChoice` implementation has been removed completely. The three low-stakes Saturday neighbour exchanges are now authored as first-person narrated scenes containing Candy's chosen response, then advance via the existing CONTINUE button. The player no longer loses the response line behind a generic button. Route graph tests now use only player-visible options, simulate positive and negative story flags, apply entry flags, and follow the renderer's next-beat fallback only when no eligible choice is available.
+
+Latest code/test head: `6dc6b1d9b16663cfb3dfef4baeef51dc62940a78`. The earlier Verify run #52381852989 passed on `5f13ac40fdde3e756390554cfd1d9b40d900c211`; no fresh Actions run has been observed for the later visible-response and flag-aware route changes. Latest-head verification remains pending.
+
+
+A final small consistency pass aligned several recurring forms with the guide's familiar spoken spellings (`neevu`, `chennagittu`, `hagidre`, `hogu`, `ideya`, `ade`). Character dialect remains intact; this is not a formal transliteration scheme.
+
+
+The earlier conservative spelling pass completed 109 word-level replacements. A follow-on normalization pass simplified remaining high-friction forms (`ii` to `ee`, `aaytu` to `aytu`, `aaytaa` to `ayta`, `hoogoona` to `hogona`, `beeda` to `beda`, `saasive` to `sasive`, and `kaanuttide` to `kanstide`) and restored standard English spelling for loanwords such as `gloves`, `biscuit`, `sorry` and `Hi`. A regression test rejects the old forms. The current exact-head CI remains pending.
+
+
+## Choice-cadence consolidation — 29 December 2026
+
+The current runtime now matches the updated high-priority screenplay direction: the Saturday task selector has three genuine tasks, and the Sunday veranda hub has six earned callbacks rather than seventeen separate prompts. The four non-task Saturday follow-ups and twelve detailed Sunday callbacks are preserved in `docs/CHAPTER-1-DEFERRED-CALLBACK-RESERVE.md` for later ordinary interactions or the People journal. The live callback hub retains only the three general neighbour callbacks, one attended-community callback and two grandparents' memory callbacks; all are one-shot and knowledge-gated.
+
+## Latest Chapter One editorial pass — 29 December 2026 (Wednesday route de-duplication)
+
+The Wednesday evening Meera-specific and route-neutral recaps now converge on one shared `wednesday-evening-bakery` beat. The bakery description and invitation are no longer duplicated in both branches. The Meera route identifies her through Candy's description before Srinivasa responds; the route-neutral branch ends without leaving an unanswered question. The route crosswalk and missed-encounter regression test reflect this structure. Friday's Nandini course conversation now keeps her at the consideration stage rather than claiming she has enrolled; this preserves the later C2-57 continuity where she is still exploring the idea. Arjun's Friday call now answers both possible closing responses in separate short scenes. The Sunday-night closing narration now makes clear that Chapter One ends after the first week of a longer stay, not at Candy's departure. The quiet Saturday garden-memory route also no longer promises an unimplemented Sunday morning tour; the scene ends on a concrete detail about Ajji checking the surviving plants. The attended Saturday rota scene now explicitly identifies the mistaken Tuesday entry beside Ananya's name before she corrects it to Wednesday, matching her earlier availability and school-pickup constraint.
+
+Pre-consolidation snapshot (29 December 2026, before the latest choice-cadence, speaker-attribution and tea-stall edits): an independent source-only calculation using the same visible-choice, positive/negative flag, entry-flag, choice-effect and fallback rules as the route-metrics test reported:
+
+- **262 story beats**, all reachable from the prologue.
+- **23,618 words across all visible branches.**
+- **5,978 words on the shortest flag-valid route.**
+- **12,043 words on the longest flag-valid route.**
+- **27,261,005,131,377,819,648,000** complete flag-valid graph routes.
+- No unresolved declared destinations, backward day/period transitions, Kannada Unicode characters or exact repeated long sentences were found by the independent source scan.
+
+These are static source measurements, not a fresh test run, manual playthrough or measured playtime. Latest-head CI remains pending. The full character-specific Romanised Kannada voice pass and representative-route editorial read-through remain open.
+
+## Duplicate-destination dialogue consolidation — 29 December 2026
+
+Five low-stakes dialogue menus have been consolidated because every option in each menu led to the same next scene and offered no distinct outcome. The Tuesday shopkeeper exchange, Wednesday Meera greeting, Thursday Devika folder-return response, Thursday Devika introduction reply and Friday Appa call now carry the response in the visible scene text and continue directly. The original conversational information remains present.
+
+The Devika introduction's former two options both awarded the same additional familiarity point and led to the same scene. That point has been moved into each preceding folder-return route: both routes now award two familiarity points in total, while preserving their distinct trust-versus-respect difference. No meaningful activity choice, route, flag or relationship outcome was removed.
+
+Regression tests cover the visible responses, unchanged destinations and Devika's preserved relationship totals. The previous static route metrics above predate this pass and must be recalculated from the current source before being quoted as current. Exact-head CI is still pending; this is an editorial/source change, not a verified test result.
+
+## Romanised Kannada loanword and proper-name cleanup — 29 December 2026
+
+The final source scan found three remaining English loanwords written phonetically inside Kannada dialogue. They now use their normal English spellings: `tension`, `file` and `phone`. The shopkeeper's family-name reference now uses canonical `Rao`, and Devika's surname is consistently `Menon`, matching the character bible. Voice regression tests reject the old phonetic forms and assert the canonical names.
+
+A source-only check after the four speaker-attributed reply beats found 266 Chapter One scene keys, no unresolved `next` destinations, no Kannada Unicode characters and none of the known disallowed spellings. The four new Candy response beats are inserted into existing routes. This is a static scan only; it is not an executed test suite or proof that every flag-gated callback is reachable. Exact-head Actions verification remains pending.
+
+## Romanised spelling regression correction — 29 December 2026
+
+The voice test contained a contradictory assertion: it rejected the guide-approved spelling `aytu` while also requiring `aytu` to appear in player-facing text. The banned-form list now rejects `aaytu` and permits `aytu`, matching the voice guide. A source scan confirms that no banned form remains in the Chapter One runtime. The test change has not yet been executed in CI.
+
+## Speaker attribution after choice consolidation — 29 December 2026
+
+The Meera greeting, both Devika introduction exchanges and the Friday Appa call use separate Candy-speaker response beats. The Tuesday shopkeeper directions also have their own Shopkeeper-speaker beat after Candy's reply. NPC dialogue remains attributed to the NPC, and Candy's continuous replies are displayed as Candy rather than embedded under another character's speaker label. These five added speaker-attributed beats increase the runtime scene-key count from 262 to 267; each sits on an existing route and has explicit day/period metadata. Regression tests check the speakers, response text and destination chains.
+
+## Tea-stall regulars voice pass — 29 December 2026
+
+The two recurring tea-stall locals are now identified in Chapter One as **Shankar**, a retired bus conductor, and **Basavaraj**, an auto-rickshaw driver. Their exchanges are presented as Candy's first-person observation, with Shankar's route/notice-board memory and Basavaraj's passenger/traffic perspective kept distinct. The generic `Regular 1` speaker labels have been removed. A voice regression test guards both names and their work-grounded distinction.
+
+## Tea-stall route continuity — 29 December 2026
+
+The first tea-stall scene no longer says Candy leaves before the follow-up conversation occurs. He takes his first sip while Shankar and Basavaraj continue their exchange, then finishes the tea and heads towards Ananya's garden at the end of the follow-up beat. A regression test guards the order and destination.
+
+## Tuesday shop-to-tea route verification — 29 December 2026
+
+A route regression now checks the full Tuesday chain: Ravi Stores → Candy's reply → Shopkeeper directions → shop follow-up → tea-stall choice → Shankar/Basavaraj exchange when tea is ordered → Ananya's garden. Declining tea still joins Ananya directly. The test also checks the speaker-specific response beats and both route destinations.
+
+## Saturday group speaker-attribution pass — 29 December 2026
+
+The Saturday work-site conversations that contain several neighbours speaking now use Candy's first-person narration instead of displaying one neighbour as the speaker for the entire exchange. This covers the Ananya/Meera planting discussion, Meera/Devika photo review, watering-list conversation, rota correction, tool carry, tea-time group chat and Meera's maintenance follow-up. A regression test checks the narration speaker and first-person point of view for all seven beats.
+
+## Family-scene speaker attribution — 29 December 2026
+
+The Saturday evening family conversations and Sunday lakeside family exchanges now use Candy's first-person narration where Ajja, Ajji and other family members share the dialogue. This prevents a single family member's speaker label from appearing over a multi-person exchange. Seven family group beats are covered by a regression test alongside the seven Saturday neighbourhood group beats.
+
+## Saturday evening metadata safeguard — 29 December 2026
+
+The Saturday evening family scenes retain their original living-room background, Saturday/EVENING clock metadata and Sunday handoffs after the multi-speaker narration rewrite. A regression test now checks all four scenes, the home-to-reflection transition, both optional reflection destinations and their Sunday return.
+
+## Thursday market continuity — 29 December 2026
+
+The mustard-seed shop directions are now given once: the first shopkeeper beat points Candy to the next shop, and the follow-up conversation refers back to those directions rather than pointing it out again. A regression test protects the sequence and the return to the Devika encounter.
+
+## Saturday rota narration preservation — 29 December 2026
+
+The multi-speaker narration rewrite retains Devika's original practical follow-up: she photographs the corrected rota, sends it as a draft to the residents' group, and invites day swaps before Monday. Existing regression tests continue to guard the provisional status and the Wednesday correction.
+
+## Remaining same-destination choices — 29 December 2026
+
+A fresh source scan finds only three menus with multiple choices sharing a destination: the Sunday Ananya, Meera and Devika personal follow-ups. These are intentional and remain interactive because their options produce distinct familiarity/trust versus respect outcomes. No other duplicate-destination dialogue menus remain.
+
+## Current Chapter One source-level word count — 29 December 2026
+
+The latest independent source calculation at code/test checkpoint `1366d06fadbffb45603a678267653554bb696cb2` reports **23,294 all-branch player-visible words**, **5,722 words on the shortest flag-valid route (91 beats)** and **11,804 words on the longest flag-valid route (158 beats)**. The attended anchor route contains 110 beats and 8,129 player-visible words. The graph contains 2,771,278,344,478,457,856,000 complete flag-valid routes. These are static source measurements using the same visible-choice, flag, entry-flag, choice-effect and fallback rules as the route-metrics test; they are not executed test output or measured playtime. The older 23,866 / 9,338 figures are superseded.
+
+
+## Route-metric verification correction — 29 December 2026
+
+The latest available Verify attempt (#52383926022) reached the automated suite but the `tests/story.test.mjs` process exhausted Node's 4 GB heap inside the Chapter One flag-aware route-metric test. 741 other tests completed before that test file terminated with SIGABRT. This was a test-analysis memory failure; it was not a failing story assertion. The route-metric memoization now retains only flags that can affect choices reachable from the current scene, so expired one-shot flags no longer distinguish equivalent route states. Fix commit: `c5ff978dbf2d02a0cc3d2764ee034b4c2922da9b`. The documentation/handoff update followed in `4bb6f087037ce99a97bec650e8b67a08b22e15bd`. No Actions run exists for the corrected head yet, so selected-path counts, tests, typecheck and build remain unverified at the current head. Do not reuse the stale route metrics earlier in this document as current figures.
+
+
+## Runtime editorial correction — Tuesday dialogue attribution (29 December 2026)
+
+The Tuesday breakfast, shopkeeper follow-up and shopkeeper-directions beats now use first-person narration where the text contains Candy's actions or several speakers. Ananya's Tuesday introduction, brief introduction, garden/WhatsApp invitation and goodbye remain character-led beats but contain only lines she could actually say. This corrects a presentation mismatch: the runtime displays a named speaker's portrait and name above the entire text, so third-person stage directions must not be placed in a character's speaking panel. The runtime is authoritative; tests in `tests/chapter-one-voice.test.mjs` protect this rule for the corrected Tuesday scenes.
+
+
+## Runtime editorial correction — Wednesday dialogue attribution (29 December 2026)
+
+The first Meera encounter and Wednesday evening family conversation have been cleaned up so the character portrait/name is shown only when the named character is actually speaking. Candy's answer is now direct dialogue; Meera's work and brief follow-up beats remain direct dialogue; action-heavy photo discussions and multi-speaker evening exchanges use first-person narration. The invitation, missed-encounter route, chemistry/familiarity/respect choices and all onward destinations are preserved. Regression coverage is in `tests/chapter-one-voice.test.mjs`.
+
+
+## Runtime editorial correction — Thursday dialogue attribution (29 December 2026)
+
+The Thursday shopping and first Devika encounter have been revised so named-character panels contain spoken lines only. Ajji's list, Ajja's directions, the shopkeeper exchange, and the return-home conversation now use first-person narration where Candy's actions or multiple speakers are present. Devika's greetings, thanks, introduction and brief follow-up remain her direct dialogue. The two distinct folder-return approaches and their familiarity/trust versus familiarity/respect outcomes are unchanged.
+
+
+## Runtime editorial correction — Friday and Saturday dialogue attribution (29 December 2026)
+
+Friday's reading and garden beats and Saturday's gathering/home-route exchanges now distinguish spoken dialogue from Candy's first-person actions. Named character panels remain for direct replies; scenes with several speakers, physical actions and Candy's responses use narration. The Saturday task selector and all three contribution routes remain unchanged, as do the opt-in gathering and reconsideration routes.
+
+
+## Runtime editorial correction — prologue and grandparents dialogue attribution (29 December 2026)
+
+The prologue motivation prompt now displays only Nandini's spoken question. The multi-speaker motivation response, neighbourhood conversation, dinner exchanges and grandparents' house-memory scenes use first-person narration where appropriate. Direct Ajja/Ajji replies remain character-led. The motivation flags, memory callbacks and route destinations are unchanged.
+
+
+## Runtime editorial correction — Sunday family and optional neighbour scenes (29 December 2026)
+
+Sunday's family outing, home activities, relationship callbacks, optional neighbour visits, family call and personal-topic follow-ups now use first-person narration when Candy's actions or multiple speakers are part of the beat. Short direct replies remain character-led. The optional Ananya, Meera and Devika visits and all their existing choices and callback destinations are preserved.
+
+
+## Parenthetical translation cleanup — 29 December 2026
+
+Removed five parenthetical English translations from player-facing Romanised Kannada in the Wednesday route directions, Friday neighbourhood notice, Saturday Ananya and Devika task exchanges, and Sunday veranda close. Where clarity mattered, the English meaning now appears as natural first-person context or narration rather than a bracketed gloss. The regression in `tests/chapter-one-voice.test.mjs` checks that those beats contain no parenthetical translation and retain the contextual explanation. This is an editorial/source change; exact-head tests and build remain pending.
+
+
+## Route-metric memoisation correction — 29 December 2026
+
+A follow-up inspection found that the reachable-gate-flag helper introduced for the route-count memory optimisation was defined and tested, but neither route-counting function actually used it when constructing memoisation keys. Both functions still keyed on every historical gate flag, so the earlier optimisation claim was incomplete. The two route counters now use a shared `routeMemoKey` helper that retains only flags capable of affecting a choice reachable from the current beat. Regression assertions verify that a live Saturday plan flag distinguishes Saturday route states, while the same stale flag no longer distinguishes terminal Sunday states. Commit: `a0bb95c82a3b9cf381c3d0e83997fd1816734730`. This is a source/test correction only; exact-head execution, route metrics, typecheck and production build remain unverified until a workflow runs successfully.
+
+
+## Character-presentation attribution cleanup — 29 December 2026
+
+The existing character-presentation regression requires a portrait/expression cue to point only at a beat whose speaker is a named character. The latest dialogue-attribution pass had changed nine previously character-led beats to Candy POV narration, but their old character presentation entries remained. Removed those stale cues from `src/story/presentation.ts` for `dinner-full`, `dinner-more`, `wednesday-meera-photo`, `wednesday-meera-close`, `saturday-ananya`, `saturday-meera`, `saturday-devika`, `saturday-chat` and `sunday-close-people`. These beats now correctly use the renderer's narration presentation rather than a mismatched character portrait. Commit: `3624089ee5babee90ed11fb31b84eca372ad8f9b`. This is a source correction; exact-head test/build execution remains pending.
+
+
+## Final dialogue-attribution and route-metric pass — 29 December 2026
+
+- A fresh speaker/action scan found nine remaining mixed beats whose named-character panel contained Candy's actions, third-person stage directions or multiple speakers: arrival-kitchen, arrival-coffee-chat, arrival-family-chat, arrival-town-chat, wednesday-ask, thursday-market-chat, friday-garden-ananya, friday-ananya-work and tuesday-evening-veranda.
+- Preserved direct character moments by splitting the opening Saraswathi, Srinivasa and Wednesday directions exchanges into character-led dialogue followed by first-person narration beats. The other six mixed exchanges now use narration while retaining their quoted dialogue, choices, effects and destinations.
+- Added regression coverage for all nine corrections, the three new narration beats, and the unchanged choice destinations.
+- The source contains 270 unique beats, all reachable through flag-valid routes. Static graph traversal finds no unresolved destinations; all beats retain day/period metadata. The updated flag-aware source calculation reports 23,290 all-branch words, a 5,720-word / 91-beat shortest route, an 11,800-word / 158-beat longest route and 2,771,278,344,478,457,856,000 complete flag-valid routes.
+- A source-only chronology scan found no backward day/period transitions. The Friday personal-veranda beat respects the earlier Saturday-plan conversation. Wednesday's evening recap is now route-neutral after either the green-path or town-square route; Wednesday homecoming no longer repeats earlier road-learning details and now reflects the town's morning rhythm. Ananya's first response no longer repeats her self-introduction. Meera's shared close no longer assumes Candy introduced himself; only the branch where he does so acknowledges his name, and the first-meeting exchange no longer repeats the stay-duration question or stacks multiple farewells. Nandini's course conversation separates her initial interest, specific hesitation, reasons for wanting the course and the later one-session advice choice; she remains unenrolled. The shopkeeper clarifies Candy's Kannada naturally rather than relying on a literal English gloss. Sunday's opening reflection asks a distinct question instead of restating the Kannada question in English. Saturday's shared dinner text works whether Candy attended the gathering or stayed home, and both Ajja replies are explicitly attributed. The Sunday callback hub uses neutral narration after all six callbacks; Candy's Sunday family narration uses his familiar name for Ajji; the Sunday closing lines avoid literal English glosses. All 208 Narration beats pass a quote-aware first-person scan: no second-person address or narrator-name violations remain outside direct dialogue. The regression helper excludes straight, curly and single-quoted dialogue correctly. The attended anchor route contains 110 beats and 8,129 words, covering all three principal introductions, Nandini's course conversation, Saturday's gathering/task and Sunday's family lake outing. Thirteen focused source assertions pass; these are not a substitute for automated tests. A fresh speaker scan found no remaining mixed action/dialogue beats; the remaining first-person Ananya routine scene is direct character speech.
+- Three further mixed speaker-panel beats were corrected after the nine-beat pass: `arrival-help`, `arrival-rest` and `friday-gloves` now use first-person narration because they combine character dialogue with Candy's actions or observations. The two arrival lines are explicitly quoted inside the narration so the first-person voice regression can distinguish dialogue from narrator address. Regression coverage was added in `tests/chapter-one-voice.test.mjs`.
+- The Friday noticeboard's quick-read route no longer says Candy read the notice twice. The optional detailed branch carries the extra event description and Ananya's plant list; its follow-up now uses the correct `afternoon-lane` background rather than the morning palette. Regression coverage checks the route's read-depth distinction and time-of-day presentation.
+- The current source contains 270 unique beats, all reachable through valid flag states; no duplicate IDs, unresolved destinations, missing day/period metadata, cycles or backward calendar transitions. A quote-aware scan of all 208 Narration beats finds no second-person address or narrator-name violations outside direct dialogue. No mixed action/dialogue beats remain under named-character speakers. No Kannada Unicode, flagged Romanised spellings or parenthetical English glosses remain.
+- Current static route metrics: 23,294 all-branch words; 5,722 words / 91 beats on the shortest route; 11,804 words / 158 beats on the longest route; 2,771,278,344,478,457,856,000 complete flag-valid routes. The 110-beat attended anchor route contains 8,129 words. These are source calculations, not executed tests or measured playtime.
+- Latest source/test checkpoint: `1366d06fadbffb45603a678267653554bb696cb2`. No `pull_request` or `push` Actions run is attached to this exact head. Automated tests, typecheck and production build remain unverified; do not treat static checks as CI.
+
+
+## Exact-head runtime node register — 29 December 2026
+
+The day-by-day crosswalk above explains the main route and major branch behaviour. This supplement closes its remaining ID-level gaps: every runtime key that was not explicitly named in the earlier crosswalk is listed below with its authored day, period, presentation speaker and direct destination (where the beat has a single `next`; choice-led beats show an em dash). The register is generated from `src/story/chapter-1.ts` at PR head `1ea5a59b2f1c0e7d8af9258e6ee690c3a87bffe4`; it is a navigation index, not a substitute for reading dialogue or checking choice flags. Together with the explicit IDs in the crosswalk above, it covers all 270 unique runtime scene keys.
+
+### Monday — additional executable nodes
+
+| Runtime ID | Period | Presentation | Direct destination |
+|---|---|---|---|
+| `prologue-motivation-grandparents` | MORNING | Narration | prologue-departure |
+| `prologue-motivation-neighbourhood` | MORNING | Narration | prologue-departure |
+| `prologue-motivation-rhythm` | MORNING | Narration | prologue-departure |
+| `arrival-kitchen-offer` | AFTERNOON | Narration | arrival-help |
+| `arrival-coffee-question` | AFTERNOON | Narration | arrival-family-chat |
+| `arrival-family-chat` | AFTERNOON | Narration | veranda-evening |
+| `arrival-town-chat` | AFTERNOON | Narration | veranda-evening |
+| `arrival-quiet-chat` | AFTERNOON | Narration | veranda-evening |
+| `town-changes` | EVENING | Narration | dinner |
+| `neighbours` | EVENING | Narration | dinner |
+| `quiet-evening` | EVENING | Narration | dinner |
+| `arrival-grandfather-memory` | AFTERNOON | Narration | arrival-grandfather-house |
+| `arrival-grandfather-house` | AFTERNOON | Narration | veranda-evening |
+| `arrival-grandfather-family` | AFTERNOON | Srinivasa | veranda-evening |
+| `arrival-grandmother-memory` | AFTERNOON | Narration | arrival-grandmother-routine |
+| `arrival-grandmother-routine` | AFTERNOON | Narration | veranda-evening |
+| `arrival-grandmother-help` | AFTERNOON | Saraswathi | veranda-evening |
+
+### Tuesday — additional executable nodes
+
+| Runtime ID | Period | Presentation | Direct destination |
+|---|---|---|---|
+| `tuesday-shopkeeper-directions` | MORNING | Narration | tuesday-shop-followup |
+| `tuesday-ananya-garden-chat` | MORNING | Narration | tuesday-ananya-personal-life |
+| `tuesday-ananya-work-chat` | MORNING | Narration | tuesday-ananya-personal-life |
+| `tuesday-ananya-personal-life` | MORNING | Narration | tuesday-ananya-bye |
+| `tuesday-evening` | EVENING | Narration | tuesday-evening-table |
+| `tuesday-evening-table` | EVENING | Narration | wednesday-morning |
+| `tuesday-evening-veranda` | EVENING | Narration | wednesday-morning |
+| `tuesday-evening-quiet` | EVENING | Narration | wednesday-morning |
+
+### Wednesday — additional executable nodes
+
+| Runtime ID | Period | Presentation | Direct destination |
+|---|---|---|---|
+| `wednesday-path-detail` | MORNING | Narration | wednesday-meera |
+| `wednesday-square-detail` | MORNING | Narration | wednesday-square-return |
+| `wednesday-square-return` | MORNING | Narration | wednesday-meera |
+| `wednesday-meera-photo-followup` | MORNING | Narration | wednesday-meera-client-work |
+| `wednesday-meera-client-work` | MORNING | Narration | wednesday-meera-personal-work or wednesday-meera-close |
+| `wednesday-meera-photo-eye` | MORNING | Narration | wednesday-meera-personal-photo, wednesday-meera-path-walk or wednesday-meera-close |
+| `wednesday-meera-give-space` | MORNING | Narration | wednesday-meera-close |
+| `wednesday-meera-brief-followup` | MORNING | Meera | wednesday-meera-close |
+| `wednesday-meera-close-extra` | MORNING | Narration | wednesday-afternoon |
+| `wednesday-evening-detail` | EVENING | Narration | wednesday-tell-meera |
+| `wednesday-evening-places` | EVENING | Narration | wednesday-evening-bakery |
+| `wednesday-evening-quiet-extra` | EVENING | Saraswathi | wednesday-quiet |
+| `wednesday-ask-followup` | MORNING | Narration | wednesday-path |
+| `wednesday-meera-response` | MORNING | Candy | wednesday-meera-work |
+| `wednesday-meera-intro` | MORNING | Meera | wednesday-meera-photo |
+| `wednesday-meera-brief` | MORNING | Meera | wednesday-meera-brief-followup |
+| `wednesday-tell-meera` | EVENING | Narration | wednesday-evening-bakery |
+| `wednesday-quiet` | EVENING | Saraswathi | wednesday-end |
+| `wednesday-meera-personal-work` | MORNING | Narration | wednesday-meera-personal-photo or wednesday-meera-path-walk |
+| `wednesday-meera-personal-photo` | MORNING | Narration | wednesday-meera-photo-reaction or wednesday-meera-close |
+| `wednesday-meera-photo-reaction` | MORNING | Narration | wednesday-meera-path-walk |
+| `wednesday-meera-path-walk` | MORNING | Narration | wednesday-meera-close-extra or wednesday-meera-close |
+
+### Thursday — additional executable nodes
+
+| Runtime ID | Period | Presentation | Direct destination |
+|---|---|---|---|
+| `thursday-devika-response` | MORNING | Candy | thursday-devika-intro |
+| `thursday-devika-intro-response` | MORNING | Candy | thursday-devika-chat |
+| `thursday-devika-help` | MORNING | Devika | thursday-devika-close |
+| `thursday-devika-work` | MORNING | Devika | thursday-devika-plain-language |
+| `thursday-devika-plain-language` | MORNING | Narration | thursday-devika-close |
+| `thursday-devika-client-pressure` | MORNING | Narration | thursday-devika-close |
+| `thursday-devika-deadline` | MORNING | Narration | thursday-devika-close |
+| `thursday-devika-boundaries` | MORNING | Narration | thursday-devika-personal |
+| `thursday-devika-personal` | MORNING | Narration | thursday-devika-close |
+
+### Friday — additional executable nodes
+
+| Runtime ID | Period | Presentation | Direct destination |
+|---|---|---|---|
+| `friday-ananya-work` | MORNING | Narration | friday-noticeboard |
+| `friday-call-nandini` | NIGHT | Narration | friday-nandini-course |
+| `friday-nandini-course` | NIGHT | Narration | friday-nandini-course-talk |
+| `friday-nandini-banter` | NIGHT | Narration | friday-nandini-room-tour |
+| `friday-call-arjun` | NIGHT | Narration | friday-call-arjun-settled |
+| `friday-call-arjun-settled` | NIGHT | Narration | saturday-morning |
+| `friday-call-arjun-busy` | NIGHT | Narration | saturday-morning |
+| `friday-call-amma` | NIGHT | Narration | friday-amma-her-day |
+| `friday-amma-her-day` | NIGHT | Narration | friday-amma-walk |
+| `friday-amma-room` | NIGHT | Narration | friday-amma-room-detail |
+| `friday-call-appa` | NIGHT | Narration | friday-call-appa-response |
+| `friday-call-appa-response` | NIGHT | Narration | saturday-morning |
+| `friday-personal-notebook` | NIGHT | Narration | saturday-morning |
+| `friday-personal-veranda` | NIGHT | Narration | saturday-morning |
+| `friday-nandini-course-talk` | NIGHT | Narration | friday-nandini-course-interest |
+| `friday-nandini-course-interest` | NIGHT | Narration | saturday-morning |
+| `friday-nandini-course-plan` | NIGHT | Narration | saturday-morning |
+| `friday-nandini-room-tour` | NIGHT | Narration | saturday-morning |
+| `friday-amma-walk` | NIGHT | Narration | saturday-morning |
+| `friday-amma-room-detail` | NIGHT | Narration | saturday-morning |
+
+### Saturday — additional executable nodes
+
+| Runtime ID | Period | Presentation | Direct destination |
+|---|---|---|---|
+| `saturday-home-kitchen` | MORNING | Narration | saturday-home-later |
+| `saturday-home-tools` | MORNING | Narration | saturday-home-later |
+| `saturday-home-quiet` | MORNING | Narration | saturday-home-later |
+| `saturday-home-return-work` | AFTERNOON | Narration | saturday-home-end |
+| `saturday-home-return-people` | AFTERNOON | Narration | saturday-home-end |
+| `saturday-home-return-quiet` | AFTERNOON | Narration | saturday-home-end |
+| `saturday-team-maintenance-ananya` | MORNING | Narration | saturday-tea |
+| `saturday-team-maintenance-meera` | MORNING | Narration | saturday-tea |
+| `saturday-team-maintenance-devika` | MORNING | Narration | saturday-tea |
+
+### Sunday — additional executable nodes
+
+| Runtime ID | Period | Presentation | Direct destination |
+|---|---|---|---|
+| `sunday-home-kitchen` | AFTERNOON | Narration | sunday-home-call-choice |
+| `sunday-home-radio` | AFTERNOON | Narration | sunday-home-call-choice |
+| `sunday-home-rest` | AFTERNOON | Narration | sunday-home-call-choice |
+| `sunday-home-call-choice` | AFTERNOON | Narration | sunday-family-video-call or sunday-evening |
+| `sunday-community-callback` | EVENING | Narration | sunday-evening-followup |
+| `sunday-relationship-ananya` | EVENING | Narration | sunday-evening-followup |
+| `sunday-relationship-meera` | EVENING | Narration | sunday-evening-followup |
+| `sunday-relationship-devika` | EVENING | Narration | sunday-evening-followup |
+| `sunday-solo-reeds` | MORNING | Narration | sunday-lakeside |
+| `sunday-solo-walkers` | MORNING | Narration | sunday-lakeside |
+| `sunday-solo-quiet` | MORNING | Narration | sunday-lakeside |
+| `sunday-ananya-personal` | AFTERNOON | Narration | sunday-evening |
+| `sunday-meera-personal` | AFTERNOON | Narration | sunday-evening |
+| `sunday-devika-personal` | AFTERNOON | Narration | sunday-evening |
+| `sunday-family-call-nandini` | AFTERNOON | Narration | sunday-family-call-arjun |
+| `sunday-family-call-arjun` | AFTERNOON | Narration | sunday-family-call-amma |
+| `sunday-family-call-amma` | AFTERNOON | Narration | sunday-family-call-appa |
+| `sunday-family-call-appa` | AFTERNOON | Narration | sunday-family-call-close |
+| `sunday-grandfather-memory-callback` | EVENING | Narration | sunday-evening-followup |
+| `sunday-grandmother-memory-callback` | EVENING | Narration | sunday-evening-followup |
+| `sunday-ananya-hobby` | AFTERNOON | Narration | sunday-ananya-routine-detail |
+| `sunday-meera-private-archive` | AFTERNOON | Narration | sunday-meera-photo-detail |
+| `sunday-devika-reading` | AFTERNOON | Narration | sunday-devika-reading-detail |
+| `sunday-ananya-routine-detail` | AFTERNOON | Ananya | sunday-evening-followup |
+| `sunday-ananya-work-detail` | AFTERNOON | Narration | sunday-evening-followup |
+| `sunday-meera-photo-detail` | AFTERNOON | Narration | sunday-evening-followup |
+| `sunday-meera-print-detail` | AFTERNOON | Narration | sunday-evening-followup |
+| `sunday-devika-reading-detail` | AFTERNOON | Narration | sunday-evening-followup |
+| `sunday-devika-free-day` | AFTERNOON | Narration | sunday-evening-followup |
+
+## Route-test cost reduction — 29 December 2026
+
+The previous Verify attempt exhausted Node's 4 GB heap inside `tests/story.test.mjs` after 741 other tests had completed. A review of the current test file found two independent full traversals of the same flag-aware Chapter One route graph: one measured the longest route, and the later metrics test measured shortest/longest routes and route count. The redundant traversal has been removed. The remaining metrics test retains the stronger all-branch content floor (>19,000 words), the >10,000-word longest-route floor, the >3,000-word shortest-route floor, and the meaningful-route-count assertion. This reduces duplicated route-state allocation; it is a code/test optimisation, **not** evidence that the suite now passes.
+
+- Test commit: `d06a2cab3c2d74eb6bb2d3f76d584dab90c357bb`.
+- No Actions run is attached to this exact commit yet. Full automated tests, TypeScript checking and production build remain unverified.
+- The remaining story acceptance work is still the final screenplay/runtime reconciliation and exact-head verification. Do not mark Chapter One complete until those gates pass.
+
+## Source and screenplay crosswalk integrity refresh — 29 December 2026
+
+A fresh static comparison of the current Chapter One runtime and this screenplay reference found:
+
+- 270 unique runtime scene keys; every scene key is named in the runtime reconciliation index.
+- 403 literal `next` destinations; zero destinations point to a missing scene.
+- All 270 scenes carry valid day and period metadata.
+- All 270 scenes are reachable from `prologue` in the authored source graph; no orphan scene was found.
+- No source-graph edge moves backwards in the Monday–Sunday / morning–night calendar order.
+- No exact repeated player-facing sentence of nine or more words was found by a normalized source scan.
+- No TODO/FIXME/TBD or placeholder-text marker was found in the Chapter One runtime source.
+
+These are static source/document checks, not executed automated tests, a manual playthrough or a measured runtime. The final acceptance gate remains exact-head automated verification, TypeScript checking and production build, followed by resolution of the PR's divergence from `main` at the controlled integration stage.
+
+## Sunday closing-scene staging correction — 29 December 2026
+
+The terminal `sunday-end` narration describes the living room (the fan, sink, folded newspaper and armrest) but its scene metadata still selected the veranda background. The scene now uses `living-room`; its Sunday/NIGHT timing and prose are unchanged. Added a regression check for the location staging and the concrete indoor details.
+
+- Runtime source commit: `d633c2fb4ac379bf7c085989b98954371fdd3302`.
+- Regression commit: `80075bac69640d5343a3dc72a0c822fd93be706b`.
+- Exact-head automated execution remains pending; the correction is source-reviewed but not yet CI-verified.
+
+## Final narration and language safeguard refresh — 29 December 2026
+
+A fresh source-level rerun of the existing voice safeguards on the current runtime found 208 Narration beats and zero unquoted second-person or narrator-name violations. All seven days contain Romanised Kannada in direct character dialogue, and none of the guide's flagged Romanised spellings were found. This confirms the source currently matches the static voice rules; it does not replace a fluent native-speaker review during release preparation or an executed test run.
+
+- Runtime source under review: `d633c2fb4ac379bf7c085989b98954371fdd3302`.
+- Voice regression source: `80075bac69640d5343a3dc72a0c822fd93be706b`.
+- Exact-head CI remains pending.
+
+## Monday coffee-first route completion — 29 December 2026
+
+The guest-room choice labelled “modalu coffee, amele room!” previously acknowledged the player's preference but advanced directly to the guest-room scene without showing the coffee. It now routes through `arrival-coffee-first`, a short first-person beat that shows Ajji serving the cup and Candy finishing it before he takes his bag upstairs. The freshen-up-first route remains unchanged. The Monday runtime crosswalk above now records both sequences.
+
+- Runtime source commit: `e20fd324b9d41575882e1e7ab05323d03aaefa20`.
+- Regression commit: `5684bf7235a1548f9e38f873b27dbfd6b56a0e1c`.
+- Exact-head automated execution remains pending.
+
+## Latest Chapter One route and staging audit — 29 December 2026
+
+Two small Monday arrival issues were corrected during the final route read:
+
+- `settle-room`, `arrival-unpack` and `arrival-window` now use the bedroom background because they take place in Candy's guest room; the prose and destinations are unchanged.
+- The “coffee first” choice now passes through `arrival-coffee-first`, showing Ajji serving the coffee and Candy finishing it before he takes his bag upstairs. The freshen-up-first route is unchanged. The Monday runtime crosswalk records both sequences.
+- `sunday-end` uses the living-room background, matching the indoor details in its closing narration.
+
+Fresh static checks on the resulting runtime source:
+
+- 271 unique scene keys and 404 literal `next` destinations; zero unresolved destinations.
+- All 271 scenes have a speaker, player-facing text, background, day and period; all are reachable from `prologue` in the source graph.
+- No backward day/period transitions or exact repeated player-facing sentences of nine or more words.
+- 209 Narration beats; zero unquoted second-person or narrator-name violations.
+- Romanised Kannada appears in direct character dialogue on all seven days; no flagged spellings from the voice guide were found.
+
+These remain static source checks, not executed automated tests, a manual playthrough or measured playtime. The previous source-derived route word counts predate the new coffee-first beat and must be recalculated from the exact final source/test head before being quoted again. Exact-head automated tests, TypeScript checking and production build remain unverified.
+
+- Guest-room background source: `0ca126b1b2130b1c024a0082ff15a5335898837d`.
+- Guest-room regression: `dd7dd75df00c2af25e18136718c0ea5ce9ded3dd`.
+- Coffee-first route source: `e20fd324b9d41575882e1e7ab05323d03aaefa20`.
+- Coffee-first regression: `5684bf7235a1548f9e38f873b27dbfd6b56a0e1c`.
+
+## Additional room-staging reconciliation — 29 December 2026
+
+The Friday personal-time and family-call scenes that visibly show Candy's guest room now use the `bedroom` background: `friday-personal-evening`, `friday-personal-notebook`, `friday-amma-room` and `friday-amma-room-detail`. The Sunday stay-home rest scene `sunday-home-rest` also now uses `bedroom`, matching its upstairs-room, fan and curtain description. Added regression assertions for the Friday and Sunday staging. A follow-up heuristic scan found no other clear bedroom/veranda mismatch; the remaining guest-room references are spoken or remembered while the characters are in the living room or on the veranda.
+
+- Friday source: `1da78ceaec844d627c49bfd9e3e44c1c2c94a880`; Friday regression: `d3641276d4481d069de7df7923bc1e906241f3e7`.
+- Sunday source: `435d06d7b7e6adca59391ccbd1b29bf352a227b3`; Sunday regression: `95868a46c1af3dbd60dcc9552a6203a1f66eb2de`.
+- These remain source-reviewed changes, not CI-verified results.
+
+## Recalculated Chapter One route metrics — 29 December 2026
+
+The route metrics were recalculated after adding the coffee-first arrival beat, using the same flag-aware memoisation and whitespace word-count rules as the consolidated route-metrics test:
+
+- All player-visible branch text and choice labels/responses: **23,349 words**.
+- Shortest flag-valid complete route: **5,758 words**.
+- Longest flag-valid complete route: **11,824 words**.
+- Complete flag-valid route count: **2,771,278,344,478,457,856,000**.
+- Memoized route states visited: **1,928**.
+
+The route count matches the previously recorded source metric; the word totals reflect the additional coffee-first scene. These are source-derived metrics, not CI output or measured playtime. The existing tests retain thresholds of 19,000 all-branch words, 10,000 longest-route words and 3,000 shortest-route words. Exact-head execution is still pending.
+
+## Deferred visual-background handoff — 29 December 2026
+
+A check against the current `main` renderer confirms that `src/main.ts` applies the beat's background as the `.scene-<background>` class and imports only `src/style.css` for the scene presentation. The current stylesheet has dedicated scene classes for the established backgrounds but does not define `.scene-arrival`, `.scene-market-street` or `.scene-meera-studio`. Those beats therefore fall back to the generic scene-art treatment rather than receiving a dedicated environment design.
+
+This is a known visual-integration dependency, not a reason to falsify the story's locations by changing their background IDs. Per the project execution order, keep environment-art production and renderer integration parked until both Version 1 chapters pass their story gates. Avi owns the eventual bespoke environment art; the technical integration can then be handed to Mira with the approved asset package and acceptance criteria.
+
+## Missed-introduction and Sunday visit gate correction — 29 December 2026
+
+The final missed-encounter review found that some recovery paths could set a neighbour's meeting flag without clearly establishing how Candy learned her name, and the Sunday “someone I know” walk offered named visits even when the relevant introduction had never happened. The following corrections are now in the runtime:
+
+- Friday's optional garden route introduces Ananya by having Ajji greet her by name before Candy speaks with her.
+- Saturday's gathering arrival has Ajja point out and name Ananya, Meera and Devika as he explains what each is doing. Candy recognises the faces he met earlier and can place the others.
+- Sunday's optional visits to Ananya, Meera and Devika now require their respective `met-*` flags. They are follow-up visits, not first-meeting shortcuts. If a neighbour was missed throughout Week One, the established Week Two recovery event remains the first proper introduction.
+- Regression tests cover the Friday introduction, Saturday's three-name recovery and Sunday visit gating.
+
+Updated flag-aware route metrics after these corrections:
+
+- All player-visible branch text and choice labels/responses: **23,380 words**.
+- Shortest complete route: **5,758 words**.
+- Longest complete route: **11,855 words**.
+- Complete flag-valid route count: **2,771,105,551,496,626,176,000**.
+- Memoized route states: **1,928**.
+
+These remain source-derived calculations, not measured playtime or CI results. The exact-head automated test, TypeScript and production-build gates remain unverified.
+
+- Friday/Saturday introduction source: `6c6b4abeb605cb442b7d195af2593985859366e7`; clarification: `2a09a905005b3aa2901258242f893b186a5028d9`.
+- Introduction regression: `21bb9ae15b5078f8943ab25705d1ba23f1a8c3b1`.
+- Sunday visit gate source: `994e704adf00ff04e522ecffbaf99f389a84e5d1`; regression: `c85d76740cd0ce1888c108fdf566cd9a5c98556c`.
+
+## Flag-valid route closure check — 29 December 2026
+
+A stateful traversal of the current source graph, applying each beat's `enterFlags`, choice `requiresFlag`/`requiresNotFlag` gates and choice flag effects, reached **all 271 of 271** scene definitions. No scene is unreachable under valid player-state conditions. Every complete valid route terminates at the intended `sunday-end` scene; no alternate dead-end terminal or cycle was found. The traversal visited 1,928 memoized route states. This is a source-level graph check, not execution of the repository test suite.
+<!-- Verification trigger -->

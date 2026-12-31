@@ -1,3 +1,12 @@
+## Chapter One + Chapter Two integration checkpoint — 31 December 2026
+
+- Chapter Two is merged into current `main` via PR #423, squash commit `c9e9a90e8347e937ddd84a511ee54d1db5c8091b`.
+- Chapter One source/test work is being transplanted from PR #371 onto the post-Chapter-Two mainline using a clean integration candidate. Original PR #371 is preserved; its divergent history is not merged or rebased.
+- The Chapter One source branch's exact-head Verify run #52820848698 passed. The integration candidate still requires its own exact-head verification; the old run does not validate the combined tree.
+- Human timed playthrough and separate Kannada-fluency review have been waived as acceptance gates. Neither is claimed as performed. No Android device test, APK build or measured runtime is claimed.
+
+---
+
 ## Calendar-base and route-count cross-check — 31 December 2026
 
 The apparent C2-69 Week 3 Wednesday versus 24 June date difference is not a defect: `WORLD_START_DATE` is Monday 8 June 2026, so Week 3 Wednesday is 24 June. C2-69's runtime gate and route-matrix date agree. The dated screenplay progression and route matrix contain 62 and 63 rows respectively (61 required entries plus the C2-28 segment split; the matrix additionally includes optional C2-41), and every weekday label matches the 2026 calendar.
@@ -673,6 +682,28 @@ No major choice, scene window, cast member, location, flag, schedule, system or 
 
 ---
 
+## Chapter One screenplay language reconciliation — 29 December 2026
+
+- Reconciled the archival `docs/CHAPTER-1-SCRIPT.md` with the player-facing runtime convention: all **54 remaining Kannada-script dialogue lines** were transliterated into Romanised Kannada while their existing English meaning glosses were retained. The screenplay now contains **zero Kannada Unicode characters**, matching the already-romanised runtime source.
+- This is an authoring-document consistency correction only; no runtime scene, choice, flag, route or dialogue wording in `src/story/chapter-1.ts` changed.
+- Verify game **#3449 passed on exact head** `e1b5b0ba4d6dcfe240ff25e2fb0fac2784726420`: **910/910 tests**, story/relationship validation, TypeScript and Vite production build. [Run #3449](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52574276275).
+- PR #371 remains open, draft and unmerged. This closes the screenplay/runtime script-alphabet mismatch; it does not replace a fluent native-speaker review or timed story-only playthrough.
+
+---
+
+# Latest PR #371 editorial checkpoint — 29 December 2026
+
+- PR #371 remains **open, draft and unmerged** on `avi/chapter-one-dialogue-flow-roman-kannada`. Latest source/test head: `dc794aa50197801016e2430cbf89a839cc5238b5`; later commits on the branch update documentation only.
+- Verify game **#3436 passed on the exact source/test head**: **910/910 tests**, story/relationship validation, TypeScript and Vite production build. [Run #3436](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52569288240).
+- Runtime inventory: **273 unique scenes**, **76 choice-bearing beats**, **213 options**. The screenplay runtime index contains all 273 scene IDs. Static graph scan: **401 literal destinations, zero unresolved**, every scene has day/period metadata, and no backward calendar transitions.
+- Exact selected-path parser output: **23,829 all-branch player-visible words**, **5,887 shortest** and **12,309 longest** flag-valid route words, and **2,291,396,029,688,070,144,000** complete flag-valid routes. These are source-derived counts, not measured playtime.
+- The chronological editorial read covers all seven days. Final continuity corrections: Meera's Wednesday personal-photo branch now shows the photograph before Candy reacts and acknowledges the optional second-walk invitation; Devika's Sunday book prompt no longer pre-answers the player's question; the Friday noticeboard note no longer assumes Candy has already met Ananya; Saturday dinner now describes only the parts Candy missed, whether he attended or stayed home.
+- Romanised Kannada, speaker attribution, first-person narration, missed introductions, callbacks and scene transitions are covered by the passing suite. A fluent native-speaker review and timed story-only playthrough remain outstanding; no measured playtime or manual Android playability is claimed.
+- Chapter Two PR #283 remains open/draft/unmerged at `c011f771c3ce9524c4e9f5d41f9c407c9f64f9fa`; Verify game #3416 passed on that exact head. The cross-chapter Devika prerequisite now correctly points to Chapter One's mandatory Thursday 11 June market-folder introduction.
+- Version 1 story scope remains Chapters One and Two only. No Chapter Three, free-roam integration, rebase or merge is authorised during the story gate.
+
+---
+
 ## Chapter Three consolidation and schedule reconciliation — 27 December 2026
 
 Chapter Three's master screenplay now contains approximately **17,628 words** by mechanical count. The 13 designated main-story scene sections contain approximately **11,000 words** by the same count. These are all-branch screenplay counts including choice text and stage directions, not a player-facing shortest-route count or playtime result.
@@ -989,7 +1020,9 @@ The mainline candidate `C7-M01` should be reconciled with C7-18, not added as an
 
 ### Chapter One
 
-Chapter One has 264 runtime beats and Monday–Sunday route crosswalks against all current runtime scene keys. The structural graph audit records 23,654 all-branch words, a 5,415-word shortest declared path and a 12,923-word longest declared path. The longest figure is a theoretical upper bound because positive flag eligibility is not simulated. These numbers are not playtime measurements. Chapter One is not an eight-hour route.
+Chapter One currently has **270 runtime scene keys**. The latest source-only checks find no duplicate IDs, unresolved destinations, missing day/period metadata, backward calendar transitions, Kannada Unicode, known disallowed Romanised/loanword spellings or mixed action/dialogue beats attributed to named-character panels. Five duplicate-destination reply menus remain consolidated; the three Sunday personal follow-up menus stay interactive because their outcomes differ. The two tea-stall regulars remain individually identified as Shankar and Basavaraj. The Tuesday shop-to-tea route retains its full-chain regression, and the Saturday attendance/task/recap paths remain distinct.
+
+The latest independent flag-aware source calculation at checkpoint `1366d06fadbffb45603a678267653554bb696cb2` reports **23,294 all-branch player-visible words**, **5,722 words across 91 beats on the shortest flag-valid route**, **11,804 words across 158 beats on the longest route**, and **2,771,278,344,478,457,856,000 complete flag-valid routes**. The shortest route declines tea, misses Meera's first proper meeting, stays home during Saturday's gathering, receives the recap from Ajja and Ajji, and chooses a quiet Sunday close. The 110-beat attended anchor route has been read end-to-end and contains 8,129 words. Recent corrections remove Ananya's repeated self-introduction; make Meera's shared close route-neutral and streamline her first-meeting farewells; separate Nandini's initial course hesitation from the later one-session advice choice; make Wednesday's evening recap accurate after either the green-path or town-square route; replace repeated road-learning reflections with a distinct morning-rhythm response; let the shopkeeper clarify Candy's Kannada naturally; and remove a repeated English gloss from Sunday's opening reflection. Saturday dinner remains route-neutral with explicit Ajja attribution. The arrival-help, arrival-rest and Friday glove-preparation beats now use narration rather than mismatched named-character panels. The Friday notice quick-read and detailed branches are now distinct in pacing, and the detailed follow-up uses an afternoon background. A quote-aware scan of all 208 Narration beats finds no second-person address or narrator-name violations outside direct dialogue. No mixed action/dialogue beats remain under named-character speakers. Exact-head CI has not run, so no current automated test, typecheck or production-build pass is claimed. Chapter One is an introduction week, not an eight-hour route.
 
 ### Chapter Two
 
@@ -1440,6 +1473,89 @@ The handoff question about a possible follow-through after C2-51 was checked aga
 ## Chapter One choice-count clarification — 28 December 2026
 
 The prologue motivation is **central story choice 1 of the four-choice Chapter One editorial target**, not a fifth choice. The remaining three are Saturday contribution, Saturday support response and Sunday closing reflection. Earlier notes saying the four existing choices remained unchanged were imprecise; they refer to the four-choice target after the prologue was included. The prologue motivation remains a framing lens, not a personality diagnosis or route gate.
+
+
+## Chapter One current runtime and continuity update — 29 December 2026
+
+The Chapter One route audit has been refreshed against the current branch. New games enter the implemented prologue, choose one motivation lens and then reach the existing Monday-afternoon arrival. Existing saves keep their saved scene. The current runtime contains 260 beats; the source-derived flag-aware scan finds all 260 reachable, no missing destinations, and no backward calendar transitions. Current word counts are 23,412 across all player-visible branches, 5,978 on the shortest route and 12,036 on the longest. These counts are not CI results or measured playtime. The Wednesday Meera-specific and route-neutral recaps now converge on one shared bakery conversation, removing duplicated bakery exposition and an unanswered question. The shared Wednesday end-of-day summary no longer assumes the optional square route. The Tuesday Ananya greeting now supplies Candy's name in both replies; the Friday Appa choice matches the preceding conversation; and Sunday's close explicitly ends the first week, not Candy's extended stay. The Saturday garden-memory scene no longer offers an unimplemented Sunday-morning tour.
+
+The four central Chapter One story choices are now defined as the prologue motivation lens, Saturday resident-led contribution, Saturday group-support response and Sunday closing reflection. The Friday/Saturday gathering decision and Sunday family/solo/home decision remain activity/attendance choices. The broad 25-beat dialogue-menu conversion was reversed because 22 alternatives contained distinct information or player agency; those choices remain interactive. Three low-stakes Saturday neighbour exchanges remain flowing CONTINUE scenes.
+
+Continuity corrections in this pass remove an unimplemented next-day gate-repair promise, remove a next-day dosa-batter commitment that had no corresponding activity, and clarify that Devika's watering rota is a draft pending confirmation of days. The Sunday community callback is earned only by attending Saturday and does not assume the optional Tuesday tea-stall conversation. Devika's rota is shared as a draft with swaps open through Monday. The Wednesday gate and Thursday batter scenes no longer promise unimplemented next-day activities. The prologue motivation callback sketch in the screenplay is future material only; the current runtime records the selected flag and pays it off in the immediate branch.
+
+The shortest flag-valid route (89 beats, 5,978 words) has received its first full sequential read-through. It declines the tea stall, misses Meera's first encounter, stays home on Saturday and chooses a quiet Sunday. The pass found and corrected four continuity mismatches; a final re-read after those local edits remains due. The next editorial read-through should use a representative attended route. The Romanised Kannada normalization pass is guarded by spelling tests, the word-boundary regex in the voice test is corrected, and the runtime source scan finds no Kannada Unicode. Exact-head CI remains pending because the latest PR head has no Actions run. This update is a source/editorial audit, not a manual Android playthrough.
+
+
+## Chapter One route-metric test reliability — 29 December 2026
+
+The latest available Chapter One Verify attempt (#52383926022) failed when `tests/story.test.mjs` exhausted Node's 4 GB heap during the flag-aware route-metric calculation. The test process terminated with SIGABRT after 741 other tests had completed. The failure was in the audit's state-space/memoization approach, not a story assertion. Memoization now keys each beat only by flags that can affect choices reachable from that beat (`c5ff978dbf2d02a0cc3d2764ee034b4c2922da9b`). Exact-head verification is still pending; no new route metrics or test/build pass are claimed.
+
+
+## Chapter One speaker/narration attribution pass — 29 December 2026
+
+The live VN renderer displays a named speaker's portrait and name above the full beat text. A beat containing Candy's actions, several speakers, or third-person stage directions therefore must not be attributed to a single character as though that character were speaking the whole paragraph. The current editorial pass has corrected this mismatch across the prologue and grandparents' opening scenes, Tuesday and Wednesday introductions/follow-ups, Thursday market and Devika scenes, Friday/Saturday family and gathering beats, and Sunday family/neighbour callbacks. Named speakers are retained for direct dialogue-only beats; mixed exchanges use first-person narration with spoken lines attributed in context. Route destinations, meaningful choices, relationship effects, callback flags and missed-encounter recovery were preserved. Regression coverage was added in `tests/chapter-one-voice.test.mjs`. Exact-head CI remains pending; no compile or test pass is claimed.
+
+
+
+## Monday veranda duplicate-branch correction — 29 December 2026
+
+A focused editorial comparison found that the Monday evening choices “Ask what has changed in the neighbourhood” and “Ask about the people living nearby” led to two verbatim-identical narration scenes. The second branch now explores how neighbours help one another in practical, low-pressure ways and how newcomers become part of the lane, while the first retains the broader introduction to the area's changes and households. Both remain optional, converge on dinner and preserve the player's original choice. A regression test asserts that the branches are distinct and retain their intended subjects. Source commit: `c254a9d2eba37e1e0dacd0c326d720f938d59c78`; test commit: `370b200b6d8026874606c13bbe6fe2ba89c053ef`.
+
+The latest static inventory at code/test checkpoint `1366d06fadbffb45603a678267653554bb696cb2` finds 270 unique scene keys, all reachable through valid flag states; no unresolved destinations, duplicate IDs, orphan scenes, missing day/period metadata, cycles or backward day/period transitions; no Kannada Unicode, flagged Romanised spellings or parenthetical English glosses; and no remaining mixed action/dialogue beats under named-character speakers. All seven days contain Romanised Kannada in authored dialogue. A quote-aware scan of all 208 narration beats finds no second-person address or narrator-name violations outside direct dialogue. Five duplicate-destination reply menus are consolidated; three Sunday personal follow-up menus remain distinct and interactive. Fresh source-only metrics are 23,294 all-branch words, 5,722 shortest-route words and 11,804 longest-route words; the attended anchor is 110 beats / 8,129 words. The flag-aware traversal memoizes 1,927 relevant states. No Actions workflow is attached to this exact head; the new regression and full suite, typecheck and production build remain unverified.
+
+
+## Friday family-call branch differentiation — 29 December 2026
+
+A focused read-through of all four Friday call routes found that Arjun's two responses overlapped: the “settling in” response repeated his work/deadline and household-cupboard update from the separate “what have you been busy with?” response. The settled-in branch now stays with Candy's slower routine and Arjun's reassurance that a longer stay need not become a checklist; the busy branch retains the concrete work/deadline and cupboard update. Both still end the call and continue to Saturday morning. A regression checks the distinct subjects and unchanged destinations. Source commit: `a09496173acba42d14823241f439104442f08c96`; test commit: `e7a1a58518379d36e8eb61defd9bea1098440f0b`.
+
+The rest of the Friday family-call chain was checked for first-session/course continuity, route endings and speaker attribution. Nandini's course remains undecided; no enrolment or attendance is assumed. Amma's two branches retain separate conversations about her evening walk and the familiar guest room; Appa's call retains its distinct practical check-in. This is an editorial/source review, not a test or build result.
+
+## Chapter One final source checkpoint — 29 December 2026
+
+This addendum supersedes earlier Chapter One scene-count and route-word-count snapshots in this audit. The current runtime source contains 271 unique scenes and 404 literal `next` destinations, with no unresolved destinations, no source-graph orphans and no backward day/period transitions. All 271 scenes have speaker, text, background, day and period metadata.
+
+The current flag-aware route calculation reports 23,349 all-branch player-visible words, a 5,758-word shortest route, an 11,824-word longest route and 2,771,278,344,478,457,856,000 complete flag-valid routes. The route metric uses 1,928 memoized states. These are source-derived calculations, not measured playtime or CI results.
+
+The latest editorial corrections include the Monday coffee-first scene, bedroom staging for guest-room beats on Monday and Friday, bedroom staging for Sunday's upstairs rest, and living-room staging for the Sunday night close. Regression tests were added for these route and presentation details. The current source-level narration scan finds 209 Narration beats with no unquoted second-person or narrator-name violations; Romanised Kannada is present in direct dialogue on all seven days.
+
+Exact-head automated tests, TypeScript checking and production build remain unverified because no Actions run or combined status check is attached to the latest PR head. The branch also remains divergent from `main`; do not force integration while Chapter One/Two story acceptance is in progress. Dedicated visual classes for `arrival`, `market-street` and `meera-studio` remain a deferred post-story art/renderer integration dependency.
+
+## Chapter One missed-introduction correction — 29 December 2026
+
+The Friday garden route now has Ajji identify Ananya by name; the Saturday gathering arrival has Ajja identify Ananya, Meera and Devika as he points out their work. Sunday's optional visits to those three neighbours now require the corresponding `met-*` flag, so the “someone I know” route cannot invent a first meeting. Players who miss a principal introduction throughout Week One continue to receive the dedicated Week Two recovery event. Added regressions for the Friday and Saturday name introductions and Sunday visit gating.
+
+The updated source-derived metrics are 23,380 all-branch player-visible words, 5,758 words on the shortest flag-valid route, 11,855 on the longest and 2,771,105,551,496,626,176,000 complete flag-valid routes (1,928 memoized route states). These figures supersede the prior Chapter One metric addendum above. Exact-head automated tests, TypeScript and production build remain unverified.
+
+The latest stateful route-closure pass applies `enterFlags`, choice flag effects and both positive/negative choice gates. It reaches all 271 of 271 scene definitions, finds no unreachable scene, cycle or alternate dead-end terminal, and confirms that every complete valid route ends at `sunday-end`. This source-level traversal visits 1,928 memoized states; automated test execution is still pending.
+
+
+## Chapter One choice cadence, language and effect audit — 29 December 2026
+
+PR #371's user-directed editorial pass consolidates the two Tuesday Ananya follow-up menus into one shared menu and the three Sunday stay-home family-call prompts into one shared decision after the kitchen, radio or rest scene. Meera's question about disagreeing with a client is now answered in the client-work scene itself; the redundant option that previously led to a personal-print scene has been removed. The shared Sunday decision retains the four existing family-call memories. The current source inventory is 272 scenes, 76 choice beats and 213 options; the prior checkpoint was 271 scenes, 79 choice beats and 221 options.
+
+The choice-effect audit found no lost later-content effect: both Ananya introduction replies still set met-ananya and retain their +1/+2 familiarity distinction; Devika's folder-return routes still grant +2 familiarity with distinct trust-versus-respect outcomes; the three Saturday task choices still award their character-specific contribution flags and memories; both Tuesday tea outcomes still set visited-tea-stall; and Sunday neighbour visits remain gated by the corresponding met-* flags rather than re-awarding first-meeting flags. The Saturday tea-stall follow-up and other deferred callbacks remain explicitly reserved, not silently deleted from the design record. No save schema or persistence files changed.
+
+The language pass keeps English primary beside key Romanised Kannada instructions and questions, preserves the established Romanised spellings, and reduces source occurrences of the word without from 58 to 28 by replacing repetitive constructions with direct first-person narration. The remaining uses are retained where they express a precise action, boundary or contrast. These are source-level edits; exact-head tests, TypeScript, production build and GitHub Actions remain pending until verification runs on the resulting commit.
+
+
+## Verification correction — 29 December 2026
+
+The first exact-head Verify run after the editorial commit (run 3204 on 3e390327cf3d1c5532a298ab8e8a8b7d5f089865) executed the full test command: 907 tests, 901 passed and 6 failed. The failures were regressions in assertions that still expected the old Sunday home-call menus, the old Ananya speaker treatment, the old Meera client-work option count, and the old wording retained by two editorial rewrites. The source/test corrections are committed in 0e3621f2a9bdcfdce3f3fe83792d2394f0cda8ea. Type-check/build were skipped because story validation failed. Superseded by exact-head Verify run #3208, which passed all 907 tests, TypeScript checking and the production build.
+
+The current inventory assertion now checks 272 scenes and 76 choice-bearing beats. The runtime option total is 213, confirmed by the passing test inventory assertion. The language count is now 28 occurrences of the word without; two remaining uses were deliberately restored because they preserve a precise sentence meaning and an existing test contract.
+
+
+## Runtime inventory correction — 29 December 2026
+
+Verify run 3206 on 874025077530d62d623fc7fa8edeae34764cb83d executed 907 tests: 906 passed and one failed solely because the new inventory regression expected 197 options while the runtime object contains 213. The runtime inventory is 76 choice-bearing beats and 213 options. The earlier baseline is therefore 79 choice-bearing beats and 221 options (a reduction of three choice beats and eight options), with scene definitions increasing from 271 to 272 because of the shared Sunday at-home decision scene. The test expectation and this record are corrected; a fresh exact-head Verify run is required. Type-check/build were skipped on run 3206 because of the single assertion failure.
+
+
+The choice inventory regression now expects the runtime-verified 76 choice-bearing beats and 213 options. Exact-head verification on this correction is pending; do not mark the chapter complete until all tests, type-checking and production build pass on the same head.
+
+
+## Final exact-head verification — 29 December 2026
+
+Verify run #3208 on source/test head e5b23a251e671f90a97f16e7904b99f37f3f6bb7 completed successfully. The full suite reported 907 tests, 907 passed and 0 failed. The story/relationship validation step passed, followed by TypeScript checking and the production Vite build. Vite emitted a non-blocking warning that the main JavaScript chunk is approximately 996 kB after minification, above its 500 kB advisory threshold. The source inventory is 272 scenes, 76 choice-bearing beats and 213 options; the prior checkpoint was 271 scenes, 79 choice-bearing beats and 221 options. The source uses the word without 28 times, down from 58. No save schema or persistence code changed. PR #371 remains open and draft; it has not been merged or rebased.
 
 
 ## Chapter Two differential route update — 28 December 2026
