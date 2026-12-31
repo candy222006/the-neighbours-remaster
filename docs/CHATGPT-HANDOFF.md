@@ -15,6 +15,7 @@
 - PR #457/#458 complete outgoing and existing C2-72 incoming family-call lifecycle. PR #460 adds text-only profiles and save-local player feed updates. PR #461 fixes profile test loading. PR #462 verifies the existing invitation → My Plans → calendar → due-alert route and Camera boundary. PR #463 refreshes project handoffs.
 - Latest Phase 4 integrated verification: 1,219/1,219 automated tests and 46/46 desktop/narrow browser tests; Main Verify #53008109044 and Pages deploy #53008109109 passed after the docs handoff merge.
 - Phase 5 is now unblocked: computer and substantial games. Start with a source-backed audit and one bounded vertical slice; do not create empty shells or arbitrary mini-games.
+- First Phase 5 runtime slice is Townline: a computer social website that reuses the phone's existing save-backed resident feed, eight text-only profiles, likes, read markers, local player posts and local comments. It adds no duplicate social state, NPC delivery or automatic replies. Video playback and Last Stand career-record expansion remain deferred.
 
 ## Phase 5 priorities and constraints
 - The existing computer is a prototype: offline local browser, basic mailbox, Projects/Work and local productivity tools, plus Harbour Days, Last Stand and Tidebound Trail.
