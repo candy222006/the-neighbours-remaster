@@ -87,7 +87,7 @@ function buildText(flags: string[], residents: EligibleResident[]): string {
   out.push(p[14], p[15], p[16], p[17], p[18]);
   if (residents.length) {
     out.push(attended
-      ? p[20].split('\n')[0].replace(/^(?:- )?\*\*If Candy attended C2-28:\*\*\s*/, '')
+      ? p[20].split('\n')[0].replace(/^(?:- )?If Candy attended C2-28:\s*/, '')
       : 'I ask what they have noticed about the temporary arrangement since the trial began. The present resident or residents describe its current use without referring to a review I missed or claiming that a C2-28 outcome was selected.');
     out.push(p[21]);
     if (hasResident('ananya')) out.push(conditionalSentences(p[22], residents), p[23]);
