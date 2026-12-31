@@ -52,14 +52,7 @@ Existing title actions and IDs to preserve:
 - `title-settings-button`
 - `credits-button`
 
-The repository contains environment source artwork under `art-bible/`, including:
-- `bg01_grandparents_house_exterior.png`
-- `bg07_green_walking_path.png`
-- `bg08_town_square.png`
-- `bg09_market_street.png`
-- `bg10_lakeside.png`
-
-These are source/reference assets, not automatically approved optimized runtime files. Before using one in the menu, verify its art-bible approval/fit and create an optimized runtime export in `public/images/` through the established asset workflow. Do not link multi-megabyte art-bible source files directly from the runtime. Do not generate or invent replacement character/environment artwork in this slice.
+The current repository tree audit (1 January 2027) found no environment PNG/JPG/WebP source files under `art-bible/`; it contains character references and `art-bible/environment-reference/grandparents-house-title-candidate.svg`. The previously listed files (`bg01_grandparents_house_exterior.png`, `bg07_green_walking_path.png`, `bg08_town_square.png`, `bg09_market_street.png`, `bg10_lakeside.png`) are not present in the current tree and must be treated as stale references unless recovered and verified. Existing `public/assets/animated/coastal-title.svg` and `coastal-loading.svg` are the current title/loading artwork. Do not create runtime references to missing files. See `docs/FREE-ASSET-CURATION-FIRST-PASS.md` for the current library-first shortlist and proof-of-concept constraints.
 
 ## 5. First implementation slice
 
