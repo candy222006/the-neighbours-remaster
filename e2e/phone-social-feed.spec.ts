@@ -130,7 +130,7 @@ test('visible feed authors open text-only profiles and the player can save a loc
   await expect(ownPost).not.toContainText('NEIGHBOUR COMMENTS');
   await expect(ownPost).not.toContainText('REPLY');
 
-  await activate(page.locator('#phone-feed-posts').getByRole('button', { name: 'You' }));
+  await activate(page.locator('#phone-feed-posts').getByRole('button', { name: 'You', exact: true }));
   await expect(page.locator('#phone-feed-posts')).toContainText('Your updates, saved only in this save.');
   await expect(page.locator('#phone-feed-posts')).toContainText('The lane is quieter after the rain.');
   await activate(page.locator('#phone-feed-posts').getByRole('button', { name: 'DELETE POST' }));
