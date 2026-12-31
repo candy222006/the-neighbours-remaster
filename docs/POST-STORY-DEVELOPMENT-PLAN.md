@@ -1,6 +1,6 @@
 # THE NEIGHBOURS — Post-Story Development and Delivery Plan
 
-**Revision:** 1.0 — 31 December 2026  
+**Revision:** 1.1 — 31 December 2026  
 **Repository baseline:** `b699041f43200177f1e6544c6f8d0091356c9601`  
 **Creative director:** Candy  
 **Creative, narrative and environment-art owner:** Avi  
@@ -258,7 +258,7 @@ A feature is not complete because a screen, button, data type, placeholder or au
 
 1. **Avi:** record the player-value audit and correct product/phase status. Do not touch story files or held artwork.
 2. **Mira:** pause the Last Stand career-record proposal. Refresh main and PR #257; produce a revised Phase 4 acceptance matrix based on actual phone player-facing loops, not only source/test presence.
-3. **Avi:** author the NPC message/post/call content required by the agreed phone loops and review technical requirements through PR #257. Candy does not need to relay routine messages.
+3. **Avi:** author the NPC message/post/call content required by the agreed phone loops and review technical requirements through PR #257. Candy does not need to relay routine messages. The first research-backed text-only candidate pack is now in `docs/PHASE-4-AUTHORED-PHONE-CONTENT-PACK-01.md`, supported by `docs/research/PHASE-4-AUTHORED-PHONE-CONTENT.md`.
 4. **Mira:** implement the smallest coherent Phase 4 vertical slices after task-specific research. Prioritise real message delivery/response, the social feed loop and calls; integrate calendar/plan outcomes and tests.
 5. **Avi:** review each exact PR head and player-facing acceptance evidence. Do not accept a feature solely because source-wiring tests pass.
 6. **Mira:** after Phase 4 acceptance, start Phase 5 with a fresh current-main audit and task-specific research. Prioritise the social/video web ecosystem and substantive computer workflows; do not automatically resume Last Stand career stats.
@@ -286,3 +286,13 @@ A feature is not complete because a screen, button, data type, placeholder or au
 | 31 Dec 2026 | Research-led development is mandatory before every substantial task. Initial Phase 4 phone-ecosystem research is documented separately. | Read RESEARCH-LED-DEVELOPMENT-PROTOCOL.md; attach a task-specific brief to each feature PR before coding. |
 
 | 31 Dec 2026 | Candy's product-value review reopened Phase 4 and deferred the Last Stand career-record slice. The earlier no-code acceptance tested a narrow technical matrix, not a complete phone experience. | See [Phone and Computer — Player-Value Audit](DEVICE-ECOSYSTEM-PLAYER-VALUE-AUDIT-2026-12-31.md). Rebuild Phase 4 acceptance around real messaging/social/call loops; Phase 5 is queued. |
+| 31 Dec 2026 | Mira's direct handoff was refreshed in PR #257 to point to the merged research protocol, Phase 4 phone research and #436 player-value audit. Avi began a text-only authored phone-content pack and task-specific research brief. | See [Authored Phone Content Pack 01](PHASE-4-AUTHORED-PHONE-CONTENT-PACK-01.md) and [Authored Phone Content Research](research/PHASE-4-AUTHORED-PHONE-CONTENT.md). These are candidate authored materials, not runtime integration. |
+
+
+## 12. Current execution update — 31 December 2026
+
+- Current main after PR #436: `481322f303010060792f3b3976bda799692d2ee2`. Post-merge Verify #52953783481 / run #4508 and Pages deployment #52953783472 / deploy #44 passed.
+- Mira's immediate work is the revised Phase 4 player-facing acceptance matrix on current main. Her direct PR #257 handoff now explicitly links the merged research-first protocol, `docs/research/PHASE-4-PHONE-ECOSYSTEM.md` and the #436 player-value audit. Do not assume she has acknowledged or completed it until a response is recorded.
+- Avi has begun a bounded, text-only candidate content pack for existing characters and existing story callbacks. The task-specific research and content are in `docs/research/PHASE-4-AUTHORED-PHONE-CONTENT.md` and `docs/PHASE-4-AUTHORED-PHONE-CONTENT-PACK-01.md`. These are authored proposals, not runtime-integrated content.
+- The first candidate pack deliberately avoids new chapter beats, major choices, characters, schedules, jobs, locations, held artwork and audio. Mira must map every candidate to verified current-main IDs and prerequisites before implementation.
+- Phase 4 remains active/reopened; Phase 5 remains queued; Last Stand career records remain deferred.
