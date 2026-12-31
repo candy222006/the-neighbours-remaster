@@ -96,3 +96,62 @@ Approval is explicit and separate from technical readiness. Do not place review-
 - The first grandparents' house title illustration is stored as an Art Bible review candidate at `art-bible/environment-reference/grandparents-house-title-candidate.svg`.
 - It is not approved, is not part of the runtime asset manifest and must not be treated as final architectural canon.
 - The title-screen layout work uses the existing coastal title artwork until an environment candidate is reviewed and approved. A final cinematic menu background still requires a higher-fidelity environment asset aligned with the approved grandparents' home design.
+
+
+## 9. Library-first production policy — 1 January 2027
+
+Candy approved changing the default production method to **library-first**. Search suitable free libraries before commissioning, generating or hand-authoring each environment prop. This is a production-efficiency decision, not blanket approval to import arbitrary packs.
+
+### 9.1 Source roles and best-fit use
+
+| Source | Best-fit role | Use in this 2D project |
+|---|---|---|
+| Kenney — https://kenney.nl/assets | Game-ready 2D/3D props, UI, icons and modular environment pieces | First stop for generic props, interface ornaments, vegetation/building pieces where the visual style fits. Check the specific pack's licence/readme and source files. |
+| OpenGameArt — https://opengameart.org/ | Community-made 2D backgrounds, sprites, tilesets, props and audio | First stop for directly usable 2D artwork. Check the individual asset's licence, attribution, share-alike and commercial-use conditions; licences vary by upload. |
+| ambientCG — https://ambientcg.com/ | PBR materials and surface textures | Use as source material for walls, timber, stone, floors, roads and terrain. It is not a ready-made illustrated background; convert through a consistent 2D rendering/compositing workflow. |
+| Poly Haven — https://polyhaven.com/ | 3D models, materials and HDRIs | Use selectively for generic models, vegetation, furniture, rocks and lighting references; render/composite into the established 2D look. Avoid exposing raw photorealistic 3D beside painterly characters. |
+
+The source roles above are production guidance, not a claim that every item on a site shares the same terms. Re-check the exact item page, bundled licence/readme and current terms when acquiring each file. Prefer CC0 or clearly permissive assets when quality permits. Preserve required attribution and notices.
+
+### 9.2 Asset selection rules
+
+Before downloading or adapting an item, record:
+- exact asset title and direct item/download page (not only the library homepage);
+- creator/uploader and source site;
+- licence name/version and the actual licence text or bundled readme;
+- attribution, modification, redistribution, share-alike and commercial-use obligations;
+- date checked and a local copy/hash of the source licence/readme where practical;
+- intended location/use, dimensions, format, dependencies and any restrictions.
+
+Reject assets when provenance or rights are unclear, when redistribution in a downloadable game is prohibited, when attribution cannot be met, or when the visual style cannot be reconciled without excessive rework. Do not assume “free download” means free commercial redistribution.
+
+### 9.3 Cohesion pipeline
+
+1. **Search before making:** search the four approved discovery libraries for each required generic asset category.
+2. **Curate, don't dump:** shortlist only a few candidates per need; inspect the actual files at target resolution.
+3. **Style-match:** compare line quality, perspective, lighting, saturation, scale and material response against the Art Bible and approved character references.
+4. **Unify:** use a consistent palette, camera/perspective, light direction, contrast, colour grade, shadow treatment and edge/detail level. For 3D/PBR sources, render to 2D plates or extract material/prop layers before integration.
+5. **Compose:** assemble a coherent scene with foreground/midground/background depth and clear navigation/readability. Avoid visible seams, repeated props and obvious pack collisions.
+6. **Optimise:** create suitable landscape crops and responsive framing; compress textures/images and avoid unnecessarily large runtime payloads.
+7. **Review:** keep the assembled result outside runtime until Candy approves the visual candidate.
+8. **Integrate:** only rights-checked and approved assets may be copied into runtime paths and registered in the asset manifest; then run asset validation and relevant visual/browser checks.
+
+### 9.4 First proof of concept
+
+Build one small, representative **grandparents' house exterior/title-screen environment study** before sourcing a large catalogue:
+- use only canon-supported house/property details from the world bible and the dedicated house audit;
+- search free libraries for generic foliage, ground, fence/gate, exterior props and material textures only where those features are actually established by canon;
+- do not invent a gate, roof profile, facade, property orientation, floor plan or other unresolved architecture to accommodate a downloaded asset;
+- make the composition landscape-first and check 16:9 plus wider/narrower phone-landscape crops, safe areas and negative space for the logo/menu;
+- keep character placement optional and use only approved character art;
+- present the assembled study as a review candidate, not a finished/approved background.
+
+If a library cannot supply a canon-compatible signature element, leave that element for later custom artwork rather than forcing a poor match. This keeps custom work focused on the few elements that make the setting distinctive.
+
+### 9.5 Scope and approval boundary
+
+- Library-first applies to generic environment props, materials, UI decoration and map symbols across the project.
+- It does not authorise copying another game's distinctive art, interface, logos or compositions.
+- It does not authorise unreviewed asset-pack imports, bulk downloads or adding unapproved files to runtime `public/`.
+- Signature environments, story-specific objects, named-character imagery and any major composition remain subject to Candy's visual approval.
+- No paid subscriptions or fixed free-tier quotas are assumed.
