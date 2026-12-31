@@ -414,7 +414,7 @@ function getPhoneAppIndicatorCounts(): { messages: number; private: number; feed
   const privateThreads = phoneThreads.filter(thread => state.flags.includes(thread.requiresFlag) && !state.flags.includes('phone-thread-read:' + thread.id)).length;
   const authoredPrivateMessages = AUTHORED_PHONE_CONVERSATIONS.filter(conversation => isAuthoredPhoneConversationUnread(conversation, state.flags)).length;
   const legacyPosts = neighbourhoodPosts.filter(post => state.flags.includes(post.requiresFlag) && !state.flags.includes('phone-feed-seen:' + post.id)).length;
-  const authoredPosts = getPublishedSocialFeedPosts(state.flags, state.relationships).filter(post => !state.flags.includes('phone-feed-seen:' + post.id)).length;
+  const authoredPosts = getPublishedSocialFeedPosts(state.flags).filter(post => !state.flags.includes('phone-feed-seen:' + post.id)).length;
   const posts = legacyPosts + authoredPosts;
   const familyCheckIns = getFamilyCheckIns(getObjectiveDayIndex()).filter(message => !state.readMessages.includes(message.id)).length;
   const reminders = getDuePhoneReminders(state.flags, getObjectiveDayIndex(), currentPhoneReminderPeriod()).length;
@@ -1176,7 +1176,7 @@ function renderNeighbourhoodFeed(): void {
   const container = $('#phone-feed-posts');
   container.innerHTML = '';
   const available = neighbourhoodPosts.filter(post => state.flags.includes(post.requiresFlag));
-  const authoredAvailable = getPublishedSocialFeedPosts(state.flags, state.relationships);
+  const authoredAvailable = getPublishedSocialFeedPosts(state.flags);
 
   let markedSeen = false;
   const postsToMarkSeen = selectedPhoneTarget?.tab === 'feed'
@@ -1766,7 +1766,7 @@ function renderPhoneNotifications(): void {
       notifications.push({ title: 'New neighbourhood post · ' + post.author, detail: post.body, tab: 'feed', targetId: post.id });
     }
   }
-  const authoredFeedPosts = getPublishedSocialFeedPosts(state.flags, state.relationships);
+  const authoredFeedPosts = getPublishedSocialFeedPosts(state.flags);
   for (const post of authoredFeedPosts) {
     if (state.flags.includes('phone-feed-seen:' + post.id)) continue;
     const stamp = getSocialFeedPublicationStamp(state.flags, post.id);
