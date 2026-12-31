@@ -585,7 +585,7 @@ function renderPhone(): void {
     footer.textContent = 'OFFLINE GAMES · YOUR PROGRESS STAYS IN THIS SAVE SLOT';
     renderPhoneGames($('#phone-games-content'));
   } else if (activePhoneTab === 'messages') {
-    footer.textContent = 'GROUP MESSAGES · YOUR SENT NOTES STAY IN THIS THREAD';
+    footer.textContent = 'GROUP MESSAGES · YOUR SAVED NOTES STAY IN THIS THREAD';
     const messages = $('#phone-messages');
     messages.innerHTML = '';
     const available = unlockedPhoneMessages();
@@ -615,7 +615,7 @@ function renderPhone(): void {
       if (playerMessages.length) {
         const sentHeading = document.createElement('p');
         sentHeading.className = 'phone-sent-heading';
-        sentHeading.textContent = 'YOUR SENT MESSAGES';
+        sentHeading.textContent = 'YOUR SAVED NOTES';
         messages.append(sentHeading);
       }
       for (const message of playerMessages) {
@@ -627,7 +627,7 @@ function renderPhone(): void {
         const sender = document.createElement('strong');
         sender.textContent = 'You';
         const day = document.createElement('span');
-        day.textContent = WORLD_DAYS[message.dayIndex % WORLD_DAYS.length] + ' · ' + message.period;
+        day.textContent = WORLD_DAYS[message.dayIndex % WORLD_DAYS.length] + ' · ' + message.period + ' · LOCAL NOTE';
         meta.append(sender, day);
         const body = document.createElement('p');
         body.className = 'phone-message-body';
@@ -649,7 +649,7 @@ function renderPhone(): void {
     const groupJoined = state.flags.includes('joined-lane-group');
     const note = $('#phone-message-composer-note');
     note.textContent = groupJoined
-      ? 'Your message is saved with this game slot. Neighbours reply only when a story message arrives; sending a note does not create an automatic reply.'
+      ? 'Your text is saved as a local note in this game slot. It is not delivered to neighbours and does not create an automatic reply.'
       : 'Join the Lane Residents group through the story before sending a message here.';
     draft.disabled = !groupJoined;
     const updateDraftState = (): void => {
@@ -667,13 +667,13 @@ function renderPhone(): void {
         return;
       }
       state.flags = result.flags;
-      state.history.push('Phone — sent a message to the Lane Residents group.');
-      recordJournalEntry('people', 'Message to Lane Residents', result.message.body);
+      state.history.push('Phone — saved a local note in the Lane Residents group.');
+      recordJournalEntry('people', 'Note to Lane Residents', result.message.body);
       draft.value = '';
       updateDraftState();
       save(true);
       renderPhone();
-      toast('Message sent to the Lane Residents group.');
+      toast('Note saved in the Lane Residents group.');
     };
   } else if (activePhoneTab === 'private') {
     footer.textContent = 'PRIVATE CONVERSATIONS · YOUR REPLIES ARE REMEMBERED';
@@ -941,7 +941,7 @@ function renderFamilyPhoneThreads(container: HTMLElement): void {
   }
 }
 
-function appendPlayerPhoneMessages(parent: HTMLElement, recipientId: string, headingText = 'YOUR SENT MESSAGES'): void {
+function appendPlayerPhoneMessages(parent: HTMLElement, recipientId: string, headingText = 'YOUR SAVED NOTES'): void {
   const messages = getPlayerPhoneMessages(state.flags, recipientId);
   if (!messages.length) return;
   const heading = document.createElement('p');
@@ -952,7 +952,7 @@ function appendPlayerPhoneMessages(parent: HTMLElement, recipientId: string, hea
     const bubble = document.createElement('article');
     bubble.className = 'phone-player-message-bubble';
     const meta = document.createElement('small');
-    meta.textContent = 'YOU · ' + WORLD_DAYS[message.dayIndex % WORLD_DAYS.length] + ' · ' + message.period;
+    meta.textContent = 'YOU · ' + WORLD_DAYS[message.dayIndex % WORLD_DAYS.length] + ' · ' + message.period + ' · LOCAL NOTE';
     const body = document.createElement('p');
     body.textContent = message.body;
     bubble.append(meta, body);
@@ -964,26 +964,26 @@ function appendPlayerPhoneComposer(parent: HTMLElement, recipientId: string, rec
   const form = document.createElement('form');
   form.className = 'phone-player-message-composer';
   const label = document.createElement('label');
-  label.textContent = mode === 'comment' ? 'Add a comment' : 'Write to ' + recipientName;
+  label.textContent = mode === 'comment' ? 'Add a comment' : 'Save a private note for ' + recipientName;
   const draft = document.createElement('textarea');
   draft.id = 'phone-private-message-' + recipientId;
   label.htmlFor = draft.id;
   draft.rows = 2;
   draft.maxLength = PLAYER_PHONE_MESSAGE_MAX_LENGTH;
-  draft.placeholder = mode === 'comment' ? 'Write a comment…' : 'Write a private message…';
+  draft.placeholder = mode === 'comment' ? 'Write a comment…' : 'Write a private note…';
   const actions = document.createElement('div');
   actions.className = 'phone-message-composer-actions';
   const count = document.createElement('small');
   count.textContent = '0 / ' + PLAYER_PHONE_MESSAGE_MAX_LENGTH;
   const send = document.createElement('button');
   send.type = 'submit';
-  send.textContent = 'SEND MESSAGE';
+  send.textContent = mode === 'comment' ? 'POST COMMENT' : 'SAVE NOTE';
   send.disabled = true;
   actions.append(count, send);
   const note = document.createElement('p');
   note.id = 'phone-private-message-note-' + recipientId;
   note.className = 'phone-message-composer-note';
-  note.textContent = mode === 'comment' ? 'Saved with this game slot. Comments do not create automatic replies or relationship changes.' : 'Saved with this game slot. This note does not create an automatic reply or story effect.';
+  note.textContent = mode === 'comment' ? 'Saved with this game slot. Comments do not create automatic replies or relationship changes.' : 'Saved only in this game slot. It is not delivered to the recipient and does not create a reply or story effect.';
   draft.setAttribute('aria-describedby', note.id);
   const update = (): void => {
     count.textContent = draft.value.length + ' / ' + PLAYER_PHONE_MESSAGE_MAX_LENGTH;
@@ -1000,11 +1000,11 @@ function appendPlayerPhoneComposer(parent: HTMLElement, recipientId: string, rec
     state.flags = result.flags;
     state.history.push(mode === 'comment'
       ? 'Neighbourhood feed — commented on ' + recipientName + '’s post.'
-      : 'Phone — sent a private message to ' + recipientName + '.');
-    recordJournalEntry('people', mode === 'comment' ? 'Comment on ' + recipientName + '’s post' : 'Message to ' + recipientName, result.message.body);
+      : 'Phone — saved a private note for ' + recipientName + '.');
+    recordJournalEntry('people', mode === 'comment' ? 'Comment on ' + recipientName + '’s post' : 'Private note for ' + recipientName, result.message.body);
     save(true);
     renderPhone();
-    toast(mode === 'comment' ? 'Comment saved on the post.' : 'Message sent to ' + recipientName + '.');
+    toast(mode === 'comment' ? 'Comment saved on the post.' : 'Private note saved for ' + recipientName + '.');
   };
   form.append(label, draft, actions, note);
   parent.append(form);
