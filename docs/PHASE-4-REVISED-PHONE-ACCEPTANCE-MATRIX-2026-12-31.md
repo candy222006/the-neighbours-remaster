@@ -23,7 +23,7 @@ This matrix reconciles the current integrated build with the completed implement
 - **PR #438 — Meera contextual messaging:** merged as `2990417cdc1367c78a88f411d5c0603b50d8a660`; exact-head Verify #52964321079 passed, 1,179 Node tests and 8/8 Playwright cases.
 - **PR #448 — social feed:** open, ready, unmerged; head `e686e5c786378f0cd334dcb4287b894a019d1870`; Verify #52975167870 passed, 1,190 Node tests and 18/18 Playwright cases.
 - **PR #450 — Ananya contextual messaging:** open, ready, unmerged; head `a93166e336a5cf2abb36a0f46a2e15d79bb7f926`; Verify #52973930785 passed, 1,183 Node tests and 18/18 Playwright cases.
-- **PR #452 — player-originated messaging research:** open, ready, unmerged; head `32e282464a87b7cbea9804d4d636287f36021bb6`; Verify #52975369859 passed, 1,179 Node tests and 8/8 Playwright cases. It recommends an authored intent with a deterministic later in-game response, preserving the local outbox as local notes.
+- **PR #452 — player-originated messaging research + Meera content pack:** open, ready, unmerged; head `081c764a1d84f07c2ae650dedebd06bbb1f2db9b`; exact PR Verify #52975988579 passed, 1,179 Node tests and 8/8 Playwright cases. The companion pack proposes a multi-turn C2-47 Meera conversation with two opening intents, branch-specific second responses and delayed final acknowledgements. It is authored content only, not runtime-integrated.
 - The browser runs include desktop Chromium and narrow/touch viewport emulation. They are not physical handset acceptance.
 
 ## 3. Product acceptance criteria
