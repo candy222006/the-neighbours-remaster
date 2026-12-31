@@ -24,13 +24,13 @@
 - Asset-upload hold remains active. No audio before Phase 8; no Xexy runtime/media while assets are held. Android packaging/device acceptance remains final.
 
 ## Active implementation PR
-- PR [#454 — delayed player-originated Meera messaging](https://github.com/candy222006/the-neighbours-remaster/pull/454), branch `avi/phase4-player-originated-meera-messaging-2026-12-31`, open and unmerged. The PR body records the current head SHA and latest exact-head verification.
-- Last fully verified implementation head: `dc7ba6bc6023f6752c4d96f060643c058499abc8`. Exact-head Verify [#52981126808](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52981126808) passed: 1,204/1,204 Node tests and 32/32 Playwright cases, plus TypeScript, production build and production-bundle checks.
+- PR [#454 — delayed player-originated Meera messaging](https://github.com/candy222006/the-neighbours-remaster/pull/454), branch `avi/phase4-player-originated-meera-messaging-2026-12-31`, ready for review and unmerged. The PR body records the current head SHA and latest exact-head verification.
+- Implementation head `dc7ba6bc6023f6752c4d96f060643c058499abc8` passed exact-head Verify [#52981126808](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52981126808): 1,204/1,204 Node tests and 32/32 Playwright cases, plus TypeScript, production build and production-bundle checks. The later handoff-only refresh also passed exact-head Build [#52981597384](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52981597384); the PR body carries the latest head/check.
 - Adds a separate `phone-player-originated:v1:` save-flag transcript; exact existing C2-47 gates; two opening intents; branch-specific second choices; replies at the next stored existing Meera `around` window; per-message unread state and exact Alerts links.
 - The old arbitrary-text composer is explicitly a saved local note/comment. No journal, relationship, social-memory or story-event effect; no new schedule, dependency or save-schema version.
 - The browser result is desktop and narrow-phone viewport emulation, not a physical handset test.
 
 ## Next action
-- Finish the documentation-only handoff refresh on PR #454, verify the new exact PR head, then mark the PR ready for review. Do not merge without Candy's explicit approval.
+- PR #454 is ready for review and remains unmerged. Wait for Candy's explicit merge approval; do not merge independently.
 - After approval and integration, continue Phase 4's remaining phone gaps; do not start Phase 5 until Phase 4 acceptance.
 - Human timed playthrough and separate Kannada-fluency review remain waived blockers, but are not claimed as performed. No APK, physical handset test or full campaign playthrough is claimed.
