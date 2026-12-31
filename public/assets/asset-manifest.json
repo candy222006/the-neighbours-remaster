@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "assets": [
     {
-      "path": "art-bible/characters/meera.png",
+      "path": "art-bible/characters/ananya.png",
       "format": "png",
-      "bytes": 2124688
+      "bytes": 2260084
     },
     {
       "path": "art-bible/characters/devika.png",
@@ -12,9 +12,9 @@
       "bytes": 2395067
     },
     {
-      "path": "art-bible/characters/ananya.png",
+      "path": "art-bible/characters/meera.png",
       "format": "png",
-      "bytes": 2260084
+      "bytes": 2124688
     },
     {
       "path": "public/assets/animated/coastal-loading.svg",
