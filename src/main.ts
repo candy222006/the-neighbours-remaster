@@ -62,7 +62,7 @@ import { getOutdoorActivityEvent } from './world/outdoor-activity-loop';
 import { getTownSquareActivityEvent } from './world/town-square-activity-loop';
 import { getLakesideActivityEvent } from './world/lakeside-activity-loop';
 import { getLaneActivityEvent } from './world/lane-activity-loop';
-import { getOutdoorObservation, getOutdoorObservationFlag, hasOutdoorObservation, recordOutdoorObservation } from './world/outdoor-interactions';
+import { getOutdoorObservation, getOutdoorObservationFlag, hasOutdoorObservation, recordOutdoorObservation, retainOutdoorObservationFlags } from './world/outdoor-interactions';
 import { getPeriodsUntilMorning } from './world/sleep';
 import { getRoomNavigationOptions, resolveRoomNavigation } from './world/room-navigation';
 import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWardrobeState, WARDROBE_OUTFITS, type WardrobeState } from './world/wardrobe';
@@ -2894,6 +2894,7 @@ function restoreSave(raw: string): boolean {
     const restoredFlagsWithTeaStallStock = retainTeaStallStockFlags(rawFlags, restoredFlagsWithRaviStoreStock, restoredWorld.dayIndex);
     const restoredFlagsWithPlayerMessages = retainPlayerPhoneMessageFlags(rawFlags, restoredFlagsWithTeaStallStock);
     const restoredFlagsWithPublicPlaceVisits = retainPublicPlaceVisitFlags(rawFlags, restoredFlagsWithPlayerMessages, restoredWorld.dayIndex);
+    const restoredFlagsWithOutdoorObservations = retainOutdoorObservationFlags(rawFlags, restoredFlagsWithPublicPlaceVisits);
     state = {
       version: 12,
       mode: candidate.mode === 'free-roam' ? 'free-roam' : 'story',
@@ -2956,7 +2957,7 @@ function restoreSave(raw: string): boolean {
         ajja: memoriesFor('ajja'),
         ajji: memoriesFor('ajji')
       },
-      flags: restoredFlagsWithPublicPlaceVisits,
+      flags: restoredFlagsWithOutdoorObservations,
       neighbourHomeVisitNumbers: normalizeNeighbourHomeVisitNumbers(candidate.neighbourHomeVisitNumbers, restoredFlagsWithTeaStallStock)
     };
     const savedVisit = state.mode === 'free-roam' && restoredWorld.started
