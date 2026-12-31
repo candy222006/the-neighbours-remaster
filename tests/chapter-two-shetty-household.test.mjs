@@ -61,7 +61,7 @@ test('Deepa’s Chapter Two scene is available at her real morning home schedule
   assert.equal(event.id, 'c2-deepa-shade');
   assert.equal(event.character, 'deepa-shetty');
   assert.equal(event.choices.length, 3);
-  assert.match(event.text, /[\u0C80-\u0CFF]/);
+  assert.match(event.text, /Bisilu jaasti aagutte/);
   const people = world.peopleAt('MONDAY', 'MORNING', 'shetty-home', [], 7);
   assert.ok(people.some(person => person.id === 'deepa-shetty' && person.status === 'around'));
 
@@ -100,7 +100,7 @@ test('Kiran’s repair conversation follows his Monday/Wednesday/Friday evening 
   assert.equal(event.id, 'c2-kiran-repair');
   assert.equal(event.character, 'kiran-shetty');
   assert.equal(event.choices.length, 3);
-  assert.match(event.text, /[\u0C80-\u0CFF]/);
+  assert.match(event.text, /Adu bere vishaya/);
 
   for (const day of ['MONDAY', 'WEDNESDAY', 'FRIDAY']) {
     const people = world.peopleAt(day, 'EVENING', 'shetty-home', [], 7);
