@@ -609,8 +609,8 @@ PR #307, [Prevent daily place navigation into closed businesses](https://github.
 
 **Goal:** integrate the user's approved art as a coherent visual production pipeline, not as a collection of static slideshow images.
 
-- [ ] Resume asset work only when the user confirms the upload batch is complete and the asset hold is lifted.
-- [ ] Catalogue approved assets by character, location, background, pose, expression, outfit and intended use.
+- [x] Resume asset work: Candy lifted the asset-upload hold on 31 Dec 2026; currently supplied visual inputs are character references only. Follow `docs/ART-ASSET-PRODUCTION-PLAN.md` and audit existing art before producing new assets.
+- [ ] Audit and catalogue existing references/candidates by character, location, background, pose, expression, outfit and intended use; keep candidate and approved statuses distinct.
 - [ ] Validate character identity consistency, scale, camera perspective and scene continuity against approved references.
 - [ ] Establish reusable character presentation with expression, pose, outfit and scene-state selection.
 - [ ] Use layered environments, foreground elements, parallax and ambient motion where the supplied artwork supports them.
@@ -643,7 +643,7 @@ PR #307, [Prevent daily place navigation into closed businesses](https://github.
 6. Keep the project offline-capable and asset-agnostic until approved assets are ready.
 7. Finish a coherent vertical slice, test it, then expand it. Prefer a few rich systems over many hollow menus.
 8. Android packaging is explicitly last; do not build an APK during the current game-development phases.
-9. Preserve user-uploaded assets and honour the upload hold.
+9. Preserve user-uploaded assets and maintain explicit provenance/approval records; generated or sourced candidates require user approval before runtime integration.
 
 
 ### Everyday character interaction
@@ -659,3 +659,12 @@ PR #307, [Prevent daily place navigation into closed businesses](https://github.
 - [ ] Add outcome-matrix tests for every major arc, including low, mixed and high relationship states, and verify that each state reaches a complete authored ending.
 
 Design acceptance: a normal single playthrough should expose the complete substantial story. Different choices should create different relationship histories and scene texture, not force the player to replay the game to meet its characters.
+
+
+### Asset production — 1 January 2027
+- [x] Asset-upload hold lifted by Candy on 31 Dec 2026; character reference images are the only currently supplied visual inputs.
+- [ ] Audit repository Art Bible, existing character references, older environment concepts and runtime manifest.
+- [ ] Create a location-by-location environment gap inventory, preserving environment-first priority and beginning with the grandparents' house and connected spaces.
+- [ ] Use selective no-cost generation and individually rights-checked free assets; no paid subscription or fixed free quota is assumed.
+- [ ] Keep all new candidates review-only until Candy approves them; only approved, optimised assets may enter runtime `public/`.
+- [ ] Defer expanded character/social-photo production until the environment foundation is coherent; keep video as a separate tool/rights workstream.
