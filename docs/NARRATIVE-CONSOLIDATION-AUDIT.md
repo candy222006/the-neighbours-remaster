@@ -2326,3 +2326,11 @@ The final cross-chapter pass found that C2-43's phrase 'not an existing rota' co
 ## Public-place meeting-state matrix alignment — 30 December 2026
 
 A follow-up audit found that the earlier public-place summary still described Nikhil's introduction as depending on `visited-cafe` and Sahana's introduction as depending on `visited-pharmacy`. Those are location-discovery flags, not reliable proof of a conversation. The route matrix now matches the screenplay and current conversation-state contract: Nikhil uses `cafe-talked-to-nikhil`; Sahana always introduces herself because the current game has no separate Sahana conversation handler or meeting flag. Added regression assertions that guard the matrix against both stale statements. No screenplay, runtime, route, flag, schedule, choice or selected-path word count changed.
+
+## Current owner decision — acceptance gates updated (31 December 2026)
+
+The project owner has explicitly waived the human timed story-only playthrough and the separate fluent-Kannada sign-off as Chapter Two acceptance requirements. These are **not outstanding blockers** and must not be used to hold Chapter Two completion or the next project step.
+
+The accepted basis for Chapter Two story review is the source-level continuity/route audit and automated validation. The exact documentation-head Verify run [#52930456658](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52930456658) passed; the preceding source/test checkpoint passed **765/765 tests**, story/relationship validation, TypeScript checks and the Vite production build.
+
+This waiver does not convert unperformed manual checks into completed tests. Do not claim a measured 5–6-hour playtime, human playthrough, native-speaker Kannada review, Android-device test, deployment or APK readiness. Preserve those distinctions in future status reports.
