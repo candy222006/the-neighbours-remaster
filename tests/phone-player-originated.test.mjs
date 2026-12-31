@@ -42,7 +42,7 @@ test('opening send is immediate, one-time and schedules the first reply strictly
   assert.equal(state.stage, 'waiting-first-reply');
   assert.deepEqual(state.firstReplyDue, { dayIndex: 2, periodIndex: 0 });
   assert.equal(state.messages.length, 1);
-  assert.equal(state.messages[0].body, 'Did the rest of the selection feel easier after you stepped away?');
+  assert.equal(state.messages[0].body, 'Did the rest of the selection feel easier after you stepped away from it?');
   assert.equal(state.messages[0].delivery, 'sent');
   assert.equal(module.startMeeraPlayerConversation(started, 'leave-print-open', 0, 0, dueResolver), null);
   assert.equal(module.startMeeraPlayerConversation(prerequisites, 'unknown', 0, 0, dueResolver), null);

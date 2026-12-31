@@ -13,6 +13,10 @@
 - PR #447 (Arjun call content) remains open/unmerged and is not runtime-integrated.
 - Chapters One and Two remain integrated. Phase 0–3 accepted complete. Phase 4 phone ecosystem active/reopened; Phase 5 computer/games queued.
 
+## Continuity reminders
+- Nikhil's introduction uses the existing `cafe-talked-to-nikhil` conversation flag, not `visited-cafe`; café discovery alone does not mean Candy has met him.
+- There is no separate Sahana conversation handler or meeting flag, so she always introduces herself; location discovery does not imply they have met.
+
 ## Phase 4 — current facts
 - The legacy free-text group/private composer stores local notes only; it does not deliver NPC replies.
 - Ananya C2-46 is integrated. The social feed includes the eight-post vertical slice in addition to the original posts, with gated comments/replies and persistent publication/read/like state. This is not a complete social platform.

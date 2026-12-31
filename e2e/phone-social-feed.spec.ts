@@ -76,7 +76,7 @@ test('player comments attach to the authored post without creating an NPC reply'
   const post = page.locator('[data-phone-target="ananya-room-principle-01"]');
   const composer = post.locator('form.phone-player-message-composer');
   await composer.locator('textarea').fill('One thoughtful change can make a room feel easier.');
-  await activate(composer.getByRole('button', { name: 'SEND MESSAGE' }));
+  await activate(composer.getByRole('button', { name: 'POST COMMENT' }));
 
   await expect(post).toContainText('YOUR COMMENTS');
   await expect(post).toContainText('One thoughtful change can make a room feel easier.');

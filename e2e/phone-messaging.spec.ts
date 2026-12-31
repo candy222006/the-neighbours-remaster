@@ -109,7 +109,7 @@ test('the exact unread message alert opens the Meera conversation on a narrow ph
 
 
 async function moveSandboxClockAndReopenPhone(page: Page, dayIndex: number, periodIndex: number): Promise<void> {
-  await activate(page.locator('#phone-modal [data-close="phone-modal"]'));
+  await activate(page.locator('#phone-modal button[aria-label="Close phone"]'));
   const drawer = page.locator('#neighbours-dev-drawer');
   await drawer.evaluate(element => { (element as HTMLElement).hidden = false; });
   await page.locator('#dev-day').fill(String(dayIndex));
@@ -134,18 +134,18 @@ test('Meera player-originated message waits for her next around window and compl
   const conversation = page.locator('[data-phone-target="meera-c2-47-player-followup-01"]');
   await expect(conversation).toBeVisible();
   await activate(conversation.locator('[data-phone-player-choice="ask-selection"]'));
-  await expect(conversation).toContainText('Did the rest of the selection feel easier after you stepped away?');
-  await expect(conversation).toContainText('Meera will reply in her next available window. Expected: TUESDAY · EVENING.');
+  await expect(conversation).toContainText('Did the rest of the selection feel easier after you stepped away from it?');
+  await expect(conversation).toContainText('Meera will reply in her next available window. Expected: MONDAY · EVENING.');
   await expect(conversation).not.toContainText('A little. I stopped asking');
 
   // Tuesday afternoon is not Meera's authored around window; the reply stays pending.
-  await moveSandboxClockAndReopenPhone(page, 1, 1);
+  await moveSandboxClockAndReopenPhone(page, 0, 1);
   await activate(page.locator('#phone-app-tabs').getByRole('button', { name: 'PRIVATE' }));
   await expect(conversation).toContainText('Meera will reply in her next available window.');
   await expect(conversation).not.toContainText('A little. I stopped asking');
 
-  // Her existing Tuesday-evening around window materialises the exact authored reply.
-  await moveSandboxClockAndReopenPhone(page, 1, 2);
+  // Her existing Monday-evening around window materialises the exact authored reply.
+  await moveSandboxClockAndReopenPhone(page, 0, 2);
   await expect(page.locator('#phone-unread')).toBeVisible();
   await activate(page.locator('#phone-app-tabs').getByRole('button', { name: 'ALERTS' }));
   const firstAlert = page.locator('.phone-notification').filter({
@@ -158,10 +158,15 @@ test('Meera player-originated message waits for her next around window and compl
   await expect(firstReply).toContainText('DELIVERED');
   await activate(conversation.locator('[data-phone-player-choice="better-way"]'));
   await expect(conversation).toContainText('That sounds like a better way to look at it.');
-  await expect(conversation).toContainText('Meera will reply in her next available window. Expected: WEDNESDAY · MORNING.');
+  await expect(conversation).toContainText('Meera will reply in her next available window. Expected: TUESDAY · EVENING.');
   await expect(conversation).not.toContainText('It is, at least for now.');
 
-  await moveSandboxClockAndReopenPhone(page, 2, 0);
+  // Tuesday afternoon is still a busy window; the final acknowledgement remains pending.
+  await moveSandboxClockAndReopenPhone(page, 1, 1);
+  await activate(page.locator('#phone-app-tabs').getByRole('button', { name: 'PRIVATE' }));
+  await expect(conversation).toContainText('Meera will reply in her next available window.');
+  await expect(conversation).not.toContainText('It is, at least for now.');
+  await moveSandboxClockAndReopenPhone(page, 1, 2);
   await activate(page.locator('#phone-app-tabs').getByRole('button', { name: 'ALERTS' }));
   const finalAlert = page.locator('.phone-notification').filter({
     hasText: 'It is, at least for now. I am leaving the print where it is'
@@ -181,12 +186,12 @@ test('Meera alternate opening and second response retain their authored branch-s
   await activate(conversation.locator('[data-phone-player-choice="leave-print-open"]'));
   await expect(conversation).toContainText('Do you think you\'ll come back to that print later?');
   await expect(conversation).toContainText('Meera will reply in her next available window.');
-  await moveSandboxClockAndReopenPhone(page, 1, 2);
+  await moveSandboxClockAndReopenPhone(page, 0, 2);
   await activate(page.locator('#phone-app-tabs').getByRole('button', { name: 'PRIVATE' }));
   await expect(conversation).toContainText('Probably. Not because it has to be published.');
   await activate(conversation.locator('[data-phone-player-choice="question"]'));
   await expect(conversation).toContainText('Maybe it can stay a question for a while.');
-  await moveSandboxClockAndReopenPhone(page, 2, 0);
+  await moveSandboxClockAndReopenPhone(page, 1, 2);
   await activate(page.locator('#phone-app-tabs').getByRole('button', { name: 'PRIVATE' }));
   await expect(conversation).toContainText('I like that. It does not need an answer today.');
 });

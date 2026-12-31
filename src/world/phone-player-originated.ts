@@ -21,7 +21,7 @@ export const MEERA_PLAYER_ORIGINATED_CONVERSATION = {
     {
       id: 'ask-selection',
       label: 'Ask about the rest of the selection',
-      message: 'Did the rest of the selection feel easier after you stepped away?',
+      message: 'Did the rest of the selection feel easier after you stepped away from it?',
       firstReply: 'A little. I stopped asking which frame would make the strongest impression and looked at what I actually wanted to keep. That helped.',
       responses: [
         {
