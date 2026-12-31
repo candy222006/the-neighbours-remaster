@@ -316,6 +316,92 @@ export function getVisibleSocialFeedComments(
   return visible;
 }
 
+export type PlayerSocialFeedPost = {
+  id: string;
+  body: string;
+  dayIndex: number;
+  period: SocialFeedPeriod;
+  sequence: number;
+};
+
+const PLAYER_POST_PREFIX = 'phone-player-feed-post:v1:';
+const PLAYER_POST_LIMIT = 20;
+const PLAYER_POST_MAX_LENGTH = 240;
+const PLAYER_POST_PERIODS: readonly SocialFeedPeriod[] = ['MORNING', 'AFTERNOON', 'EVENING', 'NIGHT'];
+
+function decodePlayerSocialFeedPost(flag: string): PlayerSocialFeedPost | null {
+  if (!flag.startsWith(PLAYER_POST_PREFIX)) return null;
+  try {
+    const value = JSON.parse(flag.slice(PLAYER_POST_PREFIX.length)) as Partial<PlayerSocialFeedPost> & { version?: number };
+    if (
+      value.version !== 1 ||
+      !Number.isSafeInteger(value.sequence) || (value.sequence as number) < 1 ||
+      value.id !== 'player-post-' + value.sequence ||
+      typeof value.body !== 'string' || value.body.length < 1 || value.body.length > PLAYER_POST_MAX_LENGTH ||
+      value.body.trim() !== value.body ||
+      !Number.isSafeInteger(value.dayIndex) || (value.dayIndex as number) < 0 ||
+      !PLAYER_POST_PERIODS.includes(value.period as SocialFeedPeriod)
+    ) return null;
+    return {
+      id: value.id,
+      body: value.body,
+      dayIndex: value.dayIndex as number,
+      period: value.period as SocialFeedPeriod,
+      sequence: value.sequence as number
+    };
+  } catch {
+    return null;
+  }
+}
+
+/** Player-authored updates are local to this save and never create NPC replies. */
+export function getPlayerSocialFeedPosts(flags: readonly string[]): readonly PlayerSocialFeedPost[] {
+  const posts = flags
+    .map(decodePlayerSocialFeedPost)
+    .filter((post): post is PlayerSocialFeedPost => post !== null);
+  return posts.sort((a, b) =>
+    b.dayIndex - a.dayIndex ||
+    PLAYER_POST_PERIODS.indexOf(b.period) - PLAYER_POST_PERIODS.indexOf(a.period) ||
+    b.sequence - a.sequence
+  );
+}
+
+/** Save one short local update; no NPC delivery, response, relationship or notification is created. */
+export function createPlayerSocialFeedPost(
+  flags: readonly string[],
+  body: string,
+  dayIndex: number,
+  period: SocialFeedPeriod
+): string[] | null {
+  const normalizedBody = typeof body === 'string' ? body.replace(/\s+/g, ' ').trim() : '';
+  if (
+    !normalizedBody ||
+    normalizedBody.length > PLAYER_POST_MAX_LENGTH ||
+    !Number.isSafeInteger(dayIndex) || dayIndex < 0 ||
+    !PLAYER_POST_PERIODS.includes(period)
+  ) return null;
+  const posts = getPlayerSocialFeedPosts(flags);
+  if (posts.length >= PLAYER_POST_LIMIT) return null;
+  const sequence = Math.max(0, ...posts.map(post => post.sequence)) + 1;
+  const post = {
+    version: 1,
+    id: 'player-post-' + sequence,
+    body: normalizedBody,
+    dayIndex,
+    period,
+    sequence
+  };
+  return [...flags, PLAYER_POST_PREFIX + JSON.stringify(post)];
+}
+
+/** Remove one of the player's own local updates without affecting authored resident posts. */
+export function removePlayerSocialFeedPost(flags: readonly string[], postId: string): string[] {
+  return flags.filter(flag => {
+    const post = decodePlayerSocialFeedPost(flag);
+    return !post || post.id !== postId;
+  });
+}
+
 const PUBLICATION_PREFIX = 'phone-feed-published:v1:';
 const AUTHORED_POST_IDS = new Set(AUTHORED_SOCIAL_FEED_POSTS.map(post => post.id));
 const ALL_FEED_POST_IDS = new Set([...AUTHORED_POST_IDS, 'ananya-plants', 'meera-light', 'devika-notice']);
@@ -354,6 +440,7 @@ export function recordSocialFeedPublication(
 
 export function retainSocialFeedFlags(flags: readonly string[], retainedFlags: readonly string[]): string[] {
   const isValidFeedFlag = (flag: string): boolean => {
+    if (flag.startsWith(PLAYER_POST_PREFIX)) return decodePlayerSocialFeedPost(flag) !== null;
     for (const prefix of ['phone-feed-seen:', 'phone-liked:']) {
       if (flag.startsWith(prefix)) return ALL_FEED_POST_IDS.has(flag.slice(prefix.length));
     }
@@ -363,7 +450,7 @@ export function retainSocialFeedFlags(flags: readonly string[], retainedFlags: r
     const dayIndex = Number(match[2]);
     return Number.isSafeInteger(dayIndex) && dayIndex >= 0;
   };
-  const feedPrefixes = ['phone-feed-seen:', 'phone-liked:', PUBLICATION_PREFIX];
+  const feedPrefixes = ['phone-feed-seen:', 'phone-liked:', PUBLICATION_PREFIX, PLAYER_POST_PREFIX];
   const otherRetainedFlags = retainedFlags.filter(flag => !feedPrefixes.some(prefix => flag.startsWith(prefix)));
   const retainedFeedFlags = [...flags, ...retainedFlags].filter(isValidFeedFlag);
   return [...new Set([...otherRetainedFlags, ...retainedFeedFlags])];

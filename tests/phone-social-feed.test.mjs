@@ -275,3 +275,70 @@ test('publication timestamps are valid, stable per post and save-retained with r
   assert.ok(saved.includes('phone-liked:meera-rain-line-01'));
   assert.ok(saved.includes('kept-by-another-system'));
 });
+
+test('player-authored feed updates are normalized, bounded and save-backed', async () => {
+  const feed = await loadModule('../src/world/phone-social-feed.ts');
+  const saved = feed.createPlayerSocialFeedPost(['met-ananya'], '  Found   a quiet corner\n after the rain.  ', 12, 'EVENING');
+  assert.ok(saved);
+  assert.deepEqual(feed.getPlayerSocialFeedPosts(saved), [{
+    id: 'player-post-1',
+    body: 'Found a quiet corner after the rain.',
+    dayIndex: 12,
+    period: 'EVENING',
+    sequence: 1
+  }]);
+  assert.equal(feed.createPlayerSocialFeedPost(saved, '   ', 12, 'EVENING'), null);
+  assert.equal(feed.createPlayerSocialFeedPost(saved, 'x'.repeat(241), 12, 'EVENING'), null);
+  assert.equal(feed.createPlayerSocialFeedPost(saved, 'valid', -1, 'EVENING'), null);
+  assert.equal(feed.createPlayerSocialFeedPost(saved, 'valid', 12, 'NOON'), null);
+  const removed = feed.removePlayerSocialFeedPost(saved, 'player-post-1');
+  assert.deepEqual(feed.getPlayerSocialFeedPosts(removed), []);
+  assert.ok(removed.includes('met-ananya'));
+});
+
+test('player feed updates are capped at twenty and survive feed-flag retention', async () => {
+  const feed = await loadModule('../src/world/phone-social-feed.ts');
+  let flags = ['met-ananya'];
+  for (let index = 0; index < 20; index += 1) {
+    const next = feed.createPlayerSocialFeedPost(flags, 'Update ' + (index + 1), index, 'MORNING');
+    assert.ok(next);
+    flags = next;
+  }
+  assert.equal(feed.getPlayerSocialFeedPosts(flags).length, 20);
+  assert.equal(feed.createPlayerSocialFeedPost(flags, 'One too many', 21, 'EVENING'), null);
+  const retained = feed.retainSocialFeedFlags(flags, ['kept-by-another-system']);
+  assert.equal(feed.getPlayerSocialFeedPosts(retained).length, 20);
+  assert.ok(retained.includes('kept-by-another-system'));
+  assert.deepEqual(feed.getPlayerSocialFeedPosts(retained).slice(0, 2).map(post => post.id), ['player-post-20', 'player-post-19']);
+});
+
+test('player-authored feed updates remain isolated between separate saved slots', async () => {
+  const feed = await loadModule('../src/world/phone-social-feed.ts');
+  const slots = await loadModule('../src/world/save-slots.ts');
+  const values = new Map();
+  const storage = {
+    getItem: key => values.get(key) ?? null,
+    setItem: (key, value) => values.set(key, value)
+  };
+  const slotOneFlags = feed.createPlayerSocialFeedPost(['met-ananya'], 'A note for this save.', 5, 'AFTERNOON');
+  assert.ok(slotOneFlags);
+  const slotTwoFlags = feed.createPlayerSocialFeedPost(['met-meera'], 'A different save.', 8, 'NIGHT');
+  assert.ok(slotTwoFlags);
+  slots.writeSaveSlot(storage, 'slot-one', 'active-slot', 'slot-one', JSON.stringify({ flags: slotOneFlags }));
+  slots.writeSaveSlot(storage, 'slot-two', 'active-slot', 'slot-two', JSON.stringify({ flags: slotTwoFlags }));
+  const restoredOne = JSON.parse(storage.getItem('slot-one')).flags;
+  const restoredTwo = JSON.parse(storage.getItem('slot-two')).flags;
+  assert.deepEqual(feed.getPlayerSocialFeedPosts(restoredOne).map(post => post.body), ['A note for this save.']);
+  assert.deepEqual(feed.getPlayerSocialFeedPosts(restoredTwo).map(post => post.body), ['A different save.']);
+});
+
+test('main exposes profile browsing and explicitly local player posting without NPC delivery', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /getPhoneSocialProfileIdByName/);
+  assert.match(main, /renderPhoneSocialProfileDirectory/);
+  assert.match(main, /renderPhoneSocialProfile\(profileId/);
+  assert.match(main, /createPlayerSocialFeedPost\(state\.flags, composerInput\.value/);
+  assert.match(main, /Neighbours do not see or reply to these local updates/);
+  assert.match(main, /removePlayerSocialFeedPost\(state\.flags, post\.id\)/);
+  assert.match(main, /phone-player-feed-post:v1:/);
+});
