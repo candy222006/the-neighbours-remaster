@@ -7614,13 +7614,11 @@ function renderComputerSocialSite(container: HTMLElement): void {
 
   const feed = document.createElement('div');
   feed.className = 'computer-social-feed';
-  const visibleProfileIds = new Set<string>();
   const cards: HTMLElement[] = [];
   const addPost = (post: {
     id: string; authorId: string; authorName: string; role: string; body: string; stamp: string;
     authored?: boolean; playerOwned?: boolean;
   }): void => {
-    if (post.authorId && post.authorId !== PLAYER_SOCIAL_PROFILE_ID) visibleProfileIds.add(post.authorId);
     const card = document.createElement('article');
     card.className = 'computer-content-card computer-social-post';
     card.dataset.computerSocialPost = post.id;
@@ -7688,7 +7686,6 @@ function renderComputerSocialSite(container: HTMLElement): void {
           commentsHeading.textContent = 'NEIGHBOUR COMMENTS';
           comments.append(commentsHeading);
           for (const comment of visibleComments) {
-            visibleProfileIds.add(comment.authorId);
             const item = document.createElement('article');
             item.className = 'computer-social-comment';
             const commentAuthor = document.createElement('strong');
