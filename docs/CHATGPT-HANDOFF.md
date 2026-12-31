@@ -23,13 +23,14 @@
 - Calls remain authored story interactions; video calls are illustrated scenes, not live AV. Calendar has limited authored invitation content.
 - Asset-upload hold remains active. No audio before Phase 8; no Xexy runtime/media while assets are held. Android packaging/device acceptance remains final.
 
-## Active implementation branch
-- Branch: `avi/phase4-player-originated-meera-messaging-2026-12-31`.
-- Implements the first Meera C2-47 player-originated conversation using a separate `phone-player-originated:v1:` save-flag namespace, exact existing story gates, two authored opening intents, branch-specific second choices, and replies scheduled at the next stored existing Meera `around` window.
-- Incoming messages have individual read state and exact Alerts deep-links. The old arbitrary-text composer is explicitly labelled as a saved local note/comment. No journal, relationship, social-memory or story-event effect; no new schedule, dependency or save-schema version.
-- State/unit and browser tests have been added. Exact-head CI/browser verification is pending. This branch is not merged.
+## Active implementation PR
+- PR [#454 — delayed player-originated Meera messaging](https://github.com/candy222006/the-neighbours-remaster/pull/454), branch `avi/phase4-player-originated-meera-messaging-2026-12-31`, open and unmerged. The PR body records the current head SHA and latest exact-head verification.
+- Last fully verified implementation head: `dc7ba6bc6023f6752c4d96f060643c058499abc8`. Exact-head Verify [#52981126808](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52981126808) passed: 1,204/1,204 Node tests and 32/32 Playwright cases, plus TypeScript, production build and production-bundle checks.
+- Adds a separate `phone-player-originated:v1:` save-flag transcript; exact existing C2-47 gates; two opening intents; branch-specific second choices; replies at the next stored existing Meera `around` window; per-message unread state and exact Alerts links.
+- The old arbitrary-text composer is explicitly a saved local note/comment. No journal, relationship, social-memory or story-event effect; no new schedule, dependency or save-schema version.
+- The browser result is desktop and narrow-phone viewport emulation, not a physical handset test.
 
 ## Next action
-- Create a draft PR from the active branch, run exact-head Verify, fix any failures in small bounded commits, and review the resulting browser flows. Mark ready only after exact-head checks pass.
-- Do not merge this new PR without Candy's explicit approval. Continue Phase 4 after integration; do not start Phase 5 until Phase 4 acceptance.
+- Finish the documentation-only handoff refresh on PR #454, verify the new exact PR head, then mark the PR ready for review. Do not merge without Candy's explicit approval.
+- After approval and integration, continue Phase 4's remaining phone gaps; do not start Phase 5 until Phase 4 acceptance.
 - Human timed playthrough and separate Kannada-fluency review remain waived blockers, but are not claimed as performed. No APK, physical handset test or full campaign playthrough is claimed.
