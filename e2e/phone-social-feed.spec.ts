@@ -108,3 +108,31 @@ test('a late save publishes only one newly eligible authored post on the current
   await expect(page.locator('.phone-feed-post-authored')).toHaveCount(1);
   await expect(page.locator('[data-phone-target="meera-rain-line-01"]')).toBeVisible();
 });
+
+
+test('visible feed authors open text-only profiles and the player can save a local update', async ({ page }) => {
+  await openPhoneSandbox(page, ['met-ananya', 'returned-devika-folder']);
+  await openNeighbourhoodFeed(page);
+
+  await activate(page.locator('.phone-feed-post').filter({ hasText: 'A room does not always need another piece of furniture.' }).getByRole('button', { name: 'Ananya' }));
+  await expect(page.locator('#phone-feed-posts')).toContainText('Ananya Rao');
+  await expect(page.locator('#phone-feed-posts')).toContainText('Interior designer');
+  await expect(page.locator('#phone-feed-posts')).toContainText('I like a room that knows what it is for.');
+
+  await activate(page.locator('#phone-feed-posts').getByRole('button', { name: 'BACK TO FEED' }));
+  const composer = page.locator('form[data-player-feed-composer="true"]');
+  await composer.locator('textarea').fill('The lane is quieter after the rain.');
+  await activate(composer.getByRole('button', { name: 'POST UPDATE' }));
+
+  const ownPost = page.locator('[data-player-feed-post="player-post-1"]');
+  await expect(ownPost).toContainText('The lane is quieter after the rain.');
+  await expect(ownPost).toContainText('LOCAL TO THIS SAVE');
+  await expect(ownPost).not.toContainText('NEIGHBOUR COMMENTS');
+  await expect(ownPost).not.toContainText('REPLY');
+
+  await activate(page.locator('#phone-feed-posts').getByRole('button', { name: 'You' }));
+  await expect(page.locator('#phone-feed-posts')).toContainText('Your updates, saved only in this save.');
+  await expect(page.locator('#phone-feed-posts')).toContainText('The lane is quieter after the rain.');
+  await activate(page.locator('#phone-feed-posts').getByRole('button', { name: 'DELETE POST' }));
+  await expect(page.locator('#phone-feed-posts')).toContainText('You have not shared an update in this save yet.');
+});
