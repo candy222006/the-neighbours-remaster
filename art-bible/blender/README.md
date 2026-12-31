@@ -44,12 +44,12 @@ Poly Haven states that its HDRIs, textures and 3D models are CC0 and may be used
 
 ## Current second-pass changes
 
-- Replace the blank world background with Poly Haven's `Overcast Soil (Pure Sky)` 2K HDRI (Jarod Guest sky edits; original by Sergej Majboroda), with a Nishita sky fallback.
-- Replace the procedural mango canopy with one scanned `Pachira Aquatica 01` specimen (Rico Cilliers modeling; Rob Tuytel scanning; 77K tris; 6.9m wide) when the source fetch succeeds.
+- Download Poly Haven's `Overcast Soil (Pure Sky)` 2K HDRI (Jarod Guest sky edits; original by Sergej Majboroda). Its current Blender world mapping produced a magenta cast, so the reviewed render deliberately uses Blender's Nishita sky until the HDRI mapping is corrected.
+- Import one scanned `Pachira Aquatica 01` specimen (Rico Cilliers modeling; Rob Tuytel scanning; 77K tris; 6.9m wide) as a broadleaf garden tree.
 - Use convex overlapping roof-tile profiles and a lower human-eye architectural camera.
 - Lower direct and bounce illumination to reduce the washed-out first second-pass render.
 
-The Pachira is a broadleaf tropical specimen, not a coconut or areca substitute; retain it as one garden tree only. Native coconut/areca forms still need proper regional plant assets.
+The Pachira is a broadleaf tropical specimen, not a coconut or areca substitute; retain it as one garden tree only. Native coconut/areca forms still need proper regional plant assets. The current render is still a low-detail blockout: the house shell, ground, boundary and much of the vegetation are visibly primitive. It is **not art-approved**, not runtime-ready, and does not yet meet the requested realistic/cinematic quality.
 
 ## Acceptance gates before runtime use
 
