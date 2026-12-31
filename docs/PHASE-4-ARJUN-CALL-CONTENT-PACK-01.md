@@ -1,7 +1,7 @@
 # Phase 4 — Arjun Family-Call Content Pack 01
 
 **Owner:** Avi — authored content  
-**Technical owner:** Mira — runtime integration and verification  
+**Technical owner:** Avi — end-to-end runtime integration and verification  
 **Date:** 31 December 2026  
 **Baseline:** `fffc57e7ec9a69819b5ae68f47085cc056a8a38a`  
 **Status:** One text-only candidate for an existing phone interaction. Not integrated into runtime.
@@ -55,4 +55,4 @@ Preserve the existing Recent Calls title and journal-derived history. Do not att
 
 ## 6. Verification boundary
 
-This is authored text only. It has not been inserted into the runtime or browser-playtested. When integrated, Mira should verify the existing Calls → Arjun voice-call path, the displayed response, CONTINUE completion, the existing **A call with Arjun** Recent Calls entry and save-slot isolation under the current contract.
+This is authored text only. It has not been inserted into the runtime or browser-playtested. When integrated, Avi will verify the existing Calls → Arjun voice-call path, the displayed response, CONTINUE completion, the existing **A call with Arjun** Recent Calls entry and save-slot isolation under the current contract.
