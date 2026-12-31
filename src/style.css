@@ -1982,41 +1982,43 @@
 @media(prefers-reduced-motion:reduce){.title-character-stage .menu-character-card,.title-character-stage .title-character-frame>img{animation:none!important}}
 
 
-/* Responsive title-screen correction: the main menu is a full-screen composition,
-   not a layer squeezed between gameplay navigation and status bars. */
+/* Landscape-first title screen: the menu owns the full stage, not gameplay chrome. */
 .vn-shell:has(.title-screen:not([hidden]))>.topbar,
 .vn-shell:has(.title-screen:not([hidden]))>.bottom-bar,
 .vn-shell:has(.title-screen:not([hidden])) .chapter-tag{display:none}
 .vn-shell:has(.title-screen:not([hidden]))>.stage{flex:1 1 100%;min-height:0}
-.title-screen{isolation:isolate}
-.title-menu-panel{min-width:0;max-width:100%;overflow-wrap:anywhere}
-.title-brand h1{font-size:clamp(30px,5vw,64px);overflow-wrap:anywhere}
+.title-screen{isolation:isolate;overflow:hidden}
+.title-menu-panel{min-width:0;max-width:min(48vw,500px);overflow-wrap:anywhere}
+.title-brand h1{font-size:clamp(34px,5vw,64px);overflow-wrap:anywhere}
 .title-actions{max-width:100%}
 .title-actions button{min-width:0;max-width:100%;white-space:normal}
 .title-menu-footer{flex-wrap:wrap;line-height:1.5}
-@media (max-width:700px){
-  .title-screen{padding:clamp(14px,4vw,26px);align-items:center;justify-content:center}
-  .title-menu-panel{width:min(100%,390px);max-height:calc(100% - 24px);align-self:center;padding:clamp(18px,5vw,28px);overflow-y:auto;overscroll-behavior:contain;background:linear-gradient(145deg,#101b18f2,#101b18e8 78%,#101b18c9);border:1px solid #d9bd9444;border-left:2px solid #e5c59b;box-shadow:0 18px 60px #050c0a88}
-  .title-brand{margin-top:16px}
-  .title-brand-small{font-size:13px}
-  .title-brand h1{font-size:clamp(30px,9vw,48px);line-height:1;letter-spacing:.075em}
-  .title-brand-edition{font-size:7px;line-height:1.5;letter-spacing:.16em}
-  .title-tagline{max-width:28ch;margin:15px 0 17px;font-size:clamp(14px,4vw,17px);line-height:1.35}
-  .title-actions{width:100%;gap:6px}
-  .title-actions .primary-button{min-height:48px;padding:0 13px;font-size:10px;letter-spacing:.13em}
-  .title-actions .title-link{min-height:42px;padding:0 12px;font-size:9px}
-  .title-menu-footer{margin-top:14px;padding-top:9px;font-size:6px}
-  .title-character-stage{right:auto;left:0;bottom:0;width:100%;height:48%;opacity:.3;pointer-events:none}
-  .title-bottom-note{display:none}
+@media (max-width:900px) and (orientation:landscape){
+  .title-screen{padding:clamp(18px,4vw,42px) clamp(22px,5vw,54px);align-items:flex-start;justify-content:center}
+  .title-menu-panel{width:min(48vw,420px);max-height:calc(100% - 24px);align-self:center;padding:clamp(16px,3vh,26px) clamp(18px,3vw,28px);overflow-y:auto;overscroll-behavior:contain;background:linear-gradient(105deg,#101b18f2,#101b18df 84%,#101b18b8);border-left:2px solid #e5c59b;box-shadow:0 16px 54px #050c0a66}
+  .title-brand{margin-top:clamp(10px,2vh,20px)}
+  .title-brand h1{font-size:clamp(30px,5.2vw,48px);line-height:1}
+  .title-tagline{margin:clamp(10px,2vh,18px) 0;font-size:clamp(14px,2.1vw,17px);line-height:1.35}
+  .title-actions{width:100%;gap:5px}
+  .title-actions .primary-button{min-height:43px;padding:0 13px}
+  .title-actions .title-link{min-height:36px;padding:0 12px}
+  .title-menu-footer{margin-top:12px;padding-top:8px;font-size:6px}
+  .title-character-stage{right:0;left:auto;width:65%;height:100%;bottom:0;opacity:.62;pointer-events:none}
+  .title-bottom-note{bottom:12px}
 }
-@media (max-width:700px) and (orientation:portrait){
-  .title-screen{padding:12px}
-  .title-menu-panel{width:min(100%,370px);max-height:calc(100% - 18px);padding:18px 20px}
-  .title-character-stage{height:42%;opacity:.22}
+@media (orientation:portrait){
+  body:has(.title-screen:not([hidden]))::after{
+    content:"PLEASE ROTATE YOUR DEVICE";
+    position:fixed;z-index:20000;inset:0;display:flex;align-items:center;justify-content:center;
+    padding:32px;text-align:center;color:#f2e8d8;background:radial-gradient(ellipse at 50% 38%,#263d32,#101a16 72%,#090f0c);
+    font:600 13px/1.5 Inter,ui-sans-serif,system-ui,sans-serif;letter-spacing:.24em
+  }
+  body:has(.title-screen:not([hidden])) .vn-shell{visibility:hidden}
 }
-@media (max-height:520px) and (orientation:landscape){
-  .title-menu-panel{max-height:calc(100% - 16px);padding:14px 22px;overflow-y:auto}
-  .title-brand{margin-top:10px}
-  .title-tagline{margin:10px 0 12px}
-  .title-menu-footer{margin-top:10px;padding-top:7px}
+@media (max-height:430px) and (orientation:landscape){
+  .title-menu-panel{max-height:calc(100% - 12px);padding:10px 18px;overflow-y:auto}
+  .title-brand{margin-top:7px}
+  .title-brand h1{font-size:clamp(28px,5vh,40px)}
+  .title-tagline{margin:7px 0 9px}
+  .title-menu-footer{margin-top:8px;padding-top:6px}
 }
