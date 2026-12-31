@@ -250,3 +250,22 @@ A feature is not complete because a screen, button, data type, placeholder or au
 | 31 Dec 2026 | Chapters One and Two are integrated; Phase 3 is accepted; current main baseline is `b699041f43200177f1e6544c6f8d0091356c9601`. | Continue at Phase 4 phone audit. |
 | 31 Dec 2026 | Audio is explicitly included in Phase 8 alongside animation, cinematics and environment presentation. | Keep #153 parked until Phase 8; preserve the asset-upload hold. |
 | 31 Dec 2026 | Delivery order formalised: Core Development → Refining & Enhancing → Polishing → Test APK → Final Android Compilation/Delivery. | Do not start Android packaging before the Test APK gate. |
+| 31 Dec 2026 | Added a task-specific research-before-implementation gate for Avi and Mira, including official documentation, inspected open-source code, VN/adult-VN design references, licensing, adopt/adapt/reject decisions and acceptance tests. | Initial Phase 4 phone research note is recorded in `docs/research/PHASE-4-PHONE-ECOSYSTEM.md`; continue with Phase 4 acceptance, then research each new vertical slice before implementation. |
+
+
+## 12. Research before implementation — required for every substantial task
+
+Before Avi or Mira starts a substantial feature, enhancement, refactor or delivery task, follow the [Research Before Implementation protocol](RESEARCH-PROTOCOL.md). Research must be specific to the task—not one generic research exercise for the whole project—and must be translated into concrete implementation decisions.
+
+For each substantial vertical slice:
+1. Reconcile current main, open PRs, existing code/tests and the actual acceptance gap.
+2. Read relevant official technical documentation and inspect suitable open-source implementations (prefer two or more where available; inspect actual source/tests/schema and record licenses).
+3. For VN-facing work, study established visual-novel patterns and public adult-VN developer commentary/features where relevant. Separate observed player-facing behaviour from guesses about proprietary internals.
+4. Record what to adopt, adapt or reject; map it to our Vite + TypeScript + DOM/CSS architecture, first-person world, canon, offline/save requirements and platform constraints.
+5. Define the smallest justified implementation and its acceptance/regression tests.
+6. Store a durable task note in `docs/research/` before or alongside the implementation PR. Small isolated fixes may use a proportionate targeted research check.
+7. Implement from fresh main and verify the exact PR head. Do not introduce a framework/dependency or copy third-party code/assets without a documented technical and licensing reason.
+
+The research lens includes relationship-route state, meaningful choices, scene pacing, adult-content boundaries, consent and opt-out paths, CG/replay/gallery unlocks, save/rollback/history, layered presentation, animation, audio, mobile/offline performance and accessibility—but only where relevant to the task. Adult romance remains character-led and consensual; a relationship score is never consent. This requirement does not change canon, authorize new story content, lift the asset hold or alter the delivery order.
+
+**Initial research note:** [Phase 4 Phone Ecosystem](research/PHASE-4-PHONE-ECOSYSTEM.md). This is an evidence-led audit note, not a Phase 4 completion claim.
