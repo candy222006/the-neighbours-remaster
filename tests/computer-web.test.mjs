@@ -34,6 +34,18 @@ test('offline search ranks relevant content and safely handles empty or unmatche
   assert.deepEqual(web.searchComputerWeb('no-such-topic-123'), []);
 });
 
+test('Townline is a discoverable computer website with a real authored landing page', () => {
+  const site = web.getComputerWebsite('townline-social');
+  assert.ok(site);
+  assert.equal(site.address, 'townline.local');
+  assert.deepEqual(site.pageIds, ['townline-feed']);
+  const page = web.getComputerWebPage('townline-feed');
+  assert.ok(page);
+  assert.equal(page.siteId, site.id);
+  assert.ok(page.body.includes('shared between the phone and computer'));
+  assert.ok(web.searchComputerWeb('social neighbourhood updates').some(item => item.id === 'townline-feed'));
+});
+
 test('unknown website and page identifiers do not resolve to invented content', () => {
   assert.equal(web.getComputerWebsite('missing-site'), undefined);
   assert.equal(web.getComputerWebPage('missing-page'), undefined);
@@ -56,4 +68,14 @@ test('computer browser UI connects search, site navigation, reading history and 
   assert.match(main, /recordJournalEntry\('personal', page\.title, page\.body\)/);
   assert.match(main, /advanceWorldTimeWithinNeighbourHomeVisit\(\)/);
   assert.match(main, /retainComputerWebReadFlags\(rawFlags/);
+  assert.match(main, /siteId === 'townline-social'[\\s\\S]*?renderComputerSocialSite\\(container\\)/);
+  assert.match(main, /function renderComputerSocialSite\\([\\s\\S]*?getPublishedSocialFeedPosts\\(state\\.flags\\)/);
+  assert.match(main, /function renderComputerSocialSite\\([\\s\\S]*?getPlayerSocialFeedPosts\\(state\\.flags\\)/);
+  assert.match(main, /function renderComputerSocialSite\\([\\s\\S]*?createPlayerSocialFeedPost\\(/);
+  assert.match(main, /function renderComputerSocialSite\\([\\s\\S]*?getVisibleSocialFeedComments\\(/);
+  assert.match(main, /function renderComputerSocialSite\\([\\s\\S]*?createPlayerPhoneMessage\\(/);
+  assert.match(main, /function renderComputerSocialSite\\([\\s\\S]*?phone-liked:/);
+  assert.match(main, /function renderComputerSocialSite\\([\\s\\S]*?phone-feed-seen:/);
+  assert.match(main, /function renderComputerSocialProfile\\(/);
+
 });
