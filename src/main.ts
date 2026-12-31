@@ -8194,7 +8194,7 @@ function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true):
           const ingredients = cooked.recipe.ingredients.map(item => item.name + ' × ' + item.quantity).join(', ');
           state.history.push('Kitchen — prepared ' + cooked.recipe.name + ' using ' + ingredients + '.');
         }
-        const journalTitle = event.id === 'family-call' ? getFamilyCallJournalTitle(choice.flag) ?? event.title : event.title;
+        const journalTitle = event.id === 'family-call' ? getFamilyCallJournalTitle(choice.flag, event.title.startsWith('A video call with ') ? 'video' : 'voice') ?? event.title : event.title;
         state.history.push('Candy — ' + event.title + ': ' + event.text);
         state.history.push('You chose: ' + choice.label);
         state.history.push(choice.response);
@@ -8232,7 +8232,7 @@ function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true):
       button.className = 'choice-button';
       button.textContent = choice.label;
       button.addEventListener('click', () => {
-        const journalTitle = event.id === 'family-call' ? getFamilyCallJournalTitle(choice.flag) ?? event.title : event.title;
+        const journalTitle = event.id === 'family-call' ? getFamilyCallJournalTitle(choice.flag, event.title.startsWith('A video call with ') ? 'video' : 'voice') ?? event.title : event.title;
         if (event.id === 'family-call') {
           const familyArc = getFamilyCallArcEvent(choice.flag, state.flags, state.world.week);
           if (familyArc) {
