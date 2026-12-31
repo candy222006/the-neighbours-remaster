@@ -7,11 +7,16 @@ function has(flags: string[], flag: string): boolean {
 function sharedSpaceReflection(flags: string[]): string {
   if (has(flags, 'c2-shared-space-2-complete')) {
     if (has(flags, 'c2-shared-space-2-private')) {
-      if (has(flags, 'c2-trial-private-clear-path')) return 'I privately preferred keeping the route clear. That remained my own observation; the residents made their decisions without relying on it.';
-      if (has(flags, 'c2-trial-private-shade')) return 'I privately preferred keeping a shaded place to sit while leaving the route open. I did not communicate that preference or ask anyone to follow it.';
-      if (has(flags, 'c2-trial-private-compare')) return 'I would have liked to compare both layouts at different times, but I kept that thought to myself. The residents chose their own next step.';
-      if (has(flags, 'c2-trial-private-observer')) return 'I left the decision with the residents and did not take part in their discussion. The square remained theirs to shape.';
-      return 'I observed the temporary arrangement on my own. I did not take part in a resident decision or communicate a preference.';
+      const earlierParticipation = has(flags, 'c2-shared-space-1-private')
+        ? 'I kept my thoughts to myself during the earlier visit.'
+        : has(flags, 'c2-shared-space-1-complete')
+          ? 'I was part of the first conversation, but I observed the later trial on my own.'
+          : 'I missed the first conversation and observed the later arrangement on my own.';
+      if (has(flags, 'c2-trial-private-clear-path')) return earlierParticipation + ' I privately preferred keeping the route clear. That later preference remained my own observation; the residents made their decisions without relying on it.';
+      if (has(flags, 'c2-trial-private-shade')) return earlierParticipation + ' I privately preferred keeping a shaded place to sit while leaving the route open. I did not communicate that later preference or ask anyone to follow it.';
+      if (has(flags, 'c2-trial-private-compare')) return earlierParticipation + ' I would have liked to compare both layouts at different times, but I kept that later thought to myself. The residents chose their own next step.';
+      if (has(flags, 'c2-trial-private-observer')) return earlierParticipation + ' I left the later decision with the residents. The square remained theirs to shape.';
+      return earlierParticipation + ' I observed the temporary arrangement on my own. I did not communicate a preference or ask anyone to follow it.';
     }
     if (has(flags, 'c2-trial-clear-path')) {
       return 'The residents kept the route clear and moved the bench out of the way. The square is still ordinary, but it is easier to pass through without asking someone to move.';

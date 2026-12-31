@@ -77,6 +77,19 @@ test('C2-14 follows the final Sunday-night C2-84 window, and only once', async (
   assert.match(privateTrialClose.text, /privately preferred keeping a shaded place to sit/);
   assert.doesNotMatch(privateTrialClose.text, /The residents kept the route clear/);
 
+  const privateAfterResidentOpening = close.getChapterTwoCloseEvent(21, [
+    'c2-shared-space-1-complete', 'c2-participation-observed',
+    'c2-shared-space-2-complete', 'c2-shared-space-2-private', 'c2-trial-private-observer'
+  ]);
+  assert.match(privateAfterResidentOpening.text, /I was part of the first conversation/);
+  assert.match(privateAfterResidentOpening.text, /observed the later trial on my own/);
+  assert.doesNotMatch(privateAfterResidentOpening.text, /did not take part in their discussion/);
+
+  const privateAfterMissedOpening = close.getChapterTwoCloseEvent(21, [
+    'c2-shared-space-2-complete', 'c2-shared-space-2-private', 'c2-trial-private-observer'
+  ]);
+  assert.match(privateAfterMissedOpening.text, /I missed the first conversation/);
+
   assert.equal(close.getChapterTwoCloseEvent(21, ['chapter-two-complete']), null);
 
 });
