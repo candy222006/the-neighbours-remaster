@@ -23,7 +23,7 @@ import { getC228MainlineEvent, getC241OptionalEvent } from './story/arcs/shared-
 import { getChapterTwoCloseEvent } from './story/chapter-two-close';
 import { getFamilyCallArcEvent } from './story/arcs/family';
 import { getFamilyCheckIns, type FamilyCheckIn, type FamilyCheckInCharacter } from './story/family-checkins';
-import { endPhoneCall, getFamilyCallJournalTitle, getPhoneCallHistory, getPhoneCallSession, retainPhoneCallFlags, selectPhoneCallResponse, startPhoneCall, type PhoneCallMode } from './world/phone-calls';
+import { answerPhoneCall, endPhoneCall, getFamilyCallJournalTitle, getPhoneCallHistory, getPhoneCallSession, retainPhoneCallFlags, selectPhoneCallResponse, startIncomingPhoneCall, startPhoneCall, type PhoneCallMode } from './world/phone-calls';
 import { createPlayerPhoneMessage, getPlayerPhoneMessages, retainPlayerPhoneMessageFlags, PLAYER_PHONE_MESSAGE_MAX_LENGTH } from './world/phone-outbox';
 import { getNextSocialFeedPostToPublish, getPublishedSocialFeedPosts, getSocialFeedPublicationStamp, getVisibleSocialFeedComments, recordSocialFeedPublication, retainSocialFeedFlags } from './world/phone-social-feed';
 import { AUTHORED_PHONE_CONVERSATIONS } from './world/phone-authored-content';
@@ -739,7 +739,7 @@ function openFamilyCall(character: PhoneFamilyCallCharacter, mode: PhoneCallMode
   const activity = getPersonalActivityEvent('family-call');
   if (!activity) return;
   const existing = getPhoneCallSession(state.flags);
-  if (existing && (existing.character !== character || existing.mode !== mode)) {
+  if (existing && (existing.direction !== 'outgoing' || existing.character !== character || existing.mode !== mode)) {
     toast('A family call is already in progress. Resume it or hang up before starting another.');
     return;
   }
@@ -803,17 +803,74 @@ function openFamilyCall(character: PhoneFamilyCallCharacter, mode: PhoneCallMode
   openPersonalActivity(event);
 }
 
+function openIncomingAppaCall(event?: PersonalActivityEvent): void {
+  const existing = getPhoneCallSession(state.flags);
+  if (existing && (existing.direction !== 'incoming' || existing.sourceEventId !== 'c2-72-call-from-appa')) {
+    toast('Another family call is already in progress. Resume it or end it before opening this call.');
+    return;
+  }
+  if (!existing) {
+    const startedFlags = startIncomingPhoneCall(state.flags, state.world.dayIndex, currentWorldPeriod(state.world));
+    if (!startedFlags) {
+      toast('Appa’s call is no longer available in this time window.');
+      return;
+    }
+    state.flags = startedFlags;
+    save(true);
+  }
+  const session = getPhoneCallSession(state.flags);
+  if (!session) return;
+  if (session.phase === 'ringing' && (
+    state.world.locationId !== 'home' ||
+    state.world.dayIndex > 17 ||
+    (state.world.dayIndex === 17 && state.world.periodIndex > 2)
+  )) {
+    state.flags = [...endPhoneCall(state.flags), 'c2-72-missed'];
+    save(true);
+    toast('Appa’s call was missed before it could be answered.');
+    if (activePhoneTab === 'calls') renderPhoneCalls();
+    return;
+  }
+  const incomingEvent = event ?? getChapterTwoAppaCallEvent(session.startedDayIndex, 2, 'home', state.flags);
+  if (!incomingEvent || incomingEvent.id !== 'c2-72-call-from-appa') {
+    state.flags = endPhoneCall(state.flags);
+    save(true);
+    toast('Appa’s call is no longer available.');
+    if (activePhoneTab === 'calls') renderPhoneCalls();
+    return;
+  }
+  if (activePhoneTab === 'calls') renderPhoneCalls();
+  openPersonalActivity(incomingEvent, false);
+}
 
 function renderPhoneCalls(): void {
   const container = $('#phone-calls-content');
   container.innerHTML = '';
+  const activeCall = getPhoneCallSession(state.flags);
+  const incomingEvent = activeCall
+    ? null
+    : getChapterTwoAppaCallEvent(state.world.dayIndex, state.world.periodIndex, state.world.locationId, state.flags);
+  if (incomingEvent) {
+    const incomingCard = document.createElement('article');
+    incomingCard.className = 'phone-private-thread phone-incoming-call';
+    const incomingHeading = document.createElement('strong');
+    incomingHeading.textContent = 'INCOMING CALL · APPA';
+    const incomingDetail = document.createElement('p');
+    incomingDetail.textContent = 'Appa is calling from home. Answer or decline this one-time story call.';
+    const openIncoming = document.createElement('button');
+    openIncoming.type = 'button';
+    openIncoming.className = 'phone-family-call phone-incoming-call-open';
+    openIncoming.textContent = 'OPEN INCOMING CALL';
+    openIncoming.addEventListener('click', () => openIncomingAppaCall(incomingEvent));
+    incomingCard.append(incomingHeading, incomingDetail, openIncoming);
+    container.append(incomingCard);
+  }
   const contacts = [
     { character: 'lakshmi' as const, name: 'Amma · Lakshmi', detail: 'Your mother' },
     { character: 'raghav' as const, name: 'Appa · Raghav', detail: 'Your father' },
     { character: 'nandini' as const, name: 'Akka · Nandini', detail: 'Your older sister' },
     { character: 'arjun' as const, name: 'Arjun Rao', detail: 'Your older brother' }
   ];
-  const activeCall = getPhoneCallSession(state.flags);
   for (const contact of contacts) {
     const card = document.createElement('article');
     card.className = 'phone-private-thread phone-call-contact';
@@ -826,17 +883,29 @@ function renderPhoneCalls(): void {
     const call = document.createElement('button');
     call.type = 'button';
     call.className = 'phone-family-call';
-    const resumesVoiceCall = activeCall?.character === contact.character && activeCall.mode === 'voice';
-    call.textContent = resumesVoiceCall ? 'RESUME CALL' : activeCall ? 'CALL IN PROGRESS' : 'VOICE CALL';
-    call.disabled = !!activeCall && !resumesVoiceCall;
-    call.title = resumesVoiceCall ? 'Resume the saved family call.' : activeCall ? 'Resume or end the active call first.' : 'Start an authored family call.';
-    call.addEventListener('click', () => openFamilyCall(contact.character, 'voice'));
+    const resumesIncomingCall = activeCall?.direction === 'incoming' &&
+      activeCall.sourceEventId === 'c2-72-call-from-appa' && contact.character === 'raghav';
+    const resumesVoiceCall = activeCall?.direction === 'outgoing' &&
+      activeCall.character === contact.character && activeCall.mode === 'voice';
+    call.textContent = resumesIncomingCall ? 'RESUME INCOMING CALL' : resumesVoiceCall ? 'RESUME CALL' : activeCall ? 'CALL IN PROGRESS' : 'VOICE CALL';
+    call.disabled = !!activeCall && !resumesIncomingCall && !resumesVoiceCall;
+    call.title = resumesIncomingCall
+      ? 'Resume Appa’s incoming call.'
+      : resumesVoiceCall
+        ? 'Resume the saved family call.'
+        : activeCall
+          ? 'Resume or end the active call first.'
+          : 'Start an authored family call.';
+    call.addEventListener('click', () => resumesIncomingCall ? openIncomingAppaCall() : openFamilyCall(contact.character, 'voice'));
     actions.append(call);
     if (contact.character === 'lakshmi' || contact.character === 'nandini') {
-      const checkInDayIndex = activeCall?.character === contact.character ? activeCall.startedDayIndex : getObjectiveDayIndex();
+      const checkInDayIndex = activeCall?.direction === 'outgoing' && activeCall.character === contact.character
+        ? activeCall.startedDayIndex
+        : getObjectiveDayIndex();
       const checkIns = getFamilyCheckIns(checkInDayIndex);
       const invitation = getVideoCallInvitation(checkIns, contact.character);
-      const resumesVideoCall = activeCall?.character === contact.character && activeCall.mode === 'video';
+      const resumesVideoCall = activeCall?.direction === 'outgoing' &&
+        activeCall.character === contact.character && activeCall.mode === 'video';
       const video = document.createElement('button');
       video.type = 'button';
       video.className = 'phone-family-call phone-video-call';
@@ -857,7 +926,7 @@ function renderPhoneCalls(): void {
   }
   const note = document.createElement('p');
   note.className = 'phone-privacy-note';
-  note.textContent = 'Calls use existing family conversation choices. Closing a call panel keeps it available to resume; HANG UP ends it without recording a completed call. Video-call scenes require an explicit invitation and are not live audio or video connections.';
+  note.textContent = 'Calls use existing family conversation choices. The one-time Appa call is answered or declined at its authored story window. Closing a call panel keeps it available to resume; HANG UP ends an incomplete call without a completed history record. Video-call scenes require an explicit invitation and are not live audio or video connections.';
   container.append(note);
 
   const heading = document.createElement('h3');
@@ -4252,6 +4321,10 @@ function renderDailyLife(): void {
     !state.flags.includes('c2-72-missed')
   ) {
     state.flags.push('c2-72-missed');
+    const activeCall = getPhoneCallSession(state.flags);
+    if (activeCall?.direction === 'incoming' && activeCall.sourceEventId === 'c2-72-call-from-appa') {
+      state.flags = endPhoneCall(state.flags);
+    }
     save(true);
   }
   if (
@@ -5041,13 +5114,13 @@ function renderDailyLife(): void {
     storyButton.type = 'button';
     storyButton.className = 'daily-activity-button';
     const label = document.createElement('strong');
-    label.textContent = 'STORY MOMENT · ' + chapterTwoAppaCall.title.toUpperCase();
+    label.textContent = 'INCOMING CALL · APPA';
     const detail = document.createElement('span');
-    detail.textContent = 'A one-time call with Raghav, independent of the earlier Amma and Nandini conversation.';
+    detail.textContent = 'Appa is calling. Answer or decline this one-time story call.';
     const cost = document.createElement('small');
     cost.textContent = 'DOES NOT ADVANCE TIME';
     storyButton.append(label, detail, cost);
-    storyButton.addEventListener('click', () => openPersonalActivity(chapterTwoAppaCall, false));
+    storyButton.addEventListener('click', () => openIncomingAppaCall(chapterTwoAppaCall));
     activities.append(storyButton);
   }
 
@@ -8107,11 +8180,18 @@ function renderComputerFile(container: HTMLElement, file: typeof COMPUTER_FILES[
 function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true): void {
   $('#personal-activity-title').textContent = event.title;
   const isFamilyCall = event.id === 'family-call';
-  const phoneCallSession = isFamilyCall ? getPhoneCallSession(state.flags) : null;
-  if (isFamilyCall && !phoneCallSession) {
-    toast('There is no active family call to open. Start one from the Calls app.');
+  const isIncomingAppaCall = event.id === 'c2-72-call-from-appa';
+  const isPhoneCall = isFamilyCall || isIncomingAppaCall;
+  const phoneCallSession = isPhoneCall ? getPhoneCallSession(state.flags) : null;
+  if (isPhoneCall && !phoneCallSession) {
+    toast('There is no active call to open. Start it from the Calls app.');
     return;
   }
+  if (isIncomingAppaCall && (phoneCallSession?.direction !== 'incoming' || phoneCallSession.sourceEventId !== 'c2-72-call-from-appa')) {
+    toast('This incoming call is no longer available.');
+    return;
+  }
+  const incomingRinging = isIncomingAppaCall && phoneCallSession?.phase === 'ringing';
   const isPrivateTime = event.id === 'private-time';
   const privateSummary = isPrivateTime
     ? getPrivateTimeSummary(state.flags, state.world.dayIndex * 4 + state.world.periodIndex)
@@ -8121,31 +8201,46 @@ function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true):
   const privateLastSessionLabel = displayedLastSession === null
     ? 'Never'
     : 'Week ' + (Math.floor(displayedLastSession / 28) + 1) + ' · ' + WORLD_DAYS[Math.floor(displayedLastSession / 4) % 7] + ' · ' + ['MORNING', 'AFTERNOON', 'EVENING', 'NIGHT'][displayedLastSession % 4];
-  const activityText = isPrivateTime && privateSummary
-    ? 'PRIVATE ROUTINE SUMMARY\nLast session: ' + privateLastSessionLabel
-      + '\nTotal sessions: ' + privateSummary.totalSessions
-      + '\nSessions in the last 7 days: ' + privateSummary.sessionsLast7Days
-      + '\nSessions in the last 30 days: ' + privateSummary.sessionsLast30Days
-      + '\nRoutine familiarity: Level ' + privateSummary.level
-      + '\nReadiness estimate: ' + privateSummary.readinessPercent + '% · ' + privateSummary.readinessLabel
-      + '\n\nThis is a fictional in-game estimate, not a real-world health measure.\n\n'
-      + event.text
-    : event.text;
-  $('#personal-activity-context').textContent = isFamilyCall ? 'PHONE · FAMILY CALL' : isPrivateTime ? 'CANDY · PRIVATE ROUTINE' : 'CANDY · PERSONAL TIME';
+  const activityText = incomingRinging
+    ? 'Appa is calling. Answer or decline.'
+    : isPrivateTime && privateSummary
+      ? 'PRIVATE ROUTINE SUMMARY\nLast session: ' + privateLastSessionLabel
+        + '\nTotal sessions: ' + privateSummary.totalSessions
+        + '\nSessions in the last 7 days: ' + privateSummary.sessionsLast7Days
+        + '\nSessions in the last 30 days: ' + privateSummary.sessionsLast30Days
+        + '\nRoutine familiarity: Level ' + privateSummary.level
+        + '\nReadiness estimate: ' + privateSummary.readinessPercent + '% · ' + privateSummary.readinessLabel
+        + '\n\nThis is a fictional in-game estimate, not a real-world health measure.\n\n'
+        + event.text
+      : event.text;
+  $('#personal-activity-context').textContent = isIncomingAppaCall
+    ? 'PHONE · INCOMING CALL'
+    : isFamilyCall ? 'PHONE · FAMILY CALL' : isPrivateTime ? 'CANDY · PRIVATE ROUTINE' : 'CANDY · PERSONAL TIME';
   const callPresentation = $('#family-call-presentation');
-  callPresentation.hidden = !isFamilyCall;
+  callPresentation.hidden = !isPhoneCall;
   callPresentation.querySelector('#family-call-hangup')?.remove();
-  if (isFamilyCall && phoneCallSession) {
-    const isVideoCall = event.title.startsWith('A video call with ');
-    const contactName = event.title.replace(/^A (?:video )?call with /, '');
+  if (isPhoneCall && phoneCallSession) {
+    const isVideoCall = isFamilyCall && event.title.startsWith('A video call with ');
+    const contactName = isIncomingAppaCall ? 'Appa' : event.title.replace(/^A (?:video )?call with /, '');
     $('#family-call-avatar').textContent = contactName === 'Amma' ? 'A' : contactName === 'Appa' ? 'R' : contactName === 'Akka' ? 'N' : 'AR';
     $('#family-call-mode').textContent = isVideoCall ? 'ILLUSTRATED VIDEO CALL' : 'VOICE CALL';
     $('#family-call-contact').textContent = contactName;
-    $('#family-call-status').textContent = isVideoCall ? 'CONNECTED · INVITATION-BASED STORY SCENE' : 'CONNECTED · FAMILY CONVERSATION';
-    $('#family-call-note').textContent = isVideoCall
-      ? 'An authored illustrated scene. No live camera feed or microphone connection. Close this panel to resume the same call.'
-      : 'An authored family conversation. No live audio connection. Close this panel to resume the same call.';
-    if (!phoneCallSession.selectedChoiceFlag) {
+    $('#family-call-status').textContent = incomingRinging
+      ? 'INCOMING CALL'
+      : isIncomingAppaCall
+        ? 'CONNECTED · STORY CALL'
+        : isVideoCall ? 'CONNECTED · INVITATION-BASED STORY SCENE' : 'CONNECTED · FAMILY CONVERSATION';
+    $('#family-call-note').textContent = incomingRinging
+      ? 'Appa is calling during the existing Thursday-evening story window. Answer or decline. This is an authored in-game event, not a live device call.'
+      : isIncomingAppaCall
+        ? 'An authored family call. Close this panel to resume; HANG UP marks the one-time call as missed.'
+        : isVideoCall
+          ? 'An authored illustrated scene. No live camera feed or microphone connection. Close this panel to resume the same call.'
+          : 'An authored family conversation. No live audio connection. Close this panel to resume the same call.';
+    const canHangUp = isFamilyCall
+      ? !phoneCallSession.selectedChoiceFlag
+      : isIncomingAppaCall && phoneCallSession.phase !== 'ringing';
+    if (canHangUp) {
       const hangup = document.createElement('button');
       hangup.type = 'button';
       hangup.id = 'family-call-hangup';
@@ -8153,7 +8248,9 @@ function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true):
       hangup.textContent = 'HANG UP';
       hangup.addEventListener('click', () => {
         if (!getPhoneCallSession(state.flags)) return;
-        state.flags = endPhoneCall(state.flags);
+        state.flags = isIncomingAppaCall
+          ? [...endPhoneCall(state.flags), 'c2-72-missed']
+          : endPhoneCall(state.flags);
         save(true);
         $('#personal-activity-modal').hidden = true;
         if (state.mode === 'free-roam') renderDailyLife();
@@ -8176,9 +8273,9 @@ function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true):
     const continueButton = document.createElement('button');
     continueButton.type = 'button';
     continueButton.className = 'choice-button';
-    continueButton.textContent = isFamilyCall ? 'END CALL' : 'CONTINUE';
+    continueButton.textContent = isPhoneCall ? 'END CALL' : 'CONTINUE';
     continueButton.addEventListener('click', () => {
-      if (isFamilyCall && !getPhoneCallSession(state.flags)) return;
+      if (isPhoneCall && !getPhoneCallSession(state.flags)) return;
       if (event.id === 'private-time') {
         recordPrivateTimeSession(state.flags, state.world.dayIndex * 4 + state.world.periodIndex + 1);
       } else {
@@ -8194,14 +8291,16 @@ function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true):
           const ingredients = cooked.recipe.ingredients.map(item => item.name + ' × ' + item.quantity).join(', ');
           state.history.push('Kitchen — prepared ' + cooked.recipe.name + ' using ' + ingredients + '.');
         }
-        const journalTitle = event.id === 'family-call' ? getFamilyCallJournalTitle(choice.flag, event.title.startsWith('A video call with ') ? 'video' : 'voice') ?? event.title : event.title;
+        const journalTitle = event.id === 'family-call'
+          ? getFamilyCallJournalTitle(choice.flag, event.title.startsWith('A video call with ') ? 'video' : 'voice') ?? event.title
+          : event.title;
         state.history.push('Candy — ' + event.title + ': ' + event.text);
         state.history.push('You chose: ' + choice.label);
         state.history.push(choice.response);
         applyPersonalActivityCompletionFlags(state.flags, event, choice);
         recordJournalEntry(event.category ?? (event.completeFlag ? 'festival' : 'personal'), journalTitle, choice.response, event.category === 'festival' || (!event.category && event.completeFlag) ? 'festival:' + event.completeFlag : undefined);
       }
-      if (event.id === 'family-call') state.flags = endPhoneCall(state.flags);
+      if (isPhoneCall) state.flags = endPhoneCall(state.flags);
       if (state.mode === 'free-roam' && advanceTime) advanceWorldTimeWithinNeighbourHomeVisit();
       $('#personal-activity-modal').hidden = true;
       save(true);
@@ -8212,53 +8311,89 @@ function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true):
     choices.append(continueButton);
   };
 
-  const resumedChoice = phoneCallSession?.selectedChoiceIndex === undefined
-    ? undefined
-    : availableChoices[phoneCallSession.selectedChoiceIndex];
-  if (phoneCallSession?.selectedChoiceFlag) {
-    if (!resumedChoice || resumedChoice.flag !== phoneCallSession.selectedChoiceFlag) {
-      state.flags = endPhoneCall(state.flags);
+  if (incomingRinging) {
+    const answer = document.createElement('button');
+    answer.type = 'button';
+    answer.className = 'choice-button';
+    answer.textContent = 'ANSWER';
+    answer.addEventListener('click', () => {
+      const answeredFlags = answerPhoneCall(state.flags);
+      if (!answeredFlags) {
+        toast('This incoming call can no longer be answered.');
+        return;
+      }
+      state.flags = answeredFlags;
+      save(true);
+      openPersonalActivity(event, false);
+    });
+    const decline = document.createElement('button');
+    decline.type = 'button';
+    decline.className = 'choice-button';
+    decline.textContent = 'DECLINE';
+    decline.addEventListener('click', () => {
+      if (!getPhoneCallSession(state.flags)) return;
+      state.flags = [...endPhoneCall(state.flags), 'c2-72-missed'];
       save(true);
       $('#personal-activity-modal').hidden = true;
-      toast('The saved call could not be resumed, so it was ended without a completed-call record.');
+      if (state.mode === 'free-roam') renderDailyLife();
+      else updatePhoneBadge();
       if (activePhoneTab === 'calls') renderPhoneCalls();
-      return;
-    }
-    showChoiceOutcome(resumedChoice);
+    });
+    choices.append(answer, decline);
   } else {
-    for (const choice of availableChoices) {
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.className = 'choice-button';
-      button.textContent = choice.label;
-      button.addEventListener('click', () => {
-        const journalTitle = event.id === 'family-call' ? getFamilyCallJournalTitle(choice.flag, event.title.startsWith('A video call with ') ? 'video' : 'voice') ?? event.title : event.title;
-        if (event.id === 'family-call') {
-          const familyArc = getFamilyCallArcEvent(choice.flag, state.flags, state.world.week);
-          if (familyArc) {
-            state.flags = endPhoneCall(state.flags);
-            state.history.push('Candy — ' + event.title);
-            state.history.push('You chose: ' + choice.label);
-            state.history.push(choice.response);
-            if (event.completeFlag && !state.flags.includes(event.completeFlag)) state.flags.push(event.completeFlag);
-            recordJournalEntry('personal', journalTitle, choice.response);
+    const resumedChoice = phoneCallSession?.selectedChoiceIndex === undefined
+      ? undefined
+      : availableChoices[phoneCallSession.selectedChoiceIndex];
+    if (phoneCallSession?.selectedChoiceFlag) {
+      if (!resumedChoice || resumedChoice.flag !== phoneCallSession.selectedChoiceFlag) {
+        state.flags = endPhoneCall(state.flags);
+        save(true);
+        $('#personal-activity-modal').hidden = true;
+        toast('The saved call could not be resumed, so it was ended without a completed-call record.');
+        if (activePhoneTab === 'calls') renderPhoneCalls();
+        return;
+      }
+      showChoiceOutcome(resumedChoice);
+    } else {
+      for (const choice of availableChoices) {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'choice-button';
+        button.textContent = choice.label;
+        button.addEventListener('click', () => {
+          if (isPhoneCall && !getPhoneCallSession(state.flags)) return;
+          const journalTitle = event.id === 'family-call'
+            ? getFamilyCallJournalTitle(choice.flag, event.title.startsWith('A video call with ') ? 'video' : 'voice') ?? event.title
+            : event.title;
+          if (isFamilyCall) {
+            const familyArc = getFamilyCallArcEvent(choice.flag, state.flags, state.world.week);
+            if (familyArc) {
+              state.flags = endPhoneCall(state.flags);
+              state.history.push('Candy — ' + event.title);
+              state.history.push('You chose: ' + choice.label);
+              state.history.push(choice.response);
+              if (event.completeFlag && !state.flags.includes(event.completeFlag)) state.flags.push(event.completeFlag);
+              recordJournalEntry('personal', journalTitle, choice.response);
+              save(true);
+              $('#personal-activity-modal').hidden = true;
+              openCharacterArc(familyArc);
+              return;
+            }
+          }
+          if (isPhoneCall) {
+            const selectedFlags = selectPhoneCallResponse(state.flags, choice.flag, availableChoices.indexOf(choice));
+            if (!selectedFlags) {
+              toast('That response is no longer available in this call.');
+              return;
+            }
+            state.flags = selectedFlags;
             save(true);
-            $('#personal-activity-modal').hidden = true;
-            openCharacterArc(familyArc);
-            return;
+            if (isFamilyCall) callPresentation.querySelector('#family-call-hangup')?.remove();
           }
-          const selectedFlags = selectPhoneCallResponse(state.flags, choice.flag, availableChoices.indexOf(choice));
-          if (!selectedFlags) {
-            toast('That response is no longer available in this call.');
-            return;
-          }
-          state.flags = selectedFlags;
-          save(true);
-          callPresentation.querySelector('#family-call-hangup')?.remove();
-        }
-        showChoiceOutcome(choice);
-      });
-      choices.append(button);
+          showChoiceOutcome(choice);
+        });
+        choices.append(button);
+      }
     }
   }
   if (event.id === 'cook-something' && availableChoices.length === 0) {
