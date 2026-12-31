@@ -7,7 +7,7 @@ Status: production direction approved internally; environment artwork not yet ap
 
 - Fictional inland coastal-Karnataka town between Udupi and Mangaluru; spacious, low-rise homes and greenery gaps.
 - Grandparents' existing house is the menu's world anchor, not a generic mansion, resort, apartment or newly invented property.
-- Visual identity: richly illustrated, grounded contemporary 2D environments; believable architecture, natural material texture, lived-in details and atmospheric depth.
+- Visual identity: realistic photographic or cinematic 3D-rendered environments presented as 2D scene plates. The game remains a 2D illustrated/VN experience; the backgrounds must read as believable real places, not hand-painted art, anime, low-poly scenery or flat geometric illustration.
 - No third-person Candy portrait. No Ananya/Meera/Devika portrait as title or loading wallpaper.
 - No geometric SVG landscape, CSS gradient landscape, unrelated stock collage, or AI-looking substitute.
 - Menu controls remain live DOM controls. Do not bake words, button shapes, progress or percentages into artwork.
@@ -17,11 +17,11 @@ Status: production direction approved internally; environment artwork not yet ap
 
 ### Main menu composition
 
-Use an editorial two-page / illustrated folio composition rather than a conventional webpage menu floating over a wallpaper:
+The final layout is not locked until the environment proof is reviewed. A restrained folio layout remains one option, but must not force a paper/ink illustration treatment onto realistic scene art. Test the realistic house plate first against a clean, integrated menu composition:
 
-- One page is a full-bleed, authored environmental illustration of the grandparents' house and its grounds. It must read as the actual property and establish the town's material/vegetation language.
+- The environment panel uses an authored realistic 3D render of the grandparents' house and grounds, with a coherent camera and physically plausible materials. It must read as the actual property and establish the town's material/vegetation language.
 - The facing page is a deliberately composed navigation surface with a strong title hierarchy, restrained menu options, clear selected state, and subtle tactile transitions.
-- The illustration and menu share a consistent paper/ink/material language. Do not use a thick opaque rectangle over the illustration.
+- The menu typography, controls and scene share one restrained visual language without obscuring the environment. Do not impose paper/ink styling or a thick opaque rectangle over the render.
 - Keep the button count limited to New Game, Continue (only when a save exists), Load, Settings and Credits. Do not invent Gallery/Extras features.
 - Ambient movement should be sparse and scene-specific (e.g. distant foliage or rain), not looping motion on every element.
 
@@ -57,17 +57,17 @@ These are visual references only; their photographs are not runtime assets and m
 | Spiral Atlas — Contemporary VN Backgrounds | Creator states consistent filtered/painted treatment, 1920×1080, CC BY with credit and link required, commercial edits permitted. https://spiralatlas.itch.io/contemporary-vn-backgrounds | Rejected for runtime: its described base-house/downtown/subway subjects do not establish coastal-Karnataka architecture or the grandparents' home. Useful as a study of style consistency only. |
 | Cacophony's Project — Modern Japanese House | Creator states 1920×1080 anime-style Japanese house; no generative AI; terms file must be checked. https://cacophonysproject.itch.io/modern-japanese-house-vn-background-pack | Rejected for runtime because its architecture and cultural setting conflict with canon. |
 | Florassence — Garden VN Backgrounds | Creator states edited Pexels source imagery, 1920×1080 and personal/commercial use. https://florassence.itch.io/garden-backgrounds | Rejected for runtime: photo/filter construction and generic garden locations do not satisfy the authored regional environment requirement. |
-| heartpunch! — Hand Painted Nature Backgrounds | Creator states six backgrounds hand-painted from scratch at 1920×1080, CC0 1.0, commercial use and edits permitted; nature scenes include hillside and mountain pathway. https://heartpunchstudio.itch.io/hand-painted-nature-backgrounds-pack | Candidate for the separate loading composition only, pending inspection of the actual files for Western Ghats fit and visual consistency. Not suitable as a house/menu illustration. |
+| heartpunch! — Hand Painted Nature Backgrounds | Creator states six backgrounds hand-painted from scratch at 1920×1080, CC0 1.0, commercial use and edits permitted. https://heartpunchstudio.itch.io/hand-painted-nature-backgrounds-pack | Rejected: the user explicitly prefers realistic environments, not hand-painted backgrounds. |
 
 | Thighlight — Modern Home Background Pack | 30+ modern-home scenes, 1920×1080, commercial use and modification allowed; listing declares AI-assisted graphics. https://thighlight.itch.io/modern-home-background-pack-full | Rejected: AI-assisted source is outside the established no-surprise-generation/art provenance standard, and its generic home design is not the Rao property. |
 | Rachel Chen — Tropical Town by the Sea | Tropical VN backgrounds; listing declares AI-assisted graphics and a single-user licence. https://rachelchen.itch.io/tropical-town-by-the-sea-pack | Rejected: AI-assisted source, beach/coastal framing and licence constraints do not suit the inland town or the bespoke grandparents' property. |
-| heartpunch! — Hand Painted Nature Backgrounds | Six hand-painted 1920×1080 PNG backgrounds; creator states CC0 1.0, commercial use and edits permitted, no generative AI. https://heartpunchstudio.itch.io/hand-painted-nature-backgrounds-pack | Conditional loading-scene candidate only. The subject list includes hillside and mountain pathway, but the actual archive images have not yet been inspected at full resolution. Do not integrate until each proposed image is visually reviewed for Western Ghats fit, palette, detail and crop safety. Not a house/menu solution. |
+
 
 No third-party background is approved for runtime by this document. Free availability is not an art-direction pass. A listing description or preview collage is not a substitute for inspecting the exact full-resolution files and included licence/readme.
 
 ## Scene asset production breakdown
 
-The title environment must be produced as individually addressable layers/assets, not one flat collage:
+The title environment must be authored as a real 3D scene and rendered to individually addressable 2D layers where useful, not one flat collage:
 
 1. Far atmosphere: sky, cloud bands, distant Western Ghats ridge and mist.
 2. Mid-ground: areca/coconut grove groupings, local tree silhouettes and neighbouring greenery with spacing that supports the canon.
@@ -94,4 +94,9 @@ Each source item requires creator/source, exact licence, original dimensions, mo
 - Main branch has no approved environment artwork in `public/assets`; the only environment reference is an old SVG candidate and is not acceptable as final art.
 - Character PNGs remain identity/scene references only and are not menu wallpaper.
 - The title currently uses CSS-built scene geometry and the boot screen only preloads the animated logo. Both need replacement/integration after suitable authored environmental art is available.
-- The first production gate is to acquire and inspect exact candidate files and licences. Only then can the team choose a suitable loading plate and decide whether the grandparents' house needs bespoke commissioned/hand-authored environment art. The folio UI and real asset-readiness contract must be implemented against approved compositions, not empty placeholders.
+- The first production gate is now an editable Blender scene for the grandparents' property. The first procedural scene source is tracked at `art-bible/blender/build_rao_house.py`; it is not an approved render and must be run and visually reviewed before runtime use. Poly Haven CC0 models/textures are candidates only after individual inspection. No hand-painted or generated-image fallback is authorised by this document. The final menu layout and separate loading composition must be designed against an approved realistic render, not empty placeholders.
+
+
+## First production artifact — GH-EXT-PROOF-001
+
+The initial editable Blender scene source and its provenance/acceptance notes are in `art-bible/blender/`. It builds the grandparents' existing property from original procedural 3D geometry: the contemporary house shell, Mangalore-tile roof, shaded veranda, timber entrance, laterite details, open boundary, tropical planting and distant ridge. The source currently has syntax validation only; no `.blend` or PNG render is claimed until Blender actually executes it. The asset register remains unchanged until the render is reviewed and approved.
