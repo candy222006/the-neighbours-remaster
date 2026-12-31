@@ -28,7 +28,7 @@ These are candidate posts, not a mandatory sequence. They should appear as part 
 - Ananya: “Some things are nicer when they stay with the person who noticed them.”
 - Meera: “Exactly. I think I needed the reminder.”
 
-**Eligibility:** Only after the player has met Meera and the relevant photography/consent context is already known. Do not unlock an image.
+**Eligibility:** `met-meera` + `c2-47-complete` + `c2-47-consent-respected`. Do not unlock an image.
 
 ### POST-ANANYA-01 — Ananya
 **Candidate text:**  
@@ -41,7 +41,7 @@ These are candidate posts, not a mandatory sequence. They should appear as part 
 - Ananya: “Only if I am allowed to move the headings around.”
 - Devika: “Please don't.”
 
-**Eligibility:** General post after Ananya is known to the player. It is not a client update and does not expose client work.
+**Eligibility:** `met-ananya`. It is not a client update and does not expose client work.
 
 ### POST-DEVIKA-01 — Devika
 **Candidate text:**  
@@ -53,7 +53,7 @@ These are candidate posts, not a mandatory sequence. They should appear as part 
 - Isha: “That is true of layouts as well.”
 - Devika: “Then we agree on one thing.”
 
-**Eligibility:** After Devika is known to the player. No professional relationship or legal-service offer is implied.
+**Eligibility:** `returned-devika-folder`. No professional relationship or legal-service offer is implied.
 
 ### POST-KAVITHA-01 — Kavitha
 **Candidate text:**  
@@ -65,7 +65,7 @@ These are candidate posts, not a mandatory sequence. They should appear as part 
 - Sandeep: “I saw the same leaves along the road. Thought the rain had done it.”
 - Kavitha: “The rain changes the conditions. The plant does the rest.”
 
-**Eligibility:** After the player has met Kavitha or the existing Nayak-home scene has established her teaching context.
+**Eligibility:** `c2-45-complete` plus the existing `kavitha-nayak` acquaintance record. Do not invent a `met-kavitha-nayak` flag.
 
 ### POST-SANDEEP-01 — Sandeep
 **Candidate text:**  
@@ -77,7 +77,7 @@ These are candidate posts, not a mandatory sequence. They should appear as part 
 - Kavitha: “You remembered it this time.”
 - Sandeep: “I am choosing to hear that as encouragement.”
 
-**Eligibility:** After the player knows Sandeep's work context. Do not create a new job or delivery quest.
+**Eligibility:** `c2-81-complete`. Do not create a new job or delivery quest.
 
 ### POST-TARA-01 — Tara
 **Candidate text:**  
@@ -89,7 +89,7 @@ These are candidate posts, not a mandatory sequence. They should appear as part 
 - Rohan: “This is why I leave the counting to someone else.”
 - Tara: “You volunteered. We remember.”
 
-**Eligibility:** After the existing music-group/rehearsal context is known. No new performance event is implied.
+**Eligibility:** `met-tara` + `c2-48-complete`. No new performance event is implied.
 
 ### POST-ROHAN-01 — Rohan
 **Candidate text:**  
@@ -101,7 +101,7 @@ These are candidate posts, not a mandatory sequence. They should appear as part 
 - Tara: “I will believe that when I see it.”
 - Rohan: “Fair.”
 
-**Eligibility:** Only if the relevant hosting/game-night context has already been introduced. This post does not create or schedule another gathering.
+**Eligibility:** `met-rohan` + `c2-26-complete`. This post does not create or schedule another gathering.
 
 ### POST-ISHA-01 — Isha
 **Candidate text:**  
@@ -113,14 +113,32 @@ These are candidate posts, not a mandatory sequence. They should appear as part 
 - Devika: “A good constraint can make the decision clearer.”
 - Isha: “I am learning that.”
 
-**Eligibility:** After her existing design-exercise context is known. Isha owns her project and final decision.
+**Eligibility:** `met-isha` + `c2-60-complete`. Isha owns her project and final decision.
+
+
+### Verified current-main mapping — stable IDs and gates
+
+Mira verified the following against current-main story arcs and existing feed records in the PR #257 coordination thread. These IDs are new and must not overwrite the three existing posts:
+
+| Candidate | Stable post ID | Author | Required context |
+|---|---|---|---|
+| POST-MEERA-01 | `meera-rain-line-01` | `meera` | `met-meera` + `c2-47-complete` + `c2-47-consent-respected` |
+| POST-ANANYA-01 | `ananya-room-principle-01` | `ananya` | `met-ananya` |
+| POST-DEVIKA-01 | `devika-plain-language-01` | `devika` | `returned-devika-folder` |
+| POST-KAVITHA-01 | `kavitha-field-note-01` | `kavitha-nayak` | `c2-45-complete` + existing `kavitha-nayak` acquaintance record |
+| POST-SANDEEP-01 | `sandeep-rain-route-01` | `sandeep-nayak` | `c2-81-complete` |
+| POST-TARA-01 | `tara-rehearsal-note-01` | `tara-nayak` | `met-tara` + `c2-48-complete` |
+| POST-ROHAN-01 | `rohan-game-night-01` | `rohan-nayak` | `met-rohan` + `c2-26-complete` |
+| POST-ISHA-01 | `isha-layout-note-01` | `isha-shetty` | `met-isha` + `c2-60-complete` |
+
+**Comment/reply knowledge gates:** Devika's comment on Ananya requires `returned-devika-folder`; Ananya's comment on Meera requires `met-ananya`; Isha's comment on Devika requires `met-isha` + `c2-60-complete`; Kavitha/Sandeep exchanges require the existing C2-45 acquaintance and C2-81 work-context gates respectively; Tara/Rohan exchanges require the corresponding `met-*` and their rehearsal/game-night context flags. A post author's reply remains hidden until its preceding comment is eligible. Do not show a later reply to a player who has not seen the context that makes the comment intelligible.
 
 ## 3. Private-message callbacks — context-gated candidates
 
 These are authored callbacks to events already present in the integrated story. They are not new major choices. Mira must map each prerequisite to the exact existing current-main flag/knowledge record before implementation. If a prerequisite cannot be mapped, omit the callback rather than create a substitute flag.
 
 ### DM-MEERA-C2-47 — Meera to Candy
-**Prerequisite:** Player has actually encountered the C2-47 photograph/consent scene and its relevant outcome is available in the current save.
+**Prerequisite:** `met-meera` + `c2-47-complete` + `c2-47-consent-respected`. All four attended C2-47 outcomes qualify; `c2-47-missed` does not.
 
 **NPC message:**  
 “I thought about that folder again. I left it as it was. I am glad I gave myself time instead of trying to make a decision just because someone was waiting for one.”
@@ -135,7 +153,7 @@ These are authored callbacks to events already present in the integrated story. 
 **Effect policy:** No automatic chemistry/affection increase. A journal/social-memory entry is permitted only if the existing narrative contract already records this callback; otherwise this remains a conversation acknowledgement.
 
 ### DM-ANANYA-C2-46 — Ananya to Candy
-**Prerequisite:** Player has actually seen the C2-46 client-room follow-up.
+**Prerequisite:** `met-ananya` + `c2-46-complete`.
 
 **NPC message:**  
 “The chair stayed where we moved it. The client says the room is easier to use now. We left the rest of it alone, which was the right decision.”
@@ -150,7 +168,7 @@ These are authored callbacks to events already present in the integrated story. 
 **Effect policy:** No new client, job, scene or relationship stat. This is a bounded callback to the existing scene.
 
 ### DM-ROHAN-C2-58 — Rohan to Candy
-**Prerequisite:** The player selected the existing outcome in which he helped Rohan frame the invitation. The exact mutually exclusive outcome flag must be confirmed from current main.
+**Prerequisite:** `met-rohan` + `c2-58-complete` + one of `r2-invite-one-game`, `r2-invite-delegate`, or `r2-invite-open-time`. Exclude `r2-invite-unsent` because the message states that Rohan sent the invitation. No new Private contact/thread is created for Rohan.
 
 **NPC message:**  
 “I sent it. Rewrote the first line more times than I want to admit, but I sent it. It sounds like me now, which was the point.”
