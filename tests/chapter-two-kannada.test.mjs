@@ -34,7 +34,7 @@ test('Chapter Two runtime story sources contain no Kannada-script text', async (
   const violations = [];
   for (const file of files) {
     const source = await readFile(file, 'utf8');
-    if (/[\\u0C80-\\u0CFF]/.test(source)) {
+    if (/[\u0C80-\u0CFF]/.test(source)) {
       violations.push(file.pathname);
     }
   }
