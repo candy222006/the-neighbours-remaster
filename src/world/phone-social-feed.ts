@@ -8,7 +8,7 @@ export type SocialFeedComment = {
   authorName: string;
   body: string;
   requiresFlags: readonly string[];
-  requiresRelationship?: { characterId: string; minimumFamiliarity: number };
+  requiresRelationship?: { characterId: string; familiarityGreaterThan: number };
   replyToId?: string;
 };
 
@@ -37,7 +37,7 @@ const POST_TARA = ['met-tara', 'c2-48-complete'] as const;
 const POST_ROHAN = ['met-rohan', 'c2-26-complete'] as const;
 const POST_ISHA = ['met-isha', 'c2-60-complete'] as const;
 
-const KAVITHA_KNOWN = { characterId: 'kavitha-nayak', minimumFamiliarity: 1 } as const;
+const KAVITHA_KNOWN = { characterId: 'kavitha-nayak', familiarityGreaterThan: 0 } as const;
 
 export const AUTHORED_SOCIAL_FEED_POSTS: readonly SocialFeedPost[] = [
   {
@@ -260,7 +260,7 @@ function relationshipIsKnown(
 ): boolean {
   if (!relationship) return true;
   const records = relationships as Record<string, { familiarity?: number } | undefined>;
-  return (records[relationship.characterId]?.familiarity ?? 0) >= relationship.minimumFamiliarity;
+  return (records[relationship.characterId]?.familiarity ?? 0) > relationship.familiarityGreaterThan;
 }
 
 function requirementsMet(
