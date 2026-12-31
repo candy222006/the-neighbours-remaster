@@ -1,5 +1,5 @@
 export type BattleInput = { moveX: number; moveY: number; aimX: number; aimY: number; fire: boolean };
-export type BattleUnit = { id: number; x: number; y: number; hp: number; alive: boolean; angle: number; cooldown: number; bot: boolean; kills: number; vx?: number; vy?: number; armour?: number; weapon?: 'pistol' | 'rifle'; ammo?: number; reserve?: number; reloadTimer?: number };
+export type BattleUnit = { id: number; x: number; y: number; hp: number; alive: boolean; angle: number; cooldown: number; bot: boolean; kills: number; vx?: number; vy?: number; armour?: number; weapon?: 'pistol' | 'rifle'; ammo?: number; reserve?: number; reloadTimer?: number; lastShotAt?: number };
 export type BattleBullet = { x: number; y: number; vx: number; vy: number; owner: number; life: number; damage: number };
 export type BattleLoot = { id: number; x: number; y: number; kind: 'ammo' | 'medkit' | 'rifle' | 'armour'; amount: number };
 export type BattleState = {
@@ -54,7 +54,7 @@ export function reloadBattleWeapon(state:BattleState):BattleState{
 export function fireBattleWeapon(state:BattleState, aimX:number, aimY:number):BattleState{
   if(state.ended||!state.player.alive||state.reloadTimer>0||state.fireCooldown>0||state.ammo<=0)return state;
   const p=state.player, angle=Math.atan2(aimY,aimX);
-  p.angle=angle;
+  p.angle=angle;p.lastShotAt=state.elapsed;
   const spread=state.weapon==='rifle'?.035:.012;
   const a=angle+(random(state.seed+Math.floor(state.elapsed*1000))-.5)*spread;
   const speed=state.weapon==='rifle'?780:650;
@@ -142,6 +142,7 @@ export function stepBattle(state:BattleState,input:BattleInput,deltaSeconds:numb
       const aimBase=Math.atan2(leadY-bot.y,leadX-bot.x);
       const precision=role===2?.075:role===1?.125:.105;
       const aim=aimBase+(random(state.seed+bot.id*313+Math.floor(state.elapsed*13))-.5)*precision;
+      bot.lastShotAt=state.elapsed;
       const rifle=bot.weapon==='rifle';
       state.bullets.push({x:bot.x+Math.cos(aim)*19,y:bot.y+Math.sin(aim)*19,vx:Math.cos(aim)*(rifle?480:430),vy:Math.sin(aim)*(rifle?480:430),owner:bot.id,life:1.5,damage:rifle?11:9});
       bot.ammo=Math.max(0,(bot.ammo??0)-1);
