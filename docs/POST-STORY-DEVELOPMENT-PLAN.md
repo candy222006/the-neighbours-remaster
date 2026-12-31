@@ -68,28 +68,25 @@ The ordered technical phases below remain the execution order. Phases 0–3 are 
 - Non-blocking depth improvements belong in Refining & Enhancing.
 
 ### Phase 4 — Phone ecosystem
-**Status: active / reopened on 31 December 2026.** The earlier no-code acceptance remains withdrawn as a product-completion decision.
+**Status: integrated systems complete; final content acceptance awaits Candy's decision on invitation breadth.**
 
-**Integrated main baseline:** `e10b649f6d7ea82ebc0a341068b5605a03333849`. PR #457/#458 complete outgoing and the existing incoming C2-72 family-call lifecycle. PR #460 integrates text-only profiles, profile links and save-local player feed updates. PR #461 corrects the profile test loader. PR #460 exact-head Verify #53004180033 passed 1,219/1,219 automated tests and 42/42 desktop/narrow browser tests; post-merge Verify #53004694652 and Pages deploy #53004694689 passed.
+**Integrated runtime baseline:** `297c8a6630b22c3c90ef4d7ebb6e86a0d21534bb`. PR #457/#458 complete outgoing and the existing C2-72 incoming family-call lifecycle. PR #460 integrates text-only profiles, author navigation and save-local player feed updates. PR #461 standardises the profile test loader. PR #462 verifies the existing Ananya invitation → My Plans → phone calendar → exact due alert route and clarifies Camera's scene-memory boundary.
+
+PR #462 exact-head Verify #53005882043 passed 1,219/1,219 automated tests and 46/46 desktop/narrow browser tests. Post-merge Main Verify #53006451825 and Pages deploy #53006451856 passed.
 
 **Integrated player-facing systems**
 - Meera C2-47 player-originated messaging is save-backed, multi-turn and authored, delayed to existing schedule windows and deep-linked through Alerts. Arbitrary free-text messages remain local notes/comments; they do not produce fabricated NPC replies.
 - The neighbourhood feed has the eight-post authored slice, gated comments/replies, persistent publication/read/like state, text-only profiles for the eight existing identities, and save-local player posts with a 20-post/240-character bound and deletion. Player posts are not delivered to residents and create no NPC reply or relationship effect.
 - Outgoing and incoming family calls are save-backed for the four existing contacts and the existing C2-72 Appa event. Calls have clear connected/answer/decline/end/resume states and journal-derived history. Video calls remain invitation-gated illustrated scenes, not live AV.
-- Calendar, My Plans, Alerts, personal reminders, scene-memory Camera/Gallery and local phone/computer handoffs remain grounded in existing state. The calendar's authored objective catalogue still contains one invitation: Ananya's Saturday lane clean-up.
+- Calendar, My Plans, Alerts, personal reminders, scene-memory Camera/Gallery and local phone/computer handoffs are grounded in existing state. Browser coverage verifies the current invitation → decision → plan → calendar → due alert path.
+- Camera saves an illustrated scene/place memory and does not access device camera permissions. Gallery displays saved moments. Shared transfers notes/documents within the active save; it is not cloud or external sharing.
 
-**Current bounded acceptance slice**
-- Branch `avi/phase4-calendar-and-camera-acceptance-2026-12-31` adds real browser interaction coverage for the existing invitation → accept → My Plans → phone calendar → exact due alert path.
-- It clarifies that Camera saves an illustrated scene memory and does not access the device camera. Gallery displays those memories; Shared transfers notes/documents only inside the active save.
-- This slice adds no new story event, invitation, character, schedule, relationship consequence, external sharing or device permission.
+**Final content gate**
+- The authored objective catalogue contains one invitation: Ananya's Saturday lane clean-up. The current system is coherent and fully wired; the content breadth is narrow.
+- Research confirms the current objective/reminder architecture is the correct model. More invitations, events, recurring commitments or NPC social replies are creative content, not a technical gap. Candy must approve that expansion before any new event or authored response is added.
+- Do not manufacture filler, turn Rohan's C2-58 invitation-writing scene into a player commitment, or convert Meera's open-ended walk line into a scheduled event without approval.
 
-**Remaining Phase 4 work**
-1. Verify the existing calendar/plan flow end-to-end, including the scheduled activity and journal outcome, save-slot isolation and exact notification routing.
-2. Complete Camera/Gallery/Shared honesty and cross-system acceptance without implying physical camera access, cloud sharing or external delivery.
-3. Run combined save-slot, offline-restart, notification, interruption and desktop/narrow-browser regression.
-4. Decide whether one authored invitation is sufficient. Research confirms the current objective/plan/reminder lifecycle is the right canonical model; adding invitations, events, NPC social replies or new schedule content is a creative-content decision and requires Candy's explicit approval. Do not fabricate filler to populate the calendar.
-
-**Exit:** believable, persistent and offline-safe phone interactions; authored family-call flows; a bounded social layer; exact alerts; calendar and reminder state projected from canonical world state; truthful utility labels; all required automated and browser checks green. Phase 5 remains queued until this combined acceptance is complete.
+**Exit:** all existing phone systems and their save/notification/browser contracts are integrated and verified. Phase 4 is fully accepted only after Candy decides whether the single invitation is sufficient or approves a bounded authored-content expansion. Phase 5 remains queued until then.
 
 ### Phase 5 — Computer and substantial games
 **Status: queued; do not start implementation until Phase 4 is accepted.**
