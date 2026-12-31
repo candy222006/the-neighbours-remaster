@@ -4,24 +4,25 @@
 - Before each substantial task, research that exact task through mature/adult visual-novel design patterns, open-source implementations and relevant current technology.
 - Inspect our own implementation first; verify licences before code/asset reuse; compare choices against the existing TypeScript/browser/Android-WebView architecture.
 - Record what was learned, what to adopt/reject, recommendation, risks and tests before implementation. Link the brief in the task PR.
-- Initial Phase 4 phone-ecosystem findings: [task-specific research note](research/PHASE-4-PHONE-ECOSYSTEM.md), under the [research protocol](RESEARCH-LED-DEVELOPMENT-PROTOCOL.md). Each later task requires a new focused brief; no blanket engine migration or new dependency.
+- Existing research notes are task-specific, not blanket approvals.
 
 ## Current verified status — 31 December 2026
-- Last verified main: `ea6155bc9a9b34087e79ff4601265d51d4790d78`.
+- Last verified main: `b54a3dc25f44c0615e508400b3d1b3a22e671605`.
 - PR #432 production plan and PR #433 research protocol are merged and controlling.
-- Phase 4 is formally accepted by Avi via PR #257 after the six-area matrix passed and exact-main Verify #52949285178 plus Pages deployment #52949285159 succeeded.
-- Phase 5 is active. First bounded slice: Last Stand career records; research brief: [Phase 5 Last Stand career records](research/PHASE-5-LAST-STAND-CAREER-RECORDS.md).
-- Chapters One and Two are integrated (#424 and #423). Old Chapter Two PR #283 and Chapter One PR #371 are closed without merging; their old handoff snapshots are historical.
+- **Phase 4 phone ecosystem is active/reopened.** Candy's product-value review withdrew the earlier no-code acceptance as a product-completion decision. The old matrix checked narrow technical flows but did not establish a useful two-way messaging/social/call experience. See [Phone and Computer — Player-Value Audit](DEVICE-ECOSYSTEM-PLAYER-VALUE-AUDIT-2026-12-31.md).
+- **Phase 5 computer/games is queued.** The computer has four fictional local websites/nine pages, a local mailbox with three generic starter messages, checkbox-heavy Projects/Work, basic personal tools and three game experiences. There is no social-media platform or YouTube-like video platform/site.
+- The Last Stand career-record proposal is deferred; do not continue it as the next implementation task.
 - PR #414 is a planning build awaiting owner device feedback, not the later Test APK gate. PR #153 audio work remains parked for Phase 8.
+- Chapters One and Two are integrated (#424 and #423). No new story chapter work is authorized by this device audit.
 
 ## Current production plan
 - Controlling plan: [Post-Story Development and Delivery Plan](POST-STORY-DEVELOPMENT-PLAN.md).
 - User-approved delivery order: Core Development → Refining & Enhancing → Polishing → Test APK → Final Android Compilation/Delivery.
-- Plan creation baseline: `b699041f43200177f1e6544c6f8d0091356c9601`; latest verified main: `ea6155bc9a9b34087e79ff4601265d51d4790d78`. Re-fetch before every task.
-- Current active feature phase: Phase 5 computer/games. Mira implements the Last Stand career-record slice after reading its task-specific research brief; Avi reviews exact-head evidence and retains merge authority.
-- Audio is explicitly planned in Phase 8 with animation, cinematics and environment presentation. Audio PR #153 remains parked until that phase.
-- Asset-upload hold remains active. Do not inspect, generate, review or integrate held artwork until Candy lifts it.
-- Android packaging/device acceptance is deferred until after refinement and polish. Candy's established manual APK workflow remains the default unless he changes it.
+- Latest verified main: `b54a3dc25f44c0615e508400b3d1b3a22e671605`. Re-fetch before every task.
+- Immediate: revised Phase 4 phone acceptance matrix and meaningful message/social/call loops. Mira owns technical implementation; Avi owns authored NPC messages/posts/call content and narrative consequences. Coordinate in PR #257.
+- After Phase 4 acceptance, begin Phase 5 with a fresh task-specific computer research brief. Prioritise the social/video web ecosystem and substantive workflows; do not automatically resume Last Stand career stats.
+- Audio is planned in Phase 8. Asset-upload hold remains active. Android packaging/device acceptance is deferred until after refinement and polish.
+- Product-value rule: a UI control or persisted flag is not a completed feature. Require a meaningful complete player loop, believable response, cross-system consistency, persistence and genuine UI interaction coverage.
 
 ## Integrated story and canon
 - Chapters One and Two are integrated into `main` through PRs #424 and #423.
