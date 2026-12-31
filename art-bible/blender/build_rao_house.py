@@ -26,21 +26,15 @@ scene.world=world; world.use_nodes=True
 wn=world.node_tree.nodes; wl=world.node_tree.links
 wn.clear()
 bg=wn.new("ShaderNodeBackground"); bg.inputs["Strength"].default_value=.22
-hdri_path=os.path.join(HERE,"assets","overcast_soil_puresky_2k.hdr")
-if os.path.exists(hdri_path):
-    env=wn.new("ShaderNodeTexEnvironment")
-    env.image=bpy.data.images.load(hdri_path,check_existing=True)
-    texcoord=wn.new("ShaderNodeNewGeometry")
-    env.projection="EQUIRECTANGULAR"
-    wl.new(texcoord.outputs["Incoming"],env.inputs["Vector"])
-    wl.new(env.outputs["Color"],bg.inputs["Color"])
-    world["environment_source"]="Poly Haven — Overcast Soil (Pure Sky), 2K, CC0"
-else:
-    sky=wn.new("ShaderNodeTexSky"); sky.sky_type="NISHITA"; sky.sun_elevation=radians(24); sky.sun_rotation=radians(132)
-    sky.air_density=1.15; sky.dust_density=1.1; sky.ozone_density=1.0
-    wl.new(sky.outputs["Color"],bg.inputs["Color"])
+# The downloaded HDRI is retained in the asset workbench, but its current world
+# mapping produces a magenta cast in the review render. Use a physically based
+# Nishita sky until that source mapping is corrected and visually validated.
+sky=wn.new("ShaderNodeTexSky"); sky.sky_type="NISHITA"
+sky.sun_elevation=radians(28); sky.sun_rotation=radians(138)
+sky.air_density=1.2; sky.dust_density=1.0; sky.ozone_density=1.0
+wl.new(sky.outputs["Color"],bg.inputs["Color"])
 out=wn.new("ShaderNodeOutputWorld"); wl.new(bg.outputs["Background"],out.inputs["Surface"])
-scene.view_settings.exposure=-.15
+scene.view_settings.exposure=-.1
 # Materials
 def material(name, color, rough=.8, scale=30, bump=.1):
     m=bpy.data.materials.new(name); m.diffuse_color=(*color,1); m.use_nodes=True
@@ -187,7 +181,7 @@ if os.path.exists(pachira_path):
         data_to.objects=[name for name in data_from.objects if name]
     root=bpy.data.objects.new("Poly Haven Pachira Aquatica 01 — scanned tree",None)
     scene.collection.objects.link(root)
-    root.location=(-12.0,-2.8,0); root.scale=(.86,.86,.86)
+    root.location=(-12.0,-5.0,0); root.scale=(1.0,1.0,1.0)
     for obj in data_to.objects:
         if obj:
             scene.collection.objects.link(obj)
