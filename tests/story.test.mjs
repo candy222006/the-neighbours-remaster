@@ -2077,7 +2077,7 @@ test('phone calendar and notification centre use persistent story/world state', 
   assert.match(main, /allScheduledPeople\(selectedPhoneCalendarDay/);
   assert.match(main, /phone-thread-read:/);
   assert.match(main, /phone-feed-seen:/);
-  assert.match(main, /notifications: messages \+ privateThreads \+ familyCheckIns \+ posts \+ reminders/);
+  assert.match(main, /notifications: messages \+ privateThreads \+ familyCheckIns \+ authoredPrivateMessages \+ posts \+ reminders/);
   assert.match(css, /\.phone-calendar-days/);
   assert.match(css, /\.phone-notification/);
 });
