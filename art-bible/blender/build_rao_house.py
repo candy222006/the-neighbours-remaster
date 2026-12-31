@@ -3,7 +3,7 @@ Run: blender -b --python build_rao_house.py
 Creates an editable .blend and 2560x1440 PNG beside this script.
 Original procedural geometry/materials only; no stock or generated images.
 """
-import bpy, math, random
+import bpy, math, random, os
 from mathutils import Vector
 from math import sin, cos, pi, radians
 random.seed(260101)
@@ -11,8 +11,9 @@ HERE=bpy.path.abspath("//")
 # Reset
 bpy.ops.object.select_all(action="SELECT"); bpy.ops.object.delete(use_global=False)
 scene=bpy.context.scene
-scene.render.engine="CYCLES"; scene.cycles.samples=48; scene.cycles.use_denoising=True
-scene.render.resolution_x=2560; scene.render.resolution_y=1440; scene.render.resolution_percentage=100
+preview=os.environ.get("NEIGHBOURS_PREVIEW")=="1"
+scene.render.engine="CYCLES"; scene.cycles.samples=12 if preview else 64; scene.cycles.use_denoising=True
+scene.render.resolution_x=1280 if preview else 2560; scene.render.resolution_y=720 if preview else 1440; scene.render.resolution_percentage=100
 scene.render.image_settings.file_format="PNG"; scene.render.image_settings.color_mode="RGBA"
 scene.view_settings.view_transform="AgX"; scene.render.filepath=HERE+"rao_house_exterior_proof.png"
 scene.world.color=(0.20,0.24,0.28)
