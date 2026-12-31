@@ -30,6 +30,11 @@
       "path": "public/assets/branding/the-neighbours-animated-logo.svg",
       "format": "svg",
       "bytes": 5021
+    },
+    {
+      "path": "public/assets/animated/title-neighbourhood.svg",
+      "format": "svg",
+      "bytes": 6396
     }
   ],
   "deferredReferences": []
