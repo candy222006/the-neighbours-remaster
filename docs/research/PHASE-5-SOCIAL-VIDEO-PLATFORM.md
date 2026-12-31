@@ -129,29 +129,26 @@ Maintain separate statuses: proposed, sourced, rights-checked, approved, created
 - Video/audio production or playback integration while the current asset/audio holds remain active.
 - Any use of unapproved user artwork or media.
 
-## 8. Holds and next execution gates
+## 8. Asset availability and next execution gates
 
-**The repository's current governing instructions keep the user-controlled asset-upload hold active.** This brief does not lift it. Do not inspect, review, generate, source, modify or integrate uploaded artwork/media until Candy explicitly lifts the hold. Phase 8 also owns the audio runtime; do not add audio-system work in this slice.
+Candy explicitly lifted the asset-upload hold on 31 December 2026. The currently supplied visual inputs are character reference images only; no separate environment/location, social-photo or video library has been supplied. Character references may be used as identity anchors, but neither they nor generated variants are automatically approved for canon/runtime use.
 
-Allowed preparation while held:
-- author this research/architecture brief;
-- design typed metadata contracts and validation requirements;
-- write captions, transcripts, post copy and comment copy only where supported by existing canon/story;
-- define a content inventory with every proposed asset clearly marked **needed / not created / not approved**.
+The asset sourcing, no-cost production, provenance and approval workflow is defined in [Art and Media Asset Production Plan](../ART-ASSET-PRODUCTION-PLAN.md). In summary:
+- Audit the Art Bible and repository inventory before generating or sourcing assets.
+- Preserve the master-plan priority of environment artwork before additional character portrait production.
+- Evaluate older environment concepts for adaptation to the current setting rather than assuming reuse or discarding them.
+- Use provider-agnostic free-tier generation selectively; quotas, watermarks, export rights and commercial terms must be checked against current official provider terms. Do not assume a paid subscription.
+- External assets require per-file rights/provenance checks. A library's general reputation is not a licence.
+- Generated/sourced assets remain review candidates until Candy explicitly approves them. Do not place review-only candidates in runtime `public/` or claim integration.
 
-Blocked while held:
-- inspecting uploaded images or video;
-- generating replacement/variant art or video;
-- sourcing and bundling external media;
-- integrating media files or shipping a player shell without a playable approved catalogue.
+### Next bounded production sequence
 
-### Next bounded implementation sequence
-
-1. After Candy explicitly lifts the asset hold, inspect the approved upload batch and reconcile each item with the Art Bible and runtime manifest. Do not infer approval from upload alone.
-2. Build a media inventory and content pack using only approved existing identities, canon-supported events and assets with verified rights.
-3. Implement the smallest shared-model vertical slice: one approved photo attachment visible in the same post on phone and Townline, with alt text, story gate, like/comment persistence and save-slot isolation.
-4. Once Phase 8 audio ownership is ready and a playable approved video set exists, add the local video catalogue/player and its watch-state acceptance.
-5. Verify normal, empty, gated, missing-asset, unsupported-format, interrupted-playback, save/load and cross-device behaviour. Later verify the Android WebView wrapper on an actual device.
+1. Audit existing Art Bible, repository character references, environment concepts and runtime manifest.
+2. Create a location-by-location environment gap inventory, beginning with the grandparents' house and connected spaces.
+3. Produce a small visual specification and one review candidate at a time using the best available no-cost source.
+4. After the environment foundation is coherent and approved, expand character variants and canon-supported social photographs.
+5. Keep video production separate; do not claim image/GIF generation is a complete video workflow. Verify any free video tool's current access, watermark, export and rights terms before use.
+6. Keep audio work deferred until Phase 8 and preserve offline, user-initiated media playback requirements.
 
 ## 9. Sources
 
