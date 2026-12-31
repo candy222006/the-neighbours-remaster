@@ -1097,8 +1097,6 @@ function appendMeeraPlayerOriginatedConversation(parent: HTMLElement): void {
           return;
         }
         state.flags = nextFlags;
-        state.history.push('Phone — sent an authored follow-up to Meera.');
-        recordJournalEntry('people', 'A message to Meera', opening.message);
         save(true);
         renderPhone();
         toast('Message sent to Meera.');
@@ -1155,8 +1153,6 @@ function appendMeeraPlayerOriginatedConversation(parent: HTMLElement): void {
           return;
         }
         state.flags = nextFlags;
-        state.history.push('Phone — replied to Meera: ' + response.label);
-        recordJournalEntry('people', 'A message with Meera', response.label);
         save(true);
         renderPhone();
         toast('Reply sent to Meera.');
