@@ -29,3 +29,8 @@ Development-workflow upgrade implemented on `avi/development-workflow-upgrade`.
 
 ## Next
 Resume Chapter One/Two story completion under these workflow rules, keeping the story PRs separate.
+
+
+## Chapter Two continuity note — 31 December 2026
+
+Nikhil's introduction in the Corner Café mainline scene uses the existing `cafe-talked-to-nikhil` conversation flag; `visited-cafe` records location discovery only. Sahana introduces herself by name in her first mainline pharmacy conversation because no earlier authored introduction exists. Neither change creates a new flag or route.
