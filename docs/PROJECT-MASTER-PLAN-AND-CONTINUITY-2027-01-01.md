@@ -6,7 +6,7 @@
 **Owner:** Candy  
 **Delivery and creative lead:** Avi  
 **Technical implementation lead:** Mira  
-**Baseline inspected:** `main` at `cd291a35ef42a31ec2497ff017a740ec66dc22c9`
+**Current main snapshot:** `4caee6574d01419aa1e621c1a7b928e6532bbb09` (documentation-only revert after the inspected code baseline)
 
 > This document consolidates the current project direction and the most recent decisions recovered from the repository and available conversation history. It supersedes older exported master-plan/handoff documents and conflicting draft execution orders **where this document records a newer decision**. It does not silently turn proposals into canon or unmerged work into completed work.
 
@@ -214,9 +214,9 @@ Mira owns technical implementation within the agreed requirements: systems, UI m
 
 ### Main and verification
 
-- Current `main` inspected: `cd291a35ef42a31ec2497ff017a740ec66dc22c9`.
-- Latest game Verify observed: run **#53145451475**, completed successfully on that main commit.
-- Latest Pages deploy observed: run **#53145451418**, completed with **failure** on that same commit. Do not describe deployment as green until the failure is inspected and a later successful deploy is observed.
+- Current `main` snapshot: `4caee6574d01419aa1e621c1a7b928e6532bbb09` (documentation-only revert after the code baseline inspected for this reset).
+- On the preceding code baseline `cd291a35ef42a31ec2497ff017a740ec66dc22c9`, game Verify **#53145451475** passed and Pages deploy **#53145451418** failed.
+- Verify **#53177472168** for the current main snapshot was still in progress and Pages deploy **#53177472140** was pending at the time of this update. Do not claim deployment is green until a successful run is observed.
 - Browser/desktop/narrow-viewport checks are not physical Android acceptance. No verified APK or physical Realme P4 Pro acceptance is claimed by this snapshot.
 
 ### Relevant open PRs — proposals only
