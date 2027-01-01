@@ -496,7 +496,7 @@ test('daily life is unlocked at the first-week ending and resumes from its saved
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(main, /id="daily-life-screen"/);
   assert.match(main, /id="start-free-roam"/);
-  assert.match(main, /id="explore-button" hidden/);
+  assert.match(main, /id="explore-button"[^>]*hidden/);
   assert.match(main, /version: 12/);
   assert.match(main, /mode: 'story' \| 'free-roam'/);
   assert.match(main, /world: restoredWorld/);
@@ -1196,9 +1196,23 @@ test('the quiet Saturday route offers three complete, distinct domestic alternat
 });
 
 
+test('gameplay navigation uses original Neighbours icon artwork without an external icon library', async () => {
+  const [main, icons] = await Promise.all([
+    readFile(new URL('../src/main.ts', import.meta.url), 'utf8'),
+    readFile(new URL('../src/ui/game-icons.ts', import.meta.url), 'utf8')
+  ]);
+  assert.match(main, /import \{ gameIcon \} from '\.\/ui\/game-icons'/);
+  assert.doesNotMatch(main, /data-lucide|from 'lucide'|createIcons\(/);
+  for (const icon of ['map', 'phone', 'menu', 'continue', 'save', 'slots', 'sunrise', 'house', 'calendar', 'journal', 'bag', 'history', 'people', 'settings', 'return']) {
+    assert.ok(icons.includes(icon + ':'), 'missing original icon artwork: ' + icon);
+  }
+  assert.match(icons, /class="game-icon"/);
+  assert.match(icons, /class="accent"/);
+});
+
 test('title and in-game menus expose functional navigation without replacing the story state', async () => {
   const source = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  for (const id of ['start-button', 'continue-button', 'save-slots-button', 'title-settings-button', 'credits-button', 'menu-button', 'resume-button', 'menu-save-button', 'menu-save-slots-button', 'menu-calendar-button', 'menu-journal-button', 'menu-settings-button', 'calendar-button', 'journal-button', 'return-title-button']) {
+  for (const id of ['start-button', 'continue-button', 'save-slots-button', 'title-settings-button', 'credits-button', 'menu-button', 'resume-button', 'menu-save-button', 'menu-save-slots-button', 'menu-calendar-button', 'menu-journal-button', 'menu-settings-button', 'return-title-button']) {
     assert.ok(source.includes('id="'+id+'"') || source.includes("id='"+id+"'"), 'missing menu control: ' + id);
   }
   assert.match(source, /save\(true\);\s*\$\('#menu-modal'\)\.hidden = true;\s*\$\('#dialogue-wrap'\)\.hidden = true;/);
@@ -1476,7 +1490,7 @@ test('Ravi Stores connects the tested economy to purchases, wallet, inventory an
 
 test('player bag exposes saved inventory, wallet and newest-first transaction history', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  assert.match(main, /id="inventory-button">BAG/);
+  assert.match(main, /id="inventory-button" class="menu-action">INVENTORY/);
   assert.match(main, /id="inventory-modal"/);
   assert.match(main, /function renderInventory\(\): void/);
   assert.match(main, /state\.economy\.wallet\.toLocaleString\('en-IN'\)/);
@@ -1493,7 +1507,7 @@ test('player bag exposes saved inventory, wallet and newest-first transaction hi
 test('phone messages and contacts unlock from authored story encounters and persist read state', async () => {
   const source = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   const storySource = await readFile(new URL('../src/story/chapter-1.ts', import.meta.url), 'utf8');
-  assert.match(source, /id="phone-button">PHONE/);
+  assert.match(source, /id="phone-button" type="button" aria-label="Open phone"/);
   assert.match(source, /id="phone-modal"/);
   assert.match(source, /function unlockedPhoneMessages\(\)/);
   assert.match(source, /flag: 'met-ananya'/);

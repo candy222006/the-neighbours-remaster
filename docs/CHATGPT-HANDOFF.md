@@ -1,5 +1,12 @@
 # Current handoff — 1 January 2027
 
+## Gameplay navigation UI slice — 1 January 2027
+- PR #483 remains draft/open and unmerged: `avi/gameplay-icon-hud-quick-menu-2027-01-01` → `main`.
+- Gameplay uses separate Map and Phone entry points plus an on-demand quick menu; existing handlers and save state are preserved.
+- Replaced rejected Lucide icons with a bespoke 15-icon inline SVG family: folded route map, detailed phone, botanical menu marks, doorway/ledger/calendar/bag motifs and warm-brass accents. No icon dependency or remote asset.
+- Updated source assertions for icon-only Phone/Map controls and menu-hosted actions; added a regression test forbidding Lucide imports/data attributes.
+- Research basis: hand-authored adventure-game iconography and cohesive visual-novel UI families; controls remain restrained, legible and touch-sized. Exact-head Verify pending; no physical handset test claimed.
+
 ## Governing rules
 - Source of truth: `candy222006/the-neighbours-remaster`; refresh main, PRs and Actions before each task.
 - Avi owns end-to-end execution and routine coordination. Candy retains consequential creative decisions and final approval of generated/sourced art before it becomes canon or runtime content.
