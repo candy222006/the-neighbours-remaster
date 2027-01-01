@@ -49,7 +49,7 @@ jobs:
 
         uses: actions/upload-artifact@v4
         with:
-          name: ananya-motion-study
-          path: ananya-motion-study.gif
+          name: ananya-source-review
+          path: ananya-source-review.jpg
           if-no-files-found: error
           retention-days: 14
