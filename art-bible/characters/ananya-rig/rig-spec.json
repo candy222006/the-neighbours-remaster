@@ -1,0 +1,95 @@
+{
+  "character": "ananya",
+  "status": "art-source-specification-only",
+  "sourceFiles": [
+    "art-bible/characters/ananya.png",
+    "art-bible/characters/ananya_bone.png",
+    "art-bible/characters/ananya-turnaround.png",
+    "art-bible/characters/ananya_exp_00_neutral.png",
+    "art-bible/characters/ananya_exp_01_warm_greeting.png",
+    "art-bible/characters/ananya_exp_02_amused.png",
+    "art-bible/characters/ananya_exp_03_laugh.png",
+    "art-bible/characters/ananya_exp_04_smile.png",
+    "art-bible/characters/ananya_exp_05_listening.png",
+    "art-bible/characters/ananya_exp_06_thoughtful.png",
+    "art-bible/characters/ananya_exp_07_concerned.png",
+    "art-bible/characters/ananya_exp_08_practical_explanation.png",
+    "art-bible/characters/ananya_exp_09_mild_exasperation.png",
+    "art-bible/characters/ananya_exp_10_firm_resolve.png",
+    "art-bible/characters/ananya_exp_11_quiet_vulnerability.png",
+    "art-bible/characters/ananya_exp_12_pleased_approval.png"
+  ],
+  "outputDirectory": "art-bible/characters/ananya-rig/",
+  "canvasPolicy": "All exported PNG layers retain the exact master portrait canvas dimensions and pixel alignment.",
+  "format": [
+    "transparent-png",
+    "ora-or-psd-or-krita-source",
+    "composite-preview",
+    "checkerboard-preview"
+  ],
+  "requiredLayers": [
+    "face-base",
+    "hair-front",
+    "eye-left-open",
+    "eye-right-open",
+    "eye-left-closed",
+    "eye-right-closed",
+    "mouth-rest",
+    "mouth-A",
+    "mouth-E",
+    "mouth-O",
+    "mouth-MBP"
+  ],
+  "optionalLayers": [
+    "brow-left",
+    "brow-right",
+    "mouth-FV",
+    "mouth-L"
+  ],
+  "reconstructionAreas": [
+    "skin behind eyelids",
+    "skin beneath mouth",
+    "forehead beneath fringe",
+    "neck and cheek overlap"
+  ],
+  "animationStates": {
+    "blink": {
+      "sequence": [
+        "eyes-open",
+        "eyes-closed",
+        "eyes-open"
+      ],
+      "durationMs": {
+        "min": 100,
+        "max": 150
+      }
+    },
+    "speaking": {
+      "mouth": [
+        "mouth-A",
+        "mouth-E",
+        "mouth-O",
+        "mouth-MBP"
+      ],
+      "note": "Timed approximation only unless synchronized to actual audio."
+    },
+    "listening": {
+      "mouth": "mouth-rest",
+      "eyes": "eyes-open",
+      "blink": "occasional"
+    },
+    "reducedMotion": {
+      "behavior": "static readable portrait"
+    }
+  },
+  "acceptanceChecks": [
+    "neutral composite matches approved portrait",
+    "natural closed-eye anatomy",
+    "authentic mouth shapes",
+    "no transparent gaps or doubled outlines",
+    "all layers share canvas dimensions and alignment",
+    "reviewed at actual dialogue size",
+    "original source files unchanged"
+  ],
+  "integrationRule": "Keep current procedural overlay until authored layers pass visual review; retain complete expression portrait crossfade as fallback."
+}
