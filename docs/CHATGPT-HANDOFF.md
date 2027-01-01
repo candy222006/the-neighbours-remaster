@@ -1,5 +1,13 @@
 # Current handoff — 1 January 2027
 
+## Gameplay navigation UI slice — 1 January 2027
+- PR #483: `avi/gameplay-icon-hud-quick-menu-2027-01-01` → `main`; draft/open, unmerged.
+- Replaced the persistent gameplay feature-name toolbar with separate Map and Phone icon controls plus an on-demand quick menu. The toolbar is hidden on the title screen; the boot/title artwork and menu actions are unchanged.
+- Moved existing daily-life, calendar, journal, inventory, history, people, save/load, settings and return-to-title actions into the quick menu. Existing handlers and active save-slot state are retained; no new feature or save schema was added.
+- Changed only `src/main.ts` and `src/style.css`. Source-level ID/listener checks passed; exact-head Verify is pending. No physical Realme P4 Pro test is claimed.
+- Next UI slice: implement the approved VN reading controls (history/rollback replay, auto-forward and safe skip) as one coherent, source-audited interaction pass; do not add unimplemented controls to the quick menu.
+
+
 ## Governing rules
 - Source of truth: `candy222006/the-neighbours-remaster`; refresh main, PRs and Actions before each task.
 - Avi owns end-to-end execution and routine coordination. Candy retains consequential creative decisions and final approval of generated/sourced art before it becomes canon or runtime content.
