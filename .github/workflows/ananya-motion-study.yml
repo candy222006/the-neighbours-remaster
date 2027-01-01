@@ -18,66 +18,35 @@ jobs:
           python-version: "3.12"
       - name: Install renderer
         run: python -m pip install --disable-pip-version-check pillow
-      - name: Render first motion study
+      - name: Inspect source anatomy and create review sheet
         run: |
           python - <<'PY'
-          from PIL import Image, ImageDraw
-          import math
+          from PIL import Image, ImageOps, ImageDraw
           from pathlib import Path
 
           root = Path("art-bible/characters")
-          body_path = root / "ananya_bone.png"
-          ref_path = root / "ananya-turnaround.png"
-          if not body_path.is_file() or not ref_path.is_file():
-              raise SystemExit("Required Ananya source PNGs were not found.")
-
-          body = Image.open(body_path).convert("RGBA")
-          turnaround = Image.open(ref_path).convert("RGBA")
-
-          # Keep both approved source images untouched. The turnaround is shown
-          # as a static identity/proportion reference; the full-body source gets
-          # a deliberately restrained whole-image idle-motion test.
-          W, H = 960, 640
-          panel_w, panel_h = 450, 560
-          left_x, right_x, top_y = 20, 490, 40
-
-          def contain(im, size):
-              sw, sh = size
-              scale = min(sw / im.width, sh / im.height)
-              nw, nh = max(1, round(im.width * scale)), max(1, round(im.height * scale))
-              return im.resize((nw, nh), Image.Resampling.LANCZOS)
-
-          ref_fit = contain(turnaround, (panel_w, panel_h))
-          ref_layer = Image.new("RGBA", (panel_w, panel_h), (0, 0, 0, 0))
-          ref_layer.alpha_composite(ref_fit, ((panel_w-ref_fit.width)//2, (panel_h-ref_fit.height)//2))
-
-          body_fit = contain(body, (panel_w, panel_h))
-          frames = []
-          for i in range(24):
-              phase = 2 * math.pi * i / 24
-              # Extremely small whole-sprite breathing/weight-shift only.
-              # This is a motion study, not a claim of a separated skeletal rig.
-              scale = 1.0 + 0.0035 * (0.5 - 0.5 * math.cos(phase))
-              dx = round(1.6 * math.sin(phase))
-              dy = round(-1.2 * math.sin(phase))
-              nw = round(body_fit.width * scale)
-              nh = round(body_fit.height * scale)
-              moving = body_fit.resize((nw, nh), Image.Resampling.LANCZOS)
-              canvas = Image.new("RGBA", (W, H), (25, 27, 31, 255))
-              draw = ImageDraw.Draw(canvas)
-              draw.rounded_rectangle((left_x-6, top_y-6, left_x+panel_w+6, top_y+panel_h+6), radius=12, fill=(39,42,48,255))
-              draw.rounded_rectangle((right_x-6, top_y-6, right_x+panel_w+6, top_y+panel_h+6), radius=12, fill=(39,42,48,255))
-              canvas.alpha_composite(ref_layer, (left_x, top_y))
-              px = right_x + (panel_w-nw)//2 + dx
-              py = top_y + (panel_h-nh)//2 + dy
-              canvas.alpha_composite(moving, (px, py))
-              frames.append(canvas.convert("RGB"))
-
-          out = Path("ananya-motion-study.gif")
-          frames[0].save(out, save_all=True, append_images=frames[1:], duration=90, loop=0, optimize=True)
-          print(f"Rendered {out} ({out.stat().st_size} bytes), {len(frames)} frames.")
+          names = ["ananya_bone.png", "ananya-turnaround.png", "ananya.png"]
+          thumbs = []
+          for name in names:
+              path = root / name
+              if not path.is_file():
+                  raise SystemExit(f"Missing source: {path}")
+              im = Image.open(path).convert("RGBA")
+              print(f"{name}: {im.width}x{im.height}, alpha_bbox={im.getchannel('A').getbbox()}")
+              bg = Image.new("RGBA", im.size, (35, 37, 42, 255))
+              bg.alpha_composite(im)
+              thumb = ImageOps.contain(bg.convert("RGB"), (440, 600), Image.Resampling.LANCZOS)
+              panel = Image.new("RGB", (460, 650), (24, 26, 30))
+              panel.paste(thumb, ((460-thumb.width)//2, 32+(600-thumb.height)//2))
+              ImageDraw.Draw(panel).text((12, 10), name, fill=(245,245,245))
+              thumbs.append(panel)
+          sheet = Image.new("RGB", (460*len(thumbs), 650), (18,20,24))
+          for i, thumb in enumerate(thumbs):
+              sheet.paste(thumb, (460*i, 0))
+          sheet.save("ananya-source-review.jpg", quality=88)
           PY
-      - name: Upload motion study
+      - name: Upload source review
+
         uses: actions/upload-artifact@v4
         with:
           name: ananya-motion-study
