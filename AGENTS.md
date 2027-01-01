@@ -8,15 +8,16 @@ Before planning or changing anything in a new chat/session:
 
 1. Read this file.
 2. Read `README.md`.
-3. Read `docs/CHATGPT-HANDOFF.md` and `docs/DEVELOPMENT-ROADMAP.md`.
-4. Read the relevant design/canon documents before touching story, characters, world, dialogue or visuals:
+3. Read `docs/PROJECT-MASTER-PLAN-AND-CONTINUITY-2027-01-01.md` as the consolidated current project plan.
+4. Read `docs/CHATGPT-HANDOFF.md` and `docs/DEVELOPMENT-ROADMAP.md`.
+5. Read the relevant design/canon documents before touching story, characters, world, dialogue or visuals:
    - `docs/GAME-DESIGN.md`
    - `docs/WORLD-BIBLE.md`
    - `docs/CHARACTER-BIBLE.md`
    - `docs/KANNADA-ENGLISH-VOICE-GUIDE.md`
    - the relevant chapter/story and interaction specifications.
-5. Inspect the latest `main` commit, current open pull requests, and the latest GitHub Actions result. Handoff notes are a starting point, not proof that status has not changed.
-6. Inspect the actual source and tests related to the task. Never infer implementation from a roadmap checkbox alone.
+6. Inspect the latest `main` commit, current open pull requests, and the latest GitHub Actions result. Handoff notes are a starting point, not proof that status has not changed.
+7. Inspect the actual source and tests related to the task. Never infer implementation from a roadmap checkbox alone.
 
 If any document conflicts with current code or another document, do not silently choose. Establish whether it is canon, implementation, a proposal, or stale status; then reconcile the documentation additively and explain the discrepancy.
 
