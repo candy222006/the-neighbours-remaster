@@ -2111,3 +2111,73 @@
     radial-gradient(ellipse at 76% 48%, rgba(65, 83, 67, .32), transparent 48%),
     linear-gradient(110deg, #111c17 0%, #18271f 52%, #101914 100%) !important;
 }
+
+/* 1 Jan 2027 — restrained in-world navigation and compact quick menu. */
+.vn-shell{position:relative}
+.topbar{
+  position:absolute;z-index:7;top:0;left:0;right:0;height:0;flex:0 0 auto;
+  padding:0;background:transparent;border:0;pointer-events:none;letter-spacing:normal
+}
+.topbar nav{
+  position:absolute;top:calc(env(safe-area-inset-top,0px) + 12px);
+  right:calc(env(safe-area-inset-right,0px) + 14px);
+  display:flex;align-items:center;gap:8px;pointer-events:auto
+}
+.topbar nav button.hud-icon-button{
+  position:relative;display:grid;place-items:center;width:48px;height:48px;min-width:48px;
+  padding:0;border:1px solid #e8ddc944;border-radius:50%;color:#f3eadb;
+  background:linear-gradient(145deg,#18251ed9,#101a16b8);
+  box-shadow:0 5px 18px #08110d44,inset 0 1px 0 #ffffff18;
+  backdrop-filter:blur(8px);transition:background .18s,border-color .18s,transform .18s
+}
+.topbar nav button.hud-icon-button:hover{border-color:#e7c49b99;background:#26372ce8;transform:translateY(-1px)}
+.topbar nav button.hud-icon-button:active{transform:scale(.96)}
+.topbar nav button.hud-icon-button svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+#phone-button #phone-unread:not([hidden]){
+  position:absolute;top:7px;right:7px;min-width:9px;height:9px;padding:0;border:1px solid #17231c;
+  border-radius:50%;background:#d8aa78;color:transparent;font-size:0
+}
+.vn-shell:has(#title-screen:not([hidden])) .topbar{display:none}
+.vn-shell>.bottom-bar{display:none}
+.menu-card{
+  width:min(590px,100%);max-height:88vh;max-height:88dvh;overflow:auto;
+  padding:clamp(18px,3vw,28px);border-color:#e5c79b66;
+  background:linear-gradient(145deg,#26372dF7,#17231df7);
+  box-shadow:0 28px 90px #050b08a8,0 1px 0 #fff2 inset
+}
+.menu-card>header{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:10px}
+.menu-card>header h2{font-size:clamp(23px,3vw,30px);letter-spacing:.01em}
+.menu-header-tools{display:flex;align-items:center;gap:12px}
+.menu-header-tools .slot-indicator{
+  color:#c8b08f;font-size:8px;font-weight:800;letter-spacing:.13em;
+  border:1px solid #d7bd9844;padding:7px 9px
+}
+.menu-card>header .menu-header-tools button{
+  width:40px;height:40px;margin:0;border:1px solid #ffffff25;border-radius:50%;
+  color:#e8ddcf;background:#ffffff08;font-size:24px;line-height:1
+}
+.menu-card>header .menu-header-tools button:hover{border-color:#d9b68b99;background:#d9b68b18}
+.menu-card>p{margin:0 0 16px;color:#bcb8a9}
+.quick-menu-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.quick-menu-grid .menu-action{min-width:0;min-height:50px;padding:11px 13px;font-size:9px;letter-spacing:.105em}
+.quick-menu-grid #resume-button{grid-column:1/-1;min-height:54px;padding-inline:17px}
+.quick-menu-grid .menu-action span{margin-left:10px;color:#d8b58d;font-size:15px}
+.quick-menu-grid .primary-menu-action span{color:#293128}
+@media(max-width:700px){
+  .topbar nav{top:calc(env(safe-area-inset-top,0px) + 8px);right:calc(env(safe-area-inset-right,0px) + 9px);gap:6px}
+  .topbar nav button.hud-icon-button{width:46px;height:46px;min-width:46px}
+  .menu-card{padding:17px}
+  .quick-menu-grid{gap:7px}
+  .quick-menu-grid .menu-action{padding:10px;font-size:8px;letter-spacing:.07em}
+}
+@media(max-height:520px) and (orientation:landscape){
+  .menu-card{width:min(760px,100%);max-height:90dvh;padding:14px 18px}
+  .menu-card>header{margin-bottom:5px}
+  .menu-card>p{margin-bottom:9px}
+  .quick-menu-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+  .quick-menu-grid #resume-button{grid-column:1/-1;min-height:44px}
+  .quick-menu-grid .menu-action{min-height:42px;padding:8px 10px;font-size:8px}
+}
+@media(prefers-reduced-motion:reduce){
+  .topbar nav button.hud-icon-button{transition:none}
+}
