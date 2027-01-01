@@ -81,9 +81,10 @@ The current experience is still a story-driven prototype, not a finished life si
 
 The automated test suite, TypeScript checks and production build are verified in GitHub Actions. This confirms the browser build, not Android delivery.
 
-The user-controlled asset-upload hold remains active: do not inspect, review, generate substitutes for, or integrate uploaded artwork until the user explicitly lifts it. Runtime environment-art integration and final visual polish remain future work. The `main` branch does not contain a completed Android WebView wrapper, installable APK or real-device acceptance; Android packaging, lifecycle/offline interruption testing and device UX remain final delivery gates. A complete audio system is also not yet implemented.
+Candy lifted the asset-upload hold on 31 December 2026. Character reference images are available; a dedicated environment/location library has not been supplied. New generated or sourced artwork remains review-only until Candy explicitly approves it. Follow the current six-house environment-first production sequence in [the master plan](docs/PROJECT-MASTER-PLAN-AND-CONTINUITY-2027-01-01.md) and [asset plan](docs/ART-ASSET-PRODUCTION-PLAN.md). The `main` branch does not contain a completed, physically accepted Android WebView release; Android packaging, lifecycle/offline interruption testing and device UX remain delivery gates. A complete audio system is also not yet implemented.
 
 ## Documentation
+- [Current master plan and continuity](docs/PROJECT-MASTER-PLAN-AND-CONTINUITY-2027-01-01.md)
 - [Game design](docs/GAME-DESIGN.md)
 - [World bible](docs/WORLD-BIBLE.md)
 - [Character bible](docs/CHARACTER-BIBLE.md)
