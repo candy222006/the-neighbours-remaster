@@ -1,22 +1,5 @@
 import './style.css';
-import {
-  createIcons,
-  Map as MapIcon,
-  Smartphone,
-  Menu,
-  ArrowUpRight,
-  Save,
-  FolderOpen,
-  Sun,
-  House,
-  CalendarDays,
-  BookOpen,
-  Package,
-  History,
-  Users,
-  Settings,
-  DoorOpen
-} from 'lucide';
+import { gameIcon } from './ui/game-icons';
 import { installDevDrawer } from './dev/dev-drawer';
 import { animateSceneEntrance } from './animation/scene-motion';
 import { animateRoomTransition } from './animation/room-transition';
@@ -223,13 +206,13 @@ app.innerHTML = `
 <main class="vn-shell">
   <header class="topbar" aria-label="In-world controls"><nav aria-label="Quick access">
     <button class="hud-icon-button" id="map-button" type="button" aria-label="Open neighbourhood map" title="Neighbourhood map">
-      <i data-lucide="map" aria-hidden="true"></i>
+      ${gameIcon('map')}
     </button>
     <button class="hud-icon-button" id="phone-button" type="button" aria-label="Open phone" title="Phone">
-      <i data-lucide="smartphone" aria-hidden="true"></i><span id="phone-unread" hidden></span>
+      ${gameIcon('phone')}<span id="phone-unread" hidden></span>
     </button>
     <button class="hud-icon-button" id="menu-button" type="button" aria-label="Open quick menu" aria-haspopup="dialog" aria-controls="menu-modal" title="Quick menu">
-      <i data-lucide="menu" aria-hidden="true"></i>
+      ${gameIcon('menu')}
     </button>
   </nav></header>
   <section class="stage">
@@ -288,34 +271,12 @@ app.innerHTML = `
     <div class="modal world-calendar-modal" id="calendar-modal" hidden><section class="modal-card world-calendar-card" role="dialog" aria-modal="true" aria-labelledby="calendar-month-title"><header><div><span class="map-eyebrow">THE TOWN · CALENDAR & WEATHER</span><h2 id="calendar-month-title"></h2></div><button data-close="calendar-modal" aria-label="Close calendar">×</button></header><div class="calendar-toolbar"><button id="calendar-prev" type="button" aria-label="Previous month">←</button><span id="calendar-current-date"></span><button id="calendar-next" type="button" aria-label="Next month">→</button></div><div class="calendar-weekdays"><span>MON</span><span>TUE</span><span>WED</span><span>THU</span><span>FRI</span><span>SAT</span><span>SUN</span></div><div id="calendar-grid" class="calendar-grid"></div><div id="calendar-day-detail" class="calendar-day-detail"></div><div id="calendar-upcoming" class="calendar-upcoming"></div></section></div>
     <div class="modal journal-modal" id="journal-modal" hidden><section class="modal-card journal-card" role="dialog" aria-modal="true" aria-labelledby="journal-title"><header><div><span class="map-eyebrow">CANDY · PRIVATE NOTES</span><h2 id="journal-title">Journal</h2></div><button data-close="journal-modal" aria-label="Close journal">×</button></header><div class="journal-toolbar"><span id="journal-count">0 ENTRIES</span><select id="journal-filter" aria-label="Filter journal entries"><option value="all">All entries</option><option value="story">Story</option><option value="people">People</option><option value="personal">Personal</option><option value="activity">Activities</option><option value="festival">Festivals</option></select></div><div id="journal-entry-list" class="journal-entry-list"></div></section></div>
     <div class="modal save-slots-modal" id="save-slots-modal" hidden><div class="modal-card save-slots-card" role="dialog" aria-modal="true" aria-labelledby="save-slots-title"><header><div><span class="map-eyebrow">LOCAL SAVES · FIVE SLOTS</span><h2 id="save-slots-title">Save slots</h2></div><button data-close="save-slots-modal" aria-label="Close save slots">×</button></header><p id="save-slots-note" class="small-note">Choose a saved story to continue.</p><div id="save-slot-list" class="save-slot-list"></div><footer class="save-slots-footer"><span id="save-slots-active">ACTIVE SLOT · SLOT 1</span><button type="button" data-close="save-slots-modal">CLOSE</button></footer></div></div>
-    <div class="modal menu-modal" id="menu-modal" hidden><div class="modal-card menu-card" role="dialog" aria-modal="true" aria-labelledby="menu-title"><header><div><span class="map-eyebrow">THE NEIGHBOURS</span><h2 id="menu-title">Take a moment</h2></div><div class="menu-header-tools"><span id="active-slot-indicator" class="slot-indicator">SLOT 1</span><button data-close="menu-modal" aria-label="Close quick menu">×</button></div></header><p class="small-note">Your story and daily life, all in one place.</p><div class="menu-actions quick-menu-grid"><button id="resume-button" class="menu-action primary-menu-action">RESUME STORY <span aria-hidden="true"><i data-lucide="arrow-up-right"></i></span></button><button id="menu-save-button" class="menu-action">SAVE CURRENT SLOT <span aria-hidden="true"><i data-lucide="save"></i></span></button><button id="menu-save-slots-button" class="menu-action">SAVE SLOTS <span aria-hidden="true"><i data-lucide="folder-open"></i></span></button><button id="explore-button" class="menu-action" hidden>DAILY LIFE <span aria-hidden="true"><i data-lucide="sun"></i></span></button><button id="town-life-button" class="menu-action">NEIGHBOURHOOD LIFE <span aria-hidden="true"><i data-lucide="house"></i></span></button><button id="menu-calendar-button" class="menu-action">CALENDAR <span aria-hidden="true"><i data-lucide="calendar-days"></i></span></button><button id="menu-journal-button" class="menu-action">JOURNAL <span aria-hidden="true"><i data-lucide="book-open"></i></span></button><button id="inventory-button" class="menu-action">INVENTORY <span aria-hidden="true"><i data-lucide="package"></i></span></button><button id="history-button" class="menu-action">HISTORY <span aria-hidden="true"><i data-lucide="history"></i></span></button><button id="people-button" class="menu-action">PEOPLE <span aria-hidden="true"><i data-lucide="users"></i></span></button><button id="menu-settings-button" class="menu-action">SETTINGS <span aria-hidden="true"><i data-lucide="settings"></i></span></button><button id="return-title-button" class="menu-action">RETURN TO TITLE <span aria-hidden="true"><i data-lucide="door-open"></i></span></button></div></div></div>
+    <div class="modal menu-modal" id="menu-modal" hidden><div class="modal-card menu-card" role="dialog" aria-modal="true" aria-labelledby="menu-title"><header><div><span class="map-eyebrow">THE NEIGHBOURS</span><h2 id="menu-title">Take a moment</h2></div><div class="menu-header-tools"><span id="active-slot-indicator" class="slot-indicator">SLOT 1</span><button data-close="menu-modal" aria-label="Close quick menu">×</button></div></header><p class="small-note">Your story and daily life, all in one place.</p><div class="menu-actions quick-menu-grid"><button id="resume-button" class="menu-action primary-menu-action">RESUME STORY <span aria-hidden="true">${gameIcon('continue')}</span></button><button id="menu-save-button" class="menu-action">SAVE CURRENT SLOT <span aria-hidden="true">${gameIcon('save')}</span></button><button id="menu-save-slots-button" class="menu-action">SAVE SLOTS <span aria-hidden="true">${gameIcon('slots')}</span></button><button id="explore-button" class="menu-action" hidden>DAILY LIFE <span aria-hidden="true">${gameIcon('sunrise')}</span></button><button id="town-life-button" class="menu-action">NEIGHBOURHOOD LIFE <span aria-hidden="true">${gameIcon('house')}</span></button><button id="menu-calendar-button" class="menu-action">CALENDAR <span aria-hidden="true">${gameIcon('calendar')}</span></button><button id="menu-journal-button" class="menu-action">JOURNAL <span aria-hidden="true">${gameIcon('journal')}</span></button><button id="inventory-button" class="menu-action">INVENTORY <span aria-hidden="true">${gameIcon('bag')}</span></button><button id="history-button" class="menu-action">HISTORY <span aria-hidden="true">${gameIcon('history')}</span></button><button id="people-button" class="menu-action">PEOPLE <span aria-hidden="true">${gameIcon('people')}</span></button><button id="menu-settings-button" class="menu-action">SETTINGS <span aria-hidden="true">${gameIcon('settings')}</span></button><button id="return-title-button" class="menu-action">RETURN TO TITLE <span aria-hidden="true">${gameIcon('return')}</span></button></div></div></div>
     <div class="modal" id="credits-modal" hidden><div class="modal-card credits-card"><header><h2>Credits</h2><button data-close="credits-modal" aria-label="Close credits">×</button></header><p><strong>THE NEIGHBOURS</strong><br>A quiet, character-driven story about familiar places and the people who make them feel like home.</p><p class="small-note">An independent original project. Story, interface and implementation are being developed for this game.</p></div></div>
     <div class="toast" id="toast" role="status"></div>
   </section>
   <footer class="bottom-bar"><span>CHAPTER 01</span><span>A PLACE TO STAY</span><span id="progress">NEW STORY</span></footer>
 </main>`;
-
-createIcons({
-  icons: {
-    Map: MapIcon,
-    Smartphone,
-    Menu,
-    ArrowUpRight,
-    Save,
-    FolderOpen,
-    Sun,
-    House,
-    CalendarDays,
-    BookOpen,
-    Package,
-    History,
-    Users,
-    Settings,
-    DoorOpen
-  },
-  attrs: { width: 16, height: 16, 'stroke-width': 1.65 },
-  root: app
-});
 
 const $ = <T extends HTMLElement>(selector: string) => document.querySelector<T>(selector)!;
 let state: SaveData = freshState();

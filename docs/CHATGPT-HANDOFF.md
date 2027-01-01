@@ -1,12 +1,11 @@
 # Current handoff — 1 January 2027
 
 ## Gameplay navigation UI slice — 1 January 2027
-- PR #483: `avi/gameplay-icon-hud-quick-menu-2027-01-01` → `main`; draft/open, unmerged.
-- Replaced the persistent gameplay feature-name toolbar with separate Map and Phone icon controls plus an on-demand quick menu. The toolbar is hidden on the title screen; the boot/title artwork and menu actions are unchanged.
-- Moved existing daily-life, calendar, journal, inventory, history, people, save/load, settings and return-to-title actions into the quick menu. Existing handlers and active save-slot state are retained; no new feature or save schema was added.
-- Changed only `src/main.ts` and `src/style.css`. Source-level ID/listener checks passed; exact-head Verify is pending. No physical Realme P4 Pro test is claimed.
-- Next UI slice: implement the approved VN reading controls (history/rollback replay, auto-forward and safe skip) as one coherent, source-audited interaction pass; do not add unimplemented controls to the quick menu.
-
+- PR #483 remains draft/open and unmerged: `avi/gameplay-icon-hud-quick-menu-2027-01-01` → `main`.
+- Gameplay uses separate Map and Phone entry points plus an on-demand quick menu; existing handlers and save state are preserved.
+- Replaced rejected Lucide icons with a bespoke 15-icon inline SVG family: folded route map, detailed phone, botanical menu marks, doorway/ledger/calendar/bag motifs and warm-brass accents. No icon dependency or remote asset.
+- Updated source assertions for icon-only Phone/Map controls and menu-hosted actions; added a regression test forbidding Lucide imports/data attributes.
+- Research basis: hand-authored adventure-game iconography and cohesive visual-novel UI families; controls remain restrained, legible and touch-sized. Exact-head Verify pending; no physical handset test claimed.
 
 ## Governing rules
 - Source of truth: `candy222006/the-neighbours-remaster`; refresh main, PRs and Actions before each task.
