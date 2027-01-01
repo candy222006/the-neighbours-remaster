@@ -73,15 +73,20 @@ Approval is explicit and separate from technical readiness. Do not place review-
 - Video is a separate production track. The current image-generation capability may produce still images/GIFs but is not a substitute for a proper video-generation/editing workflow. Use video tools only if accessible on a free tier with acceptable rights, watermark and export terms; otherwise defer clips and continue with storyboards/posters/transcripts.
 - No fabricated view counts, follower counts, automatic NPC replies or remote/social network dependencies. Media playback must remain offline and user-initiated as defined in the Phase 5 media plan.
 
-## 7. First production sequence
+## 7. First production sequence — updated 1 January 2027
 
-1. Audit the existing Art Bible, repository image inventory and runtime asset manifest; distinguish character references from environment/runtime art.
-2. Build a location-by-location environment gap list and check whether any older concepts can be adapted.
-3. Produce a small environment visual-specification pack, beginning with the grandparents' house and its essential connected spaces; no large batch generation.
-4. Generate or source one review candidate at a time using the best available no-cost method, then check perspective, style, setting and continuity.
-5. Obtain Candy's approval before promoting candidates to canon/runtime status.
-6. Only after the environment foundation is coherent, expand character variants and social-photo content.
-7. Plan video production separately and only when a suitable no-cost workflow and rights path are verified.
+The following sequence is the current user-confirmed production order and supersedes earlier single-house-first or menu-first wording in this document. See `docs/PROJECT-MASTER-PLAN-AND-CONTINUITY-2027-01-01.md` for the complete production contract.
+
+1. Audit the existing Art Bible, repository image inventory, runtime asset manifest, story/location registries and six-home room definitions.
+2. Produce six distinct house exteriors first: grandparents, Ananya, Devika, Meera, Shetty and Nayak. Complete all six exteriors before starting any of the six house interiors.
+3. Produce the interiors for all six houses, one house at a time, using existing room/interaction canon. Do not invent unsupported rooms or floor plans.
+4. After all six house interiors are complete, produce the loading screen and main menu.
+5. Produce the remaining required locations from the current story/runtime registries.
+6. Character asset production follows the environment/location phase.
+7. For each asset, research and inspect suitable free libraries/references first, then create or adapt one review candidate at a time. Obtain Candy's approval before promotion to canon/runtime status.
+8. Plan video production separately and only when a suitable no-cost workflow and rights path are verified.
+
+The target output is finished 2D illustrated environment artwork. Blender is not a required or agreed pipeline. Any 3D/PBR material source is optional and must be coherently converted/composited into the established 2D look.
 
 ## 8. Non-goals
 
@@ -138,11 +143,11 @@ Reject assets when provenance or rights are unclear, when redistribution in a do
 
 ### 9.4 First proof of concept
 
-Build one small, representative **grandparents' house exterior/title-screen environment study** before sourcing a large catalogue:
+Build the first candidate for the grandparents' house exterior as the first item in the six-exterior batch (not as a title-screen-first shortcut):
 - use only canon-supported house/property details from the world bible and the dedicated house audit;
 - search free libraries for generic foliage, ground, fence/gate, exterior props and material textures only where those features are actually established by canon;
 - do not invent a gate, roof profile, facade, property orientation, floor plan or other unresolved architecture to accommodate a downloaded asset;
-- make the composition landscape-first and check 16:9 plus wider/narrower phone-landscape crops, safe areas and negative space for the logo/menu;
+- make the composition landscape-first and check 16:9 plus wider/narrower phone-landscape crops and safe areas; reserve menu negative space only if it remains compositionally natural, because final menu artwork follows all six house interiors;
 - keep character placement optional and use only approved character art;
 - present the assembled study as a review candidate, not a finished/approved background.
 
