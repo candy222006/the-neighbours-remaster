@@ -44,12 +44,18 @@ jobs:
           for i, thumb in enumerate(thumbs):
               sheet.paste(thumb, (460*i, 0))
           sheet.save("ananya-source-review.jpg", quality=88)
+          # Include byte-for-byte source copies in the temporary artifact so
+          # local rigging analysis can work from the originals without edits.
+          import shutil
+          Path("source-originals").mkdir(exist_ok=True)
+          for name in names:
+              shutil.copy2(root / name, Path("source-originals") / name)
           PY
       - name: Upload source review
 
         uses: actions/upload-artifact@v4
         with:
           name: ananya-source-review
-          path: ananya-source-review.jpg
+          path: |\n            ananya-source-review.jpg\n            source-originals/
           if-no-files-found: error
           retention-days: 14
